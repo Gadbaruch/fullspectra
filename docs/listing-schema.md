@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 10**
+**Current schema version: 11**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -150,6 +150,17 @@ Backfill steps for v9 → v10:
 
 Listing status (v10):
 - Valhalla DSP drafts (10): done at creation.
+
+### v11 — 2026-12-06 — file by the official description
+What changed:
+- **Category comes from the developer's own description and categorisation** (product page copy, shop/menu section, manual), never from the product name. Decided by Gad after Valhalla UberMod was filed under Modulation because of its name; Valhalla files it under Delay.
+- History records the evidence for the shelf.
+
+Backfill steps for v10 → v11:
+1. Re-check each listing's category against the developer's description; any move → Backfill to review (judgement).
+
+Listing status (v11):
+- Valhalla DSP (10): checked against valhalladsp.com shop sections; UberMod moved to Delay, the other nine already match.
 
 ## Template for new entries
 ```

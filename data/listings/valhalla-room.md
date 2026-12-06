@@ -1,5 +1,5 @@
 ---
-schema_version: 10
+schema_version: 11
 name: Valhalla Room
 slug: valhalla-room
 developer: Valhalla DSP
@@ -30,10 +30,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-06
 url: https://valhalladsp.com/shop/reverb/valhalla-room/
 stores: []
 links:
@@ -145,6 +146,7 @@ A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences an
 - Conflict of interest: none found.
 
 ## History
+- 2026-12-06 approved by Gad (schema v11 category check done)
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added

@@ -1,10 +1,10 @@
 ---
-schema_version: 10
+schema_version: 11
 name: Valhalla UberMod
 slug: valhalla-ubermod
 developer: Valhalla DSP
 developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
-category: effects/modulation
+category: effects/delay
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
 formats: [VST3, AU, AAX]
@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-06
 url: https://valhalladsp.com/shop/delay/valhalla-uber-mod/
 stores: []
 links:
@@ -106,7 +107,6 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 (none: all keywords are from the Effects feels set)
 
 ## Missing / to check
-- Category: filed under Modulation; KVR files it as Multi FX and the developer under Delay. Curator call.
 - First release: KVR says March 2012, developer's manifesto says 2011.
 - Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
@@ -114,6 +114,8 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 - Conflict of interest: none found.
 
 ## History
+- 2026-12-06 approved by Gad (schema v11 category check done)
+- 2026-12-06 category moved Modulation → Delay by Gad: the developer files it under Delay and describes it as a multitap delay.
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
