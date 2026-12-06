@@ -7,7 +7,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 |---|---|
 | 0 — Plan | ✅ done |
 | 1 — Foundations | ✅ done — clickable locally (`npm run dev`) |
-| 2 — Browse | not started |
+| 2 — Browse | ✅ done — filters, sort, URL state, mobile Browse + filter sheet |
 | 3 — Listing page | not started |
 | 4 — Search, feed, polish | not started |
 
@@ -208,5 +208,13 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - Pulled forward from Phase 2/3: cards, tiles, rows, listing top + facts + disclosure (cheap with the markup at hand).
 - Not yet: filters, mobile Browse tree and filter sheet (Phase 2); full listing page, `/go` (Phase 3). The Visit/store buttons link straight to the developer until `/go` exists.
 - Open content warnings: PatchWorld and Jambl use keywords outside Workstations Feels (audiovisual, beginner-friendly, scale-locked) — add them to the Feels set or the master list.
+
+## Phase 2 notes
+- Filter column: Feels chips, Price and Level sliders (click a stop: outside the range extends it, inside moves the nearer thumb), Runs on, Format, Clear all. Active labels above the list with ×, count, sort (most known · newest · price · name).
+- Logic: Feels narrow (a tool needs every selected feel); options inside Runs on / Format widen (any match); groups combine with AND. Pure logic in `src/lib/filter-core.ts`, tested in `tests/filter-core.test.ts`.
+- State in the URL (`?feel=warm&runs=macOS&price=0-3&level=1-3&sort=newest`); only non-default values are written.
+- Format group hides on shelves where every tool is a Library (Code); the Library option only appears where libraries exist.
+- Mobile (≤860px): shelf rows collapse into a Browse button + dialog with the category tree and counts; filters open as a full-height sheet with "Show N tools".
+- Card image strips already auto-swipe on hover (CSS from the mockup, Phase 1).
 
 **Checkpoint passed:** Gad said "make your own best decisions" → all §2 assumptions apply.

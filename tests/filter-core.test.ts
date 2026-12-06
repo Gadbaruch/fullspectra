@@ -1,0 +1,69 @@
+import { describe, it, expect } from 'vitest';
+import { parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive } from '../src/lib/filter-core';
+
+const row = { price: 49, level: 'intermediate', runs: ['macOS', 'Windows'], fmt: ['VST3', 'AU'], feels: ['warm', 'gritty', 'lush'] };
+const st = (q: string) => parseState(new URLSearchParams(q), ['warm', 'gritty', 'lush', 'cold']);
+
+describe('URL state', () => {
+  it('round-trips non-default values', () => {
+    const q = 'feel=warm,lush&runs=macOS&fmt=VST3&price=1-3&level=0-1&sort=newest';
+    expect(serializeState(st(q))).toBe(q);
+  });
+  it('keeps a clean URL for the default state', () => {
+    expect(serializeState(emptyState())).toBe('');
+    expect(anyActive(st(''))).toBe(false);
+  });
+  it('drops unknown values and clamps ranges', () => {
+    const s = st('feel=warm,pristine&runs=Amiga,Linux&price=9-2&level=x&sort=bogus');
+    expect(s.feels).toEqual(['warm']);
+    expect(s.runs).toEqual(['Linux']);
+    expect(s.price).toEqual([2, 5]);
+    expect(s.level).toEqual([0, 3]);
+    expect(s.sort).toBe('known');
+  });
+});
+
+describe('matches', () => {
+  it('shows everything by default', () => expect(matches(row, emptyState())).toBe(true));
+  it('feels narrow (AND)', () => {
+    expect(matches(row, st('feel=warm,lush'))).toBe(true);
+    expect(matches(row, st('feel=warm,cold'))).toBe(false);
+  });
+  it('options within a group widen (OR)', () => {
+    expect(matches(row, st('runs=Linux,Windows'))).toBe(true);
+    expect(matches(row, st('runs=Linux'))).toBe(false);
+    expect(matches(row, st('fmt=AAX'))).toBe(false);
+  });
+  it('price uses stop values and $500+ is open-ended', () => {
+    expect(matches(row, st('price=0-2'))).toBe(true); // up to $50
+    expect(matches(row, st('price=0-1'))).toBe(false); // up to $25
+    expect(matches({ ...row, price: 999 }, st('price=4-5'))).toBe(true);
+    expect(matches({ ...row, price: 0 }, st('price=0-0'))).toBe(true);
+  });
+  it('level range', () => {
+    expect(matches(row, st('level=1-1'))).toBe(true);
+    expect(matches(row, st('level=2-3'))).toBe(false);
+  });
+});
+
+describe('slider helpers', () => {
+  it('range text matches the mockup', () => {
+    expect(rangeText('price', [0, 5])).toBeNull();
+    expect(rangeText('price', [0, 0])).toBe('Free only');
+    expect(rangeText('price', [0, 3])).toBe('Up to $100');
+    expect(rangeText('price', [2, 5])).toBe('$50 and up');
+    expect(rangeText('price', [1, 3])).toBe('$25–$100');
+    expect(rangeText('level', [1, 2])).toBe('Intermediate–Advanced');
+    expect(rangeText('level', [3, 3])).toBe('Expert');
+  });
+  it('clicking a stop extends or moves the nearer thumb', () => {
+    expect(clickStop([2, 4], 0)).toEqual([0, 4]);
+    expect(clickStop([2, 4], 5)).toEqual([2, 5]);
+    expect(clickStop([0, 5], 1)).toEqual([1, 5]);
+    expect(clickStop([0, 5], 4)).toEqual([0, 4]);
+  });
+  it('interpolates gradient colours', () => {
+    expect(colorAt(['#000000', '#ffffff'], 0.5)).toBe('#808080');
+    expect(colorAt(['#7EE08A', '#F2E28A', '#FF7F7F'], 1)).toBe('#ff7f7f');
+  });
+});

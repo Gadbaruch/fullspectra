@@ -1,0 +1,128 @@
+// Pure filter logic shared by the shelf page script and unit tests. No DOM here.
+
+export const PRICE_STOPS = [0, 25, 50, 100, 250, 500] as const;
+export const PRICE_LABELS = ['Free', '$25', '$50', '$100', '$250', '$500+'];
+export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as const;
+export const LEVEL_LABELS = ['Beginner', 'Intermediate', 'Advanced', 'Expert'];
+export const RUNS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
+export const RUNS_LABEL: Record<string, string> = { Web: 'Web browser' };
+export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
+export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
+export type SortKey = keyof typeof SORTS;
+
+export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'] } as const;
+
+export interface FilterState {
+  feels: string[];
+  runs: string[];
+  fmt: string[];
+  price: [number, number]; // stop indices
+  level: [number, number];
+  sort: SortKey;
+}
+
+export interface RowData {
+  price: number;
+  level: string;
+  runs: string[];
+  fmt: string[];
+  feels: string[];
+}
+
+export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number] };
+
+export function emptyState(): FilterState {
+  return { feels: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
+}
+
+const list = (v: string | null, allowed?: readonly string[]) =>
+  (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : []).filter((x, i, a) => a.indexOf(x) === i && (!allowed || allowed.includes(x)));
+
+function range(v: string | null, full: [number, number]): [number, number] {
+  const m = v?.match(/^(\d+)-(\d+)$/);
+  if (!m) return [...full];
+  const a = Math.max(full[0], Math.min(full[1], Number(m[1])));
+  const b = Math.max(full[0], Math.min(full[1], Number(m[2])));
+  return a <= b ? [a, b] : [b, a];
+}
+
+export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[]): FilterState {
+  const sort = q.get('sort');
+  return {
+    feels: list(q.get('feel'), feelsAllowed),
+    runs: list(q.get('runs'), RUNS),
+    fmt: list(q.get('fmt'), FORMATS),
+    price: range(q.get('price'), FULL.price),
+    level: range(q.get('level'), FULL.level),
+    sort: sort && sort in SORTS ? (sort as SortKey) : 'known',
+  };
+}
+
+const isFull = (r: [number, number], f: [number, number]) => r[0] === f[0] && r[1] === f[1];
+
+/** Only non-default values go into the URL, so a clean shelf has a clean URL. */
+export function serializeState(s: FilterState): string {
+  const q = new URLSearchParams();
+  if (s.feels.length) q.set('feel', s.feels.join(','));
+  if (s.runs.length) q.set('runs', s.runs.join(','));
+  if (s.fmt.length) q.set('fmt', s.fmt.join(','));
+  if (!isFull(s.price, FULL.price)) q.set('price', s.price.join('-'));
+  if (!isFull(s.level, FULL.level)) q.set('level', s.level.join('-'));
+  if (s.sort !== 'known') q.set('sort', s.sort);
+  return q.toString().replace(/%2C/g, ',');
+}
+
+/**
+ * Feels: a tool must have every selected feel (they narrow).
+ * Runs on / Format: any selected option matches (OR within a group).
+ * Groups combine with AND.
+ */
+export function matches(r: RowData, s: FilterState): boolean {
+  if (s.feels.some((f) => !r.feels.includes(f))) return false;
+  if (s.runs.length && !s.runs.some((x) => r.runs.includes(x))) return false;
+  if (s.fmt.length && !s.fmt.some((x) => r.fmt.includes(x))) return false;
+  const lo = PRICE_STOPS[s.price[0]];
+  const hiIdx = s.price[1];
+  const hi = hiIdx === PRICE_STOPS.length - 1 ? Infinity : PRICE_STOPS[hiIdx];
+  if (r.price < lo || r.price > hi) return false;
+  const lv = LEVELS.indexOf(r.level as (typeof LEVELS)[number]);
+  if (lv < s.level[0] || lv > s.level[1]) return false;
+  return true;
+}
+
+export function anyActive(s: FilterState) {
+  return s.feels.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
+}
+
+/** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */
+export function rangeText(k: 'price' | 'level', r: [number, number]): string | null {
+  const labels = k === 'price' ? PRICE_LABELS : LEVEL_LABELS;
+  const n = labels.length;
+  const [a, b] = r;
+  if (a === 0 && b === n - 1) return null;
+  if (a === b) return k === 'price' && a === 0 ? 'Free only' : labels[a];
+  if (k === 'price') {
+    if (a === 0) return 'Up to ' + labels[b];
+    if (b === n - 1) return labels[a] + ' and up';
+  }
+  return labels[a] + '–' + labels[b];
+}
+
+/** Clicking a stop: outside the range extends it; inside, the nearer thumb moves (mockup behaviour). */
+export function clickStop(r: [number, number], i: number): [number, number] {
+  const [a, b] = r;
+  if (i < a) return [i, b];
+  if (i > b) return [a, i];
+  return i - a <= b - i ? [i, b] : [a, i];
+}
+
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+/** Colour at position t (0–1) along a multi-stop gradient. */
+export function colorAt(cols: readonly string[], t: number): string {
+  const seg = (cols.length - 1) * Math.max(0, Math.min(1, t));
+  const i = Math.min(Math.floor(seg), cols.length - 2);
+  const f = seg - i;
+  const a = hx(cols[i]);
+  const b = hx(cols[i + 1]);
+  return '#' + a.map((v, j) => Math.round(v + (b[j] - v) * f).toString(16).padStart(2, '0')).join('');
+}

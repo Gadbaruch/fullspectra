@@ -1,13 +1,18 @@
 ---
+// Desktop: shelf row + sub-shelf row. Mobile: both collapse into one "Browse" control
+// that opens the category tree in a sheet.
 import { href, type Resolved } from '../lib/taxonomy';
+import { getListings, under } from '../lib/listings';
 interface Props { ctx: Resolved; levelShelf: boolean }
 const { ctx, levelShelf } = Astro.props;
 const { category: c, shelf, sub } = ctx;
 const col = c.accent;
 const kids = shelf?.sub_shelves ?? [];
 const on = (b: boolean, w = 1) => (b ? `color:${col};box-shadow:inset 0 -${w}px 0 ${col}` : undefined);
+const all = await getListings();
+const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.name.toLowerCase()}`;
 ---
-<nav aria-label="Shelves" class="tree tree-2">
+<nav aria-label="Shelves" class="tree tree-2 desk">
   <div class="wrap tree-inner">
     <span aria-hidden="true" class="elbow"></span>
     {c.shelves.map((s) => {
@@ -17,7 +22,7 @@ const on = (b: boolean, w = 1) => (b ? `color:${col};box-shadow:inset 0 -${w}px 
   </div>
 </nav>
 {shelf && kids.length > 0 && (
-  <nav aria-label="Sub-shelves" class="tree tree-3">
+  <nav aria-label="Sub-shelves" class="tree tree-3 desk">
     <div class="wrap tree-inner">
       <span aria-hidden="true" class="elbow elbow-3"></span>
       <a class="shelf small" href={href.shelf(c, shelf)} aria-current={!sub ? 'page' : undefined} style={on(!sub) ?? 'color:#9AA3B5'}>All</a>
@@ -25,6 +30,49 @@ const on = (b: boolean, w = 1) => (b ? `color:${col};box-shadow:inset 0 -${w}px 
     </div>
   </nav>
 )}
+
+<div class="tree tree-2 mob">
+  <div class="wrap mob-inner">
+    <button type="button" class="barbtn" data-browse-open aria-haspopup="dialog">
+      <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3 V13 H13 M3 8 H9" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" /></svg>
+      Browse
+    </button>
+    <span class="here" style={`color:${col}`}>{here}</span>
+  </div>
+</div>
+<dialog class="browse" data-browse aria-label={`Browse ${c.name}`}>
+  <div class="browse-head">
+    <span class="sec" style="margin:0">{c.name.toUpperCase()}</span>
+    <button type="button" class="iconbtn" data-browse-close aria-label="Close">
+      <svg width="13" height="13" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+  <ul class="browse-list">
+    <li><a class="tree-item" href={href.category(c)} style={!shelf ? `color:${col}` : 'color:#C9D1DF'} aria-current={!shelf ? 'page' : undefined}>All {c.name.toLowerCase()}<span class="n">{under(all, c).length}</span></a></li>
+    {c.shelves.map((s) => (
+      <li>
+        <a class="tree-item" href={href.shelf(c, s)} style={levelShelf && shelf?.slug === s.slug && !sub ? `color:${col}` : 'color:#C9D1DF'} aria-current={levelShelf && shelf?.slug === s.slug && !sub ? 'page' : undefined}>{s.name}<span class="n">{under(all, c, s).length}</span></a>
+        {s.sub_shelves.length > 0 && (
+          <ul class="sub">
+            {s.sub_shelves.map((x) => (
+              <li><a class="tree-item" href={href.sub(c, s, x)} style={sub?.slug === x.slug && shelf?.slug === s.slug ? `color:${col}` : 'color:#9AA3B5'} aria-current={sub?.slug === x.slug && shelf?.slug === s.slug ? 'page' : undefined}>{x.name}<span class="n">{under(all, c, s, x).length}</span></a></li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ul>
+</dialog>
+
+<script>
+  document.querySelectorAll<HTMLDialogElement>('dialog[data-browse]').forEach((d) => {
+    const open = document.querySelector<HTMLButtonElement>('[data-browse-open]')!;
+    open.addEventListener('click', () => d.showModal());
+    d.querySelector('[data-browse-close]')!.addEventListener('click', () => d.close());
+    d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  });
+</script>
+
 <style>
   .tree { border-bottom: 1px solid var(--border-1); }
   .tree-2 { background: var(--bar-2); }
@@ -33,4 +81,18 @@ const on = (b: boolean, w = 1) => (b ? `color:${col};box-shadow:inset 0 -${w}px 
   .elbow { flex: none; width: 14px; height: 14px; margin: 0 8px 0 18px; border-left: 1px solid #2E3646; border-bottom: 1px solid #2E3646; border-bottom-left-radius: 4px; transform: translateY(-4px); }
   .elbow-3 { height: 12px; margin-left: 40px; }
   .shelf.small { font-size: 12px; padding: 8px 10px; }
+  .mob { display: none; }
+  .mob-inner { display: flex; align-items: center; gap: 12px; padding-top: 8px; padding-bottom: 8px; }
+  .here { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .browse { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; color: var(--text); background: linear-gradient(180deg, #171C25, #12161D); }
+  .browse::backdrop { background: rgba(6, 8, 12, .6); }
+  .browse-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 10px 10px 10px 20px; border-bottom: 1px solid var(--border-3); background: #171C25; }
+  .browse-list { list-style: none; margin: 0; padding: 10px 20px 28px; }
+  .browse-list .sub { list-style: none; margin: 0 0 4px; padding: 0 0 0 16px; border-left: 1px solid #2E3646; }
+  .browse .tree-item { padding: 10px 0; font-size: 15px; text-decoration: none; }
+  .browse .sub .tree-item { font-size: 14px; padding: 8px 0; }
+  @media (max-width: 860px) {
+    .desk { display: none; }
+    .mob { display: block; }
+  }
 </style>
