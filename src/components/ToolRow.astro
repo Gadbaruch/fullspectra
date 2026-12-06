@@ -9,7 +9,7 @@ const img = d.images[0];
 ---
 <a class="row" href={href.tool(d.slug)}
   data-i={Astro.props.index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')}>
-  {img ? <img class="row-img" src={img.src} alt="" loading="lazy" style="width:100%;object-fit:cover" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
+  {img ? <img class="row-img" src={img.src} alt="" loading="lazy" style="width:100%;object-fit:contain;padding:6px" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <span style="display:block;min-width:0">
     <span style="display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px">
       <span class="row-name">{d.name}</span><span style="font-size:13px;color:#7C8597">{d.developer}</span>

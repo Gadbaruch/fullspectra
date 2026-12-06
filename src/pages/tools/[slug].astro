@@ -176,7 +176,7 @@ const jsonLd = {
         <h2 class="h2">ALTERNATIVES · SAME SHELF</h2>
         {alts.length ? alts.map(({ item: x, shared }) => (
           <a class="mini" href={href.tool(x.slug)} style="text-decoration:none;color:inherit">
-            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:cover" /> : <span class="mini-img"></span>}
+            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:contain;padding:3px" /> : <span class="mini-img"></span>}
             <span style="flex:1;min-width:0"><span style="display:block;font-size:14px">{x.name}</span><span style="display:block;font-size:12px;color:#7C8597">{x.e.data.developer}{shared.length > 0 && ` · shares ${shared.join(', ')}`}</span></span>
           </a>
         )) : <p class="none">Nothing else on this shelf yet.</p>}
@@ -185,7 +185,7 @@ const jsonLd = {
         <h2 class="h2">RELATED · OTHER CATEGORIES</h2>
         {rels.length ? rels.map(({ item: x, shared }) => (
           <a class="mini" href={href.tool(x.slug)} style="text-decoration:none;color:inherit">
-            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:cover" /> : <span class="mini-img"></span>}
+            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:contain;padding:3px" /> : <span class="mini-img"></span>}
             <span style="flex:1;min-width:0"><span style="display:block;font-size:14px">{x.name}</span><span style="display:block;font-size:12px;color:#7C8597">{pathName(x.category)} · {shared.join(', ')}</span></span>
           </a>
         )) : <p class="none">No related tools in other categories yet.</p>}
@@ -223,13 +223,13 @@ const jsonLd = {
 <style>
   .top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 8px; }
   .hero { margin: 0; position: relative; }
-  .hero img { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: cover; box-shadow: inset 0 0 0 1px #232A36; }
+  .hero img { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: contain; padding: 14px; background: #12161D; box-shadow: inset 0 0 0 1px #232A36; }
   .hero figcaption { position: absolute; right: 12px; bottom: 10px; font-size: 9px; letter-spacing: 1px; color: rgba(230, 234, 242, .7); text-shadow: 0 1px 2px #000; }
   .hero--ph { display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 16px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; color: #4A5468; }
   .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
   .thumb-btn { padding: 0; border: 0; border-radius: 9px; overflow: hidden; height: 64px; cursor: pointer; background: #12161D; box-shadow: inset 0 0 0 1px #232A36; }
   .thumb-btn[aria-pressed='true'] { box-shadow: 0 0 0 1px #7C8597; }
-  .thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
+  .thumb-btn img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
   .name { margin: 0; font-weight: 200; font-size: 44px; letter-spacing: -.5px; line-height: 1.1; }
   .dev { margin-top: 8px; font-size: 14px; color: var(--text-3); }
   .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #B8C0CE; }
