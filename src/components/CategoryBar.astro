@@ -1,0 +1,29 @@
+---
+import { categories, href, type Category } from '../lib/taxonomy';
+import CategoryIcon from './CategoryIcon.astro';
+interface Props { current?: Category }
+const { current } = Astro.props;
+---
+<nav aria-label="Categories" class="catbar">
+  <div class="wrap catbar-inner">
+    {categories.map((c) => {
+      const on = current?.key === c.key;
+      return (
+        <a href={href.category(c)} aria-current={on ? 'page' : undefined} class="catlink" style={on ? `color:${c.accent};box-shadow:inset 0 -2px 0 ${c.accent}` : undefined}>
+          <CategoryIcon k={c.key} />{c.name}
+        </a>
+      );
+    })}
+  </div>
+</nav>
+<style>
+  .catbar { border-bottom: 1px solid var(--border-1); background: var(--bar-1); position: relative; z-index: 20; }
+  .catbar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+  .catlink { padding: 13px 14px; display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 300; letter-spacing: .3px; color: var(--text-nav); text-decoration: none; white-space: nowrap; transition: color var(--ease); }
+  .catlink:hover { color: #fff; }
+  @media (max-width: 720px) {
+    .catbar-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-left: 4px; padding-right: 4px; }
+    .catbar-inner::-webkit-scrollbar { display: none; }
+    .catlink { padding: 12px 10px; font-size: 13px; }
+  }
+</style>

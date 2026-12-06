@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
+import SubShelfTile from '../../../components/SubShelfTile.astro';
+import ShelfList from '../../../components/ShelfList.astro';
+import { categories, href, introFor, type Category, type Shelf } from '../../../lib/taxonomy';
+import { getListings, under, countLabel } from '../../../lib/listings';
+
+export function getStaticPaths() {
+  return categories.flatMap((c) => c.shelves.map((s) => ({ params: { category: c.slug, shelf: s.slug }, props: { c, s } })));
+}
+const { c, s } = Astro.props as { c: Category; s: Shelf };
+const all = await getListings();
+const items = under(all, c, s);
+const ctx = { category: c, shelf: s };
+const intro = introFor(ctx);
+---
+<Base title={`${s.name} · ${c.name}`} description={intro} ctx={ctx}>
+  <PageHead ctx={ctx} title={s.name} intro={intro} />
+  {s.sub_shelves.length > 0 && (
+    <div class="grid-tiles">
+      {s.sub_shelves.map((x) => <SubShelfTile url={href.sub(c, s, x)} name={x.name} desc={x.description} count={countLabel(under(all, c, s, x).length)} />)}
+    </div>
+  )}
+  <ShelfList items={items} category={c} />
+</Base>

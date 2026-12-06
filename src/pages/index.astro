@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Card from '../components/Card.astro';
+import { categories, href } from '../lib/taxonomy';
+import { getListings, under, topThree, countLabel } from '../lib/listings';
+const all = await getListings();
+const total = all.length;
+const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
+---
+<Base title="Library" description={intro}>
+  <PageHead title="Library" intro={intro} />
+  <div class="grid-cards">
+    {categories.map((c) => {
+      const items = under(all, c);
+      return <Card url={href.category(c)} name={c.name} desc={c.card_description} count={countLabel(items.length)} tops={topThree(items)} icon={c.key} />;
+    })}
+  </div>
+</Base>

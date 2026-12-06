@@ -1,0 +1,42 @@
+---
+---
+<footer class="foot">
+  <div class="wrap foot-main">
+    <form class="news" action="#" method="post" data-newsletter>
+      <div class="sec" style="margin-bottom:8px">NEWSLETTER</div>
+      <div class="big">New &amp; weird, once a week.</div>
+      <div class="small">The new tools, free releases and strange experiments we added this week.</div>
+      <div class="news-row">
+        <input type="email" name="email" required aria-label="Email address" placeholder="you@studio.com" autocomplete="email" />
+        <button type="submit" class="rainbow" style="height:40px;padding:0 18px">Subscribe</button>
+      </div>
+      <p class="news-msg" role="status" hidden>Signups open soon. Thanks for the interest!</p>
+    </form>
+    <div class="suggest">
+      <div class="sec" style="margin-bottom:8px">SUGGEST NEW</div>
+      <div class="big">Know a tool we’re missing?</div>
+      <div class="small">Send a link. Curators review every suggestion.</div>
+      <a href="/suggest/" class="btn2" style="height:40px;margin-top:14px;padding:0 18px;text-decoration:none">Suggest a tool</a>
+    </div>
+  </div>
+  <div class="wrap foot-line">
+    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, EASY TO FIND.</span><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
+  </div>
+</footer>
+<script>
+  // Newsletter provider is wired in Phase 4 (adapter). Until then, don't pretend to subscribe.
+  document.querySelectorAll<HTMLFormElement>('form[data-newsletter]').forEach((f) =>
+    f.addEventListener('submit', (e) => { e.preventDefault(); (f.querySelector('.news-msg') as HTMLElement).hidden = false; }));
+</script>
+<style>
+  .foot { border-top: 1px solid var(--border-1); background: linear-gradient(180deg, #11151C, #0C0F14); }
+  .foot-main { padding-top: 36px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-end; }
+  .news { flex: 1 1 520px; }
+  .suggest { flex: 0 1 360px; }
+  .big { font-size: 18px; font-weight: 300; }
+  .small { margin-top: 4px; font-size: 13px; color: var(--text-2b); }
+  .news-row { display: flex; gap: 8px; margin-top: 14px; max-width: 520px; }
+  .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
+  .news-msg { margin: 10px 0 0; font-size: 13px; color: var(--ut); }
+  .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: #6B7487; border-top: 1px solid #181D26; }
+</style>

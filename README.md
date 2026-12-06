@@ -1,4 +1,17 @@
-# Fullspectra — handover package
+# Fullspectra
+
+## Run it
+```bash
+npm install
+npm run dev            # http://localhost:4321 (real listings + dev fixtures)
+npm run build:prod     # production build: real listings only, fixtures excluded
+node scripts/make-fixtures.mjs   # regenerate data/fixtures/
+```
+Listings live in `data/listings/*.md` (schema: `docs/listing-schema.md`, validated by `src/content.config.ts`). The taxonomy is `data/taxonomy.json`.
+
+---
+
+# Handover package (original)
 
 Everything Claude Code needs to build the Fullspectra MVP.
 

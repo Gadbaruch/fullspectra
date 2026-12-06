@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 7**
+**Current schema version: 8**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -100,6 +100,29 @@ Currently no listings are in Instruments; PatchWorld and Jambl are unaffected.
 Listing status:
 - `patchworld` — v1. v3 rename and v6 community links applied early; v4, v5, v7 don't affect it. Still needs v2 steps 3–5.
 - `jambl` — v1. v3 rename and v6 community links applied early (no Discord or forum found); v4, v5, v7 don't affect it. Still needs v2 steps 3–5.
+
+### v8 — 2026-12-06 — structured frontmatter for the site
+What changed:
+- Everything the website shows is now **typed frontmatter**, validated at build time (`src/content.config.ts`). The body keeps `## Summary` (rendered on the site); everything after the `<!-- Everything below is for curators -->` marker (Pending keywords, Missing / to check, History, Backfill to review) is never rendered.
+- Field changes:
+  - `category` → taxonomy slug path, e.g. `workstations/live-looping`, `instruments/synths/wavetable` (slugs in `data/taxonomy.json`). Must be filed at the deepest level that exists.
+  - `platforms` → only `macOS, Windows, Linux, iOS, Android, Web, VR` (iPadOS counts as iOS). Details go in `platforms_note`.
+  - `formats` → only `VST3, AU, AAX, CLAP, AUv3, LV2, Standalone, Library` (`Library` for Code items).
+  - `price` → `price_usd` (number: what it costs to start using it; freemium/subscription = 0), `price_model` (free · paid · freemium · subscription · donation · open-source), `price_note` (shown text).
+  - `difficulty` → `difficulty` (enum) + `difficulty_reason`.
+  - `first_release` / `last_update` → `"YYYY"` or `"YYYY-MM"` strings, with optional `first_release_confidence` / `last_update_note`.
+  - `keywords` → list of `{k, why}` (the "Why these keywords" text moves here).
+  - New: `developer_note`, `added` (date it went live; drives the New & weird feed), `approved_on`, `stores`, `links`, `images` (`{src, alt, source, permission}`), `demos` (`{title, youtube_id, source, official}`), `mentions` (`{outlet, title, url, date?, lang?, note}`, max 5), `community` (`places: {type, status: official|unofficial|none-found, url?, note?}`, `channels`, `sentiment?`), `used_by` (`{who, what, source_url}`; empty = none found), `used_by_note`, `disclosure` (public line), `rank` (lower = more known), `featured` (card image pick), `fixture` (dev-only).
+- `licence` is required for listings in `code/ai-music-models`.
+
+Backfill steps for v7 → v8:
+1. Convert frontmatter and the Keywords, Demos, Mentions, Community links, Used by and Links sections into the fields above (mechanical).
+2. Map `category` to the slug path (mechanical when the name matches; otherwise judgement → Backfill to review).
+3. Write a public `disclosure` line where the conflict check flagged one (judgement → Backfill to review, unless already approved).
+4. Set `added` to the approval date (mechanical). `rank` / `featured` are curator calls (judgement).
+
+Listing status (v8):
+- `patchworld`, `jambl` — v8 steps applied early (mechanical; disclosure wording from the approved mockup). Still need v2 steps 3–5, so `schema_version` stays 1.
 
 ## Template for new entries
 ```

@@ -1,0 +1,36 @@
+---
+import { href, type Resolved } from '../lib/taxonomy';
+interface Props { ctx: Resolved; levelShelf: boolean }
+const { ctx, levelShelf } = Astro.props;
+const { category: c, shelf, sub } = ctx;
+const col = c.accent;
+const kids = shelf?.sub_shelves ?? [];
+const on = (b: boolean, w = 1) => (b ? `color:${col};box-shadow:inset 0 -${w}px 0 ${col}` : undefined);
+---
+<nav aria-label="Shelves" class="tree tree-2">
+  <div class="wrap tree-inner">
+    <span aria-hidden="true" class="elbow"></span>
+    {c.shelves.map((s) => {
+      const cur = levelShelf && shelf?.slug === s.slug;
+      return <a class="shelf" href={href.shelf(c, s)} aria-current={cur && !sub ? 'page' : cur ? 'true' : undefined} style={on(cur) ?? 'color:#9AA3B5'}>{s.name}</a>;
+    })}
+  </div>
+</nav>
+{shelf && kids.length > 0 && (
+  <nav aria-label="Sub-shelves" class="tree tree-3">
+    <div class="wrap tree-inner">
+      <span aria-hidden="true" class="elbow elbow-3"></span>
+      <a class="shelf small" href={href.shelf(c, shelf)} aria-current={!sub ? 'page' : undefined} style={on(!sub) ?? 'color:#9AA3B5'}>All</a>
+      {kids.map((x) => <a class="shelf small" href={href.sub(c, shelf, x)} aria-current={sub?.slug === x.slug ? 'page' : undefined} style={on(sub?.slug === x.slug) ?? 'color:#9AA3B5'}>{x.name}</a>)}
+    </div>
+  </nav>
+)}
+<style>
+  .tree { border-bottom: 1px solid var(--border-1); }
+  .tree-2 { background: var(--bar-2); }
+  .tree-3 { background: var(--bar-3); border-bottom-color: #1A1F28; }
+  .tree-inner { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: thin; }
+  .elbow { flex: none; width: 14px; height: 14px; margin: 0 8px 0 18px; border-left: 1px solid #2E3646; border-bottom: 1px solid #2E3646; border-bottom-left-radius: 4px; transform: translateY(-4px); }
+  .elbow-3 { height: 12px; margin-left: 40px; }
+  .shelf.small { font-size: 12px; padding: 8px 10px; }
+</style>

@@ -1,0 +1,6 @@
+---
+import { keywordColor, tint } from '../lib/colors';
+interface Props { k: string; large?: boolean }
+const { k, large } = Astro.props;
+---
+<span class="kw" style={tint(keywordColor(k)) + (large ? ';height:26px;padding:0 10px;font-size:13px' : '')}>{k}</span>

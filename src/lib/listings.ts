@@ -1,0 +1,74 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { CURRENT_SCHEMA } from '../content.config';
+import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
+
+export type Listing = CollectionEntry<'listings'>;
+
+let cache: Listing[] | null = null;
+
+/** Approved listings only, sorted by "most known" (rank, then name). Logs build warnings once. */
+export async function getListings(): Promise<Listing[]> {
+  if (cache) return cache;
+  const all = await getCollection('listings');
+  const warnings: string[] = [];
+  const seen = new Map<string, string>();
+  for (const e of all) {
+    const d = e.data;
+    if (seen.has(d.slug)) throw new Error(`listings: duplicate slug "${d.slug}" in ${e.id} and ${seen.get(d.slug)}`);
+    seen.set(d.slug, e.id);
+    if (!d.fixture && d.schema_version < CURRENT_SCHEMA) warnings.push(`${e.id}: schema_version ${d.schema_version} < ${CURRENT_SCHEMA} (needs backfill)`);
+    const cat = resolvePath(d.category)!.category;
+    const off = d.keywords.map((k) => k.k).filter((k) => !cat.feels.includes(k));
+    if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in ${cat.name} Feels: ${off.join(', ')}`);
+  }
+  if (warnings.length) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
+  cache = all.filter((e) => e.data.status === 'approved').sort(byKnown);
+  return cache;
+}
+
+export function byKnown(a: Listing, b: Listing) {
+  // Real listings always outrank dev fixtures.
+  if (a.data.fixture !== b.data.fixture) return a.data.fixture ? 1 : -1;
+  const ra = a.data.rank ?? Infinity;
+  const rb = b.data.rank ?? Infinity;
+  return ra - rb || a.data.name.localeCompare(b.data.name);
+}
+
+/** Listings filed at or below a taxonomy node. */
+export function under(list: Listing[], c: Category, s?: Shelf, x?: SubShelf) {
+  const prefix = [c.slug, s?.slug, x?.slug].filter(Boolean).join('/');
+  return list.filter((e) => e.data.category === prefix || e.data.category.startsWith(prefix + '/'));
+}
+
+/** Top 3 for card image strips: featured first, then most known. */
+export function topThree(list: Listing[]) {
+  return [...list]
+    .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
+    .slice(0, 3);
+}
+
+export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
+
+export function totalCount(list: Listing[]) {
+  return categories.reduce((t, c) => t + under(list, c).length, 0);
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+export function fmtYearMonth(s: string) {
+  const [y, m] = s.split('-');
+  return m ? `${MONTHS[Number(m) - 1]} ${y}` : y;
+}
+
+export const LEVEL_LABEL = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced', expert: 'Expert' } as const;
+
+export function priceLabel(d: Listing['data']) {
+  if (d.price_model === 'free' || d.price_model === 'open-source') return 'Free';
+  if (d.price_model === 'freemium' || d.price_model === 'subscription') return d.price_usd === 0 ? (d.price_model === 'freemium' ? 'Freemium' : 'Free + subscription') : `From $${d.price_usd}`;
+  if (d.price_model === 'donation') return 'Pay what you want';
+  return `$${d.price_usd % 1 ? d.price_usd.toFixed(2) : d.price_usd}`;
+}
+
+/** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */
+export function summaryOf(e: Listing): string {
+  return e.body?.match(/##\s*Summary\s+([\s\S]*?)(?=\n##\s|\n<!--|$)/)?.[1].trim() ?? '';
+}

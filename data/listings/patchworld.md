@@ -1,73 +1,127 @@
 ---
+schema_version: 1
 name: PatchWorld
-developer: PatchXR (Swiss-Danish studio)
 slug: patchworld
-category: Workstations > Modular & patching environments
-platforms: [VR (Meta Quest, Pico, Viveport, Steam PC VR), Desktop mode via Steam (OS to confirm)]
-formats: [standalone]
-price: paid, $29.99 (Steam/Pico), with a free perpetual demo and in-app purchases
-first_release: 2022-07 (Meta Quest launch) (confidence: high)
-last_update: 2026 (Pico store shows an update on 2026-04-13; Steam Early Access launched with an intro offer ending 12 Nov, so it was likely updated again in late 2026)
-keywords: [modular, collaborative, immersive, audiovisual, playful]
-difficulty: intermediate (easy to jam in ready-made worlds; building your own patches and worlds takes real learning)
+developer: PatchXR
+developer_note: Swiss-Danish studio
+category: workstations/modular-patching
+platforms: [VR]
+platforms_note: Meta Quest, Pico, Viveport, Steam PC VR; desktop mode via Steam (OS to confirm)
+formats: [Standalone]
+price_usd: 29.99
+price_model: paid
+price_note: Free demo · in-app purchases
+difficulty: intermediate
+difficulty_reason: Easy to jam in ready-made worlds; building your own patches and worlds takes real learning.
+first_release: "2022-07"
+first_release_confidence: high
+last_update: "2026-04"
+last_update_note: Pico store shows an update on 2026-04-13; Steam Early Access launched late 2026, so likely updated again since.
+added: 2026-12-06
+keywords:
+  - k: modular
+    why: Patch-based building from blocks; its roots are in modular music.
+  - k: collaborative
+    why: Real-time multiplayer jamming and building, which press coverage calls its main strength.
+  - k: immersive
+    why: 3D spatial audio, VR and mixed reality using your real room.
+  - k: audiovisual
+    why: Reactive visuals, VJ effects and worlds alongside the music.
+  - k: playful
+    why: Physics, games and toy-like worlds; still deep enough for production.
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
+approved_on: 2026-12-06
 url: https://patchxr.com/
+stores:
+  - label: Steam
+    url: https://store.steampowered.com/app/2235310/PatchWorld/
+  - label: Meta Quest
+    url: https://www.meta.com/en-gb/experiences/patchworld-make-music-together-in-vr/3715150718552632/
+  - label: Pico
+    url: https://store-global.picoxr.com/global/detail/1/7195596911028568070
+links:
+  - label: Developer
+    url: https://patchxr.com/
+images: []
+demos: []
+mentions:
+  - outlet: CDM
+    title: PatchWorld shows power of multiplayer VR music, integrates with Ableton Live
+    url: https://cdm.link/patchworld-multiplayer-vr-music-integrates-with-ableton-live/
+    note: Argues multiplayer is what makes VR worth it as a music tool.
+  - outlet: MusicRadar
+    title: I tried making music in VR and I'm never going back
+    url: https://www.musicradar.com/music-tech/its-disorienting-impractical-and-slightly-dystopian-but-its-like-nothing-ive-ever-done-before-i-tried-making-music-in-vr-and-im-never-going-back
+    note: A first-hand feature on 18 months of making music in VR, with PatchWorld at the centre.
+  - outlet: MIXED
+    title: "Patchworld: Trippy jam sessions with friends"
+    url: https://mixed-news.com/en/patchworld-trippy-jam-sessions-with-friends-for-meta-quest-pc-vr/
+    date: "2022"
+    note: "Launch preview: 200+ modules, hand interaction, MIDI and OSC."
+  - outlet: UploadVR
+    title: PatchWorld headed to Quest
+    url: https://www.uploadvr.com/patchworld-headed-to-quest-next-week/
+    date: "2022"
+    note: Confirms the July 2022 Quest release.
+  - outlet: Bonedo
+    title: "PatchXR PatchWorld: VR music studio similar to Max for Live"
+    url: https://www.bonedo.de/artikel/patchxr-patchworld-vr-musik-studio-aehnlich-wie-max-for-live
+    lang: DE
+    note: Compares PatchWorld with Max for Live.
+community:
+  places:
+    - type: Discord
+      status: official
+      url: https://discord.gg/gwMVhKWxbr
+      note: Support, workshops, live jams and PatchMaker beta access.
+    - type: Community page
+      status: official
+      url: https://patchxr.com/community/
+      note: Community creations and events on patchxr.com.
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@patchxr
+    - label: Instagram
+      url: https://www.instagram.com/patchworld_vr/
+    - label: Facebook
+      url: https://www.facebook.com/patch.xr/
+    - label: X
+      url: https://twitter.com/patchworld_
+    - label: Twitch
+      url: https://www.twitch.tv/patchxr
+used_by: []
+used_by_note: PatchXR runs invited artist residencies, which don't count as industry use.
+disclosure: Fullspectra's founder, Gad Baruch Hinkis, is credited as a contributor to PatchWorld.
+rank: 1
+featured: true
 ---
 
 ## Summary
 A VR-first, no-code modular environment where you build instruments, loop and perform music, and make reactive audiovisual worlds, alone or with others in multiplayer. It's unusual because the whole studio is spatial and social: you patch blocks together with your hands, jam with people in the same world, and connect out to Ableton Live, MIDI, OSC and Ableton Link. It's for experimental producers, live A/V performers, educators and anyone curious about music in VR or mixed reality.
 
-## Keywords
-- modular — patch-based building from blocks; its origins are in modular music
-- collaborative — real-time multiplayer jamming and building, which press coverage calls its main strength
-- immersive — 3D spatial audio, VR and mixed reality, using your real room
-- audiovisual — reactive visuals, VJ effects and worlds alongside the music
-- playful — physics, games and toy-like worlds; still deep enough for production
-
-## Demos
-- (none confirmed yet. Needs a search of the PatchXR YouTube channel plus one independent demo)
-
-## Mentions
-- CDM: "PatchWorld shows power of multiplayer VR music, integrates with Ableton Live" — https://cdm.link/patchworld-multiplayer-vr-music-integrates-with-ableton-live/ — argues multiplayer is what makes VR worth it as a music tool.
-- MusicRadar: personal feature on 18 months of making music in VR — https://www.musicradar.com/music-tech/its-disorienting-impractical-and-slightly-dystopian-but-its-like-nothing-ive-ever-done-before-i-tried-making-music-in-vr-and-im-never-going-back — PatchWorld is the centrepiece of a positive first-hand take on VR music-making.
-- MIXED (2022): "Patchworld: Trippy jam sessions with friends" — https://mixed-news.com/en/patchworld-trippy-jam-sessions-with-friends-for-meta-quest-pc-vr/ — launch preview: 200+ modules, hand interaction, MIDI/OSC.
-- UploadVR (2022): Quest launch announcement — https://www.uploadvr.com/patchworld-headed-to-quest-next-week/ — confirms the 7 July 2022 Quest release.
-- Bonedo (DE): compares PatchWorld to Max for Live — https://www.bonedo.de/artikel/patchxr-patchworld-vr-musik-studio-aehnlich-wie-max-for-live
-
-## Community links
-- Discord (official): https://discord.gg/gwMVhKWxbr — from the developer site. Store pages describe it as the main place for support, workshops, jams and PatchMaker beta access; the Steam page says the team monitors its bug-report and feature-request channels.
-- Community page (official): https://patchxr.com/community/
-- Forum: none found
-- Subreddit: none found
-- Official channels: YouTube https://www.youtube.com/@patchxr · Instagram https://www.instagram.com/patchworld_vr/ · Facebook https://www.facebook.com/patch.xr/ · X https://twitter.com/patchworld_ · Twitch https://www.twitch.tv/patchxr
-- Note: a 2022 press release lists an older Discord invite; use the one on the developer site.
-
-## Used by
-- No sourced use by notable producers found. Artist residencies exist (CDM covered PatchXR's "Patchathon" artist programmes), but these are invited artists, not industry-use evidence.
-
-## Links
-- Developer: https://patchxr.com/
-- Steam: https://store.steampowered.com/app/2235310/PatchWorld/
-- Meta Quest: https://www.meta.com/en-gb/experiences/patchworld-make-music-together-in-vr/3715150718552632/
-- Pico: https://store-global.picoxr.com/global/detail/1/7195596911028568070
-- Equipboard: none found
+<!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
 (no master keyword list yet; approved together with the listing, to be added to the master list when it's created)
 - modular, collaborative (synonyms: multiplayer, social), immersive (synonyms: spatial, VR), audiovisual, playful
 
 ## Missing / to check (open after approval)
-- **Conflict of interest:** Gad Baruch Hinkis is credited as a major contributor to PatchWorld (xrmust.com). Add a public disclosure line before the site goes live.
 - Desktop mode: which OS?
 - Exact Steam Early Access date and current version.
 - Demo videos (official + independent).
 - PatchWorld Wiki: store pages mention it; find its URL.
 - Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
+- Product images from the PatchXR press kit.
 
 ## History
 - 2026-12-06 draft created by agent from a request by Gad
@@ -76,3 +130,4 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-06 schema v5 check: not a Code item, no change.
 - 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site and store pages.
 - 2026-12-06 schema v7 check: not in Instruments, no change.
+- 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/modular-patching; disclosure line made public (conflict: Gad is credited as a major contributor, xrmust.com). schema_version stays 1 until v2 steps 3–5 are done.

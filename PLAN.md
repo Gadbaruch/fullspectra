@@ -1,12 +1,12 @@
 # Fullspectra — build plan
 
-_Phase 0 · 6 Dec 2026 · status: **waiting for Gad's answers** (see §2)._
+_Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to decide; all §2 defaults apply (logged in DECISIONS.md)._
 
 ## Progress
 | Phase | Status |
 |---|---|
-| 0 — Plan | ✅ this doc, waiting for answers |
-| 1 — Foundations | not started |
+| 0 — Plan | ✅ done |
+| 1 — Foundations | ✅ done — clickable locally (`npm run dev`) |
 | 2 — Browse | not started |
 | 3 — Listing page | not started |
 | 4 — Search, feed, polish | not started |
@@ -203,4 +203,10 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - **Phase 3 — Listing page:** all sections, click-to-load YouTube, `/go/<slug>` + D1 counter.
 - **Phase 4 — Search, feeds, polish:** Pagefind, keyword pages, New & weird + RSS, newsletter adapter, SEO/OG/sitemap, WCAG AA + Web Vitals pass.
 
-**Checkpoint — waiting for answers to §2 (or "go with your assumptions").**
+## Phase 1 notes
+- Built: tokens, self-hosted fonts, header/search toggle, category bar, shelf + sub-shelf rows, path, footer; all taxonomy routes; Zod schema v8 that fails the build on bad listings; 148 fixtures (`node scripts/make-fixtures.mjs`); basic cards, sub-shelf tiles, tool rows and a first listing page.
+- Pulled forward from Phase 2/3: cards, tiles, rows, listing top + facts + disclosure (cheap with the markup at hand).
+- Not yet: filters, mobile Browse tree and filter sheet (Phase 2); full listing page, `/go` (Phase 3). The Visit/store buttons link straight to the developer until `/go` exists.
+- Open content warnings: PatchWorld and Jambl use keywords outside Workstations Feels (audiovisual, beginner-friendly, scale-locked) — add them to the Feels set or the master list.
+
+**Checkpoint passed:** Gad said "make your own best decisions" → all §2 assumptions apply.

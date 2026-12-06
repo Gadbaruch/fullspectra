@@ -1,0 +1,9 @@
+---
+interface Props { url: string; name: string; desc: string; count: string }
+const { url, name, desc, count } = Astro.props;
+---
+<a class="kidtile" href={url}>
+  <span style="display:block;font-size:15px">{name}</span>
+  <span style="display:block;margin-top:3px;font-size:12px;color:#7C8597">{desc}</span>
+  <span style="display:block;margin-top:8px;font-family:var(--mono);font-size:10px;color:#6B7487">{count}</span>
+</a>

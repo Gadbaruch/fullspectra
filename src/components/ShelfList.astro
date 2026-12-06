@@ -1,0 +1,18 @@
+---
+// Phase 1: the list only. Phase 2 adds the filter column, active labels and sort (state in the URL).
+import ToolRow from './ToolRow.astro';
+import type { Listing } from '../lib/listings';
+import type { Category } from '../lib/taxonomy';
+interface Props { items: Listing[]; category: Category }
+const { items } = Astro.props;
+---
+<div class="list-head">
+  <span>{items.length} {items.length === 1 ? 'tool' : 'tools'}</span>
+  <span>Sorted by <span style="color:#C9D1DF">most known</span></span>
+</div>
+{items.length ? <div>{items.map((i) => <ToolRow item={i} />)}</div> : <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
+<style>
+  .list-head { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 6px; font-size: 13px; color: var(--text-3); }
+  .empty { padding: 40px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 14px; }
+  .empty a { color: var(--text); }
+</style>

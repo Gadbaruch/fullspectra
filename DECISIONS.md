@@ -1,0 +1,32 @@
+# Decisions log
+
+Newest first. Each entry: what, why, how to undo.
+
+## 2026-12-06 — Phase 1 build choices
+- **Astro 6.4, not 7.** Astro 7 needs Node ≥ 22.23; this Mac has 22.22. Astro 6 has the same content-collection API. Upgrade when Node is updated (one-line bump). `.nvmrc` pins Node 22 for the host.
+- **Fonts via @fontsource** (bundled woff2 served from our own domain): self-hosted, no Google requests.
+- **Category order follows the brief** (… Toys, Code). The mockup's nav showed Code before Toys.
+- **Footer fine print uses #6B7487** instead of the mockup's #4A5468, which fails WCAG AA contrast at 10px.
+- **Real listings always sort above fixtures**, then by `rank`, then name.
+- **Keywords outside a category's Feels warn, not fail**, until the master keyword list exists.
+
+## 2026-12-06 — Phase 0 assumptions accepted
+Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided:
+
+1. **Listing schema v8:** structured site data (demos, mentions, community, links, stores, used by, keyword reasons, disclosure, images) moves into typed frontmatter. Body keeps `## Summary` (rendered) and curator-only sections (not rendered). *Why:* parsing free-text bullets is fragile. *Undo:* write a body parser instead.
+2. **Disclosure:** public `disclosure` field, wording from the approved mockup.
+3. **Price:** `price_usd` = price to start using the tool (freemium/subscription = 0), plus `price_model` and `price_note` for display.
+4. **Formats:** enum = VST3, AU, AAX, CLAP, AUv3, LV2, Standalone, plus `Library` for Code items. The Format filter hides when no tool on the page has a format other than Library.
+5. **"Most known":** manual `rank` (lower = more known), `featured: true` for card images. Ties sort by name.
+6. **Category path:** stored as taxonomy slugs (`workstations/live-looping`); build fails on unknown paths or when a shelf with sub-shelves is used without a sub-shelf.
+7. **Intros:** `hint` per category and optional `intro` per shelf/sub-shelf added to `taxonomy.json`. Default shelf intro = description + category hint (as in the mockup).
+8. **URL slugs:** explicit `slug` fields in `taxonomy.json`.
+9. **Suggest-a-tool:** a small serverless function storing to the same store as clicks (Phase 3/4).
+10. **Newsletter:** Buttondown behind an adapter (Phase 4).
+11. **Domain:** preview URL until one is bought.
+12. **Language:** English only.
+13. **Privacy:** cookieless analytics only (later), self-hosted fonts, YouTube via youtube-nocookie loaded on click. No cookie banner needed.
+14. **Repo:** the project root is `FullSpectra/` (handover contents moved up). Local Git; no GitHub repo created yet (ask before pushing).
+15. **Name:** "Fullspectra" in copy; logo all caps.
+
+**Stack:** Astro (static) + plain TypeScript islands + plain CSS tokens + Pagefind; hosting on Cloudflare Pages with Pages Functions + D1 for `/go` clicks and suggestions. Supabase or D1 + Access decided when the curator queue is built.

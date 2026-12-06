@@ -1,0 +1,100 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { validateListingPath } from './lib/taxonomy';
+
+/** Bump together with docs/listing-schema.md. */
+export const CURRENT_SCHEMA = 8;
+
+/** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
+const PROD = process.env.FS_ENV === 'production';
+
+export const PLATFORMS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
+export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
+export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as const;
+export const PRICE_MODELS = ['free', 'paid', 'freemium', 'subscription', 'donation', 'open-source'] as const;
+
+/** Keywords must be things a user could legitimately not want. */
+const QUALITY_WORDS = ['pro', 'professional', 'pristine', 'premium', 'best', 'great', 'excellent', 'high-quality', 'top', 'amazing', 'industry-standard', 'world-class', 'perfect'];
+
+const yearMonth = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'use "YYYY" or "YYYY-MM"');
+const link = z.object({ label: z.string().min(1), url: z.url() });
+
+const listings = defineCollection({
+  loader: glob({ base: './data', pattern: PROD ? 'listings/*.md' : '{listings,fixtures}/*.md' }),
+  schema: z
+    .object({
+      schema_version: z.number().int().min(1).max(CURRENT_SCHEMA).default(1),
+      fixture: z.boolean().default(false),
+      name: z.string().min(1),
+      slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+      developer: z.string().min(1),
+      developer_note: z.string().optional(),
+      category: z.string(),
+      platforms: z.array(z.enum(PLATFORMS)).min(1),
+      platforms_note: z.string().optional(),
+      formats: z.array(z.enum(FORMATS)).min(1),
+      price_usd: z.number().min(0),
+      price_model: z.enum(PRICE_MODELS),
+      price_note: z.string().optional(),
+      difficulty: z.enum(LEVELS),
+      difficulty_reason: z.string().min(1),
+      first_release: yearMonth,
+      first_release_confidence: z.enum(['high', 'medium', 'low']).optional(),
+      last_update: yearMonth,
+      last_update_note: z.string().optional(),
+      added: z.coerce.date(),
+      keywords: z
+        .array(z.object({ k: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'keywords are lowercase-hyphenated'), why: z.string().min(1) }))
+        .min(3)
+        .max(6),
+      industry_use: z.string(),
+      risk_label: z.string(),
+      reality_confidence: z.enum(['high', 'medium', 'low']),
+      status: z.enum(['draft', 'approved', 'rejected']),
+      backfill_review: z.enum(['none', 'pending']).default('none'),
+      curator: z.string(),
+      approved_by: z.array(z.string()).default([]),
+      approved_on: z.coerce.date().optional(),
+      url: z.url(),
+      stores: z.array(link).default([]),
+      links: z.array(link).default([]),
+      images: z.array(z.object({ src: z.string(), alt: z.string(), source: z.string(), permission: z.string() })).default([]),
+      licence: z.string().optional(),
+      demos: z
+        .array(z.object({ title: z.string(), youtube_id: z.string().regex(/^[\w-]{11}$/), source: z.string(), official: z.boolean().default(false) }))
+        .default([]),
+      mentions: z
+        .array(z.object({ outlet: z.string(), title: z.string(), url: z.url(), date: z.string().optional(), lang: z.string().optional(), note: z.string() }))
+        .max(5)
+        .default([]),
+      community: z
+        .object({
+          places: z.array(z.object({ type: z.string(), status: z.enum(['official', 'unofficial', 'none-found']), url: z.url().optional(), note: z.string().optional() })).default([]),
+          channels: z.array(link).default([]),
+          sentiment: z.string().optional(),
+        })
+        .default({ places: [], channels: [] }),
+      used_by: z.array(z.object({ who: z.string(), what: z.string(), source_url: z.url() })).default([]),
+      used_by_note: z.string().optional(),
+      disclosure: z.string().optional(),
+      rank: z.number().int().min(1).optional(),
+      featured: z.boolean().default(false),
+    })
+    .superRefine((d, ctx) => {
+      const pathErr = validateListingPath(d.category);
+      if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
+      for (const [i, { k }] of d.keywords.entries()) {
+        if (QUALITY_WORDS.includes(k)) ctx.addIssue({ code: 'custom', path: ['keywords', i, 'k'], message: `"${k}" describes quality; keywords never do` });
+      }
+      if (d.category.startsWith('code/ai-music-models') && !d.licence) {
+        ctx.addIssue({ code: 'custom', path: ['licence'], message: 'AI music models must show their licence' });
+      }
+      if (d.fixture && !/^\[.*\]$/.test(d.name)) {
+        ctx.addIssue({ code: 'custom', path: ['name'], message: 'fixture names must be in [brackets]' });
+      }
+      if (PROD && d.fixture) ctx.addIssue({ code: 'custom', path: ['fixture'], message: 'fixtures must never ship to production' });
+    }),
+});
+
+export const collections = { listings };

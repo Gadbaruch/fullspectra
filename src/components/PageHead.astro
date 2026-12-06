@@ -1,0 +1,37 @@
+---
+import type { Resolved } from '../lib/taxonomy';
+import { href } from '../lib/taxonomy';
+import CategoryIcon from './CategoryIcon.astro';
+interface Props { ctx?: Resolved; title: string; intro?: string; crumbsOnly?: boolean }
+const { ctx, title, intro, crumbsOnly } = Astro.props;
+const crumbs: { label: string; url: string }[] = [];
+if (ctx) {
+  crumbs.push({ label: 'Library', url: '/' });
+  const { category: c, shelf: s, sub: x } = ctx;
+  if (s || crumbsOnly) crumbs.push({ label: c.name, url: href.category(c) });
+  if (s && (x || crumbsOnly)) crumbs.push({ label: s.name, url: href.shelf(c, s) });
+  if (s && x && crumbsOnly) crumbs.push({ label: x.name, url: href.sub(c, s, x) });
+}
+const showIcon = ctx && !crumbsOnly;
+---
+{crumbs.length > 0 && (
+  <nav aria-label="Path" class="path">
+    <ol>
+      {crumbs.map((b) => <li><a class="crumb" href={b.url}>{b.label.toUpperCase()}</a><span aria-hidden="true">/</span></li>)}
+    </ol>
+  </nav>
+)}
+{!crumbsOnly && (
+  <div class="head">
+    <h1>{showIcon && <CategoryIcon k={ctx!.category.key} size={22} />}{title}</h1>
+    {intro && <p>{intro}</p>}
+  </div>
+)}
+<style>
+  .path ol { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; }
+  .path li { display: flex; gap: 8px; }
+  .path span { color: var(--muted-2); }
+  .head { margin-bottom: 22px; max-width: 760px; }
+  h1 { margin: 0; display: flex; align-items: center; gap: 12px; font-weight: 200; font-size: 30px; letter-spacing: -.3px; }
+  p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-2b); }
+</style>

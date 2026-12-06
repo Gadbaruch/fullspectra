@@ -1,0 +1,72 @@
+---
+// Phase 1 listing page: top section + facts + disclosure. Phase 3 adds demos, mentions,
+// community, used by, alternatives, related, links, curation and /go/<slug> click counting.
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import KeywordTag from '../../components/KeywordTag.astro';
+import { resolvePath } from '../../lib/taxonomy';
+import { getListings, summaryOf, priceLabel, fmtYearMonth, LEVEL_LABEL, type Listing } from '../../lib/listings';
+
+export async function getStaticPaths() {
+  return (await getListings()).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+const { item } = Astro.props as { item: Listing };
+const d = item.data;
+const ctx = resolvePath(d.category)!;
+const summary = summaryOf(item);
+const img = d.images[0];
+---
+<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx}>
+  <PageHead ctx={ctx} title={d.name} crumbsOnly />
+  <div class="top">
+    <div>
+      {img ? <img class="hero" src={img.src} alt={img.alt} /> : <div class="hero hero--ph" aria-hidden="true">PRODUCT IMAGE</div>}
+    </div>
+    <div>
+      <h1 class="name">{d.name}</h1>
+      <div class="dev">{d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px">FIXTURE</span>}</div>
+      <p class="summary">{summary}</p>
+      <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large />)}</div>
+      <div class="actions">
+        <a class="rainbow" href={d.url} rel="noopener" target="_blank" style="text-decoration:none;height:40px;padding:0 18px">Visit developer ↗</a>
+        {d.stores.map((s) => <a class="btn2" href={s.url} rel="noopener" target="_blank" style="text-decoration:none;height:40px">{s.label} ↗</a>)}
+      </div>
+      <p class="go-note">We never host downloads. Links go to the developer and official stores.</p>
+      <dl class="facts">
+        <dt>PRICE</dt><dd>{priceLabel(d)}{d.price_note && <span class="note">{d.price_note}</span>}</dd>
+        <dt>RUNS ON</dt><dd>{d.platforms.join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
+        <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
+        <dt>LEVEL</dt><dd>{LEVEL_LABEL[d.difficulty]}<span class="note">{d.difficulty_reason}</span></dd>
+        <dt>AROUND</dt><dd>Since {fmtYearMonth(d.first_release)} · updated {fmtYearMonth(d.last_update)}</dd>
+        <dt>INDUSTRY USE</dt><dd style="text-transform:capitalize">{d.industry_use}</dd>
+        {d.licence && <Fragment><dt>LICENCE</dt><dd>{d.licence}</dd></Fragment>}
+      </dl>
+      {d.disclosure && <p class="disclosure"><span class="badge">DISCLOSURE</span> {d.disclosure}</p>}
+    </div>
+  </div>
+  <section class="block">
+    <h2 class="h2">WHY THESE KEYWORDS</h2>
+    <dl class="why">{d.keywords.map((k) => <Fragment><dt><KeywordTag k={k.k} /></dt><dd>{k.why}</dd></Fragment>)}</dl>
+  </section>
+</Base>
+<style>
+  .top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; margin-top: 14px; padding-bottom: 36px; }
+  .hero { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: cover; }
+  .hero--ph { display: grid; place-items: center; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #232A36; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; color: #4A5468; }
+  .name { margin: 0; font-size: 44px; font-weight: 200; letter-spacing: -.5px; line-height: 1.1; }
+  .dev { margin-top: 6px; font-size: 14px; color: var(--text-3); }
+  .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: var(--text-2); }
+  .kws { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .go-note { margin: 10px 0 22px; font-size: 12px; color: var(--text-3b); }
+  .note { display: block; margin-top: 3px; font-size: 13px; color: var(--text-3); }
+  .disclosure { margin: 20px 0 0; font-size: 13px; line-height: 1.6; color: var(--text-2b); }
+  .why { display: grid; grid-template-columns: 160px 1fr; gap: 12px 18px; margin: 0; font-size: 14px; }
+  .why dd { margin: 0; color: var(--text-2); line-height: 1.5; padding-top: 2px; }
+  @media (max-width: 860px) {
+    .top { grid-template-columns: 1fr; gap: 24px; }
+    .name { font-size: 34px; }
+    .why { grid-template-columns: 1fr; gap: 4px; }
+    .why dd { margin-bottom: 12px; }
+  }
+</style>

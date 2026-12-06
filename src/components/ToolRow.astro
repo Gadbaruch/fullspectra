@@ -1,0 +1,32 @@
+---
+import { fmtYearMonth, LEVEL_LABEL, priceLabel, summaryOf, type Listing } from '../lib/listings';
+import { href } from '../lib/taxonomy';
+import KeywordTag from './KeywordTag.astro';
+interface Props { item: Listing }
+const d = Astro.props.item.data;
+const coverage = `${d.demos.length} ${d.demos.length === 1 ? 'DEMO' : 'DEMOS'} · ${d.mentions.length} ${d.mentions.length === 1 ? 'MENTION' : 'MENTIONS'}`;
+const img = d.images[0];
+---
+<a class="row" href={href.tool(d.slug)}
+  data-price={d.price_usd} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')}>
+  {img ? <img class="row-img" src={img.src} alt="" loading="lazy" style="width:100%;object-fit:cover" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
+  <span style="display:block;min-width:0">
+    <span style="display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px">
+      <span class="row-name">{d.name}</span><span style="font-size:13px;color:#7C8597">{d.developer}</span>
+      {d.fixture && <span class="fixture-flag">FIXTURE</span>}
+    </span>
+    <span style="margin-top:10px;max-width:620px;font-size:15px;line-height:1.6;color:#A9B1C0" class="row-summary">{summaryOf(Astro.props.item)}</span>
+    <span style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px">{d.keywords.map((k) => <KeywordTag k={k.k} />)}</span>
+    <span style="display:block;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.5px;color:#6B7487">{coverage}</span>
+  </span>
+  <dl class="meta" style="margin:0">
+    <dt>PRICE</dt><dd style="color:#E6EAF2">{priceLabel(d)}</dd>
+    <dt>RUNS ON</dt><dd>{d.platforms.join(' · ')}</dd>
+    <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
+    <dt>LEVEL</dt><dd>{LEVEL_LABEL[d.difficulty]}</dd>
+    <dt>AROUND</dt><dd>Since {fmtYearMonth(d.first_release)} · updated {fmtYearMonth(d.last_update)}</dd>
+  </dl>
+</a>
+<style>
+  .row-summary { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>

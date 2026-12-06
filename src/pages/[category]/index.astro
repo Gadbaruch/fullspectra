@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Card from '../../components/Card.astro';
+import { categories, href, introFor, type Category } from '../../lib/taxonomy';
+import { getListings, under, topThree, countLabel } from '../../lib/listings';
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { category: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: Category };
+const all = await getListings();
+const ctx = { category: c };
+---
+<Base title={c.name} description={c.intro} ctx={ctx}>
+  <PageHead ctx={ctx} title={c.name} intro={introFor(ctx)} />
+  <div class="grid-cards">
+    {c.shelves.map((s) => {
+      const items = under(all, c, s);
+      return <Card url={href.shelf(c, s)} name={s.name} desc={s.description} count={countLabel(items.length)} tops={topThree(items)} />;
+    })}
+  </div>
+</Base>

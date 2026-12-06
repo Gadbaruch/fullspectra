@@ -1,0 +1,19 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import PageHead from '../../../../components/PageHead.astro';
+import ShelfList from '../../../../components/ShelfList.astro';
+import { categories, introFor, type Category, type Shelf, type SubShelf } from '../../../../lib/taxonomy';
+import { getListings, under } from '../../../../lib/listings';
+
+export function getStaticPaths() {
+  return categories.flatMap((c) => c.shelves.flatMap((s) => s.sub_shelves.map((x) => ({ params: { category: c.slug, shelf: s.slug, sub: x.slug }, props: { c, s, x } }))));
+}
+const { c, s, x } = Astro.props as { c: Category; s: Shelf; x: SubShelf };
+const all = await getListings();
+const ctx = { category: c, shelf: s, sub: x };
+const intro = introFor(ctx);
+---
+<Base title={`${x.name} · ${s.name}`} description={intro} ctx={ctx}>
+  <PageHead ctx={ctx} title={x.name} intro={intro} />
+  <ShelfList items={under(all, c, s, x)} category={c} />
+</Base>

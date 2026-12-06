@@ -1,0 +1,46 @@
+/* Design tokens — docs/design-spec.md */
+:root {
+  --bg: #0C0F14;
+  --bg-glow: #161C26;
+  --bar-1: #0E1218;
+  --bar-2: #0B0E13;
+  --bar-3: #090C10;
+  --panel: linear-gradient(180deg, #171C25, #12161D);
+  --border-1: #1F2530;
+  --border-2: #232A36;
+  --border-3: #262D3A;
+  --hair: #1C222C;
+  --text: #E6EAF2;
+  --text-nav: #C9D1DF;
+  --text-2: #A9B1C0;
+  --text-2b: #9AA3B5;
+  --text-3: #7C8597;
+  --text-3b: #6B7487;
+  --muted: #4A5468;
+  --muted-2: #3A4354;
+
+  --ws: #6FD3FF;
+  --in: #B79CFF;
+  --fx: #FF8FC0;
+  --ut: #8EEBCB;
+  --ty: #F2E28A;
+  --co: #FFB98F;
+
+  --runs: #6FD3FF;
+  --fmt: #B79CFF;
+  --grad-price: linear-gradient(90deg, #4FD8C8, #B79CFF);
+  --grad-level: linear-gradient(90deg, #7EE08A, #F2E28A, #FF7F7F);
+  --grad-logo: linear-gradient(90deg, #6FD3FF 0%, #B79CFF 28%, #FF8FC0 52%, #FFB98F 76%, #F2E28A 100%);
+  --grad-button: linear-gradient(90deg, #8FDCFF, #C6B2FF 35%, #FFA8CC 65%, #FFC9A3);
+
+  --font: Manrope, system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --max: 1320px;
+  --gutter: 32px;
+  --ease: 180ms ease;
+}
+
+@media (max-width: 720px) {
+  :root { --gutter: 16px; }
+}
