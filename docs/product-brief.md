@@ -115,7 +115,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill builds th
 - Keywords never describe quality.
 - Conflicts of interest get a public disclosure line.
 - Third-party content: headline, link, a very short excerpt and our own summary only.
-- Product images from developer press kits or with permission. AI models show their licence.
+- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. AI models show their licence.
 
 ## Listings so far
 - `data/listings/patchworld.md` — approved (disclosure needed: founder is a contributor).

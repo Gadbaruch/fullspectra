@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla FutureVerb
 slug: valhalla-futureverb
 developer: Valhalla DSP
@@ -41,7 +41,19 @@ links:
     url: https://valhalladsp.com/shop/reverb/valhallafutureverb/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallafutureverb-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-futureverb/ui-bright.jpg
+    alt: "FutureVerb interface, Bright colour mode"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhallafutureverb/, downloaded 2026-12-06 (screenshot shows v1.0.0)"
+  - src: /images/tools/valhalla-futureverb/ui-dark.jpg
+    alt: "FutureVerb interface, Dark colour mode"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhallafutureverb/, downloaded 2026-12-06 (screenshot shows v1.0.0)"
+  - src: /images/tools/valhalla-futureverb/ui-studio.jpg
+    alt: "FutureVerb interface, Studio colour mode"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhallafutureverb/, downloaded 2026-12-06 (screenshot shows v1.0.0)"
 demos:
   - title: "Valhalla FutureVerb Review - Full Mode Walkthrough (Reverb + Echo)"
     youtube_id: "WFaEB-FcfL8"
@@ -102,7 +114,7 @@ Valhalla's newest reverb, eight years in development: eight reverb modes aimed a
 
 ## Missing / to check
 - No official demo video found.
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -110,3 +122,4 @@ Valhalla's newest reverb, eight years in development: eight reverb modes aimed a
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added

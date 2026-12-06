@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla Supermassive
 slug: valhalla-supermassive
 developer: Valhalla DSP
@@ -41,7 +41,11 @@ links:
     url: https://valhalladsp.com/shop/reverb/valhalla-supermassive/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallasupermassive-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-supermassive/ui.jpg
+    alt: "Valhalla Supermassive interface"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-supermassive/, downloaded 2026-12-06 (screenshot shows v1.0)"
 demos:
   - title: "Valhalla Supermassive"
     youtube_id: "OZuKRaZK86k"
@@ -118,7 +122,7 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 (none: all keywords are from the Effects feels set)
 
 ## Missing / to check
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -126,3 +130,4 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added

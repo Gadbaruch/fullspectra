@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla Space Modulator
 slug: valhalla-space-modulator
 developer: Valhalla DSP
@@ -41,7 +41,11 @@ links:
     url: https://valhalladsp.com/shop/modulation/valhalla-space-modulator/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallaspacemodulator-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-space-modulator/ui.jpg
+    alt: "Valhalla Space Modulator interface"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/modulation/valhalla-space-modulator/, downloaded 2026-12-06 (screenshot shows v1.0.7)"
 demos:
   - title: "FREE PLUGIN: Valhalla Space Modulator - No talking demo"
     youtube_id: "pXOLpPv1GI8"
@@ -96,7 +100,7 @@ Valhalla's free flanger: eleven algorithms cover through-zero and barberpole fla
 
 ## Missing / to check
 - First release: the developer's manifesto lists 'ValhallaSpaceMod' in 2016 (as a survey reward); public free release covered by CDM in June 2020. Confirm.
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -104,3 +108,4 @@ Valhalla's free flanger: eleven algorithms cover through-zero and barberpole fla
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added

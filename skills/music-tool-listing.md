@@ -66,8 +66,9 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
    - Take Discord invites from the developer's **current** site; invites in old press releases often expire. If two invites differ, note it.
    - Include an unofficial community only if it's clearly active and about the product (e.g. a large subreddit), labelled unofficial.
    - Write "none found" per type when nothing turns up. Don't join servers, log in or scrape.
-6. **Equipboard:** look for the product's Equipboard page; link it if found.
-7. **Famous use:** is this product known to be used by top producers, mix engineers or artists? Search for "<product> used by", "<product> interview producer", "<product> Sound on Sound Inside Track", "<product> on every mix", and check the Equipboard page's artist list.
+6. **Images:** take 1–4 current product images from the developer's own site (product page, press/media page) or official store pages (App Store, Steam, Meta…). Never from image search, resellers or fan sites. Prefer a press kit or explicit permission if one exists. Download them to `public/images/tools/<slug>/`, check the screenshot shows the current version, and record `source` (public credit) and `permission` (page URL, date, and official site / press kit / written permission). Remove on request.
+7. **Equipboard:** look for the product's Equipboard page; link it if found.
+8. **Famous use:** is this product known to be used by top producers, mix engineers or artists? Search for "<product> used by", "<product> interview producer", "<product> Sound on Sound Inside Track", "<product> on every mix", and check the Equipboard page's artist list.
    - **Keep a claim only if it has a source you actually read:** an interview, a Sound on Sound / MusicRadar / Mix with the Masters / Pensado's Place feature, the artist's own post or video, or official developer artist pages. Record person, role, song or album if stated, source and date.
    - **Equipboard is a secondary source.** If the only evidence is an Equipboard entry, note "per Equipboard" and link to it. Prefer the primary source Equipboard cites.
    - Up to 5 claims; prefer the most notable and the most recent.

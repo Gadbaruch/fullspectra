@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 8;
+export const CURRENT_SCHEMA = 9;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';

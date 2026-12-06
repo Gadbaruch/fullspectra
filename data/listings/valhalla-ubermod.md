@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla UberMod
 slug: valhalla-ubermod
 developer: Valhalla DSP
@@ -41,7 +41,11 @@ links:
     url: https://valhalladsp.com/shop/delay/valhalla-uber-mod/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallaubermod-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-ubermod/ui.jpg
+    alt: "Valhalla UberMod interface"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/delay/valhalla-uber-mod/, downloaded 2026-12-06 (screenshot shows v1.0.2)"
 demos:
   - title: "Tutorial - Mixing Guitar With Valhalla Vintage Verb and UberMod"
     youtube_id: "X6lLFt3ODcs"
@@ -93,7 +97,7 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 ## Missing / to check
 - Category: filed under Modulation; KVR files it as Multi FX and the developer under Delay. Curator call.
 - First release: KVR says March 2012, developer's manifesto says 2011.
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -101,3 +105,4 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added

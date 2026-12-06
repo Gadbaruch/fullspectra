@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 8**
+**Current schema version: 9**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -123,6 +123,20 @@ Backfill steps for v7 → v8:
 
 Listing status (v8):
 - `patchworld`, `jambl` — v8 steps applied early (mechanical; disclosure wording from the approved mockup). Still need v2 steps 3–5, so `schema_version` stays 1.
+
+### v9 — 2026-12-06 — product images from official pages
+What changed:
+- **Image rule relaxed** (decided by Gad): images may come from the developer's own site or official store pages, not only press kits or written permission. Never from image search results, resellers or fan sites. Prefer press kits / permission when they exist.
+- Images are downloaded into `public/images/tools/<slug>/` (no hotlinking). Each `images` entry records `src` (our path), `alt`, `source` (the public credit shown under the image, e.g. "Image: Valhalla DSP") and `permission` (where it came from: page URL + date, and `official site` / `press kit` / `written permission`).
+- Prefer the current version's UI (check the version shown in the screenshot against the latest release). 1–4 images per listing; the first is the card/OG image.
+- Removal on request: delete the files and the `images` entries, note it in History.
+
+Backfill steps for v8 → v9:
+1. Find official images and add them (mechanical: factual).
+
+Listing status (v9):
+- Valhalla DSP drafts (10): images added at creation.
+- `patchworld`, `jambl`: still on v1; add images when their v2 steps are run.
 
 ## Template for new entries
 ```

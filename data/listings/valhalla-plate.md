@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla Plate
 slug: valhalla-plate
 developer: Valhalla DSP
@@ -41,7 +41,11 @@ links:
     url: https://valhalladsp.com/shop/reverb/valhalla-plate/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallaplate-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-plate/ui.jpg
+    alt: "Valhalla Plate interface"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-plate/, downloaded 2026-12-06 (screenshot shows v1.5.0)"
 demos:
   - title: "ValhallaPlate Demo"
     youtube_id: "kdhg_hpdlDc"
@@ -95,7 +99,7 @@ An algorithmic plate reverb: twelve algorithms named after metals (Steel, Brass,
 
 ## Missing / to check
 - Exact first release month (2015 per the developer's manifesto).
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -103,3 +107,4 @@ An algorithmic plate reverb: twelve algorithms named after metals (Steel, Brass,
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added

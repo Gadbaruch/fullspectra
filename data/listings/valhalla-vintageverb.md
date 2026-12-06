@@ -1,5 +1,5 @@
 ---
-schema_version: 8
+schema_version: 9
 name: Valhalla VintageVerb
 slug: valhalla-vintageverb
 developer: Valhalla DSP
@@ -43,7 +43,19 @@ links:
     url: https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallavintageverb-by-valhalla-dsp
-images: []
+images:
+  - src: /images/tools/valhalla-vintageverb/ui-1970s.jpg
+    alt: "VintageVerb interface in the 1970s colour scheme"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/, downloaded 2026-12-06 (screenshot shows v2.0.2)"
+  - src: /images/tools/valhalla-vintageverb/ui-1980s.jpg
+    alt: "VintageVerb interface in the 1980s colour scheme"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/, downloaded 2026-12-06 (screenshot shows v2.0.2)"
+  - src: /images/tools/valhalla-vintageverb/ui-now-dark.jpg
+    alt: "VintageVerb interface in the Now colour scheme, dark theme"
+    source: "Image: Valhalla DSP"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/, downloaded 2026-12-06 (screenshot shows v2.0.2)"
 demos:
   - title: "Valhalla Vintage Verb"
     youtube_id: "mP7oZVhkSAc"
@@ -122,7 +134,7 @@ An algorithmic reverb with 22 modes and three colour eras (1970s, 1980s, Now) mo
 
 ## Missing / to check
 - Exact date of v4.0.0 / v4.0.5.
-- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
@@ -130,3 +142,4 @@ An algorithmic reverb with 22 modes and three colour eras (1970s, 1980s, Now) mo
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
+- 2026-12-06 schema v9: official UI screenshots from the product page added
