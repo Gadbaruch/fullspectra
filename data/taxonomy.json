@@ -1,0 +1,1043 @@
+{
+  "note": "Draft taxonomy from the approved mockup (schema v7). Counts and sample products are placeholders. Shelves answer \"what is it\"; feels answer \"what is it like\".",
+  "categories": [
+    {
+      "key": "ws",
+      "name": "Workstations",
+      "accent": "#6FD3FF",
+      "card_description": "DAWs, plugin hosts, loopers and patching environments.",
+      "intro": "The places where tracks get built: full DAWs, browser DAWs, plugin hosts, live loopers and modular patching environments. Filter by platform to see what runs on your setup.",
+      "sample_top_products": [
+        {
+          "name": "Ableton Live",
+          "dev": "Ableton"
+        },
+        {
+          "name": "Bitwig Studio",
+          "dev": "Bitwig"
+        },
+        {
+          "name": "PatchWorld",
+          "dev": "PatchXR"
+        }
+      ],
+      "feels": [
+        "playful",
+        "minimal",
+        "modular",
+        "experimental",
+        "loop-based",
+        "collaborative",
+        "immersive",
+        "linear",
+        "generative",
+        "hardware-like"
+      ],
+      "shelves": [
+        {
+          "name": "Full DAWs",
+          "description": "Complete recording, arranging and mixing environments.",
+          "sample_count": 38,
+          "sample_top_products": [
+            {
+              "name": "Ableton Live",
+              "dev": "Ableton"
+            },
+            {
+              "name": "Logic Pro",
+              "dev": "Apple"
+            },
+            {
+              "name": "Bitwig Studio",
+              "dev": "Bitwig"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "New & experimental",
+          "description": "Young or unusual takes on what a DAW can be.",
+          "sample_count": 24,
+          "sample_top_products": [
+            {
+              "name": "Renoise",
+              "dev": "Renoise"
+            },
+            {
+              "name": "Ossia Score",
+              "dev": "ossia"
+            },
+            {
+              "name": "Zrythm",
+              "dev": "Zrythm"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Browser DAWs",
+          "description": "Full workstations that run in a web browser.",
+          "sample_count": 15,
+          "sample_top_products": [
+            {
+              "name": "BandLab",
+              "dev": "BandLab"
+            },
+            {
+              "name": "Soundtrap",
+              "dev": "Spotify"
+            },
+            {
+              "name": "openDAW",
+              "dev": "openDAW"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Plugin hosts",
+          "description": "Lightweight hosts for running and chaining plugins.",
+          "sample_count": 12,
+          "sample_top_products": [
+            {
+              "name": "Gig Performer",
+              "dev": "Deskew"
+            },
+            {
+              "name": "PatchWork",
+              "dev": "Blue Cat Audio"
+            },
+            {
+              "name": "Element",
+              "dev": "Kushview"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Grooveboxes",
+          "description": "All-in-one beat machines with built-in sequencers.",
+          "sample_count": 9,
+          "sample_top_products": [
+            {
+              "name": "Maschine",
+              "dev": "Native Instruments"
+            },
+            {
+              "name": "Koala Sampler",
+              "dev": "Marek Bereza"
+            },
+            {
+              "name": "Elastic Drums",
+              "dev": "Oliver Greschke"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Live & looping",
+          "description": "Performance, looping and jam-first apps.",
+          "sample_count": 19,
+          "sample_top_products": [
+            {
+              "name": "Jambl",
+              "dev": "Jambl"
+            },
+            {
+              "name": "Loopy Pro",
+              "dev": "A Tasty Pixel"
+            },
+            {
+              "name": "Ableton Note",
+              "dev": "Ableton"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Modular & patching",
+          "description": "Visual patching and modular environments.",
+          "sample_count": 17,
+          "sample_top_products": [
+            {
+              "name": "VCV Rack",
+              "dev": "VCV"
+            },
+            {
+              "name": "Max",
+              "dev": "Cycling ’74"
+            },
+            {
+              "name": "PatchWorld",
+              "dev": "PatchXR"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    },
+    {
+      "key": "in",
+      "name": "Instruments",
+      "accent": "#B79CFF",
+      "card_description": "Synths, samplers, drum machines and modelled instruments.",
+      "intro": "Everything that turns MIDI into sound: synths, sample-based instruments, drums, hybrids and experiments. Use Feels to separate the realistic from the characterful.",
+      "sample_top_products": [
+        {
+          "name": "Serum",
+          "dev": "Xfer Records"
+        },
+        {
+          "name": "Diva",
+          "dev": "u-he"
+        },
+        {
+          "name": "Pianoteq",
+          "dev": "Modartt"
+        }
+      ],
+      "feels": [
+        "warm",
+        "cold",
+        "gritty",
+        "lush",
+        "glassy",
+        "aggressive",
+        "vintage",
+        "realistic",
+        "evolving",
+        "lo-fi",
+        "experimental",
+        "playful"
+      ],
+      "shelves": [
+        {
+          "name": "Synths",
+          "description": "Instruments that generate sound from oscillators or models.",
+          "sample_count": 183,
+          "sample_top_products": [
+            {
+              "name": "Serum",
+              "dev": "Xfer Records"
+            },
+            {
+              "name": "Diva",
+              "dev": "u-he"
+            },
+            {
+              "name": "Pigments",
+              "dev": "Arturia"
+            }
+          ],
+          "sub_shelves": [
+            {
+              "name": "Wavetable",
+              "description": "Synths that scan through wavetables.",
+              "sample_count": 46
+            },
+            {
+              "name": "Analog-style",
+              "description": "Subtractive synths modelled on classic hardware.",
+              "sample_count": 72
+            },
+            {
+              "name": "FM & additive",
+              "description": "Frequency modulation and summed partials.",
+              "sample_count": 21
+            },
+            {
+              "name": "Granular",
+              "description": "Synths built from tiny grains of sound.",
+              "sample_count": 12
+            },
+            {
+              "name": "Physical modelling",
+              "description": "Synths that simulate real vibrating objects.",
+              "sample_count": 14
+            },
+            {
+              "name": "Modular synths",
+              "description": "Patchable synths built from modules.",
+              "sample_count": 18
+            }
+          ]
+        },
+        {
+          "name": "Sample-based",
+          "description": "Instruments built on recorded audio.",
+          "sample_count": 116,
+          "sample_top_products": [
+            {
+              "name": "Kontakt",
+              "dev": "Native Instruments"
+            },
+            {
+              "name": "Keyscape",
+              "dev": "Spectrasonics"
+            },
+            {
+              "name": "LABS",
+              "dev": "Spitfire"
+            }
+          ],
+          "sub_shelves": [
+            {
+              "name": "Samplers",
+              "description": "Play and mangle your own samples.",
+              "sample_count": 34
+            },
+            {
+              "name": "Pianos & keys",
+              "description": "Sampled pianos, electric pianos and organs.",
+              "sample_count": 27
+            },
+            {
+              "name": "Orchestral",
+              "description": "Strings, brass, woodwinds and ensembles.",
+              "sample_count": 31
+            },
+            {
+              "name": "Guitars & bass",
+              "description": "Sampled guitars and basses.",
+              "sample_count": 15
+            },
+            {
+              "name": "Vocals & choirs",
+              "description": "Sampled voices, choirs and vocal phrases.",
+              "sample_count": 9
+            }
+          ]
+        },
+        {
+          "name": "Drums & percussion",
+          "description": "Drum kits, drum samplers and drum synths.",
+          "sample_count": 45,
+          "sample_top_products": [
+            {
+              "name": "Superior Drummer 3",
+              "dev": "Toontrack"
+            },
+            {
+              "name": "Battery",
+              "dev": "Native Instruments"
+            },
+            {
+              "name": "Microtonic",
+              "dev": "Sonic Charge"
+            }
+          ],
+          "sub_shelves": [
+            {
+              "name": "Drum kits",
+              "description": "Sampled acoustic and electronic kits, ready to play.",
+              "sample_count": 21
+            },
+            {
+              "name": "Drum samplers",
+              "description": "Engines for loading and shaping your own drum sounds.",
+              "sample_count": 16
+            },
+            {
+              "name": "Drum synths",
+              "description": "Drums generated from synthesis.",
+              "sample_count": 8
+            }
+          ]
+        },
+        {
+          "name": "Hybrid",
+          "description": "Instruments that combine samples and synthesis.",
+          "sample_count": 11,
+          "sample_top_products": [
+            {
+              "name": "Omnisphere",
+              "dev": "Spectrasonics"
+            },
+            {
+              "name": "Phase Plant",
+              "dev": "Kilohearts"
+            },
+            {
+              "name": "Avenger",
+              "dev": "Vengeance Sound"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Experimental",
+          "description": "Sound generation outside conventional synthesis: neural and AI instruments and stranger methods.",
+          "sample_count": 13,
+          "sample_top_products": [
+            {
+              "name": "[Neural synth]",
+              "dev": "[Developer]"
+            },
+            {
+              "name": "[AI timbre instrument]",
+              "dev": "[Developer]"
+            },
+            {
+              "name": "[Chaotic oscillator]",
+              "dev": "[Developer]"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    },
+    {
+      "key": "fx",
+      "name": "Effects",
+      "accent": "#FF8FC0",
+      "card_description": "Processors for audio and MIDI, from clean to wild.",
+      "intro": "Tools that shape audio or MIDI after it is made, from reverb and saturation to spectral processing and MIDI generators. Clean, coloured and plain strange options sit on the same shelf.",
+      "sample_top_products": [
+        {
+          "name": "Pro-Q 4",
+          "dev": "FabFilter"
+        },
+        {
+          "name": "Supermassive",
+          "dev": "Valhalla DSP"
+        },
+        {
+          "name": "Decapitator",
+          "dev": "Soundtoys"
+        }
+      ],
+      "feels": [
+        "cold",
+        "spacey",
+        "transparent",
+        "lush",
+        "dark",
+        "bright",
+        "warm",
+        "gritty",
+        "glitchy",
+        "lo-fi",
+        "experimental",
+        "cheap-but-special"
+      ],
+      "shelves": [
+        {
+          "name": "Reverb",
+          "description": "Rooms, halls, plates and impossible spaces.",
+          "sample_count": 61,
+          "sample_top_products": [
+            {
+              "name": "Supermassive",
+              "dev": "Valhalla DSP"
+            },
+            {
+              "name": "VintageVerb",
+              "dev": "Valhalla DSP"
+            },
+            {
+              "name": "Pro-R 2",
+              "dev": "FabFilter"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Delay",
+          "description": "Echoes from clean digital to worn tape.",
+          "sample_count": 44,
+          "sample_top_products": [
+            {
+              "name": "EchoBoy",
+              "dev": "Soundtoys"
+            },
+            {
+              "name": "Timeless 3",
+              "dev": "FabFilter"
+            },
+            {
+              "name": "Replika",
+              "dev": "Native Instruments"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Saturation & distortion",
+          "description": "Warmth, grit and outright destruction.",
+          "sample_count": 58,
+          "sample_top_products": [
+            {
+              "name": "Decapitator",
+              "dev": "Soundtoys"
+            },
+            {
+              "name": "Saturn 2",
+              "dev": "FabFilter"
+            },
+            {
+              "name": "Trash",
+              "dev": "iZotope"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Dynamics",
+          "description": "Compressors, limiters, gates and transient shapers.",
+          "sample_count": 49,
+          "sample_top_products": [
+            {
+              "name": "Pro-C 2",
+              "dev": "FabFilter"
+            },
+            {
+              "name": "Pro-L 2",
+              "dev": "FabFilter"
+            },
+            {
+              "name": "OTT",
+              "dev": "Xfer Records"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "EQ & filter",
+          "description": "Tone shaping, from surgical to musical.",
+          "sample_count": 40,
+          "sample_top_products": [
+            {
+              "name": "Pro-Q 4",
+              "dev": "FabFilter"
+            },
+            {
+              "name": "Pultec EQP-1A",
+              "dev": "UA"
+            },
+            {
+              "name": "Volcano 3",
+              "dev": "FabFilter"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Modulation",
+          "description": "Chorus, phaser, flanger and other movement.",
+          "sample_count": 27,
+          "sample_top_products": [
+            {
+              "name": "PhaseMistress",
+              "dev": "Soundtoys"
+            },
+            {
+              "name": "Space Modulator",
+              "dev": "Valhalla DSP"
+            },
+            {
+              "name": "MicroShift",
+              "dev": "Soundtoys"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Pitch & vocal",
+          "description": "Tuning, harmonising and voice processing.",
+          "sample_count": 22,
+          "sample_top_products": [
+            {
+              "name": "Melodyne",
+              "dev": "Celemony"
+            },
+            {
+              "name": "Auto-Tune Pro",
+              "dev": "Antares"
+            },
+            {
+              "name": "Little AlterBoy",
+              "dev": "Soundtoys"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Spectral & granular",
+          "description": "Effects that work on frequencies or tiny grains.",
+          "sample_count": 18,
+          "sample_top_products": [
+            {
+              "name": "Portal",
+              "dev": "Output"
+            },
+            {
+              "name": "Emergence",
+              "dev": "Daniel Gergely"
+            },
+            {
+              "name": "Fracture",
+              "dev": "Glitchmachines"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Multi-FX",
+          "description": "Several processors combined in one plugin.",
+          "sample_count": 15,
+          "sample_top_products": [
+            {
+              "name": "ShaperBox 3",
+              "dev": "Cableguys"
+            },
+            {
+              "name": "Effectrix 2",
+              "dev": "Sugar Bytes"
+            },
+            {
+              "name": "Snap Heap",
+              "dev": "Kilohearts"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Lo-fi & degrade",
+          "description": "Wobble, noise and bit loss on purpose.",
+          "sample_count": 23,
+          "sample_top_products": [
+            {
+              "name": "RC-20 Retro Color",
+              "dev": "XLN Audio"
+            },
+            {
+              "name": "Lossy",
+              "dev": "Goodhertz"
+            },
+            {
+              "name": "SketchCassette",
+              "dev": "Aberrant DSP"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "MIDI tools",
+          "description": "Generators, arpeggiators and chord helpers.",
+          "sample_count": 31,
+          "sample_top_products": [
+            {
+              "name": "Scaler 2",
+              "dev": "Plugin Boutique"
+            },
+            {
+              "name": "Captain Chords",
+              "dev": "Mixed In Key"
+            },
+            {
+              "name": "Cthulhu",
+              "dev": "Xfer Records"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    },
+    {
+      "key": "ut",
+      "name": "Utilities",
+      "accent": "#8EEBCB",
+      "card_description": "Meters, routing, sample tools and stem splitters.",
+      "intro": "The helpers around the music: meters, routing, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
+      "sample_top_products": [
+        {
+          "name": "SPAN",
+          "dev": "Voxengo"
+        },
+        {
+          "name": "Loopback",
+          "dev": "Rogue Amoeba"
+        },
+        {
+          "name": "RipX DAW",
+          "dev": "Hit’n’Mix"
+        }
+      ],
+      "feels": [
+        "minimal",
+        "visual",
+        "automatic",
+        "hands-on",
+        "lightweight",
+        "detailed"
+      ],
+      "shelves": [
+        {
+          "name": "Metering & analysis",
+          "description": "Loudness, spectrum and phase readouts.",
+          "sample_count": 26,
+          "sample_top_products": [
+            {
+              "name": "Insight 2",
+              "dev": "iZotope"
+            },
+            {
+              "name": "SPAN",
+              "dev": "Voxengo"
+            },
+            {
+              "name": "Loudness Meter 2",
+              "dev": "Youlean"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Routing",
+          "description": "Audio and MIDI routing between apps and devices.",
+          "sample_count": 9,
+          "sample_top_products": [
+            {
+              "name": "Loopback",
+              "dev": "Rogue Amoeba"
+            },
+            {
+              "name": "BlackHole",
+              "dev": "Existential Audio"
+            },
+            {
+              "name": "Audio Hijack",
+              "dev": "Rogue Amoeba"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Sample management",
+          "description": "Browsers and organisers for sample libraries.",
+          "sample_count": 11,
+          "sample_top_products": [
+            {
+              "name": "Sononym",
+              "dev": "Sononym"
+            },
+            {
+              "name": "Atlas 2",
+              "dev": "Algonaut"
+            },
+            {
+              "name": "Sample Manager",
+              "dev": "ADSR"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Plugin managers",
+          "description": "Install, update and organise your plugins.",
+          "sample_count": 6,
+          "sample_top_products": [
+            {
+              "name": "Native Access",
+              "dev": "Native Instruments"
+            },
+            {
+              "name": "Software Center",
+              "dev": "Arturia"
+            },
+            {
+              "name": "Product Portal",
+              "dev": "iZotope"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Stem separation",
+          "description": "Split mixes into vocals, drums, bass and more.",
+          "sample_count": 13,
+          "sample_top_products": [
+            {
+              "name": "RipX DAW",
+              "dev": "Hit’n’Mix"
+            },
+            {
+              "name": "Demucs",
+              "dev": "Meta (open source)"
+            },
+            {
+              "name": "Ultimate Vocal Remover",
+              "dev": "open source"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Mastering assistants",
+          "description": "Guided or automatic mastering.",
+          "sample_count": 10,
+          "sample_top_products": [
+            {
+              "name": "Ozone",
+              "dev": "iZotope"
+            },
+            {
+              "name": "LANDR Mastering",
+              "dev": "LANDR"
+            },
+            {
+              "name": "Master Plan",
+              "dev": "Musician on a Mission"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    },
+    {
+      "key": "ty",
+      "name": "Toys",
+      "accent": "#F2E28A",
+      "card_description": "Musical toys, games, VR worlds and generative pieces.",
+      "intro": "Software made for play and exploration rather than finished tracks: musical toys, music games, VR worlds and generative pieces. Many of them are free and run in the browser.",
+      "sample_top_products": [
+        {
+          "name": "Chrome Music Lab",
+          "dev": "Google"
+        },
+        {
+          "name": "Blob Opera",
+          "dev": "Google Arts & Culture"
+        },
+        {
+          "name": "Bloom",
+          "dev": "Opal"
+        }
+      ],
+      "feels": [
+        "playful",
+        "generative",
+        "social",
+        "meditative",
+        "chaotic",
+        "immersive",
+        "educational"
+      ],
+      "shelves": [
+        {
+          "name": "Musical toys",
+          "description": "Small instruments made for play.",
+          "sample_count": 34,
+          "sample_top_products": [
+            {
+              "name": "Chrome Music Lab",
+              "dev": "Google"
+            },
+            {
+              "name": "Blob Opera",
+              "dev": "Google Arts & Culture"
+            },
+            {
+              "name": "Patatap",
+              "dev": "Jono Brandel"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Music games",
+          "description": "Games where music is the mechanic.",
+          "sample_count": 12,
+          "sample_top_products": [
+            {
+              "name": "Beat Saber",
+              "dev": "Beat Games"
+            },
+            {
+              "name": "Fuser",
+              "dev": "Harmonix"
+            },
+            {
+              "name": "Rhythm Doctor",
+              "dev": "7th Beat Games"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "VR & XR worlds",
+          "description": "Immersive spaces for making or exploring sound.",
+          "sample_count": 9,
+          "sample_top_products": [
+            {
+              "name": "Electronauts",
+              "dev": "Survios"
+            },
+            {
+              "name": "Virtuoso",
+              "dev": "Really Interactive"
+            },
+            {
+              "name": "LyraVR",
+              "dev": "Lyra"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Generative pieces",
+          "description": "Self-playing systems and endless music.",
+          "sample_count": 15,
+          "sample_top_products": [
+            {
+              "name": "Bloom",
+              "dev": "Opal"
+            },
+            {
+              "name": "Endel",
+              "dev": "Endel"
+            },
+            {
+              "name": "Generative.fm",
+              "dev": "Alex Bainter"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    },
+    {
+      "key": "co",
+      "name": "Code",
+      "accent": "#FFB98F",
+      "card_description": "Live coding, audio languages, frameworks and AI models.",
+      "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web audio libraries and AI music models. Most are free or open source.",
+      "sample_top_products": [
+        {
+          "name": "Strudel",
+          "dev": "Strudel"
+        },
+        {
+          "name": "SuperCollider",
+          "dev": "SuperCollider"
+        },
+        {
+          "name": "Stable Audio Open",
+          "dev": "Stability AI"
+        }
+      ],
+      "feels": [
+        "experimental",
+        "generative",
+        "minimal",
+        "live",
+        "real-time",
+        "low-level",
+        "high-level",
+        "playful"
+      ],
+      "shelves": [
+        {
+          "name": "Live coding",
+          "description": "Write and change music as it plays.",
+          "sample_count": 14,
+          "sample_top_products": [
+            {
+              "name": "Strudel",
+              "dev": "Strudel"
+            },
+            {
+              "name": "Sonic Pi",
+              "dev": "Sam Aaron"
+            },
+            {
+              "name": "TidalCycles",
+              "dev": "Tidal"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Audio languages",
+          "description": "Programming languages built for sound synthesis.",
+          "sample_count": 11,
+          "sample_top_products": [
+            {
+              "name": "SuperCollider",
+              "dev": "SuperCollider"
+            },
+            {
+              "name": "Csound",
+              "dev": "Csound"
+            },
+            {
+              "name": "Faust",
+              "dev": "GRAME"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Plugin & app frameworks",
+          "description": "Toolkits for building your own plugins and apps.",
+          "sample_count": 9,
+          "sample_top_products": [
+            {
+              "name": "JUCE",
+              "dev": "JUCE"
+            },
+            {
+              "name": "iPlug2",
+              "dev": "iPlug2"
+            },
+            {
+              "name": "nih-plug",
+              "dev": "open source"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "Web audio libraries",
+          "description": "Libraries for sound and music in the browser.",
+          "sample_count": 12,
+          "sample_top_products": [
+            {
+              "name": "Tone.js",
+              "dev": "open source"
+            },
+            {
+              "name": "Elementary Audio",
+              "dev": "Elementary"
+            },
+            {
+              "name": "Web Audio Modules",
+              "dev": "WAM"
+            }
+          ],
+          "sub_shelves": []
+        },
+        {
+          "name": "AI music models",
+          "description": "Models you can run or build on to generate or transform audio.",
+          "sample_count": 18,
+          "sample_top_products": [
+            {
+              "name": "Stable Audio Open",
+              "dev": "Stability AI"
+            },
+            {
+              "name": "MusicGen",
+              "dev": "Meta"
+            },
+            {
+              "name": "RAVE",
+              "dev": "IRCAM"
+            }
+          ],
+          "sub_shelves": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+# Listing schema & backfill log
+
+This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
+
+**Current schema version: 7**
+
+## How it works
+1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
+2. **When a rule changes:**
+   1. Update the brief (`claude/product-brief.md`) and, if needed, the skill.
+   2. Add a new version entry below. It says what changed and exactly how to backfill: which steps to re-run and which fields to add or change.
+   3. Bump **Current schema version**.
+   4. Run a backfill.
+3. **Backfill run** (triggered by "backfill", or offered automatically when the skill notices outdated listings):
+   1. List every listing in `listings/` whose `schema_version` is lower than current.
+   2. For each, apply **only** the backfill steps for the versions it's missing. Don't redo work that isn't affected, and don't change approved content that the new version doesn't touch.
+   3. Save the changes with `schema_version` bumped, and add a History line ("backfilled to vN: …").
+   4. **Approval status:**
+      - Purely mechanical changes (renamed field, category renamed, keyword merged into its canonical form, new factual links) keep `status: approved`.
+      - New judgement calls (new keywords, difficulty level, a category move, new "used by" claims) go into a `## Backfill to review` section on the listing, and the listing gets `backfill_review: pending`. Status stays approved, so the live listing isn't pulled.
+   5. Show the reviewer one compact batch summary: per listing, what changed and what needs a decision. Accept replies like "approve all backfill", "approve jambl, patchworld: difficulty should be advanced".
+4. **Rejected listings** are skipped unless the change could reverse the rejection (for example, a category becoming in scope). Mention those separately.
+5. **Keyword master list changes** (merging synonyms, renaming, removing a keyword) are a schema change too: log them here, so every listing using the old term gets updated.
+6. **Mechanical steps from a later version may be applied early** (for example, a category rename), even while judgement or research steps from an earlier version are still pending. Note it in History. `schema_version` only moves up when every step for that version is done.
+
+## Version history
+
+### v1 — 2026-12-06 — initial listing format
+Fields: name, developer, slug, category, platforms, formats, price, first_release, last_update, keywords, industry_use, risk_label, reality_confidence, status, curator, approved_by, url. Sections: Summary, Keywords, Demos, Mentions, Used by, Links, Pending keywords, Missing / to check, History.
+
+### v2 — 2026-12-06 — difficulty, conflict check, deeper research
+What changed:
+- **`difficulty`** field: beginner / intermediate / advanced / expert, with a one-line reason.
+- **Conflict-of-interest check:** flag if the curator or reviewer is connected to the product, and suggest a disclosure line.
+- **Targeted publication search:** search each outlet group directly (see the skill for the list).
+- **Social and community sweep:** YouTube (demos/tutorials), Reddit (sentiment), Instagram/TikTok (official accounts and notable posts, from search results and curator links only).
+- New **`## Community`** section.
+
+Backfill steps for v1 → v2:
+1. If `difficulty` is missing: decide it (judgement → Backfill to review).
+2. Run the conflict-of-interest check if it hasn't been run; add the flag to Missing if relevant.
+3. Run the targeted publication search; add new mentions (up to 5 total, keep the best). New mentions are factual and don't need review, but list them in the batch summary.
+4. Run the social and community sweep; add the `## Community` section and any newly found demo videos.
+5. Re-check keywords against anything new from Reddit/reviews; proposed keyword changes → Backfill to review.
+
+### v3 — 2026-12-06 — category renames
+What changed:
+- "DAWs & Environments" → **Workstations** (subcategories unchanged; "Live/looping hosts" is now written "Live & looping").
+- "Toys & Experiences" → **Toys**.
+- "Hardware Firmware & Alt OS" → **Firmware** (later dropped in v4).
+- "MIDI & Composition" → merged into **Effects › MIDI tools**.
+
+Backfill steps for v2 → v3:
+1. Rewrite each `category` path with the new names (mechanical).
+2. A listing under "MIDI & Composition › X" becomes "Effects › MIDI tools" with X kept in the summary (mechanical).
+
+### v4 — 2026-12-06 — Firmware dropped; web is a platform filter only
+What changed:
+- **Firmware category removed** (too device-specific). Hardware firmware is now out of scope.
+- Web tools are found only through the **Web browser** platform filter (platform `Web` already exists in the data).
+
+Backfill steps for v3 → v4:
+1. Any listing in Firmware: flag it in Missing as out of scope and ask the reviewer whether to reject or re-file it (judgement → Backfill to review). Currently none exist.
+
+### v5 — 2026-12-06 — new top category: Code
+What changed:
+- New sixth top category **Code**: Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · AI music models.
+- **Rule:** Code holds things you write, run or build on. A finished app goes in its functional category even if it's AI-powered. Visual patchers (Max, Pure Data, VCV Rack) stay in Workstations › Modular & patching.
+- Code has its own Feels set.
+
+Backfill steps for v4 → v5:
+1. Check whether any listing is a language, library, framework or model; if so, propose moving it to Code (judgement → Backfill to review). Currently none.
+
+### v6 — 2026-12-06 — community links
+What changed:
+- New **`## Community links`** section: places to talk (Discord, official forum, dedicated subreddit, Facebook group, GitHub Discussions, Slack/Matrix/Telegram), each marked official or unofficial, plus official channels (YouTube, Instagram, TikTok, X, Facebook page, Twitch, SoundCloud…).
+- Sources in order: developer site → store pages → web search. Discord invites only from the developer's current site (old invites expire). "none found" per type. No joining, logging in or scraping.
+
+Backfill steps for v5 → v6:
+1. Find community links and add the `## Community links` section (mechanical: factual links).
+
+### v7 — 2026-12-06 — third tree level; Instruments restructured; Grooveboxes
+What changed:
+- **Category paths can have 3 levels** (Category › Shelf › Sub-shelf). A third level exists only where a shelf would otherwise hold more than ~40 tools. A listing is filed at the deepest level that exists.
+- **Instruments** restructured:
+  - Synths › Wavetable · Analog-style · FM & additive · Granular · Physical modelling · Modular synths
+  - Sample-based › Samplers · Pianos & keys · Orchestral · Guitars & bass · Vocals & choirs
+  - Drums & percussion › Drum kits · Drum samplers · Drum synths
+  - Hybrid (no sub-shelves)
+  - Experimental (no sub-shelves): sound generation outside conventional synthesis, e.g. neural/AI instruments. Defined by method, not mood.
+- **Workstations** gains **Grooveboxes** (all-in-one beat machines with sequencers).
+- **Rule:** a playable AI instrument → Instruments › Experimental; a raw model → Code › AI music models. Shelves answer "what is it"; feels answer "what is it like".
+- Optional frontmatter for the site build (fill when known): `images` (list of URLs with source/permission note), `licence` (for code and AI models), `price_usd` (number, for the price slider).
+
+Backfill steps for v6 → v7:
+1. Map old Instruments paths: Wavetable synths → Synths › Wavetable; Analog-style synths → Synths › Analog-style; FM & additive → Synths › FM & additive; Physical modelling → Synths › Physical modelling; Samplers → Sample-based › Samplers; Orchestral & acoustic → Sample-based › Orchestral (or Pianos & keys / Guitars & bass if more specific); Drum machines → Drums & percussion › Drum samplers / Drum synths / Drum kits, or Workstations › Grooveboxes. Exact one-to-one renames are mechanical; anything needing a choice → Backfill to review.
+2. Add `price_usd` where the price is a single known amount (mechanical).
+Currently no listings are in Instruments; PatchWorld and Jambl are unaffected.
+
+Listing status:
+- `patchworld` — v1. v3 rename and v6 community links applied early; v4, v5, v7 don't affect it. Still needs v2 steps 3–5.
+- `jambl` — v1. v3 rename and v6 community links applied early (no Discord or forum found); v4, v5, v7 don't affect it. Still needs v2 steps 3–5.
+
+## Template for new entries
+```
+### vN — YYYY-MM-DD — short title
+What changed:
+- ...
+Backfill steps for v(N-1) → vN:
+1. ...
+(mark each step as mechanical or judgement → Backfill to review)
+```

@@ -1,0 +1,234 @@
+---
+name: "music-tool-listing"
+description: "Turn a link to any music software (plugin, DAW, environment, web tool, toy, code or AI model) into a draft Fullspectra listing, handle approve / reject / change requests, and backfill past listings when the listing rules change."
+---
+
+# Fullspectra listing flow
+
+Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, AI models).
+
+**Always read these two project docs first** (the Fullspectra project, named "Plugin Playground" in Claude, via the Projects tool):
+- `claude/product-brief.md`: the category tree, keyword rules, difficulty levels and content rules.
+- `claude/listing-schema.md`: the **current schema version** and the version history with backfill steps.
+
+If this skill and those docs disagree, follow the docs.
+
+## Step 0 — Version check
+- Note the current schema version from `claude/listing-schema.md`.
+- Every new listing gets `schema_version: <current>` in its frontmatter.
+- Quickly check `listings/` for listings with a lower `schema_version` (missing = 1). If any exist and the user hasn't asked for a backfill, mention it in one line at the end of your reply ("3 listings are on an older schema; say 'backfill' to update them"). Don't block the current task.
+
+## Changing the rules (protocol)
+Whenever the user adds or changes something about listings (a new field, research step, rule, category change, or keyword merge or rename):
+1. Update the brief, and the skill if needed.
+2. Add a new version entry to `claude/listing-schema.md`: what changed, plus numbered backfill steps, each marked **mechanical** or **judgement**.
+3. Bump the current schema version.
+4. Offer to run a backfill right away.
+
+## Backfill mode
+Triggered by "backfill", "update old listings", or the user accepting the Step 0 offer.
+1. Find every listing in `listings/` with `schema_version` lower than current. Skip `status: rejected` unless the change could reverse the rejection; mention those separately.
+2. For each, apply **only** the backfill steps for the versions it's missing, in order. Don't redo unaffected research, and don't touch approved content the new version doesn't cover.
+3. **Mechanical changes** (renamed fields, renamed categories, keywords merged into their canonical form, new factual data such as extra mentions or demo links) are applied directly. The listing stays approved.
+4. **Judgement changes** (new or changed keywords, difficulty level, category moves, new "used by" claims, new risk labels) go into a `## Backfill to review` section, with `backfill_review: pending` in the frontmatter. `status` stays approved so the live listing isn't pulled.
+5. Bump `schema_version`, add a History line ("<date> backfilled to vN: <short list>"), and save.
+6. Show one compact batch summary: per listing, what was added automatically and what needs a decision. Accept replies like "approve all backfill" or "approve jambl; patchworld: difficulty advanced". On approval, move the reviewed items into the listing, remove the `Backfill to review` section, set `backfill_review: none`, and log who approved.
+7. For large backlogs, work in batches of about 10 and report progress.
+
+## Inputs (new listing)
+- **Required:** a URL (developer page preferred) or an exact product name.
+- **Optional:** curator name (default: Gad), a note from the curator ("feels cold and glitchy", "found on IG"), a social post link where it was found.
+
+## Step 1 — Check for duplicates
+- Search the project for an existing listing (`project_search` for the product name, and check `listings/`).
+- If one exists, stop and say so. Offer to update it instead.
+
+## Step 2 — Collect facts
+Do the research yourself, roughly 10–20 lookups. Run independent searches in parallel.
+1. **Developer page** (WebFetch): name, developer, what it is, platforms, formats, price model, version, system requirements, release or changelog dates, learning resources (manual, tutorials).
+2. **Release history:** search for the original launch date (not the latest version date) and the most recent update. KVR product pages, changelogs, GitHub releases and app store pages help.
+3. **Targeted publication search.** Many mentions don't surface in a general search, so search each group of outlets directly using WebSearch with `allowed_domains` (one query per group, product name as the query):
+   - Reviews and news: soundonsound.com, musicradar.com, musictech.com, attackmagazine.com, gearnews.com, kvraudio.com, synthtopia.com, rekkerd.org
+   - Indie, free and experimental: cdm.link, bedroomproducersblog.com, magneticmag.com, sonicstate.com, ask.audio
+   - Pro and post: production-expert.com, mixonline.com, gearspace.com
+   - Other languages when relevant: bonedo.de, amazona.de, audiofanzine.com
+   - If the brief or a project doc has an updated outlet list, use that instead.
+   - Keep up to 5 of the best mentions (prefer reviews over news over listicles; prefer recent).
+4. **Social and community sweep.** Use WebSearch with `allowed_domains`:
+   - **YouTube** (youtube.com): "<product> demo", "<product> review", "<product> tutorial". Keep up to 3 videos: the developer's own walkthrough, one independent demo, and optionally a tutorial. Only list video URLs that actually appear in results.
+   - **Reddit** (reddit.com): threads in r/WeAreTheMusicMakers, r/edmproduction, r/synthesizers, r/audioengineering, r/ableton and the like. Note general sentiment and recurring praise or complaints in your own words. Link up to 2 useful threads.
+   - **Instagram and TikTok** (instagram.com, tiktok.com): these are poorly indexed and their terms forbid scraping, so use only what web search returns plus any link the curator sent. Note the developer's official account, and any notable creator posts if found. Don't scrape or log in.
+   - If a platform returns nothing, write "nothing found" for it; don't treat that as evidence of anything.
+5. **Community links:** where users talk to each other and to the developer.
+   - **Places to talk:** Discord, official forum, dedicated subreddit, Facebook group, GitHub Discussions, Slack/Matrix/Telegram. Mark each **official** or **unofficial**.
+   - **Official channels:** YouTube, Instagram, TikTok, X, Facebook page, Twitch, SoundCloud, etc.
+   - **Sources, in order:** the developer's own site (WebFetch the home page and support/contact page; look at header and footer), then store pages (Steam, Meta, App Store, Pico), then WebSearch "<product> discord", "<product> forum", "r/<product>".
+   - Take Discord invites from the developer's **current** site; invites in old press releases often expire. If two invites differ, note it.
+   - Include an unofficial community only if it's clearly active and about the product (e.g. a large subreddit), labelled unofficial.
+   - Write "none found" per type when nothing turns up. Don't join servers, log in or scrape.
+6. **Equipboard:** look for the product's Equipboard page; link it if found.
+7. **Famous use:** is this product known to be used by top producers, mix engineers or artists? Search for "<product> used by", "<product> interview producer", "<product> Sound on Sound Inside Track", "<product> on every mix", and check the Equipboard page's artist list.
+   - **Keep a claim only if it has a source you actually read:** an interview, a Sound on Sound / MusicRadar / Mix with the Masters / Pensado's Place feature, the artist's own post or video, or official developer artist pages. Record person, role, song or album if stated, source and date.
+   - **Equipboard is a secondary source.** If the only evidence is an Equipboard entry, note "per Equipboard" and link to it. Prefer the primary source Equipboard cites.
+   - Up to 5 claims; prefer the most notable and the most recent.
+   - **Never guess,** and never assume use because a tool is popular in a genre. If nothing sourced turns up, write "none found". That's normal for new and indie tools.
+
+**Never invent anything.** Every URL, date, format, price and usage claim must come from a page you actually read or a search result you actually saw. If you can't find it, write `unknown` and add it to *Missing*.
+
+## Step 3 — Reality and conflict check
+Score confidence **high / medium / low** from:
+- a working download, purchase or launch page (for browser tools and toys: the page loads)
+- a developer presence (site, GitHub, socials, other products)
+- independent mentions or demos
+- for GitHub or vibe-coded tools: recent commits, releases, README quality, signed builds
+
+Set the **risk label** to `use at your own risk` for unsigned or unknown-developer downloads, unofficial firmware, and vibe-coded tools without a track record.
+
+**Conflict of interest:** check whether the curator or reviewer (by name) appears as a founder, developer, contributor, employee or partner of the product. If so, flag it at the top of *Missing / to check* and suggest a public disclosure line.
+
+**Reject outright and say why:** cracked or pirated software, malware reports, dead projects with no usable version.
+
+## Step 4 — Classify
+- **Category path:** use the category tree in the brief (6 top categories: Workstations, Instruments, Effects, Utilities, Toys, Code), filed at the deepest level that exists, 2–3 levels (for example `Effects > Reverb`, `Instruments > Synths > Wavetable`, `Code > AI music models`). A playable AI instrument goes in `Instruments > Experimental`; a raw model in `Code > AI music models`.
+  - **Web is a platform, not a category.** A browser synth goes under Instruments, a browser DAW under Workstations, a web stem splitter under Utilities, and so on, with platform `Web`.
+  - **Toys** is only for things built for play or exploration rather than production. Test: if someone could realistically make a track with it, it goes in a tool category instead. If unsure, say so in *Missing / to check*.
+  - **Code** holds things you write, run or build on (languages, libraries, frameworks, models). A finished app goes in its functional category even if it's AI-powered. Visual patchers (Max, Pure Data, VCV Rack) go in Workstations › Modular & patching. For AI models, record the licence.
+- **Out of scope:** patches/devices for Max, Max for Live, Pure Data, Reaktor, VCV Rack; sample or preset packs; hardware firmware. Flag these instead of listing them.
+- **Platforms:** macOS, Windows, Linux, iOS/iPadOS, Android, Web, VR.
+- **Formats:** VST3, VST2, AU, AUv3, AAX, CLAP, LV2, standalone, web app. Leave empty if not applicable.
+- **Price model:** free, paid (with price), freemium, subscription, open source.
+- **Difficulty** (see below).
+- **Industry-use status** (see below).
+
+## Difficulty
+How much skill and learning it takes to get useful results. Pick one level and give a one-line reason:
+- **beginner:** no experience needed; useful results in minutes (for example Jambl).
+- **intermediate:** needs basic production knowledge or a short learning period (for example most synths and effects, PatchWorld).
+- **advanced:** needs solid production or sound-design knowledge, or a deep feature set to learn (for example complex modular synths, full DAWs, mastering suites).
+- **expert:** needs programming, patching or DSP knowledge, or a steep learning curve with sparse docs (for example Pure Data, Max, SuperCollider).
+
+Base it on the developer's own positioning, the documentation, reviews and Reddit sentiment, not on guesswork. If a tool is easy to start but deep to master, choose the level needed for its main use and say so in the reason. Difficulty is a filter, not a keyword, and not a quality judgement.
+
+## Industry-use status
+- **staple:** 3 or more independent sourced uses by notable producers or engineers (credits on major releases, well-known names).
+- **used by notable artists:** 1–2 sourced uses.
+- **none found:** no sourced use. Say nothing about popularity.
+
+This is a status, not a keyword. It never counts as a quality word, and it never affects alternatives or related.
+
+## Step 5 — Keywords
+1. Pull candidate words from the developer copy (primary), review excerpts, video titles/descriptions and Reddit threads, plus the curator's note.
+2. **Drop quality words:** pro, professional, premium, pristine, studio-grade, high-quality, best, ultimate, industry-standard, stunning, incredible, amazing, powerful. The test: keep a word only if a user could legitimately *not* want it.
+3. **Normalize** to the master list in `claude/keywords.md` (read it with the Projects tool if it exists). Map synonyms and spellings to the canonical keyword (lofi / lo fi → lo-fi).
+4. Words not on the master list go under **Pending keywords**, with a suggested mapping, never straight into the listing.
+5. For multi-mode tools, rank by what's central to the product, not every adjective on the page. Consider `versatile`.
+6. Keep **3–6 keywords**, ranked, each with a one-phrase reason.
+
+## Step 6 — Write the listing
+Write a summary in your own words. No more than one short quoted line (under 15 words) per source, and never copy reviews or posts.
+
+Save it with the Projects tool to `listings/<slug>.md` (slug = lowercase-hyphenated product name), using this template (and any newer fields the current schema version adds):
+
+```markdown
+---
+name: <Product>
+developer: <Developer>
+slug: <slug>
+schema_version: <current>
+category: <Top > Sub>
+platforms: [..]
+formats: [..]
+price: <model and price or unknown>
+first_release: <YYYY-MM or unknown> (confidence: high/medium/low)
+last_update: <YYYY-MM or unknown>
+keywords: [k1, k2, k3]
+difficulty: <beginner | intermediate | advanced | expert> (<one-line reason>)
+industry_use: <staple | used by notable artists | none found>
+risk_label: <none | use at your own risk>
+reality_confidence: <high | medium | low>
+status: draft
+backfill_review: none
+curator: <name>
+approved_by: []
+url: <developer link>
+---
+
+## Summary
+2–3 sentences: what it is, what makes it different, who it's for.
+
+## Keywords
+- k1 — why
+- k2 — why
+
+## Demos
+- <title> — <channel> — <URL> (best demo)
+
+## Mentions
+- <Source>, <date>: <title> — <URL> — <one-line summary in our words>
+
+## Community
+- Reddit: <overall sentiment in our words> — <thread URLs>
+- Instagram / TikTok: <official account, notable creator posts, or nothing found>
+
+## Community links
+- Discord (official/unofficial): <URL or none found> — <where the link came from>
+- Forum: <URL or none found>
+- Subreddit: <URL or none found>
+- Other (Facebook group, GitHub Discussions, Slack…): <URL or none found>
+- Official channels: <YouTube · Instagram · TikTok · X · …>
+
+## Community links
+- Discord (official/unofficial): <URL or none found> — <where the link came from>
+- Forum: <URL or none found>
+- Subreddit: <URL or none found>
+- Other (Facebook group, GitHub Discussions, Slack…): <URL or none found>
+- Official channels: <YouTube · Instagram · TikTok · X · …>
+
+## Used by
+- <Person> (<role>) — <song/album if stated> — <source title, date> — <URL>
+
+## Links
+- Developer: <URL>
+- Equipboard: <URL or none>
+
+## Pending keywords
+- <raw term> → suggest: <existing keyword | new>
+
+## Missing / to check
+- ...
+
+## History
+- <date> draft created by agent from link sent by <curator>
+```
+
+## Step 7 — Present for review
+Show the reviewer a short card in chat, not the whole file:
+- Name, developer, category, platforms/formats, price
+- Keywords and difficulty
+- Best demo link
+- Number of mentions found, and Reddit sentiment in a few words
+- Community links: which places to talk were found
+- Community links: which places to talk were found (e.g. "official Discord, no forum")
+- Industry use: status plus the top 1–2 sourced names
+- Reality confidence and risk label
+- **Conflict of interest** (if any), **Missing / to check** and **Pending keywords**
+
+End with: *Reply "approve", "reject: reason", or tell me what to change.*
+
+## Step 8 — Review loop (plain text)
+- **"approve"**: set `status: approved`, add the reviewer to `approved_by`, add a History line, and save. Any approved pending keywords move to the master list only when Gad confirms them.
+- **"reject: reason"**: set `status: rejected`, record the reason in History, and save. Don't delete the file; it prevents re-adding later.
+- **Any other text is a change request.** Apply it, re-check facts if the change involves one (for example "it's also on Linux" → verify; "X used it on Y" → find a source or add it as unsourced to Missing), show only what changed, set `status: changes-applied`, and ask again for approval. Record each change in History with the reviewer's name.
+- If the change request is really a **new rule for all listings** ("from now on, also add X"), apply it to this listing, then follow **Changing the rules (protocol)** above.
+- Approval can come from Gad or a named curator. Always record who.
+
+## Batch mode
+If several links come in at once, run the flow for each and present compact cards one after another. Accept replies like "approve 1 and 3, 2: change category to Delay".
+
+## Hard rules
+- Never host or link to download mirrors. Link only to the developer's own page or official store.
+- No cracked or pirated software, ever.
+- No "used by" claims without a source you read. Unsourced claims from reviewers go to Missing until sourced.
+- Don't scrape or log in to Instagram, TikTok or other social platforms; use search results and curator links only.
+- Backfills never silently change judgement calls on approved listings; those always go to Backfill to review.
+- Unknown is fine; invented is not.

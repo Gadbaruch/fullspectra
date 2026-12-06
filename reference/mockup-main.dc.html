@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fullspectra — Library</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C0F14}
+a{color:#E6EAF2;text-decoration:none}a:hover{color:#FFFFFF}
+.logo{font-family:Manrope,sans-serif;font-size:22px;font-weight:300;letter-spacing:5px;background:linear-gradient(90deg,#6FD3FF 0%,#B79CFF 28%,#FF8FC0 52%,#FFB98F 76%,#F2E28A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.rainbow{height:34px;padding:0 16px;border-radius:9px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:13px;font-weight:500;color:#0C0F14;background:linear-gradient(90deg,#8FDCFF,#C6B2FF 35%,#FFA8CC 65%,#FFC9A3);box-shadow:inset 0 1px 0 rgba(255,255,255,0.55),0 2px 10px rgba(183,156,255,0.25)}
+.rainbow:hover{filter:brightness(1.06)}
+.btn2{height:34px;padding:0 14px;border-radius:9px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:13px;font-weight:400;color:#E6EAF2;background:linear-gradient(180deg,#232A37,#1A1F29);box-shadow:inset 0 1px 0 rgba(255,255,255,0.08),0 1px 3px rgba(0,0,0,0.45),0 0 0 1px #2E3646}
+.btn2:hover{color:#FFFFFF}
+.barbtn{height:32px;padding:0 12px;border-radius:8px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:13px;font-weight:300;color:#C9D1DF;background:none;box-shadow:inset 0 0 0 1px #262D3A}
+.barbtn:hover,.barbtn[aria-expanded="true"]{color:#E6EAF2;background:linear-gradient(180deg,#1E2430,#181D26);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06),inset 0 0 0 1px #313A4B}
+.backdrop{position:fixed;inset:0;border:0;padding:0;margin:0;background:rgba(6,8,12,0.35);cursor:default;z-index:1}
+.panel{position:absolute;top:44px;right:0;z-index:2;border-radius:14px;background:linear-gradient(180deg,#171C25,#13171E);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 0 1px #262D3A,0 30px 70px rgba(0,0,0,0.6)}
+.panel-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border-top:1px solid #222936;background:rgba(0,0,0,0.15);border-radius:0 0 14px 14px}
+.card{padding:0;border:0;text-align:left;cursor:pointer;color:#E6EAF2;font-family:Manrope,sans-serif;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(180deg,#171C25,#12161D);box-shadow:inset 0 1px 0 rgba(255,255,255,0.06),0 0 0 1px #232A36,0 18px 36px rgba(0,0,0,0.35);transition:transform .2s ease, box-shadow .2s ease}
+.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,0.08),0 0 0 1px #313A4B,0 24px 48px rgba(0,0,0,0.45)}
+.media{display:block;position:relative;height:150px;overflow:hidden;background:#0E1218;border-bottom:1px solid #1F2530}
+.strip{display:flex;width:300%;height:100%}
+.card:hover .strip,.card:focus-visible .strip{animation:swipe 7.5s ease-in-out infinite}
+@keyframes swipe{0%,22%{transform:translateX(0)}33%,55%{transform:translateX(-33.3333%)}66%,88%{transform:translateX(-66.6667%)}100%{transform:translateX(0)}}
+.slide{flex:0 0 33.3333%;height:100%;padding:12px;box-sizing:border-box}
+.shot{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;box-sizing:border-box;padding:10px 12px;border-radius:9px;background:linear-gradient(160deg,#1E2430,#141820);box-shadow:inset 0 0 0 1px #262D3A}
+.shot-tag{position:absolute;top:9px;left:11px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;color:#4A5468}
+.shot-name{font-size:14px;font-weight:400;color:#C9D1DF}
+.shot-dev{font-family:'JetBrains Mono',monospace;font-size:10px;color:#6B7487;margin-top:2px}
+.dots{position:absolute;right:20px;bottom:20px;display:flex;gap:4px}
+.dots i{width:4px;height:4px;border-radius:50%;background:#3A4354}
+.dots i:first-child{background:#C9D1DF}
+.card:hover .dots i:nth-child(1){animation:d1 7.5s infinite}
+.card:hover .dots i:nth-child(2){animation:d2 7.5s infinite}
+.card:hover .dots i:nth-child(3){animation:d3 7.5s infinite}
+@keyframes d1{0%,27%{background:#C9D1DF}28%,94%{background:#3A4354}95%,100%{background:#C9D1DF}}
+@keyframes d2{0%,27%{background:#3A4354}28%,60%{background:#C9D1DF}61%,100%{background:#3A4354}}
+@keyframes d3{0%,60%{background:#3A4354}61%,94%{background:#C9D1DF}95%,100%{background:#3A4354}}
+.tag{height:26px;padding:0 10px;border-radius:7px;border:0;display:inline-flex;align-items:center;font-family:Manrope,sans-serif;font-size:12px;font-weight:400;cursor:pointer;transition:filter .15s}
+.tag .x{display:inline-flex;width:0;margin-left:0;opacity:0;overflow:hidden;transition:width .15s, margin .15s, opacity .15s}
+.tag:hover,.tag:focus-visible{filter:brightness(1.25)}
+.tag:hover .x,.tag:focus-visible .x{width:9px;margin-left:7px;opacity:1}
+.kw{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:300}
+.ghost{border:0;background:none;color:#7C8597;font-family:Manrope,sans-serif;font-size:12px;cursor:pointer;padding:0 6px;height:26px}
+.ghost:hover{color:#E6EAF2}
+.crumb{border:0;background:none;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit;color:#7C8597}
+.crumb:hover{color:#E6EAF2}
+input::placeholder{color:#5A6376}
+.iconbtn{width:38px;height:38px;border-radius:10px;border:0;cursor:pointer;display:grid;place-items:center;color:#C9D1DF;background:none;transition:background .15s,color .15s}
+.iconbtn:hover,.iconbtn[aria-expanded="true"]{color:#E6EAF2;background:linear-gradient(180deg,#222938,#1A202B);box-shadow:inset 0 1px 0 rgba(255,255,255,0.07),0 0 0 1px #2C3444}
+.shelf{padding:10px 12px;border:0;background:none;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:300;white-space:nowrap}
+.shelf:hover{color:#E6EAF2 !important}
+.sec{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;color:#6B7487;margin-bottom:10px}
+.opt{display:flex;align-items:center;gap:9px;padding:5px 0;border:0;background:none;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:300;color:#9AA3B5;text-align:left}
+.opt:hover{color:#E6EAF2}
+.opt .box{width:13px;height:13px;border-radius:4px;box-shadow:inset 0 0 0 1px #3A4354;display:inline-grid;place-items:center;flex:none}
+.opt .box svg{opacity:0}
+.opt[aria-pressed="true"]{color:#E6EAF2}
+.opt[aria-pressed="true"] .box{box-shadow:none}
+.opt[aria-pressed="true"] .box svg{opacity:1}
+.chip{height:28px;padding:0 11px;border-radius:8px;border:0;font-family:Manrope,sans-serif;font-size:12px;font-weight:300;cursor:pointer}
+.chip:hover{filter:brightness(1.25)}
+.track{position:relative;height:28px;margin:0 8px}
+.rail{position:absolute;left:0;right:0;top:13px;height:2px;border-radius:2px;background:#272E3B}
+.fill{position:absolute;top:13px;height:2px;border-radius:2px}
+.stop{position:absolute;top:0;width:28px;height:28px;margin-left:-14px;border:0;background:none;cursor:pointer;padding:0}
+.stop span{position:absolute;left:12px;top:12px;width:4px;height:4px;border-radius:50%;background:#3A4354}
+.stop:hover span{background:#9AA3B5}
+.thumb{position:absolute;top:7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:linear-gradient(180deg,#F4F7FB,#B6C0CF);box-shadow:0 1px 3px rgba(0,0,0,0.6),0 0 0 1px rgba(0,0,0,0.35);pointer-events:none}
+.ticks{position:relative;height:16px;margin:2px 8px 0}
+.tick{position:absolute;transform:translateX(-50%);font-family:'JetBrains Mono',monospace;font-size:10px;white-space:nowrap}
+.tick:first-child{transform:none}
+.tick:last-child{transform:translateX(-100%)}
+.row{display:grid;grid-template-columns:180px minmax(0,1fr) 250px;gap:28px;align-items:start;width:100%;padding:30px 0;border:0;border-bottom:1px solid #1C222C;background:none;text-align:left;cursor:pointer;color:#E6EAF2;font-family:Manrope,sans-serif}
+.row:first-child{border-top:1px solid #1C222C}
+.row:hover .row-name{color:#FFFFFF}
+.row:hover .row-img{box-shadow:inset 0 0 0 1px #3A4354}
+.row-img{display:grid;place-items:center;height:116px;border-radius:12px;background:linear-gradient(160deg,#1C222D,#12161D);box-shadow:inset 0 0 0 1px #232A36;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;color:#4A5468;transition:box-shadow .2s}
+.row-name{font-size:24px;font-weight:300;color:#E6EAF2;transition:color .15s}
+.meta{display:grid;grid-template-columns:96px 1fr;gap:7px 12px;font-size:13px}
+.meta dt{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.2px;color:#6B7487;padding-top:2px}
+.meta dd{margin:0;color:#C9D1DF;font-weight:300}
+.facts{display:grid;grid-template-columns:130px 1fr;font-size:14px}
+.facts dt,.facts dd{padding:11px 0;border-top:1px solid #1C222C}
+.facts dt{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#6B7487;padding-top:14px}
+.facts dd{margin:0;color:#D5DBE5;font-weight:300}
+.h2{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2.5px;color:#7C8597;margin:0 0 16px;font-weight:400}
+.block{padding:30px 0;border-top:1px solid #1C222C}
+.mention{display:grid;grid-template-columns:150px 1fr 20px;gap:18px;padding:14px 0;border-top:1px solid #181D26;align-items:start}
+.mention:first-of-type{border-top:0}
+.mini{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #181D26}
+.mini-img{width:56px;height:36px;border-radius:7px;flex:none;background:linear-gradient(160deg,#1C222D,#12161D);box-shadow:inset 0 0 0 1px #232A36}
+.linkrow{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid #181D26;font-size:14px;font-weight:300}
+.tree-item{display:flex;justify-content:space-between;align-items:center;width:100%;padding:6px 0;border:0;background:none;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:300;text-align:left}
+.tree-item:hover{color:#E6EAF2 !important}
+.tree-item .n{font-family:'JetBrains Mono',monospace;font-size:10px;color:#6B7487}
+.kidtile{padding:14px 16px;border:0;border-radius:12px;text-align:left;cursor:pointer;color:#E6EAF2;font-family:Manrope,sans-serif;font-weight:300;background:linear-gradient(180deg,#171C25,#13171E);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 0 1px #232A36}
+.kidtile:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,0.07),0 0 0 1px #3A4354}
+.badge{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:#9AA3B5;box-shadow:inset 0 0 0 1px #262D3A}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: radial-gradient(120% 60% at 50% 0%, #161C26 0%, #0C0F14 60%); color: #E6EAF2; font-family: Manrope, system-ui, sans-serif; font-weight: 300">
+
+  <header style="border-bottom: 1px solid #1F2530; background: linear-gradient(180deg, #151A23, #11151C)">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+      <button type="button" onClick="{{ goHome }}" aria-label="Fullspectra home" style="background: none; border: 0; padding: 0; cursor: pointer"><span class="logo">FULLSPECTRA</span></button>
+      <span style="padding-left: 18px; border-left: 1px solid #262D3A; font-size: 13px; color: #7C8597; letter-spacing: 0.2px">All the music software, easy to find.</span>
+      <div style="margin-left: auto; display: flex; align-items: center; gap: 8px">
+        <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
+          <form role="search" onSubmit="{{ noSubmit }}" style="width: 420px; max-width: 60vw">
+            <label style="display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 12px 0 14px; border-radius: 10px; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,0.5), 0 0 0 1px #2E3646; cursor: text">
+              <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#7C8597" stroke-width="1.3"></circle><path d="M11 11 L15 15" stroke="#7C8597" stroke-width="1.3" stroke-linecap="round"></path></svg>
+              <input type="search" aria-label="Search the library" placeholder="Search tools, developers or feels…" style="flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: #E6EAF2; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300">
+            </label>
+          </form>
+        </sc-if>
+        <button type="button" class="iconbtn" onClick="{{ toggleSearch }}" aria-expanded="{{ searchExpanded }}" aria-label="{{ searchLabel }}">
+          <sc-if value="{{ searchClosed }}" hint-placeholder-val="{{ true }}"><svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.2"></circle><path d="M11 11 L15 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></sc-if>
+          <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}"><svg width="13" height="13" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path></svg></sc-if>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Categories" style="border-bottom: 1px solid #1F2530; background: #0E1218; position: relative; z-index: 20">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+      <button type="button" onClick="{{ pickWs }}" aria-current="{{ nav.ws.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.ws.color }}; box-shadow: {{ nav.ws.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#6FD3FF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2.5"></rect><path d="M2 8 H18 M2 12.5 H18 M8 3 V17"></path><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill="#6FD3FF" stroke="none"></rect><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill="#6FD3FF" stroke="none"></rect></svg>Workstations</button>
+      <button type="button" onClick="{{ pickIn }}" aria-current="{{ nav.in.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.in.color }}; box-shadow: {{ nav.in.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#B79CFF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="9" width="16" height="9" rx="2"></rect><path d="M6 9 V14 M10 9 V14 M14 9 V14"></path><path d="M2 5 C4 1.5, 6 1.5, 8 5 S12 8.5, 14 5 S17 2, 18 3.5"></path></svg>Instruments</button>
+      <button type="button" onClick="{{ pickFx }}" aria-current="{{ nav.fx.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.fx.color }}; box-shadow: {{ nav.fx.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#FF8FC0" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="11" r="5.5"></circle><path d="M10 11 L13 7.8"></path><path d="M3.2 16.5 A8.5 8.5 0 1 1 16.8 16.5"></path></svg>Effects</button>
+      <button type="button" onClick="{{ pickUt }}" aria-current="{{ nav.ut.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.ut.color }}; box-shadow: {{ nav.ut.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#8EEBCB" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 17 V12 M7 17 V7 M11 17 V10 M15 17 V4"></path><path d="M2 18.5 H18" stroke-width="1"></path></svg>Utilities</button>
+      <button type="button" onClick="{{ pickCo }}" aria-current="{{ nav.co.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.co.color }}; box-shadow: {{ nav.co.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#FFB98F" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 5 L2.5 10 L7 15 M13 5 L17.5 10 L13 15"></path><path d="M11.2 3.5 L8.8 16.5"></path></svg>Code</button>
+      <button type="button" onClick="{{ pickTy }}" aria-current="{{ nav.ty.current }}" style="padding: 13px 14px; border: 0; background: none; cursor: pointer; display: flex; align-items: center; gap: 9px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 0.3px; color: {{ nav.ty.color }}; box-shadow: {{ nav.ty.line }}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#F2E28A" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="13" r="3.5"></circle><circle cx="14" cy="6" r="2.5"></circle><path d="M8.5 10.5 C10 8, 11 7.5, 12 7" stroke-dasharray="1.5 2"></path><path d="M15.5 13 L16.5 14 M17.5 11.5 L18.5 11 M16 16.5 L16.5 18"></path></svg>Toys</button>
+    </div>
+  </nav>
+  <sc-if value="{{ showTree }}" hint-placeholder-val="{{ true }}">
+    <nav aria-label="Shelves" style="border-bottom: 1px solid #1F2530; background: #0B0E13">
+      <div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; display: flex; align-items: center; gap: 2px; overflow-x: auto">
+        <span aria-hidden="true" style="flex: none; width: 14px; height: 14px; margin: 0 8px 0 18px; border-left: 1px solid #2E3646; border-bottom: 1px solid #2E3646; border-bottom-left-radius: 4px; transform: translateY(-4px)"></span>
+        <sc-for list="{{ subNav }}" as="n" hint-placeholder-count="8">
+          <button type="button" class="shelf" onClick="{{ n.pick }}" aria-current="{{ n.current }}" style="color: {{ n.color }}; box-shadow: {{ n.line }}">{{ n.name }}</button>
+        </sc-for>
+      </div>
+    </nav>
+  </sc-if>
+  <sc-if value="{{ showTree3 }}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Sub-shelves" style="border-bottom: 1px solid #1A1F28; background: #090C10">
+      <div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; display: flex; align-items: center; gap: 2px; overflow-x: auto">
+        <span aria-hidden="true" style="flex: none; width: 14px; height: 12px; margin: 0 8px 0 {{ tree3Indent }}; border-left: 1px solid #2E3646; border-bottom: 1px solid #2E3646; border-bottom-left-radius: 4px; transform: translateY(-4px)"></span>
+        <button type="button" class="shelf" onClick="{{ goShelfAll }}" aria-current="{{ allCurrent }}" style="font-size: 12px; padding: 8px 10px; color: {{ allColor }}; box-shadow: {{ allLine }}">All</button>
+        <sc-for list="{{ kids }}" as="k" hint-placeholder-count="5">
+          <button type="button" class="shelf" onClick="{{ k.pick }}" aria-current="{{ k.current }}" style="font-size: 12px; padding: 8px 10px; color: {{ k.color }}; box-shadow: {{ k.line }}">{{ k.name }}</button>
+        </sc-for>
+      </div>
+    </nav>
+  </sc-if>
+
+  <div style="max-width: 1320px; margin: 0 auto; padding: 30px 32px 72px">
+    <sc-if value="{{ showCat }}" hint-placeholder-val="{{ false }}">
+      <nav aria-label="Path" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.5px">
+        <sc-for list="{{ crumbs }}" as="b" hint-placeholder-count="2">
+          <button type="button" class="crumb" onClick="{{ b.go }}">{{ b.label }}</button>
+          <span style="color: #3A4354">/</span>
+        </sc-for>
+      </nav>
+    </sc-if>
+
+    <sc-if value="{{ notL3 }}" hint-placeholder-val="{{ true }}">
+      <div style="margin-bottom: 22px; max-width: 760px">
+        <h1 style="margin: 0; display: flex; align-items: center; gap: 12px; font-weight: 200; font-size: 30px; letter-spacing: -0.3px"><sc-if value="{{ headIcon.ws }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#6FD3FF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2.5"></rect><path d="M2 8 H18 M2 12.5 H18 M8 3 V17"></path><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill="#6FD3FF" stroke="none"></rect><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill="#6FD3FF" stroke="none"></rect></svg></sc-if><sc-if value="{{ headIcon.in }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#B79CFF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="9" width="16" height="9" rx="2"></rect><path d="M6 9 V14 M10 9 V14 M14 9 V14"></path><path d="M2 5 C4 1.5, 6 1.5, 8 5 S12 8.5, 14 5 S17 2, 18 3.5"></path></svg></sc-if><sc-if value="{{ headIcon.fx }}" hint-placeholder-val="{{ true }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#FF8FC0" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="11" r="5.5"></circle><path d="M10 11 L13 7.8"></path><path d="M3.2 16.5 A8.5 8.5 0 1 1 16.8 16.5"></path></svg></sc-if><sc-if value="{{ headIcon.ut }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#8EEBCB" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 17 V12 M7 17 V7 M11 17 V10 M15 17 V4"></path><path d="M2 18.5 H18" stroke-width="1"></path></svg></sc-if><sc-if value="{{ headIcon.co }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#FFB98F" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 5 L2.5 10 L7 15 M13 5 L17.5 10 L13 15"></path><path d="M11.2 3.5 L8.8 16.5"></path></svg></sc-if><sc-if value="{{ headIcon.ty }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#F2E28A" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="13" r="3.5"></circle><circle cx="14" cy="6" r="2.5"></circle><path d="M8.5 10.5 C10 8, 11 7.5, 12 7" stroke-dasharray="1.5 2"></path><path d="M15.5 13 L16.5 14 M17.5 11.5 L18.5 11 M16 16.5 L16.5 18"></path></svg></sc-if>{{ title }}</h1>
+        <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: #9AA3B5">{{ intro }}</p>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isL0 }}" hint-placeholder-val="{{ true }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px">
+        <sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
+          <button type="button" class="card" onClick="{{ c.pick }}">
+            <span class="media">
+              <span class="strip">
+                <sc-for list="{{ c.tops }}" as="t" hint-placeholder-count="3">
+                  <span class="slide"><span class="shot"><span class="shot-tag">PRODUCT IMAGE</span><span class="shot-name">{{ t.name }}</span><span class="shot-dev">{{ t.dev }}</span></span></span>
+                </sc-for>
+              </span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </span>
+            <span style="display: block; padding: 16px 18px 18px">
+              <span style="display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 300"><sc-if value="{{ c.is.ws }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#6FD3FF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2.5"></rect><path d="M2 8 H18 M2 12.5 H18 M8 3 V17"></path><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill="#6FD3FF" stroke="none"></rect><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill="#6FD3FF" stroke="none"></rect></svg></sc-if><sc-if value="{{ c.is.in }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#B79CFF" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="9" width="16" height="9" rx="2"></rect><path d="M6 9 V14 M10 9 V14 M14 9 V14"></path><path d="M2 5 C4 1.5, 6 1.5, 8 5 S12 8.5, 14 5 S17 2, 18 3.5"></path></svg></sc-if><sc-if value="{{ c.is.fx }}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#FF8FC0" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="11" r="5.5"></circle><path d="M10 11 L13 7.8"></path><path d="M3.2 16.5 A8.5 8.5 0 1 1 16.8 16.5"></path></svg></sc-if><sc-if value="{{ c.is.ut }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#8EEBCB" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 17 V12 M7 17 V7 M11 17 V10 M15 17 V4"></path><path d="M2 18.5 H18" stroke-width="1"></path></svg></sc-if><sc-if value="{{ c.is.co }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#FFB98F" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 5 L2.5 10 L7 15 M13 5 L17.5 10 L13 15"></path><path d="M11.2 3.5 L8.8 16.5"></path></svg></sc-if><sc-if value="{{ c.is.ty }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#F2E28A" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="13" r="3.5"></circle><circle cx="14" cy="6" r="2.5"></circle><path d="M8.5 10.5 C10 8, 11 7.5, 12 7" stroke-dasharray="1.5 2"></path><path d="M15.5 13 L16.5 14 M17.5 11.5 L18.5 11 M16 16.5 L16.5 18"></path></svg></sc-if>{{ c.name }}</span>
+              <span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5; color: #9AA3B5">{{ c.desc }}</span>
+              <span style="display: block; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6B7487">{{ c.count }}</span>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isL1 }}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px">
+        <sc-for list="{{ subs }}" as="s" hint-placeholder-count="5">
+          <button type="button" class="card" onClick="{{ s.pick }}">
+            <span class="media">
+              <span class="strip">
+                <sc-for list="{{ s.tops }}" as="t" hint-placeholder-count="3">
+                  <span class="slide"><span class="shot"><span class="shot-tag">PRODUCT IMAGE</span><span class="shot-name">{{ t.name }}</span><span class="shot-dev">{{ t.dev }}</span></span></span>
+                </sc-for>
+              </span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </span>
+            <span style="display: block; padding: 16px 18px 18px">
+              <span style="display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 300">{{ s.name }}</span>
+              <span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.5; color: #9AA3B5">{{ s.desc }}</span>
+              <span style="display: block; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6B7487">{{ s.count }}</span>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isL2 }}" hint-placeholder-val="{{ false }}">
+      <sc-if value="{{ showKidTiles }}" hint-placeholder-val="{{ false }}">
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin-bottom: 30px">
+          <sc-for list="{{ kids }}" as="k" hint-placeholder-count="5">
+            <button type="button" class="kidtile" onClick="{{ k.pick }}"><span style="display: block; font-size: 15px">{{ k.name }}</span><span style="display: block; margin-top: 3px; font-size: 12px; color: #7C8597">{{ k.desc }}</span><span style="display: block; margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #6B7487">{{ k.countLong }}</span></button>
+          </sc-for>
+        </div>
+      </sc-if>
+      <div style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 44px; align-items: start">
+        <aside aria-label="Filters" style="display: flex; flex-direction: column; gap: 26px; padding-top: 2px">
+          <div role="group" aria-label="Feels">
+            <div class="sec">FEELS</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 5px">
+              <sc-for list="{{ feels }}" as="o" hint-placeholder-count="10">
+                <button type="button" class="chip" aria-pressed="{{ o.pressed }}" onClick="{{ o.toggle }}" style="height: 26px; padding: 0 9px; color: {{ o.text }}; background: {{ o.bg }}; box-shadow: {{ o.sh }}">{{ o.label }}</button>
+              </sc-for>
+            </div>
+          </div>
+          <sc-for list="{{ sliders }}" as="sl" hint-placeholder-count="2">
+            <div role="group" aria-label="{{ sl.label }}">
+              <div style="display: flex; justify-content: space-between; align-items: baseline"><div class="sec">{{ sl.caps }}</div><div style="font-size: 12px; color: {{ sl.valColor }}">{{ sl.value }}</div></div>
+              <div class="track">
+                <span class="rail" style="background: {{ sl.grad }}; opacity: 0.22"></span>
+                <span class="rail" style="background: {{ sl.grad }}; clip-path: inset(0 {{ sl.clipR }} 0 {{ sl.clipL }})"></span>
+                <sc-for list="{{ sl.stops }}" as="p" hint-placeholder-count="5">
+                  <button type="button" class="stop" style="left: {{ p.pos }}" aria-label="{{ sl.label }}: {{ p.label }}" onClick="{{ p.set }}"><span></span></button>
+                </sc-for>
+                <span class="thumb" style="left: {{ sl.minPos }}; box-shadow: 0 1px 3px rgba(0,0,0,0.6), 0 0 0 2px {{ sl.minCol }}"></span>
+                <span class="thumb" style="left: {{ sl.maxPos }}; box-shadow: 0 1px 3px rgba(0,0,0,0.6), 0 0 0 2px {{ sl.maxCol }}"></span>
+              </div>
+              <div style="display: flex; justify-content: space-between; margin: 2px 8px 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #6B7487"><span>{{ sl.lo }}</span><span>{{ sl.hi }}</span></div>
+            </div>
+          </sc-for>
+          <sc-for list="{{ checks }}" as="g" hint-placeholder-count="2">
+            <div role="group" aria-label="{{ g.label }}">
+              <div class="sec">{{ g.caps }}</div>
+              <sc-for list="{{ g.options }}" as="o" hint-placeholder-count="6">
+                <button type="button" class="opt" aria-pressed="{{ o.pressed }}" onClick="{{ o.toggle }}" style="width: 100%"><span class="box" style="background: {{ o.box }}"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2 L4.2 7.4 L8.2 2.8" fill="none" stroke="#0C0F14" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>{{ o.label }}</button>
+              </sc-for>
+            </div>
+          </sc-for>
+          <button type="button" class="ghost" style="align-self: flex-start; padding: 0" onClick="{{ clearAll }}">Clear all filters</button>
+        </aside>
+        <div>
+        <sc-if value="{{ anyActive }}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 18px">
+            <sc-for list="{{ active }}" as="a" hint-placeholder-count="2">
+              <button type="button" class="tag" onClick="{{ a.remove }}" aria-label="Remove filter {{ a.label }}" style="color: {{ a.text }}; background: {{ a.bg }}; box-shadow: {{ a.sh }}">{{ a.label }}<span class="x"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></span></button>
+            </sc-for>
+            <sc-if value="{{ anyFeels }}" hint-placeholder-val="{{ true }}">
+              <span aria-hidden="true" style="width: 1px; height: 16px; margin: 0 6px; background: #2A313F"></span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 1.5px; color: #6B7487; margin-right: 2px">FEELS</span>
+              <sc-for list="{{ activeFeels }}" as="a" hint-placeholder-count="2">
+                <button type="button" class="tag" onClick="{{ a.remove }}" aria-label="Remove feel {{ a.label }}" style="color: {{ a.text }}; background: {{ a.bg }}; box-shadow: {{ a.sh }}">{{ a.label }}<span class="x"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></span></button>
+              </sc-for>
+            </sc-if>
+            <button type="button" class="ghost" onClick="{{ clearAll }}">Clear</button>
+          </div>
+        </sc-if>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin: 4px 0 6px; font-size: 13px; color: #7C8597">
+          <span>{{ resultCount }}</span>
+          <span>Sorted by <span style="color: #C9D1DF">most known</span> ▾</span>
+        </div>
+        <div>
+          <sc-for list="{{ results }}" as="r" hint-placeholder-count="3">
+            <button type="button" class="row" onClick="{{ r.open }}">
+              <span class="row-img">PRODUCT IMAGE</span>
+              <span style="display: block; min-width: 0">
+                <span style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px"><span class="row-name">{{ r.name }}</span><span style="font-size: 13px; color: #7C8597">{{ r.dev }}</span></span>
+                <span style="display: block; margin-top: 10px; max-width: 620px; font-size: 15px; line-height: 1.6; color: #A9B1C0">{{ r.summary }}</span>
+                <span style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px">
+                  <sc-for list="{{ r.kws }}" as="k" hint-placeholder-count="3"><span class="kw" style="color: {{ k.text }}; background: {{ k.bg }}; box-shadow: {{ k.sh }}">{{ k.label }}</span></sc-for>
+                </span>
+                <span style="display: block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.5px; color: #6B7487">{{ r.coverage }}</span>
+              </span>
+              <dl class="meta" style="margin: 0">
+                <dt>PRICE</dt><dd style="color: #E6EAF2">{{ r.price }}</dd>
+                <dt>RUNS ON</dt><dd>{{ r.runs }}</dd>
+                <dt>FORMAT</dt><dd>{{ r.formats }}</dd>
+                <dt>LEVEL</dt><dd>{{ r.level }}</dd>
+                <dt>AROUND</dt><dd>{{ r.age }}</dd>
+              </dl>
+            </button>
+          </sc-for>
+        </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isL3 }}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 8px">
+        <div>
+          <div style="display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 16px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 2px; color: #4A5468">PRODUCT IMAGE · 1 / 4</div>
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px">
+            <span style="height: 64px; border-radius: 9px; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #4A5468"></span>
+            <span style="height: 64px; border-radius: 9px; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #232A36"></span>
+            <span style="height: 64px; border-radius: 9px; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #232A36"></span>
+            <span style="height: 64px; border-radius: 9px; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #232A36"></span>
+          </div>
+        </div>
+        <div>
+          <h1 style="margin: 0; font-weight: 200; font-size: 44px; letter-spacing: -0.5px; line-height: 1.1">{{ p.name }}</h1>
+          <div style="margin-top: 8px; font-size: 14px; color: #7C8597">by {{ p.dev }}</div>
+          <p style="margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #B8C0CE">{{ p.summary }}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px">
+            <sc-for list="{{ p.kws }}" as="k" hint-placeholder-count="5"><span class="kw" style="height: 26px; padding: 0 10px; font-size: 13px; color: {{ k.text }}; background: {{ k.bg }}; box-shadow: {{ k.sh }}">{{ k.label }}</span></sc-for>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px">
+            <a class="rainbow" href="{{ p.devUrl }}" style="height: 40px; padding: 0 20px; font-size: 14px">Visit developer ↗</a>
+            <sc-for list="{{ p.stores }}" as="s" hint-placeholder-count="1"><a class="btn2" href="{{ s.url }}" style="height: 40px">{{ s.label }} ↗</a></sc-for>
+          </div>
+          <div style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.5px; color: #4A5468">We never host downloads · links go out via fullspectra.com/go/{{ p.slug }}</div>
+          <dl class="facts" style="margin: 26px 0 0">
+            <dt>PRICE</dt><dd>{{ p.price }}<span style="display: block; font-size: 12px; color: #7C8597; margin-top: 2px">{{ p.priceNote }}</span></dd>
+            <dt>RUNS ON</dt><dd>{{ p.runs }}</dd>
+            <dt>FORMAT</dt><dd>{{ p.formats }}</dd>
+            <dt>LEVEL</dt><dd><span style="color: #F2E28A">{{ p.level }}</span><span style="display: block; font-size: 12px; color: #7C8597; margin-top: 2px">{{ p.levelWhy }}</span></dd>
+            <dt>AROUND SINCE</dt><dd>{{ p.first }} · last update {{ p.last }}</dd>
+            <dt>INDUSTRY USE</dt><dd>{{ p.industry }}</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 64px; margin-top: 44px">
+        <div>
+          <section class="block">
+            <h2 class="h2">WHY THESE KEYWORDS</h2>
+            <sc-for list="{{ p.kws }}" as="k" hint-placeholder-count="5">
+              <div style="display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px"><span style="color: {{ k.text }}">{{ k.label }}</span><span style="color: #A9B1C0">{{ k.why }}</span></div>
+            </sc-for>
+          </section>
+          <section class="block">
+            <h2 class="h2">DEMOS</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px">
+              <sc-for list="{{ p.demos }}" as="d" hint-placeholder-count="2">
+                <div>
+                  <div style="position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; border-radius: 12px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36">
+                    <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,0.06); box-shadow: inset 0 0 0 1px #3A4354"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2.5 L11.5 7 L4 11.5 Z" fill="#C9D1DF"></path></svg></span>
+                  </div>
+                  <div style="margin-top: 8px; font-size: 14px; color: #D5DBE5">{{ d.title }}</div>
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #6B7487; margin-top: 2px">{{ d.source }}</div>
+                </div>
+              </sc-for>
+            </div>
+          </section>
+          <section class="block">
+            <h2 class="h2">MENTIONS · {{ p.mentionCount }}</h2>
+            <sc-for list="{{ p.mentions }}" as="m" hint-placeholder-count="3">
+              <a class="mention" href="{{ m.url }}">
+                <span><span style="display: block; font-size: 14px; color: #E6EAF2">{{ m.src }}</span><span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #6B7487; margin-top: 3px">{{ m.date }}</span></span>
+                <span><span style="display: block; font-size: 14px; color: #D5DBE5">{{ m.title }}</span><span style="display: block; font-size: 13px; line-height: 1.55; color: #8E97A8; margin-top: 4px">{{ m.note }}</span></span>
+                <span style="color: #6B7487">↗</span>
+              </a>
+            </sc-for>
+          </section>
+          <section class="block">
+            <h2 class="h2">COMMUNITY</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px">
+              <sc-for list="{{ p.places }}" as="c" hint-placeholder-count="3">
+                <a href="{{ c.url }}" style="display: block; padding: 14px 16px; border-radius: 12px; background: linear-gradient(180deg, #171C25, #13171E); box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 0 0 1px {{ c.line }}; opacity: {{ c.op }}">
+                  <span style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #E6EAF2">{{ c.type }}</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 1.5px; color: {{ c.badge }}">{{ c.status }}</span></span>
+                  <span style="display: block; margin-top: 4px; font-size: 12px; color: #7C8597">{{ c.note }}</span>
+                </a>
+              </sc-for>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 16px; font-size: 13px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 1.5px; color: #6B7487">OFFICIAL CHANNELS</span>
+              <sc-for list="{{ p.channels }}" as="h" hint-placeholder-count="4"><a href="{{ h.url }}" style="color: #A9B1C0">{{ h.label }} ↗</a></sc-for>
+            </div>
+            <p style="margin: 16px 0 0; font-size: 14px; line-height: 1.6; color: #A9B1C0">{{ p.community }}</p>
+          </section>
+          <section class="block">
+            <h2 class="h2">USED BY</h2>
+            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #A9B1C0">{{ p.usedBy }}</p>
+          </section>
+        </div>
+        <aside>
+          <section class="block">
+            <h2 class="h2">ALTERNATIVES · SAME SHELF</h2>
+            <sc-for list="{{ p.alts }}" as="x" hint-placeholder-count="3">
+              <div class="mini"><span class="mini-img"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 14px">{{ x.name }}</span><span style="display: block; font-size: 12px; color: #7C8597">{{ x.note }}</span></span></div>
+            </sc-for>
+          </section>
+          <section class="block">
+            <h2 class="h2">RELATED · OTHER CATEGORIES</h2>
+            <sc-for list="{{ p.related }}" as="x" hint-placeholder-count="2">
+              <div class="mini"><span class="mini-img"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 14px">{{ x.name }}</span><span style="display: block; font-size: 12px; color: #7C8597">{{ x.note }}</span></span></div>
+            </sc-for>
+          </section>
+          <section class="block">
+            <h2 class="h2">LINKS</h2>
+            <sc-for list="{{ p.links }}" as="l" hint-placeholder-count="3">
+              <a class="linkrow" href="{{ l.url }}"><span>{{ l.label }}</span><span style="color: #6B7487">↗</span></a>
+            </sc-for>
+          </section>
+          <section class="block">
+            <h2 class="h2">CURATION</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 6px">
+              <span class="badge">{{ p.curated }}</span>
+              <span class="badge">REALITY CHECK · {{ p.reality }}</span>
+            </div>
+            <sc-if value="{{ p.hasDisclosure }}" hint-placeholder-val="{{ true }}">
+              <p style="margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; font-size: 13px; line-height: 1.55; color: #D9CFA0; background: rgba(242,226,138,0.05); box-shadow: inset 0 0 0 1px rgba(242,226,138,0.18)">Disclosure: {{ p.disclosure }}</p>
+            </sc-if>
+          </section>
+        </aside>
+      </div>
+    </sc-if>
+  </div>
+
+  <footer style="border-top: 1px solid #1F2530; background: linear-gradient(180deg, #11151C, #0C0F14)">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 36px 32px 28px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-end">
+      <form onSubmit="{{ noSubmit }}" style="flex: 1 1 520px">
+        <div class="sec" style="margin-bottom: 8px">NEWSLETTER</div>
+        <div style="font-size: 18px; font-weight: 300">New &amp; weird, once a week.</div>
+        <div style="margin-top: 4px; font-size: 13px; color: #9AA3B5">The new tools, free releases and strange experiments we added this week.</div>
+        <div style="display: flex; gap: 8px; margin-top: 14px; max-width: 520px">
+          <input type="email" aria-label="Email address" placeholder="you@studio.com" style="flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,0.5), 0 0 0 1px #262D3A; color: #E6EAF2; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 300">
+          <button type="submit" class="rainbow" style="height: 40px; padding: 0 18px">Subscribe</button>
+        </div>
+      </form>
+      <div style="flex: 0 1 360px">
+        <div class="sec" style="margin-bottom: 8px">SUGGEST NEW</div>
+        <div style="font-size: 18px; font-weight: 300">Know a tool we’re missing?</div>
+        <div style="margin-top: 4px; font-size: 13px; color: #9AA3B5">Send a link. Curators review every suggestion.</div>
+        <a href="#suggest" class="btn2" style="height: 40px; margin-top: 14px; padding: 0 18px">Suggest a tool</a>
+      </div>
+    </div>
+    <div style="max-width: 1320px; margin: 0 auto; padding: 14px 32px 24px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 1px; color: #4A5468; border-top: 1px solid #181D26">
+      <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, EASY TO FIND.</span><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { search: false, level: 0, cat: 'fx', sub: null, sub2: null, item: null, panel: null, sel: { runs: ['macOS'], fmt: [] }, feel: { fx: ['cold', 'spacey'] }, rng: { price: [0, 3], lvl: [0, 3] } };
+  }
+  renderVals() {
+    const T = (s) => s.split(', ').map((x) => { const [name, dev] = x.split(' | '); return { name, dev: dev || '' }; });
+    const C = {
+      ws: { name: 'Workstations', color: '#6FD3FF', desc: 'DAWs, plugin hosts, loopers and patching environments.',
+        intro: 'The places where tracks get built: full DAWs, browser DAWs, plugin hosts, live loopers and modular patching environments. Filter by platform to see what runs on your setup.',
+        hint: 'Filter by platform to see what runs on your setup.',
+        tops: T('Ableton Live | Ableton, Bitwig Studio | Bitwig, PatchWorld | PatchXR'),
+        subs: [
+          ['Full DAWs', 'Complete recording, arranging and mixing environments.', 38, 'Ableton Live | Ableton, Logic Pro | Apple, Bitwig Studio | Bitwig'],
+          ['New & experimental', 'Young or unusual takes on what a DAW can be.', 24, 'Renoise | Renoise, Ossia Score | ossia, Zrythm | Zrythm'],
+          ['Browser DAWs', 'Full workstations that run in a web browser.', 15, 'BandLab | BandLab, Soundtrap | Spotify, openDAW | openDAW'],
+          ['Plugin hosts', 'Lightweight hosts for running and chaining plugins.', 12, 'Gig Performer | Deskew, PatchWork | Blue Cat Audio, Element | Kushview'],
+          ['Grooveboxes', 'All-in-one beat machines with built-in sequencers.', 9, 'Maschine | Native Instruments, Koala Sampler | Marek Bereza, Elastic Drums | Oliver Greschke'],
+          ['Live & looping', 'Performance, looping and jam-first apps.', 19, 'Jambl | Jambl, Loopy Pro | A Tasty Pixel, Ableton Note | Ableton'],
+          ['Modular & patching', 'Visual patching and modular environments.', 17, 'VCV Rack | VCV, Max | Cycling ’74, PatchWorld | PatchXR']
+        ] },
+      in: { name: 'Instruments', color: '#B79CFF', desc: 'Synths, samplers, drum machines and modelled instruments.',
+        intro: 'Everything that turns MIDI into sound: synths, sample-based instruments, drums, hybrids and experiments. Use Feels to separate the realistic from the characterful.',
+        hint: 'Use Feels to separate the realistic from the characterful.',
+        tops: T('Serum | Xfer Records, Diva | u-he, Pianoteq | Modartt'),
+        subs: [
+          ['Synths', 'Instruments that generate sound from oscillators or models.', 0, 'Serum | Xfer Records, Diva | u-he, Pigments | Arturia', [['Wavetable', 46, 'Synths that scan through wavetables.'], ['Analog-style', 72, 'Subtractive synths modelled on classic hardware.'], ['FM & additive', 21, 'Frequency modulation and summed partials.'], ['Granular', 12, 'Synths built from tiny grains of sound.'], ['Physical modelling', 14, 'Synths that simulate real vibrating objects.'], ['Modular synths', 18, 'Patchable synths built from modules.']]],
+          ['Sample-based', 'Instruments built on recorded audio.', 0, 'Kontakt | Native Instruments, Keyscape | Spectrasonics, LABS | Spitfire', [['Samplers', 34, 'Play and mangle your own samples.'], ['Pianos & keys', 27, 'Sampled pianos, electric pianos and organs.'], ['Orchestral', 31, 'Strings, brass, woodwinds and ensembles.'], ['Guitars & bass', 15, 'Sampled guitars and basses.'], ['Vocals & choirs', 9, 'Sampled voices, choirs and vocal phrases.']]],
+          ['Drums & percussion', 'Drum kits, drum samplers and drum synths.', 0, 'Superior Drummer 3 | Toontrack, Battery | Native Instruments, Microtonic | Sonic Charge', [['Drum kits', 21, 'Sampled acoustic and electronic kits, ready to play.'], ['Drum samplers', 16, 'Engines for loading and shaping your own drum sounds.'], ['Drum synths', 8, 'Drums generated from synthesis.']]],
+          ['Hybrid', 'Instruments that combine samples and synthesis.', 11, 'Omnisphere | Spectrasonics, Phase Plant | Kilohearts, Avenger | Vengeance Sound'],
+          ['Experimental', 'Sound generation outside conventional synthesis: neural and AI instruments and stranger methods.', 13, '[Neural synth] | [Developer], [AI timbre instrument] | [Developer], [Chaotic oscillator] | [Developer]']
+        ] },
+      fx: { name: 'Effects', color: '#FF8FC0', desc: 'Processors for audio and MIDI, from clean to wild.',
+        intro: 'Tools that shape audio or MIDI after it is made, from reverb and saturation to spectral processing and MIDI generators. Clean, coloured and plain strange options sit on the same shelf.',
+        hint: 'Clean, coloured and plain strange options sit on the same shelf.',
+        tops: T('Pro-Q 4 | FabFilter, Supermassive | Valhalla DSP, Decapitator | Soundtoys'),
+        subs: [
+          ['Reverb', 'Rooms, halls, plates and impossible spaces.', 61, 'Supermassive | Valhalla DSP, VintageVerb | Valhalla DSP, Pro-R 2 | FabFilter'],
+          ['Delay', 'Echoes from clean digital to worn tape.', 44, 'EchoBoy | Soundtoys, Timeless 3 | FabFilter, Replika | Native Instruments'],
+          ['Saturation & distortion', 'Warmth, grit and outright destruction.', 58, 'Decapitator | Soundtoys, Saturn 2 | FabFilter, Trash | iZotope'],
+          ['Dynamics', 'Compressors, limiters, gates and transient shapers.', 49, 'Pro-C 2 | FabFilter, Pro-L 2 | FabFilter, OTT | Xfer Records'],
+          ['EQ & filter', 'Tone shaping, from surgical to musical.', 40, 'Pro-Q 4 | FabFilter, Pultec EQP-1A | UA, Volcano 3 | FabFilter'],
+          ['Modulation', 'Chorus, phaser, flanger and other movement.', 27, 'PhaseMistress | Soundtoys, Space Modulator | Valhalla DSP, MicroShift | Soundtoys'],
+          ['Pitch & vocal', 'Tuning, harmonising and voice processing.', 22, 'Melodyne | Celemony, Auto-Tune Pro | Antares, Little AlterBoy | Soundtoys'],
+          ['Spectral & granular', 'Effects that work on frequencies or tiny grains.', 18, 'Portal | Output, Emergence | Daniel Gergely, Fracture | Glitchmachines'],
+          ['Multi-FX', 'Several processors combined in one plugin.', 15, 'ShaperBox 3 | Cableguys, Effectrix 2 | Sugar Bytes, Snap Heap | Kilohearts'],
+          ['Lo-fi & degrade', 'Wobble, noise and bit loss on purpose.', 23, 'RC-20 Retro Color | XLN Audio, Lossy | Goodhertz, SketchCassette | Aberrant DSP'],
+          ['MIDI tools', 'Generators, arpeggiators and chord helpers.', 31, 'Scaler 2 | Plugin Boutique, Captain Chords | Mixed In Key, Cthulhu | Xfer Records']
+        ] },
+      ut: { name: 'Utilities', color: '#8EEBCB', desc: 'Meters, routing, sample tools and stem splitters.',
+        intro: 'The helpers around the music: meters, routing, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.',
+        hint: 'Most of these don’t change your sound, they save time.',
+        tops: T('SPAN | Voxengo, Loopback | Rogue Amoeba, RipX DAW | Hit’n’Mix'),
+        subs: [
+          ['Metering & analysis', 'Loudness, spectrum and phase readouts.', 26, 'Insight 2 | iZotope, SPAN | Voxengo, Loudness Meter 2 | Youlean'],
+          ['Routing', 'Audio and MIDI routing between apps and devices.', 9, 'Loopback | Rogue Amoeba, BlackHole | Existential Audio, Audio Hijack | Rogue Amoeba'],
+          ['Sample management', 'Browsers and organisers for sample libraries.', 11, 'Sononym | Sononym, Atlas 2 | Algonaut, Sample Manager | ADSR'],
+          ['Plugin managers', 'Install, update and organise your plugins.', 6, 'Native Access | Native Instruments, Software Center | Arturia, Product Portal | iZotope'],
+          ['Stem separation', 'Split mixes into vocals, drums, bass and more.', 13, 'RipX DAW | Hit’n’Mix, Demucs | Meta (open source), Ultimate Vocal Remover | open source'],
+          ['Mastering assistants', 'Guided or automatic mastering.', 10, 'Ozone | iZotope, LANDR Mastering | LANDR, Master Plan | Musician on a Mission']
+        ] },
+      ty: { name: 'Toys', color: '#F2E28A', desc: 'Musical toys, games, VR worlds and generative pieces.',
+        intro: 'Software made for play and exploration rather than finished tracks: musical toys, music games, VR worlds and generative pieces. Many of them are free and run in the browser.',
+        hint: 'Many of them are free and run in the browser.',
+        tops: T('Chrome Music Lab | Google, Blob Opera | Google Arts & Culture, Bloom | Opal'),
+        subs: [
+          ['Musical toys', 'Small instruments made for play.', 34, 'Chrome Music Lab | Google, Blob Opera | Google Arts & Culture, Patatap | Jono Brandel'],
+          ['Music games', 'Games where music is the mechanic.', 12, 'Beat Saber | Beat Games, Fuser | Harmonix, Rhythm Doctor | 7th Beat Games'],
+          ['VR & XR worlds', 'Immersive spaces for making or exploring sound.', 9, 'Electronauts | Survios, Virtuoso | Really Interactive, LyraVR | Lyra'],
+          ['Generative pieces', 'Self-playing systems and endless music.', 15, 'Bloom | Opal, Endel | Endel, Generative.fm | Alex Bainter']
+        ] },
+      co: { name: 'Code', color: '#FFB98F', desc: 'Live coding, audio languages, frameworks and AI models.',
+        intro: 'Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web audio libraries and AI music models. Most are free or open source.',
+        hint: 'Most of these are free or open source.',
+        tops: T('Strudel | Strudel, SuperCollider | SuperCollider, Stable Audio Open | Stability AI'),
+        subs: [
+          ['Live coding', 'Write and change music as it plays.', 14, 'Strudel | Strudel, Sonic Pi | Sam Aaron, TidalCycles | Tidal'],
+          ['Audio languages', 'Programming languages built for sound synthesis.', 11, 'SuperCollider | SuperCollider, Csound | Csound, Faust | GRAME'],
+          ['Plugin & app frameworks', 'Toolkits for building your own plugins and apps.', 9, 'JUCE | JUCE, iPlug2 | iPlug2, nih-plug | open source'],
+          ['Web audio libraries', 'Libraries for sound and music in the browser.', 12, 'Tone.js | open source, Elementary Audio | Elementary, Web Audio Modules | WAM'],
+          ['AI music models', 'Models you can run or build on to generate or transform audio.', 18, 'Stable Audio Open | Stability AI, MusicGen | Meta, RAVE | IRCAM']
+        ] }
+    };
+    Object.keys(C).forEach((k) => C[k].subs.forEach((x) => { if (x[4]) x[2] = x[4].reduce((t, y) => t + y[1], 0); }));
+    // ---- colours
+    const GC = { runs: '#6FD3FF', fmt: '#B79CFF', price: '#8EEBCB', lvl: '#F2E28A' };
+    const KC = { cold: '#8FD6FF', spacey: '#9FB6FF', transparent: '#D7DDE8', lush: '#D3C3FF', dark: '#A3A8FF', bright: '#F2E28A', warm: '#FFB98F', gritty: '#FFA38F', glitchy: '#F2E28A', 'lo-fi': '#E3C9A3', experimental: '#8EEBCB', 'cheap-but-special': '#D7DDE8', playful: '#FFB3D1', modular: '#8EEBCB', collaborative: '#9FE3FF', immersive: '#B79CFF', audiovisual: '#FF8FC0', 'beginner-friendly': '#F2E28A', 'loop-based': '#FFB98F', 'scale-locked': '#8FD6FF', minimal: '#D7DDE8', generative: '#8EEBCB' };
+    const SPEC = ['#6FD3FF', '#9FB6FF', '#B79CFF', '#FF8FC0', '#FFB98F', '#F2E28A', '#8EEBCB'];
+    const kcol = (k) => KC[k] || SPEC[k.split('').reduce((t, ch) => t + ch.charCodeAt(0), 0) % SPEC.length];
+    const tint = (col, on) => on === false
+      ? { text: '#9AA3B5', bg: '#161B23', sh: 'inset 0 0 0 1px #262D3A' }
+      : { text: col, bg: col + '0D', sh: 'inset 0 0 0 1px ' + col + '2E' };
+    const kw = (k, why) => Object.assign({ label: k, why: why || '' }, tint(kcol(k)));
+
+    // ---- listings (PatchWorld and Jambl from approved listings; others are placeholders)
+    const P = {
+      patchworld: { slug: 'patchworld', name: 'PatchWorld', dev: 'PatchXR', devUrl: 'https://patchxr.com/',
+        summary: 'A VR-first, no-code modular environment for building instruments, looping, performing and making reactive audiovisual worlds, alone or together in multiplayer. You patch blocks with your hands, jam with people in the same world, and connect out to Ableton Live, MIDI, OSC and Ableton Link.',
+        kws: [['modular', 'Patch-based building from blocks; its roots are in modular music.'], ['collaborative', 'Real-time multiplayer jamming and building, which press coverage calls its main strength.'], ['immersive', '3D spatial audio, VR and mixed reality using your real room.'], ['audiovisual', 'Reactive visuals, VJ effects and worlds alongside the music.'], ['playful', 'Physics, games and toy-like worlds, still deep enough for production.']],
+        price: '$29.99', priceNote: 'Free demo · in-app purchases', runs: 'VR (Meta Quest, Pico, Steam PC VR) · Desktop via Steam', formats: 'Standalone',
+        level: 'Intermediate', levelWhy: 'Easy to jam in ready-made worlds; building your own patches and worlds takes real learning.',
+        first: 'Jul 2022', last: '2026', industry: 'None found',
+        demos: [{ title: '[Official walkthrough to add]', source: 'PATCHXR · YOUTUBE' }, { title: '[Independent demo to add]', source: 'YOUTUBE' }],
+        mentions: [
+          { src: 'CDM', date: '', title: 'PatchWorld shows power of multiplayer VR music, integrates with Ableton Live', note: 'Argues multiplayer is what makes VR worth it as a music tool.', url: 'https://cdm.link/patchworld-multiplayer-vr-music-integrates-with-ableton-live/' },
+          { src: 'MusicRadar', date: '', title: 'I tried making music in VR and I’m never going back', note: 'A first-hand feature on 18 months of making music in VR, with PatchWorld at the centre.', url: 'https://www.musicradar.com/music-tech/its-disorienting-impractical-and-slightly-dystopian-but-its-like-nothing-ive-ever-done-before-i-tried-making-music-in-vr-and-im-never-going-back' },
+          { src: 'MIXED', date: '2022', title: 'Patchworld: Trippy jam sessions with friends', note: 'Launch preview: 200+ modules, hand interaction, MIDI and OSC.', url: 'https://mixed-news.com/en/patchworld-trippy-jam-sessions-with-friends-for-meta-quest-pc-vr/' },
+          { src: 'UploadVR', date: '2022', title: 'PatchWorld headed to Quest', note: 'Confirms the July 2022 Quest release.', url: 'https://www.uploadvr.com/patchworld-headed-to-quest-next-week/' },
+          { src: 'Bonedo', date: 'DE', title: 'PatchXR PatchWorld: VR music studio similar to Max for Live', note: 'Compares PatchWorld with Max for Live.', url: 'https://www.bonedo.de/artikel/patchxr-patchworld-vr-musik-studio-aehnlich-wie-max-for-live' }
+        ],
+        community: '[Reddit sentiment summary goes here after the v2 social sweep.]',
+        places: [['Discord', 'official', 'Support, workshops, live jams and PatchMaker beta access.', 'https://discord.gg/gwMVhKWxbr'], ['Community page', 'official', 'Community creations and events on patchxr.com.', 'https://patchxr.com/community/'], ['Forum', 'none found', '', ''], ['Subreddit', 'none found', '', '']],
+        channels: [['YouTube', 'https://www.youtube.com/@patchxr'], ['Instagram', 'https://www.instagram.com/patchworld_vr/'], ['Facebook', 'https://www.facebook.com/patch.xr/'], ['X', 'https://twitter.com/patchworld_'], ['Twitch', 'https://www.twitch.tv/patchxr']],
+        usedBy: 'No sourced use by notable producers found. PatchXR runs invited artist residencies, which don’t count as industry use.',
+        alts: [['Max', 'Cycling ’74 · shares modular'], ['VCV Rack', 'VCV · shares modular'], ['Pure Data', 'Open source · shares modular']],
+        related: [['Electronauts', 'Toys › VR & XR worlds · immersive, playful'], ['Chrome Music Lab', 'Toys › Musical toys · playful']],
+        links: [['Developer', 'https://patchxr.com/'], ['Steam', 'https://store.steampowered.com/app/2235310/PatchWorld/'], ['Meta Quest store', 'https://www.meta.com/en-gb/experiences/patchworld-make-music-together-in-vr/3715150718552632/'], ['Pico store', 'https://store-global.picoxr.com/global/detail/1/7195596911028568070']],
+        stores: [['Steam', 'https://store.steampowered.com/app/2235310/PatchWorld/']],
+        curated: 'CURATED BY GAD · 6 DEC 2026', reality: 'HIGH',
+        disclosure: 'Fullspectra’s founder, Gad Baruch Hinkis, is credited as a contributor to PatchWorld.' },
+      jambl: { slug: 'jambl', name: 'Jambl', dev: 'Jambl GmbH', devUrl: 'https://www.jambl.app/',
+        summary: 'A mobile beat maker where you tap and swipe to build loops while the engine keeps everything in key and in the groove, so you can make something musical with no experience. It also cuts music videos to your beat and lets phones jam together over Ableton Link.',
+        kws: [['playful', 'Gesture- and tap-based, designed to feel like play.'], ['beginner-friendly', 'No theory or experience needed.'], ['loop-based', 'Built around a smart looper system.'], ['scale-locked', 'The engine keeps taps in key and on the groove.'], ['collaborative', 'Local multiplayer through Ableton Link, plus remixing other users’ sessions.']],
+        price: 'Freemium', priceNote: 'Free download · subscriptions from $7.99/week (US App Store)', runs: 'iOS / iPadOS · Android', formats: 'Standalone',
+        level: 'Beginner', levelWhy: 'No experience needed; the engine keeps you in key and in time.',
+        first: 'Jun 2017', last: 'Jul 2026', industry: 'None found',
+        demos: [{ title: '[Official walkthrough to add]', source: 'YOUTUBE' }, { title: '[Independent demo to add]', source: 'YOUTUBE' }],
+        mentions: [
+          { src: 'homeandsmart.de', date: 'DE', title: 'Jambl app feature', note: 'Explains the jam-packs, automatic video edits and Ableton Link sync.', url: 'https://www.homeandsmart.de/jambl' },
+          { src: 'Product Hunt', date: '', title: 'Jambl', note: 'User reviews: fun and easy, with some early bugs and loop-management niggles.', url: 'https://www.producthunt.com/products/jambl' }
+        ],
+        community: '[Reddit sentiment summary goes here after the v2 social sweep.]',
+        places: [['Discord', 'none found', '', ''], ['Forum', 'none found', '', ''], ['Subreddit', 'none found', '', '']],
+        channels: [['Instagram', 'https://www.instagram.com/jambl_beats/'], ['Facebook', 'https://www.facebook.com/jamblitup/'], ['YouTube', 'https://www.youtube.com/channel/UCvh0yoatGLh_a2xRdnP9XOg'], ['SoundCloud', 'http://soundcloud.com/jambl']],
+        usedBy: 'No sourced use by notable producers found.',
+        alts: [['Loopy Pro', 'A Tasty Pixel · shares loop-based'], ['Ableton Note', 'Ableton · shares loop-based'], ['[Another mobile looper]', '[shares playful]']],
+        related: [['Chrome Music Lab', 'Toys › Musical toys · playful'], ['Blob Opera', 'Toys › Musical toys · playful']],
+        links: [['Developer', 'https://www.jambl.app/'], ['App Store', 'https://apps.apple.com/app/id1125826534']],
+        stores: [['App Store', 'https://apps.apple.com/app/id1125826534']],
+        curated: 'CURATED BY GAD · 6 DEC 2026', reality: 'HIGH',
+        disclosure: 'Jambl was founded by Fullspectra’s founder, Gad Baruch Hinkis.' }
+    };
+    const R = {
+      'Reverb': [
+        { name: 'Supermassive', dev: 'Valhalla DSP', summary: 'A free reverb and delay built for huge, washy spaces and long feedback.', kws: ['cold', 'spacey', 'lush'], runs: 'macOS · Windows', formats: '[formats]', level: '[level]', price: 'Free', age: '[since] · [last update]', coverage: '[n] DEMOS · [n] MENTIONS' },
+        { name: 'VintageVerb', dev: 'Valhalla DSP', summary: 'An algorithmic reverb modelled on the colour of classic hardware units.', kws: ['warm', 'gritty'], runs: 'macOS · Windows', formats: '[formats]', level: '[level]', price: '[price]', age: '[since] · [last update]', coverage: '[n] DEMOS · [n] MENTIONS' },
+        { name: '[Granular freeze verb]', dev: '[Indie developer]', summary: '[One or two sentences in our words.]', kws: ['cold', 'experimental'], runs: '[platforms]', formats: '[formats]', level: 'Expert', price: '[price]', age: '[since]', coverage: '[n] DEMOS · [n] MENTIONS' }
+      ],
+      'Modular & patching': [
+        { slug: 'patchworld' },
+        { name: 'Max', dev: 'Cycling ’74', summary: 'A visual programming environment for audio, MIDI and media.', kws: ['modular'], runs: 'macOS · Windows', formats: 'Standalone', level: 'Expert', price: '[price]', age: '[since]', coverage: '[n] DEMOS · [n] MENTIONS' },
+        { name: 'Pure Data', dev: 'Open source', summary: 'An open-source visual patching language for audio.', kws: ['modular'], runs: 'macOS · Windows · Linux', formats: 'Standalone', level: 'Expert', price: 'Free', age: '[since]', coverage: '[n] DEMOS · [n] MENTIONS' }
+      ],
+      'Live & looping': [ { slug: 'jambl' } ]
+    };
+    const st = this.state, c = C[st.cat];
+    const go = (patch) => () => this.setState(Object.assign({ panel: null }, patch));
+    const fmtCount = (n) => n + ' products';
+
+    // ---- filters
+    const opts = {
+      runs: ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web browser', 'VR'],
+      fmt: ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone']
+    };
+    const toggleOpt = (k, v) => () => {
+      const cur = st.sel[k], next = cur.indexOf(v) >= 0 ? cur.filter((x) => x !== v) : cur.concat([v]);
+      this.setState({ sel: Object.assign({}, st.sel, { [k]: next }) });
+    };
+    const mkOpts = (k) => opts[k].map((v) => { const on = st.sel[k].indexOf(v) >= 0; return { label: v, pressed: on ? 'true' : 'false', box: on ? GC[k] : 'none', toggle: toggleOpt(k, v) }; });
+    const checks = [{ label: 'Runs on', caps: 'RUNS ON', options: mkOpts('runs') }, { label: 'Format', caps: 'FORMAT', options: mkOpts('fmt') }];
+    const FEELS = {
+      ws: ['playful', 'minimal', 'modular', 'experimental', 'loop-based', 'collaborative', 'immersive', 'linear', 'generative', 'hardware-like'],
+      in: ['warm', 'cold', 'gritty', 'lush', 'glassy', 'aggressive', 'vintage', 'realistic', 'evolving', 'lo-fi', 'experimental', 'playful'],
+      fx: ['cold', 'spacey', 'transparent', 'lush', 'dark', 'bright', 'warm', 'gritty', 'glitchy', 'lo-fi', 'experimental', 'cheap-but-special'],
+      ut: ['minimal', 'visual', 'automatic', 'hands-on', 'lightweight', 'detailed'],
+      ty: ['playful', 'generative', 'social', 'meditative', 'chaotic', 'immersive', 'educational'],
+      co: ['experimental', 'generative', 'minimal', 'live', 'real-time', 'low-level', 'high-level', 'playful']
+    };
+    const curFeel = st.feel[st.cat] || [];
+    const toggleFeel = (v) => () => {
+      const next = curFeel.indexOf(v) >= 0 ? curFeel.filter((x) => x !== v) : curFeel.concat([v]);
+      this.setState({ feel: Object.assign({}, st.feel, { [st.cat]: next }) });
+    };
+    const feels = FEELS[st.cat].map((v) => { const on = curFeel.indexOf(v) >= 0; return Object.assign({ label: v, pressed: on ? 'true' : 'false', toggle: toggleFeel(v) }, tint(kcol(v), on)); });
+    const showFeels = st.level === 2;
+    const activeFeels = showFeels ? curFeel.map((v) => Object.assign({ label: v, remove: toggleFeel(v) }, tint(kcol(v)))) : [];
+
+    const STOPS = { price: ['Free', '$25', '$50', '$100', '$250', '$500+'], lvl: ['Beginner', 'Intermediate', 'Advanced', 'Expert'] };
+    const full = (k) => [0, STOPS[k].length - 1];
+    const rangeText = (k) => {
+      const s = STOPS[k], [a, b] = st.rng[k], n = s.length;
+      if (a === 0 && b === n - 1) return null;
+      if (a === b) return k === 'price' && a === 0 ? 'Free only' : s[a];
+      if (k === 'price') {
+        if (a === 0) return 'Up to ' + s[b];
+        if (b === n - 1) return s[a] + ' and up';
+      }
+      return s[a] + '–' + s[b];
+    };
+    const GRAD = { price: ['#4FD8C8', '#B79CFF'], lvl: ['#7EE08A', '#F2E28A', '#FF7F7F'] };
+    const hx = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    const at = (cols, t) => {
+      const seg = (cols.length - 1) * t, i = Math.min(Math.floor(seg), cols.length - 2), f = seg - i, a1 = hx(cols[i]), b1 = hx(cols[i + 1]);
+      return '#' + a1.map((v, j) => Math.round(v + (b1[j] - v) * f).toString(16).padStart(2, '0')).join('');
+    };
+    const gradCss = (k) => 'linear-gradient(90deg, ' + GRAD[k].join(', ') + ')';
+    const midCol = (k) => { const n = STOPS[k].length - 1, [a, b] = st.rng[k]; return at(GRAD[k], (a + b) / 2 / n); };
+    const mkSlider = (k, label, anyText) => {
+      const s = STOPS[k], n = s.length, [a, b] = st.rng[k], p = (i) => (i / (n - 1) * 100).toFixed(3) + '%';
+      return {
+        label, caps: label.toUpperCase(), value: rangeText(k) || anyText, color: GC[k],
+        grad: gradCss(k), clipL: p(a), clipR: ((n - 1 - b) / (n - 1) * 100).toFixed(3) + '%',
+        minCol: at(GRAD[k], a / (n - 1)), maxCol: at(GRAD[k], b / (n - 1)), valColor: rangeText(k) ? midCol(k) : '#9AA3B5', lo: s[0], hi: s[n - 1],
+        fillL: p(a), fillW: ((b - a) / (n - 1) * 100).toFixed(3) + '%', minPos: p(a), maxPos: p(b),
+        stops: s.map((lab, i) => ({
+          label: lab, pos: p(i), color: i >= a && i <= b ? '#C9D1DF' : '#4A5468',
+          set: () => {
+            let na = a, nb = b;
+            if (i < a) na = i; else if (i > b) nb = i; else if (i - a <= b - i) na = i; else nb = i;
+            this.setState({ rng: Object.assign({}, st.rng, { [k]: [na, nb] }) });
+          }
+        }))
+      };
+    };
+    const sliders = [mkSlider('price', 'Price', 'Any price'), mkSlider('lvl', 'Level', 'All levels')];
+    const active = [];
+    ['runs', 'fmt'].forEach((k) => st.sel[k].forEach((v) => active.push(Object.assign({ label: v, remove: toggleOpt(k, v) }, tint(GC[k])))));
+    ['price', 'lvl'].forEach((k) => {
+      const t = rangeText(k);
+      if (t) active.push(Object.assign({ label: t, remove: () => this.setState({ rng: Object.assign({}, st.rng, { [k]: full(k) }) }) }, tint(midCol(k))));
+    });
+    const anyFilters = active.length > 0, anyFeels = activeFeels.length > 0, anyActive = anyFilters || anyFeels;
+
+    // ---- library
+    const sum = (cc) => cc.subs.reduce((t, x) => t + x[2], 0);
+    const cats = Object.keys(C).map((k) => {
+      const is = {}; Object.keys(C).forEach((j) => { is[j] = j === k; });
+      return { is, name: C[k].name, desc: C[k].desc, count: fmtCount(sum(C[k])), tops: C[k].tops, pick: go({ level: 1, cat: k, sub: null, sub2: null, item: null }) };
+    });
+    const subs = c.subs.map((x) => ({ name: x[0], desc: x[1], count: fmtCount(x[2]), tops: T(x[3]), pick: go({ level: 2, sub: x[0], sub2: null, item: null }) }));
+    const subRow = c.subs.find((x) => x[0] === st.sub);
+    const fromP = (q) => ({ slug: q.slug, name: q.name, dev: q.dev, summary: q.summary, kws: q.kws.map((x) => x[0]), runs: q.runs, formats: q.formats, level: q.level, price: q.price, age: 'Since ' + q.first + ' · updated ' + q.last, coverage: q.demos.length + ' DEMO SLOTS · ' + q.mentions.length + ' MENTIONS' });
+    const placeholder = [1, 2, 3].map((i) => ({ name: '[Tool ' + i + ' in ' + (st.sub2 || st.sub || '') + ']', dev: '[Developer]', summary: '[One or two sentences in our words.]', kws: [], runs: '[platforms]', formats: '[formats]', level: '[level]', price: '[price]', age: '[since]', coverage: '[n] DEMOS · [n] MENTIONS' }));
+    const rows = st.sub ? (R[st.sub2] || R[st.sub] || placeholder).map((r) => (r.slug && !r.name ? fromP(P[r.slug]) : r)) : [];
+    const results = rows.map((r) => Object.assign({}, r, { kws: r.kws.map((k) => kw(k)), open: go({ level: 3, item: r.slug || r.name }) }));
+
+    // ---- listing page
+    const generic = (name) => {
+      const r = rows.find((x) => x.name === name) || {};
+      return { slug: (name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-'), name, dev: r.dev || '[Developer]', devUrl: '#', summary: r.summary || '', kws: (r.kws || []).map((k) => [k, '[Why this keyword, from the listing.]']),
+        price: r.price || '[price]', priceNote: '', runs: r.runs || '', formats: r.formats || '', level: r.level || '[level]', levelWhy: '[One-line reason.]', first: '[since]', last: '[last update]', industry: '[status]',
+        demos: [{ title: '[Demo]', source: 'YOUTUBE' }, { title: '[Demo]', source: 'YOUTUBE' }], mentions: [{ src: '[Publication]', date: '', title: '[Headline]', note: '[One line in our words.]', url: '#' }],
+        community: '[Community summary.]', places: [['Discord', 'official', '[from developer site]', '#'], ['Forum', 'none found', '', ''], ['Subreddit', 'unofficial', '[r/…]', '#']], channels: [['YouTube', '#'], ['Instagram', '#']], usedBy: '[Sourced uses, or “none found”.]', alts: [['[Alternative]', '[shares keywords]']], related: [['[Related tool]', '[category · shared keywords]']], links: [['Developer', '#']], stores: [], curated: 'NOT YET LISTED · PLACEHOLDER', reality: '—', disclosure: '' };
+    };
+    const raw = st.level === 3 ? (P[st.item] || generic(st.item)) : null;
+    const p = raw ? Object.assign({}, raw, {
+      kws: raw.kws.map((x) => kw(x[0], x[1])),
+      alts: raw.alts.map((x) => ({ name: x[0], note: x[1] })), related: raw.related.map((x) => ({ name: x[0], note: x[1] })),
+      links: raw.links.map((x) => ({ label: x[0], url: x[1] })), stores: raw.stores.map((x) => ({ label: x[0], url: x[1] })),
+      mentionCount: String(raw.mentions.length), hasDisclosure: !!raw.disclosure,
+      places: raw.places.map((x) => { const none = x[1] === 'none found'; return { type: x[0], status: x[1].toUpperCase(), note: none ? 'Nothing found yet' : x[2], url: x[3] || '#', op: none ? '0.5' : '1', badge: x[1] === 'official' ? '#8EEBCB' : '#6B7487', line: x[1] === 'official' ? '#8EEBCB33' : '#232A36' }; }),
+      channels: raw.channels.map((x) => ({ label: x[0], url: x[1] }))
+    }) : { name: '', dev: '', summary: '', kws: [], demos: [], mentions: [], alts: [], related: [], links: [], stores: [], hasDisclosure: false, places: [], channels: [] };
+
+    const total = Object.keys(C).reduce((t, k) => t + sum(C[k]), 0);
+    const kidsRaw = (subRow && subRow[4]) || [];
+    const kidRow = kidsRaw.find((x) => x[0] === st.sub2);
+    const kids = kidsRaw.map((x) => { const on = st.sub2 === x[0]; return { name: x[0], desc: x[2], count: String(x[1]), countLong: x[1] + ' products', current: on ? 'page' : 'false', color: on ? c.color : '#9AA3B5', line: on ? 'inset 0 -1px 0 ' + c.color : 'none', pick: go({ level: 2, sub2: x[0], item: null }) }; });
+    const crumbs = [];
+    if (st.level >= 1) crumbs.push({ label: 'LIBRARY', go: go({ level: 0, sub: null, sub2: null, item: null }) });
+    if (st.level >= 2) crumbs.push({ label: c.name.toUpperCase(), go: go({ level: 1, sub: null, sub2: null, item: null }) });
+    if ((st.level === 2 && st.sub2) || st.level === 3) crumbs.push({ label: (st.sub || '').toUpperCase(), go: go({ level: 2, sub2: null, item: null }) });
+    if (st.level === 3 && st.sub2) crumbs.push({ label: st.sub2.toUpperCase(), go: go({ level: 2, item: null }) });
+    const title = st.level === 0 ? 'Library' : st.level === 1 ? c.name : (st.sub2 || st.sub);
+    const intro = st.level === 0
+      ? 'A curated library of ' + total + ' music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.'
+      : st.level === 1 ? c.intro
+      : kidRow ? kidRow[2] + ' Part of ' + st.sub + '.'
+      : (subRow ? subRow[1] : '') + ' ' + c.hint;
+    const headIcon = {}; Object.keys(C).forEach((k) => { headIcon[k] = st.level > 0 && st.cat === k; });
+    const nav = {};
+    Object.keys(C).forEach((k) => {
+      const on = st.level > 0 && st.cat === k;
+      nav[k] = { color: on ? C[k].color : '#C9D1DF', line: on ? 'inset 0 -2px 0 ' + C[k].color : 'none', current: on ? 'page' : 'false' };
+    });
+    return {
+      nav, checks, feels, sliders, active, anyActive, activeCount: anyFilters ? String(active.length) : '',
+      activeFeels, anyFeels, showFeels, feelCount: anyFeels ? String(activeFeels.length) : '',
+      showFilterBtns: st.level < 3,
+      anyPanel: !!st.panel, closePanels: () => this.setState({ panel: null }),
+      panelOpen: st.panel === 'filters', panelExpanded: st.panel === 'filters' ? 'true' : 'false',
+      feelsOpen: st.panel === 'feels', feelsExpanded: st.panel === 'feels' ? 'true' : 'false',
+      togglePanel: () => this.setState({ panel: st.panel === 'filters' ? null : 'filters' }),
+      toggleFeels: () => this.setState({ panel: st.panel === 'feels' ? null : 'feels' }),
+      clearFeels: () => this.setState({ feel: Object.assign({}, st.feel, { [st.cat]: [] }) }),
+      clearFilters: () => this.setState({ sel: { runs: [], fmt: [] }, rng: { price: full('price'), lvl: full('lvl') } }),
+      clearAll: () => this.setState({ sel: { runs: [], fmt: [] }, feel: {}, rng: { price: full('price'), lvl: full('lvl') } }),
+      searchOpen: !!st.search, searchClosed: !st.search, searchExpanded: st.search ? 'true' : 'false', searchLabel: st.search ? 'Close search' : 'Search',
+      toggleSearch: () => this.setState({ search: !st.search }),
+      showTree: st.level > 0, crumbs, kids, hasKids: kids.length > 0, showKidTiles: st.level === 2 && kids.length > 0 && !st.sub2,
+      shelfCaps: (st.sub || '').toUpperCase(), shelfLower: (st.sub || '').toLowerCase(), shelfCount: subRow ? String(subRow[2]) : '',
+      allCurrent: st.sub2 ? 'false' : 'page', allColor: st.sub2 ? '#9AA3B5' : c.color, allLine: st.sub2 ? 'none' : 'inset 0 -1px 0 ' + c.color,
+      showTree3: st.level >= 2 && kids.length > 0, tree3Indent: (40 + Math.max(0, c.subs.findIndex((x) => x[0] === st.sub)) * 0) + 'px', goShelfAll: go({ level: 2, sub2: null, item: null }),
+      subNav: c.subs.map((x) => { const on = st.level >= 2 && st.sub === x[0]; return { name: x[0], pick: go({ level: 2, sub: x[0], sub2: null, item: null }), color: on ? c.color : '#9AA3B5', line: on ? 'inset 0 -1px 0 ' + c.color : 'none', current: on ? 'page' : 'false' }; }),
+      noSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); },
+      isL0: st.level === 0, isL1: st.level === 1, isL2: st.level === 2, isL3: st.level === 3, notL3: st.level !== 3,
+      showCat: st.level >= 1, showSub: st.level >= 2,
+      cat: { name: c.name, color: c.color, caps: c.name.toUpperCase() }, subCaps: (st.sub || '').toUpperCase(),
+      title, intro, headIcon, cats, subs, results, p,
+      resultCount: results.length + (results.length === 1 ? ' tool' : ' tools'),
+      goHome: go({ level: 0, sub: null, sub2: null, item: null }), goCat: go({ level: 1, sub: null, sub2: null, item: null }), goShelf: go({ level: 2, item: null }),
+      pickWs: go({ level: 1, cat: 'ws', sub: null, sub2: null, item: null }), pickIn: go({ level: 1, cat: 'in', sub: null, sub2: null, item: null }), pickFx: go({ level: 1, cat: 'fx', sub: null, sub2: null, item: null }), pickUt: go({ level: 1, cat: 'ut', sub: null, sub2: null, item: null }), pickTy: go({ level: 1, cat: 'ty', sub: null, sub2: null, item: null }), pickCo: go({ level: 1, cat: 'co', sub: null, sub2: null, item: null })
+    };
+  }
+}
+</script>
+</body>
+</html>

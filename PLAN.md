@@ -1,0 +1,206 @@
+# Fullspectra — build plan
+
+_Phase 0 · 6 Dec 2026 · status: **waiting for Gad's answers** (see §2)._
+
+## Progress
+| Phase | Status |
+|---|---|
+| 0 — Plan | ✅ this doc, waiting for answers |
+| 1 — Foundations | not started |
+| 2 — Browse | not started |
+| 3 — Listing page | not started |
+| 4 — Search, feed, polish | not started |
+
+---
+
+## 1. The product in 10 lines
+1. Fullspectra is a curated library of music software: DAWs, instruments, effects, utilities, toys and code (incl. AI models).
+2. You browse it two ways: **what a tool is** (Category › Shelf › Sub-shelf, max 3 levels) and **what it feels like** (per-category keywords, "Feels").
+3. Each layer is its own grid (Thomann-style); only the bottom layer is a filterable list of tools.
+4. Filters answer "will it work for me?" (Runs on, Format, Price, Level); Feels answer "is it my kind of thing?".
+5. Every listing gathers demos, press mentions, community links, stores and *sourced* "used by" in one page.
+6. It's a guide, not a store: no downloads, every outbound link goes through `/go/<slug>` so clicks are counted.
+7. A "new & weird" feed (and weekly newsletter) surfaces vibe-coded, free, browser and odd tools.
+8. Listings are hand-curated Markdown files produced by the `music-tool-listing` skill and approved by Gad; rules are versioned (schema v7).
+9. The look is a premium synth plugin: dark slate, hairlines, thin Manrope, one accent per category, rainbow primary buttons, no illustrations.
+10. MVP goal: a fast, static, cheap (€0–50/mo) site with good SEO; curator queue, agent pipeline and monetisation come later.
+
+---
+
+## 2. Open questions (and what I'll assume if you don't answer)
+
+**Content & schema**
+1. **Structured listing data (biggest one).** Today demos, mentions, community, links, stores, "used by" and keyword reasons live as free-text bullets in the Markdown body, and frontmatter values are prose (`platforms: [VR (Meta Quest, Pico…), Desktop mode via Steam (OS to confirm)]`). The site needs them as data. Options: (a) parse the Markdown sections at build time (fragile, breaks whenever the skill words something differently); (b) **schema v8**: move all of it into typed frontmatter, keep only Summary (and optionally long notes) in the body.
+   → *Assume (b).* I'd write the v8 entry in `listing-schema.md`, convert PatchWorld and Jambl by hand (mechanical), and you update the skill so new drafts come out in v8.
+2. **Disclosure text.** Both listings only have the conflict note in "Missing / to check". The mockup has public lines ("Jambl was founded by Fullspectra's founder, Gad Baruch Hinkis."). → *Assume the mockup wording, in a `disclosure` field.*
+3. **Price for the slider.** Freemium/subscription tools (Jambl) have no single price. → *Assume `price_usd` = entry price to start using it (Jambl 0, PatchWorld 29.99), plus `price_model` (free / paid / freemium / subscription / donation / open-source) shown in the facts table, not filtered yet.*
+4. **Format for things that aren't plugins or apps** (Code: libraries, languages, models; Web toys). → *Assume adding `Library` and `Web` to the format list only when needed; Code shelves hide the Format filter if no tool has one.*
+5. **"Most known" sort and card images.** No score exists. → *Assume a manual `rank` (1 = most known) in frontmatter, plus `featured: true` for the top-3 picks on category/shelf cards; ties fall back to name.*
+6. **Category path wording drift.** PatchWorld says "Modular & patching environments", Jambl "Live & looping (mobile beat maker)", neither matches `taxonomy.json` exactly. → *Assume v8 stores `category` as slugs (`workstations/live-looping`) validated against the taxonomy, build fails otherwise.*
+7. **Shelf intros.** `taxonomy.json` has intros only per category; the mockup builds shelf intros as "shelf description + category hint", and `hint` isn't in the JSON. → *Assume I add `hint` per category and an optional `intro` per shelf/sub-shelf to `taxonomy.json`.*
+8. **Stable URL slugs for categories/shelves.** Not in the JSON. → *Assume I add explicit `slug` fields (`effects/saturation-distortion`) so renames never break URLs.*
+
+**Product**
+9. **Suggest-a-tool form:** where should submissions land? → *Assume a tiny function that stores them (same store as click counts) and emails you; no account needed.*
+10. **Newsletter provider.** → *Assume Buttondown behind an adapter (cheap, plain, API-friendly). Kit/Beehiiv are drop-in alternatives.*
+11. **Domain.** Needed for Phase 4 (canonical URLs, OG images), not before. → *Assume a `*.pages.dev` preview URL until you buy one.*
+12. **Languages.** → *Assume English only; no i18n plumbing.*
+13. **Analytics/cookies (you're in the EU).** → *Assume cookieless only (Cloudflare Web Analytics), self-hosted fonts, YouTube via `youtube-nocookie.com` loaded on click — so no cookie banner.*
+
+**Workflow**
+14. **Repo.** This folder isn't a Git repo yet. → *Assume Phase 1 turns `FullSpectra/` into the repo (handover docs move to `docs/`, `data/`, `reference/`), `git init`, and a private GitHub repo if you want one — I'll ask before pushing anything.*
+15. **Name casing.** Brief writes "Fullspectra"; the logo is all caps anyway. → *Assume "Fullspectra" in copy.*
+
+---
+
+## 3. Stack proposal
+
+### Recommendation
+| Concern | Pick | Why |
+|---|---|---|
+| Site | **Astro 5**, static output | Content collections + Zod over Markdown is exactly our model; ships zero JS by default; great SEO. Your starting idea holds. |
+| Interactivity | **No UI framework.** Plain TypeScript in Astro `<script>`s | The only real interactivity is filters (show/hide server-rendered rows), sliders, search toggle, mobile sheets, card image swipe. That's ~5 KB of vanilla TS. Rows stay in the HTML, so they're crawlable and filtering is instant. Preact is the fallback if the filter UI grows. |
+| Styling | Plain CSS + CSS custom properties (tokens), scoped Astro styles | Tokens map 1:1 from the spec; no Tailwind build-time mental overhead for a bespoke look. |
+| Search | **Pagefind** | Static index, no server, costs nothing. |
+| Hosting | **Cloudflare Pages** (challenge to Vercel/Netlify) | Free tier with unlimited bandwidth and *commercial use allowed* (Vercel Hobby forbids commercial use, which matters once affiliate links/featured slots arrive). Pages Functions + **D1** (SQLite) or KV give `/go` click counts and suggestions for free. |
+| `/go/<slug>` | Pages Function → 302, increments a counter in D1 behind a `ClickStore` interface | Swappable to Supabase later without touching pages. |
+| Later DB/auth | Supabase **or** stay on D1 + Cloudflare Access | Decide when we build the curator queue; nothing in the MVP depends on it. |
+| Tests / checks | `astro check` (types), Vitest for schema + filter logic, Playwright smoke test per layer, Pa11y/axe in CI | Cheap insurance; build fails on invalid listings. |
+
+Expected running cost: **€0/month** until traffic is real (+ domain ~€15–40/yr, newsletter €0–9/mo).
+
+### Trade-offs considered
+- **Next.js / SvelteKit:** more power than needed; heavier, server-oriented. Astro's static output fits a catalogue that changes when a curator approves a listing.
+- **Client-side filtering vs per-filter static pages:** client-side with state in the URL query (`?feel=cold,spacey&runs=macOS&price=0-3`) is shareable and simple; SEO comes from clean shelf/sub-shelf/keyword pages, not filter combos.
+- **Scale:** client-side filtering over a shelf is fine up to a few hundred rows per page; the taxonomy rule (split shelves over ~40) keeps us far below that.
+- **Vercel/Netlify:** both fine technically; Netlify's free tier is the closest second (Netlify Blobs for clicks). Switching later is cheap because `/go` and storage sit behind adapters.
+
+### Folder structure
+```
+fullspectra/
+├─ CLAUDE.md  PLAN.md  DECISIONS.md  README.md
+├─ docs/                     product-brief, design-spec, listing-schema
+├─ reference/                mockup-main.dc.html (read-only)
+├─ data/
+│  ├─ taxonomy.json          + slug, hint, optional intro
+│  ├─ listings/              approved real listings (*.md)
+│  └─ fixtures/              dev-only fixture listings (fixture: true)
+├─ public/
+│  ├─ fonts/                 self-hosted Manrope, JetBrains Mono (woff2)
+│  └─ images/tools/<slug>/   press-kit images
+├─ functions/                Cloudflare Pages Functions
+│  ├─ go/[slug].ts           redirect + count
+│  └─ api/suggest.ts
+├─ src/
+│  ├─ content.config.ts      collections + Zod schema (v8)
+│  ├─ lib/                   taxonomy.ts, filters.ts, related.ts, colors.ts, slug.ts
+│  ├─ adapters/              clicks/, newsletter/ (interfaces + impls)
+│  ├─ styles/                tokens.css, base.css
+│  ├─ icons/                 one stroke SVG per category + UI icons
+│  ├─ components/            Header, CategoryBar, ShelfRow, SubShelfRow, Path,
+│  │                         CategoryCard, SubShelfTile, FilterColumn, RangeSlider,
+│  │                         Label, KeywordTag, ToolRow, CommunityTile, Button, Footer…
+│  ├─ layouts/Base.astro
+│  └─ pages/
+│     ├─ index.astro
+│     ├─ [category]/index.astro
+│     ├─ [category]/[shelf]/index.astro
+│     ├─ [category]/[shelf]/[sub]/index.astro
+│     ├─ tools/[slug].astro
+│     ├─ feels/[keyword].astro        (Phase 4)
+│     ├─ new/index.astro  new/rss.xml.ts   (Phase 4)
+│     └─ search.astro                 (Phase 4)
+└─ tests/
+```
+Top-level routes `tools`, `go`, `api`, `feels`, `new`, `search` are reserved; the build fails if a category slug collides.
+
+---
+
+## 4. Content model
+
+### Taxonomy (`data/taxonomy.json`, extended)
+```ts
+type Category = { key: 'ws'|'in'|'fx'|'ut'|'ty'|'co'; slug: string; name: string; accent: string;
+  card_description: string; intro: string; hint: string; icon: string; feels: string[];
+  shelves: Shelf[] };
+type Shelf    = { slug: string; name: string; description: string; intro?: string; sub_shelves: SubShelf[] };
+type SubShelf = { slug: string; name: string; description: string; intro?: string };
+```
+`sample_count` and `sample_top_products` are dropped from the build: counts are computed from listings, card images come from `featured` listings (placeholder frames until images exist). In dev, fixtures fill every shelf.
+
+**Path mapping:** a listing's `category` is `cat/shelf` or `cat/shelf/sub`. Validation: the path must exist in the taxonomy, and if the shelf has sub-shelves the listing must be filed at a sub-shelf (rule: "filed at the deepest level that exists"). A tool appears on its sub-shelf, its shelf ("All") and in its category's counts. One path per listing for now; `also_in` (secondary shelves) is a possible later field.
+
+### Listing schema v8 (Zod, sketch)
+```ts
+const Platform = z.enum(['macOS','Windows','Linux','iOS','Android','Web','VR']);
+const Format   = z.enum(['VST3','AU','AAX','CLAP','AUv3','LV2','Standalone']); // + 'Library' if Q4 = yes
+const Level    = z.enum(['beginner','intermediate','advanced','expert']);
+const Status   = z.enum(['official','unofficial','none-found']);
+const Link     = z.object({ label: z.string(), url: z.string().url() });
+
+listing = z.object({
+  schema_version: z.number().int(),           // warn if < current, fail if > current
+  fixture: z.boolean().default(false),        // excluded from production builds
+  name: z.string(), slug: z.string(), developer: z.string(), developer_note: z.string().optional(),
+  category: z.string(),                       // 'workstations/live-looping' → validated vs taxonomy
+  platforms: z.array(Platform).min(1),        // normalised for "Runs on"
+  platforms_note: z.string().optional(),      // 'Meta Quest, Pico, Steam PC VR; desktop OS to confirm'
+  formats: z.array(Format).min(1),
+  price_usd: z.number().min(0),               // slider value (entry price)
+  price_model: z.enum(['free','paid','freemium','subscription','donation','open-source']),
+  price_note: z.string().optional(),          // 'Free demo · in-app purchases'
+  difficulty: Level, difficulty_reason: z.string(),
+  first_release: z.string().regex(/^\d{4}(-\d{2})?$/), first_release_confidence: z.enum(['high','medium','low']).optional(),
+  last_update:   z.string().regex(/^\d{4}(-\d{2})?$/), last_update_note: z.string().optional(),
+  added: z.coerce.date(),                     // for the New & weird feed
+  keywords: z.array(z.object({ k: z.string(), why: z.string() })).min(3).max(6), // k ∈ category feels
+  industry_use: z.string(), risk_label: z.string(), reality_confidence: z.enum(['high','medium','low']),
+  status: z.enum(['draft','approved','rejected']), backfill_review: z.enum(['none','pending']).default('none'),
+  curator: z.string(), approved_by: z.array(z.string()), approved_on: z.coerce.date().optional(),
+  url: z.string().url(),                      // developer link → /go/<slug>
+  stores: z.array(Link).default([]),
+  links: z.array(Link).default([]),
+  images: z.array(z.object({ src: z.string(), alt: z.string(), source: z.string(), permission: z.string() })).default([]),
+  licence: z.string().optional(),             // required for Code › AI music models (refine)
+  demos: z.array(z.object({ title: z.string(), youtube_id: z.string(), source: z.string(), official: z.boolean() })).default([]),
+  mentions: z.array(z.object({ outlet: z.string(), title: z.string(), url: z.string().url(), date: z.string().optional(), lang: z.string().optional(), note: z.string() })).max(5).default([]),
+  community: z.object({
+    places: z.array(z.object({ type: z.string(), status: Status, url: z.string().url().optional(), note: z.string().optional() })),
+    channels: z.array(Link), sentiment: z.string().optional() }),
+  used_by: z.array(z.object({ who: z.string(), what: z.string(), source_url: z.string().url() })).default([]), // empty = "none found"
+  disclosure: z.string().optional(),
+  rank: z.number().int().optional(), featured: z.boolean().default(false),
+});
+```
+Body: `## Summary` (rendered), plus curator-only sections (Pending keywords, Missing / to check, History) which stay in the file but are **never rendered**.
+
+Build rules: invalid listing → build fails with file + field; `schema_version` < current → warning; `status !== 'approved'` → not published; `fixture: true` → excluded when `FS_ENV=production`; keyword not in its category's Feels → warning (fail later, once the master list exists); quality words (pro, pristine, premium, best…) → fail.
+
+### Derived at build time
+Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most shared keywords (top 3) · **Related** = other categories, shared keywords (top 2–3) · keyword colours (mockup `KC` map, spectrum fallback) · "Since Jul 2022 · updated 2026" age strings.
+
+### What's missing from the current listings
+| Field | PatchWorld | Jambl |
+|---|---|---|
+| `schema_version` | missing (=1) | missing (=1) |
+| `images` | none | none |
+| `price_usd` / `price_model` | 29.99 / paid (derivable) | 0 / subscription (derivable) |
+| `platforms` normalised | `VR` (+ desktop OS unknown) | `iOS, Android` |
+| `formats` normalised | `Standalone` | `Standalone` |
+| `category` as taxonomy slug | needs mapping | needs mapping (drop "(mobile beat maker)") |
+| `demos` | none (placeholders) | none |
+| `disclosure` (public line) | missing | missing |
+| `added`, `rank`, `featured` | missing | missing |
+| `licence` | n/a | n/a |
+| Google Play link | — | to confirm |
+| Reddit sentiment | not run (v2 step 4) | not run |
+
+---
+
+## 5. Phase plan (after your answers)
+- **Phase 1 — Foundations:** repo + Astro + Cloudflare preview deploy; tokens, fonts, base layout (header, category bar, shelf/sub-shelf rows, path, footer); taxonomy routes; Zod loader; v8 conversion of the 2 listings; ~30 fixtures. *Clickable: every route, real nav, empty-ish pages.*
+- **Phase 2 — Browse:** cards with image strips, sub-shelf tiles, filter column, sliders, active labels, sort, URL state, mobile tree + filter sheet.
+- **Phase 3 — Listing page:** all sections, click-to-load YouTube, `/go/<slug>` + D1 counter.
+- **Phase 4 — Search, feeds, polish:** Pagefind, keyword pages, New & weird + RSS, newsletter adapter, SEO/OG/sitemap, WCAG AA + Web Vitals pass.
+
+**Checkpoint — waiting for answers to §2 (or "go with your assumptions").**
