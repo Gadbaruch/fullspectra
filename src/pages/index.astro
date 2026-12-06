@@ -8,7 +8,7 @@ const all = await getListings();
 const total = all.length;
 const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
-<Base title="Library" description={intro}>
+<Base title="Library" description={intro} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
   <div class="grid-cards">
     {categories.map((c) => {

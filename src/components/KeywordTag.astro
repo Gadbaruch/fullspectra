@@ -1,6 +1,11 @@
 ---
 import { keywordColor, tint } from '../lib/colors';
-interface Props { k: string; large?: boolean }
-const { k, large } = Astro.props;
+interface Props { k: string; large?: boolean; link?: boolean }
+const { k, large, link } = Astro.props;
+const style = tint(keywordColor(k)) + (large ? ';height:26px;padding:0 10px;font-size:13px' : '');
 ---
-<span class="kw" style={tint(keywordColor(k)) + (large ? ';height:26px;padding:0 10px;font-size:13px' : '')}>{k}</span>
+{link ? <a class="kw kw-link" href={`/feels/${k}/`} style={style}>{k}</a> : <span class="kw" style={style}>{k}</span>}
+<style is:global>
+  .kw-link { text-decoration: none; transition: filter var(--ease); }
+  .kw-link:hover, .kw-link:focus-visible { filter: brightness(1.25); }
+</style>

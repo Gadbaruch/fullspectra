@@ -1,0 +1,19 @@
+import type { APIRoute } from 'astro';
+import { categories, href } from '../lib/taxonomy';
+import { getListings, keywordIndex } from '../lib/listings';
+
+export const GET: APIRoute = async ({ site }) => {
+  const all = (await getListings()).filter((e) => !e.data.fixture);
+  const paths = [
+    '/', '/new/', '/feels/', '/suggest/',
+    ...categories.flatMap((c) => [href.category(c), ...c.shelves.flatMap((s) => [href.shelf(c, s), ...s.sub_shelves.map((x) => href.sub(c, s, x))])]),
+    ...all.map((e) => href.tool(e.data.slug)),
+    ...[...keywordIndex(all).keys()].map((k) => `/feels/${k}/`),
+  ];
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${paths.map((p) => `  <url><loc>${new URL(p, site)}</loc></url>`).join('\n')}
+</urlset>
+`;
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+};

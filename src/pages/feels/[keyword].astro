@@ -1,0 +1,49 @@
+---
+// Keyword results, always grouped by category (never one mixed list).
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ToolRow from '../../components/ToolRow.astro';
+import CategoryIcon from '../../components/CategoryIcon.astro';
+import { categories, href } from '../../lib/taxonomy';
+import { keywordColor } from '../../lib/colors';
+import { getListings, keywordIndex, under, type Listing } from '../../lib/listings';
+
+export async function getStaticPaths() {
+  const idx = keywordIndex(await getListings());
+  return [...idx].map(([keyword, items]) => ({ params: { keyword }, props: { keyword, items } }));
+}
+const { keyword, items } = Astro.props as { keyword: string; items: Listing[] };
+const groups = categories.map((c) => ({ c, items: under(items, c) })).filter((g) => g.items.length);
+const intro = `${items.length} ${items.length === 1 ? 'tool' : 'tools'} that feel ${keyword}, grouped by what they are.`;
+---
+<Base title={`${keyword} · Feels`} description={`Music software that feels ${keyword}: ${intro}`}>
+  <nav aria-label="Path" class="path mono"><a class="crumb" href="/">LIBRARY</a><span aria-hidden="true">/</span><a class="crumb" href="/feels/">FEELS</a><span aria-hidden="true">/</span></nav>
+  <div class="head">
+    <h1><span class="dot" style={`background:${keywordColor(keyword)}`}></span>{keyword}</h1>
+    <p>{intro}</p>
+    <nav class="jump" aria-label="Categories in these results">
+      {groups.map((g) => <a href={`#${g.c.slug}`} style={`color:${g.c.accent}`}><CategoryIcon k={g.c.key} size={14} />{g.c.name} <span class="mono">{g.items.length}</span></a>)}
+    </nav>
+  </div>
+  {groups.map((g) => (
+    <section class="group" id={g.c.slug} aria-labelledby={`h-${g.c.slug}`}>
+      <h2 id={`h-${g.c.slug}`}><CategoryIcon k={g.c.key} size={18} /><a href={href.category(g.c)}>{g.c.name}</a><span class="mono">{g.items.length}</span></h2>
+      <div>{g.items.map((i, idx) => <ToolRow item={i} index={idx} />)}</div>
+    </section>
+  ))}
+</Base>
+<style>
+  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 11px; letter-spacing: 1.5px; }
+  .path span { color: var(--muted-2); }
+  .head { margin-bottom: 26px; max-width: 760px; }
+  h1 { margin: 0; display: flex; align-items: center; gap: 14px; font-weight: 200; font-size: 30px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .head p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-2b); }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 13px; }
+  .jump a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+  .jump .mono { font-size: 10px; color: var(--text-3b); }
+  .group { margin-top: 30px; scroll-margin-top: 20px; }
+  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 19px; font-weight: 300; }
+  .group h2 a { color: var(--text); text-decoration: none; }
+  .group h2 .mono { font-size: 11px; color: var(--text-3b); }
+</style>

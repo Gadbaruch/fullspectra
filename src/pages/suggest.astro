@@ -1,7 +1,50 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
+const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a browser toy, a library or a model. Curators review every suggestion; we only list tools we can link to at the developer or an official store.';
 ---
-<Base title="Suggest a tool" description="Know a music tool we're missing? Send a link; curators review every suggestion.">
-  <PageHead title="Suggest a tool" intro="Send a link to a music tool we're missing. Curators review every suggestion. The form goes live soon." />
+<Base title="Suggest a tool" description={intro}>
+  <PageHead title="Suggest a tool" intro={intro} />
+  <form class="suggest" action="/api/suggest" method="post" data-suggest>
+    <label>
+      <span class="sec">LINK</span>
+      <input type="url" name="url" required placeholder="https://developer.com/the-tool" />
+    </label>
+    <label>
+      <span class="sec">WHY IT BELONGS <span class="opt-l">OPTIONAL</span></span>
+      <textarea name="note" rows="4" maxlength="1000" placeholder="What it is, what it feels like, where you found it…"></textarea>
+    </label>
+    <label>
+      <span class="sec">YOUR EMAIL <span class="opt-l">OPTIONAL · ONLY TO REPLY</span></span>
+      <input type="email" name="email" autocomplete="email" placeholder="you@studio.com" />
+    </label>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+    <div class="row-b">
+      <button type="submit" class="rainbow" style="height:42px;padding:0 20px">Send suggestion</button>
+      <p role="status" aria-live="polite" class="msg"></p>
+    </div>
+    <p class="fine">Please don’t send links to cracked software, sample packs or presets: they’re out of scope.</p>
+  </form>
 </Base>
+<script>
+  import { postForm } from '../scripts/post-form';
+  postForm(document.querySelector('form[data-suggest]')!, {
+    ok: 'Thanks! It’s in the curator queue.',
+    'invalid-url': 'Please paste a full link starting with https://',
+    'invalid-email': 'That email doesn’t look right (or leave it empty).',
+    'not-configured': 'Suggestions open very soon. Thanks!',
+    error: 'Something went wrong. Please try again in a minute.',
+  });
+</script>
+<style>
+  .suggest { max-width: 620px; display: flex; flex-direction: column; gap: 20px; }
+  label { display: flex; flex-direction: column; }
+  .opt-l { margin-left: 8px; color: var(--text-3b); }
+  input, textarea { padding: 11px 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; color: var(--text); font-family: var(--font); font-size: 15px; font-weight: 300; resize: vertical; }
+  input:focus, textarea:focus { box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #858EA0; }
+  input::placeholder, textarea::placeholder { color: #858EA0; }
+  .row-b { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .msg { margin: 0; font-size: 13px; color: var(--ut); }
+  .fine { margin: 0; font-size: 12px; color: var(--text-3b); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+</style>

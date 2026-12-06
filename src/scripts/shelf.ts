@@ -88,7 +88,7 @@ export function initShelf(root: HTMLElement) {
     }
     if (s.feels.length) {
       if (labels.length) labels.push('<span aria-hidden="true" style="width:1px;height:16px;margin:0 6px;background:#2A313F"></span>');
-      labels.push('<span style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:#6B7487;margin-right:2px">FEELS</span>');
+      labels.push('<span style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:#858EA0;margin-right:2px">FEELS</span>');
       for (const f of s.feels) {
         const col = ($<HTMLElement>(`[data-feel="${CSS.escape(f)}"]`)?.dataset.col) ?? '#9AA3B5';
         labels.push(`<button type="button" class="tag" data-rm="feel:${esc(f)}" aria-label="Remove feel ${esc(f)}" style="${tint(col)}">${esc(f)}${X}</button>`);

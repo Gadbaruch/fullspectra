@@ -1,2 +1,5 @@
 User-agent: *
 Disallow: /go/
+Disallow: /search/
+
+Sitemap: https://fullspectra.pages.dev/sitemap.xml

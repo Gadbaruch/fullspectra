@@ -5,6 +5,7 @@
     <a href="/" aria-label="Fullspectra home" class="logo-link"><span class="logo">FULLSPECTRA</span></a>
     <span class="tagline">All the music software, easy to find.</span>
     <div class="head-actions">
+      <a href="/new/" class="newlink">New &amp; weird</a>
       <form role="search" action="/search/" class="search-form" id="search-form" hidden>
         <label class="search-field">
           <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#7C8597" stroke-width="1.3"></circle><path d="M11 11 L15 15" stroke="#7C8597" stroke-width="1.3" stroke-linecap="round"></path></svg>
@@ -41,6 +42,8 @@
   .search-form { width: 420px; max-width: 60vw; }
   .search-field { display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 12px 0 14px; border-radius: 10px; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; cursor: text; }
   .search-field input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
+  .newlink { font-size: 13px; color: var(--text-nav); text-decoration: none; padding: 0 8px; white-space: nowrap; }
+  .newlink:hover { color: #fff; }
   .iconbtn .i-close { display: none; }
   .iconbtn[aria-expanded='true'] .i-close { display: block; }
   .iconbtn[aria-expanded='true'] .i-open { display: none; }

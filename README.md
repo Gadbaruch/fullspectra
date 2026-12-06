@@ -10,7 +10,7 @@ npm test               # unit tests
 ```
 After editing files in `data/`, restart `npm run dev` (the dev server doesn't watch that folder).
 
-### Test /go click counting locally
+### Run the built site with functions (search, /go, newsletter, suggest)
 ```bash
 npm run build && npx wrangler d1 migrations apply fullspectra --local && npx wrangler pages dev dist
 ```
@@ -19,6 +19,8 @@ npm run build && npx wrangler d1 migrations apply fullspectra --local && npx wra
 1. `npx wrangler d1 create fullspectra`, paste the `database_id` into `wrangler.toml`.
 2. `npx wrangler d1 migrations apply fullspectra --remote`
 3. Connect the repo in Cloudflare Pages: build command `npm run build:prod`, output `dist`, bind D1 as `DB`.
+4. Newsletter: add `BUTTONDOWN_API_KEY` as an encrypted Pages variable.
+5. Read suggestions: `npx wrangler d1 execute fullspectra --remote --command "SELECT * FROM suggestions ORDER BY created_at DESC"`
 
 Listings live in `data/listings/*.md` (schema: `docs/listing-schema.md`, validated by `src/content.config.ts`). The taxonomy is `data/taxonomy.json`.
 

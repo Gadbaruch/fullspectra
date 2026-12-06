@@ -35,12 +35,32 @@ const linkRows = [...d.links, ...d.stores].filter((l, i, a) => a.findIndex((x) =
 
 const levelCol = { beginner: '#7EE08A', intermediate: '#F2E28A', advanced: '#FFB98F', expert: '#FF7F7F' }[d.difficulty];
 const ext = { rel: 'nofollow noopener', target: '_blank' };
+const OS: Record<string, string> = { Web: 'Web browser' };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: d.name,
+  description: summary,
+  applicationCategory: 'MultimediaApplication',
+  applicationSubCategory: [ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › '),
+  operatingSystem: d.platforms.map((p) => OS[p] ?? p).join(', '),
+  author: { '@type': 'Organization', name: d.developer },
+  url: d.url,
+  keywords: d.keywords.map((k) => k.k).join(', '),
+  ...(d.images[0] && { image: new URL(d.images[0].src, Astro.site).toString() }),
+  offers: { '@type': 'Offer', price: d.price_usd, priceCurrency: 'USD' },
+};
 ---
-<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx}>
+<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture}>
   <PageHead ctx={ctx} title={d.name} crumbsOnly />
 
-  <div class="top">
-    <div class="gallery" data-gallery>
+  <div class="top" data-pagefind-body>
+    <span hidden data-pagefind-meta={`developer:${d.developer}`}></span>
+    <span hidden data-pagefind-meta={`where:${[ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › ')}`}></span>
+    <span hidden data-pagefind-meta={`category:${ctx.category.key}`}></span>
+    <span hidden data-pagefind-meta={`price:${priceLabel(d)}`}></span>
+    <span hidden data-pagefind-filter={`category:${ctx.category.name}`}></span>
+    <div class="gallery" data-gallery data-pagefind-ignore>
       {d.images.length ? (
         <Fragment>
           <figure class="hero">
@@ -63,16 +83,16 @@ const ext = { rel: 'nofollow noopener', target: '_blank' };
     </div>
 
     <div>
-      <h1 class="name">{d.name}</h1>
-      <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px">FIXTURE</span>}</div>
+      <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
+      <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}</div>
       <p class="summary">{summary}</p>
-      <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large />)}</div>
+      <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
       <div class="actions">
         <a class="rainbow" href={href.go(d.slug)} {...ext} style="text-decoration:none;height:40px;padding:0 20px;font-size:14px">Visit developer ↗</a>
         {d.stores.map((s) => <a class="btn2" href={href.go(d.slug, targetId(s.label))} {...ext} style="text-decoration:none;height:40px">{s.label} ↗</a>)}
       </div>
-      <p class="go-note mono">We never host downloads · links go out via fullspectra/go/{d.slug}</p>
-      <dl class="facts" style="margin:26px 0 0">
+      <p class="go-note mono" data-pagefind-ignore>We never host downloads · links go out via fullspectra/go/{d.slug}</p>
+      <dl class="facts" style="margin:26px 0 0" data-pagefind-ignore>
         <dt>PRICE</dt><dd>{priceLabel(d)}{d.price_note && <span class="note">{d.price_note}</span>}</dd>
         <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
         <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
@@ -104,9 +124,9 @@ const ext = { rel: 'nofollow noopener', target: '_blank' };
         <h2 class="h2">MENTIONS · {d.mentions.length}</h2>
         {d.mentions.length ? d.mentions.map((m) => (
           <a class="mention" href={m.url} {...ext} style="text-decoration:none">
-            <span><span style="display:block;font-size:14px;color:#E6EAF2">{m.outlet}</span><span class="mono" style="display:block;font-size:10px;color:#6B7487;margin-top:3px">{[m.date, m.lang].filter(Boolean).join(' · ')}</span></span>
+            <span><span style="display:block;font-size:14px;color:#E6EAF2">{m.outlet}</span><span class="mono" style="display:block;font-size:10px;color:#858EA0;margin-top:3px">{[m.date, m.lang].filter(Boolean).join(' · ')}</span></span>
             <span><span style="display:block;font-size:14px;color:#D5DBE5">{m.title}</span><span style="display:block;font-size:13px;line-height:1.55;color:#8E97A8;margin-top:4px">{m.note}</span></span>
-            <span style="color:#6B7487" aria-hidden="true">↗</span>
+            <span style="color:#858EA0" aria-hidden="true">↗</span>
           </a>
         )) : <p class="none">No press mentions found yet.</p>}
       </section>
@@ -133,7 +153,7 @@ const ext = { rel: 'nofollow noopener', target: '_blank' };
         )}
         {d.community.channels.length > 0 && (
           <div class="channels">
-            <span class="mono" style="font-size:10px;letter-spacing:1.5px;color:#6B7487">OFFICIAL CHANNELS</span>
+            <span class="mono" style="font-size:10px;letter-spacing:1.5px;color:#858EA0">OFFICIAL CHANNELS</span>
             {d.community.channels.map((h) => <a href={h.url} {...ext}>{h.label} ↗</a>)}
           </div>
         )}
@@ -172,7 +192,7 @@ const ext = { rel: 'nofollow noopener', target: '_blank' };
       </section>
       <section class="block">
         <h2 class="h2">LINKS</h2>
-        {linkRows.map((l) => <a class="linkrow" href={l.url} {...ext} style="text-decoration:none"><span>{l.label}</span><span style="color:#6B7487" aria-hidden="true">↗</span></a>)}
+        {linkRows.map((l) => <a class="linkrow" href={l.url} {...ext} style="text-decoration:none"><span>{l.label}</span><span style="color:#858EA0" aria-hidden="true">↗</span></a>)}
       </section>
       <section class="block">
         <h2 class="h2">CURATION</h2>
@@ -215,7 +235,7 @@ const ext = { rel: 'nofollow noopener', target: '_blank' };
   .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #B8C0CE; }
   .kws { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
-  .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: #6B7487; }
+  .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: #858EA0; }
   .note { display: block; font-size: 12px; color: var(--text-3); margin-top: 2px; }
   .lower { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 64px; margin-top: 44px; }
   .why { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px; }

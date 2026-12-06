@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import CategoryIcon from '../../components/CategoryIcon.astro';
+import { categories } from '../../lib/taxonomy';
+import { keywordColor, tint } from '../../lib/colors';
+import { getListings, keywordIndex, under } from '../../lib/listings';
+const all = await getListings();
+const idx = keywordIndex(all);
+const intro = 'Feels describe what a tool is like, not how good it is. Every category has its own set; pick one to see matching tools, grouped by what they are.';
+---
+<Base title="Feels" description={intro}>
+  <PageHead title="Feels" intro={intro} />
+  {categories.map((c) => {
+    const inCat = under(all, c);
+    return (
+      <section class="cat">
+        <h2><CategoryIcon k={c.key} size={18} />{c.name}</h2>
+        <div class="chips">
+          {c.feels.map((f) => {
+            const n = inCat.filter((e) => e.data.keywords.some((k) => k.k === f)).length;
+            return idx.has(f)
+              ? <a class="kw kw-link" href={`/feels/${f}/`} style={tint(keywordColor(f)) + ';height:28px;padding:0 11px;font-size:13px'}>{f}<span class="n">{n}</span></a>
+              : <span class="kw" style="height:28px;padding:0 11px;font-size:13px;color:#858EA0;box-shadow:inset 0 0 0 1px #232A36">{f}</span>;
+          })}
+        </div>
+      </section>
+    );
+  })}
+</Base>
+<style>
+  .cat { padding: 22px 0; border-top: 1px solid var(--hair); }
+  h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 17px; font-weight: 300; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .n { margin-left: 8px; font-family: var(--mono); font-size: 10px; opacity: .6; }
+</style>

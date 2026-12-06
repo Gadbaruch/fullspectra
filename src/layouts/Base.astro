@@ -1,12 +1,14 @@
 ---
 import '../styles/base.css';
+import bodyFont from '@fontsource/manrope/files/manrope-latin-300-normal.woff2?url';
 import Header from '../components/Header.astro';
 import CategoryBar from '../components/CategoryBar.astro';
 import TreeRows from '../components/TreeRows.astro';
 import Footer from '../components/Footer.astro';
 import type { Resolved } from '../lib/taxonomy';
-interface Props { title: string; description: string; ctx?: Resolved; showTree?: boolean }
-const { title, description, ctx, showTree = true } = Astro.props;
+interface Props { title: string; description: string; ctx?: Resolved; showTree?: boolean; image?: string; jsonLd?: object; noindex?: boolean }
+const { title, description, ctx, showTree = true, image = '/og.png', jsonLd, noindex } = Astro.props;
+const ogImage = new URL(image, Astro.site);
 const fullTitle = title === 'Library' ? 'Fullspectra — All the music software, easy to find.' : `${title} · Fullspectra`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -19,11 +21,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#0C0F14" />
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="Fullspectra" />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {noindex && <meta name="robots" content="noindex" />}
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" sizes="48x48" type="image/png" />
+    <link rel="alternate" type="application/rss+xml" title="Fullspectra · New & weird" href="/new/rss.xml" />
   </head>
   <body>
     <a href="#main" class="sr-only">Skip to content</a>

@@ -2,6 +2,13 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-06 — Phase 4 choices
+- **Contrast fixes:** `#6B7487` → `#858EA0` (3.6:1 → 5.0:1) for small mono labels; input placeholder `#5A6376` → `#7C8597`. Both are WCAG AA requirements from the brief. Decorative text (PRODUCT IMAGE frames, `/` separators) keeps the dim greys.
+- **Feels/keyword pages live at `/feels/<keyword>/`.** "feels" was already a reserved route.
+- **"New & weird" link in the header** next to search: the feed needs an entry point and the mockup had none.
+- **Search page is noindex**; tool, shelf and feel pages carry the SEO weight.
+- **Fonts: Latin subset only.** Add `latin-ext` imports if non-Latin product names need it.
+
 ## 2026-12-06 — Phase 1 build choices
 - **Astro 6.4, not 7.** Astro 7 needs Node ≥ 22.23; this Mac has 22.22. Astro 6 has the same content-collection API. Upgrade when Node is updated (one-line bump). `.nvmrc` pins Node 22 for the host.
 - **Fonts via @fontsource** (bundled woff2 served from our own domain): self-hosted, no Google requests.

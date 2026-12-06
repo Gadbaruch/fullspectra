@@ -88,3 +88,10 @@ export function goTargets(d: Listing['data']): Record<string, string> {
 
 const LONG_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const fmtDate = (d: Date) => `${d.getUTCDate()} ${LONG_MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+
+/** Every keyword in use, with the listings that carry it. */
+export function keywordIndex(list: Listing[]) {
+  const m = new Map<string, Listing[]>();
+  for (const e of list) for (const { k } of e.data.keywords) m.set(k, [...(m.get(k) ?? []), e]);
+  return m;
+}

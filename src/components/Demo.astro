@@ -10,7 +10,7 @@ const { title, youtube_id, source, official } = Astro.props;
     <span class="hint mono">LOADS FROM YOUTUBE</span>
   </button>
   <div style="margin-top:8px;font-size:14px;color:#D5DBE5">{title}</div>
-  <div class="mono" style="font-size:10px;color:#6B7487;margin-top:2px">{source.toUpperCase()}{official && ' · OFFICIAL'}</div>
+  <div class="mono" style="font-size:10px;color:#858EA0;margin-top:2px">{source.toUpperCase()}{official && ' · OFFICIAL'}</div>
 </div>
 <script>
   document.querySelectorAll<HTMLButtonElement>('button[data-yt]').forEach((b) =>
@@ -28,5 +28,5 @@ const { title, youtube_id, source, official } = Astro.props;
   .demo .facade, .demo iframe.yt { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36; cursor: pointer; }
   .demo .facade:hover .play { background: rgba(255, 255, 255, .12); }
   .demo .play { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px #3A4354; transition: background var(--ease); }
-  .demo .hint { position: absolute; left: 12px; bottom: 10px; font-size: 9px; letter-spacing: 1.5px; color: #6B7487; }
+  .demo .hint { position: absolute; left: 12px; bottom: 10px; font-size: 9px; letter-spacing: 1.5px; color: #858EA0; }
 </style>

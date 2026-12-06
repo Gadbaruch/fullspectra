@@ -1,0 +1,126 @@
+---
+// Search: Pagefind index of tool pages (name, developer, summary, feels), results grouped by category,
+// plus direct links to matching shelves and feels. The index is built after `astro build`.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { categories, href } from '../lib/taxonomy';
+import { getListings, keywordIndex } from '../lib/listings';
+
+const feels = [...keywordIndex(await getListings()).keys()].sort();
+const places = categories.flatMap((c) => [
+  { name: c.name, path: c.name, url: href.category(c), color: c.accent },
+  ...c.shelves.flatMap((s) => [
+    { name: s.name, path: `${c.name} › ${s.name}`, url: href.shelf(c, s), color: c.accent },
+    ...s.sub_shelves.map((x) => ({ name: x.name, path: `${c.name} › ${s.name} › ${x.name}`, url: href.sub(c, s, x), color: c.accent })),
+  ]),
+]);
+const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent }));
+---
+<Base title="Search" description="Search Fullspectra for music tools, developers and feels." noindex>
+  <PageHead title="Search" />
+  <form role="search" action="/search/" class="big-search" data-search-form>
+    <label class="field">
+      <span class="sr-only">Search the library</span>
+      <svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#7C8597" stroke-width="1.3"></circle><path d="M11 11 L15 15" stroke="#7C8597" stroke-width="1.3" stroke-linecap="round"></path></svg>
+      <input type="search" name="q" placeholder="Search tools, developers or feels…" autocomplete="off" data-q />
+    </label>
+  </form>
+  <p class="status" role="status" aria-live="polite" data-status></p>
+  <div data-shortcuts class="shortcuts"></div>
+  <div data-results></div>
+
+  <script is:inline type="application/json" id="search-data" set:html={JSON.stringify({ feels, places, cats })}></script>
+</Base>
+
+<script>
+  type Data = { feels: string[]; places: { name: string; path: string; url: string; color: string }[]; cats: { key: string; name: string; color: string }[] };
+  type Hit = { url: string; excerpt: string; meta: Record<string, string> };
+  const data: Data = JSON.parse(document.getElementById('search-data')!.textContent!);
+  const input = document.querySelector<HTMLInputElement>('[data-q]')!;
+  const status = document.querySelector<HTMLElement>('[data-status]')!;
+  const out = document.querySelector<HTMLElement>('[data-results]')!;
+  const shortcuts = document.querySelector<HTMLElement>('[data-shortcuts]')!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const tint = (c: string) => `color:${c};background:${c}0D;box-shadow:inset 0 0 0 1px ${c}2E`;
+
+  let pf: any = null;
+  async function load() {
+    if (pf) return pf;
+    try {
+      const path = '/pagefind/pagefind.js';
+      pf = await import(/* @vite-ignore */ path);
+      await pf.init();
+    } catch {
+      pf = false;
+    }
+    return pf;
+  }
+
+  function renderShortcuts(q: string) {
+    const t = q.trim().toLowerCase();
+    if (t.length < 2) return (shortcuts.innerHTML = '');
+    const words = t.split(/\s+/);
+    const fs = data.feels.filter((f) => words.some((w) => f.startsWith(w))).slice(0, 8);
+    const ps = data.places.filter((p) => p.name.toLowerCase().includes(t)).slice(0, 6);
+    shortcuts.innerHTML = [
+      ...ps.map((p) => `<a class="sc" href="${p.url}"><span class="mono" style="color:${p.color}">SHELF</span>${esc(p.path)}</a>`),
+      ...fs.map((f) => `<a class="sc" href="/feels/${encodeURIComponent(f)}/"><span class="mono">FEEL</span><span class="kw" style="${tint('#9FB6FF')}">${esc(f)}</span></a>`),
+    ].join('');
+  }
+
+  let seq = 0;
+  async function run(q: string) {
+    const my = ++seq;
+    renderShortcuts(q);
+    if (!q.trim()) { status.textContent = ''; out.innerHTML = ''; return; }
+    const p = await load();
+    if (my !== seq) return;
+    if (!p) { status.textContent = 'Search runs on the built site (npm run build && npm run preview).'; return; }
+    const res = await p.debouncedSearch(q, {}, 200);
+    if (!res || my !== seq) return;
+    const hits: Hit[] = await Promise.all(res.results.slice(0, 60).map((r: any) => r.data()));
+    if (my !== seq) return;
+    status.textContent = `${res.results.length} ${res.results.length === 1 ? 'tool' : 'tools'} for “${q}”`;
+    out.innerHTML = data.cats.map((c) => {
+      const hs = hits.filter((h) => h.meta.category === c.key);
+      if (!hs.length) return '';
+      return `<section class="group"><h2 style="color:${c.color}">${esc(c.name)} <span class="mono">${hs.length}</span></h2>${hs.map((h) => `
+        <a class="hit" href="${h.url}">
+          <span class="hit-name">${esc(h.meta.title ?? '')}</span>
+          <span class="hit-meta mono">${esc(h.meta.developer ?? '')} · ${esc(h.meta.where ?? '')} · ${esc(h.meta.price ?? '')}</span>
+          <span class="hit-ex">${h.excerpt}</span>
+        </a>`).join('')}</section>`;
+    }).join('');
+  }
+
+  const q0 = new URLSearchParams(location.search).get('q') ?? '';
+  input.value = q0;
+  input.focus();
+  run(q0);
+  input.addEventListener('input', () => {
+    const q = input.value;
+    history.replaceState(null, '', q ? `?q=${encodeURIComponent(q)}` : location.pathname);
+    run(q);
+  });
+  document.querySelector('[data-search-form]')!.addEventListener('submit', (e) => { e.preventDefault(); run(input.value); });
+</script>
+
+<style>
+  .big-search { max-width: 760px; }
+  .field { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 16px; border-radius: 12px; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; }
+  .field input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: var(--text); font-family: var(--font); font-size: 16px; font-weight: 300; }
+  .status { margin: 16px 0 0; font-size: 13px; color: var(--text-3); }
+  .shortcuts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .shortcuts :global(.sc) { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; border-radius: 8px; font-size: 13px; color: var(--text-nav); text-decoration: none; box-shadow: inset 0 0 0 1px var(--border-3); }
+  .shortcuts :global(.sc:hover) { color: #fff; box-shadow: inset 0 0 0 1px #3A4354; }
+  .shortcuts :global(.sc .mono) { font-size: 9px; letter-spacing: 1.5px; color: var(--text-3b); }
+  :global(.group) { margin-top: 28px; }
+  :global(.group h2) { margin: 0 0 4px; font-size: 17px; font-weight: 300; display: flex; align-items: baseline; gap: 10px; }
+  :global(.group h2 .mono) { font-size: 11px; color: var(--text-3b); }
+  :global(.hit) { display: block; padding: 16px 0; border-bottom: 1px solid var(--hair); text-decoration: none; color: var(--text); }
+  :global(.hit:hover .hit-name) { color: #fff; }
+  :global(.hit-name) { display: block; font-size: 19px; font-weight: 300; }
+  :global(.hit-meta) { display: block; margin-top: 4px; font-size: 10px; letter-spacing: .5px; color: var(--text-3b); }
+  :global(.hit-ex) { display: block; margin-top: 8px; max-width: 720px; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+  :global(.hit-ex mark) { background: none; color: var(--text); font-weight: 400; }
+</style>

@@ -31,7 +31,7 @@ const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.nam
   </nav>
 )}
 
-<div class="tree tree-2 mob">
+<nav class="tree tree-2 mob" aria-label="Browse this category">
   <div class="wrap mob-inner">
     <button type="button" class="barbtn" data-browse-open aria-haspopup="dialog">
       <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3 V13 H13 M3 8 H9" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" /></svg>
@@ -39,7 +39,7 @@ const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.nam
     </button>
     <span class="here" style={`color:${col}`}>{here}</span>
   </div>
-</div>
+</nav>
 <dialog class="browse" data-browse aria-label={`Browse ${c.name}`}>
   <div class="browse-head">
     <span class="sec" style="margin:0">{c.name.toUpperCase()}</span>

@@ -9,7 +9,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 | 1 — Foundations | ✅ done — clickable locally (`npm run dev`) |
 | 2 — Browse | ✅ done — filters, sort, URL state, mobile Browse + filter sheet |
 | 3 — Listing page | ✅ done — all sections, /go click counting (tested locally with D1) |
-| 4 — Search, feed, polish | not started |
+| 4 — Search, feed, polish | ✅ done — MVP feature-complete, not deployed |
 
 ---
 
@@ -223,5 +223,22 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - `/go/<slug>[?to=<store-id>]`: Cloudflare Pages Function (`functions/go/[[path]].ts`) reads the build-time map `/go/targets.json`, counts the click in D1 through `ClickStore` (`functions/_lib/clicks.ts`), 302s. Unknown store → developer; unknown slug → 404; bots aren't counted; no IPs/cookies stored. A static fallback page redirects (without counting) when the function isn't running, e.g. in `astro dev`.
 - Tested with `wrangler pages dev` + local D1: redirects and counts correct.
 - Known dev quirk: the dev server doesn't notice edits under `data/`; restart `npm run dev` after editing listings.
+
+## Phase 4 notes
+- Search: Pagefind indexes tool pages after each build (name, developer, summary, feels); `/search/` groups results by category and adds shortcuts to matching shelves and feels. Works on the built site only (`npm run build`, then wrangler or `npm run preview`).
+- Feels: `/feels/` (all keywords by category) and `/feels/<keyword>/` (results grouped by category). Keyword tags on listing pages link there.
+- New & weird: `/new/` by date added, grouped by month; RSS at `/new/rss.xml` (50 newest); header link + RSS autodiscovery.
+- Newsletter: `/api/subscribe` → `NewsletterProvider` (Buttondown when `BUTTONDOWN_API_KEY` is set; otherwise a friendly "opens soon"). Honeypot field against bots.
+- Suggest: `/suggest/` form → `/api/suggest` → D1 `suggestions` table (status new/drafted/added/rejected), ready for the curator queue. No email notification yet.
+- SEO: canonical, OG/Twitter tags with a default `/og.png` (per-tool image when one exists), JSON-LD (WebSite + SearchAction, SoftwareApplication per tool), `/sitemap.xml` without fixtures, robots.txt (no /go, /search). Fixture pages are noindex.
+- Accessibility: axe (WCAG 2 A/AA + best practice) clean on home, category, shelf, listing, feels, new, suggest. Contrast checked by hand for every text colour (axe can't on gradients): two greys lifted to pass AA (see DECISIONS).
+- Performance: no framework JS; HTML 4–9 KB gzipped; CSS 69 → 20 KB by loading Latin-only fonts; body font preloaded.
+
+## Before launch (needs Gad)
+- Domain → replace `fullspectra.pages.dev` in `astro.config.mjs` and `public/robots.txt`.
+- Cloudflare account: create D1, connect repo (README "Deploy").
+- Buttondown account + API key as a Pages secret.
+- Real listings (fixtures are excluded automatically), press-kit images, the master keyword list.
+- Optional later: email alert for new suggestions; per-tool OG images.
 
 **Checkpoint passed:** Gad said "make your own best decisions" → all §2 assumptions apply.
