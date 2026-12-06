@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Room
 slug: valhalla-room
 developer: Valhalla DSP
@@ -55,6 +55,27 @@ demos:
     youtube_id: "8t_acZfEDbU"
     source: "kimera v morrell (YouTube)"
     official: false
+  - title: "Valhalla Room Stereo Algorithmic Reverb Plugin Overview"
+    youtube_id: "p9iAQ1hmKm4"
+    source: "Noisebox Research (YouTube)"
+    official: false
+  - title: "Valhalla Room Reverb Review"
+    youtube_id: "-AB2_qQWLW4"
+    source: "Demis Hellen (YouTube)"
+    official: false
+  - title: "Creating a drum room sound with Valhalla Room reverb"
+    youtube_id: "EP8Zyps22As"
+    source: "Jah Servant (YouTube)"
+    official: false
+  - title: "Korg Polysix + ValhallaRoom = Into the well"
+    youtube_id: "OYKPX14NoXg"
+    source: "once upon a synth (YouTube)"
+    official: false
+  - title: "Achieve a Natural Drum Sound with Valhalla Room"
+    youtube_id: "4Kbbf9WYXKs"
+    source: "Pick Up Goliath (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "MusicRadar"
     title: "ValhallaDSP ValhallaRoom review"
@@ -91,15 +112,21 @@ community:
     - label: Bluesky
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
 used_by:
-  - who: "Nolan Lambroza (co-producer, Selena Gomez 'Rare')"
-    what: "Vocal effects with Room and VintageVerb (SOS Inside Track, Apr 2020)."
-    source_url: https://www.soundonsound.com/techniques/inside-track-selena-gomez-rare
-  - who: "Mark Ralph (producer/mixer, Clean Bandit 'Solo')"
-    what: "Acoustic guitars and a send on Demi Lovato's lead vocal (SOS Inside Track, Nov 2018)."
-    source_url: https://www.soundonsound.com/techniques/inside-track-clean-bandit-solo
+  - who: "Marta Salogni (recording/mix engineer, Depeche Mode 'Memento Mori')"
+    what: "Reverb on the guitar groups (SOS Inside Track, Jun 2023)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-depeche-mode-memento-mori
   - who: "David Wrench (mix engineer)"
     what: "Says he often uses Room on guitars (SOS Inside Track: Blur, Nov 2023)."
     source_url: https://www.soundonsound.com/techniques/inside-track-blur-ballad-darren
+  - who: "Nolan Lambroza (co-producer, Selena Gomez 'Rare')"
+    what: "Vocal effects with Room and VintageVerb (SOS Inside Track, Apr 2020)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-selena-gomez-rare
+  - who: "Patrizio 'Teezio' Pigliapoco (engineer/mixer, Chris Brown 'Indigo')"
+    what: "On snares and hi-hats across the album (SOS Inside Track, Sep 2019)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-chris-brown-heat
+  - who: "Mark Ralph (producer/mixer, Clean Bandit 'Solo')"
+    what: "Acoustic guitars and a send on Demi Lovato's lead vocal (SOS Inside Track, Nov 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-clean-bandit-solo
 ---
 
 ## Summary
@@ -121,3 +148,4 @@ A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences an
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

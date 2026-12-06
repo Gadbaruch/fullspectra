@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla VintageVerb
 slug: valhalla-vintageverb
 developer: Valhalla DSP
@@ -69,6 +69,25 @@ demos:
     youtube_id: "8t_acZfEDbU"
     source: "kimera v morrell (YouTube)"
     official: false
+  - title: "Valhalla Room Plate VintageVerb UberMod and Eventide Blackhole"
+    youtube_id: "WX9-qWZ7d_Q"
+    source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
+    official: false
+  - title: "Master Reverb Instantly: Valhalla Vintage Verb Demo"
+    youtube_id: "e7zaJUUPMvE"
+    source: "Toine Oliver (YouTube)"
+    official: false
+    kind: short
+  - title: "Wider Vocals: Mixing Trick with Valhalla VintageVerb"
+    youtube_id: "XR-NEJLRMqQ"
+    source: "MixLikeNix (YouTube)"
+    official: false
+    kind: short
+  - title: "Acoustic Guitar Reverb: RAUM & Valhalla Vintage Verb"
+    youtube_id: "fk0DMUt4Aj8"
+    source: "Bino Beats (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "MusicRadar"
     title: "ValhallaDSP VintageVerb review"
@@ -107,21 +126,21 @@ community:
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
   sentiment: "On KVR, users describe it as Lexicon-homage territory and an every-project reverb, especially for sources that suit chorusing."
 used_by:
+  - who: "Dan Nigro (producer, Olivia Rodrigo 'vampire')"
+    what: "Reverb in his vocal chain, used extensively on the song (SOS Inside Track, Apr 2024)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-olivia-rodrigo-vampire
+  - who: "Marta Salogni (recording/mix engineer, Depeche Mode 'Memento Mori')"
+    what: "On Martin Gore's vocals and a synth (SOS Inside Track, Jun 2023)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-depeche-mode-memento-mori
   - who: "David Wrench (mix engineer, Blur 'The Ballad Of Darren')"
     what: "Says he reaches for VintageVerb for most of his reverbs (SOS Inside Track, Nov 2023)."
     source_url: https://www.soundonsound.com/techniques/inside-track-blur-ballad-darren
   - who: "Ian Kirkpatrick (producer, Dua Lipa 'Don't Start Now')"
     what: "His vocal reverb on the song (SOS Inside Track, May 2020)."
     source_url: https://www.soundonsound.com/techniques/inside-track-dua-lipa-dont-start-now
-  - who: "Dan Nigro (producer, Olivia Rodrigo 'vampire')"
-    what: "Reverb in his vocal chain, used extensively on the song (SOS Inside Track, Apr 2024)."
-    source_url: https://www.soundonsound.com/techniques/inside-track-olivia-rodrigo-vampire
-  - who: "Dean Reid and Kieron Menzies (producers/mixers, Lana Del Rey 'Lust For Life')"
-    what: "On Lana Del Rey's vocals, backing vocals and drums (SOS Inside Track, Oct 2017)."
-    source_url: https://www.soundonsound.com/techniques/inside-track-lana-del-rey-lust-life
-  - who: "Mark Ralph (producer/mixer, Clean Bandit 'Solo')"
-    what: "A short plate on the bass and reverb on the strings (SOS Inside Track, Nov 2018)."
-    source_url: https://www.soundonsound.com/techniques/inside-track-clean-bandit-solo
+  - who: "Matt Schaeffer (engineer/mixer, Kendrick Lamar & SZA 'All The Stars')"
+    what: "Reverb on the beat and the vocal hook sends (SOS Inside Track, May 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-kendrick-lamar-black-panther-all-stars
 ---
 
 ## Summary
@@ -143,3 +162,4 @@ An algorithmic reverb with 22 modes and three colour eras (1970s, 1980s, Now) mo
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

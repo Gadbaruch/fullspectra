@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Freq Echo
 slug: valhalla-freq-echo
 developer: Valhalla DSP
@@ -55,6 +55,23 @@ demos:
     youtube_id: "s_pCLihenBY"
     source: "JamesAndrewMuir (YouTube)"
     official: false
+  - title: "FREE PLUGIN: Valhalla FreqEcho - No talking demo"
+    youtube_id: "Tqopdy0og-k"
+    source: "ADL-MusicLab (YouTube)"
+    official: false
+  - title: "Valhalla FreqEcho - Quick Review & Demo"
+    youtube_id: "S2nFZg6sva0"
+    source: "BenoniStudio (YouTube)"
+    official: false
+  - title: "Valhalla - FreqEcho - Demo"
+    youtube_id: "mqWQQKRsLIc"
+    source: "Ryan Lutton (YouTube)"
+    official: false
+  - title: "Free Plugins for GarageBand No.3: Valhalla Freq Echo"
+    youtube_id: "0fJnDoqlG8E"
+    source: "The GarageBand Guide (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "KVR Audio"
     title: "ValhallaFreqEcho product page"
@@ -107,3 +124,4 @@ Valhalla's first plugin and still free: a Bode-style frequency shifter combined 
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

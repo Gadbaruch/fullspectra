@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 9**
+**Current schema version: 10**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -137,6 +137,19 @@ Backfill steps for v8 → v9:
 Listing status (v9):
 - Valhalla DSP drafts (10): images added at creation.
 - `patchworld`, `jambl`: still on v1; add images when their v2 steps are run.
+
+### v10 — 2026-12-06 — dedicated industry-use search; more demos incl. shorts
+What changed:
+- **Famous use** is now a dedicated multi-outlet search (see the skill, step 8), with every candidate read at the source. One general query is no longer enough to write "none found".
+- **Demos:** aim for 4–10 per listing: the developer's own videos first, then independent demos, reviews and tutorials, plus YouTube Shorts (`kind: short`, shown vertical in the demo feed). Check each video exists and who posted it (YouTube oEmbed). No TikTok/Instagram embeds (they set cookies and load tracking scripts); link official accounts under community channels instead.
+- **Community places** with status `none-found` are no longer shown on the site (kept in the file for curators).
+
+Backfill steps for v9 → v10:
+1. Run the dedicated famous-use search; new sourced claims → Backfill to review (judgement).
+2. Add demos and shorts up to the target (mechanical: factual).
+
+Listing status (v10):
+- Valhalla DSP drafts (10): done at creation.
 
 ## Template for new entries
 ```

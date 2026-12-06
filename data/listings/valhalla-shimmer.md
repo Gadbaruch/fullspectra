@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Shimmer
 slug: valhalla-shimmer
 developer: Valhalla DSP
@@ -27,7 +27,7 @@ keywords:
     why: "Pitch-shifted feedback adds rising octave shimmer."
   - k: experimental
     why: "Pitch modes turn sustained notes into evolving pads."
-industry_use: used by notable artists
+industry_use: staple
 risk_label: none
 reality_confidence: high
 status: draft
@@ -45,7 +45,7 @@ images:
   - src: /images/tools/valhalla-shimmer/ui.jpg
     alt: "Valhalla Shimmer interface"
     source: "Image: Valhalla DSP"
-    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-shimmer/, downloaded 2026-12-06 (version not shown in screenshot)"
+    permission: "official site, https://valhalladsp.com/shop/reverb/valhalla-shimmer/, downloaded 2026-12-06 (screenshot shows vunknown)"
 demos:
   - title: "VALHALLA SHIMMER"
     youtube_id: "avjdyKfCLs8"
@@ -55,6 +55,20 @@ demos:
     youtube_id: "8t_acZfEDbU"
     source: "kimera v morrell (YouTube)"
     official: false
+  - title: "Valhalla Shimmer for Beginners: Cinematic Reverb"
+    youtube_id: "61zeKKZkqt0"
+    source: "This Is Onesto (YouTube)"
+    official: false
+  - title: "Ambient post-rock guitar swells with Valhalla Shimmer"
+    youtube_id: "1Q1LIPUkdUc"
+    source: "Mike Stamper (YouTube)"
+    official: false
+    kind: short
+  - title: "Valhalla Shimmer in Ableton"
+    youtube_id: "4dPPyxOewK4"
+    source: "Vince Xmetric (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "KVR Audio"
     title: "Valhalla DSP releases ValhallaShimmer for Windows VST"
@@ -91,6 +105,15 @@ used_by:
   - who: "Charlie Handsome (songwriter/producer, Morgan Wallen, Post Malone)"
     what: "His usual effect on 'pad guitar' layers (SOS Inside Track, Nov 2024)."
     source_url: https://www.soundonsound.com/techniques/inside-track-morgan-wallen-post-malone
+  - who: "Patrizio 'Teezio' Pigliapoco (engineer/mixer, Chris Brown 'Indigo')"
+    what: "On vocals to create space, across the album (SOS Inside Track, Sep 2019)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-chris-brown-heat
+  - who: "Joep Mencke (producer, album 'Unalome')"
+    what: "The pitch-bending reverb behind the album's melancholic sound (MusicTech, Plugins I Actually Use)."
+    source_url: https://musictech.com/features/interviews/plugins-i-actually-use-joep-mencke-unalome/
+  - who: "On Man (producer)"
+    what: "Feeds guitars through it to make pads across his album (MusicTech, Plug-ins I Actually Use)."
+    source_url: https://musictech.com/features/interviews/plug-ins-i-actually-use-on-man/
 ---
 
 ## Summary
@@ -112,3 +135,4 @@ Valhalla's first commercial plugin: an algorithmic reverb for very big sounds, w
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

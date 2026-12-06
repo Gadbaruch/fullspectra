@@ -63,6 +63,7 @@ export function fmtYearMonth(s: string) {
 }
 
 export const LEVEL_LABEL = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced', expert: 'Expert' } as const;
+export const LEVEL_COLOR = { beginner: '#7EE08A', intermediate: '#F2E28A', advanced: '#FFB98F', expert: '#FF7F7F' } as const;
 
 export function priceLabel(d: Listing['data']) {
   if (d.price_model === 'free' || d.price_model === 'open-source') return 'Free';

@@ -109,7 +109,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
           </span>
         </label>
       </div>
-      {items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} />)}</div>}
+      {items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} feels={category.feels} />)}</div>}
       <p class="empty" data-empty hidden>No tools match these filters. <button type="button" class="ghost" data-clear style="padding:0;color:#E6EAF2">Clear filters</button></p>
       {items.length === 0 && <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
     </div>

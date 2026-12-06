@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Space Modulator
 slug: valhalla-space-modulator
 developer: Valhalla DSP
@@ -27,7 +27,7 @@ keywords:
     why: "Doubling and through-zero flanging."
   - k: cheap-but-special
     why: "Free."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -54,6 +54,10 @@ demos:
   - title: "Free Noise Toys 3: Valhalla Space Modulator"
     youtube_id: "-eooAbt0BpI"
     source: "Tom Coote (YouTube)"
+    official: false
+  - title: "Valhalla Space Modulator"
+    youtube_id: "tjjkpmNW_28"
+    source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
     official: false
 mentions:
   - outlet: "CDM"
@@ -87,7 +91,10 @@ community:
       url: https://www.facebook.com/ValhallaDSP/
     - label: Bluesky
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
-used_by: []
+used_by:
+  - who: "Jesse Ray Ernster (mix engineer, Burna Boy 'Time Flies')"
+    what: "Lead-vocal widening (recreating an H3000 effect) and bass chorus (SOS Inside Track, Jun 2021)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-burna-boy-time-flies
 ---
 
 ## Summary
@@ -109,3 +116,4 @@ Valhalla's free flanger: eleven algorithms cover through-zero and barberpole fla
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

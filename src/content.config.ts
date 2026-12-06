@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 9;
+export const CURRENT_SCHEMA = 10;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';
@@ -62,7 +62,7 @@ const listings = defineCollection({
       images: z.array(z.object({ src: z.string(), alt: z.string(), source: z.string(), permission: z.string() })).default([]),
       licence: z.string().optional(),
       demos: z
-        .array(z.object({ title: z.string(), youtube_id: z.string().regex(/^[\w-]{11}$/), source: z.string(), official: z.boolean().default(false) }))
+        .array(z.object({ title: z.string(), youtube_id: z.string().regex(/^[\w-]{11}$/), source: z.string(), official: z.boolean().default(false), kind: z.enum(['video', 'short']).default('video') }))
         .default([]),
       mentions: z
         .array(z.object({ outlet: z.string(), title: z.string(), url: z.url(), date: z.string().optional(), lang: z.string().optional(), note: z.string() }))

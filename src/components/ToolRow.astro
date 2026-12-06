@@ -1,32 +1,62 @@
 ---
-import { fmtYearMonth, LEVEL_LABEL, priceLabel, summaryOf, type Listing } from '../lib/listings';
+// One tool in a list. Kept light: image · name, developer, one-line summary, feels · price and level.
+// The whole row opens the listing (stretched link); the developer name, and feel tags on shelf
+// pages, are their own controls on top of it.
+import { LEVEL_COLOR, LEVEL_LABEL, priceLabel, summaryOf, type Listing } from '../lib/listings';
 import { href } from '../lib/taxonomy';
-import KeywordTag from './KeywordTag.astro';
-interface Props { item: Listing; index?: number }
-const d = Astro.props.item.data;
-const coverage = `${d.demos.length} ${d.demos.length === 1 ? 'DEMO' : 'DEMOS'} · ${d.mentions.length} ${d.mentions.length === 1 ? 'MENTION' : 'MENTIONS'}`;
+import { keywordColor, tint } from '../lib/colors';
+interface Props { item: Listing; index?: number; feels?: string[] }
+const { item, index, feels = [] } = Astro.props;
+const d = item.data;
 const img = d.images[0];
 ---
-<a class="row" href={href.tool(d.slug)}
-  data-i={Astro.props.index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')}>
-  {img ? <img class="row-img" src={img.src} alt="" loading="lazy" style="width:100%;object-fit:contain;padding:6px" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
-  <span style="display:block;min-width:0">
-    <span style="display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px">
-      <span class="row-name">{d.name}</span><span style="font-size:13px;color:#7C8597">{d.developer}</span>
+<div class="row"
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')}>
+  {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
+  <div class="row-body">
+    <div class="row-head">
+      <a class="row-name row-link" href={href.tool(d.slug)}>{d.name}</a>
+      <a class="row-dev" href={d.url} rel="nofollow noopener" target="_blank" aria-label={`${d.developer} website (opens in a new tab)`}>{d.developer} ↗</a>
       {d.fixture && <span class="fixture-flag">FIXTURE</span>}
-    </span>
-    <span style="margin-top:10px;max-width:620px;font-size:15px;line-height:1.6;color:#A9B1C0" class="row-summary">{summaryOf(Astro.props.item)}</span>
-    <span style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px">{d.keywords.map((k) => <KeywordTag k={k.k} />)}</span>
-    <span style="display:block;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.5px;color:#858EA0">{coverage}</span>
-  </span>
-  <dl class="meta" style="margin:0">
-    <dt>PRICE</dt><dd style="color:#E6EAF2">{priceLabel(d)}</dd>
-    <dt>RUNS ON</dt><dd>{d.platforms.join(' · ')}</dd>
-    <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
-    <dt>LEVEL</dt><dd>{LEVEL_LABEL[d.difficulty]}</dd>
-    <dt>AROUND</dt><dd>Since {fmtYearMonth(d.first_release)} · updated {fmtYearMonth(d.last_update)}</dd>
-  </dl>
-</a>
-<style>
-  .row-summary { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+      {d.status === 'draft' && <span class="fixture-flag">DRAFT</span>}
+    </div>
+    <p class="row-summary">{summaryOf(item)}</p>
+    <div class="row-tags">
+      {d.keywords.map((k) => feels.includes(k.k)
+        ? <button type="button" class="kw row-tag" data-row-feel={k.k} aria-pressed="false" aria-label={`Filter by ${k.k}`} style={tint(keywordColor(k.k))}>{k.k}</button>
+        : <a class="kw row-tag" href={`/feels/${k.k}/`} style={tint(keywordColor(k.k))}>{k.k}</a>)}
+    </div>
+  </div>
+  <div class="row-key">
+    <div class="row-price">{priceLabel(d)}</div>
+    <div class="row-level" style={`color:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
+    <div class="row-runs mono">{d.platforms.join(' · ')}</div>
+  </div>
+</div>
+<style is:global>
+  .row { position: relative; }
+  .row-link { text-decoration: none; }
+  .row-link::after { content: ''; position: absolute; inset: 0; } /* whole row opens the listing */
+  .row-link:focus-visible { outline: none; }
+  .row:has(.row-link:focus-visible) { outline: 2px solid #9AA3B5; outline-offset: 4px; border-radius: 6px; }
+  .row-dev, .row-tag { position: relative; z-index: 1; }
+  .row:hover .row-img--photo { box-shadow: none; }
+  .row-img--photo { width: 100%; height: auto; max-height: 116px; object-fit: contain; object-position: left top; background: none; box-shadow: none; border-radius: 4px; }
+  .row-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+  .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: #858EA0; text-decoration: none; }
+  .row-dev:hover { color: #fff; }
+  .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: #9AA3B5; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  button.row-tag { border: 0; cursor: pointer; font-family: inherit; }
+  .row-tag { text-decoration: none; transition: filter var(--ease); }
+  .row-tag:hover { filter: brightness(1.25); }
+  .row-tag[aria-pressed='true'] { box-shadow: 0 0 0 1px currentColor; }
+  .row-key { text-align: right; }
+  .row-price { font-size: 20px; font-weight: 300; color: #E6EAF2; }
+  .row-level { margin-top: 4px; font-size: 14px; }
+  .row-runs { margin-top: 10px; font-size: 10px; letter-spacing: .5px; color: #6B7487; }
+  @media (max-width: 860px) {
+    .row-key { text-align: left; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+    .row-key > * { margin: 0; }
+  }
 </style>

@@ -55,7 +55,7 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
    - If the brief or a project doc has an updated outlet list, use that instead.
    - Keep up to 5 of the best mentions (prefer reviews over news over listicles; prefer recent).
 4. **Social and community sweep.** Use WebSearch with `allowed_domains`:
-   - **YouTube** (youtube.com): "<product> demo", "<product> review", "<product> tutorial". Keep up to 3 videos: the developer's own walkthrough, one independent demo, and optionally a tutorial. Only list video URLs that actually appear in results.
+   - **YouTube** (youtube.com): "<product> demo", "<product> review", "<product> tutorial". Keep 4–10 videos: the developer's own videos first, then independent demos, reviews and tutorials, plus YouTube Shorts (search "<product> shorts"; mark them `kind: short`). Only list videos that actually appear in results, and check each with YouTube oEmbed (exists, who posted it). Skip clips that don't clearly show this product, and anything promoting cracks.
    - **Reddit** (reddit.com): threads in r/WeAreTheMusicMakers, r/edmproduction, r/synthesizers, r/audioengineering, r/ableton and the like. Note general sentiment and recurring praise or complaints in your own words. Link up to 2 useful threads.
    - **Instagram and TikTok** (instagram.com, tiktok.com): these are poorly indexed and their terms forbid scraping, so use only what web search returns plus any link the curator sent. Note the developer's official account, and any notable creator posts if found. Don't scrape or log in.
    - If a platform returns nothing, write "nothing found" for it; don't treat that as evidence of anything.
@@ -68,7 +68,12 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
    - Write "none found" per type when nothing turns up. Don't join servers, log in or scrape.
 6. **Images:** take 1–4 current product images from the developer's own site (product page, press/media page) or official store pages (App Store, Steam, Meta…). Never from image search, resellers or fan sites. Prefer a press kit or explicit permission if one exists. Download them to `public/images/tools/<slug>/`, check the screenshot shows the current version, and record `source` (public credit) and `permission` (page URL, date, and official site / press kit / written permission). Remove on request.
 7. **Equipboard:** look for the product's Equipboard page; link it if found.
-8. **Famous use:** is this product known to be used by top producers, mix engineers or artists? Search for "<product> used by", "<product> interview producer", "<product> Sound on Sound Inside Track", "<product> on every mix", and check the Equipboard page's artist list.
+8. **Famous use (dedicated search, never skip).** A "none found" from one general query is not enough; run every one of these, one query per product (a maker's whole catalogue can share the batch):
+   - Sound On Sound: `"<product>"` with allowed_domains soundonsound.com (Inside Track, Talkback, Session Notes).
+   - Producer plug-in columns: musictech.com ("Plug-ins I Actually Use"), musicradar.com (artist interviews, Future Music), mixonline.com, tapeop.com, attackmagazine.com.
+   - Video: Mix with the Masters, Pensado's Place, Tape Notes, Produce Like A Pro (youtube.com) for "<product>" in session breakdowns.
+   - Equipboard: the product's item page; read each entry's cited source and go to that primary source when it has one.
+   - Then **read every candidate page** (many outlets block fetch tools; use the browser and search the page text for the product name). Search summaries are leads, not sources.
    - **Keep a claim only if it has a source you actually read:** an interview, a Sound on Sound / MusicRadar / Mix with the Masters / Pensado's Place feature, the artist's own post or video, or official developer artist pages. Record person, role, song or album if stated, source and date.
    - **Equipboard is a secondary source.** If the only evidence is an Equipboard entry, note "per Equipboard" and link to it. Prefer the primary source Equipboard cites.
    - Up to 5 claims; prefer the most notable and the most recent.

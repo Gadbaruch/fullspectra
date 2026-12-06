@@ -47,6 +47,8 @@ export function initShelf(root: HTMLElement) {
       b.setAttribute('aria-pressed', String(on));
       b.setAttribute('style', `height:26px;padding:0 9px;${on ? tint(b.dataset.col!) : OFF}`);
     }
+    // Keyword tags on tool rows act as feel filters too
+    for (const b of $$<HTMLButtonElement>('[data-row-feel]')) b.setAttribute('aria-pressed', String(s.feels.includes(b.dataset.rowFeel!)));
     // Checkboxes
     for (const k of ['runs', 'fmt'] as const) {
       for (const b of $$<HTMLButtonElement>(`button.opt[data-${k}]`)) {
@@ -129,6 +131,7 @@ export function initShelf(root: HTMLElement) {
     const t = (e.target as HTMLElement).closest<HTMLElement>('button, [data-close-filters]');
     if (!t || !root.contains(t)) return;
     if (t.dataset.feel) return set({ feels: toggle(s.feels, t.dataset.feel) });
+    if (t.dataset.rowFeel) return set({ feels: toggle(s.feels, t.dataset.rowFeel) });
     if (t.dataset.runs) return set({ runs: toggle(s.runs, t.dataset.runs) });
     if (t.dataset.fmt) return set({ fmt: toggle(s.fmt, t.dataset.fmt) });
     if (t.dataset.stop) {

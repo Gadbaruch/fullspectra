@@ -7,7 +7,7 @@ import { resolvePath, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
 import {
-  getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, type Listing,
+  getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
 export async function getStaticPaths() {
@@ -33,7 +33,14 @@ const pathName = (p: string) => {
 // Links: explicit links first, then stores not already listed
 const linkRows = [...d.links, ...d.stores].filter((l, i, a) => a.findIndex((x) => x.url === l.url) === i);
 
-const levelCol = { beginner: '#7EE08A', intermediate: '#F2E28A', advanced: '#FFB98F', expert: '#FF7F7F' }[d.difficulty];
+// "Back" returns to the list the visitor came from (keeping filters and scroll) when it was ours;
+// otherwise to this tool's deepest shelf.
+const backNode = ctx.sub ?? ctx.shelf ?? ctx.category;
+const backUrl = ctx.sub ? href.sub(ctx.category, ctx.shelf!, ctx.sub) : ctx.shelf ? href.shelf(ctx.category, ctx.shelf) : href.category(ctx.category);
+const backLabel = backNode.name;
+const places = d.community.places.filter((c) => c.status !== 'none-found');
+
+const levelCol = LEVEL_COLOR[d.difficulty];
 const ext = { rel: 'nofollow noopener', target: '_blank' };
 const OS: Record<string, string> = { Web: 'Web browser' };
 const jsonLd = {
@@ -52,6 +59,7 @@ const jsonLd = {
 };
 ---
 <Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
+  <a class="back" href={backUrl} data-back>← Back to {backLabel}</a>
   <PageHead ctx={ctx} title={d.name} crumbsOnly />
 
   <div class="top" data-pagefind-body>
@@ -80,6 +88,10 @@ const jsonLd = {
       ) : (
         <div class="hero hero--ph" aria-hidden="true">PRODUCT IMAGE</div>
       )}
+      <section class="block demos-block">
+        <h2 class="h2">DEMOS · {d.demos.length}</h2>
+        {d.demos.length ? <Demo demos={d.demos} /> : <p class="none">No demo videos yet.</p>}
+      </section>
     </div>
 
     <div>
@@ -101,25 +113,17 @@ const jsonLd = {
         <dt>INDUSTRY USE</dt><dd style="text-transform:capitalize">{d.industry_use}</dd>
         {d.licence && <Fragment><dt>LICENCE</dt><dd>{d.licence}</dd></Fragment>}
       </dl>
-    </div>
-  </div>
-
-  <div class="lower">
-    <div>
-      <section class="block">
+      <section class="block why-block" data-pagefind-ignore>
         <h2 class="h2">WHY THESE KEYWORDS</h2>
         {d.keywords.map((k) => (
           <div class="why"><span style={`color:${keywordColor(k.k)}`}>{k.k}</span><span>{k.why}</span></div>
         ))}
       </section>
+    </div>
+  </div>
 
-      <section class="block">
-        <h2 class="h2">DEMOS</h2>
-        {d.demos.length ? (
-          <div class="demos">{d.demos.map((v) => <Demo {...v} />)}</div>
-        ) : <p class="none">No demo videos yet.</p>}
-      </section>
-
+  <div class="lower">
+    <div>
       <section class="block">
         <h2 class="h2">MENTIONS · {d.mentions.length}</h2>
         {d.mentions.length ? d.mentions.map((m) => (
@@ -133,19 +137,18 @@ const jsonLd = {
 
       <section class="block">
         <h2 class="h2">COMMUNITY</h2>
-        {d.community.places.length > 0 && (
+        {places.length > 0 && (
           <div class="places">
-            {d.community.places.map((c) => {
-              const none = c.status === 'none-found';
+            {places.map((c) => {
               const official = c.status === 'official';
-              const style = `opacity:${none ? 0.5 : 1};box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 0 1px ${official ? '#8EEBCB33' : '#232A36'}`;
+              const style = `box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 0 1px ${official ? '#8EEBCB33' : '#232A36'}`;
               const inner = (
                 <Fragment>
-                  <span style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:15px;color:#E6EAF2">{c.type}</span><span class="mono" style={`font-size:9px;letter-spacing:1.5px;color:${official ? '#8EEBCB' : '#7C8597'}`}>{c.status.replace('-', ' ').toUpperCase()}</span></span>
-                  <span style="display:block;margin-top:4px;font-size:12px;color:#7C8597">{none ? 'Nothing found yet' : c.note ?? ''}</span>
+                  <span style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:15px;color:#E6EAF2">{c.type}</span><span class="mono" style={`font-size:9px;letter-spacing:1.5px;color:${official ? '#8EEBCB' : '#7C8597'}`}>{c.status.toUpperCase()}</span></span>
+                  <span style="display:block;margin-top:4px;font-size:12px;color:#7C8597">{c.note ?? ''}</span>
                 </Fragment>
               );
-              return c.url && !none
+              return c.url
                 ? <a class="place" href={c.url} {...ext} style={style}>{inner}</a>
                 : <div class="place" style={style}>{inner}</div>;
             })}
@@ -158,7 +161,7 @@ const jsonLd = {
           </div>
         )}
         {d.community.sentiment && <p class="para">{d.community.sentiment}</p>}
-        {!d.community.places.length && !d.community.channels.length && <p class="none">No community links found yet.</p>}
+        {!places.length && !d.community.channels.length && <p class="none">No community links found yet.</p>}
       </section>
 
       <section class="block">
@@ -207,6 +210,12 @@ const jsonLd = {
 </Base>
 
 <script>
+  // Back: if the visitor came from one of our pages, go back in history (keeps their filters and scroll).
+  document.querySelector<HTMLAnchorElement>('[data-back]')?.addEventListener('click', (e) => {
+    try {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); }
+    } catch { /* fall through to the shelf link */ }
+  });
   document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((g) => {
     const main = g.querySelector<HTMLImageElement>('[data-main]');
     const cap = g.querySelector<HTMLElement>('[data-cap]');
@@ -223,13 +232,13 @@ const jsonLd = {
 <style>
   .top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 8px; }
   .hero { margin: 0; position: relative; }
-  .hero img { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: contain; padding: 14px; background: #12161D; box-shadow: inset 0 0 0 1px #232A36; }
-  .hero figcaption { position: absolute; right: 12px; bottom: 10px; font-size: 9px; letter-spacing: 1px; color: rgba(230, 234, 242, .7); text-shadow: 0 1px 2px #000; }
+  .hero img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; object-position: left center; border-radius: 6px; }
+  .hero figcaption { margin-top: 6px; font-size: 9px; letter-spacing: 1px; color: #6B7487; }
   .hero--ph { display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 16px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; color: #4A5468; }
   .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
-  .thumb-btn { padding: 0; border: 0; border-radius: 9px; overflow: hidden; height: 64px; cursor: pointer; background: #12161D; box-shadow: inset 0 0 0 1px #232A36; }
-  .thumb-btn[aria-pressed='true'] { box-shadow: 0 0 0 1px #7C8597; }
-  .thumb-btn img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
+  .thumb-btn { padding: 0; border: 0; height: 56px; cursor: pointer; background: none; opacity: .45; transition: opacity var(--ease); }
+  .thumb-btn:hover, .thumb-btn[aria-pressed='true'] { opacity: 1; }
+  .thumb-btn img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border-radius: 4px; }
   .name { margin: 0; font-weight: 200; font-size: 44px; letter-spacing: -.5px; line-height: 1.1; }
   .dev { margin-top: 8px; font-size: 14px; color: var(--text-3); }
   .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #B8C0CE; }
@@ -240,7 +249,11 @@ const jsonLd = {
   .lower { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 64px; margin-top: 44px; }
   .why { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px; }
   .why span:last-child { color: var(--text-2); }
-  .demos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .gallery, .demos-block { min-width: 0; }
+  .demos-block { margin-top: 34px; }
+  .why-block { margin-top: 34px; }
+  .back { display: inline-block; margin: 4px 0 14px; font-size: 13px; color: var(--text-2); text-decoration: none; }
+  .back:hover { color: #fff; }
   .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
   .place { display: block; padding: 14px 16px; border-radius: 12px; background: linear-gradient(180deg, #171C25, #13171E); text-decoration: none; transition: filter var(--ease); }
   a.place:hover { filter: brightness(1.12); }
@@ -259,7 +272,6 @@ const jsonLd = {
     .lower { margin-top: 16px; gap: 0; }
     .name { font-size: 34px; }
     .why { grid-template-columns: 1fr; gap: 2px; }
-    .demos { grid-template-columns: 1fr; }
     .mention { grid-template-columns: 1fr 20px; }
     .mention > span:first-child { grid-column: 1 / -1; }
   }

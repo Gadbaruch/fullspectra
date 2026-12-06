@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla UberMod
 slug: valhalla-ubermod
 developer: Valhalla DSP
@@ -27,7 +27,7 @@ keywords:
     why: "Tape and BBD echo styles with overdrive."
   - k: spacey
     why: "Nonlinear and reverse reverbs from diffused taps."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -53,6 +53,10 @@ demos:
     official: false
   - title: "Valhalla Plate and UberMod Short Tutorial - Mixing Tips"
     youtube_id: "E0z6XcDTtfo"
+    source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
+    official: false
+  - title: "Valhalla Room Plate VintageVerb UberMod and Eventide Blackhole"
+    youtube_id: "WX9-qWZ7d_Q"
     source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
     official: false
 mentions:
@@ -83,7 +87,14 @@ community:
       url: https://www.facebook.com/ValhallaDSP/
     - label: Bluesky
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
-used_by: []
+used_by:
+  - who: "A. G. Cook (producer)"
+    what: "Shown using it on vocals in a Tape Notes video, per Equipboard."
+    source_url: https://equipboard.com/items/valhalladsp-valhallaubermod-multi-effects-plugin
+  - who: "Tim McEwan (The Midnight)"
+    what: "Explains using it to widen the 'Neon Medusa' intro in a stream, per Equipboard."
+    source_url: https://equipboard.com/items/valhalladsp-valhallaubermod-multi-effects-plugin
+used_by_note: "Only secondary evidence (Equipboard) so far; primary sources to confirm."
 ---
 
 ## Summary
@@ -106,3 +117,4 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

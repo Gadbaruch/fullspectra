@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla FutureVerb
 slug: valhalla-futureverb
 developer: Valhalla DSP
@@ -63,6 +63,19 @@ demos:
     youtube_id: "uGKnKbMNQ94"
     source: "Sounds Like This (YouTube)"
     official: false
+  - title: "Valhalla FutureVerb: First Impressions"
+    youtube_id: "-9nFpjPNg9U"
+    source: "S1gns Of L1fe (YouTube)"
+    official: false
+  - title: "Valhalla FutureVerb | SHIMMER"
+    youtube_id: "RQj06tMst1k"
+    source: "Sounds Like This (YouTube)"
+    official: false
+  - title: "Valhalla Future Verb - Live Bass Reverb"
+    youtube_id: "X761ajtQ4gE"
+    source: "andivax (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "MusicTech"
     title: "ValhallaDSP FutureVerb review"
@@ -102,6 +115,7 @@ community:
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
   sentiment: "KVR forum users mostly enthusiastic about the reverb algorithms; recurring complaints are the Echo-to-Reverb routing and no simple predelay, and some report higher CPU use than VintageVerb."
 used_by: []
+used_by_note: "Released November 2025; too new for producer interviews yet."
 ---
 
 ## Summary
@@ -123,3 +137,4 @@ Valhalla's newest reverb, eight years in development: eight reverb modes aimed a
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

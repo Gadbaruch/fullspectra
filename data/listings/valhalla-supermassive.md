@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Supermassive
 slug: valhalla-supermassive
 developer: Valhalla DSP
@@ -27,7 +27,7 @@ keywords:
     why: "Otherworldly delays and harmonic echoes."
   - k: cheap-but-special
     why: "Free, and updated with new modes almost every year."
-industry_use: none found
+industry_use: staple
 risk_label: none
 reality_confidence: high
 status: draft
@@ -59,6 +59,38 @@ demos:
     youtube_id: "YENqKB68kvg"
     source: "Chords Of Orion (YouTube)"
     official: false
+  - title: "Valhalla SUPERMASSIVE with a Synthesizer: All the Modes"
+    youtube_id: "Elm9O3hPibo"
+    source: "Melocactus (YouTube)"
+    official: false
+  - title: "VALHALLA SUPERMASSIVE: Demo + Review"
+    youtube_id: "2W2T77xLdFg"
+    source: "Max Deirmenjian (YouTube)"
+    official: false
+  - title: "Valhalla Supermassive Breakdown + Tutorial"
+    youtube_id: "Tl7JXK12U-E"
+    source: "Bass Camp Podcast (YouTube)"
+    official: false
+  - title: "Supermassive, le plugin gratuit de Valhalla"
+    youtube_id: "_eTp5Nom-Xs"
+    source: "Audiofanzine (YouTube, FR)"
+    official: false
+    kind: short
+  - title: "Ambient reverb with Valhalla Supermassive"
+    youtube_id: "kVJOKcMjBYA"
+    source: "Le Code (YouTube)"
+    official: false
+    kind: short
+  - title: "Supermassive test with a Korg MS-20 mini"
+    youtube_id: "8YfSn7xZnWY"
+    source: "oh no! my only weakness!! (YouTube)"
+    official: false
+    kind: short
+  - title: "Supermassive: delay and reverb in one plugin"
+    youtube_id: "Y3JuC0uSUfA"
+    source: "Orlan2 (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "CDM"
     title: "Valhalla Supermassive is the reverb at the end of the universe - and it's free"
@@ -110,7 +142,19 @@ community:
       url: https://www.facebook.com/ValhallaDSP/
     - label: Bluesky
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
-used_by: []
+used_by:
+  - who: "Emma-Jean Thackray (producer/multi-instrumentalist, album 'Weirdo')"
+    what: "Fed the whole mix of 'Maybe Nowhere' through it for a feedback wash (MusicRadar, Mar 2025)."
+    source_url: https://www.musicradar.com/artists/ableton-is-great-for-making-tracks-pro-tools-is-great-for-mixing-for-me-logic-is-great-when-you-do-both-emma-jean-thackray-on-the-making-of-new-album-weirdo
+  - who: "Galina Juritz (artist/producer)"
+    what: "Names it her studio secret weapon (SOS Talkback, Jan 2026)."
+    source_url: https://www.soundonsound.com/people/talkback-galina-juritz
+  - who: "Michael Diamond (producer)"
+    what: "Picks it among the plug-ins he actually uses (MusicTech, Plug-ins I Actually Use)."
+    source_url: https://musictech.com/features/interviews/plug-ins-i-actually-use-michael-diamond/
+  - who: "Shingo Nakamura (producer)"
+    what: "Uses it for massive delay and reverb on melodies (MusicTech, Plugins I Actually Use)."
+    source_url: https://musictech.com/features/interviews/plugins-i-actually-use-shingo-nakamura-falling-off/
 ---
 
 ## Summary
@@ -131,3 +175,4 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts

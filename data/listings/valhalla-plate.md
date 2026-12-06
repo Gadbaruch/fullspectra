@@ -1,5 +1,5 @@
 ---
-schema_version: 9
+schema_version: 10
 name: Valhalla Plate
 slug: valhalla-plate
 developer: Valhalla DSP
@@ -27,7 +27,7 @@ keywords:
     why: "Dense decays that go longer than physical plates allow."
   - k: cheap-but-special
     why: "A $50 plate with 12 algorithms."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -53,6 +53,10 @@ demos:
     official: true
   - title: "Valhalla Plate and UberMod Short Tutorial - Mixing Tips"
     youtube_id: "E0z6XcDTtfo"
+    source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
+    official: false
+  - title: "Valhalla Room Plate VintageVerb UberMod and Eventide Blackhole"
+    youtube_id: "WX9-qWZ7d_Q"
     source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
     official: false
 mentions:
@@ -86,7 +90,10 @@ community:
       url: https://www.facebook.com/ValhallaDSP/
     - label: Bluesky
       url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
-used_by: []
+used_by:
+  - who: "Matt Schaeffer (engineer/mixer, Kendrick Lamar & SZA 'All The Stars')"
+    what: "On an 'EMT250' vocal effects send (SOS Inside Track, May 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-kendrick-lamar-black-panther-all-stars
 ---
 
 ## Summary
@@ -108,3 +115,4 @@ An algorithmic plate reverb: twelve algorithms named after metals (Steel, Brass,
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
+- 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
