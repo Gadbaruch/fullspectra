@@ -1,0 +1,94 @@
+---
+schema_version: 8
+name: Valhalla FutureVerb
+slug: valhalla-futureverb
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/reverb
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 50
+price_model: paid
+price_note: "$50 · free demo"
+difficulty: intermediate
+difficulty_reason: "Reverb side is simple; the echo section's 12 modes and Echo/Reverb routing take some learning (reviewers found routing unintuitive)."
+first_release: "2025-11"
+first_release_confidence: high
+last_update: "2025-11"
+last_update_note: "v1.0.2 (KVR, 25 Nov 2025)"
+added: 2026-12-06
+keywords:
+  - k: transparent
+    why: "Built for clean, realistic reverbs; the developer's stated goal."
+  - k: lush
+    why: "Detuned and shimmer-style echo modes feeding the reverb."
+  - k: experimental
+    why: "Reverse, Swarm and Sparkle echo modes push it into surreal, dissonant textures."
+  - k: bright
+    why: "Sparkle and octave-up modes give clear shimmer reverbs."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/reverb/valhallafutureverb/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/reverb/valhallafutureverb/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhallafutureverb-by-valhalla-dsp
+images: []
+demos: []
+mentions:
+  - outlet: "MusicTech"
+    title: "ValhallaDSP FutureVerb review"
+    url: https://musictech.com/reviews/plug-ins/valhalladsp-futureverb-review/
+    date: "2025-12"
+    note: "Scored 9/10: praised clarity and depth; missed a built-in ducker and a deeper reverb editor."
+  - outlet: "KVR Audio"
+    title: "Valhalla DSP releases ValhallaFutureVerb"
+    url: https://www.kvraudio.com/news/valhalla-dsp-releases-valhallafutureverb-65337
+    date: "2025-11"
+    note: "Launch news."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+  sentiment: "KVR forum users mostly enthusiastic about the reverb algorithms; recurring complaints are the Echo-to-Reverb routing and no simple predelay, and some report higher CPU use than VintageVerb."
+used_by: []
+---
+
+## Summary
+Valhalla's newest reverb, eight years in development: eight reverb modes aimed at clean, realistic spaces, paired with an echo section of 12 modes (tape, BBD, digital, reverse, octave and granular pitch modes) that can sit before or after the reverb. Keep it clean for natural rooms and halls, or route the echoes in to make shimmer, lo-fi or dissonant clouds. For mixers who want a transparent modern reverb and sound designers who like to mangle it.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Demo videos (none found yet on the official channel).
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad

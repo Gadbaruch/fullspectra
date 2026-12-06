@@ -1,0 +1,104 @@
+---
+schema_version: 8
+name: Valhalla Delay
+slug: valhalla-delay
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/delay
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 50
+price_model: paid
+price_note: "$50 · free demo"
+difficulty: intermediate
+difficulty_reason: "Each mode shows only its own controls; Ratio/Quad styles and diffusion take time to master."
+first_release: "2019-04"
+first_release_confidence: high
+last_update: "2025-05"
+last_update_note: "v3.0.5 (KVR, 27 May 2025); v3.0 added Chrome Tape and Analog modes"
+added: 2026-12-06
+keywords:
+  - k: warm
+    why: "Tape, BBD and 1980s digital models with wow, flutter and noise."
+  - k: lo-fi
+    why: "LoFi mode and an Age control that lowers bit depth."
+  - k: spacey
+    why: "Diffusion turns echoes into ethereal, reverb-like washes."
+  - k: experimental
+    why: "Ghost mode's frequency shifting and reverse-pitch delays."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/delay/valhalladelay/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/delay/valhalladelay/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhalladelay-by-valhalla-dsp
+images: []
+demos:
+  - title: "VALHALLA DELAY"
+    youtube_id: "1pDVayo9GWc"
+    source: "Valhalla DSP (YouTube, 2019)"
+    official: true
+  - title: "Valhalla Delay. Now With Ducking."
+    youtube_id: "CiXCjavG_vk"
+    source: "Valhalla DSP (YouTube, 2019)"
+    official: true
+  - title: "ValhallaDelay PhaserDDL Drums"
+    youtube_id: "pW2iqXckcVU"
+    source: "Valhalla DSP (YouTube, 2021)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Valhalla Delay review"
+    url: https://www.soundonsound.com/reviews/valhalla-delay
+    note: "Full review."
+  - outlet: "KVR Audio"
+    title: "Valhalla DSP releases ValhallaDelay"
+    url: https://www.kvraudio.com/news/valhalla-dsp-releases-valhalladelay-44983
+    date: "2019-04"
+    note: "Launch news."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+used_by: []
+---
+
+## Summary
+A delay covering tape echo (modelled on RE-201/301 behaviour), bucket brigade, early digital, pitch, reverse, ducking, phaser and lo-fi modes, plus Valhalla originals like Ghost (frequency-shifted tape) and Ratio/Quad tap styles. A diffusion section can smear echoes into reverb. One plugin for most delay jobs, from clean slapback to psychedelic feedback.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Grant Boutin (SOS Inside Track) mentions 'Valhalla delays' generically; not counted as a used-by for this product.
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad

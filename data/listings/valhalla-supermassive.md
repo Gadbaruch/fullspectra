@@ -1,0 +1,114 @@
+---
+schema_version: 8
+name: Valhalla Supermassive
+slug: valhalla-supermassive
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/reverb
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 0
+price_model: free
+price_note: "Free download"
+difficulty: beginner
+difficulty_reason: "Presets and one Mode selector get you huge results immediately; no theory needed."
+first_release: "2020-05"
+first_release_confidence: high
+last_update: "2026-11"
+last_update_note: "v6.0.0 adds the Helios mode (KVR, 25 Nov 2026)"
+added: 2026-12-06
+keywords:
+  - k: spacey
+    why: "Built for massive delays and reverbs; modes are named after galaxies and stars."
+  - k: lush
+    why: "Clouds of reverb and swelling feedback."
+  - k: experimental
+    why: "Otherworldly delays and harmonic echoes."
+  - k: cheap-but-special
+    why: "Free, and updated with new modes almost every year."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/reverb/valhalla-supermassive/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/reverb/valhalla-supermassive/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhallasupermassive-by-valhalla-dsp
+images: []
+demos:
+  - title: "Valhalla Supermassive"
+    youtube_id: "OZuKRaZK86k"
+    source: "Valhalla DSP (YouTube, 2020)"
+    official: true
+  - title: "This FREE Reverb Plugin Is Out Of This World: Valhalla Supermassive Tutorial"
+    youtube_id: "DW0JT8aDIIQ"
+    source: "Orpheus Audio Academy (YouTube)"
+    official: false
+  - title: "The Valhalla DSP Supermassive Will Change Your Life!"
+    youtube_id: "YENqKB68kvg"
+    source: "Chords Of Orion (YouTube)"
+    official: false
+mentions:
+  - outlet: "CDM"
+    title: "Valhalla Supermassive is the reverb at the end of the universe - and it's free"
+    url: https://cdm.link/valhalla-supermassive-is-the-free-reverb-at-the-end-of-the-universe/
+    date: "2020-05"
+    note: "Launch coverage."
+  - outlet: "Bedroom Producers Blog"
+    title: "Valhalla Supermassive 6.0 adds Helios mode"
+    url: https://bedroomproducersblog.com/2026/11/25/valhalla-supermassive-helios/
+    date: "2026-11"
+    note: "Helios mode aims at more natural decays; 20 new presets."
+  - outlet: "Synthtopia"
+    title: "Free ValhallaSupermassive 6.0 Adds New Reverb Mode"
+    url: https://www.synthtopia.com/content/2026/11/27/free-valhallasupermassive-6-0-adds-new-reverb-mode/
+    date: "2026-11"
+    note: "Update news."
+  - outlet: "Gearnews"
+    title: "Valhalla DSP Supermassive 5.0"
+    url: https://www.gearnews.com/valhalla-supermassive-reverbs-and-delays-from-another-galaxy-for-free/
+    date: "2025-11"
+    note: "Sirius mode update."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+used_by: []
+---
+
+## Summary
+A free reverb and delay built for massive sounds: 23 modes (named after stars and galaxies) cover everything from dense fast reverbs to slow, endless feedback echoes, with new modes added nearly every year. It's an easy first 'big' reverb for anyone, and a favourite for ambient pads and sound design.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad

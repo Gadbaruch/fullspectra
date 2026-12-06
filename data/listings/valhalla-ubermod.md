@@ -1,0 +1,93 @@
+---
+schema_version: 8
+name: Valhalla UberMod
+slug: valhalla-ubermod
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/modulation
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 50
+price_model: paid
+price_note: "$50 · free demo"
+difficulty: advanced
+difficulty_reason: "Up to 32 delay taps, diffusion, drive and two LFO systems; the deepest Valhalla interface."
+first_release: "2012-03"
+first_release_confidence: medium
+last_update: "2025"
+last_update_note: "v1.2.8 Mac / 1.1.6 Windows (Tahoe-ready); exact date unknown"
+added: 2026-12-06
+keywords:
+  - k: lush
+    why: "Dimensional chorus and classic string-ensemble sounds."
+  - k: experimental
+    why: "Taps and diffusion make sounds that defy categorisation."
+  - k: warm
+    why: "Tape and BBD echo styles with overdrive."
+  - k: spacey
+    why: "Nonlinear and reverse reverbs from diffused taps."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/delay/valhalla-uber-mod/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/delay/valhalla-uber-mod/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhallaubermod-by-valhalla-dsp
+images: []
+demos:
+  - title: "Tutorial - Mixing Guitar With Valhalla Vintage Verb and UberMod"
+    youtube_id: "X6lLFt3ODcs"
+    source: "Recording Studio Tutorials & Guides With Steve (YouTube)"
+    official: false
+mentions:
+  - outlet: "KVR Audio"
+    title: "Valhalla DSP releases Valhalla ÜberMod multi-FX plug-in"
+    url: https://www.kvraudio.com/news/valhalla-dsp-releases-valhalla-bermod-multi-fx-plug-in-17864
+    date: "2012-03"
+    note: "Launch news."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+used_by: []
+---
+
+## Summary
+A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion, overdrive and parallel slow and vibrato LFOs. It does lush choruses and string ensembles, tape and BBD echoes, nonlinear and reverse reverbs, and plenty in between. For sound designers who want one deep box for movement and space.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Category: filed under Modulation; KVR files it as Multi FX and the developer under Delay. Curator call.
+- First release: KVR says March 2012, developer's manifesto says 2011.
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad

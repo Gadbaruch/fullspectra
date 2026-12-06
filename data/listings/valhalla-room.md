@@ -1,0 +1,105 @@
+---
+schema_version: 8
+name: Valhalla Room
+slug: valhalla-room
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/reverb
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 50
+price_model: paid
+price_note: "$50 · free demo"
+difficulty: intermediate
+difficulty_reason: "Quick to get a natural room; separate early/late sections reward reverb knowledge."
+first_release: "2011-03"
+first_release_confidence: high
+last_update: "2025"
+last_update_note: "v2.0.5 (Tahoe-ready native builds); exact date unknown"
+added: 2026-12-06
+keywords:
+  - k: transparent
+    why: "True-stereo algorithmic reverb designed for natural spaces."
+  - k: lush
+    why: "Vast modulated spaces at the top of its range."
+  - k: dark
+    why: "Nostromo, Narcissus, Sulaco and LV-426 'Dark' modes."
+  - k: cheap-but-special
+    why: "$50, and named by mix engineers in big-label sessions."
+industry_use: staple
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/reverb/valhalla-room/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/reverb/valhalla-room/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhallaroom-by-valhalla-dsp
+images: []
+demos:
+  - title: "Which Valhalla Reverb Plugin Should You Buy? Room, Vintage, Shimmer"
+    youtube_id: "8t_acZfEDbU"
+    source: "kimera v morrell (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicRadar"
+    title: "ValhallaDSP ValhallaRoom review"
+    url: https://www.musicradar.com/reviews/tech/valhalladsp-valhallaroom-469834
+    note: "Calls it straightforward, leaning to lush, hyper-real sounds over gritty realism."
+  - outlet: "KVR Audio"
+    title: "Valhalla DSP unveils ValhallaRoom"
+    url: https://www.kvraudio.com/news/valhalla_dsp_unveils_valhallaroom_16102
+    date: "2011-02"
+    note: "Announcement; Mac release followed in March 2011, Windows in April."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+used_by:
+  - who: "Nolan Lambroza (co-producer, Selena Gomez 'Rare')"
+    what: "Vocal effects with Room and VintageVerb (SOS Inside Track, Apr 2020)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-selena-gomez-rare
+  - who: "Mark Ralph (producer/mixer, Clean Bandit 'Solo')"
+    what: "Acoustic guitars and a send on Demi Lovato's lead vocal (SOS Inside Track, Nov 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-clean-bandit-solo
+  - who: "David Wrench (mix engineer)"
+    what: "Says he often uses Room on guitars (SOS Inside Track: Blur, Nov 2023)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-blur-ballad-darren
+---
+
+## Summary
+A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences and rooms through halls and plates to huge modulated spaces, including a set of darker modes added later. It's designed around how we hear space rather than a physical model of a room, with separate early and late controls. For mixing work where you want rooms and halls that sit naturally, with room to get otherworldly.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Exact date of v2.0.x.
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad

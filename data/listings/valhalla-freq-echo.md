@@ -1,0 +1,98 @@
+---
+schema_version: 8
+name: Valhalla Freq Echo
+slug: valhalla-freq-echo
+developer: Valhalla DSP
+developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
+category: effects/delay
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+formats: [VST3, AU, AAX]
+price_usd: 0
+price_model: free
+price_note: "Free download"
+difficulty: beginner
+difficulty_reason: "A handful of knobs; turning shift and feedback up is the whole game."
+first_release: "2009"
+first_release_confidence: medium
+last_update: "2025"
+last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
+added: 2026-12-06
+keywords:
+  - k: experimental
+    why: "Bode-style frequency shifter in an echo loop for runaway glissandos."
+  - k: glitchy
+    why: "Barberpole phasing and self-oscillating feedback."
+  - k: warm
+    why: "Analog echo emulation on the delay line."
+  - k: cheap-but-special
+    why: "Free, and Valhalla's first plugin."
+industry_use: used by notable artists
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://valhalladsp.com/shop/delay/valhalla-freq-echo/
+stores: []
+links:
+  - label: Developer
+    url: https://valhalladsp.com/shop/delay/valhalla-freq-echo/
+  - label: KVR Audio
+    url: https://www.kvraudio.com/product/valhallafreqecho-by-valhalla-dsp
+images: []
+demos:
+  - title: "ValhallaFreqEcho Versus A Drop Of Water"
+    youtube_id: "jRJ-TZ6h5O4"
+    source: "Valhalla DSP (YouTube)"
+    official: true
+  - title: "Free Plug-in FreqEcho"
+    youtube_id: "s_pCLihenBY"
+    source: "JamesAndrewMuir (YouTube)"
+    official: false
+mentions:
+  - outlet: "KVR Audio"
+    title: "ValhallaFreqEcho product page"
+    url: https://www.kvraudio.com/product/valhallafreqecho-by-valhalla-dsp
+    note: "User reviews praise its dub delay sound; some want more modulation range."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+    - label: Instagram
+      url: https://www.instagram.com/valhalladsp/
+    - label: Facebook
+      url: https://www.facebook.com/ValhallaDSP/
+    - label: Bluesky
+      url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
+used_by:
+  - who: "Kieron Menzies (co-producer/mixer, Lana Del Rey 'Lust For Life')"
+    what: "On a vocal effects send (SOS Inside Track, Oct 2017)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-lana-del-rey-lust-life
+---
+
+## Summary
+Valhalla's first plugin and still free: a Bode-style frequency shifter combined with an analog echo emulation. Small settings give chorusing and double-tracking; push it and you get barberpole phasing, endless rising or falling glissandos and runaway dub echoes. For dub, sci-fi sound design and psychedelic mixes.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Exact first release month (late summer 2009 per the developer's manifesto).
+- Product images: ask Valhalla DSP for press-kit images / permission.
+- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
+- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
