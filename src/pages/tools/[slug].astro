@@ -51,7 +51,7 @@ const jsonLd = {
   offers: { '@type': 'Offer', price: d.price_usd, priceCurrency: 'USD' },
 };
 ---
-<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture}>
+<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
   <PageHead ctx={ctx} title={d.name} crumbsOnly />
 
   <div class="top" data-pagefind-body>
@@ -84,7 +84,7 @@ const jsonLd = {
 
     <div>
       <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
-      <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}</div>
+      <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
       <p class="summary">{summary}</p>
       <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
       <div class="actions">

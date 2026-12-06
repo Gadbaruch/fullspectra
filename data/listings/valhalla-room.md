@@ -59,12 +59,20 @@ mentions:
     note: "Announcement; Mac release followed in March 2011, Windows in April."
 community:
   places:
-    - type: Discord
-      status: none-found
     - type: Forum
+      status: official
+      url: https://www.kvraudio.com/forum/viewforum.php?f=146
+      note: "Valhalla DSP Forum on KVR, moderated by the developer; support moved to valhalladsp.com/support in 2018, so it's mostly an archive plus user threads"
+    - type: Support
+      status: official
+      url: https://valhalladsp.com/support/
+    - type: Discord
       status: none-found
     - type: Subreddit
       status: none-found
+    - type: Gearspace thread
+      status: unofficial
+      url: https://gearspace.com/threads/valhallaroom.585768/
   channels:
     - label: YouTube
       url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
@@ -96,10 +104,11 @@ A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences an
 
 ## Missing / to check
 - Exact date of v2.0.x.
-- Product images: ask Valhalla DSP for press-kit images / permission.
-- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
-- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
+- No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
+- 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added

@@ -42,7 +42,15 @@ links:
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallaspacemodulator-by-valhalla-dsp
 images: []
-demos: []
+demos:
+  - title: "FREE PLUGIN: Valhalla Space Modulator - No talking demo"
+    youtube_id: "pXOLpPv1GI8"
+    source: "ADL-MusicLab (YouTube)"
+    official: false
+  - title: "Free Noise Toys 3: Valhalla Space Modulator"
+    youtube_id: "-eooAbt0BpI"
+    source: "Tom Coote (YouTube)"
+    official: false
 mentions:
   - outlet: "CDM"
     title: "Freebie: Valhalla's SpaceModulator is a luscious flanger/doubler plug-in"
@@ -51,12 +59,21 @@ mentions:
     note: "Covered as a free release."
 community:
   places:
-    - type: Discord
-      status: none-found
     - type: Forum
+      status: official
+      url: https://www.kvraudio.com/forum/viewforum.php?f=146
+      note: "Valhalla DSP Forum on KVR, moderated by the developer; support moved to valhalladsp.com/support in 2018, so it's mostly an archive plus user threads"
+    - type: Support
+      status: official
+      url: https://valhalladsp.com/support/
+    - type: Discord
       status: none-found
     - type: Subreddit
       status: none-found
+    - type: Gearspace thread
+      status: unofficial
+      url: https://gearspace.com/threads/new-valhalla-dsp-plugin-space-modulator.1098738/
+      note: "Sean Costello replies in the thread"
   channels:
     - label: YouTube
       url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
@@ -79,11 +96,11 @@ Valhalla's free flanger: eleven algorithms cover through-zero and barberpole fla
 
 ## Missing / to check
 - First release: the developer's manifesto lists 'ValhallaSpaceMod' in 2016 (as a survey reward); public free release covered by CDM in June 2020. Confirm.
-- Demo videos.
-- Product images: ask Valhalla DSP for press-kit images / permission.
-- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
-- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
+- No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
+- 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added

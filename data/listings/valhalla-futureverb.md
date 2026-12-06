@@ -42,7 +42,15 @@ links:
   - label: KVR Audio
     url: https://www.kvraudio.com/product/valhallafutureverb-by-valhalla-dsp
 images: []
-demos: []
+demos:
+  - title: "Valhalla FutureVerb Review - Full Mode Walkthrough (Reverb + Echo)"
+    youtube_id: "WFaEB-FcfL8"
+    source: "Moksie Meppie (YouTube)"
+    official: false
+  - title: "Valhalla FutureVerb | ROOMS"
+    youtube_id: "uGKnKbMNQ94"
+    source: "Sounds Like This (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicTech"
     title: "ValhallaDSP FutureVerb review"
@@ -56,12 +64,21 @@ mentions:
     note: "Launch news."
 community:
   places:
-    - type: Discord
-      status: none-found
     - type: Forum
+      status: official
+      url: https://www.kvraudio.com/forum/viewforum.php?f=146
+      note: "Valhalla DSP Forum on KVR, moderated by the developer; support moved to valhalladsp.com/support in 2018, so it's mostly an archive plus user threads"
+    - type: Support
+      status: official
+      url: https://valhalladsp.com/support/
+    - type: Discord
       status: none-found
     - type: Subreddit
       status: none-found
+    - type: KVR forum thread
+      status: unofficial
+      url: https://www.kvraudio.com/forum/viewtopic.php?t=625060
+      note: "Launch discussion, 20+ pages"
   channels:
     - label: YouTube
       url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
@@ -84,11 +101,12 @@ Valhalla's newest reverb, eight years in development: eight reverb modes aimed a
 (none: all keywords are from the Effects feels set)
 
 ## Missing / to check
-- Demo videos (none found yet on the official channel).
-- Product images: ask Valhalla DSP for press-kit images / permission.
-- Reddit sentiment not checked (reddit.com is not reachable from the research tools).
-- No official Discord, forum or subreddit found on the developer site (footer links only YouTube, Instagram, Facebook, Bluesky).
+- No official demo video found.
+- Product images: Valhalla has no press kit and reserves all rights; needs written permission (contact page: https://valhalladsp.com/contact/).
+- Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
+- No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-06 draft created by agent (catalogue crawl: Effects › Reverb → Valhalla DSP), requested by Gad
+- 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added

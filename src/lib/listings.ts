@@ -7,7 +7,7 @@ export type Listing = CollectionEntry<'listings'>;
 let cache: Listing[] | null = null;
 let warned = false;
 
-/** Approved listings only, sorted by "most known" (rank, then name). Logs build warnings once. */
+/** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then name). Logs build warnings once. */
 export async function getListings(): Promise<Listing[]> {
   // Cache only for builds; in dev, edited listings must show up on reload.
   if (cache && import.meta.env.PROD) return cache;
@@ -25,7 +25,7 @@ export async function getListings(): Promise<Listing[]> {
   }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
-  cache = all.filter((e) => e.data.status === 'approved').sort(byKnown);
+  cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);
   return cache;
 }
 
