@@ -43,7 +43,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 **Product**
 9. **Suggest-a-tool form:** where should submissions land? → *Assume a tiny function that stores them (same store as click counts) and emails you; no account needed.*
 10. **Newsletter provider.** → *Kit (free to 10k subscribers), plain form post. Suggestions emailed via Web3Forms.*
-11. **Domain.** Needed for Phase 4 (canonical URLs, OG images), not before. → *Assume a `*.pages.dev` preview URL until you buy one.*
+11. **Domain.** Needed for Phase 4 (canonical URLs, OG images), not before. → **fullspectra.org** (Namecheap), bought Dec 2026.
 12. **Languages.** → *Assume English only; no i18n plumbing.*
 13. **Analytics/cookies (you're in the EU).** → *Assume cookieless only (Cloudflare Web Analytics), self-hosted fonts, YouTube via `youtube-nocookie.com` loaded on click — so no cookie banner.*
 
@@ -234,7 +234,7 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - Performance: no framework JS; HTML 4–9 KB gzipped; CSS 69 → 20 KB by loading Latin-only fonts; body font preloaded.
 
 ## Before launch (needs Gad)
-- Domain → replace `fullspectra.pages.dev` in `astro.config.mjs` and `public/robots.txt`.
+- Domain: fullspectra.org is set in `astro.config.mjs` and `public/robots.txt` ✅
 - A static host (Cloudflare Pages / Netlify / GitHub Pages) connected to the GitHub repo.
 - Kit account + form id; Web3Forms access key (see `src/config.ts`).
 - Real listings (fixtures are excluded automatically), press-kit images, the master keyword list.

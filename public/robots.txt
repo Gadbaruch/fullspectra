@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /search/
 
-Sitemap: https://fullspectra.pages.dev/sitemap.xml
+Sitemap: https://fullspectra.org/sitemap.xml
