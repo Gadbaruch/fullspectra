@@ -55,7 +55,7 @@ export const href = {
   shelf: (c: Category, s: Shelf) => `/${c.slug}/${s.slug}/`,
   sub: (c: Category, s: Shelf, x: SubShelf) => `/${c.slug}/${s.slug}/${x.slug}/`,
   tool: (slug: string) => `/tools/${slug}/`,
-  go: (slug: string, store?: string) => `/go/${slug}${store ? `?to=${encodeURIComponent(store)}` : ''}`,
+  go: (slug: string, to?: string) => `/go/${slug}/${to && to !== 'dev' ? `?to=${encodeURIComponent(to)}` : ''}`,
 };
 
 export function introFor(r: Resolved): string {

@@ -1,0 +1,26 @@
+---
+// Fallback for /go/<slug> where the Pages Function isn't running (astro dev, plain static hosting).
+// Redirects without counting. In production, functions/go/[[path]].ts answers first and counts the click.
+import { getListings, goTargets, type Listing } from '../../lib/listings';
+export async function getStaticPaths() {
+  return (await getListings()).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+const { item } = Astro.props as { item: Listing };
+const targets = goTargets(item.data);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content={`0; url=${targets.dev}`} />
+    <title>Leaving Fullspectra…</title>
+    <script is:inline define:vars={{ targets }}>
+      const to = new URLSearchParams(location.search).get('to');
+      location.replace(targets[to] || targets.dev);
+    </script>
+  </head>
+  <body style="background:#0C0F14;color:#E6EAF2;font-family:system-ui;padding:32px">
+    <p>Going to <a href={targets.dev} style="color:#9FB6FF">{item.data.name}</a>…</p>
+  </body>
+</html>

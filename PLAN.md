@@ -8,7 +8,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 | 0 — Plan | ✅ done |
 | 1 — Foundations | ✅ done — clickable locally (`npm run dev`) |
 | 2 — Browse | ✅ done — filters, sort, URL state, mobile Browse + filter sheet |
-| 3 — Listing page | not started |
+| 3 — Listing page | ✅ done — all sections, /go click counting (tested locally with D1) |
 | 4 — Search, feed, polish | not started |
 
 ---
@@ -216,5 +216,12 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - Format group hides on shelves where every tool is a Library (Code); the Library option only appears where libraries exist.
 - Mobile (≤860px): shelf rows collapse into a Browse button + dialog with the category tree and counts; filters open as a full-height sheet with "Show N tools".
 - Card image strips already auto-swipe on hover (CSS from the mockup, Phase 1).
+
+## Phase 3 notes
+- Listing page: gallery (thumbnails swap the main image), facts, Visit developer + stores via `/go`, why-keywords, demos (nothing loads from YouTube until clicked; then youtube-nocookie), mentions, community tiles (official = mint outline, none found = 50%), official channels, sentiment, used by (sourced only), alternatives (same shelf, most shared keywords), related (other categories, ≥1 shared keyword), links, curation badges, disclosure.
+- Real listings never link to fixtures in alternatives/related.
+- `/go/<slug>[?to=<store-id>]`: Cloudflare Pages Function (`functions/go/[[path]].ts`) reads the build-time map `/go/targets.json`, counts the click in D1 through `ClickStore` (`functions/_lib/clicks.ts`), 302s. Unknown store → developer; unknown slug → 404; bots aren't counted; no IPs/cookies stored. A static fallback page redirects (without counting) when the function isn't running, e.g. in `astro dev`.
+- Tested with `wrangler pages dev` + local D1: redirects and counts correct.
+- Known dev quirk: the dev server doesn't notice edits under `data/`; restart `npm run dev` after editing listings.
 
 **Checkpoint passed:** Gad said "make your own best decisions" → all §2 assumptions apply.

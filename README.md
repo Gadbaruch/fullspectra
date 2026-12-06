@@ -6,7 +6,20 @@ npm install
 npm run dev            # http://localhost:4321 (real listings + dev fixtures)
 npm run build:prod     # production build: real listings only, fixtures excluded
 node scripts/make-fixtures.mjs   # regenerate data/fixtures/
+npm test               # unit tests
 ```
+After editing files in `data/`, restart `npm run dev` (the dev server doesn't watch that folder).
+
+### Test /go click counting locally
+```bash
+npm run build && npx wrangler d1 migrations apply fullspectra --local && npx wrangler pages dev dist
+```
+
+### Deploy (Cloudflare Pages, when ready)
+1. `npx wrangler d1 create fullspectra`, paste the `database_id` into `wrangler.toml`.
+2. `npx wrangler d1 migrations apply fullspectra --remote`
+3. Connect the repo in Cloudflare Pages: build command `npm run build:prod`, output `dist`, bind D1 as `DB`.
+
 Listings live in `data/listings/*.md` (schema: `docs/listing-schema.md`, validated by `src/content.config.ts`). The taxonomy is `data/taxonomy.json`.
 
 ---

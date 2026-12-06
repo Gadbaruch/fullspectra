@@ -1,0 +1,33 @@
+import { describe, it, expect } from 'vitest';
+import { alternatives, related } from '../src/lib/related';
+
+const L = (slug: string, category: string, keywords: string[], extra: { fixture?: boolean; rank?: number } = {}) => ({ slug, name: slug, category, keywords, ...extra });
+const me = L('me', 'instruments/synths/wavetable', ['warm', 'lush', 'glassy']);
+const all = [
+  me,
+  L('a', 'instruments/synths/granular', ['warm', 'lush']),        // same shelf, 2 shared
+  L('b', 'instruments/synths/wavetable', ['cold']),               // same shelf, 0 shared
+  L('c', 'instruments/synths/fm-additive', ['glassy'], { rank: 1 }),
+  L('d', 'instruments/sample-based/samplers', ['warm', 'lush', 'glassy']), // same category, other shelf
+  L('e', 'effects/reverb', ['lush', 'warm']),
+  L('f', 'effects/delay', ['dark']),
+  L('g', 'toys/musical-toys', ['glassy']),
+  L('fx', 'instruments/synths/wavetable', ['warm', 'lush', 'glassy'], { fixture: true }),
+];
+
+describe('alternatives', () => {
+  it('stays on the shelf and ranks by shared keywords', () => {
+    expect(alternatives(me, all).map((m) => m.item.slug)).toEqual(['a', 'c', 'b']);
+  });
+  it('never points a real listing at a fixture', () => {
+    expect(alternatives(me, all, 10).some((m) => m.item.fixture)).toBe(false);
+  });
+});
+
+describe('related', () => {
+  it('only other categories with a shared keyword', () => {
+    const r = related(me, all);
+    expect(r.map((m) => m.item.slug)).toEqual(['e', 'g']);
+    expect(r[0].shared).toEqual(['warm', 'lush']);
+  });
+});

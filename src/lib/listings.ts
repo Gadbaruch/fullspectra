@@ -5,10 +5,12 @@ import { categories, resolvePath, type Category, type Shelf, type SubShelf } fro
 export type Listing = CollectionEntry<'listings'>;
 
 let cache: Listing[] | null = null;
+let warned = false;
 
 /** Approved listings only, sorted by "most known" (rank, then name). Logs build warnings once. */
 export async function getListings(): Promise<Listing[]> {
-  if (cache) return cache;
+  // Cache only for builds; in dev, edited listings must show up on reload.
+  if (cache && import.meta.env.PROD) return cache;
   const all = await getCollection('listings');
   const warnings: string[] = [];
   const seen = new Map<string, string>();
@@ -21,7 +23,8 @@ export async function getListings(): Promise<Listing[]> {
     const off = d.keywords.map((k) => k.k).filter((k) => !cat.feels.includes(k));
     if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in ${cat.name} Feels: ${off.join(', ')}`);
   }
-  if (warnings.length) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
+  if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
+  warned = true;
   cache = all.filter((e) => e.data.status === 'approved').sort(byKnown);
   return cache;
 }
@@ -72,3 +75,16 @@ export function priceLabel(d: Listing['data']) {
 export function summaryOf(e: Listing): string {
   return e.body?.match(/##\s*Summary\s+([\s\S]*?)(?=\n##\s|\n<!--|$)/)?.[1].trim() ?? '';
 }
+
+/** Stable id for an outbound target: "dev" for the developer, otherwise the store label as a slug. */
+export const targetId = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** All outbound targets of a listing, keyed by target id (used by /go/<slug>). */
+export function goTargets(d: Listing['data']): Record<string, string> {
+  const t: Record<string, string> = { dev: d.url };
+  for (const s of d.stores) t[targetId(s.label)] = s.url;
+  return t;
+}
+
+const LONG_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+export const fmtDate = (d: Date) => `${d.getUTCDate()} ${LONG_MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;

@@ -1,11 +1,14 @@
 ---
-// Phase 1 listing page: top section + facts + disclosure. Phase 3 adds demos, mentions,
-// community, used by, alternatives, related, links, curation and /go/<slug> click counting.
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
-import { resolvePath } from '../../lib/taxonomy';
-import { getListings, summaryOf, priceLabel, fmtYearMonth, LEVEL_LABEL, type Listing } from '../../lib/listings';
+import Demo from '../../components/Demo.astro';
+import { resolvePath, href } from '../../lib/taxonomy';
+import { keywordColor } from '../../lib/colors';
+import { alternatives, related } from '../../lib/related';
+import {
+  getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, targetId, type Listing,
+} from '../../lib/listings';
 
 export async function getStaticPaths() {
   return (await getListings()).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
@@ -14,59 +17,230 @@ const { item } = Astro.props as { item: Listing };
 const d = item.data;
 const ctx = resolvePath(d.category)!;
 const summary = summaryOf(item);
-const img = d.images[0];
+const all = await getListings();
+
+// Alternatives / related
+const rel = (e: Listing) => ({ slug: e.data.slug, name: e.data.name, category: e.data.category, keywords: e.data.keywords.map((k) => k.k), fixture: e.data.fixture, rank: e.data.rank, e });
+const me = rel(item);
+const pool = all.map(rel);
+const alts = alternatives(me, pool);
+const rels = related(me, pool);
+const pathName = (p: string) => {
+  const r = resolvePath(p)!;
+  return [r.category.name, r.shelf?.name, r.sub?.name].filter(Boolean).join(' › ');
+};
+
+// Links: explicit links first, then stores not already listed
+const linkRows = [...d.links, ...d.stores].filter((l, i, a) => a.findIndex((x) => x.url === l.url) === i);
+
+const levelCol = { beginner: '#7EE08A', intermediate: '#F2E28A', advanced: '#FFB98F', expert: '#FF7F7F' }[d.difficulty];
+const ext = { rel: 'nofollow noopener', target: '_blank' };
 ---
 <Base title={d.name} description={summary.slice(0, 160)} ctx={ctx}>
   <PageHead ctx={ctx} title={d.name} crumbsOnly />
+
   <div class="top">
-    <div>
-      {img ? <img class="hero" src={img.src} alt={img.alt} /> : <div class="hero hero--ph" aria-hidden="true">PRODUCT IMAGE</div>}
+    <div class="gallery" data-gallery>
+      {d.images.length ? (
+        <Fragment>
+          <figure class="hero">
+            <img src={d.images[0].src} alt={d.images[0].alt} data-main />
+            <figcaption class="mono" data-cap>{d.images[0].source}</figcaption>
+          </figure>
+          {d.images.length > 1 && (
+            <div class="thumbs">
+              {d.images.slice(0, 8).map((im, i) => (
+                <button type="button" class="thumb-btn" aria-label={`Show image ${i + 1}: ${im.alt}`} aria-pressed={i === 0 ? 'true' : 'false'} data-src={im.src} data-alt={im.alt} data-source={im.source}>
+                  <img src={im.src} alt="" loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+        </Fragment>
+      ) : (
+        <div class="hero hero--ph" aria-hidden="true">PRODUCT IMAGE</div>
+      )}
     </div>
+
     <div>
       <h1 class="name">{d.name}</h1>
-      <div class="dev">{d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px">FIXTURE</span>}</div>
+      <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px">FIXTURE</span>}</div>
       <p class="summary">{summary}</p>
       <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large />)}</div>
       <div class="actions">
-        <a class="rainbow" href={d.url} rel="noopener" target="_blank" style="text-decoration:none;height:40px;padding:0 18px">Visit developer ↗</a>
-        {d.stores.map((s) => <a class="btn2" href={s.url} rel="noopener" target="_blank" style="text-decoration:none;height:40px">{s.label} ↗</a>)}
+        <a class="rainbow" href={href.go(d.slug)} {...ext} style="text-decoration:none;height:40px;padding:0 20px;font-size:14px">Visit developer ↗</a>
+        {d.stores.map((s) => <a class="btn2" href={href.go(d.slug, targetId(s.label))} {...ext} style="text-decoration:none;height:40px">{s.label} ↗</a>)}
       </div>
-      <p class="go-note">We never host downloads. Links go to the developer and official stores.</p>
-      <dl class="facts">
+      <p class="go-note mono">We never host downloads · links go out via fullspectra/go/{d.slug}</p>
+      <dl class="facts" style="margin:26px 0 0">
         <dt>PRICE</dt><dd>{priceLabel(d)}{d.price_note && <span class="note">{d.price_note}</span>}</dd>
-        <dt>RUNS ON</dt><dd>{d.platforms.join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
+        <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
         <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
-        <dt>LEVEL</dt><dd>{LEVEL_LABEL[d.difficulty]}<span class="note">{d.difficulty_reason}</span></dd>
-        <dt>AROUND</dt><dd>Since {fmtYearMonth(d.first_release)} · updated {fmtYearMonth(d.last_update)}</dd>
+        <dt>LEVEL</dt><dd><span style={`color:${levelCol}`}>{LEVEL_LABEL[d.difficulty]}</span><span class="note">{d.difficulty_reason}</span></dd>
+        <dt>AROUND SINCE</dt><dd>{fmtYearMonth(d.first_release)} · last update {fmtYearMonth(d.last_update)}</dd>
         <dt>INDUSTRY USE</dt><dd style="text-transform:capitalize">{d.industry_use}</dd>
         {d.licence && <Fragment><dt>LICENCE</dt><dd>{d.licence}</dd></Fragment>}
       </dl>
-      {d.disclosure && <p class="disclosure"><span class="badge">DISCLOSURE</span> {d.disclosure}</p>}
     </div>
   </div>
-  <section class="block">
-    <h2 class="h2">WHY THESE KEYWORDS</h2>
-    <dl class="why">{d.keywords.map((k) => <Fragment><dt><KeywordTag k={k.k} /></dt><dd>{k.why}</dd></Fragment>)}</dl>
-  </section>
+
+  <div class="lower">
+    <div>
+      <section class="block">
+        <h2 class="h2">WHY THESE KEYWORDS</h2>
+        {d.keywords.map((k) => (
+          <div class="why"><span style={`color:${keywordColor(k.k)}`}>{k.k}</span><span>{k.why}</span></div>
+        ))}
+      </section>
+
+      <section class="block">
+        <h2 class="h2">DEMOS</h2>
+        {d.demos.length ? (
+          <div class="demos">{d.demos.map((v) => <Demo {...v} />)}</div>
+        ) : <p class="none">No demo videos yet.</p>}
+      </section>
+
+      <section class="block">
+        <h2 class="h2">MENTIONS · {d.mentions.length}</h2>
+        {d.mentions.length ? d.mentions.map((m) => (
+          <a class="mention" href={m.url} {...ext} style="text-decoration:none">
+            <span><span style="display:block;font-size:14px;color:#E6EAF2">{m.outlet}</span><span class="mono" style="display:block;font-size:10px;color:#6B7487;margin-top:3px">{[m.date, m.lang].filter(Boolean).join(' · ')}</span></span>
+            <span><span style="display:block;font-size:14px;color:#D5DBE5">{m.title}</span><span style="display:block;font-size:13px;line-height:1.55;color:#8E97A8;margin-top:4px">{m.note}</span></span>
+            <span style="color:#6B7487" aria-hidden="true">↗</span>
+          </a>
+        )) : <p class="none">No press mentions found yet.</p>}
+      </section>
+
+      <section class="block">
+        <h2 class="h2">COMMUNITY</h2>
+        {d.community.places.length > 0 && (
+          <div class="places">
+            {d.community.places.map((c) => {
+              const none = c.status === 'none-found';
+              const official = c.status === 'official';
+              const style = `opacity:${none ? 0.5 : 1};box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 0 1px ${official ? '#8EEBCB33' : '#232A36'}`;
+              const inner = (
+                <Fragment>
+                  <span style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:15px;color:#E6EAF2">{c.type}</span><span class="mono" style={`font-size:9px;letter-spacing:1.5px;color:${official ? '#8EEBCB' : '#7C8597'}`}>{c.status.replace('-', ' ').toUpperCase()}</span></span>
+                  <span style="display:block;margin-top:4px;font-size:12px;color:#7C8597">{none ? 'Nothing found yet' : c.note ?? ''}</span>
+                </Fragment>
+              );
+              return c.url && !none
+                ? <a class="place" href={c.url} {...ext} style={style}>{inner}</a>
+                : <div class="place" style={style}>{inner}</div>;
+            })}
+          </div>
+        )}
+        {d.community.channels.length > 0 && (
+          <div class="channels">
+            <span class="mono" style="font-size:10px;letter-spacing:1.5px;color:#6B7487">OFFICIAL CHANNELS</span>
+            {d.community.channels.map((h) => <a href={h.url} {...ext}>{h.label} ↗</a>)}
+          </div>
+        )}
+        {d.community.sentiment && <p class="para">{d.community.sentiment}</p>}
+        {!d.community.places.length && !d.community.channels.length && <p class="none">No community links found yet.</p>}
+      </section>
+
+      <section class="block">
+        <h2 class="h2">USED BY</h2>
+        {d.used_by.length ? (
+          <ul class="used">
+            {d.used_by.map((u) => <li><span style="color:#E6EAF2">{u.who}</span> — {u.what} <a href={u.source_url} {...ext} class="src">source ↗</a></li>)}
+          </ul>
+        ) : <p class="para" style="margin:0">No sourced use by notable producers found.{d.used_by_note && ` ${d.used_by_note}`}</p>}
+      </section>
+    </div>
+
+    <aside>
+      <section class="block">
+        <h2 class="h2">ALTERNATIVES · SAME SHELF</h2>
+        {alts.length ? alts.map(({ item: x, shared }) => (
+          <a class="mini" href={href.tool(x.slug)} style="text-decoration:none;color:inherit">
+            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:cover" /> : <span class="mini-img"></span>}
+            <span style="flex:1;min-width:0"><span style="display:block;font-size:14px">{x.name}</span><span style="display:block;font-size:12px;color:#7C8597">{x.e.data.developer}{shared.length > 0 && ` · shares ${shared.join(', ')}`}</span></span>
+          </a>
+        )) : <p class="none">Nothing else on this shelf yet.</p>}
+      </section>
+      <section class="block">
+        <h2 class="h2">RELATED · OTHER CATEGORIES</h2>
+        {rels.length ? rels.map(({ item: x, shared }) => (
+          <a class="mini" href={href.tool(x.slug)} style="text-decoration:none;color:inherit">
+            {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:cover" /> : <span class="mini-img"></span>}
+            <span style="flex:1;min-width:0"><span style="display:block;font-size:14px">{x.name}</span><span style="display:block;font-size:12px;color:#7C8597">{pathName(x.category)} · {shared.join(', ')}</span></span>
+          </a>
+        )) : <p class="none">No related tools in other categories yet.</p>}
+      </section>
+      <section class="block">
+        <h2 class="h2">LINKS</h2>
+        {linkRows.map((l) => <a class="linkrow" href={l.url} {...ext} style="text-decoration:none"><span>{l.label}</span><span style="color:#6B7487" aria-hidden="true">↗</span></a>)}
+      </section>
+      <section class="block">
+        <h2 class="h2">CURATION</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          <span class="badge">CURATED BY {d.curator.toUpperCase()}{d.approved_on && ` · ${fmtDate(d.approved_on).toUpperCase()}`}</span>
+          <span class="badge">REALITY CHECK · {d.reality_confidence.toUpperCase()}</span>
+        </div>
+        {d.disclosure && <p class="disclosure">Disclosure: {d.disclosure}</p>}
+      </section>
+    </aside>
+  </div>
 </Base>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((g) => {
+    const main = g.querySelector<HTMLImageElement>('[data-main]');
+    const cap = g.querySelector<HTMLElement>('[data-cap]');
+    g.querySelectorAll<HTMLButtonElement>('.thumb-btn').forEach((b) => b.addEventListener('click', () => {
+      if (!main) return;
+      main.src = b.dataset.src!;
+      main.alt = b.dataset.alt!;
+      if (cap) cap.textContent = b.dataset.source!;
+      g.querySelectorAll('.thumb-btn').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+  });
+</script>
+
 <style>
-  .top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; margin-top: 14px; padding-bottom: 36px; }
-  .hero { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: cover; }
-  .hero--ph { display: grid; place-items: center; background: linear-gradient(160deg, #1C222D, #12161D); box-shadow: inset 0 0 0 1px #232A36; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; color: #4A5468; }
-  .name { margin: 0; font-size: 44px; font-weight: 200; letter-spacing: -.5px; line-height: 1.1; }
-  .dev { margin-top: 6px; font-size: 14px; color: var(--text-3); }
-  .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: var(--text-2); }
+  .top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 8px; }
+  .hero { margin: 0; position: relative; }
+  .hero img { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; object-fit: cover; box-shadow: inset 0 0 0 1px #232A36; }
+  .hero figcaption { position: absolute; right: 12px; bottom: 10px; font-size: 9px; letter-spacing: 1px; color: rgba(230, 234, 242, .7); text-shadow: 0 1px 2px #000; }
+  .hero--ph { display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: 16px; background: linear-gradient(160deg, #1C222D, #11151C); box-shadow: inset 0 0 0 1px #232A36; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; color: #4A5468; }
+  .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
+  .thumb-btn { padding: 0; border: 0; border-radius: 9px; overflow: hidden; height: 64px; cursor: pointer; background: #12161D; box-shadow: inset 0 0 0 1px #232A36; }
+  .thumb-btn[aria-pressed='true'] { box-shadow: 0 0 0 1px #7C8597; }
+  .thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
+  .name { margin: 0; font-weight: 200; font-size: 44px; letter-spacing: -.5px; line-height: 1.1; }
+  .dev { margin-top: 8px; font-size: 14px; color: var(--text-3); }
+  .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: #B8C0CE; }
   .kws { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
-  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-  .go-note { margin: 10px 0 22px; font-size: 12px; color: var(--text-3b); }
-  .note { display: block; margin-top: 3px; font-size: 13px; color: var(--text-3); }
-  .disclosure { margin: 20px 0 0; font-size: 13px; line-height: 1.6; color: var(--text-2b); }
-  .why { display: grid; grid-template-columns: 160px 1fr; gap: 12px 18px; margin: 0; font-size: 14px; }
-  .why dd { margin: 0; color: var(--text-2); line-height: 1.5; padding-top: 2px; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
+  .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: #6B7487; }
+  .note { display: block; font-size: 12px; color: var(--text-3); margin-top: 2px; }
+  .lower { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 64px; margin-top: 44px; }
+  .why { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px; }
+  .why span:last-child { color: var(--text-2); }
+  .demos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .place { display: block; padding: 14px 16px; border-radius: 12px; background: linear-gradient(180deg, #171C25, #13171E); text-decoration: none; transition: filter var(--ease); }
+  a.place:hover { filter: brightness(1.12); }
+  .channels { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 16px; font-size: 13px; }
+  .channels a { color: var(--text-2); text-decoration: none; }
+  .channels a:hover { color: #fff; }
+  .para { margin: 16px 0 0; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+  .none { margin: 0; font-size: 14px; color: var(--text-3b); }
+  .used { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+  .used li { padding: 6px 0; }
+  .src { color: var(--text-3); font-size: 12px; text-decoration: none; }
+  .disclosure { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; font-size: 13px; line-height: 1.55; color: #D9CFA0; background: rgba(242, 226, 138, .05); box-shadow: inset 0 0 0 1px rgba(242, 226, 138, .18); }
+  .mention:hover span { color: #fff; }
   @media (max-width: 860px) {
-    .top { grid-template-columns: 1fr; gap: 24px; }
+    .top, .lower { grid-template-columns: 1fr; gap: 24px; }
+    .lower { margin-top: 16px; gap: 0; }
     .name { font-size: 34px; }
-    .why { grid-template-columns: 1fr; gap: 4px; }
-    .why dd { margin-bottom: 12px; }
+    .why { grid-template-columns: 1fr; gap: 2px; }
+    .demos { grid-template-columns: 1fr; }
+    .mention { grid-template-columns: 1fr 20px; }
+    .mention > span:first-child { grid-column: 1 / -1; }
   }
 </style>
