@@ -1,0 +1,12 @@
+// Third-party form services. Both values are public by design (they end up in the page),
+// so they live in `.env` / the host's environment variables as PUBLIC_*.
+//
+// Newsletter: Kit (free up to 10,000 subscribers). Create a form in Kit, copy its numeric id
+//   from the form's embed code (…/forms/<id>/subscriptions) → PUBLIC_KIT_FORM_ID.
+//   In the form's settings, set "After subscribing" → redirect to https://<your-domain>/subscribed/
+// Suggest a tool: Web3Forms (free, 250 submissions/month) emails each suggestion to you.
+//   Get an access key at web3forms.com with the inbox you want → PUBLIC_WEB3FORMS_KEY.
+//
+// Without a value, the form shows a friendly "opens soon" note instead of failing.
+export const KIT_FORM_ID = import.meta.env.PUBLIC_KIT_FORM_ID as string | undefined;
+export const WEB3FORMS_KEY = import.meta.env.PUBLIC_WEB3FORMS_KEY as string | undefined;

@@ -8,7 +8,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 | 0 — Plan | ✅ done |
 | 1 — Foundations | ✅ done — clickable locally (`npm run dev`) |
 | 2 — Browse | ✅ done — filters, sort, URL state, mobile Browse + filter sheet |
-| 3 — Listing page | ✅ done — all sections, /go click counting (tested locally with D1) |
+| 3 — Listing page | ✅ done — all sections (/go click counting later removed, see DECISIONS) |
 | 4 — Search, feed, polish | ✅ done — MVP feature-complete, not deployed |
 
 ---
@@ -42,7 +42,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 
 **Product**
 9. **Suggest-a-tool form:** where should submissions land? → *Assume a tiny function that stores them (same store as click counts) and emails you; no account needed.*
-10. **Newsletter provider.** → *Assume Buttondown behind an adapter (cheap, plain, API-friendly). Kit/Beehiiv are drop-in alternatives.*
+10. **Newsletter provider.** → *Kit (free to 10k subscribers), plain form post. Suggestions emailed via Web3Forms.*
 11. **Domain.** Needed for Phase 4 (canonical URLs, OG images), not before. → *Assume a `*.pages.dev` preview URL until you buy one.*
 12. **Languages.** → *Assume English only; no i18n plumbing.*
 13. **Analytics/cookies (you're in the EU).** → *Assume cookieless only (Cloudflare Web Analytics), self-hosted fonts, YouTube via `youtube-nocookie.com` loaded on click — so no cookie banner.*
@@ -62,8 +62,8 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 | Interactivity | **No UI framework.** Plain TypeScript in Astro `<script>`s | The only real interactivity is filters (show/hide server-rendered rows), sliders, search toggle, mobile sheets, card image swipe. That's ~5 KB of vanilla TS. Rows stay in the HTML, so they're crawlable and filtering is instant. Preact is the fallback if the filter UI grows. |
 | Styling | Plain CSS + CSS custom properties (tokens), scoped Astro styles | Tokens map 1:1 from the spec; no Tailwind build-time mental overhead for a bespoke look. |
 | Search | **Pagefind** | Static index, no server, costs nothing. |
-| Hosting | **Cloudflare Pages** (challenge to Vercel/Netlify) | Free tier with unlimited bandwidth and *commercial use allowed* (Vercel Hobby forbids commercial use, which matters once affiliate links/featured slots arrive). Pages Functions + **D1** (SQLite) or KV give `/go` click counts and suggestions for free. |
-| `/go/<slug>` | Pages Function → 302, increments a counter in D1 behind a `ClickStore` interface | Swappable to Supabase later without touching pages. |
+| Hosting | **Any free static host** (Cloudflare Pages, Netlify, GitHub Pages) | Plain static files; forms use Kit + Web3Forms, so no server or database. |
+| Outbound links | Direct links to developer/store | Click counting dropped (Gad, 6 Dec 2026). |
 | Later DB/auth | Supabase **or** stay on D1 + Cloudflare Access | Decide when we build the curator queue; nothing in the MVP depends on it. |
 | Tests / checks | `astro check` (types), Vitest for schema + filter logic, Playwright smoke test per layer, Pa11y/axe in CI | Cheap insurance; build fails on invalid listings. |
 
@@ -88,7 +88,6 @@ fullspectra/
 ├─ public/
 │  ├─ fonts/                 self-hosted Manrope, JetBrains Mono (woff2)
 │  └─ images/tools/<slug>/   press-kit images
-├─ functions/                Cloudflare Pages Functions
 │  ├─ go/[slug].ts           redirect + count
 │  └─ api/suggest.ts
 ├─ src/
@@ -220,15 +219,15 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 ## Phase 3 notes
 - Listing page: gallery (thumbnails swap the main image), facts, Visit developer + stores via `/go`, why-keywords, demos (nothing loads from YouTube until clicked; then youtube-nocookie), mentions, community tiles (official = mint outline, none found = 50%), official channels, sentiment, used by (sourced only), alternatives (same shelf, most shared keywords), related (other categories, ≥1 shared keyword), links, curation badges, disclosure.
 - Real listings never link to fixtures in alternatives/related.
-- `/go/<slug>[?to=<store-id>]`: Cloudflare Pages Function (`functions/go/[[path]].ts`) reads the build-time map `/go/targets.json`, counts the click in D1 through `ClickStore` (`functions/_lib/clicks.ts`), 302s. Unknown store → developer; unknown slug → 404; bots aren't counted; no IPs/cookies stored. A static fallback page redirects (without counting) when the function isn't running, e.g. in `astro dev`.
-- Tested with `wrangler pages dev` + local D1: redirects and counts correct.
+- `/go/<slug>[?to=<store-id>]`: Cloudflare Pages Function (`functions/go/[[path]].ts`) reads the build-time map `/go/targets.json`, counts the click in D1 through `ClickStore` (`functions/_lib/clicks.ts`), 302s. Unknown store → developer; unknown slug → 404; bots aren't counted; no IPs/cookies stored. A static fallback page redirects (without counting) when the function isn't running, e.g. in `astro dev`. *(Superseded 6 Dec 2026: static only, no /go, no D1 — see DECISIONS.md.)*
+- Tested with `wrangler pages dev` + local D1: redirects and counts correct. *(Superseded 6 Dec 2026: static only, no /go, no D1 — see DECISIONS.md.)*
 - Known dev quirk: the dev server doesn't notice edits under `data/`; restart `npm run dev` after editing listings.
 
 ## Phase 4 notes
-- Search: Pagefind indexes tool pages after each build (name, developer, summary, feels); `/search/` groups results by category and adds shortcuts to matching shelves and feels. Works on the built site only (`npm run build`, then wrangler or `npm run preview`).
+- Search: Pagefind indexes tool pages after each build (name, developer, summary, feels); `/search/` groups results by category and adds shortcuts to matching shelves and feels. Works on the built site only (`npm run build`, then `npm run preview`).
 - Feels: `/feels/` (all keywords by category) and `/feels/<keyword>/` (results grouped by category). Keyword tags on listing pages link there.
 - New & weird: `/new/` by date added, grouped by month; RSS at `/new/rss.xml` (50 newest); header link + RSS autodiscovery.
-- Newsletter: `/api/subscribe` → `NewsletterProvider` (Buttondown when `BUTTONDOWN_API_KEY` is set; otherwise a friendly "opens soon"). Honeypot field against bots.
+- Newsletter: `/api/subscribe` → `NewsletterProvider` (Buttondown when `BUTTONDOWN_API_KEY` is set; otherwise a friendly "opens soon"). Honeypot field against bots. *(Superseded 6 Dec 2026: static only, no /go, no D1 — see DECISIONS.md.)*
 - Suggest: `/suggest/` form → `/api/suggest` → D1 `suggestions` table (status new/drafted/added/rejected), ready for the curator queue. No email notification yet.
 - SEO: canonical, OG/Twitter tags with a default `/og.png` (per-tool image when one exists), JSON-LD (WebSite + SearchAction, SoftwareApplication per tool), `/sitemap.xml` without fixtures, robots.txt (no /go, /search). Fixture pages are noindex.
 - Accessibility: axe (WCAG 2 A/AA + best practice) clean on home, category, shelf, listing, feels, new, suggest. Contrast checked by hand for every text colour (axe can't on gradients): two greys lifted to pass AA (see DECISIONS).
@@ -236,8 +235,8 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 
 ## Before launch (needs Gad)
 - Domain → replace `fullspectra.pages.dev` in `astro.config.mjs` and `public/robots.txt`.
-- Cloudflare account: create D1, connect repo (README "Deploy").
-- Buttondown account + API key as a Pages secret.
+- A static host (Cloudflare Pages / Netlify / GitHub Pages) connected to the GitHub repo.
+- Kit account + form id; Web3Forms access key (see `src/config.ts`).
 - Real listings (fixtures are excluded automatically), press-kit images, the master keyword list.
 - Optional later: email alert for new suggestions; per-tool OG images.
 

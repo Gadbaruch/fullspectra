@@ -1,11 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
+import { WEB3FORMS_KEY } from '../config';
 const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a browser toy, a library or a model. Curators review every suggestion; we only list tools we can link to at the developer or an official store.';
 ---
 <Base title="Suggest a tool" description={intro}>
   <PageHead title="Suggest a tool" intro={intro} />
-  <form class="suggest" action="/api/suggest" method="post" data-suggest>
+  <form class="suggest" action={WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined} method="post" data-suggest>
+    {WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}
+    <input type="hidden" name="subject" value="Fullspectra: new tool suggestion" />
+    <input type="hidden" name="from_name" value="Fullspectra suggest form" />
     <label>
       <span class="sec">LINK</span>
       <input type="url" name="url" required placeholder="https://developer.com/the-tool" />
@@ -18,7 +22,7 @@ const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a 
       <span class="sec">YOUR EMAIL <span class="opt-l">OPTIONAL · ONLY TO REPLY</span></span>
       <input type="email" name="email" autocomplete="email" placeholder="you@studio.com" />
     </label>
-    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
     <div class="row-b">
       <button type="submit" class="rainbow" style="height:42px;padding:0 20px">Send suggestion</button>
       <p role="status" aria-live="polite" class="msg"></p>
@@ -30,9 +34,7 @@ const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a 
   import { postForm } from '../scripts/post-form';
   postForm(document.querySelector('form[data-suggest]')!, {
     ok: 'Thanks! It’s in the curator queue.',
-    'invalid-url': 'Please paste a full link starting with https://',
-    'invalid-email': 'That email doesn’t look right (or leave it empty).',
-    'not-configured': 'Suggestions open very soon. Thanks!',
+    off: 'Suggestions open very soon. Thanks!',
     error: 'Something went wrong. Please try again in a minute.',
   });
 </script>

@@ -12,7 +12,7 @@ export interface Category {
 export const categories = (raw as { categories: Category[] }).categories;
 
 /** Top-level URL segments that a category slug must never take. */
-export const RESERVED = ['tools', 'go', 'api', 'feels', 'new', 'search', 'about', 'suggest', 'rss.xml', 'sitemap.xml'];
+export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'rss.xml', 'sitemap.xml'];
 
 for (const c of categories) {
   if (RESERVED.includes(c.slug)) throw new Error(`taxonomy: category slug "${c.slug}" collides with a reserved route`);
@@ -55,7 +55,6 @@ export const href = {
   shelf: (c: Category, s: Shelf) => `/${c.slug}/${s.slug}/`,
   sub: (c: Category, s: Shelf, x: SubShelf) => `/${c.slug}/${s.slug}/${x.slug}/`,
   tool: (slug: string) => `/tools/${slug}/`,
-  go: (slug: string, to?: string) => `/go/${slug}/${to && to !== 'dev' ? `?to=${encodeURIComponent(to)}` : ''}`,
 };
 
 export function introFor(r: Resolved): string {

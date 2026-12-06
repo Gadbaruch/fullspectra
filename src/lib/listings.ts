@@ -76,16 +76,6 @@ export function summaryOf(e: Listing): string {
   return e.body?.match(/##\s*Summary\s+([\s\S]*?)(?=\n##\s|\n<!--|$)/)?.[1].trim() ?? '';
 }
 
-/** Stable id for an outbound target: "dev" for the developer, otherwise the store label as a slug. */
-export const targetId = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-
-/** All outbound targets of a listing, keyed by target id (used by /go/<slug>). */
-export function goTargets(d: Listing['data']): Record<string, string> {
-  const t: Record<string, string> = { dev: d.url };
-  for (const s of d.stores) t[targetId(s.label)] = s.url;
-  return t;
-}
-
 const LONG_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const fmtDate = (d: Date) => `${d.getUTCDate()} ${LONG_MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 

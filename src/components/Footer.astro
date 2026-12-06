@@ -1,14 +1,15 @@
 ---
+import { KIT_FORM_ID } from '../config';
+const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions` : undefined;
 ---
 <footer class="foot">
   <div class="wrap foot-main">
-    <form class="news" id="newsletter" action="/api/subscribe" method="post" data-newsletter>
+    <form class="news" id="newsletter" action={kitAction} method="post" data-newsletter={kitAction ? undefined : 'off'}>
       <div class="sec" style="margin-bottom:8px">NEWSLETTER</div>
       <div class="big">New &amp; weird, once a week.</div>
       <div class="small">The new tools, free releases and strange experiments we added this week.</div>
       <div class="news-row">
-        <input type="email" name="email" required aria-label="Email address" placeholder="you@studio.com" autocomplete="email" />
-        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+        <input type="email" name="email_address" required aria-label="Email address" placeholder="you@studio.com" autocomplete="email" />
         <button type="submit" class="rainbow" style="height:40px;padding:0 18px">Subscribe</button>
       </div>
       <p class="news-msg" role="status" aria-live="polite"></p>
@@ -25,13 +26,12 @@
   </div>
 </footer>
 <script>
-  import { postForm } from '../scripts/post-form';
-  document.querySelectorAll<HTMLFormElement>('form[data-newsletter]').forEach((f) =>
-    postForm(f, {
-      ok: 'You’re in. See you on the next issue.',
-      'not-configured': 'Signups open very soon. Thanks for the interest!',
-      invalid: 'That email doesn’t look right.',
-      error: 'Something went wrong. Please try again in a minute.',
+  // With a Kit form id the form posts straight to Kit (plain HTML, no JS needed) and Kit redirects
+  // back to /subscribed/. Without one, say signups open soon instead of failing.
+  document.querySelectorAll<HTMLFormElement>('form[data-newsletter="off"]').forEach((f) =>
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      (f.querySelector('.news-msg') as HTMLElement).textContent = 'Signups open very soon. Thanks for the interest!';
     }));
 </script>
 <style>
@@ -44,6 +44,5 @@
   .news-row { display: flex; gap: 8px; margin-top: 14px; max-width: 520px; }
   .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
   .news-msg { margin: 10px 0 0; font-size: 13px; color: var(--ut); min-height: 1em; }
-  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
   .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: #858EA0; border-top: 1px solid #181D26; }
 </style>

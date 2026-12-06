@@ -4,6 +4,7 @@ export function postForm(form: HTMLFormElement, messages: Record<string, string>
   const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (!form.getAttribute('action')) { msg.textContent = messages.off; return; }
     btn?.setAttribute('disabled', '');
     msg.textContent = '';
     try {
@@ -12,9 +13,10 @@ export function postForm(form: HTMLFormElement, messages: Record<string, string>
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(Object.fromEntries(new FormData(form) as unknown as Iterable<[string, string]>)),
       });
-      const j = await r.json().catch(() => ({ ok: false, reason: r.status === 404 ? 'not-configured' : 'error' }));
-      msg.textContent = j.ok ? messages.ok : messages[j.reason] ?? messages.error;
-      if (j.ok) form.reset();
+      const j = await r.json().catch(() => ({}));
+      const ok = r.ok && (j.success ?? j.ok ?? true);
+      msg.textContent = ok ? messages.ok : messages.error;
+      if (ok) form.reset();
     } catch {
       msg.textContent = messages.error;
     } finally {

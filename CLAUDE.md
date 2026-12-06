@@ -41,7 +41,7 @@ If anything here conflicts with the brief, follow the brief and tell me.
 
 ### Phase 3 — Listing page
 - Every section in the brief: images, facts, Visit developer + stores, why-keywords, demos (YouTube embeds that load the player on click), mentions, community tiles, used by, alternatives (same shelf, most shared keywords), related (other categories, shared keywords), links, curation badge, disclosure.
-- `/go/[slug]` redirects to the developer or store link and counts clicks (start with a serverless function + a simple store; keep it swappable).
+- ~~`/go/[slug]` click counting~~ — dropped by Gad on 6 Dec 2026: links go straight to developers and stores (see DECISIONS.md).
 
 ### Phase 4 — Search, feed, polish
 - Pagefind search (tools, developers, keywords).

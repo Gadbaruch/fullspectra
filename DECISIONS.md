@@ -2,6 +2,15 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-06 — No server: static site + two free form services
+Gad: click counting isn't needed; suggestions can go to a mailbox; find a free newsletter service.
+- **Removed `/go/<slug>` click counting**, the Cloudflare Pages Functions, the D1 database and wrangler. Visit/store buttons link straight to the developer/store (`rel="nofollow noopener"`). *Undo:* `git revert` this commit; the old code is in history (Phase 3/4 commits).
+- **Newsletter → Kit** (free up to 10,000 subscribers per Kit's help centre; Buttondown free is 100, MailerLite 250–500, Beehiiv 2,500). The footer form posts plain HTML to Kit; Kit redirects back to `/subscribed/`. Needs `PUBLIC_KIT_FORM_ID`.
+- **Suggest a tool → Web3Forms** (free, 250 submissions/month), which emails each suggestion to the inbox tied to the access key. Needs `PUBLIC_WEB3FORMS_KEY`.
+- Without those values the forms show "opens soon" rather than erroring.
+- **Hosting:** the site is now plain static files, so any free static host works (Cloudflare Pages, Netlify, or GitHub Pages with a public repo).
+- Product brief updated: the `/go` rule now says links go straight out.
+
 ## 2026-12-06 — Phase 4 choices
 - **Contrast fixes:** `#6B7487` → `#858EA0` (3.6:1 → 5.0:1) for small mono labels; input placeholder `#5A6376` → `#7C8597`. Both are WCAG AA requirements from the brief. Decorative text (PRODUCT IMAGE frames, `/` separators) keeps the dim greys.
 - **Feels/keyword pages live at `/feels/<keyword>/`.** "feels" was already a reserved route.

@@ -4,23 +4,20 @@
 ```bash
 npm install
 npm run dev            # http://localhost:4321 (real listings + dev fixtures)
+npm run preview        # serve the last build (search works here)
 npm run build:prod     # production build: real listings only, fixtures excluded
 node scripts/make-fixtures.mjs   # regenerate data/fixtures/
 npm test               # unit tests
 ```
 After editing files in `data/`, restart `npm run dev` (the dev server doesn't watch that folder).
 
-### Run the built site with functions (search, /go, newsletter, suggest)
-```bash
-npm run build && npx wrangler d1 migrations apply fullspectra --local && npx wrangler pages dev dist
-```
+### Forms (no server needed)
+Copy `.env.example` to `.env` and fill in (details in `src/config.ts`):
+- `PUBLIC_KIT_FORM_ID` — newsletter signups go to Kit.
+- `PUBLIC_WEB3FORMS_KEY` — "Suggest a tool" submissions are emailed to you by Web3Forms.
 
-### Deploy (Cloudflare Pages, when ready)
-1. `npx wrangler d1 create fullspectra`, paste the `database_id` into `wrangler.toml`.
-2. `npx wrangler d1 migrations apply fullspectra --remote`
-3. Connect the repo in Cloudflare Pages: build command `npm run build:prod`, output `dist`, bind D1 as `DB`.
-4. Newsletter: add `BUTTONDOWN_API_KEY` as an encrypted Pages variable.
-5. Read suggestions: `npx wrangler d1 execute fullspectra --remote --command "SELECT * FROM suggestions ORDER BY created_at DESC"`
+### Deploy
+It's a static site: any static host works. Build command `npm run build:prod`, output folder `dist`, Node 22, and the two `PUBLIC_*` values above as environment variables.
 
 Listings live in `data/listings/*.md` (schema: `docs/listing-schema.md`, validated by `src/content.config.ts`). The taxonomy is `data/taxonomy.json`.
 

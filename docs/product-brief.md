@@ -70,7 +70,7 @@ See `docs/design-spec.md` for tokens and components. Summary:
 - **Rows**, spacious, not inside a card, separated by hairlines: large product image · name, developer, 2-line summary, keyword tags, demo/mention counts · small table with price, runs on, format, level, age.
 
 ### Listing page
-- Left: large product image + thumbnails. Right: name (large, thin), developer, summary, keyword tags, rainbow **Visit developer ↗** + store buttons, a note that links go out via `/go/<slug>`, facts table (price + note, runs on, format, level + reason, around since / last update, industry use).
+- Left: large product image + thumbnails. Right: name (large, thin), developer, summary, keyword tags, rainbow **Visit developer ↗** + store buttons, a note that we never host downloads, facts table (price + note, runs on, format, level + reason, around since / last update, industry use).
 - Below, main column: **Why these keywords** · **Demos** (video slots) · **Mentions** (source, headline, our one-liner) · **Community** (tiles for Discord / forum / subreddit etc., official ones outlined in mint, "none found" greyed; official channels; Reddit sentiment) · **Used by** (sourced only).
 - Side column: **Alternatives** (same shelf) · **Related** (other categories, shared keywords) · **Links** · **Curation** (curator badge, reality check, disclosure note).
 
@@ -109,7 +109,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill builds th
 "Most famous / best scored" (card images, default sort) needs a defined score; until then curators pick the top 3 per category, shelf and sub-shelf.
 
 ## Hard rules
-- Never host downloads; link to developers and official stores via `/go/<slug>` (click counting).
+- Never host downloads; link straight to developers and official stores. (Click counting via `/go/<slug>` was dropped on 6 Dec 2026; see DECISIONS.md.)
 - No cracked software.
 - "Used by" only with a cited source.
 - Keywords never describe quality.
