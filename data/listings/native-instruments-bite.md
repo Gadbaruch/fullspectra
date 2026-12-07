@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/effects-series-crush-pack
 stores: []
 links:
@@ -108,3 +109,4 @@ A bitcrusher modelled on the sample-rate and bit reduction of 1980s samplers, fr
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: NI description (bit-crushing, early samplers)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://webmidijs.org/
 stores: []
 links:
@@ -99,3 +100,4 @@ A JavaScript library that makes MIDI in the browser easy: list connected devices
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: GitHub "Tame the Web MIDI API"; a browser library for sound and music.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

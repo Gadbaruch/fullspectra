@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://mirack.app/
 stores:
   - label: App Store
@@ -125,3 +126,4 @@ A Eurorack-style modular for iPad, iPhone and Mac, grown from VCV Rack's code, w
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Eurorack-style modular synthesizer, fx, and playground for iOS and macOS" (mirack.app), a VCV Rack fork
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

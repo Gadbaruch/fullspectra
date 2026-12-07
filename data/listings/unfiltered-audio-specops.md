@@ -29,10 +29,11 @@ tags: [experimental]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.unfilteredaudio.com/products/specops
 stores:
   - label: "Plugin Alliance"
@@ -128,3 +129,4 @@ A spectral effects processor: it splits audio into thousands of frequency bins a
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/spectral-granular: processing in the frequency domain (PA: 36 spectral effects)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

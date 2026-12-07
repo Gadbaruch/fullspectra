@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/ASLP-lab/DiffRhythm
 stores: []
 links:
@@ -98,3 +99,4 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (a raw generative model, not a finished app): GitHub "End-to-End Full-Length Song Generation with Latent Diffusion".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

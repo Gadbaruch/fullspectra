@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://gigperformer.com/
 stores: []
 links:
@@ -86,3 +87,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: gigperformer.com calls it a "live audio plugin host"
 - 2026-12-07 demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

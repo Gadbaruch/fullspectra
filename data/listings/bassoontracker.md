@@ -4,7 +4,7 @@ name: "BassoonTracker"
 slug: bassoontracker
 developer: Steffest
 developer_note: "Independent developer, Antwerp, Belgium"
-category: workstations/browser-daws
+category: workstations/trackers
 platforms: [Web]
 platforms_note: "Runs in the browser at stef.be/bassoontracker · plays and edits Amiga MOD and FastTracker XM files"
 formats: [Standalone]
@@ -19,8 +19,6 @@ last_update: "2026-11"
 last_update_note: "Last GitHub release v0.5.0 (Sep 2024); commits to 16 Nov 2026"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "An old-school Amiga-style tracker in the tradition of ProTracker and FastTracker."
   - k: chiptune
     why: "Made for 4-channel MOD and multichannel XM music with small samples."
   - k: vintage
@@ -31,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.stef.be/bassoontracker/
 licence: "MIT"
 stores: []
@@ -93,10 +92,9 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker, chiptune: new; not in the shared Feels list (also used by other tracker listings).
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
-- Shelf: desktop trackers (MilkyTracker, OpenMPT, Furnace) are filed under New & experimental; this one is under Browser DAWs because it only runs on the web. Gad to decide which rule wins.
 - Images: the README screenshots don't show a version number; check they match v0.5.
 - first_release: GitHub repository created Jan 2017. Not confirmed.
 - Developer name: GitHub profile "Steffest" (stef.be); full name not on the product page.
@@ -106,3 +104,6 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: GitHub: "Webbased old-school Amiga music tracker in plain old javascript."
 - 2026-12-07 images from the official GitHub repository; demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 moved to the new Trackers shelf (was workstations/browser-daws, Gad); `tracker` is the shelf now, not a keyword.

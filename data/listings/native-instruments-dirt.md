@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/effects-series-crush-pack
 stores: []
 links:
@@ -105,3 +106,4 @@ A stompbox-style distortion with two analogue-modelled stages that can run in se
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: NI description ("distortion stompbox")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

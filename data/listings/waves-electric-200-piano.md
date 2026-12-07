@@ -30,7 +30,7 @@ industry_use: "none found"
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -97,7 +97,7 @@ A sampled classic '200-model' electric piano (the Wurlitzer-style reed piano hea
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Waves' catalogue description aims for realism: "Precise sampling of the classic 200-model electric piano" (waves.com plugin catalogue, read 7 Dec 2026).
 - v12 instrument: electric-piano.
 

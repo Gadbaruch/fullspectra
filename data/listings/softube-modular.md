@@ -30,10 +30,11 @@ tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.softube.com/modular
 stores: []
 links:
@@ -143,3 +144,4 @@ A Eurorack-style modular synth plugin made with Doepfer: seven component-modelle
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths: "Modular is a modular synthesizer plug-in, developed in partnership with Doepfer" (softube.com/modular), same shelf as Arturia Modular V
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

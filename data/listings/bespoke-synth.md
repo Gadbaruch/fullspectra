@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.bespokesynth.com/
 licence: "GPL-3.0"
 stores: []
@@ -138,3 +139,4 @@ A free, open-source modular environment that its creator describes as a DAW with
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Bespoke is a software modular synthesizer… like a DAW in some ways" (bespokesynth.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

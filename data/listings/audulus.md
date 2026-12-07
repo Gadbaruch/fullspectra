@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://audulus.com/
 stores:
   - label: App Store
@@ -136,3 +137,4 @@ A node-based modular environment for Mac, iPad and iPhone: connect ready-made mo
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "a modular audio environment for creating and exploring sound" (audulus.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -104,7 +104,7 @@ Two full orchestras (chamber and symphonic) with heavy guitars, percussion, drum
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/hybrid.
 - Reason: orchestra, guitars and synths in one.
 - v12 instrument: bowed-strings, brass, woodwind, percussion, guitar.

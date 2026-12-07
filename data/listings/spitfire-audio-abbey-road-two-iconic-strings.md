@@ -112,7 +112,7 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “Abbey Road Two: Iconic Strings captures the sounds of five of London’s top string players (V1, V2, Va, Cello, Bass) down to the tiniest detail.”
 - v12 instrument: bowed-strings.

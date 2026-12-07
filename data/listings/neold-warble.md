@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/warble
 stores:
   - label: "Plugin Alliance"
@@ -126,3 +127,4 @@ A tape modulation and lo-fi effect with three sections: a modulation block for w
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, NEOLD, partner brands), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi and modulation
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

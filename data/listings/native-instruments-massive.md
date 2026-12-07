@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/massive
 stores: []
 links:
@@ -125,3 +126,4 @@ The 2007 soft synth that became the default bass machine of dubstep and EDM. Thr
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable oscillators, 'the synth that defined bass music')
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

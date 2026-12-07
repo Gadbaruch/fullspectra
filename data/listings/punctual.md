@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://dktr0.github.io/Punctual/
 stores: []
 links:
@@ -102,3 +103,4 @@ A browser language for live coding sound and visuals at once: the same short exp
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://store.harrisonaudio.com/all-products/mixbus-12
 stores: []
 links:
@@ -102,3 +103,4 @@ A DAW laid out like a Harrison analog mixing console: every channel has its own 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Harrison sells it as "The Analog Console Inspired DAW"
 - 2026-12-07 images from the Harrison store page; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

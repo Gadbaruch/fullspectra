@@ -29,11 +29,12 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
 url: https://research.deezer.com/projects/spleeter.html
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 stores: []
 links:
   - label: Developer
@@ -109,3 +110,4 @@ Deezer's open-source stem splitter: give it a finished song and it separates voc
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (transforms audio, like Demucs): GitHub "Deezer source separation library including pretrained models".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

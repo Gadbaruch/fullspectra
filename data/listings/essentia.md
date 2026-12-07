@@ -4,7 +4,7 @@ name: Essentia
 slug: essentia
 developer: Music Technology Group (UPF)
 developer_note: "Research lab at Universitat Pompeu Fabra, Barcelona"
-category: code/plugin-app-frameworks
+category: code/audio-analysis-libraries
 platforms: [macOS, Linux, Web]
 platforms_note: "C++ library with Python bindings (pip install essentia) · also a Vamp plugin for Sonic Visualiser and a JavaScript/WebAssembly port (Essentia.js) · Python wheels for macOS and Linux only (no Windows wheel on PyPI)"
 formats: [Library]
@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://essentia.upf.edu/
 stores: []
 links:
@@ -87,7 +88,6 @@ A research-grade library for analysing audio and music, from Barcelona's Music T
 - music-information-retrieval → suggest: none (covered by `detailed`)
 
 ## Missing / to check
-- **Shelf fit:** filed under Plugin & app frameworks as the closest shelf; better on a new "Audio & analysis libraries" shelf with librosa and Pedalboard. Gad's call.
 - Image is the logo (code-tool exception); no editor or interface screenshot exists.
 - No independent press mentions found (KVR forum only).
 - Versioning is odd: last stable GitHub release 2.0.1 (2014); current releases are 2.1 beta builds on PyPI. No Windows wheel on PyPI; Windows left out of platforms. Web = Essentia.js (separate repo, last checked stale in batch 1).
@@ -96,3 +96,5 @@ A research-grade library for analysing audio and music, from Barcelona's Music T
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "C++ library for audio and music analysis, description and synthesis".
+- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
+- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")

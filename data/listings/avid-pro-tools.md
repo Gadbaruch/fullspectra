@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.avid.com/pro-tools
 stores: []
 links:
@@ -129,3 +130,4 @@ Avid's DAW for recording, editing and mixing, long the default in commercial stu
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: avid.com calls it a "Professional DAW for Recording, Editing, and Mixing"
 - 2026-12-07 images from avid.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

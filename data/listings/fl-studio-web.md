@@ -28,10 +28,11 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.image-line.com/fl-studio-web
 stores: []
 links:
@@ -117,3 +118,4 @@ Image-Line's browser version of FL Studio: the Channel Rack step sequencer, a pl
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: image-line.com/fl-studio-web: "FL Studio Web is a new browser-based music studio from Image-Line" (FAQ).
 - 2026-12-07 image from image-line.com/fl-studio-web; demos oEmbed-checked; mention dates read from the articles.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)

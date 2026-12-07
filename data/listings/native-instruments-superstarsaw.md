@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/superstarsaw
 stores: []
 links:
@@ -123,3 +124,4 @@ A stacked-sawtooth synth co-created with A. G. Cook (PC Music, Charli XCX). Two 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/analog-style: NI description ("playable synth for extreme stacked saws")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

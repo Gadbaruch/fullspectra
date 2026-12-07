@@ -30,10 +30,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://cycling74.com/products/max
 stores:
   - label: "Cycling '74 shop"
@@ -176,3 +177,4 @@ A visual programming environment for building your own music software: connect o
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Max
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

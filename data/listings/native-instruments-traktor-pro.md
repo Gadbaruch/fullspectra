@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/traktor-pro
 stores: []
 links:
@@ -144,3 +145,4 @@ NI's four-deck DJ software. Version 4 adds stem separation (iZotope RX tech) so 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/live-looping: NI store section "DJ software"; no DJ shelf yet (taxonomy proposal)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

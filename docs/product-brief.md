@@ -88,7 +88,7 @@ Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "wha
 3. **Effects:** Reverb · Delay · Saturation & distortion · Dynamics · EQ & filter · Modulation · Stereo & imaging · Pitch & vocal · Spectral & granular · Multi-FX · Lo-fi & degrade. (Third level likely later for Saturation, Dynamics, Reverb.)
 4. **Utilities:** Metering & analysis · Routing · Sample management · Plugin managers · Stem separation · Mastering assistants · MIDI tools.
 5. **Toys:** Musical toys · Music games · VR & XR worlds · Generative pieces. Test: if you could realistically make a track with it, it's a tool instead.
-6. **Code:** Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · AI music models.
+6. **Code:** Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · Audio & analysis libraries · AI music models.
 
 Placement rules:
 - **Web is a platform, not a category** ("Web browser" in Runs on).
@@ -107,7 +107,7 @@ Runs on, Format, Price (slider over actual price; price model stays in data, may
 - Master keyword list with synonyms, definitions and the categories each keyword is valid in; drop keywords that cover more than ~30% of a category.
 
 ## Curation model
-Curated, not open. Curators send links; the `music-tool-listing` skill builds the draft (developer page, dates, publication search, social sweep, community links, Equipboard, sourced famous use, category, difficulty, keywords, conflict check); Gad or a curator approves in plain text. Listings carry `schema_version`; rule changes are logged in `docs/listing-schema.md` with backfill steps. The public can suggest links (footer) into the same queue.
+Curated, not open. Curators send links; the `music-tool-listing` skill researches the listing (developer page, dates, publication search, social sweep, community links, Equipboard, sourced famous use, category, difficulty, keywords, conflict check) and Claude publishes it directly, with no approval step (Gad, 7 Dec 2026). Problems are fixed after the fact: anyone can send a **Report a problem** form from any listing or the footer, and removal requests are acted on first. Listings carry `schema_version`; rule changes are logged in `docs/listing-schema.md` with backfill steps. The public can suggest links (footer) into the same queue.
 
 "Most famous / best scored" (card images, default sort) needs a defined score; until then curators pick the top 3 per category, shelf and sub-shelf.
 

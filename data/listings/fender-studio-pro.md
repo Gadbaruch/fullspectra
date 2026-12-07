@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.fender.com/pages/fender-studio-pro
 stores: []
 links:
@@ -121,3 +122,4 @@ The DAW formerly called PreSonus Studio One, renamed by Fender in 2026: a single
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Fender's newsroom calls it its "award-winning DAW"
 - 2026-12-07 images from fender.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

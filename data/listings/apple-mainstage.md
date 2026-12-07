@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://apps.apple.com/us/app/mainstage/id634159523
 stores:
   - label: "Mac App Store"
@@ -79,3 +80,4 @@ Apple's app for playing Logic's instruments and effects live on a Mac. You build
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: a live performance host for Audio Units
 - 2026-12-07 images from the Mac App Store listing; demo oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

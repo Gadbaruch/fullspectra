@@ -29,10 +29,11 @@ tags: []
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/brainworx-bx_pulsar
 stores: []
 links:
@@ -128,3 +129,4 @@ Brainworx's flagship creative delay: five delay modes (Air, Magnetic tape, Circu
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/delay: plugin-alliance.com lists it as a delay
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

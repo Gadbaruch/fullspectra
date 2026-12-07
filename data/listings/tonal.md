@@ -4,7 +4,7 @@ name: Tonal
 slug: tonal
 developer: Tonal contributors
 developer_note: "Created and maintained by GitHub user danigb (based in Seville, Spain)"
-category: code/web-audio-libraries
+category: code/audio-analysis-libraries
 platforms: [Web]
 platforms_note: "TypeScript/JavaScript library on npm (tonal and @tonaljs/* packages) · works in browsers and Node.js · no runtime dependencies"
 formats: [Library]
@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://github.com/tonaljs/tonal
 stores: []
 links:
@@ -77,7 +78,6 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - music-theory → suggest: new (or none; covered by Summary)
 
 ## Missing / to check
-- **Shelf fit:** Web audio libraries ("sound and music in the browser"); Tonal makes no sound. Kept here as the closest fit; confirm.
 - No official image: no screenshot or logo in the repo or docs. Left empty.
 - Maintainer shown by GitHub handle only (danigb); profile gives no full name.
 - Press mentions: none found.
@@ -85,3 +85,5 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: README "a music theory library for building composition tools"; GitHub "A music theory library for Javascript".
+- 2026-12-07 moved to Code › Audio & analysis libraries (music-theory analysis, makes no sound), decided by Gad.
+- 2026-12-07 approved by Gad ("approve Tonal too")

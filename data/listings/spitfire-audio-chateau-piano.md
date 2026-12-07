@@ -91,7 +91,7 @@ The 1901 Steinway B from Château d’Hérouville (‘Strawberry Studios’) nea
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “The pure, unadulterated, and stunningly authentic sound of the Steinway B, as it exists in the legendary Château.”
 - v12 instrument: piano.

@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plogue.com/products/bidule.html
 stores:
   - label: "Plogue store (FastSpring)"
@@ -117,3 +118,4 @@ A modular environment and plugin host from Plogue: wire its own modules ("bidule
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Bidule: The new standard in modular audio software" (plogue.com product page)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -15,8 +15,8 @@ difficulty: beginner
 difficulty_reason: "Everything stays on the beat and in key, so people with no musical training get good-sounding results quickly."
 first_release: "2018-08"
 first_release_confidence: high
-last_update: "2019-06"
-last_update_note: "Quest release with cross-buy (UploadVR/Survios); later updates not checked"
+last_update: "2019-08"
+last_update_note: "Heatwave Update with 35+ new songs (Steam news, 15 Aug 2019); no updates since"
 added: 2026-12-07
 keywords:
   - k: immersive
@@ -108,13 +108,13 @@ A VR music game where you remix real tracks from a floating stage. Song stems be
 
 ## Missing / to check
 - Toys test: you remix included songs; you can't realistically make an original track with it, so Toys › VR & XR worlds. Alternative: Toys › Music games.
-- last_update: only the June 2019 Quest release is known (UploadVR headline "Coming To Oculus Quest June 6"; year inferred from the Quest launch, check). Steam news not read.
-- Tracklist count differs between sources (40+ at launch, 80+ on the store now).
+- Tracklist: 40+ songs at the June 2019 Quest launch; the Heatwave Update (Aug 2019) added 35+, matching the store's 80+.
 - PSVR store link not captured; multiplayer is PC VR only per search summaries.
-- Official social channels not captured (electronautsvr.com didn't load). Steam community URL built from the app id; check.
+- Official social channels not captured (electronautsvr.com didn't load). 
 - Used by: the store copy mentions live shows by 12th Planet and Bijou at EDC Las Vegas; that's a developer marketing line, not added. Reddit not checked.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: Steam/Meta copy calls it a VR-exclusive "interactive sonic environment" to DJ, remix and perform
 - 2026-12-07 images from the Steam store page; demos oEmbed-checked (one 403 dropped)
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: last_update from Steam news (Heatwave Update, Aug 2019); Quest release confirmed as June 2019; Steam community URL checked (200)

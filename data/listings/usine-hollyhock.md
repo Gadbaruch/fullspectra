@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.brainmodular.com/usine.php
 stores: []
 links:
@@ -134,3 +135,4 @@ A modular environment for live performance and interactive installations: patch 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Modular software for MAC & PC. Build your own digital environment for live performances or interactive installations" (brainmodular.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

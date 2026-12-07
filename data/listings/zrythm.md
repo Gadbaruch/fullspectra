@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.zrythm.org/
 licence: "AGPL-3.0"
 stores: []
@@ -88,3 +89,4 @@ A free, open-source DAW with a conventional timeline, flexible automation (inclu
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: the taxonomy names it as a sample product of this shelf; zrythm.org calls it "a highly automated and intuitive digital audio workstation"
 - 2026-12-07 image from zrythm.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

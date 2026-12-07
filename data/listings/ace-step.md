@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/ACE-Music/ACE-Step-1.5
 stores: []
 links:
@@ -85,3 +86,4 @@ An open-source song-generation model you can run on your own computer. Give it a
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the repo calls it "a highly efficient open-source music foundation model".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

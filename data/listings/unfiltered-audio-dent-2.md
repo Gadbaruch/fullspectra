@@ -29,10 +29,11 @@ tags: [experimental]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/dent-2
 stores:
   - label: "Plugin Alliance"
@@ -124,3 +125,4 @@ A digital distortion that works on the waveform itself: a sample-rate reduction 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under distortion
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

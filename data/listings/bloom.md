@@ -41,6 +41,8 @@ stores:
     url: https://apps.apple.com/us/app/bloom/id292792586
   - label: "App Store (Bloom: 10 Worlds)"
     url: https://apps.apple.com/us/app/bloom-10-worlds/id1438214016
+  - label: "Google Play (Bloom: 10 Worlds)"
+    url: https://play.google.com/store/apps/details?id=com.opallimited.bloom10worlds
 links:
   - label: "Developer"
     url: https://www.generativemusic.com/bloom.html
@@ -100,7 +102,9 @@ community:
       status: none-found
     - type: Forum
       status: none-found
-  channels: []
+  channels:
+    - label: "YouTube"
+      url: https://www.youtube.com/@generativemusicapps
 used_by: []
 used_by_note: "Made by Brian Eno and Peter Chilvers themselves; no other sourced use found."
 ---
@@ -115,8 +119,6 @@ An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap th
 
 ## Missing / to check
 - One listing covers Bloom and Bloom: 10 Worlds (same idea, same makers). Decide whether 10 Worlds needs its own listing. 10 Worlds hasn't been updated since Feb 2019; check it still runs on current iOS/Android.
-- Google Play link for Bloom: 10 Worlds not captured.
-- Official channels: the developers post on YouTube as "generativemusicapps" (from oEmbed), but the channel URL wasn't captured; add it.
 - Images come from the Bloom App Store page; they show the iPad app, check they reflect version 3.2.
 - Reddit and Instagram not checked. Equipboard not checked.
 
@@ -124,3 +126,4 @@ An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap th
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Generative pieces: the developers call it "an endless music machine" that "plays itself"; built for play and listening rather than producing tracks
 - 2026-12-07 images from the App Store page; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: Google Play link for Bloom: 10 Worlds (from generativemusic.com) and the generativemusicapps YouTube channel added

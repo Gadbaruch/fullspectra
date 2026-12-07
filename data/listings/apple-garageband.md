@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.apple.com/mac/garageband/
 stores:
   - label: Mac App Store
@@ -123,3 +124,4 @@ Apple's free music app for Mac, iPhone and iPad: record voice and instruments, p
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: apple.com calls it "a fully equipped music creation studio"; Mac and iOS covered in one listing
 - 2026-12-07 versions from App Store version histories; images are official App Store screenshots; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

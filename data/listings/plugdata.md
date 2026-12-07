@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://plugdata.org/
 licence: "GPL-3.0"
 stores:
@@ -116,3 +117,4 @@ Pure Data with a modern interface, as a standalone app, an iOS app and a VST3, A
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "a free, open-source patching environment based on Pure Data" (plugdata.org)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

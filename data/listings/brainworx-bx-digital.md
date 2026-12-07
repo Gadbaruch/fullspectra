@@ -29,10 +29,11 @@ tags: []
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/bx_digital-v3
 stores: []
 links:
@@ -145,3 +146,4 @@ An 11-band parametric EQ built around mid/side processing: each band can work on
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/eq-filter: plugin-alliance.com lists it as an EQ; description: 'The Mother of M/S EQs'
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

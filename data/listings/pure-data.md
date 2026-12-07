@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://puredata.info/
 licence: "BSD-style (Standard Improved BSD License, per the Pd source; to check)"
 stores: []
@@ -144,3 +145,4 @@ The open-source visual programming language for sound and media, started by Mill
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Pure Data
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

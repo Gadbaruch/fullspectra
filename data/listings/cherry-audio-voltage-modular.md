@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://cherryaudio.com/products/voltage-modular
 stores: []
 links:
@@ -135,3 +136,4 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "the most feature-rich, sonically flexible software modular platform" with an in-app module store (cherryaudio.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

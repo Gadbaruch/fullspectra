@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://tonejs.github.io/
 stores: []
 links:
@@ -108,3 +109,4 @@ A JavaScript framework for making interactive music in the browser. It wraps the
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a Web Audio framework for creating interactive music in the browser".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

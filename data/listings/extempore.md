@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://extemporelang.github.io/
 stores: []
 links:
@@ -118,3 +119,4 @@ A live-coding environment where you can change not only the music but the synths
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "A cyber-physical programming environment", docs centre on live coding.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

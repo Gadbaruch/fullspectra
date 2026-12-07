@@ -4,7 +4,7 @@ name: librosa
 slug: librosa
 developer: librosa contributors
 developer_note: "Started by Brian McFee (then at Columbia's LabROSA, now NYU); community-maintained"
-category: code/plugin-app-frameworks
+category: code/audio-analysis-libraries
 platforms: [macOS, Windows, Linux]
 platforms_note: "Python library (pip or conda) · used in notebooks and scripts"
 formats: [Library]
@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://librosa.org/
 stores: []
 links:
@@ -88,7 +89,6 @@ The go-to Python library for analysing music and audio: load a track and get its
 - none
 
 ## Missing / to check
-- **Shelf fit:** filed under Plugin & app frameworks as the closest shelf; it's an analysis library. Suggest a new Code shelf "Audio & analysis libraries" (with Pedalboard and Essentia); Gad's call.
 - Image is the logo (code-tool exception). The docs gallery has example plots it generates; not used as they show output, not the tool.
 - Music press mentions: none found in the review outlets.
 - First release: repository from Oct 2012; medium confidence.
@@ -96,3 +96,5 @@ The go-to Python library for analysing music and audio: load a track and get its
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "Python library for audio and music analysis".
+- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
+- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")

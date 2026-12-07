@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.audiotool.com/
 stores: []
 links:
@@ -78,3 +79,4 @@ A free, ad-free music studio in the browser where you patch virtual synths, drum
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: audiotool.com: "Make Music. Together. Free. No ads. A full studio in your browser."
 - 2026-12-07 image from audiotool.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -4,7 +4,7 @@ name: "Renoise"
 slug: renoise
 developer: Renoise
 developer_note: "Small independent team; also makes the Redux sampler plug-in"
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows, macOS, Linux]
 platforms_note: "One licence covers Windows, macOS and Linux · hosts VST, VST3, AU and LADSPA/DSSI plug-ins · JACK on Linux"
 formats: [Standalone]
@@ -20,8 +20,8 @@ last_update: "2025-07"
 last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Jul 2025); later 3.5.x point releases not checked"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "Music is written in a vertical pattern grid of notes and effect commands, typed from the keyboard."
+  - k: glitchy
+    why: "A go-to for breakcore, jungle and glitch, with per-note commands for stutters, retriggers and slices."
   - k: experimental
     why: "A favourite for breakcore, jungle and glitch, with deep sample slicing and per-note effect commands."
   - k: modular
@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.renoise.com/
 stores: []
 links:
@@ -81,7 +82,6 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker: new; not in the Workstations feels set (proposed for all trackers in this batch).
 - experimental: kept for its use in breakcore and glitch; check it isn't read as a quality word.
 
 ## Missing / to check
@@ -94,3 +94,5 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: renoise.com calls it a "complete, multi-platform and expandable Digital Audio Workstation" with a tracker-based approach
 - 2026-12-07 images from renoise.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `glitchy` from the listing's own text.

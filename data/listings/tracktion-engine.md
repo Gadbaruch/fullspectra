@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.tracktion.com/develop/tracktion-engine
 stores: []
 links:
@@ -113,3 +114,4 @@ The audio engine behind Tracktion's Waveform DAW, open-sourced as a JUCE module 
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: README describes a JUCE module for building sequencer-based audio applications.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

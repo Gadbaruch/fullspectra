@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.bluecataudio.com/Products/Product_PatchWork/
 stores: []
 links:
@@ -77,3 +78,4 @@ A plugin chainer and host that runs on its own or inside your DAW: you build ser
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: bluecataudio.com lists "Plug-ins host" and "effects chainer" among typical uses
 - 2026-12-07 image from bluecataudio.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

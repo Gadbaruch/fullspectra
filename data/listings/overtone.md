@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://overtone.github.io/
 stores: []
 links:
@@ -104,3 +105,4 @@ A Clojure library for making music with code: it talks to the SuperCollider soun
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

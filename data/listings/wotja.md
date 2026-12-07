@@ -116,12 +116,13 @@ A generative music system that composes as it plays: pick a template or build yo
 ## Missing / to check
 - Shelf: the developer calls it a "Generative Music Creator, Lab & DAW" and you can make and release tracks with it (Pro licence), so it's in Workstations › New & experimental rather than Toys › Generative pieces. Alternative: Toys › Generative pieces.
 - The Koan lineage line is the developer's own claim (App Store copy: Koan "generated what became known as 'Generative Music'").
-- first_release: the site's history line says "Wotja ('14-'26)"; the current App Store app dates from Feb 2018.
+- first_release: 2014 confirmed by the site's own history line ("Wotja ('14-'26)"); month unknown. The current App Store app dates from Feb 2018.
 - Pro prices not recorded (in-app; vary by platform).
 - Mentions are thin: no independent review of Wotja itself found (MusicRadar reviewed the predecessors Noatikl and Mixtikl).
-- Windows store link not captured. Used by: none found. Reddit not checked.
+- Windows: no Microsoft Store listing found; wotja.com has no store link for Windows. Used by: none found. Reddit not checked.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under New & experimental: wotja.com calls it a "Generative Music Creator, Lab & DAW"
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: first_release 2014 checked on wotja.com; no Microsoft Store listing found for Windows

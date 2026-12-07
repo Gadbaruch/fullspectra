@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://sonic-pi.net/
 stores:
   - label: Sonic Pi Plugin (official checkout)
@@ -145,3 +146,4 @@ A free code-based instrument: you write short Ruby-style programs and change the
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free instrument that you play by writing code" and a "live coding music studio".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
