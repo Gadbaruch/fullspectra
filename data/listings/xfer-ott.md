@@ -1,0 +1,124 @@
+---
+schema_version: 11
+name: OTT
+slug: xfer-ott
+developer: Xfer Records
+developer_note: "Steve Duda's company, makers of Serum"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS (Apple Silicon native since 1.31) · Windows 64-bit · Also VST2"
+formats: [VST3, AU, AAX]
+price_usd: 0
+price_model: free
+price_note: "Free download (Xfer freeware page)"
+difficulty: beginner
+difficulty_reason: "Load it, turn Depth down from 100% to taste; the three bands work with almost no setup."
+first_release: "2012-09"
+first_release_confidence: high
+last_update: "2022-05"
+last_update_note: "v1.33 brought a new resizable UI and VST3 (BPB, May 2022); later fixes up to v1.37 are undated on the freeware page"
+added: 2026-12-07
+keywords:
+  - k: aggressive
+    why: "Recreates an 'over the top' upward and downward multiband setting: loud and in your face."
+  - k: bright
+    why: "Producers use it to brighten sounds and clear muddy mids."
+  - k: cheap-but-special
+    why: "Free, and found on countless pop and dance sessions."
+industry_use: staple
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://xferrecords.com/freeware
+stores: []
+links:
+  - label: Developer (freeware page)
+    url: https://xferrecords.com/freeware
+images: []
+demos:
+  - title: "Getting started with the OTT plug-in (3 tips you need to know)"
+    youtube_id: "0kxQjMyzSyE"
+    source: "The Indie Music Lab (YouTube)"
+    official: false
+  - title: "OTT by Xfer Records Overview"
+    youtube_id: "nFGrJbowh7E"
+    source: "SoundShockAudio (YouTube)"
+    official: false
+  - title: "This FREE Plugin Will Transform Your Mixes"
+    youtube_id: "W0mw6WGKDuo"
+    source: "PausePlayRepeat (YouTube)"
+    official: false
+  - title: "Thicker SUPERSAWS and Basses INSTANTLY with OTT | How to Use OTT in Ableton"
+    youtube_id: "r8EmgjbqykY"
+    source: "Ash // From Bedroom 2 Banger (YouTube)"
+    official: false
+mentions:
+  - outlet: "Bedroom Producers Blog"
+    title: "OTT - Freeware Multiband Compressor Released By Xfer Records"
+    url: https://bedroomproducersblog.com/2012/09/11/ott-freeware-multiband-compressor-released-by-xfer-records/
+    date: "2012-09"
+    note: "Launch news."
+  - outlet: "Bedroom Producers Blog"
+    title: "Xfer Records OTT Updated With A Design Refresh, Resizable GUI"
+    url: https://bedroomproducersblog.com/2022/05/04/xfer-records-ott/
+    date: "2022-05"
+    note: "v1.33 redesign."
+  - outlet: "MusicRadar"
+    title: "What is OTT compression - and how do you use it?"
+    url: https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it
+    note: "Explainer on OTT-style compression."
+  - outlet: "Attack Magazine"
+    title: "Ten Of The Best Multiband Compressor Plugins"
+    url: https://www.attackmagazine.com/reviews/the-best/ten-of-the-best-multiband-compressor-plugins/
+    note: "Round-up that includes OTT."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://xferrecords.com/forums
+    - type: Support
+      status: official
+      url: https://support.xferrecords.com
+    - type: Discord
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@XferRecords
+used_by:
+  - who: "Ian Kirkpatrick (producer, Dua Lipa 'Don't Start Now')"
+    what: "Calls himself a fan; uses it in small doses to brighten things or remove mid-range (SOS Inside Track, May 2020)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-dua-lipa-dont-start-now
+  - who: "David Guetta (DJ/producer)"
+    what: "One of the basic tools in his rough mixes, for loudness and texture (SOS, Oct 2018)."
+    source_url: https://www.soundonsound.com/people/david-guetta
+  - who: "Cirkut (producer, Sam Smith & Kim Petras 'Unholy')"
+    what: "Uses a little OTT on the master alongside Ozone and Pro-L 2 (SOS, Dec 2023)."
+    source_url: https://www.soundonsound.com/people/cirkut
+  - who: "Grant Boutin (producer, Tate McRae)"
+    what: "Part of his vocal chain in FL Studio (SOS Inside Track, Jun 2025)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-grant-boutin
+  - who: "Shingo Nakamura (producer)"
+    what: "Says he puts OTT on almost all his sounds to adjust texture (MusicTech 'Plugins I Actually Use', Oct 2022)."
+    source_url: https://musictech.com/features/interviews/plugins-i-actually-use-shingo-nakamura-falling-off/
+---
+
+## Summary
+A free three-band multiband compressor that pushes quiet detail up and loud peaks down at the same time, based on a popular "over the top" Ableton preset. One Depth knob blends it in, so it can go from a light lift to a crushed, hyped sound. A fixture of electronic and pop production on synths, drums, vocals and even the master.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
+
+## Missing / to check
+- Images: the freeware page has no product images; none added. Ask Xfer or skip.
+- Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
+- MusicRadar explainer and Attack round-up dates not recorded.
+- Reddit not searched (blocked for research tools).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
