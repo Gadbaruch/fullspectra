@@ -1,16 +1,20 @@
 ---
 import Price from './Price.astro';
-// Shelf / sub-shelf list: filter column (Feels, Price, Level, Runs on, Format), active labels,
-// count, sort and tool rows. Rows are server-rendered; the script below only shows/hides and
-// reorders them. Filter state lives in the URL query so a filtered shelf can be shared.
+// Filter column + results, at every level of the library.
+// Shelf / sub-shelf (mode 'rows'): Feels, Tags, Price, Level, Runs on, Format · count, sort, tool rows.
+// Home / category (mode 'cards'): Tags, Price, Level, Runs on, Format · the card grid (slot); cards
+// show how many of their tools match, hide at zero, and pass the filters on when clicked.
+// Everything is server-rendered; the script only shows/hides and reorders. Filter state lives in
+// the URL query so a filtered page can be shared.
 import ToolRow from './ToolRow.astro';
 import type { Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
-import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD } from '../lib/filter-core';
+import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR } from '../lib/filter-core';
 
-interface Props { items: Listing[]; category: Category }
-const { items, category } = Astro.props;
+interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
+const { items, category, mode = 'rows' } = Astro.props;
+const feels = mode === 'rows' ? (category?.feels ?? []) : [];
 
 // Format filter: hide Library unless something on this page is a library; hide the group
 // entirely when every tool is a library (Code shelves).
@@ -25,7 +29,7 @@ const sliders = [
 ];
 const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2 L4.2 7.4 L8.2 2.8" fill="none" stroke="#0C0F14" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>`;
 ---
-<div class="shelf-list" data-shelf data-feels={category.feels.join(',')}>
+<div class="shelf-list" data-shelf data-mode={mode} data-feels={feels.join(',')}>
   <div class="mobile-bar">
     <button type="button" class="barbtn" data-open-filters aria-controls="filters" aria-expanded="false">
       <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4 H14 M4 8 H12 M6 12 H10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" /></svg>
@@ -42,11 +46,22 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
         </button>
       </div>
       <div class="filters-body">
-        <div role="group" aria-label="Feels">
-          <div class="sec">FEELS</div>
+        {feels.length > 0 && (
+          <div role="group" aria-label="Feels">
+            <div class="sec">FEELS</div>
+            <div class="chips">
+              {feels.map((f) => (
+                <button type="button" class="chip" aria-pressed="false" data-feel={f} data-col={keywordColor(f)} style="height:26px;padding:0 9px">{f}</button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div role="group" aria-label="Tags">
+          <div class="sec">TAGS</div>
           <div class="chips">
-            {category.feels.map((f) => (
-              <button type="button" class="chip" aria-pressed="false" data-feel={f} data-col={keywordColor(f)} style="height:26px;padding:0 9px">{f}</button>
+            {TAGS.map((t) => (
+              <button type="button" class="chip" aria-pressed="false" data-tag={t} data-col={TAG_COLOR[t]} style="height:26px;padding:0 9px">{TAG_LABEL[t]}</button>
             ))}
           </div>
         </div>
@@ -57,7 +72,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
             <div role="group" aria-label={sl.label} data-slider={sl.key} data-n={n}>
               <div style="display:flex;justify-content:space-between;align-items:baseline">
                 <div class="sec">{sl.label.toUpperCase()}</div>
-                <div class="slider-val" data-val data-any={sl.any} style="font-size:12px;color:#9AA3B5">{sl.any}</div>
+                <div class="slider-val" data-val data-any={sl.any} style="font-size:12px;color:var(--text-2b)">{sl.any}</div>
               </div>
               <div class="track">
                 <span class="rail" style={`background:${sl.grad};opacity:0.22`}></span>
@@ -101,18 +116,19 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
       <div class="active" data-active hidden></div>
       <div class="list-head">
         <span role="status" data-count>{items.length} {items.length === 1 ? 'tool' : 'tools'}</span>
-        <label class="sort">Sorted by
+        {mode === 'rows' && <label class="sort">Sorted by
           <span class="sort-wrap">
             <select data-sort aria-label="Sort tools">
               {Object.entries(SORTS).map(([k, v]) => <option value={k}>{v}</option>)}
             </select>
             <span aria-hidden="true">▾</span>
           </span>
-        </label>
+        </label>}
       </div>
-      {items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} feels={category.feels} />)}</div>}
-      <p class="empty" data-empty hidden>No tools match these filters. <button type="button" class="ghost" data-clear style="padding:0;color:#E6EAF2">Clear filters</button></p>
-      {items.length === 0 && <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
+      {mode === 'cards' && <slot />}
+      {mode === 'rows' && items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} feels={feels} />)}</div>}
+      <p class="empty" data-empty hidden>No tools match these filters. <button type="button" class="ghost" data-clear style="padding:0;color:var(--text)">Clear filters</button></p>
+      {mode === 'rows' && items.length === 0 && <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
     </div>
   </div>
 </div>
@@ -132,8 +148,9 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .sort { display: inline-flex; align-items: center; gap: 4px; }
   .sort-wrap { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--text-nav); }
   .sort select { appearance: none; border: 0; background: none; color: var(--text-nav); font: inherit; padding: 2px 14px 2px 2px; margin-right: -12px; cursor: pointer; }
-  .sort select option { background: #141922; color: var(--text); }
+  .sort select option { background: var(--field-2); color: var(--text); }
   .sort-wrap span { pointer-events: none; font-size: 11px; }
+  .shelf-list[data-mode='cards'] .list-head { margin-bottom: 14px; }
   .empty { padding: 40px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 14px; }
   .empty a { color: var(--text); }
   .mobile-bar, .sheet-head, .sheet-foot { display: none; }
@@ -143,14 +160,14 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
     .mobile-bar { display: flex; gap: 8px; margin: 0 0 16px; }
     .filters {
       position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column;
-      background: linear-gradient(180deg, #171C25, #12161D);
+      background: linear-gradient(180deg, var(--p1), var(--p2));
       transform: translateY(100%); visibility: hidden; transition: transform .2s ease, visibility 0s linear .2s;
     }
     .filters.open { transform: none; visibility: visible; transition: transform .2s ease; }
     .sheet-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 10px 10px 20px; border-bottom: 1px solid var(--border-3); }
     .filters-body { flex: 1; overflow-y: auto; padding: 20px 20px 28px; }
     .filters-body > .ghost { display: none; }
-    .sheet-foot { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid #222936; background: rgba(0,0,0,.15); }
+    .sheet-foot { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border-1); background: rgba(0,0,0,.15); }
     .fcount:empty { display: none; }
   }
 </style>

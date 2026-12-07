@@ -4,12 +4,15 @@ interface Props { k: CatKey; size?: number; color?: string }
 const { k, size = 20 } = Astro.props;
 const C = { ws: '#6FD3FF', in: '#B79CFF', fx: '#FF8FC0', ut: '#8EEBCB', ty: '#F2E28A', co: '#FFB98F' }[k];
 const col = Astro.props.color ?? C;
+// Drawn in currentColor; the hue goes in --a so light mode can darken it (base.css).
 ---
-<svg width={size} height={size} viewBox="0 0 20 20" fill="none" stroke={col} stroke-width={k === 'ut' ? 1.5 : 1.3} stroke-linecap="round" aria-hidden="true">
-  {k === 'ws' && <Fragment><rect x="2" y="3" width="16" height="14" rx="2.5" /><path d="M2 8 H18 M2 12.5 H18 M8 3 V17" /><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill={col} stroke="none" /><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill={col} stroke="none" /></Fragment>}
+<svg width={size} height={size} viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style={`--a:${col}`}>
+  {k === 'ws' && <Fragment><rect x="2" y="3" width="16" height="14" rx="2.5" /><path d="M2 8 H18 M2 12.5 H18 M8 3 V17" /><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill="currentColor" stroke="none" /><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill="currentColor" stroke="none" /></Fragment>}
   {k === 'in' && <Fragment><rect x="2" y="9" width="16" height="9" rx="2" /><path d="M6 9 V14 M10 9 V14 M14 9 V14" /><path d="M2 5 C4 1.5, 6 1.5, 8 5 S12 8.5, 14 5 S17 2, 18 3.5" /></Fragment>}
   {k === 'fx' && <Fragment><circle cx="10" cy="11" r="5.5" /><path d="M10 11 L13 7.8" /><path d="M3.2 16.5 A8.5 8.5 0 1 1 16.8 16.5" /></Fragment>}
-  {k === 'ut' && <Fragment><path d="M3 17 V12 M7 17 V7 M11 17 V10 M15 17 V4" /><path d="M2 18.5 H18" stroke-width="1" /></Fragment>}
+  {/* Utilities: a wrench */}
+  {k === 'ut' && <path d="M11.37 10.47 L5.12 16.72 A1.3 1.3 0 0 1 3.28 14.88 L9.53 8.63 A4.5 4.5 0 0 1 15.44 2.44 L13.15 4.73 L15.27 6.85 L17.56 4.56 A4.5 4.5 0 0 1 11.37 10.47 Z" />}
   {k === 'co' && <Fragment><path d="M7 5 L2.5 10 L7 15 M13 5 L17.5 10 L13 15" /><path d="M11.2 3.5 L8.8 16.5" /></Fragment>}
-  {k === 'ty' && <Fragment><circle cx="6" cy="13" r="3.5" /><circle cx="14" cy="6" r="2.5" /><path d="M8.5 10.5 C10 8, 11 7.5, 12 7" stroke-dasharray="1.5 2" /><path d="M15.5 13 L16.5 14 M17.5 11.5 L18.5 11 M16 16.5 L16.5 18" /></Fragment>}
+  {/* Toys: a spinning top */}
+  {k === 'ty' && <Fragment><path d="M10 2.2 V5.6" /><path d="M3.4 9.4 C5 6.2, 15 6.2, 16.6 9.4 L10.9 16.6 Q10 17.7 9.1 16.6 Z" /><path d="M5.3 11.8 C8.2 13, 11.8 13, 14.7 11.8" /><path d="M4.2 18.6 H6.6 M13.4 18.6 H15.8" /></Fragment>}
 </svg>

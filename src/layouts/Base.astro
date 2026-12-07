@@ -9,7 +9,7 @@ import type { Resolved } from '../lib/taxonomy';
 interface Props { title: string; description: string; ctx?: Resolved; showTree?: boolean; image?: string; jsonLd?: object; noindex?: boolean }
 const { title, description, ctx, showTree = true, image = '/og.png', jsonLd, noindex } = Astro.props;
 const ogImage = new URL(image, Astro.site);
-const fullTitle = title === 'Library' ? 'Fullspectra — All the music software, easy to find.' : `${title} · Fullspectra`;
+const fullTitle = title === 'Library' ? 'Fullspectra — All the music software, organised for humans.' : `${title} · Fullspectra`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -25,6 +25,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           c = /-(AT|BE|CY|DE|EE|ES|FI|FR|GR|HR|IE|IT|LT|LU|LV|MT|NL|PT|SI|SK)$/i.test(l) || /^(it|de|fr|es|nl|pt|fi|el|sk|sl|et|lv|lt|mt|hr)$/i.test(l) ? 'EUR' : 'USD';
         }
         document.documentElement.dataset.cur = c;
+        if (localStorage.getItem('fs-theme') === 'light') document.documentElement.dataset.theme = 'light';
       } catch (e) {}
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -26,6 +26,7 @@ keywords:
     why: "Analog-style detune, filters and voice variation."
   - k: lush
     why: "Brassy, wide polyphonic pads are its home ground."
+tags: [emulation]
 industry_use: none found
 risk_label: none
 reality_confidence: high

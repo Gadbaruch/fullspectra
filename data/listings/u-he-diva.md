@@ -28,6 +28,7 @@ keywords:
     why: "Built-in chorus, phaser and rotary effects suited to wide pads."
   - k: gritty
     why: "Feedback and drive push it into nasty bass territory."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

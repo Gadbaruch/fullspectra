@@ -22,7 +22,7 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
     </div>
   </div>
   <div class="wrap foot-line">
-    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, EASY TO FIND.</span><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
+    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, ORGANISED FOR HUMANS.</span><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
   </div>
 </footer>
 <script>
@@ -35,14 +35,14 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
     }));
 </script>
 <style>
-  .foot { border-top: 1px solid var(--border-1); background: linear-gradient(180deg, #11151C, #0C0F14); }
+  .foot { border-top: 1px solid var(--border-1); background: linear-gradient(180deg, var(--p2), var(--bg)); }
   .foot-main { padding-top: 36px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-end; }
   .news { flex: 1 1 520px; }
   .suggest { flex: 0 1 360px; }
   .big { font-size: 18px; font-weight: 300; }
   .small { margin-top: 4px; font-size: 13px; color: var(--text-2b); }
   .news-row { display: flex; gap: 8px; margin-top: 14px; max-width: 520px; }
-  .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, #10141B, #141922); box-shadow: inset 0 1px 2px rgba(0,0,0,.5), 0 0 0 1px #2E3646; color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
+  .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
   .news-msg { margin: 10px 0 0; font-size: 13px; color: var(--ut); min-height: 1em; }
-  .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: #858EA0; border-top: 1px solid #181D26; }
+  .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--text-3b); border-top: 1px solid var(--hair); }
 </style>

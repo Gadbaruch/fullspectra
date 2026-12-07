@@ -29,6 +29,7 @@ keywords:
     why: "Random Space, Chorus Space and huge decays up to about 70 seconds."
   - k: cheap-but-special
     why: "A $50 reverb that keeps turning up in big-name mix interviews."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

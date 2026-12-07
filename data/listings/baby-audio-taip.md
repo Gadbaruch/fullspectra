@@ -28,6 +28,7 @@ keywords:
     why: "Wear, noise and warble options."
   - k: vintage
     why: "Tape thickness and glue."
+tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

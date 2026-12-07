@@ -28,6 +28,7 @@ keywords:
     why: "Aims at the most authentic model possible, quirks included."
   - k: gritty
     why: "Repro-1's raw mono voice and built-in effects."
+tags: [emulation]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

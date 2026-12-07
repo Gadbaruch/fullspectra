@@ -1,23 +1,53 @@
-/* Design tokens — docs/design-spec.md */
+/* Design tokens — docs/design-spec.md
+   Dark is the approved default; html[data-theme='light'] swaps the neutrals (trial, Dec 2026).
+   Accent hues stay the same in both themes; accent *text* goes through `--a` / `--c`
+   (see base.css) so light mode can darken it for contrast. */
 :root {
   --bg: #0C0F14;
   --bg-glow: #161C26;
   --bar-1: #0E1218;
   --bar-2: #0B0E13;
   --bar-3: #090C10;
+  --head-1: #151A23;
+  --head-2: #11151C;
   --panel: linear-gradient(180deg, #171C25, #12161D);
+  --p1: #171C25;      /* raised surface, top */
+  --p2: #12161D;      /* raised surface, bottom */
+  --p0: #1C222D;      /* image placeholders, top */
+  --field-1: #10141B;
+  --field-2: #141922;
+  --btn-1: #232A37;
+  --btn-2: #1A1F29;
+  --chip-off: #161B23;
   --border-1: #1F2530;
   --border-2: #232A36;
   --border-3: #262D3A;
+  --border-4: #313A4B;
+  --border-5: #2E3646;
   --hair: #1C222C;
+  --text-hi: #FFFFFF;
   --text: #E6EAF2;
+  --text-strong: #D5DBE5;
   --text-nav: #C9D1DF;
   --text-2: #A9B1C0;
   --text-2b: #9AA3B5;
   --text-3: #7C8597;
   --text-3b: #858EA0;
+  --text-4: #6B7487;
   --muted: #4A5468;
   --muted-2: #3A4354;
+  --hl: rgba(255,255,255,0.06);      /* top-edge highlight */
+  --hover: rgba(255,255,255,0.08);
+  --hover-2: rgba(255,255,255,0.12);
+  --inset: rgba(0,0,0,.5);
+  --shadow-btn: 0 1px 3px rgba(0,0,0,0.45);
+  --shadow-card: 0 18px 36px rgba(0,0,0,0.35);
+  --shadow-card-hover: 0 24px 48px rgba(0,0,0,0.45);
+  --shadow-pop: 0 30px 70px rgba(0,0,0,0.6);
+  --scrim: rgba(6, 8, 12, .6);
+  --feed-bg: rgba(6, 8, 11, .94);
+  --flag: #F2E28A;
+  --disclosure: #D9CFA0;
 
   --ws: #6FD3FF;
   --in: #B79CFF;
@@ -33,12 +63,66 @@
   --grad-logo: linear-gradient(90deg, #6FD3FF 0%, #B79CFF 28%, #FF8FC0 52%, #FFB98F 76%, #F2E28A 100%);
   --grad-button: linear-gradient(90deg, #8FDCFF, #C6B2FF 35%, #FFA8CC 65%, #FFC9A3);
 
+  /* Cards and tiles: hard edges (trial). Set back to 16px / 12px for the rounded look. */
+  --r-card: 0px;
+  --r-tile: 0px;
+
   --font: Manrope, system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --max: 1320px;
   --gutter: 32px;
   --ease: 180ms ease;
+}
+
+html[data-theme='light'] {
+  --bg: #F5F6F8;
+  --bg-glow: #FFFFFF;
+  --bar-1: #FFFFFF;
+  --bar-2: #FAFBFC;
+  --bar-3: #F3F4F7;
+  --head-1: #FFFFFF;
+  --head-2: #FFFFFF;
+  --panel: linear-gradient(180deg, #FFFFFF, #FBFBFD);
+  --p1: #FFFFFF;
+  --p2: #FBFBFD;
+  --p0: #EEF0F4;
+  --field-1: #FFFFFF;
+  --field-2: #FFFFFF;
+  --btn-1: #FFFFFF;
+  --btn-2: #F4F5F8;
+  --chip-off: #FFFFFF;
+  --border-1: #E3E6EC;
+  --border-2: #E1E4EA;
+  --border-3: #D9DDE5;
+  --border-4: #C3C9D4;
+  --border-5: #CDD2DB;
+  --hair: #E6E8EE;
+  --text-hi: #000000;
+  --text: #141821;
+  --text-strong: #1E232D;
+  --text-nav: #2B313C;
+  --text-2: #4A5261;
+  --text-2b: #535B6A;
+  --text-3: #5F6776;
+  --text-3b: #5C6473;
+  --text-4: #6A7280;
+  --muted: #8C93A0;
+  --muted-2: #B4BAC5;
+  --hl: rgba(255,255,255,0);
+  --hover: rgba(0,0,0,0.05);
+  --hover-2: rgba(0,0,0,0.09);
+  --inset: rgba(0,0,0,.04);
+  --shadow-btn: 0 1px 2px rgba(20,24,33,0.08);
+  --shadow-card: 0 1px 2px rgba(20,24,33,0.06);
+  --shadow-card-hover: 0 10px 24px rgba(20,24,33,0.10);
+  --shadow-pop: 0 20px 50px rgba(20,24,33,0.18);
+  --scrim: rgba(20, 24, 33, .35);
+  --feed-bg: rgba(6, 8, 11, .94);
+  --flag: #8A7A12;
+  --disclosure: #6B5E14;
+  --ut: #23805F;
+  --grad-logo: linear-gradient(90deg, #1E9AD6 0%, #7A5AF0 28%, #E0458C 52%, #EE7A3A 76%, #C9A20E 100%);
 }
 
 @media (max-width: 720px) {

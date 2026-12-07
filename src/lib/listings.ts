@@ -51,6 +51,22 @@ export function topThree(list: Listing[]) {
     .slice(0, 3);
 }
 
+/** Cross-category tags: the listing's own `tags`, plus ones that follow from other fields. */
+export function tagsOf(d: Listing['data']): string[] {
+  const t = new Set<string>(d.tags);
+  if (d.keywords.some((k) => k.k === 'experimental')) t.add('experimental');
+  if (d.price_model === 'open-source') t.add('open-source');
+  if (d.category.startsWith('code/ai-music-models')) t.add('ai');
+  return [...t];
+}
+
+/** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
+export function filterData(e: Listing) {
+  const d = e.data;
+  const eur = priceIn(d, 'EUR').value;
+  return { tags: tagsOf(d), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, runs: d.platforms, fmt: d.formats, feels: [] as string[] };
+}
+
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
 
 export function totalCount(list: Listing[]) {

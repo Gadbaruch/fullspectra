@@ -25,6 +25,7 @@ keywords:
     why: "Driven, dirty loops; Soundtoys pitch it for lo-fi drums."
   - k: dark
     why: "A Darkness control rolls off the crunchy highs."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

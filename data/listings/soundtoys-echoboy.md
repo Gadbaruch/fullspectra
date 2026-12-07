@@ -27,6 +27,7 @@ keywords:
     why: "Includes an emulation of the CE-1 chorus and diffused, chorused Ambient echoes."
   - k: spacey
     why: "Diffusion and long feedback turn echoes into ambience."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

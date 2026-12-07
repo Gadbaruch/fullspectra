@@ -22,7 +22,7 @@ const intro = `${items.length} ${items.length === 1 ? 'tool' : 'tools'} that fee
     <h1><span class="dot" style={`background:${keywordColor(keyword)}`}></span>{keyword}</h1>
     <p>{intro}</p>
     <nav class="jump" aria-label="Categories in these results">
-      {groups.map((g) => <a href={`#${g.c.slug}`} style={`color:${g.c.accent}`}><CategoryIcon k={g.c.key} size={14} />{g.c.name} <span class="mono">{g.items.length}</span></a>)}
+      {groups.map((g) => <a href={`#${g.c.slug}`} style={`--a:${g.c.accent}`}><CategoryIcon k={g.c.key} size={14} />{g.c.name} <span class="mono">{g.items.length}</span></a>)}
     </nav>
   </div>
   {groups.map((g) => (

@@ -12,9 +12,10 @@ export function keywordColor(k: string) {
   return KC[k] ?? SPEC[[...k].reduce((t, ch) => t + ch.charCodeAt(0), 0) % SPEC.length];
 }
 
-/** The tint recipe for labels and tags: text in colour, ~5% fill, ~18% inset outline. */
+/** The tint recipe for labels and tags: text in colour, ~5% fill, ~18% inset outline.
+ *  Only the hue goes inline (`--c`); base.css draws it, darker in light mode. */
 export function tint(col: string) {
-  return `color:${col};background:${col}0D;box-shadow:inset 0 0 0 1px ${col}2E`;
+  return `--c:${col}`;
 }
 
 export const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF', price: '#8EEBCB', lvl: '#F2E28A' } as const;

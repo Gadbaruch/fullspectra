@@ -29,6 +29,14 @@ describe('matches', () => {
     expect(matches(row, st('feel=warm,lush'))).toBe(true);
     expect(matches(row, st('feel=warm,cold'))).toBe(false);
   });
+  it('tags narrow (AND) and unknown tags are dropped', () => {
+    const t = { ...row, tags: ['emulation', 'experimental'] };
+    expect(matches(t, st('tag=emulation'))).toBe(true);
+    expect(matches(t, st('tag=emulation,ai'))).toBe(false);
+    expect(matches(row, st('tag=ai'))).toBe(false);
+    expect(st('tag=ai,shiny').tags).toEqual(['ai']);
+    expect(serializeState(st('feel=warm&tag=ai,emulation'))).toBe('feel=warm&tag=ai,emulation');
+  });
   it('options within a group widen (OR)', () => {
     expect(matches(row, st('runs=Linux,Windows'))).toBe(true);
     expect(matches(row, st('runs=Linux'))).toBe(false);

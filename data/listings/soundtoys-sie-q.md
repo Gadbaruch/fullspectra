@@ -25,6 +25,7 @@ keywords:
     why: "Drive recreates the saturation of the original hardware."
   - k: transparent
     why: "Broad, gentle curves designed for broadcast; subtle with Drive down."
+tags: [emulation]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

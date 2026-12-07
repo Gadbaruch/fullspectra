@@ -1,11 +1,11 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, type FilterState, type RowData,
+  emptyState, FULL, GRAD, RUNS_LABEL, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
 const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF' };
-const tint = (col: string) => `color:${col};background:${col}0D;box-shadow:inset 0 0 0 1px ${col}2E`;
-const OFF = 'color:#9AA3B5;background:#161B23;box-shadow:inset 0 0 0 1px #262D3A';
+const tint = (col: string) => `--c:${col}`;
+const OFF = 'color:var(--text-2b);background:var(--chip-off);box-shadow:inset 0 0 0 1px var(--border-3)';
 const X = '<span class="x"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></span>';
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
@@ -25,12 +25,25 @@ export function initShelf(root: HTMLElement) {
       runs: (el.dataset.runs ?? '').split(','),
       fmt: (el.dataset.fmt ?? '').split(','),
       feels: (el.dataset.feels ?? '').split(','),
+      tags: (el.dataset.tags ?? '').split(',').filter(Boolean),
     } satisfies RowData,
+  }));
+  // Card mode (home, category): each card carries its tools' filter data as JSON.
+  type CardRow = RowData & { usd: number; eur: number };
+  const cards = $$<HTMLAnchorElement>('[data-card]').map((el) => ({
+    el,
+    base: el.dataset.href ?? el.getAttribute('href')!,
+    countEl: el.querySelector<HTMLElement>('[data-card-count]'),
+    label: el.querySelector<HTMLElement>('[data-card-count]')?.textContent ?? '',
+    items: JSON.parse(el.dataset.card!) as CardRow[],
   }));
   // Prices filter and sort in the currency picked in the header.
   const cur = () => (document.documentElement.dataset.cur === 'EUR' ? 'EUR' : 'USD');
   const sym = () => (cur() === 'EUR' ? '€' : '$');
-  const applyCur = () => { for (const r of rows) r.data.price = Number(cur() === 'EUR' ? r.el.dataset.priceEur : r.el.dataset.price); };
+  const applyCur = () => {
+    for (const r of rows) r.data.price = Number(cur() === 'EUR' ? r.el.dataset.priceEur : r.el.dataset.price);
+    for (const c of cards) for (const it of c.items) it.price = cur() === 'EUR' ? it.eur : it.usd;
+  };
   applyCur();
   window.addEventListener('fs:currency', () => { applyCur(); render(); });
   const filtersEl = $<HTMLElement>('[data-filters]');
@@ -50,6 +63,12 @@ export function initShelf(root: HTMLElement) {
     // Feels chips
     for (const b of $$<HTMLButtonElement>('[data-feel]')) {
       const on = s.feels.includes(b.dataset.feel!);
+      b.setAttribute('aria-pressed', String(on));
+      b.setAttribute('style', `height:26px;padding:0 9px;${on ? tint(b.dataset.col!) : OFF}`);
+    }
+    // Tag chips
+    for (const b of $$<HTMLButtonElement>('[data-tag]')) {
+      const on = s.tags.includes(b.dataset.tag!);
       b.setAttribute('aria-pressed', String(on));
       b.setAttribute('style', `height:26px;padding:0 9px;${on ? tint(b.dataset.col!) : OFF}`);
     }
@@ -83,7 +102,7 @@ export function initShelf(root: HTMLElement) {
       const txt = rangeText(k, [a, b], sym());
       const val = g.querySelector('[data-val]') as HTMLElement;
       val.textContent = txt ?? val.dataset.any!;
-      val.style.color = txt ? colorAt(cols, (a + b) / 2 / (n - 1)) : '#9AA3B5';
+      if (txt) val.style.setProperty('--a', colorAt(cols, (a + b) / 2 / (n - 1))); else val.style.removeProperty('--a');
     }
     // Active labels
     const box = $<HTMLElement>('[data-active]');
@@ -94,11 +113,12 @@ export function initShelf(root: HTMLElement) {
       const n = FULL[k][1];
       if (t) labels.push(`<button type="button" class="tag" data-rm="${k}" aria-label="Remove filter ${esc(t)}" style="${tint(colorAt(GRAD[k], (s[k][0] + s[k][1]) / 2 / n))}">${esc(t)}${X}</button>`);
     }
+    for (const t of s.tags) labels.unshift(`<button type="button" class="tag" data-rm="tag:${esc(t)}" aria-label="Remove tag ${esc(TAG_LABEL[t] ?? t)}" style="${tint(TAG_COLOR[t] ?? '#9AA3B5')}">${esc(TAG_LABEL[t] ?? t)}${X}</button>`);
     if (s.feels.length) {
-      if (labels.length) labels.push('<span aria-hidden="true" style="width:1px;height:16px;margin:0 6px;background:#2A313F"></span>');
-      labels.push('<span style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:#858EA0;margin-right:2px">FEELS</span>');
+      if (labels.length) labels.push('<span aria-hidden="true" style="width:1px;height:16px;margin:0 6px;background:var(--border-2)"></span>');
+      labels.push('<span style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--text-3b);margin-right:2px">FEELS</span>');
       for (const f of s.feels) {
-        const col = ($<HTMLElement>(`[data-feel="${CSS.escape(f)}"]`)?.dataset.col) ?? '#9AA3B5';
+        const col = ($<HTMLElement>(`[data-feel="${CSS.escape(f)}"]`)?.dataset.col) ?? 'var(--text-2b)';
         labels.push(`<button type="button" class="tag" data-rm="feel:${esc(f)}" aria-label="Remove feel ${esc(f)}" style="${tint(col)}">${esc(f)}${X}</button>`);
       }
     }
@@ -124,12 +144,24 @@ export function initShelf(root: HTMLElement) {
       });
       sorted.forEach((r) => rowsBox.appendChild(r.el));
     }
+    // Cards: matching count per card, hide empty ones, carry the filters into the link.
+    if (cards.length) {
+      const q = serializeState({ ...s, feels: [], sort: 'known' });
+      for (const c of cards) {
+        const m = c.items.filter((it) => matches(it, s)).length;
+        shown += m;
+        c.el.hidden = active && m === 0;
+        c.el.setAttribute('href', c.base + (q ? `?${q}` : ''));
+        if (c.countEl) c.countEl.textContent = active ? `${m} of ${c.items.length} ${c.items.length === 1 ? 'product' : 'products'}` : c.label;
+      }
+    }
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
-    $<HTMLElement>('[data-empty]').hidden = !(rows.length && shown === 0);
-    const n = s.feels.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0);
+    $<HTMLElement>('[data-empty]').hidden = !((rows.length || cards.length) && shown === 0);
+    const n = s.feels.length + s.tags.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0);
     $<HTMLElement>('[data-filter-count]').textContent = n ? String(n) : '';
-    $<HTMLSelectElement>('[data-sort]').value = s.sort;
+    const sortEl = $<HTMLSelectElement>('[data-sort]');
+    if (sortEl) sortEl.value = s.sort;
   }
 
   // Events (delegated so re-rendered labels work)
@@ -137,6 +169,7 @@ export function initShelf(root: HTMLElement) {
     const t = (e.target as HTMLElement).closest<HTMLElement>('button, [data-close-filters]');
     if (!t || !root.contains(t)) return;
     if (t.dataset.feel) return set({ feels: toggle(s.feels, t.dataset.feel) });
+    if (t.dataset.tag) return set({ tags: toggle(s.tags, t.dataset.tag) });
     if (t.dataset.rowFeel) return set({ feels: toggle(s.feels, t.dataset.rowFeel) });
     if (t.dataset.runs) return set({ runs: toggle(s.runs, t.dataset.runs) });
     if (t.dataset.fmt) return set({ fmt: toggle(s.fmt, t.dataset.fmt) });
@@ -148,13 +181,14 @@ export function initShelf(root: HTMLElement) {
       const [k, v] = t.dataset.rm.split(/:(.*)/s);
       if (k === 'price' || k === 'level') return set({ [k]: [...FULL[k]] });
       if (k === 'feel') return set({ feels: s.feels.filter((x) => x !== v) });
+      if (k === 'tag') return set({ tags: s.tags.filter((x) => x !== v) });
       if (k === 'runs' || k === 'fmt') return set({ [k]: s[k].filter((x) => x !== v) });
     }
     if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
     if (t.hasAttribute('data-open-filters')) return sheet(true);
     if (t.hasAttribute('data-close-filters')) return sheet(false);
   });
-  $<HTMLSelectElement>('[data-sort]').addEventListener('change', (e) => set({ sort: (e.target as HTMLSelectElement).value as FilterState['sort'] }));
+  $<HTMLSelectElement>('[data-sort]')?.addEventListener('change', (e) => set({ sort: (e.target as HTMLSelectElement).value as FilterState['sort'] }));
 
   // Mobile filter sheet
   function sheet(open: boolean) {

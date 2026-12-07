@@ -27,6 +27,7 @@ keywords:
     why: "Freeze grabs and loops audio for warping into soundscapes."
   - k: gritty
     why: "Input drive and the hybrid digital/analog character add grit."
+tags: [emulation]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

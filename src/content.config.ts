@@ -12,6 +12,8 @@ const PROD = process.env.FS_ENV === 'production';
 export const PLATFORMS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
 export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
 export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as const;
+/** Cross-category tags (filter values). Some are also derived: see tagsOf() in lib/listings.ts. */
+export const TAGS = ['ai', 'emulation', 'experimental', 'open-source'] as const;
 export const PRICE_MODELS = ['free', 'paid', 'freemium', 'subscription', 'donation', 'open-source'] as const;
 
 /** Keywords must be things a user could legitimately not want. */
@@ -49,6 +51,7 @@ const listings = defineCollection({
         .array(z.object({ k: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'keywords are lowercase-hyphenated'), why: z.string().min(1) }))
         .min(3)
         .max(6),
+      tags: z.array(z.enum(TAGS)).default([]), // explicit; experimental/open-source/ai are also derived
       industry_use: z.string(),
       risk_label: z.string(),
       reality_confidence: z.enum(['high', 'medium', 'low']),

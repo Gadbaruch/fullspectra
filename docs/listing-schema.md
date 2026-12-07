@@ -162,6 +162,12 @@ Backfill steps for v10 → v11:
 Listing status (v11):
 - Valhalla DSP (10): checked against valhalladsp.com shop sections; UberMod moved to Delay, the other nine already match.
 
+### v11 addendum — 2026-12-07 — optional `tags` (no version bump)
+- New optional field `tags`: any of `ai`, `emulation`, `experimental`, `open-source`. Cross-category filter values, shown on every level of the library.
+- Set `emulation` when the product models specific hardware or a hardware type (a named synth, tape machine, plate, BBD delay…), and `ai` when it uses machine learning in how it makes or shapes sound.
+- `experimental` (from the keyword), `open-source` (from `price_model`) and `ai` (for Code › AI music models) are derived automatically; no need to repeat them.
+- Optional, so older listings stay valid; add tags when a listing is next touched.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

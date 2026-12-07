@@ -28,6 +28,7 @@ keywords:
     why: "The Dusk colour and BBD roll-off darken each repeat."
   - k: gritty
     why: "Fuzz colour and saturation control."
+tags: [emulation]
 industry_use: none found
 risk_label: none
 reality_confidence: high

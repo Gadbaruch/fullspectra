@@ -25,6 +25,7 @@ keywords:
     why: "The Punish button adds a big block of gain for hard distortion."
   - k: bright
     why: "Tone control and a steep high cut shape the saturation from dark to edgy."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

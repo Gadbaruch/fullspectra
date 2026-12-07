@@ -27,6 +27,7 @@ keywords:
     why: "Stocktronics and EcoPlate III models have extended, zingy highs."
   - k: spacey
     why: "Decay goes to infinity."
+tags: [emulation]
 industry_use: none found
 risk_label: none
 reality_confidence: high

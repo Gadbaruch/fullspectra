@@ -7,6 +7,10 @@ export const LEVEL_LABELS = ['Beginner', 'Intermediate', 'Advanced', 'Expert'];
 export const RUNS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
 export const RUNS_LABEL: Record<string, string> = { Web: 'Web browser' };
 export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
+/** Cross-category tags: filter any level of the library (home, categories, shelves). */
+export const TAGS = ['ai', 'emulation', 'experimental', 'open-source'] as const;
+export const TAG_LABEL: Record<string, string> = { ai: 'AI', emulation: 'Emulation', experimental: 'Experimental', 'open-source': 'Open source' };
+export const TAG_COLOR: Record<string, string> = { ai: '#6FD3FF', emulation: '#FFB98F', experimental: '#8EEBCB', 'open-source': '#B79CFF' };
 export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
@@ -14,6 +18,7 @@ export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A
 
 export interface FilterState {
   feels: string[];
+  tags: string[];
   runs: string[];
   fmt: string[];
   price: [number, number]; // stop indices
@@ -22,6 +27,7 @@ export interface FilterState {
 }
 
 export interface RowData {
+  tags?: string[];
   price: number;
   level: string;
   runs: string[];
@@ -32,7 +38,7 @@ export interface RowData {
 export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number] };
 
 export function emptyState(): FilterState {
-  return { feels: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
+  return { feels: [], tags: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
 }
 
 const list = (v: string | null, allowed?: readonly string[]) =>
@@ -50,6 +56,7 @@ export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[])
   const sort = q.get('sort');
   return {
     feels: list(q.get('feel'), feelsAllowed),
+    tags: list(q.get('tag'), TAGS),
     runs: list(q.get('runs'), RUNS),
     fmt: list(q.get('fmt'), FORMATS),
     price: range(q.get('price'), FULL.price),
@@ -64,6 +71,7 @@ const isFull = (r: [number, number], f: [number, number]) => r[0] === f[0] && r[
 export function serializeState(s: FilterState): string {
   const q = new URLSearchParams();
   if (s.feels.length) q.set('feel', s.feels.join(','));
+  if (s.tags.length) q.set('tag', s.tags.join(','));
   if (s.runs.length) q.set('runs', s.runs.join(','));
   if (s.fmt.length) q.set('fmt', s.fmt.join(','));
   if (!isFull(s.price, FULL.price)) q.set('price', s.price.join('-'));
@@ -73,12 +81,13 @@ export function serializeState(s: FilterState): string {
 }
 
 /**
- * Feels: a tool must have every selected feel (they narrow).
+ * Feels and tags: a tool must have every selected one (they narrow).
  * Runs on / Format: any selected option matches (OR within a group).
  * Groups combine with AND.
  */
 export function matches(r: RowData, s: FilterState): boolean {
   if (s.feels.some((f) => !r.feels.includes(f))) return false;
+  if (s.tags.some((t) => !(r.tags ?? []).includes(t))) return false;
   if (s.runs.length && !s.runs.some((x) => r.runs.includes(x))) return false;
   if (s.fmt.length && !s.fmt.some((x) => r.fmt.includes(x))) return false;
   const lo = PRICE_STOPS[s.price[0]];
@@ -91,7 +100,7 @@ export function matches(r: RowData, s: FilterState): boolean {
 }
 
 export function anyActive(s: FilterState) {
-  return s.feels.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
+  return s.feels.length + s.tags.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */

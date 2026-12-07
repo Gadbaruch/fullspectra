@@ -25,7 +25,7 @@ Founder and lead curator: Gad (music producer and product builder, Milan).
 ## Name & identity
 - **Name: Fullspectra.** Plural of spectrum: every tool has its own character, every category its own range.
 - **Logo:** the wordmark FULLSPECTRA alone, thin and widely spaced, the letters running through the full spectrum (cyan → violet → pink → peach → yellow). No icon.
-- **Tagline (beside the logo):** "All the music software, easy to find."
+- **Tagline (beside the logo):** "All the music software, organised for humans."
 - **Open:** domain availability (fullspectra.com / .io / .app / .fm) and trademark search (EUIPO + USPTO; classes 9, 35, 42). "FULL SPECTRUM" is registered in unrelated classes; spoken, "Fullspectra" can be misheard as "full spectrum".
 
 ## Design direction (approved)

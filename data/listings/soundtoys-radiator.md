@@ -25,6 +25,7 @@ keywords:
     why: "Drive the stages for breakup, especially on bass and drums."
   - k: lo-fi
     why: "The original's hardware noise can be switched on."
+tags: [emulation]
 industry_use: staple
 risk_label: none
 reality_confidence: high

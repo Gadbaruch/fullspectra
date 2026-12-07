@@ -1,13 +1,13 @@
 ---
-import type { Listing } from '../lib/listings';
+import { filterData, type Listing } from '../lib/listings';
 import type { CatKey } from '../lib/taxonomy';
 import CategoryIcon from './CategoryIcon.astro';
-interface Props { url: string; name: string; desc: string; count: string; tops: Listing[]; icon?: CatKey }
-const { url, name, desc, count, tops, icon } = Astro.props;
+interface Props { url: string; name: string; desc: string; count: string; tops: Listing[]; icon?: CatKey; items?: Listing[] }
+const { url, name, desc, count, tops, icon, items } = Astro.props;
 // The strip always has 3 slides so the 7.5s swipe loop stays in step; empty slots show a blank frame.
 const slides = [0, 1, 2].map((i) => tops[i]);
 ---
-<a class="card" href={url}>
+<a class="card" href={url} data-href={url} data-card={items ? JSON.stringify(items.map(filterData)) : undefined}>
   <span class="media" aria-hidden="true">
     <span class="strip">
       {slides.map((t) => (
@@ -26,7 +26,7 @@ const slides = [0, 1, 2].map((i) => tops[i]);
   </span>
   <span style="display:block;padding:16px 18px 18px">
     <span style="display:flex;align-items:center;gap:10px;font-size:19px;font-weight:300">{icon && <CategoryIcon k={icon} size={18} />}{name}</span>
-    <span style="display:block;margin-top:6px;font-size:13px;line-height:1.5;color:#9AA3B5">{desc}</span>
-    <span style="display:block;margin-top:12px;font-family:var(--mono);font-size:11px;color:#858EA0">{count}</span>
+    <span style="display:block;margin-top:6px;font-size:13px;line-height:1.5;color:var(--text-2b)">{desc}</span>
+    <span data-card-count style="display:block;margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--text-3b)">{count}</span>
   </span>
 </a>

@@ -53,3 +53,13 @@ Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided
 - **Currencies:** USD/EUR switch in the header, remembered in localStorage, default EUR for eurozone browser locales. Listings keep `price_usd` and may add official `price_eur`; missing euro prices show as a "≈€" estimate (fixed rate in `src/lib/currency.ts`). Filters and sorting use the chosen currency.
 - **List prices only.** Sale prices change too often to curate by hand; automating them is a later, separate piece of work.
 - **New & weird removed for now** (Gad): `/new/` page, its RSS feed, header link and sitemap entry are gone; the newsletter copy no longer uses the name. `new` stays a reserved slug so the page can come back (restore from git: `src/pages/new/`).
+
+## 2026-12-07 — UI trials (Gad)
+- **Tagline:** "All the music software, organised for humans." (header, page titles, footer, brief).
+- **New icons:** Utilities is a wrench, Toys a spinning top.
+- **Light mode (trial):** sun/moon toggle in the header, remembered in localStorage (`fs-theme`); dark stays the default. Neutrals are tokens in `tokens.css`, redefined under `html[data-theme='light']`. Accent colours are set inline as a hue only (`--a` for text, `--c` for tinted labels) and drawn by `base.css`, which darkens them in light mode for contrast. The video player stays dark in both themes.
+- **Hard-edged cards and tiles (trial):** `--r-card` / `--r-tile` = 0 in `tokens.css`. Set to 16px / 12px to go back.
+- **Logo:** weight steps down letter by letter, 800 on the left to 200 on the right (Manrope 600–800 added, logo only). Deeper gradient in light mode.
+- **Demo previews:** YouTube thumbnails, downloaded once by `npm run thumbs` into `public/thumbs/yt/` and served from our domain, so visitors still make no request to YouTube until they press play (privacy decision 13 holds). Credited under the strip ("Preview images from YouTube").
+- **Listing page:** two independent columns (images, demos, mentions, community, used by | facts, keywords, alternatives, related, links, curation), so mentions sit straight under the demos. Mobile order is unchanged.
+- **Tags:** cross-category filter values `ai`, `emulation`, `experimental`, `open-source`, shown on every level (home, category, shelf). Listings may set `tags`; `experimental` (keyword), `open-source` (price model) and `ai` (Code › AI music models) are also derived. Home and category pages now have the filter column (Tags, Price, Level, Runs on, Format; no Feels): cards show "N of M products", hide at zero, and pass the filters on when clicked. First `emulation` tags were added by Claude from the listings' own summaries (15 listings, plus `ai` on TAIP): **Gad to review.**

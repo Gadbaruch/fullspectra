@@ -27,6 +27,7 @@ keywords:
     why: "Dense decays that go longer than physical plates allow."
   - k: cheap-but-special
     why: "A $50 plate with 12 algorithms."
+tags: [emulation]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

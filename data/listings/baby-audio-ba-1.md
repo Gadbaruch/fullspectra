@@ -28,6 +28,7 @@ keywords:
     why: "Analog-modelled colour on every patch."
   - k: playful
     why: "Easter eggs, Re-gen button and stepped Gliss glides."
+tags: [emulation]
 industry_use: none found
 risk_label: none
 reality_confidence: high

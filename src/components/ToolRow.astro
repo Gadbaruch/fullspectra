@@ -2,7 +2,7 @@
 // One tool in a list. Kept light: image · name, developer, one-line summary, feels · price and level.
 // The whole row opens the listing (stretched link); the developer name, and feel tags on shelf
 // pages, are their own controls on top of it.
-import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, type Listing } from '../lib/listings';
+import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, type Listing } from '../lib/listings';
 import { priceIn } from '../lib/currency';
 import Price from './Price.astro';
 import { href } from '../lib/taxonomy';
@@ -13,7 +13,7 @@ const d = item.data;
 const img = d.images[0];
 ---
 <div class="row"
-  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')}>
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
     <div class="row-head">
@@ -31,7 +31,7 @@ const img = d.images[0];
   </div>
   <div class="row-key">
     <div class="row-price"><Price d={d} /></div>
-    <div class="row-level" style={`color:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
+    <div class="row-level" style={`--a:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
     <div class="row-runs mono">{d.platforms.join(' · ')}</div>
   </div>
 </div>
@@ -40,23 +40,23 @@ const img = d.images[0];
   .row-link { text-decoration: none; }
   .row-link::after { content: ''; position: absolute; inset: 0; } /* whole row opens the listing */
   .row-link:focus-visible { outline: none; }
-  .row:has(.row-link:focus-visible) { outline: 2px solid #9AA3B5; outline-offset: 4px; border-radius: 6px; }
+  .row:has(.row-link:focus-visible) { outline: 2px solid var(--text-2b); outline-offset: 4px; border-radius: 6px; }
   .row-dev, .row-tag { position: relative; z-index: 1; }
   .row:hover .row-img--photo { box-shadow: none; }
   .row-img--photo { width: 100%; height: auto; max-height: 116px; object-fit: contain; object-position: left top; background: none; box-shadow: none; border-radius: 4px; }
   .row-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
-  .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: #858EA0; text-decoration: none; }
-  .row-dev:hover { color: #fff; }
-  .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: #9AA3B5; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: var(--text-3b); text-decoration: none; }
+  .row-dev:hover { color: var(--text-hi); }
+  .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: var(--text-2b); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
   .row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   button.row-tag { border: 0; cursor: pointer; font-family: inherit; }
   .row-tag { text-decoration: none; transition: filter var(--ease); }
   .row-tag:hover { filter: brightness(1.25); }
   .row-tag[aria-pressed='true'] { box-shadow: 0 0 0 1px currentColor; }
   .row-key { text-align: right; }
-  .row-price { font-size: 20px; font-weight: 300; color: #E6EAF2; }
+  .row-price { font-size: 20px; font-weight: 300; color: var(--text); }
   .row-level { margin-top: 4px; font-size: 14px; }
-  .row-runs { margin-top: 10px; font-size: 10px; letter-spacing: .5px; color: #6B7487; }
+  .row-runs { margin-top: 10px; font-size: 10px; letter-spacing: .5px; color: var(--text-4); }
   @media (max-width: 860px) {
     .row-key { text-align: left; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
     .row-key > * { margin: 0; }
