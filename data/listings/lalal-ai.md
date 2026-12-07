@@ -3,20 +3,20 @@ schema_version: 12
 name: "LALAL.AI"
 slug: lalal-ai
 developer: LALAL.AI
-developer_note: "Swiss company based in Zug, founded 2020 and self-funded (per company profiles); App Store publisher is OmniSale GmbH"
+developer_note: "Run by OmniSale GmbH, Risch-Rotkreuz (canton of Zug), Switzerland (lalal.ai/about; also the App Store seller); founded 2020 and self-funded per third-party company profiles"
 category: utilities/stem-separation
 platforms: [Web, macOS, Windows, Linux, iOS, Android]
-platforms_note: "Browser app plus desktop apps (macOS 10.15+, Windows 10/11, Ubuntu 22.04+) and iOS/Android apps · cloud processing, with a local model (Lyra) in the desktop app and plugin"
+platforms_note: "Browser app plus desktop apps (macOS 10.15+, Windows 10/11, Ubuntu 22.04+), iOS/iPadOS 15+ and Android apps · processing runs in the cloud by default; on Pro, the desktop app can run offline with the local Lyra model (up to 3 computers) · plugins: VST3 on Windows, macOS and Linux, AU in beta on macOS, no AAX; they process locally"
 formats: [Standalone, VST3, AU]
 price_usd: 0
 price_model: freemium
-price_note: "Free Starter plan with limits · paid Lite and Pro subscriptions shared across web, desktop and mobile; the VST3/AU plugin needs Pro (third-party reviews list Pro at $15/month billed yearly; check lalal.ai/pricing)"
+price_note: "Free Starter plan: 10 minutes in the slow queue and previews only (downloading results needs a paid plan) · Lite $90/year · Pro $180/year or $19.99/month · minutes shared across web, desktop and mobile · the three VST3/AU plugins and local processing need Pro · extra minute packs from $50; the iOS app also sells minute packs in-app"
 difficulty: beginner
 difficulty_reason: "Upload a file, pick the stem you want and download the result; no audio knowledge needed."
 first_release: "2020"
 first_release_confidence: medium
-last_update: "2026-07"
-last_update_note: "Lynx voice-isolation model announced 23 Jul 2026; Andromeda gained drum and bass separation in April 2026"
+last_update: "2026-11"
+last_update_note: "iOS app v2.21.0 on 12 Nov 2026 (App Store); Speech Cleaner and Voice Dereverb plugins launched 29 Oct 2026 and a Stem Mixer added to the apps 16 Oct 2026 (LALAL.AI blog)"
 added: 2026-12-07
 keywords:
   - k: automatic
@@ -36,7 +36,9 @@ approved_by: []
 url: https://www.lalal.ai/
 stores:
   - label: "App Store"
-    url: https://apps.apple.com/us/app/vocal-remover-noise-reducer/id6448799140
+    url: https://apps.apple.com/us/app/lalal-ai-vocal-remover/id6448799140
+  - label: "Google Play"
+    url: https://play.google.com/store/apps/details?id=com.omnisale.lalal.ai
 links:
   - label: "Developer"
     url: https://www.lalal.ai/
@@ -45,9 +47,11 @@ links:
   - label: "VST plugin"
     url: https://www.lalal.ai/plugin/
   - label: "Android app"
-    url: https://lalal.ai/android-app/
+    url: https://www.lalal.ai/android-app/
   - label: "Changelog"
-    url: https://lalal.ai/changelog
+    url: https://www.lalal.ai/changelog/
+  - label: "Pricing"
+    url: https://www.lalal.ai/pricing/
 images:
   - src: /images/tools/lalal-ai/ui-1.webp
     alt: "LALAL.AI desktop app: split history list and the stem preview panel"
@@ -102,8 +106,22 @@ mentions:
     url: https://musictech.com/news/gear/lalal-ai-stem-extraction-plugin/
     note: "News on the expanded stem types and the first plugin."
 community:
-  places: []
-  channels: []
+  places:
+    - type: Subreddit
+      status: official
+      url: https://www.reddit.com/r/LALALAI/
+      note: "r/LALALAI, linked from the lalal.ai footer"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCawy7BDDJ62QwQeeRjYmEtQ
+    - label: Instagram
+      url: https://www.instagram.com/lalalaiapp/
+    - label: TikTok
+      url: https://www.tiktok.com/@lalalaiapp
+    - label: X
+      url: https://twitter.com/ai_lalal
+    - label: Facebook
+      url: https://www.facebook.com/lalalaisoftware/
   sentiment: "Reviewers and Gearspace users rate its vocal splits highly; common complaints are the one-stem-at-a-time workflow, per-minute billing and a confusing interface."
 used_by: []
 ---
@@ -118,18 +136,17 @@ An AI stem splitter that pulls vocals, drums, bass, guitars, piano, strings, win
 - one-click → suggest: automatic
 
 ## Missing / to check
-- Research tools could not open lalal.ai, YouTube (oEmbed), the App Store or most outlets in this session; facts come from search results only (including lalal.ai's own pages as shown in search). Recheck everything against the developer site before approval.
-- Price: conflicting third-party figures (Lite $90/yr, Pro $180/yr in Oct 2026; older pay-per-minute packs; App Store lists 25 min $4.99 / 90 min $14.99). Free Starter plan seen in reviews; confirm on lalal.ai/pricing and set price_note from it. If no free tier, switch price_model to subscription.
-- Formats: plugin is VST3 (Windows, macOS, Linux) and AU in beta (macOS); no AAX. Linux local processing not confirmed.
+- Rechecked 2026-12-07 against lalal.ai (home, pricing, desktop app, VST plugins, Android app, about, changelog, blog) and the App Store page. Bare lalal.ai (no www) was blocked by the proxy, so links now use www.lalal.ai. Google Play, Reddit and the social sites were not opened (blocked); their URLs come from the lalal.ai footer and Android page.
+- Price: the free Starter plan only previews results; downloads need Lite or Pro. price_model kept freemium and price_usd 0; Gad to decide whether a preview-only tier counts as free (otherwise subscription, price_usd 90 for Lite yearly). Lite monthly price not shown on the pricing page. A Black Friday 2026 sale (Pro $108 first year) ended 4 Dec.
+- iOS app sells minute packs (25 min $4.99 to 400 min $29.99) and its description says "No forced subscription"; web plans are subscriptions.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- Community: lalal.ai's blog says it is on Instagram, Facebook, X, TikTok, Reddit and YouTube; handles seen only on third-party pages (instagram.com/lalalaiapp, twitter.com/ai_lalal). Discord unconfirmed. Take links from the site footer.
-- Google Play: official Android app exists per lalal.ai; store URL not found. Add it.
-- Mention dates for Attack, Mix (reportedly 2023) and MusicTech not seen; notes are from search summaries.
+- Mention dates for Attack, Mix (reportedly 2023) and MusicTech not seen; notes are from search summaries (outlets blocked).
 - Industry use: dedicated searches found only company quotes (co-founder Nik Pogorsky), no named producer. Equipboard not checked.
-- Also does voice cleaning, voice changing and lead/backing vocal splitting; Utilities › Stem separation kept as core function.
-- First release: company profiles say founded June 2020 and the service launched on the Rocknet model; exact launch month not confirmed.
+- Also does voice cleaning, voice changing, voice cloning and lead/backing vocal splitting; Utilities › Stem separation kept as core function. The plugin family is Stem Separator, Speech Cleaner and Voice Dereverb.
+- First release: lalal.ai/about says the Rocknet network was developed in 2020 and the desktop app came at the end of 2022, mobile apps in 2023; exact launch month of the web service not stated. Founding year and self-funding only from third-party profiles.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: the company calls it a stem splitter ("the world's first 10-stem splitter" with its Phoenix model)
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against lalal.ai (home, pricing, desktop-app, plugin, android-app, about, changelog, blog) and the App Store page: price_note from the official pricing (Starter preview-only, Lite $90/yr, Pro $180/yr or $19.99/mo); last_update 2026-07 → 2026-11 (iOS 2.21.0, new plugins Oct 2026; the July Lynx date was wrong, changelog has Lynx on 7 May 2026); platforms_note adds iOS 15+, Pro-only Lyra, plugin platforms; developer_note → OmniSale GmbH, Risch-Rotkreuz; App Store URL canonicalised; Google Play store, Pricing link, official subreddit and 5 social channels added; Android/Changelog links moved to www

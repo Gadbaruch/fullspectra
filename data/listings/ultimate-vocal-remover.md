@@ -3,10 +3,10 @@ schema_version: 12
 name: "Ultimate Vocal Remover"
 slug: ultimate-vocal-remover
 developer: Anjok07
-developer_note: "Open-source project led by core developers Anjok07 and aufr33 (per the GitHub README); bundles models from other researchers"
+developer_note: "Open-source project; the GitHub README names Anjok07 and aufr33 as core developers, and the official site (2026) says Anjok07 is now the only person working on the main UVR code; bundles models from other researchers"
 category: utilities/stem-separation
 platforms: [Windows, macOS, Linux]
-platforms_note: "Installers for Windows 10+ and macOS Big Sur+ (Apple Silicon and Intel); Linux (Debian- and Arch-based) runs from source · Nvidia GPUs speed it up; AMD support is limited (separate branch)"
+platforms_note: "Installers for Windows 10+ and macOS Big Sur+ (Apple Silicon and Intel); Linux (Debian- and Arch-based) runs from source · 64-bit only · GPU processing needs at least an Nvidia GTX 1060 6GB (8 GB VRAM recommended); a beta DirectML build covers AMD Radeon and Intel Arc on Windows · the macOS app is not notarized, so opening it means bypassing Gatekeeper"
 formats: [Standalone]
 price_usd: 0
 price_model: open-source
@@ -15,9 +15,9 @@ licence: "Code: MIT · Models: Demucs (Défossez/Meta), MDX-Net (Kuielab & Woosu
 difficulty: intermediate
 difficulty_reason: "One click splits a song, but choosing between dozens of models and settings is confusing and the documentation is thin."
 first_release: "2020-07"
-first_release_confidence: low
+first_release_confidence: high
 last_update: "2025-01"
-last_update_note: "Last full release v5.6 (26 Sep, year not shown on GitHub; MDX23C support); later patch builds named UVR_Patch_10_6_23 and UVR_Patch_1_15_25; README development update dated 6 Oct 2026"
+last_update_note: "Last full release v5.6 (tagged Sep 2023; MDX23C support); patch UVR_Patch_10_6_23 and a beta DirectML build dated 15 Jan 2025 (UVR_1_15_25) are the latest downloads · the official site announces UVR6 for Windows on 11 Dec 2026, then Mac and Linux"
 added: 2026-12-07
 keywords:
   - k: automatic
@@ -43,6 +43,8 @@ links:
     url: https://github.com/Anjok07/ultimatevocalremovergui
   - label: "Releases"
     url: https://github.com/Anjok07/ultimatevocalremovergui/releases
+  - label: "Donate"
+    url: https://www.buymeacoffee.com/uvr5
 images:
   - src: /images/tools/ultimate-vocal-remover/ui-1.webp
     alt: "Ultimate Vocal Remover v5.6 main window: input/output, process method, model choice and Start Processing"
@@ -116,17 +118,17 @@ A free, open-source desktop app that splits finished songs into vocals, instrume
 - local / offline → suggest: new (processing runs on your own machine)
 
 ## Missing / to check
-- Research tools could not open ultimatevocalremover.com, YouTube (oEmbed), MusicRadar or Bedroom Producers Blog in this session; facts come from the GitHub repo pages (fetched) and search results. Recheck price/donation link, social links and the download page on the developer site.
+- Rechecked 2026-12-07 against ultimatevocalremover.com, the README (raw.githubusercontent.com) and the git history (tags, commits). github.com web pages (releases, discussions) returned 403 in this session, so the Releases and Discussions links were not opened; they are standard repo paths.
+- Risk label: the README tells macOS users to disable Gatekeeper (`spctl --master-disable`) and strip the quarantine flag to bypass notarization, so the Mac build is not notarized. The skill sets `use at your own risk` for unsigned downloads; risk_label left at none pending Gad's decision (official open-source repo, long track record).
+- UVR6: site says Windows release on 11 Dec 2026, Mac and Linux after. Update last_update, platforms_note and the interface image when it ships.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- first_release: GitHub shows v2.2.0-GUI dated "20 Jul" with no year; it predates v4.0.1 (13 Nov) and the "July 2021" beta model pack, so 2020-07 is an inference (low). Check the release datetime or commit log.
-- last_update: release pages show no years; 2025-01 is read from the patch file name UVR_Patch_1_15_25. A third-party PyPI changelog mentions a v5.6.1. Check.
-- Mention dates for MusicRadar, MusicTech and SOS not seen; mention notes are from search summaries, not full reads.
-- Discord: an official server may exist (a mirror's credits file links a Discord channel) but no invite seen on official pages. Socials not checked.
+- Mention dates for MusicRadar, MusicTech and SOS not seen; mention notes are from search summaries, not full reads (outlets blocked in this session).
+- Community: the official site links only donations (Buy Me a Coffee) and a contact email; no Discord or socials on the site or README. GitHub Discussions kept (not opened: github.com blocked).
 - Industry use: dedicated searches (SOS, MusicTech, MusicRadar, Mix, Tape Op, Attack) found no named producer use. Equipboard not checked.
 - Bundles Demucs (already listed as data/listings/demucs.md, Code › AI models); consider cross-linking as related.
-- macOS install reportedly needs temporarily lowering security settings (MusicRadar, per search summary); risk_label kept at none as builds come from the official repo. Check signing.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: the GitHub README calls it a "GUI for a Vocal Remover that uses Deep Neural Networks"
 - 2026-12-07 demos added after YouTube oEmbed checks (7 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against ultimatevocalremover.com, the GitHub README (raw) and the repo git history: first_release confidence low → high (first commit and v2.2.0-GUI tag 2020-07-20); last_update_note dated (v5.6 Sep 2023, DirectML beta 15 Jan 2025, UVR6 announced for 11 Dec 2026); platforms_note adds 64-bit, GPU minimum, DirectML build, non-notarized Mac app; developer_note adds that Anjok07 is now sole main developer; Donate link added

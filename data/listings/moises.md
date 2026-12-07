@@ -3,20 +3,20 @@ schema_version: 12
 name: "Moises"
 slug: moises
 developer: Moises Systems
-developer_note: "App Store publisher Moises Systems Inc.; Charlie Puth joined as Chief Music Officer (MusicTech news)"
+developer_note: "Moises Systems, Inc. (App Store seller and site footer); founded 2019 by Geraldo Ramos (CEO) and Eddie Hsu (COO), $50M+ raised including a $40M Series A (moises.ai/about); Charlie Puth is Chief Music Officer"
 category: utilities/stem-separation
 platforms: [Web, macOS, Windows, iOS, Android]
-platforms_note: "Browser, desktop apps for Mac and Windows, iOS (17+) and Android · separation runs in the cloud and needs an internet connection"
+platforms_note: "Browser, desktop apps for Mac and Windows, iOS/iPadOS 17+ (the iPad app also runs on Apple-silicon Macs with macOS 14+) and Android · separation runs in the cloud and needs an internet connection · the Stems plugin (macOS and Windows) needs Pro, an internet connection and is not real-time"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 0
 price_model: freemium
-price_note: "Free plan (vocals, drums and bass stems, limited separations per month) · Premium and Pro subscriptions; the Stems plugin needs Pro (prices differ between App Store and web; check moises.ai/pricing)"
+price_note: "Free plan (vocals, drums and bass stems, chord detection, metronome, pitch and BPM tools; limited uploads per month) · App Store: Premium $5.99/month or $39.99/year, Pro $29.99/month · web prices are shown only after login · the Stems plugin and Hi-Fi models need Pro"
 difficulty: beginner
 difficulty_reason: "Upload a song and get stems, chords and tempo controls in a few taps; aimed at musicians practising, not engineers."
 first_release: "2020"
 first_release_confidence: medium
-last_update: "2026-06"
-last_update_note: "Moises stem separation built into Fender Studio Pro 8.1 (June 2026); app versions not checked"
+last_update: "2026-11"
+last_update_note: "iOS app v2.158.0 on 30 Nov 2026 (App Store); Moises Studio launched in 2026 (moises.ai/about); stem separation built into Fender Studio Pro 8.1 (June 2026)"
 added: 2026-12-07
 keywords:
   - k: automatic
@@ -42,10 +42,12 @@ stores:
 links:
   - label: "Developer"
     url: https://moises.ai/
+  - label: "Desktop app"
+    url: https://moises.ai/products/moises-desktop-app/
   - label: "Stems VST plugin"
-    url: https://moises.ai/features/stems-vst-plugin
+    url: https://moises.ai/features/stems-vst-plugin/
   - label: "Features"
-    url: https://moises.ai/features
+    url: https://moises.ai/features/
   - label: "Help centre: VST plugin"
     url: https://help.moises.ai/hc/en-us/sections/11228139061532-VST-Plugin
 images:
@@ -105,8 +107,21 @@ mentions:
     url: https://musictech.com/news/music/charlie-puth-moises-chief-music-officer/
     note: "Company news: the songwriter takes a role at Moises and runs a remix contest with its stems."
 community:
-  places: []
-  channels: []
+  places:
+    - type: Discord
+      status: none-found
+      note: "No forum or Discord linked from moises.ai"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@MoisesAI/
+    - label: Instagram
+      url: https://instagram.com/moises.ai/
+    - label: TikTok
+      url: https://tiktok.com/@moises.ai
+    - label: X
+      url: https://twitter.com/moises_ai
+    - label: Facebook
+      url: https://facebook.com/ai.moises
   sentiment: "Reviews are mixed: praised for practice tools and the newer Hi-Fi models (SOS, MusicTech on Fender Studio Pro), criticised for vocal artefacts in MusicRadar's test."
 used_by: []
 ---
@@ -121,19 +136,19 @@ A musician's practice and production app that splits songs into stems with AI, t
 - cloud → suggest: new (processing happens online)
 
 ## Missing / to check
-- Research tools could not open moises.ai, YouTube (oEmbed), the App Store or most outlets in this session; facts come from search results only (including moises.ai and help.moises.ai pages as shown in search). Recheck against the developer site before approval.
-- Price: conflicting figures (App Store Premium $5.99/mo, Pro $29.99/mo; other sources $3.99 / $9.99 from the web pricing page). Free-tier limits vary by region. Confirm on moises.ai/pricing.
-- First release: iOS app launched late 2020 per Moises/Apple; a web version may be earlier. Founding year and HQ not confirmed (patent lists a co-inventor in Salt Lake City).
-- Plugin: AU, VST3, AAX, not real-time, needs internet (help centre, per search). Check.
+- Rechecked 2026-12-07 against moises.ai (home, about, built-with-artists, desktop app, Stems VST plugin, features) and the App Store page. moises.ai/pricing redirects to the home page (prices only after login); help.moises.ai, Google Play and the social sites were blocked, so the Help-centre and Google Play links were not opened (Google Play URL matches the one on moises.ai).
+- Price: web prices not seen (login only); App Store prices used. Third-party sources gave $3.99 / $9.99 for the web; free-tier limits may vary by region.
+- Plugin formats: the plugin page names Mac and Windows and lists Pro Tools and Logic Pro among compatible DAWs but doesn't name AU/AAX; formats kept from the help centre (per search). Check help.moises.ai.
+- First release: moises.ai/about says founded 2019 and "50,000 musicians signed up in the first weeks" in 2020; launch month not stated. HQ not stated on the site.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Images are iPhone screenshots (App Store); the moises.ai home page images are lifestyle photos, not used.
-- Community: socials seen only on third-party directories (youtube.com/c/MoisesAI, instagram.com/moises.ai, twitter.com/moises_ai); no Discord found. Take links from the site footer.
-- Used by: leads only, not added. Charlie Puth says he has used Moises for years (MusicTech news; he is now Moises' Chief Music Officer, so a company-linked source); producer David King on stem separation in Fender Studio Pro (MusicTech) may refer to Moises. Read both before adding. Also check moises.ai/built-with-artists.
-- Scope: Moises also sells AI Studio (generative accompaniment) and other tools; this listing covers the stem-separation app. Consider whether AI Studio needs its own listing.
-- Mention dates for SOS, MusicTech and MusicRadar not seen; notes are from search summaries.
+- Used by: leads only, not added. moises.ai quotes Charlie Puth (Chief Music Officer), Eloy Casagrande (Slipknot) and Cory Henry as users, and moises.ai/built-with-artists lists Armin van Buuren, Jordan Rudess, Felipe Vassão, DJ Nu-Mark, Bianca Richardson and Cobus as partners/ambassadors. All are company-linked; Gad to decide whether any count (would need a used_by_note).
+- Scope: Moises also sells Moises Studio (browser collaboration DAW, 2026) and other tools; this listing covers the stem-separation app. Consider whether Studio needs its own listing.
+- Mention dates for SOS, MusicTech and MusicRadar not seen; notes are from search summaries (outlets blocked).
 - Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: App Store copy leads with "AI Audio Separation" of vocals, drums, guitar, bass, piano and strings; the app is also a practice tool
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against moises.ai (home, about, built-with-artists, desktop app, Stems VST plugin, features) and the App Store page: last_update 2026-06 → 2026-11 (iOS 2.158.0 on 30 Nov 2026); price_note now App Store prices (Premium $5.99/mo or $39.99/yr, Pro $29.99/mo) and free-plan contents; platforms_note adds iPadOS 17+, Mac (Apple silicon) via iPad app, plugin limits; developer_note adds 2019 founding, founders and funding; Desktop app link added, links given trailing slashes (final URLs); 5 official social channels added, no forum or Discord found

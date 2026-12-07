@@ -1353,7 +1353,7 @@ anjok07:
   name: Anjok07
   site: https://github.com/Anjok07/ultimatevocalremovergui
   kind: open-source
-  about: Lead developer, with aufr33, of Ultimate Vocal Remover, the free open-source desktop stem splitter.
+  about: Developer of Ultimate Vocal Remover, the free open-source desktop stem splitter (built with aufr33; now its sole core developer).
   checked: false
   source: https://github.com/Anjok07/ultimatevocalremovergui
 
@@ -1389,19 +1389,19 @@ lalal-ai:
   name: LALAL.AI
   site: https://www.lalal.ai/
   kind: startup
-  founded: 2020
-  based: Zug, Switzerland
-  about: Self-funded Swiss company behind the LALAL.AI cloud stem splitter, its apps and its DAW plugin.
-  checked: false
-  source: https://lalal.ai/about
+  based: Risch-Rotkreuz (canton of Zug), Switzerland
+  about: Swiss company (OmniSale GmbH) behind the LALAL.AI cloud stem splitter, its apps and its DAW plugins.
+  checked: true
+  source: https://www.lalal.ai/about/
 
 moises-systems:
   name: Moises Systems
   site: https://moises.ai/
   kind: startup
-  about: Makes Moises, an AI stem-separation and practice app for musicians, plus AI Studio.
-  checked: false
-  source: https://apps.apple.com/us/app/id1515796612
+  founded: 2019
+  about: Founded by Geraldo Ramos and Eddie Hsu; makes Moises, an AI stem-separation and practice app for musicians, plus Moises Studio.
+  checked: true
+  source: https://moises.ai/about/
 
 rogue-amoeba:
   name: Rogue Amoeba
