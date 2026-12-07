@@ -45,10 +45,10 @@ links:
   - label: Source code (GitHub)
     url: https://github.com/ccrma/chuck
 images:
-  - src: /images/tools/chuck/logo.webp
-    alt: "ChucK logo"
-    source: "Image: ChucK Team, Stanford CCRMA"
-    permission: "official site, https://chuck.stanford.edu/ (doc/images/chuck-logo2023w.png), downloaded 2026-12-07"
+  - src: /images/tools/chuck/interface.webp
+    alt: "ChucK code in the miniAudicle editor, with the Virtual Machine and console windows"
+    source: "Image: ChucK / Stanford CCRMA"
+    permission: "official site, https://chuck.stanford.edu/doc/images/miniAudicle-1.jpg (linked from the official miniAudicle repo README), downloaded 2026-12-07"
 demos:
   - title: "Welcome to ChuGL (audiovisual programming in ChucK)"
     youtube_id: "R143lRtSGT8"

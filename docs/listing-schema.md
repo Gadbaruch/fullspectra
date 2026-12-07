@@ -216,7 +216,7 @@ Listing status (v12):
 - Take the interface screenshot from the official product page (Spitfire pages name them `GUI`, `UI` or `interface`). If the only interface view sits inside a composite with other photos, crop to the interface and say so in `permission`. A suite or collection shows one of its instruments' interfaces and the `alt` says which one.
 - No interface image on the developer's own or official store pages → keep the current image, add "no official interface image found" to Missing, and recheck at the next refresh. Code tools with no interface (languages, libraries) may show the official editor/playground screenshot, else the logo until one exists.
 - Check existing listings (judgement): any image whose `alt` says artwork, logo, photo or portrait.
-- First application: 34 Spitfire listings moved from cover artwork to interface screenshots. Left: Heirloom (no interface image on its page), Labs (no image); Learning Synths (artwork) and Cmajor, ChucK, Glicol (logos) to recheck.
+- First application: 34 Spitfire listings moved from cover artwork to interface screenshots. Then Learning Synths (Ableton blog photo cropped to the app on a phone) and ChucK (miniAudicle editor screenshot). Left: Heirloom (no interface image on Spitfire's page), Labs (no image), Cmajor and Glicol (no official screenshot anywhere: site, docs or repos; logos stay under the code-tool exception).
 
 ## Template for new entries
 ```
