@@ -50,6 +50,10 @@ jobs:
             commit -m "Nightly prices $(date -u +%F)"
           git pull --rebase origin main && git push origin HEAD:main
 
+      - name: Demo preview images
+        continue-on-error: true # a missing preview only means a plain play button
+        run: npm run thumbs # fetches any not yet in public/thumbs/yt (listings added since the last commit)
+
       - run: npm run build:prod
         env:
           PUBLIC_KIT_FORM_ID: ${{ vars.PUBLIC_KIT_FORM_ID }}
