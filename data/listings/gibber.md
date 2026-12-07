@@ -101,7 +101,7 @@ A browser playground for live coding music and visuals together in JavaScript. I
 ## Missing / to check
 - Activity: last commit Sep 2024, site news last updated 2022. Still loads; reality_confidence medium.
 - First release: repo created Feb 2012; the original Gibber dates from about then. Current version is "Version 2" (alpha playground).
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a live coding environment for audiovisual performance".

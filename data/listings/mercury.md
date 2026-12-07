@@ -121,7 +121,6 @@ A small, readable live-coding language for algorithmic electronic music: lines l
 - Playground lives at mercury-playground.cc (older link mercury.timohoogland.com still in the README).
 - Independent press mentions: none found in CDM, Synthtopia or the review outlets.
 - First release: 2018 per the docs (Max version); GitHub repo from Nov 2019. Medium confidence.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "a ... beginner-friendly, minimal and readable language for the live coding of algorithmic electronic music performances".

@@ -99,7 +99,6 @@ A browser language for live coding sound and visuals at once: the same short exp
 - Discord link is a bit.ly short link to the Estuary server; not followed.
 - The repository says outside code contributions aren't accepted (use and discussion are welcome).
 - Press mentions: none found outside academic papers.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".

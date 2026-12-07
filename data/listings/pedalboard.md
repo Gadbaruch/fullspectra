@@ -92,7 +92,6 @@ A Python library for processing audio with effects: load a file, run it through 
 ## Missing / to check
 - Image is the logo (code-tool exception); no official screenshot (it has no interface).
 - Independent press mentions: none found in the review outlets (only the Spotify post and conference talks).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.

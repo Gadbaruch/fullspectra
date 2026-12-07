@@ -101,7 +101,6 @@ A stompbox-style distortion with two analogue-modelled stages that can run in se
 - Filed under Saturation & distortion: NI calls it 'a distortion stompbox'.
 - Sold only in the Effects Series – Crush Pack on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

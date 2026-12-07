@@ -134,7 +134,6 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - first_release "1989" (Cubase on Atari ST) from general knowledge; Wikipedia page could not be read. Medium confidence.
 - VST2 support on Apple silicon/Windows not re-checked for 16.
 - Equipboard, Reddit (r/cubase) and Instagram/TikTok not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it "the complete music production software"

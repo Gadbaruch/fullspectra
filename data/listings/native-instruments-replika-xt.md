@@ -105,7 +105,6 @@ The expanded version of Replika: five delay modes (Modern, Vintage Digital, Anal
 - Filed under Delay: NI calls it 'a creative multi-mode delay'.
 - Launch year 2016 from MusicRadar's 2016 roundup and review (medium).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

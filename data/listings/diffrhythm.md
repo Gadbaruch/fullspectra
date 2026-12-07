@@ -95,7 +95,6 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 - No official image (only a cartoon logo and an architecture diagram); left empty like other AI model listings.
 - Press mentions: none found in the music outlets searched.
 - Platforms: Python/PyTorch, so assumed cross-platform; README install steps are Linux-first.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (a raw generative model, not a finished app): GitHub "End-to-End Full-Length Song Generation with Latent Diffusion".

@@ -108,7 +108,6 @@ A free, open-source virtual analog polysynth inspired by Oberheim's OB-X, carryi
 - Slug "ob-xf" (no maker prefix; the product name is distinctive). Rename to surge-ob-xf if Gad prefers.
 - Standalone: KVR's title lists a standalone app; the official page lists only plug-in hosts. Left out.
 - Feature list (Xpander filters, 2nd LFO, ring mod) from search summaries of CDM/BPB; the official page's feature section wasn't read in full.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Analog-style: official page "inspired by the venerable Oberheim OB-X" (virtual analog synthesizer on the panel).

@@ -99,7 +99,6 @@ A six-band console-style EQ with high- and low-pass filters and two switchable c
 - Modelled on SSL console sections per MusicRadar; NI says 'console effects' only, so not tagged emulation.
 - First release 2012 (medium): MusicRadar review round-up Feb 2012.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

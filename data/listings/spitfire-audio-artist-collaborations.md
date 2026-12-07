@@ -115,7 +115,6 @@ Small, low-cost libraries made with individual artists, $29–49 each in Spitfir
 - Demos: 5 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: 16 small artist libraries grouped (Kontakt-only artist libraries left out under the single-host rule), like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.

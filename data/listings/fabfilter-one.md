@@ -102,7 +102,6 @@ FabFilter's first plugin: a simple synth with a single alias-free oscillator (tr
 - Used by: none found on FabFilter artist pages or in the SOS Inside Track search.
 - Images: one official press-kit screenshot; product-page feature shots could be added.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-- Conflict of interest: none found.
 - first_release: press-kit text says "originally released in 2004"; earlier 1.x/2.x versions may predate that.
 
 ## History

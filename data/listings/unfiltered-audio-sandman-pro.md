@@ -123,7 +123,6 @@ A delay that can freeze its buffer (Sleep mode) and turn the frozen audio into l
 - The simpler Sandman is folded in.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad

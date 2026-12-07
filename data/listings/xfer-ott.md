@@ -119,7 +119,6 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 - Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
 - MusicRadar explainer and Attack round-up dates not recorded.
 - Reddit not searched (blocked for research tools).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.

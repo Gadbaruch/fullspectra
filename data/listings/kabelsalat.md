@@ -91,7 +91,6 @@ A live-codable modular synthesizer in the browser: you write short JavaScript ch
 - No press mentions found outside the ICLC paper (searched CDM, Synthtopia and others).
 - First release: GitHub repo started Jun 2024 (now moved to Codeberg). Medium confidence.
 - Reality confidence medium: young project, version 0.4.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "an experimental live-codable modular synthesizer", repo description "live coding audio graphs".

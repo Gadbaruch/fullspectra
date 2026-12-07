@@ -119,7 +119,6 @@ A multiband version of BYOME: the signal is split into three bands and each gets
 - First release: 2019-06 from the unfilteredaudio.com product listing date; the PA changelog starts at 1.1.2 (Apr 2020).
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad

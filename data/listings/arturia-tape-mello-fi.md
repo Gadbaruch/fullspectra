@@ -113,7 +113,6 @@ Mellotron-style tape behaviour as an effect: wobble, saturation and filtering fo
 - Leads (not used): Nosaj Thing story on arturia.com. Arturia's own stories and quotes are marketing.
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/lo-fi-degrade from the Arturia FX Collection grouping and the product page

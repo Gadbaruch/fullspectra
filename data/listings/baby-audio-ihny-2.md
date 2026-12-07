@@ -123,7 +123,6 @@ The modern follow-up to I Heart NY: a parallel compressor with the parallel rout
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
 - Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad

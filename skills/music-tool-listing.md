@@ -81,7 +81,7 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
 
 **Never invent anything.** Every URL, date, format, price and usage claim must come from a page you actually read or a search result you actually saw. If you can't find it, write `unknown` and add it to *Missing*.
 
-## Step 3 — Reality and conflict check
+## Step 3 — Reality check
 Score confidence **high / medium / low** from:
 - a working download, purchase or launch page (for browser tools and toys: the page loads)
 - a developer presence (site, GitHub, socials, other products)
@@ -89,8 +89,6 @@ Score confidence **high / medium / low** from:
 - for GitHub or vibe-coded tools: recent commits, releases, README quality, signed builds
 
 Set the **risk label** to `use at your own risk` for unsigned or unknown-developer downloads, unofficial firmware, and vibe-coded tools without a track record.
-
-**Conflict of interest:** check whether the curator or reviewer (by name) appears as a founder, developer, contributor, employee or partner of the product. If so, flag it at the top of *Missing / to check* and suggest a public disclosure line.
 
 **Reject outright and say why:** cracked or pirated software, malware reports, dead projects with no usable version.
 
@@ -216,7 +214,7 @@ url: <developer link>
 
 ## Step 7 — Publish (no approval step)
 _Since 7 Dec 2026 (Gad): Claude publishes listings directly; there is no approval step._
-- Before publishing, check the hard rules yourself: official links only, no single-host add-ons, "used by" only with a source you read, images only from the developer or an official store with `source` recorded, disclosure line where the conflict check flags one, AI model licence shown. If a listing fails a hard rule you can't fix, don't publish it: set `status: rejected` with the reason in History.
+- Before publishing, check the hard rules yourself: official links only, no single-host add-ons, "used by" only with a source you read, images only from the developer or an official store with `source` recorded, AI model licence shown. If a listing fails a hard rule you can't fix, don't publish it: set `status: rejected` with the reason in History.
 - Set `status: approved`, `approved_by: [claude]`, `approved_on` and `added` to today, run `npm run build` (it fails on invalid listings), commit and push to `main`, which deploys.
 - Judgement calls (keywords, difficulty, category, risk label) are yours. Note anything uncertain in *Missing / to check*; it doesn't block publishing. Pending keywords outside the Feels list may be added to the shared list in `data/taxonomy.json` when they're clearly needed; log it in DECISIONS.md.
 - Report to Gad afterwards with one line per listing (name, shelf, link), not a review card.

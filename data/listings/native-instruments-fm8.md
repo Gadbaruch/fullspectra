@@ -117,7 +117,6 @@ A six-operator FM synth (plus noise and filter operators) in a free-routing matr
 - Store lists VST, VST3, AU, AAX only; no standalone listed (FM7/older FM8 had one).
 - Sound On Sound FM8 review exists (search summary) but URL not confirmed, so not listed.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

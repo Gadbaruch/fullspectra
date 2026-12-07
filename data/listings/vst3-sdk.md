@@ -112,7 +112,6 @@ Steinberg's official toolkit for building VST 3 plugins and hosts in C++: the in
 - Licence-change date: CDM/KVR/rekkerd dates set to Oct 2025 from the 3.8 press release (dated Oct 2025); article dates not individually confirmed.
 - Forum URL category path came from search results; check the link resolves.
 - Overlap with Cubase/Nuendo listings: none; this is the developer SDK.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: steinberg.net/developers presents it as the SDK for building VST 3 plug-ins and hosts.

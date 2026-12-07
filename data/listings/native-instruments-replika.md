@@ -98,7 +98,6 @@ A free delay with three algorithms: clean Modern, gritty Vintage Digital and a s
 - Filed under Delay.
 - Store page lists three algorithms (Modern, Vintage Digital, Diffusion).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

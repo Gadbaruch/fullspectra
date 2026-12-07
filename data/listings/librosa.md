@@ -92,7 +92,6 @@ The go-to Python library for analysing music and audio: load a track and get its
 - Image is the logo (code-tool exception). The docs gallery has example plots it generates; not used as they show output, not the tool.
 - Music press mentions: none found in the review outlets.
 - First release: repository from Oct 2012; medium confidence.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "Python library for audio and music analysis".

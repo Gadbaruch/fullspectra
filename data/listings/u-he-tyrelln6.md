@@ -116,7 +116,6 @@ A free virtual analogue synth born from a hardware concept by the German magazin
 - Still labelled beta by u-he. First release: 'after 14 years of distribution at Amazona' implies about 2011; not confirmed.
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

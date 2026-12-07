@@ -111,7 +111,6 @@ A simplified version of Volcano: two multimode filters (low-pass, high-pass, ban
 - Mentions: no dedicated review found in SOS, MusicTech, MusicRadar or gearnews searches.
 - Images: one official press-kit screenshot; product-page feature shots could be added.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-- Conflict of interest: none found.
 - Junkie XL "How I Use Fab Filter" (youtube 5CRDB85jWsI) reportedly experiments with Simplon; not watched, so not used as a demo or used-by claim.
 
 ## History

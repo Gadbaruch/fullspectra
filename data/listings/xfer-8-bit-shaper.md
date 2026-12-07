@@ -75,7 +75,6 @@ A small free distortion that crushes the signal to 8 bits through a "bent" waves
 - Shelf: rekkerd calls it a waveshaper effect; filed under Saturation & distortion. Lo-fi & degrade is the alternative.
 - Age: 2010 release with no VST3 and Windows VST2 only. Reality confidence medium: it may not load in hosts that dropped VST2 (and Apple Silicon support not stated). Consider rejecting as legacy.
 - No images on Xfer's page.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Saturation & distortion: described as a waveshaper (rekkerd launch news; Xfer's page lists name only).

@@ -95,7 +95,6 @@ A stripped-down, free Zebra2 made for Computer Music magazine: two wavetable osc
 - First release: the original CM edition predates the 2021 update; date not found, so 2021 (low). Only one independent demo found. u-he hosts the installer with the publisher's permission, so availability may change.
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

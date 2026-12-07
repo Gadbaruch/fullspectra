@@ -94,7 +94,6 @@ An open song-generation model from the M-A-P research community and HKUST. Give 
 - TechCrunch blocks automated fetches; mention from search result; it covers YuE v1.
 - Training data not stated by the developers (per TechCrunch for v1).
 - No official images.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "frontier music generation with symbolic planning, zero-shot covers, and agentic music editing".

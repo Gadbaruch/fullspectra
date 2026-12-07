@@ -133,7 +133,6 @@ A drag-and-drop rack of guitar and bass amps, cabinets, pedals and studio effect
 - First release 2004 (Wikipedia).
 - Rob Bisel's use: Guitar Rig version not stated (SZA SOS, 2023).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

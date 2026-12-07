@@ -121,7 +121,6 @@ The 2007 soft synth that became the default bass machine of dubstep and EDM. Thr
 - industry_use staple: MusicRadar's feature calls it the go-to bass synth for a generation; two cited users.
 - NI's store also hosts '12th Planet and Flinch on MASSIVE and RAZOR' (NI-made artist content, not used).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

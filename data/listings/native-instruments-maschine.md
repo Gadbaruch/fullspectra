@@ -144,7 +144,6 @@ Beat-making and production software built around pads, groups, patterns and scen
 - Formats: the store page lists no plug-in formats; VST3/AU/AAX/Standalone come from the Maschine 3 software manual (search result summary of NI's PDF manual, 7 Dec 2026; not opened).
 - Maschine 3 launch month not confirmed (reviews are 2024).
 - Fred again.. SOS profile date not recorded.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

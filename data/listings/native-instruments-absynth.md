@@ -127,7 +127,6 @@ A semi-modular synth for evolving pads and strange textures. Three oscillator ch
 - First release 2000 (low): Absynth began as Brian Clevinger's synth, released by NI around 2000; not checked at a dated source.
 - Used-by: none found for v6; older Absynth artist use not checked.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

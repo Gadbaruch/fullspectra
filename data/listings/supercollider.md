@@ -143,7 +143,6 @@ A free platform for sound synthesis and algorithmic composition: a real-time aud
 - Subreddit r/supercollider exists per common knowledge; URL not opened (Reddit not fetched). Verify or drop.
 - Sound On Sound article dates not shown in fetched HTML (both early 2000s; Vespertine 2001, Up 2002).
 - Overlap: also the sound engine for several live-coding tools; filed under Audio languages per the developer's "platform for audio synthesis" wording and the taxonomy sample.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer describes "an interpreted programming language" plus audio server for "audio synthesis and algorithmic composition".

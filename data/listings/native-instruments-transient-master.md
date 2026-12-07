@@ -103,7 +103,6 @@ A three-knob transient shaper based on a studio favourite: Attack and Sustain pu
 - 'Based on a studio favorite' (NI): likely the SPL Transient Designer; not tagged emulation since NI doesn't name it.
 - First release 2012 (low): from NI's video date.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
