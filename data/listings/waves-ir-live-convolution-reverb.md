@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "IR-Live Convolution Reverb"
 slug: waves-ir-live-convolution-reverb
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "F6 Floating-Band Dynamic EQ"
 slug: waves-f6-floating-band-dynamic-eq
 developer: Waves

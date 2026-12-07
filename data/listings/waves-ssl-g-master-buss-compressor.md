@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SSL G-Master Buss Compressor"
 slug: waves-ssl-g-master-buss-compressor
 developer: Waves

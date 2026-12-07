@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Sub Align"
 slug: waves-sub-align
 developer: Waves

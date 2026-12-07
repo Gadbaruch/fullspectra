@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Vocal Rider"
 slug: waves-vocal-rider
 developer: Waves

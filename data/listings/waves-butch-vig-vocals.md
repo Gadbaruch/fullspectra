@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Butch Vig Vocals"
 slug: waves-butch-vig-vocals
 developer: Waves

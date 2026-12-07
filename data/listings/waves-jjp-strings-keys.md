@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "JJP Strings & Keys"
 slug: waves-jjp-strings-keys
 developer: Waves

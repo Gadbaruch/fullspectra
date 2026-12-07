@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Retro Fi"
 slug: waves-retro-fi
 developer: Waves

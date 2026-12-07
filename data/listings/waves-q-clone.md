@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Q-Clone"
 slug: waves-q-clone
 developer: Waves

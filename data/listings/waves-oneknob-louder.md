@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "OneKnob Louder"
 slug: waves-oneknob-louder
 developer: Waves

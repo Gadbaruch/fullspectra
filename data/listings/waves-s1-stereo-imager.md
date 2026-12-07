@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "S1 Stereo Imager"
 slug: waves-s1-stereo-imager
 developer: Waves

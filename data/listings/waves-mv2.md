@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "MV2"
 slug: waves-mv2
 developer: Waves

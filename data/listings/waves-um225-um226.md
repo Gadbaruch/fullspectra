@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "UM225 / UM226"
 slug: waves-um225-um226
 developer: Waves

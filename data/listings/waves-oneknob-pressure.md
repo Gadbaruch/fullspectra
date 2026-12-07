@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "OneKnob Pressure"
 slug: waves-oneknob-pressure
 developer: Waves

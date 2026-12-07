@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CLA Nx"
 slug: waves-cla-nx
 developer: Waves

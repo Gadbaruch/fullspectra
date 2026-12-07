@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Lofi Space"
 slug: waves-lofi-space
 developer: Waves

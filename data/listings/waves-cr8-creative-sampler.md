@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CR8 Creative Sampler"
 slug: waves-cr8-creative-sampler
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Manny Marroquin Tone Shaper"
 slug: waves-manny-marroquin-tone-shaper
 developer: Waves

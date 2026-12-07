@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "X-FDBK"
 slug: waves-x-fdbk
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Magma Springs"
 slug: waves-magma-springs
 developer: Waves

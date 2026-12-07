@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road Reverb Plates"
 slug: waves-abbey-road-reverb-plates
 developer: Waves

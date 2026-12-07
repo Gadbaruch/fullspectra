@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PuigTec EQs"
 slug: waves-puigtec-eqs
 developer: Waves

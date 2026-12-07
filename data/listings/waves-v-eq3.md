@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "V-EQ3"
 slug: waves-v-eq3
 developer: Waves

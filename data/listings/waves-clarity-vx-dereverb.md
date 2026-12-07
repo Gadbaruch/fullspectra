@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Clarity Vx DeReverb"
 slug: waves-clarity-vx-dereverb
 developer: Waves

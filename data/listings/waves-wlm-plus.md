@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "WLM Plus Loudness Meter"
 slug: waves-wlm-plus
 developer: Waves

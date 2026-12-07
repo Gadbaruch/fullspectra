@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road EMI TG12345 Channel"
 slug: waves-abbey-road-tg12345
 developer: Waves

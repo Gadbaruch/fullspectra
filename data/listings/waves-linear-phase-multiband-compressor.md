@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Linear Phase Multiband Compressor"
 slug: waves-linear-phase-multiband-compressor
 developer: Waves

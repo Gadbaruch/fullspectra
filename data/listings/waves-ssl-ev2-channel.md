@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SSL EV2 Channel"
 slug: waves-ssl-ev2-channel
 developer: Waves

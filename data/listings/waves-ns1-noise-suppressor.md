@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "NS1 Noise Suppressor"
 slug: waves-ns1-noise-suppressor
 developer: Waves

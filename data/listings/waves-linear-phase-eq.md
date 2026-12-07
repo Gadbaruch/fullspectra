@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Linear Phase EQ"
 slug: waves-linear-phase-eq
 developer: Waves

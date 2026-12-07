@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Clarix LB"
 slug: waves-clarix-lb
 developer: Waves

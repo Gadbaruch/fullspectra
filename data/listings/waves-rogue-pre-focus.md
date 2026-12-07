@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rogue Pre Focus"
 slug: waves-rogue-pre-focus
 developer: Waves

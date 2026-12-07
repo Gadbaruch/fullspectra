@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Nx Ocean Way Nashville"
 slug: waves-nx-ocean-way-nashville
 developer: Waves

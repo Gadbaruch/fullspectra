@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "L3-16 Multimaximizer"
 slug: waves-l3-16-multimaximizer
 developer: Waves

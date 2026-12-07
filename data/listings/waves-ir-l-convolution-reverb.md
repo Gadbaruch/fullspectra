@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "IR-L Convolution Reverb"
 slug: waves-ir-l-convolution-reverb
 developer: Waves

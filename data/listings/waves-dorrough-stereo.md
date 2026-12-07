@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dorrough Stereo"
 slug: waves-dorrough-stereo
 developer: Waves

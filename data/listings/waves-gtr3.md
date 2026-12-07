@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "GTR3"
 slug: waves-gtr3
 developer: Waves

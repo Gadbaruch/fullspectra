@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Flow Motion FM Synth"
 slug: waves-flow-motion-fm-synth
 developer: Waves

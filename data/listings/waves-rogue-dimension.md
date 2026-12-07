@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rogue Dimension"
 slug: waves-rogue-dimension
 developer: Waves

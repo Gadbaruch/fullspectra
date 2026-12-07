@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "OVox Vocal ReSynthesis"
 slug: waves-ovox-vocal-resynthesis
 developer: Waves

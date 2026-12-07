@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Maserati VX1"
 slug: waves-maserati-vx1
 developer: Waves

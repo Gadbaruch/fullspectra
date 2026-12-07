@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road J37 Tape"
 slug: waves-abbey-road-j37
 developer: Waves

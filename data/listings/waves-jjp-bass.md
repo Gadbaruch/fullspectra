@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "JJP Bass"
 slug: waves-jjp-bass
 developer: Waves

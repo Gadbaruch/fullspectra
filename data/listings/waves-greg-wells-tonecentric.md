@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Greg Wells ToneCentric"
 slug: waves-greg-wells-tonecentric
 developer: Waves

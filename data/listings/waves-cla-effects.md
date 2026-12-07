@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CLA Effects"
 slug: waves-cla-effects
 developer: Waves

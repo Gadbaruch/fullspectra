@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PRS SuperModels"
 slug: waves-prs-supermodels
 developer: Waves

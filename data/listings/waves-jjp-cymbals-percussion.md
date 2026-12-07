@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "JJP Cymbals & Percussion"
 slug: waves-jjp-cymbals-percussion
 developer: Waves

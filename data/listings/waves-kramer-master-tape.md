@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Kramer Master Tape"
 slug: waves-kramer-master-tape
 developer: Waves

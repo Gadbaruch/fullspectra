@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Scheps 73"
 slug: waves-scheps-73
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Element 2.0"
 slug: waves-element-2
 developer: Waves

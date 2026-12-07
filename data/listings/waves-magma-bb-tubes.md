@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Magma BB Tubes"
 slug: waves-magma-bb-tubes
 developer: Waves

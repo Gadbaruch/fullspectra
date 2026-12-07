@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Immersive Wrapper"
 slug: waves-immersive-wrapper
 developer: Waves

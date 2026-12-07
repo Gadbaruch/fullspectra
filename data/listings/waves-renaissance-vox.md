@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Renaissance Vox"
 slug: waves-renaissance-vox
 developer: Waves

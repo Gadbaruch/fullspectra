@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Manny Marroquin Reverb"
 slug: waves-manny-marroquin-reverb
 developer: Waves

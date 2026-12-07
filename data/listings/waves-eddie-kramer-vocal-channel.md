@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eddie Kramer Vocal Channel"
 slug: waves-eddie-kramer-vocal-channel
 developer: Waves

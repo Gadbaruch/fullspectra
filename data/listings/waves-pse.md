@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PSE Primary Source Expander"
 slug: waves-pse
 developer: Waves

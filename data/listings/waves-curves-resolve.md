@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Curves Resolve"
 slug: waves-curves-resolve
 developer: Waves

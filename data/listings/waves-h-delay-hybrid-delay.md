@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "H-Delay Hybrid Delay"
 slug: waves-h-delay-hybrid-delay
 developer: Waves

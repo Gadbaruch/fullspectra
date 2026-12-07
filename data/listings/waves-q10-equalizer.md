@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Q10 Equalizer"
 slug: waves-q10-equalizer
 developer: Waves

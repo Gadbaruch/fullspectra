@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Greg Wells MixCentric"
 slug: waves-greg-wells-mixcentric
 developer: Waves

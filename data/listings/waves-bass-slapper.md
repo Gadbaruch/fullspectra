@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Bass Slapper"
 slug: waves-bass-slapper
 developer: Waves
 developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
-category: instruments/sample-based/guitars-bass
+category: instruments/real-instruments/strings
+instrument: [bass]
 platforms: [macOS, Windows]
 platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
 formats: [VST3, AU, AAX]
@@ -29,7 +30,7 @@ industry_use: "none found"
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -101,6 +102,10 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/guitars-bass → instruments/real-instruments/strings. Waves' catalogue description aims for realism: "The most elaborate and realistic-sounding slap bass plugin" (waves.com plugin catalogue, read 7 Dec 2026).
+- v12 instrument: bass.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
@@ -115,3 +120,4 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/sample-based/guitars-bass from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 v12: moved to instruments/real-instruments/strings (realism goal in Waves' description), instrument bass; judgement → Backfill to review. Agent, requested by Gad

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Aphex Vintage Aural Exciter"
 slug: waves-aphex-vintage-aural-exciter
 developer: Waves

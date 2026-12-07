@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Clarity Vx"
 slug: waves-clarity-vx
 developer: Waves

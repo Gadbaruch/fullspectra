@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "VU Meter"
 slug: waves-vu-meter
 developer: Waves

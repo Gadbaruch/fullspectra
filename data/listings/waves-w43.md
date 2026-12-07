@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "W43 Noise Reduction"
 slug: waves-w43
 developer: Waves

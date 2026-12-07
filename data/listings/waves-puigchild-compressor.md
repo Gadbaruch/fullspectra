@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PuigChild Compressor"
 slug: waves-puigchild-compressor
 developer: Waves

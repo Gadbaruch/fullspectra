@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "JJP Guitars"
 slug: waves-jjp-guitars
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Magma Tube Channel Strip"
 slug: waves-magma-tube-channel-strip
 developer: Waves
