@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-originals/hero.webp
-    alt: "Spitfire Originals product artwork"
+  - src: /images/tools/spitfire-audio-originals/interface.webp
+    alt: "Spitfire Originals interface (Felt Piano shown)"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/originals-felt-piano, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/originals-felt-piano (instrument-ui-window.jpg), downloaded 2026-12-07"
 demos:
   - title: "Originals: All You Need To Create Cinematic Music?"
     youtube_id: "4FOwiT-N6Fw"

@@ -51,10 +51,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-bbc-symphony-orchestra/hero.webp
-    alt: "BBC Symphony Orchestra product artwork"
+  - src: /images/tools/spitfire-audio-bbc-symphony-orchestra/interface.webp
+    alt: "BBC Symphony Orchestra interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/bbc-symphony-orchestra-core, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/bbc-symphony-orchestra-core (bbcso-core-gui_f846ea64-cee0-4e19-935f-535c86eac635.png), downloaded 2026-12-07"
 demos:
   - title: "BBC Symphony Orchestra — Trailer"
     youtube_id: "HBhMjrI4l_M"

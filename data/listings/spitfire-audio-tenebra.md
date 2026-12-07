@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-tenebra/hero.webp
-    alt: "Tenebra by The Newton Brothers product artwork"
+  - src: /images/tools/spitfire-audio-tenebra/interface.webp
+    alt: "Tenebra by The Newton Brothers interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/tenebra-by-the-newton-brothers, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/tenebra-by-the-newton-brothers (smc0776_ui-full.avif), downloaded 2026-12-07"
 demos:
   - title: "Enter the Sound of Fear: Spitfire Audio x The Newton Brothers Present Tenebra"
     youtube_id: "BQ-7Lhc4mg8"

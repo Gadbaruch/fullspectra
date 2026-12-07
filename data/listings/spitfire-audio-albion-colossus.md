@@ -43,10 +43,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-albion-colossus/hero.webp
-    alt: "Albion Colossus product artwork"
+  - src: /images/tools/spitfire-audio-albion-colossus/interface.webp
+    alt: "Albion Colossus interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/albion-colossus, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/albion-colossus (colossus_gui_wide.png), downloaded 2026-12-07"
 demos:
   - title: "OUT NOW: Albion Colossus"
     youtube_id: "hbejop_kmis"

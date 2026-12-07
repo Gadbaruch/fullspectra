@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-phoenix/hero.webp
-    alt: "Phoenix product artwork"
+  - src: /images/tools/spitfire-audio-phoenix/interface.webp
+    alt: "Phoenix interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/phoenix, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/phoenix (smc0938_plugin.png), downloaded 2026-12-07"
 demos:
   - title: "Introducing: Phoenix — A Hybrid Synth for Modern Composition"
     youtube_id: "NgF7hwWjvwk"

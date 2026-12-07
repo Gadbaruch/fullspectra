@@ -47,10 +47,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-abbey-road-two-iconic-strings/hero.webp
-    alt: "Abbey Road Two: Iconic Strings product artwork"
+  - src: /images/tools/spitfire-audio-abbey-road-two-iconic-strings/interface.webp
+    alt: "Abbey Road Two: Iconic Strings interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-two-iconic-strings, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-two-iconic-strings (gui_02.jpg), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough — Abbey Road Two: Iconic Strings"
     youtube_id: "tFsJwXFI2bM"

@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-jupiter/hero.webp
-    alt: "Jupiter by Trevor Horn product artwork"
+  - src: /images/tools/spitfire-audio-jupiter/interface.webp
+    alt: "Jupiter by Trevor Horn interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/jupiter-by-trevor-horn, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/jupiter-by-trevor-horn (smc0317_gui_v2.avif), downloaded 2026-12-07; cropped to the interface window (the original also shows hardware photos)"
 demos:
   - title: "Jupiter by Trevor Horn — The Defining Sounds of a Pop Icon"
     youtube_id: "Dq4iDj_s_0k"

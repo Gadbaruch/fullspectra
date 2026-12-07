@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-polaris/hero.webp
-    alt: "Polaris product artwork"
+  - src: /images/tools/spitfire-audio-polaris/interface.webp
+    alt: "Polaris interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/polaris, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/polaris (smc0281_polaris_GUI.png), downloaded 2026-12-07"
 demos:
   - title: "OUT NOW: POLARIS — The Orchestral Synthesizer"
     youtube_id: "c3Bfh560yHg"

@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-eric-whitacre-contrast/hero.webp
-    alt: "Eric Whitacre Contrast product artwork"
+  - src: /images/tools/spitfire-audio-eric-whitacre-contrast/interface.webp
+    alt: "Eric Whitacre Contrast interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-contrast, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-contrast (smc0513_gui2.png), downloaded 2026-12-07"
 demos:
   - title: "Eric Whitacre Contrast Walkthrough"
     youtube_id: "RInRRXVA93A"

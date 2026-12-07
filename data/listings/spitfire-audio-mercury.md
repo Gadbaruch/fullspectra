@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-mercury/hero.webp
-    alt: "Mercury product artwork"
+  - src: /images/tools/spitfire-audio-mercury/interface.webp
+    alt: "Mercury interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/mercury, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/mercury (GUI_desktop.png), downloaded 2026-12-07"
 demos:
   - title: "Mercury — Unearthly Sounds from Hollywood's Secret Weapon"
     youtube_id: "WpSS-lcLL8E"

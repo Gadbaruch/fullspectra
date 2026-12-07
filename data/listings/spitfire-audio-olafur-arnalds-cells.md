@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-olafur-arnalds-cells/hero.webp
-    alt: "Ólafur Arnalds Cells product artwork"
+  - src: /images/tools/spitfire-audio-olafur-arnalds-cells/interface.webp
+    alt: "Ólafur Arnalds Cells interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/olafur-arnalds-cells, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/olafur-arnalds-cells (smc0700_ui.avif), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Ólafur Arnalds Cells"
     youtube_id: "zISb3DJDmO0"

@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-bbc-radiophonic-workshop/hero.webp
-    alt: "BBC Radiophonic Workshop product artwork"
+  - src: /images/tools/spitfire-audio-bbc-radiophonic-workshop/interface.webp
+    alt: "BBC Radiophonic Workshop interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/bbc-radiophonic-workshop, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/bbc-radiophonic-workshop (smc0000_GUI.avif), downloaded 2026-12-07"
 demos:
   - title: "BBC Radiophonic Workshop: Journey Through Electronic Music History – Spitfire Audio"
     youtube_id: "KvefdXnJ3q8"

@@ -49,10 +49,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-artist-collaborations/hero.webp
-    alt: "Spitfire Audio artist collaborations product artwork"
+  - src: /images/tools/spitfire-audio-artist-collaborations/interface.webp
+    alt: "Spitfire Audio artist collaborations interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/hainbach-landfill-totems, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/hainbach-landfill-totems (HainbachGUI.png), downloaded 2026-12-07"
 demos:
   - title: "OUT NOW: Hainbach – Landfill Totems"
     youtube_id: "5JjBeMGFROM"

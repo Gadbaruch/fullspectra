@@ -45,10 +45,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-hans-zimmer-strings/hero.webp
-    alt: "Hans Zimmer Strings product artwork"
+  - src: /images/tools/spitfire-audio-hans-zimmer-strings/interface.webp
+    alt: "Hans Zimmer Strings interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/hans-zimmer-strings, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/hans-zimmer-strings (smc0223_gui_techniques.png), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Hans Zimmer Strings"
     youtube_id: "xUiWZ0OQZdo"

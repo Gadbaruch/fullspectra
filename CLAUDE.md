@@ -63,7 +63,7 @@ Only two real listings exist. For development, generate clearly marked **fixture
 - "Used by" only with a cited source.
 - Show disclosure lines wherever the listing has one.
 - Third-party content: headline, link, very short excerpt, our own summary.
-- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Show AI model licences.
+- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (the plugin or app interface, or the hardware), never cover artwork, logos, studio photos or portraits. Show AI model licences.
 
 ## Start now
 Phase 0. Create only `PLAN.md` with your summary, questions, stack proposal, folder structure and content model, then stop.

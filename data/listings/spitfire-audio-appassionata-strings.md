@@ -45,10 +45,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-appassionata-strings/hero.webp
-    alt: "Spitfire Appassionata Strings product artwork"
+  - src: /images/tools/spitfire-audio-appassionata-strings/interface.webp
+    alt: "Spitfire Appassionata Strings interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/spitfire-appassionata-strings, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/spitfire-appassionata-strings (GUI_apassionata-grey.jpg), downloaded 2026-12-07"
 demos:
   - title: "The Next Generation Of String Legatos — Appassionata Walkthrough"
     youtube_id: "FJPerMr8x9I"

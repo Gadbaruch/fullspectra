@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-impressionism/hero.webp
-    alt: "Impressionism product artwork"
+  - src: /images/tools/spitfire-audio-impressionism/interface.webp
+    alt: "Impressionism interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/impressionism, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/impressionism (smc0733_ui.avif), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Impressionism – Broad brush strokes to inspire your next masterpiece"
     youtube_id: "8slmw-KAXXk"

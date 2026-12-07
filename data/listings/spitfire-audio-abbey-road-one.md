@@ -45,10 +45,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-abbey-road-one/hero.webp
-    alt: "Abbey Road One product artwork"
+  - src: /images/tools/spitfire-audio-abbey-road-one/interface.webp
+    alt: "Abbey Road One interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-one-orchestral-foundations, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-one-orchestral-foundations (OrchestralFoundationGUI_b760ebf8-bb23-4eaa-9ce1-77a907a76102.png), downloaded 2026-12-07; black margins trimmed"
 demos:
   - title: "Walkthrough — Abbey Road One: Orchestral Foundations"
     youtube_id: "_tSct5RJDkI"
