@@ -26,7 +26,7 @@ keywords:
     why: "Models the 1970s Rhodes Stage 73."
   - k: realistic
     why: "Detailed physical model of the instrument."
-industry_use: not yet checked
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -93,7 +93,10 @@ community:
       url: https://www.tiktok.com/@arturia_official
     - label: Facebook
       url: https://www.facebook.com/arturia.instruments
-used_by: []
+used_by:
+  - who: "James Blake"
+    what: "Percussive Rhodes sound on \"Coming Back\" (feat. SZA), from Friends That Break Your Heart (2021); he told Billboard, reported by MusicRadar"
+    source_url: https://www.musicradar.com/news/james-blake-synths-new-album
 ---
 
 ## Summary
@@ -107,10 +110,11 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 
 ## Missing / to check
 - Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
+- Leads (not used): Victor Le Masne story on arturia.com; an Equipboard entry for Kostas Maskalides citing SoundCloud. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

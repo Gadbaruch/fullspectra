@@ -26,7 +26,7 @@ keywords:
     why: "Smooth tails."
   - k: dark
     why: "Arturia frames it as subaquatic."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -103,10 +103,10 @@ A reverb built on a feedback delay network, aimed at smooth tails and vast, flui
 ## Missing / to check
 - Formats: the product page lists Standalone; confirm the effect really runs as a standalone app.
 - Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

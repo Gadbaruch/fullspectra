@@ -27,7 +27,7 @@ keywords:
     why: "Wide pads and textures."
   - k: glassy
     why: "Wavetable and harmonic engines."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -140,11 +140,12 @@ Arturia's own flagship synth: wavetable, virtual analog, granular, sampling, har
 
 ## Missing / to check
 - Demos: official Arturia videos only; independent demos not searched yet.
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Leads (not used): Virtual Riot, ill.Gates, Dem Jointz, Chizzy, Jenys and Flosstradamus stories on arturia.com; Equipboard lists Disclosure and Plaid (sources not checked). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Category: multi-engine synth (wavetable, VA, granular, sample, harmonic, modal); no multi-engine shelf exists, filed under hybrid. Pigments Play (free) folded into this listing.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

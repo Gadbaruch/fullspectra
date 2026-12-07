@@ -26,7 +26,7 @@ keywords:
     why: "Models a 1980s sampling workstation."
   - k: cold
     why: "Digital, early-sampler character."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -115,10 +115,11 @@ A recreation of the Fairlight CMI Series IIx, the first commercially available d
 
 ## Missing / to check
 - Demos: official Arturia videos only; independent demos not searched yet.
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Leads (not used): Victor Le Masne and Steve Levine stories on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/samplers from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

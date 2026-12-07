@@ -26,7 +26,7 @@ keywords:
     why: "Push processing hard on the harmonics."
   - k: cold
     why: "Modern, clean sub bass."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -129,11 +129,11 @@ A dedicated bass synth. Shape the fundamental, harmonics and texture in separate
 
 ## Missing / to check
 - Demos: official Arturia videos only; independent demos not searched yet.
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: a dedicated bass synth with no exact shelf; filed under analog-style as the closest subtractive home.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

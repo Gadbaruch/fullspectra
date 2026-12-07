@@ -25,7 +25,7 @@ keywords:
     why: "Browse and play rather than program."
   - k: warm
     why: "Analog synth and electric piano sounds."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -107,11 +107,12 @@ A preset player for Arturia's instruments: over 28 synth and keyboard emulations
 ## Missing / to check
 - First release: Analog Lab V (5.0) released Dec 2020; earlier Analog Lab versions existed, first launch date not confirmed.
 - Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Leads (not used): Blu2th story on arturia.com and a B&H video; Malay says channel ORANGE used 'the Arturia stuff' (Splice, V Collection in general, not this product). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Category: a preset player for Arturia's emulations; no preset-player shelf exists, filed under hybrid. Analog Lab Play (free) folded into this listing.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

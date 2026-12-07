@@ -26,7 +26,7 @@ keywords:
     why: "Gritty, raw analog tone."
   - k: warm
     why: "Analog-modelled tone."
-industry_use: not yet checked
+industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
@@ -105,10 +105,11 @@ Arturia's software version of its own MiniBrute analog synth, with polyphony and
 
 ## Missing / to check
 - Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Leads (not used): Pablo Bozzi story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad

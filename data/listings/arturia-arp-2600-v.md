@@ -26,7 +26,7 @@ keywords:
     why: "Patch cables let you build unusual sounds and effects."
   - k: warm
     why: "Analog-modelled oscillators and filters."
-industry_use: not yet checked
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -72,7 +72,10 @@ community:
       url: https://www.tiktok.com/@arturia_official
     - label: Facebook
       url: https://www.facebook.com/arturia.instruments
-used_by: []
+used_by:
+  - who: "Peel (Sean Cimino and Isom Innis of Foster The People)"
+    what: "Used on the album Acid Star; MusicRadar interview, 2025"
+    source_url: https://www.musicradar.com/artists/producers-engineers/peel-interview-pluginweek-repub
 ---
 
 ## Summary
@@ -88,10 +91,10 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - First release: ARP 2600 V first released October 2004 (Arturia press release).
 - Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
-- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
-- Industry use set to "not yet checked" until the used-by search is done.
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad
