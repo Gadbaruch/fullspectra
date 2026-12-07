@@ -39,7 +39,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-djmfilter/interface.webp
+    alt: "DJM Filter interface: LP/HP filter knob with drive and resonance"
+    source: "Image: Xfer Records"
+    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resource bmp00128.png), extracted 2026-12-07 at Gad's request; Xfer publishes no screenshot or manual; shown at 2x"
 demos:
   - title: "Taking a look at the DJM Filter by Xfer"
     youtube_id: "Y8zH0ub5-m8"
@@ -69,10 +73,12 @@ A free one-knob DJ filter in the style of club mixer filters: turn left for low-
 
 ## Missing / to check
 - First release and last update unknown; "2016" is the age of the earliest KVR forum threads seen in search (not read). Low confidence: please confirm or reject.
-- No reviews or mentions found; no images on Xfer's page.
+- Images: the interface graphic from the official installer (no screenshot or manual published).
+- No reviews or mentions found.
 - The freeware page spells it "DFMFilter" in one line; product is DJMFilter.
 - Consider whether a one-knob freebie this thin is worth listing.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under EQ & filter: it is a DJ-style HP/LP filter.
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image added from the official installer's interface graphics

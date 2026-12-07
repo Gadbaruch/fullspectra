@@ -38,7 +38,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-ott/interface.webp
+    alt: "OTT interface background: depth, time and gain row, the three-band display and upward/downward controls (sliders not drawn)"
+    source: "Image: Xfer Records"
+    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resource bmp00128.png), extracted 2026-12-07 at Gad's request; Xfer publishes no screenshot or manual; shown at 2x"
 demos:
   - title: "Getting started with the OTT plug-in (3 tips you need to know)"
     youtube_id: "0kxQjMyzSyE"
@@ -115,7 +119,7 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 (none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
 
 ## Missing / to check
-- Images: the freeware page has no product images; none added. Ask Xfer or skip.
+- Images: the interface background graphic from the official installer; its sliders are separate graphics, so a full screenshot would be better.
 - Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
 - MusicRadar explainer and Attack round-up dates not recorded.
 - Reddit not searched (blocked for research tools).
@@ -123,3 +127,4 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image added from the official installer's interface graphics
