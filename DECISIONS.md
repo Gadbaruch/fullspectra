@@ -6,7 +6,7 @@ Newest first. Each entry: what, why, how to undo.
 Gad: don't list packs, Max for Live devices or factory plugins that only work in one product (Max patches, Reaktor, Kontakt…); link the platform from the host's listing instead.
 - **Rule** in the brief (Taxonomy placement rules + Hard rules), the skill and `docs/listing-schema.md` (scope addendum, no version bump). Test: usable without one particular product? If not, it's an add-on.
 - **Applied to Ableton:** 12 drafts dropped (Operator, Wavetable, Drift, Meld, Roar, Hybrid Reverb, Echo, Sampler, Granulator III, Inspired by Nature, Max for Live, Extensions SDK). `ableton-live` now links to Max for Live, Packs, Extensions SDK and the built-in devices by edition.
-- **Open:** Kontakt-only libraries on other branches (e.g. 18 Spitfire drafts that run in Kontakt / Kontakt Player) fall under the rule as written; Gad to confirm before they're dropped.
+- **Kontakt libraries count too** (Gad, 7 Dec 2026: "Yes, drop them"): the 18 Spitfire drafts that run in Kontakt / Kontakt Player are dropped on the Spitfire branch; anything that also ships as its own plug-in stays.
 - *Undo:* revert this commit; the dropped drafts are in git history (commits e0a9737, 9a3aef9).
 
 ## 2026-12-06 — No server: static site + two free form services
