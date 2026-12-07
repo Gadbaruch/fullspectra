@@ -1,0 +1,122 @@
+---
+schema_version: 11
+name: "bx_aura"
+slug: brainworx-bx-aura
+developer: "Brainworx"
+developer_note: "German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)"
+category: effects/reverb
+platforms: [macOS, Windows]
+platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/AudioSuite · activated with a Plugin Alliance account"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_model: paid
+price_note: "List price $99 (plugin-alliance.com, 7 Dec 2026; on sale for $29.99 that day)"
+difficulty: intermediate
+difficulty_reason: "Five algorithms and many shaping controls."
+first_release: "2024-06"
+first_release_confidence: high
+last_update: "2024-09"
+last_update_note: "Version 1.1.0 (23 Sep 2024, Plugin Alliance version history)"
+added: 2026-12-07
+keywords:
+  - k: spacey
+    why: "Five reverb algorithms from realistic rooms to unreal spaces."
+  - k: lush
+    why: "Long modulated tails."
+  - k: experimental
+    why: "Modulation and shaping go past realistic reverb."
+tags: []
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.plugin-alliance.com/products/bx_aura
+stores: []
+links:
+  - label: "Developer"
+    url: https://www.plugin-alliance.com/products/bx_aura
+  - label: "Manual (PDF)"
+    url: https://files.plugin-alliance.com/products/bx_aura/bx_aura_manual.pdf
+images:
+  - src: /images/tools/brainworx-bx-aura/ui.webp
+    alt: "bx_aura interface"
+    source: "Image: Plugin Alliance"
+    permission: "official store product page, https://www.plugin-alliance.com/products/bx_aura, downloaded 2026-12-07"
+demos:
+  - title: "Brainworx bx_aura - Trailer | Plugin Alliance"
+    youtube_id: "qnyxkqQ6Ty4"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "Brainworx bx_aura - Walkthrough | Plugin Alliance"
+    youtube_id: "_isAXAylhQA"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "The ONLY reverb you'll ever need? Brainworx BX_Aura reverb"
+    youtube_id: "cSQD1LwD8zc"
+    source: "Audio Toolshed (YouTube)"
+    official: false
+  - title: "bx_aura Reverb by Brainworx (No Talking)"
+    youtube_id: "eBnzHcHDH00"
+    source: "Elektronick Musick (YouTube)"
+    official: false
+  - title: "BRAINWORX BX AURA - REVERB DEFINED???"
+    youtube_id: "2IfvPwYu8Y8"
+    source: "Studio Life (YouTube)"
+    official: false
+  - title: "Brainworx bx_aura | How to use - How it sounds - Walkthrough (no talking) The best creative Reverb?"
+    youtube_id: "4HPDVzoN4ls"
+    source: "Colorful Tones Studio (YouTube)"
+    official: false
+  - title: "Best Hall Reverb - bx_aura"
+    youtube_id: "nAZ1bgu0mA8"
+    source: "Pro Tools Tutorials with WTLMix Academy (YouTube)"
+    official: false
+    kind: short
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Brainworx unveil bx_aura"
+    url: https://www.soundonsound.com/news/brainworx-unveil-bxaura
+    date: "2024-08"
+    note: "Launch news."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.plugin-alliance.com/hc/en-us
+      note: "Plugin Alliance help centre (linked from plugin-alliance.com)"
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@PluginAllianceTV/
+    - label: Instagram
+      url: https://www.instagram.com/pluginalliance/
+    - label: Facebook
+      url: https://www.facebook.com/pluginalliance
+used_by: []
+---
+
+## Summary
+A creative reverb with five algorithms and controls for shaping the tail over time and across the stereo field, from natural rooms to large, unnatural spaces.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
+- Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
+- No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
+- 2026-12-07 filed under effects/reverb: plugin-alliance.com lists it as a reverb
