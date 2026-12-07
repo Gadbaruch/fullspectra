@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Samplers 2]"
 slug: fixture-instruments-sample-based-samplers-2
-developer: "[Developer D]"
+developer: "[Developer P]"
 category: instruments/sample-based/samplers
-platforms: ["macOS"]
-formats: ["AUv3","Standalone"]
-price_usd: 19
+platforms: ["Linux","Windows","macOS"]
+formats: ["LV2","VST3","AU","AAX"]
+price_usd: 29
 price_model: paid
 difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2025-09"
-last_update: "2026"
-added: 2026-08-22
+first_release: "2007-08"
+last_update: "2007"
+added: 2026-08-04
 keywords:
-  - { k: aggressive, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
   - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

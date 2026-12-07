@@ -3,22 +3,20 @@ schema_version: 8
 fixture: true
 name: "[Analog-style 1]"
 slug: fixture-instruments-synths-analog-style-1
-developer: "[Developer T]"
+developer: "[Developer J]"
 category: instruments/synths/analog-style
-platforms: ["iOS"]
-formats: ["AAX","AU","VST3"]
-price_usd: 199
-price_model: subscription
+platforms: ["Windows"]
+formats: ["AU","VST3","LV2"]
+price_usd: 19
+price_model: paid
 difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2018-07"
-last_update: "2023"
-added: 2026-06-06
+first_release: "2019-12"
+last_update: "2019"
+added: 2026-12-18
 keywords:
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
   - { k: aggressive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

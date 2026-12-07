@@ -3,22 +3,20 @@ schema_version: 8
 fixture: true
 name: "[Pitch & vocal 3]"
 slug: fixture-effects-pitch-vocal-3
-developer: "[Developer L]"
+developer: "[Developer Y]"
 category: effects/pitch-vocal
-platforms: ["macOS","Windows"]
-formats: ["AAX","VST3"]
-price_usd: 19
-price_model: paid
-difficulty: intermediate
+platforms: ["iOS"]
+formats: ["VST3","AU"]
+price_usd: 499
+price_model: subscription
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2024-11"
+first_release: "2020-02"
 last_update: "2026"
-added: 2026-08-08
+added: 2026-08-17
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: dark, why: "[Why this keyword fits.]" }
   - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
   - { k: transparent, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

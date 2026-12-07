@@ -5,19 +5,20 @@ name: "[Modular synths 2]"
 slug: fixture-instruments-synths-modular-synths-2
 developer: "[Developer P]"
 category: instruments/synths/modular-synths
-platforms: ["Windows","macOS"]
-formats: ["VST3","AU","LV2"]
-price_usd: 149
+platforms: ["macOS"]
+formats: ["VST3","AU"]
+price_usd: 599
 price_model: paid
-difficulty: beginner
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-05"
-last_update: "2024"
-added: 2026-01-24
+first_release: "2005-12"
+last_update: "2006"
+added: 2026-12-05
 keywords:
+  - { k: warm, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

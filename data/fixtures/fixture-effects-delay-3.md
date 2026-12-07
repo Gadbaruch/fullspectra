@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Delay 3]"
 slug: fixture-effects-delay-3
-developer: "[Developer R]"
+developer: "[Developer K]"
 category: effects/delay
-platforms: ["iOS"]
-formats: ["AAX","CLAP","AU","LV2"]
-price_usd: 0
-price_model: free
-difficulty: intermediate
+platforms: ["Windows"]
+formats: ["LV2","CLAP","AAX","AU"]
+price_usd: 39
+price_model: paid
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2010-01"
-last_update: "2017"
-added: 2026-09-01
+first_release: "2020-12"
+last_update: "2026"
+added: 2026-10-15
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: bright, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
+  - { k: dark, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

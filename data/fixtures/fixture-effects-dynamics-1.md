@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Dynamics 1]"
 slug: fixture-effects-dynamics-1
-developer: "[Developer P]"
+developer: "[Developer X]"
 category: effects/dynamics
-platforms: ["Linux","Windows","macOS"]
-formats: ["VST3"]
-price_usd: 19
-price_model: paid
-difficulty: expert
+platforms: ["macOS","Windows","Linux"]
+formats: ["LV2","AAX","AU"]
+price_usd: 29
+price_model: subscription
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2017-09"
-last_update: "2020"
-added: 2026-06-09
+first_release: "2012-06"
+last_update: "2015"
+added: 2026-02-08
 keywords:
+  - { k: glitchy, why: "[Why this keyword fits.]" }
   - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: transparent, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high
