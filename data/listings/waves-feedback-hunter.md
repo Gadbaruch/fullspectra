@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Removes feedback without changing the mix."
-  - k: automatic
-    why: "Finds and suppresses feedback automatically."
+  - k: bright
+    why: "Lets monitors and PA run louder and clearer before they ring."
   - k: cold
     why: "Technical live tool."
 industry_use: "none found"
@@ -84,7 +84,7 @@ Fast feedback elimination for stage monitors and PA: quick setup and one-click d
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: live-sound tool (notch EQ), filed under EQ & filter.

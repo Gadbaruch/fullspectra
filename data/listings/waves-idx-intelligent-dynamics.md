@@ -23,8 +23,8 @@ keywords:
     why: "Frequency-dependent compression that keeps tone."
   - k: bright
     why: "Adds punch and focus."
-  - k: automatic
-    why: "Optimises energy with one knob."
+  - k: cold
+    why: "Clean, frequency-dependent compression with no analogue colour."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -100,7 +100,7 @@ A one-knob, frequency-dependent compressor that 'optimises' a track's energy for
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2024-11 (first web-archive capture of the current waves.com product page); launch news not found

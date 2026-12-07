@@ -23,8 +23,8 @@ keywords:
     why: "Levels without obvious pumping."
   - k: bright
     why: "Upward compression brings out detail."
-  - k: automatic
-    why: "A leveller that rides overall level."
+  - k: cold
+    why: "A clean, digital leveller rather than a coloured compressor."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -96,7 +96,7 @@ A four-way dynamics processor combining high-level compression, low-level (upwar
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sonic State news: 'AES06: Turn it up to the Maxx (announced at AES, 6 Oct 2006)'

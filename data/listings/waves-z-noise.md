@@ -23,8 +23,8 @@ keywords:
     why: "Transient-preserving noise reduction."
   - k: cold
     why: "Technical restoration."
-  - k: detailed
-    why: "Higher low-frequency resolution."
+  - k: bright
+    why: "Clears hiss so the source's top end sits cleaner."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -88,7 +88,7 @@ Noise reduction for music with real-time noise profiling, transient preservation
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: restoration; filed under Spectral & granular.

@@ -23,8 +23,8 @@ keywords:
     why: "Surgical sibilance reduction."
   - k: bright
     why: "Keeps sparkle while removing harshness."
-  - k: detailed
-    why: "Extensive visual feedback."
+  - k: cold
+    why: "Clinical, surgical sibilance control."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -88,7 +88,7 @@ A modern de-esser with extensive visual feedback, reducing sibilance surgically 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by Aug 2003 (Sound On Sound review of Renaissance Maxx, which includes Renaissance Collection 2)

@@ -23,8 +23,8 @@ keywords:
     why: "Natural-sounding dialogue cleanup."
   - k: cold
     why: "Clinical, precise neural-network processing."
-  - k: detailed
-    why: "Multiband control over what is removed."
+  - k: bright
+    why: "Strips noise and room to leave a dry, clear, forward voice."
 tags: [ai]
 industry_use: "none found"
 risk_label: none
@@ -93,7 +93,7 @@ The advanced version of Clarity Vx: real-time, automatable AI noise reduction fo
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: filed under Pitch & vocal (voice clean-up).

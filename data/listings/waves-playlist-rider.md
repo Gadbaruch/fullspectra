@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Balances levels non-destructively."
-  - k: automatic
-    why: "Adjusts multiple sources' volume in real time."
+  - k: bright
+    why: "Keeps voices forward and intelligible against music and clips."
   - k: cold
     why: "Utilitarian broadcast-style levelling."
 industry_use: "none found"
@@ -92,7 +92,7 @@ A volume management plugin that balances multiple sources (host, guests, music, 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: a level rider, filed under Dynamics.

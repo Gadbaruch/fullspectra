@@ -23,8 +23,8 @@ keywords:
     why: "Targets resonances while keeping the vocal natural."
   - k: bright
     why: "Clears up vocals for a smooth top end."
-  - k: automatic
-    why: "Smart engine analyses 2,000 bands."
+  - k: warm
+    why: "Tames harsh resonances for a smoother vocal top end."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -105,7 +105,7 @@ Smart EQ and dynamics for vocals: with 2,000 analysis bands it finds and tames p
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves release Silk Vocal'

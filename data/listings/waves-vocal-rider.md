@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Rides levels like a fader, without compression artefacts."
-  - k: automatic
-    why: "Adjusts vocal level automatically, writing DAW automation."
+  - k: cold
+    why: "Rides level without adding any tone of its own."
   - k: bright
     why: "Keeps quiet syllables up front in the mix."
 industry_use: "used by notable artists"
@@ -112,7 +112,7 @@ Automatic vocal level riding: it moves the vocal's gain up and down against a ta
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Filed under Dynamics (automatic gain riding).

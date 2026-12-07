@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Fixes phase without changing tone."
-  - k: detailed
-    why: "Waveform display and phase-shift filters."
+  - k: warm
+    why: "Aligning multi-miked sources restores low end lost to phase cancellation."
   - k: cold
     why: "Technical correction tool."
 industry_use: "none found"
@@ -105,7 +105,7 @@ A phase correction tool for aligning multi-miked recordings (kick in/out, snare 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: phase alignment; filed under EQ & filter (all-pass/phase-shift filters).

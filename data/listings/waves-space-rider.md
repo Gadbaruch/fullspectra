@@ -23,8 +23,8 @@ keywords:
     why: "Reverb, delay and chorus."
   - k: spacey
     why: "Dynamic spatial effects."
-  - k: automatic
-    why: "The Rider automates effects in real time."
+  - k: experimental
+    why: "The Rider moves reverb, delay and chorus with the performance instead of sitting static."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -110,7 +110,7 @@ A spatial effects suite combining reverb, delay and chorus with a dynamic Rider 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'NAMM 2024: Waves Space Rider plug-in'

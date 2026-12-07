@@ -21,10 +21,10 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Reduces breaths while leaving words untouched."
-  - k: automatic
-    why: "Finds breaths automatically."
-  - k: detailed
-    why: "Separate breath output for editing."
+  - k: cold
+    why: "Leaves voice tracks dry and clean, with breaths pulled down."
+  - k: bright
+    why: "With breaths reduced, the voice sits clearer and more forward."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -92,8 +92,7 @@ Automatically detects and reduces breath sounds in vocals and narration, with th
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year

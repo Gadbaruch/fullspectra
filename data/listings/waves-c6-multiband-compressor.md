@@ -23,8 +23,8 @@ keywords:
     why: "Surgical frequency-specific dynamics."
   - k: bright
     why: "Dynamic EQ for de-essing and presence."
-  - k: detailed
-    why: "Six bands with individual control."
+  - k: cold
+    why: "Clean, surgical band and resonance control rather than colour."
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
@@ -111,7 +111,7 @@ A six-band multiband dynamics processor: four crossover bands plus two floating 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sonic State news: 'Waves unveils new multiband compressor (press release 21 Sep 2010)'

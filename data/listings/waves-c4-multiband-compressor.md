@@ -23,8 +23,8 @@ keywords:
     why: "Controls frequency-specific dynamics cleanly."
   - k: bright
     why: "Dynamic EQ to lift or tame specific bands."
-  - k: detailed
-    why: "Four fully adjustable bands."
+  - k: cold
+    why: "Clean band-by-band control rather than colour."
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
@@ -107,7 +107,7 @@ A four-band multiband dynamics processor with up and down expansion, limiting an
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year

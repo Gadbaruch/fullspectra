@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Clean graphic EQ curves."
-  - k: detailed
-    why: "30 ISO bands plus floating bell."
+  - k: bright
+    why: "Used to brighten or tame a mix or PA band by band."
   - k: cold
     why: "Technical, precise tone shaping."
 industry_use: "none found"
@@ -88,7 +88,7 @@ A graphic equaliser with 30 ISO bands in two filter designs (classic and modern)
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year

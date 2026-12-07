@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Surgical notches that remove only feedback."
-  - k: automatic
-    why: "Identifies feedback frequencies."
+  - k: bright
+    why: "Lets monitors and PA run louder and clearer before they ring."
   - k: cold
     why: "Technical live tool."
 industry_use: "none found"
@@ -92,7 +92,7 @@ Automatic feedback suppression for live sound: it identifies the frequencies tha
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: live-sound tool (notch EQ), filed under EQ & filter.
