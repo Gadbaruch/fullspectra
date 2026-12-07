@@ -2,10 +2,14 @@
 // Logo weight runs from heavy on the left to thin on the right, one weight step per letter.
 const LOGO = 'FULLSPECTRA';
 const W = [800, 800, 700, 700, 600, 500, 500, 400, 300, 200, 200];
+// Manrope stops at 800, so the first letters get an extra outline (clipped to the gradient like the fill)
+// and a little room so they don't touch.
+const STROKE = [1.4, 1.1, 0.8, 0.5, 0.3, 0, 0, 0, 0, 0, 0];
+const letter = (i: number) => `font-weight:${W[i]}` + (STROKE[i] ? `;-webkit-text-stroke:${STROKE[i]}px transparent;margin-right:${STROKE[i]}px` : '');
 ---
 <header class="site-header">
   <div class="wrap head-inner">
-    <a href="/" aria-label="Fullspectra home" class="logo-link"><span class="logo">{[...LOGO].map((ch, i) => <span style={`font-weight:${W[i]}`}>{ch}</span>)}</span></a>
+    <a href="/" aria-label="Fullspectra home" class="logo-link"><span class="logo">{[...LOGO].map((ch, i) => <span style={letter(i)}>{ch}</span>)}</span></a>
     <span class="tagline">All the music software, organised for humans.</span>
     <div class="head-actions">
       <div class="cur-switch" role="group" aria-label="Currency">
