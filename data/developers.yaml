@@ -735,6 +735,15 @@ soundtrap:
   about: Browser-based collaborative music studio.
   checked: false
 
+spitfire-audio:
+  name: Spitfire Audio
+  site: https://www.spitfireaudio.com/
+  kind: company
+  founded: 2008
+  based: London, UK
+  about: Orchestral and cinematic sample libraries; part of Splice since April 2025.
+  checked: false
+
 spl:
   name: SPL
   site: https://spl.audio/

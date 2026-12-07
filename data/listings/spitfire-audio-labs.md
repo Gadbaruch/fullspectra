@@ -4,7 +4,7 @@ name: "LABS"
 slug: spitfire-audio-labs
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/orchestral
+category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "Runs in Splice INSTRUMENT (free plug-in and standalone app; free Splice account needed, no subscription) · macOS 12+, Windows 10+"
 formats: [VST3, AU, AAX, Standalone]
