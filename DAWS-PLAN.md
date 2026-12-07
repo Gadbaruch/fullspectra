@@ -1,0 +1,96 @@
+# Workstations DAW shelves — working plan
+
+Side session for Gad, 7 Dec 2026, branch `claude/listings-daws-5afe52`. DAW-batch-only file; delete or archive once the drafts are approved.
+
+Scope: the four DAW-type shelves of Workstations (`full-daws`, `browser-daws`, `new-experimental`, `plugin-hosts`), one listing per product (editions, mobile versions and prices go in the listing), `status: draft`, schema v11.
+Already in `data/listings/` and skipped: none of these products existed when this plan was written.
+Skipped on purpose: grooveboxes, live/looping and modular/patching apps (other shelves), audio editors (Utilities), DJ software.
+
+Shelf choice follows the developer's own description (schema v11) plus the taxonomy's sample products: trackers and young/unusual DAWs go to `new-experimental` (Renoise, Zrythm and Ossia Score are its sample products), mainstream timeline DAWs to `full-daws`.
+
+Sources: developer sites (product, pricing, release notes, press pages), official app stores, independent reviews (SOS, MusicRadar, MusicTech, Gearnews, CDM, BPB…), YouTube (oEmbed-checked), SOS Inside Track / developer artist pages for used-by.
+Images: developer sites or official store pages only, converted to WebP, credited "Image: <developer>".
+
+## Full DAWs (`workstations/full-daws`)
+
+| Listing | Slug | Status |
+|---|---|---|
+| Ableton Live | ableton-live | todo |
+| Logic Pro (Mac + iPad) | apple-logic-pro | todo |
+| GarageBand (Mac + iOS) | apple-garageband | todo |
+| FL Studio | image-line-fl-studio | todo |
+| Bitwig Studio | bitwig-studio | todo |
+| Cubase | steinberg-cubase | todo |
+| Nuendo | steinberg-nuendo | todo |
+| Cubasis | steinberg-cubasis | todo |
+| Pro Tools | avid-pro-tools | todo |
+| Fender Studio Pro (formerly Studio One) | fender-studio-pro | todo |
+| Reaper | cockos-reaper | todo |
+| Reason | reason-studios-reason | todo |
+| Ardour | ardour | todo |
+| Mixbus | harrison-mixbus | todo |
+| LMMS | lmms | todo |
+| Cakewalk Sonar | bandlab-cakewalk-sonar | todo |
+| Digital Performer | motu-digital-performer | todo |
+| LUNA | universal-audio-luna | todo |
+| Waveform | tracktion-waveform | todo |
+| Mixcraft | acoustica-mixcraft | todo |
+| n-Track Studio | n-track-studio | todo |
+| MuLab | mutools-mulab | todo |
+| NanoStudio 2 | blip-interactive-nanostudio-2 | todo |
+| Audio Evolution Mobile Studio | extreamsd-audio-evolution-mobile | todo |
+
+## New & experimental (`workstations/new-experimental`)
+
+| Listing | Slug | Status |
+|---|---|---|
+| Renoise | renoise | todo |
+| Zrythm | zrythm | todo |
+| ossia score | ossia-score | todo |
+| SunVox | sunvox | todo |
+| OpenMPT | openmpt | todo |
+| Furnace | furnace | todo |
+| MilkyTracker | milkytracker | todo |
+| Radium | radium | todo |
+| Helio | helio | todo |
+
+## Browser DAWs (`workstations/browser-daws`)
+
+| Listing | Slug | Status |
+|---|---|---|
+| BandLab | bandlab | todo |
+| Soundtrap | soundtrap | todo |
+| Amped Studio | amped-studio | todo |
+| openDAW | opendaw | todo |
+| Audiotool | audiotool | todo |
+| Soundation | soundation | todo |
+| BeepBox | beepbox | todo |
+| Signal | signal-midi-sequencer | todo |
+
+## Plugin hosts (`workstations/plugin-hosts`)
+
+| Listing | Slug | Status |
+|---|---|---|
+| Gig Performer | deskew-gig-performer | todo |
+| Cantabile | cantabile | todo |
+| Element | kushview-element | todo |
+| PatchWork | blue-cat-patchwork | todo |
+| MainStage | apple-mainstage | todo |
+| Carla | carla | todo |
+| AUM | kymatica-aum | todo |
+| Camelot Pro | audio-modeling-camelot-pro | todo |
+| Unify | pluginguru-unify | todo |
+| SuperRack | waves-superrack | todo |
+| Metaplugin | ddmf-metaplugin | todo |
+
+## Decisions and open questions
+- One listing per product: Logic Pro and GarageBand cover Mac and iPad/iPhone (same name, same developer); FL Studio Mobile, Ableton Note, Cubasis stay separate (different names / products).
+- Cakewalk Sonar covers the paid tiers; Cakewalk Next and the discontinued free Cakewalk by BandLab are mentioned in notes.
+- Taxonomy proposals go to the final report, not into `data/taxonomy.json`.
+
+## Progress
+- [ ] full-daws
+- [ ] new-experimental
+- [ ] browser-daws
+- [ ] plugin-hosts
+- [ ] build passes, report sent
