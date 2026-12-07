@@ -40,9 +40,9 @@ links:
     url: https://xferrecords.com/freeware
 images:
   - src: /images/tools/xfer-ott/interface.webp
-    alt: "OTT interface background: depth, time and gain row, the three-band display and upward/downward controls (sliders not drawn)"
+    alt: "OTT interface: depth, time, in gain and out gain knobs, the three-band display and upward/downward knobs"
     source: "Image: Xfer Records"
-    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resource bmp00128.png), extracted 2026-12-07 at Gad's request; Xfer publishes no screenshot or manual; shown at 2x"
+    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resources bmp00128.png faceplate, bmp00130.png knob, bmp00131.png value arc), extracted 2026-12-07 and composited at Gad's request: the six knobs placed on the faceplate at their factory defaults; the code-drawn band meters and value readouts are not shown; Xfer publishes no screenshot or manual; shown at 2x"
 demos:
   - title: "Getting started with the OTT plug-in (3 tips you need to know)"
     youtube_id: "0kxQjMyzSyE"
@@ -119,7 +119,7 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 (none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
 
 ## Missing / to check
-- Images: the interface background graphic from the official installer; its sliders are separate graphics, so a full screenshot would be better.
+- Images: composited from the official installer's interface graphics (faceplate plus knobs at default values); the band meters and readouts are drawn by the plugin's code and are missing, so a real screenshot would be better.
 - Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
 - MusicRadar explainer and Attack round-up dates not recorded.
 - Reddit not searched (blocked for research tools).
@@ -128,3 +128,4 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-07 interface image added from the official installer's interface graphics
+- 2026-12-07 image redone: knobs composited onto the faceplate from the installer's own graphics (Gad)
