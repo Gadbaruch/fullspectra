@@ -6,10 +6,13 @@ export interface SubShelf { slug: string; name: string; description: string; int
 export interface Shelf { slug: string; name: string; description: string; intro?: string; sub_shelves: SubShelf[] }
 export interface Category {
   key: CatKey; slug: string; name: string; accent: string;
-  card_description: string; intro: string; hint: string; feels: string[]; shelves: Shelf[];
+  card_description: string; intro: string; hint: string; shelves: Shelf[];
 }
 
 export const categories = (raw as { categories: Category[] }).categories;
+
+/** The one shared Feels vocabulary. Any listing may use any of them; pages show the ones their tools use. */
+export const FEELS: readonly string[] = (raw as { feels: string[] }).feels;
 
 /** Top-level URL segments that a category slug must never take. */
 export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'developers', 'rss.xml', 'sitemap.xml'];

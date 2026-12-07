@@ -1,5 +1,46 @@
 {
   "note": "Taxonomy v11 (schema v8). `slug` fields are permanent URL segments: change a name freely, change a slug only with a redirect. Counts and card images are computed from listings at build time; `sample_*` fields are legacy placeholders and are ignored by the site.",
+  "feels": [
+    "aggressive",
+    "automatic",
+    "bright",
+    "chaotic",
+    "cheap-but-special",
+    "cold",
+    "collaborative",
+    "dark",
+    "detailed",
+    "educational",
+    "evolving",
+    "experimental",
+    "generative",
+    "glassy",
+    "glitchy",
+    "gritty",
+    "hands-on",
+    "hardware-like",
+    "high-level",
+    "immersive",
+    "lightweight",
+    "linear",
+    "live",
+    "lo-fi",
+    "loop-based",
+    "low-level",
+    "lush",
+    "meditative",
+    "minimal",
+    "modular",
+    "playful",
+    "real-time",
+    "realistic",
+    "social",
+    "spacey",
+    "transparent",
+    "vintage",
+    "visual",
+    "warm"
+  ],
   "categories": [
     {
       "key": "ws",
@@ -9,18 +50,6 @@
       "card_description": "DAWs, plugin hosts, loopers and patching environments.",
       "intro": "The places where tracks get built: full DAWs, browser DAWs, plugin hosts, live loopers and modular patching environments. Filter by platform to see what runs on your setup.",
       "hint": "Filter by platform to see what runs on your setup.",
-      "feels": [
-        "playful",
-        "minimal",
-        "modular",
-        "experimental",
-        "loop-based",
-        "collaborative",
-        "immersive",
-        "linear",
-        "generative",
-        "hardware-like"
-      ],
       "shelves": [
         {
           "slug": "full-daws",
@@ -193,20 +222,6 @@
       "card_description": "Synths, samplers, drum machines and modelled instruments.",
       "intro": "Everything that turns MIDI into sound: synths, sample-based instruments, drums, hybrids and experiments. Use Feels to separate the realistic from the characterful.",
       "hint": "Use Feels to separate the realistic from the characterful.",
-      "feels": [
-        "warm",
-        "cold",
-        "gritty",
-        "lush",
-        "glassy",
-        "aggressive",
-        "vintage",
-        "realistic",
-        "evolving",
-        "lo-fi",
-        "experimental",
-        "playful"
-      ],
       "shelves": [
         {
           "slug": "synths",
@@ -424,21 +439,6 @@
       "card_description": "Audio processors, from clean to wild.",
       "intro": "Tools that shape audio after it is made, from reverb and saturation to spectral processing. Clean, coloured and plain strange options sit on the same shelf.",
       "hint": "Clean, coloured and plain strange options sit on the same shelf.",
-      "feels": [
-        "cold",
-        "spacey",
-        "transparent",
-        "lush",
-        "dark",
-        "bright",
-        "warm",
-        "gritty",
-        "glitchy",
-        "lo-fi",
-        "vintage",
-        "experimental",
-        "cheap-but-special"
-      ],
       "shelves": [
         {
           "slug": "reverb",
@@ -695,18 +695,6 @@
       "card_description": "Meters, routing, MIDI tools, sample tools and stem splitters.",
       "intro": "The helpers around the music: meters, routing, MIDI generators and chord helpers, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
       "hint": "Most of these don’t change your sound, they save time.",
-      "feels": [
-        "minimal",
-        "visual",
-        "automatic",
-        "hands-on",
-        "lightweight",
-        "detailed",
-        "playful",
-        "generative",
-        "evolving",
-        "experimental"
-      ],
       "shelves": [
         {
           "slug": "metering-analysis",
@@ -879,15 +867,6 @@
       "card_description": "Musical toys, games, VR worlds and generative pieces.",
       "intro": "Software made for play and exploration rather than finished tracks: musical toys, music games, VR worlds and generative pieces. Many of them are free and run in the browser.",
       "hint": "Many of them are free and run in the browser.",
-      "feels": [
-        "playful",
-        "generative",
-        "social",
-        "meditative",
-        "chaotic",
-        "immersive",
-        "educational"
-      ],
       "shelves": [
         {
           "slug": "musical-toys",
@@ -997,16 +976,6 @@
       "card_description": "Live coding, audio languages, frameworks and AI models.",
       "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web audio libraries and AI music models. Most are free or open source.",
       "hint": "Most of these are free or open source.",
-      "feels": [
-        "experimental",
-        "generative",
-        "minimal",
-        "live",
-        "real-time",
-        "low-level",
-        "high-level",
-        "playful"
-      ],
       "shelves": [
         {
           "slug": "live-coding",

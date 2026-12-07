@@ -1,7 +1,7 @@
 ---
 import Price from './Price.astro';
 // Filter column + results, at every level of the library.
-// Shelf / sub-shelf (mode 'rows'): Feels, Tags, Price, Level, Runs on, Format · count, sort, tool rows.
+// Shelf / sub-shelf (mode 'rows'): Feels (the ones this page's tools use, most used first), Tags, Price, Level, Runs on, Format · count, sort, tool rows.
 // Home / category (mode 'cards'): Tags, Price, Level, Runs on, Format · the card grid (slot); cards
 // show how many of their tools match, hide at zero, and pass the filters on when clicked.
 // Everything is server-rendered; the script only shows/hides and reorders. Filter state lives in
@@ -14,7 +14,9 @@ import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAG
 
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
 const { items, category, mode = 'rows' } = Astro.props;
-const feels = mode === 'rows' ? (category?.feels ?? []) : [];
+const feelCount = new Map<string, number>();
+if (mode === 'rows') for (const i of items) for (const { k } of i.data.keywords) feelCount.set(k, (feelCount.get(k) ?? 0) + 1);
+const feels = [...feelCount].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k]) => k);
 
 // Format filter: hide Library unless something on this page is a library; hide the group
 // entirely when every tool is a library (Code shelves).

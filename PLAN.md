@@ -15,7 +15,7 @@ _Phase 0 · 6 Dec 2026 · status: **assumptions accepted** — Gad asked me to d
 
 ## 1. The product in 10 lines
 1. Fullspectra is a curated library of music software: DAWs, instruments, effects, utilities, toys and code (incl. AI models).
-2. You browse it two ways: **what a tool is** (Category › Shelf › Sub-shelf, max 3 levels) and **what it feels like** (per-category keywords, "Feels").
+2. You browse it two ways: **what a tool is** (Category › Shelf › Sub-shelf, max 3 levels) and **what it feels like** (one shared keyword list, "Feels").
 3. Each layer is its own grid (Thomann-style); only the bottom layer is a filterable list of tools.
 4. Filters answer "will it work for me?" (Runs on, Format, Price, Level); Feels answer "is it my kind of thing?".
 5. Every listing gathers demos, press mentions, community links, stores and *sourced* "used by" in one page.

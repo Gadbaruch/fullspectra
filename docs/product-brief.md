@@ -18,7 +18,7 @@ Founder and lead curator: Gad (music producer and product builder, Milan).
 - **"Vibe Market"-style marketplaces for vibe-coded apps** keep launching and stalling empty. Fullspectra curates existing tools from day one.
 
 ## Core pillars
-1. **Navigation.** A layered category tree (up to 3 levels), search, general filters and category-specific Feels.
+1. **Navigation.** A layered category tree (up to 3 levels), search, general filters and Feels.
 2. **Connectivity.** Every entry links demos, reviews, community links (Discord, forums), developer pages and sourced "used by" info. No switching tabs.
 3. **New & weird feed.** Vibe-coded tools, free releases, browser tools, musical toys, new DAWs, code and AI tools, and the old classics. Also sent as the weekly newsletter.
 
@@ -60,7 +60,7 @@ See `docs/design-spec.md` for tokens and components. Summary:
 
 ### Shelf list (bottom layer)
 - **Left column: filters**, fixed, Thomann-style, on shelf and sub-shelf pages only (not on the home or category grids):
-  1. **Feels** (category-specific keyword chips)
+  1. **Feels** (keyword chips: the Feels the tools on that page use, most used first)
   2. **Price** range slider (Free · $25 · $50 · $100 · $250 · $500+), teal → purple
   3. **Level** range slider (Beginner → Expert), green → yellow → red
   4. **Runs on** checkboxes (macOS, Windows, Linux, iOS, Android, Web browser, VR)
@@ -98,7 +98,7 @@ Placement rules:
 Runs on, Format, Price (slider over actual price; price model stays in data, maybe a filter later), Level (slider). DAW / "my setup" filter deferred.
 
 ### Feels ("Is it my kind of thing?")
-- 3–6 keywords per product, chosen from a **per-category keyword set** (drafts in `data/taxonomy.json`).
+- 3–6 keywords per product, chosen from **one shared Feels list** (`feels` in `data/taxonomy.json`). Any feel can fit any category: playful can describe a synth, an effect, a DAW or a toy. A shelf's filter column shows only the Feels its tools use.
 - **No quality words** (pro, pristine, premium, best…): every keyword must be something a user could legitimately not want.
 - Keyword results stay **grouped by category**, never one mixed list.
 - Master keyword list with synonyms, definitions and the categories each keyword is valid in; drop keywords that cover more than ~30% of a category.

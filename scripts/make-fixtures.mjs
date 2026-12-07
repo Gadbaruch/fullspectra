@@ -19,6 +19,16 @@ const some = (a, min, max) => {
 const DESKTOP = ['macOS', 'Windows', 'Linux'];
 const PLUGIN_FMT = ['VST3', 'AU', 'AAX', 'CLAP', 'LV2'];
 const PRICES = [0, 0, 9, 19, 29, 39, 49, 69, 99, 149, 199, 299, 499, 599];
+// Fixture keywords per category (the old per-category Feels sets), so fixture shelves look plausible.
+// Real listings may use any word from the shared list in data/taxonomy.json.
+const FIXTURE_FEELS = {
+  ws: ['playful', 'minimal', 'modular', 'experimental', 'loop-based', 'collaborative', 'immersive', 'linear', 'generative', 'hardware-like'],
+  in: ['warm', 'cold', 'gritty', 'lush', 'glassy', 'aggressive', 'vintage', 'realistic', 'evolving', 'lo-fi', 'experimental', 'playful'],
+  fx: ['cold', 'spacey', 'transparent', 'lush', 'dark', 'bright', 'warm', 'gritty', 'glitchy', 'lo-fi', 'vintage', 'experimental', 'cheap-but-special'],
+  ut: ['minimal', 'visual', 'automatic', 'hands-on', 'lightweight', 'detailed'],
+  ty: ['playful', 'generative', 'social', 'meditative', 'chaotic', 'immersive', 'educational'],
+  co: ['experimental', 'generative', 'minimal', 'live', 'real-time', 'low-level', 'high-level', 'playful'],
+};
 const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'];
 
 function profile(cat, shelf) {
@@ -46,7 +56,7 @@ for (const cat of tax.categories) {
         const free = cat.key === 'co' || rnd() < 0.2;
         const price = free ? 0 : pick(PRICES.filter(Boolean));
         const model = cat.key === 'co' ? 'open-source' : free ? 'free' : pick(['paid', 'paid', 'paid', 'subscription']);
-        const kws = some(cat.feels, 3, 5);
+        const kws = some(FIXTURE_FEELS[cat.key], 3, 5);
         const { platforms, formats } = profile(cat, shelf.slug);
         const y = 2005 + Math.floor(rnd() * 21);
         const m = String(1 + Math.floor(rnd() * 12)).padStart(2, '0');

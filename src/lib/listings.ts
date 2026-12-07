@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
 import { devSlug } from './filter-core';
-import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
+import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
 
@@ -21,9 +21,8 @@ export async function getListings(): Promise<Listing[]> {
     if (seen.has(d.slug)) throw new Error(`listings: duplicate slug "${d.slug}" in ${e.id} and ${seen.get(d.slug)}`);
     seen.set(d.slug, e.id);
     if (!d.fixture && d.schema_version < CURRENT_SCHEMA) warnings.push(`${e.id}: schema_version ${d.schema_version} < ${CURRENT_SCHEMA} (needs backfill)`);
-    const cat = resolvePath(d.category)!.category;
-    const off = d.keywords.map((k) => k.k).filter((k) => !cat.feels.includes(k));
-    if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in ${cat.name} Feels: ${off.join(', ')}`);
+    const off = d.keywords.map((k) => k.k).filter((k) => !FEELS.includes(k));
+    if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in the Feels list: ${off.join(', ')}`);
   }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;

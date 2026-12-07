@@ -8,7 +8,7 @@ I'm Gad, a music producer and product builder in Milan: founder and lead curator
 1. `docs/product-brief.md` — product, taxonomy, page structure, rules. Source of truth.
 2. `docs/design-spec.md` — tokens, components, layouts, mobile behaviour.
 3. `reference/mockup-main.dc.html` — the approved interactive prototype (layers: home → category → shelf → sub-shelf → listing). It's a design-canvas component: read its markup, CSS and the `renderVals()` logic for exact values and behaviour; don't run it. Live version: https://claude.ai/artifact/LcZ3qqYZYq8QczPGaRQ82t (I can share screenshots).
-4. `data/taxonomy.json` — the category tree with descriptions, intros, sample counts, sample top products and per-category Feels.
+4. `data/taxonomy.json` — the category tree with descriptions, intros, sample counts, sample top products and the shared Feels list.
 5. `data/listings/*.md` — two real approved listings (PatchWorld, Jambl). This is the content format: Markdown + YAML frontmatter.
 6. `docs/listing-schema.md` — listing versions and backfill rules (current: v7).
 7. `skills/music-tool-listing.md` — the curation agent's process (how listings are researched). Context only; you don't build the agent now.
