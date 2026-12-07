@@ -339,6 +339,14 @@ distrho:
   about: Open-source audio project led by Filipe Coelho (falkTX), also behind Carla and Cardinal.
   checked: false
 
+dublive:
+  name: Dublive
+  site: https://dub.live/
+  kind: startup
+  about: Makes dublive, a multiplayer music canvas in open beta; the team isn't named on the site.
+  checked: false
+  source: https://dub.live/terms
+
 elie-gavoty-and-contributors:
   name: Elie Gavoty and contributors
   site: https://renardo.org/
@@ -413,6 +421,16 @@ grame-cncm:
   about: National centre for musical creation; its research department makes Faust, with INRIA co-maintaining parts.
   checked: false
 
+gridsound:
+  name: GridSound
+  site: https://gridsound.com/
+  kind: open-source
+  based: France
+  size: small
+  about: Thomas Tortorini and Melanie Ducani's browser DAW project, built on the Web Audio API since 2016.
+  checked: false
+  source: https://github.com/gridsound/daw/wiki/about
+
 harrison-audio:
   name: Harrison Audio
   site: https://harrisonaudio.com/
@@ -470,6 +488,15 @@ jean-philippe-cote:
   checked: false
   source: https://midi.org/innovation-award/webmidi-js
 
+joao-santos:
+  name: João Santos
+  site: https://drumbit.app/
+  kind: indie
+  size: solo
+  about: Maker of drumbit, a free online drum machine.
+  checked: false
+  source: https://drumbit.app/about/
+
 john-nesky:
   name: John Nesky
   site: https://www.beepbox.co/
@@ -484,6 +511,15 @@ juce-raw-material-software-pace:
   kind: company
   about: Created by Julian Storer; owned by ROLI from 2014 and by PACE Anti-Piracy since 2020.
   checked: false
+
+jummbus:
+  name: Jummbus
+  site: https://jummb.us/
+  kind: indie
+  size: solo
+  about: Developer of JummBox, a modification of BeepBox.
+  checked: false
+  source: https://github.com/jummbus/jummbox
 
 katspaugh-and-contributors:
   name: katspaugh and contributors
@@ -774,6 +810,14 @@ renoise:
   about: Small independent team; also makes the Redux sampler plugin.
   checked: false
 
+riffle:
+  name: Riffle
+  site: https://www.riffle.studio/
+  kind: startup
+  about: riffle, inc. makes riffle, a multiplayer music canvas in the browser.
+  checked: false
+  source: https://www.riffle.studio/
+
 robbert-van-der-helm-and-contributors:
   name: Robbert van der Helm and contributors
   site: https://github.com/robbert-vdh/nih-plug
@@ -815,6 +859,15 @@ sebastien-piquemal-sebpiq:
   size: solo
   about: Independent developer of WebPd; sponsor-funded.
   checked: false
+
+sesh:
+  name: Sesh
+  site: https://sesh.fm/
+  kind: startup
+  based: Toronto, Canada
+  about: Sesh.fm Inc. makes Sesh, a multiplayer DAW in the browser.
+  checked: false
+  source: https://sesh.fm/company
 
 shadow-hills-industries:
   name: Shadow Hills Industries
@@ -886,6 +939,16 @@ stability-ai:
   about: Makers of the commercial Stable Audio service and the open-weights Stable Audio Open.
   checked: true
   source: https://en.wikipedia.org/wiki/Stability_AI
+
+steffest:
+  name: Steffest
+  site: https://www.stef.be/
+  kind: indie
+  based: Antwerp, Belgium
+  size: solo
+  about: Web developer behind BassoonTracker, an Amiga-style tracker for the browser.
+  checked: false
+  source: https://github.com/steffest
 
 steinberg:
   name: Steinberg
@@ -980,6 +1043,14 @@ u-he:
   checked: true
   source: https://u-he.com/about/
 
+ultrabox-contributors:
+  name: UltraBox contributors
+  site: https://ultraabox.github.io/
+  kind: open-source
+  about: Community behind UltraBox, a BeepBox mod started by Neptendo.
+  checked: false
+  source: https://ultraabox.github.io/
+
 unfiltered-audio:
   name: Unfiltered Audio
   site: https://www.unfilteredaudio.com/
@@ -1060,6 +1131,16 @@ yotam-mann-and-tone-js-contributors:
   kind: open-source
   about: Tone.js, by creative coder Yotam Mann, who also built Google's Chrome Music Lab with it.
   checked: false
+
+yuri-sizov:
+  name: Yuri Sizov
+  site: https://humnom.net/
+  kind: indie
+  based: Belgrade, Serbia
+  size: solo
+  about: Developer of Bosca Ceoil Blue, a Godot remake of Terry Cavanagh's Bosca Ceoil.
+  checked: false
+  source: https://github.com/YuriSizov
 
 zrythm-contributors:
   name: Zrythm contributors
