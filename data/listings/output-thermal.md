@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Thermal"
 slug: output-thermal
 developer: Output
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "v1.2.1 (R675) per Output Help Center (current versions list, Aug 2026). v1.2 added native Apple Silicon for 'M1, M2 and beyond' (product page), so it dates from mid-2022 or later; exact date not published"
 added: 2026-12-07
+differentiators:
+  - text: "15+ distortion types, band splitting and nine effects, all blended from one circular XY pad."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, fabfilter-saturn, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
+  - text: "Built for moving, modulated distortion rather than a static drive."
+    vs: *peers
 keywords:
   - k: gritty
     why: "Multi-stage distortion with 15+ distortion types."
@@ -147,3 +152,4 @@ A multi-stage distortion plugin with 15+ distortion types, band splitting, mid-s
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/saturation-distortion: Output calls it an 'Interactive Distortion Plugin' (product page, shop section 'Output FX Plugins')
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.

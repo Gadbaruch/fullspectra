@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Radiator
 slug: soundtoys-radiator
 developer: Soundtoys
@@ -25,6 +25,13 @@ keywords:
     why: "Drive the stages for breakup, especially on bass and drums."
   - k: lo-fi
     why: "The original's hardware noise can be switched on."
+differentiators:
+  - text: "Models the Altec 1567A tube mixer from early Motown records, with its two-knob EQ."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, fabfilter-saturn, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
+  - text: "Includes Little Radiator, a simpler model of the 1566A preamp."
+    vs: *peers
+  - text: "Soundtoys donates all Radiator sales to non-profits."
+    vs: *peers
 tags: [emulation]
 industry_use: staple
 risk_label: none
@@ -148,3 +155,4 @@ A model of the Altec 1567A, a 1960s five-input tube mixer heard on early Motown 
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: soundtoys.com product page subtitle and description ("Tube Warmth For Your Mix: dual drive tube input channel and EQ")
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.

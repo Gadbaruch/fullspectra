@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "GTR3"
 slug: waves-gtr3
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "Modelled amp and cab tone."
   - k: vintage
     why: "Models of Fender, Marshall, Mesa/Boogie, Vox and more."
+differentiators:
+  - text: "25 guitar amps, 7 bass amps, 29 cabs and 26 stompboxes."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, fabfilter-saturn, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
+  - text: "Originally co-developed with Paul Reed Smith."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -125,3 +130,4 @@ A guitar and bass amp and effects suite, originally co-developed with Paul Reed 
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion from Waves' official description (Waves lists it under 'Home Studio Bundles')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
