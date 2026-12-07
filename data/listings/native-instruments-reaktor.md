@@ -124,11 +124,14 @@ used_by:
   - who: "Erik Wiegand (Errorsmith, MMM)"
     what: "Has built his own Reaktor instruments since 1998 for Errorsmith and MMM productions. (MusicRadar interview, Jan 2022)."
     source_url: https://www.musicradar.com/news/mmm-errorsmith-fiedel-interview
+  - who: "Objekt (TJ Hertz, producer)"
+    what: "Names NI's Monark, a Reaktor instrument, among the NI tools he uses a lot. (MusicRadar interview, Aug 2022)."
+    source_url: https://www.musicradar.com/news/objekt-interview-1
 used_by_note: "Erik Wiegand worked for Native Instruments (head of beta testing, Reaktor library) and designed Razor."
 ---
 
 ## Summary
-A modular DSP lab for building synths, samplers, effects and sequencers, either from low-level modules and wires or by patching rack-style Blocks. It also powers many NI instruments (Monark, Razor, Prism) and a large free User Library of community ensembles. The free Reaktor Player runs those Reaktor-based instruments without the building tools.
+A modular DSP lab for building synths, samplers, effects and sequencers, either from low-level modules and wires or by patching rack-style Blocks. Many NI instruments and effects are Reaktor ensembles sold on their own (Monark, Razor, Kontour, Rounds, Prism, Form, Flesh, TRK-01, Polyplex, Molekular and more), alongside a large free User Library of community ensembles. The free Reaktor Player runs the bought ones without the building tools.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -141,6 +144,8 @@ A modular DSP lab for building synths, samplers, effects and sequencers, either 
 - Erik Wiegand is an NI insider (see used_by_note); Tim Exile's custom Reaktor rig (MusicRadar video) not read.
 - Reddit, Equipboard not checked.
 - Conflict of interest: none found.
+
+- Reaktor ensembles sold by NI are not listed separately (brief: Reaktor patches are out of scope). Folded in here: Razor, Kontour, Monark, Super 8, Reaktor Spark, Rounds, Reaktor Prism, Form, Skanner XT, Flesh, The Mouth, TRK-01, Polyplex, Molekular, The Finger. Drafts for them were removed on 7 Dec 2026 (in git history at 6c88b0d). Super 8 may now also ship as a native VST3 (MusicTech); worth a check if it should be a listing of its own.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

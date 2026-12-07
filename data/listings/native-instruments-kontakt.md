@@ -135,7 +135,7 @@ used_by_note: "All three describe earlier Kontakt versions (5–7); Kontakt 8 is
 ---
 
 ## Summary
-NI's sampler and the platform most commercial sample libraries are built for. The free Kontakt Player runs NI and licensed third-party instruments; the full version adds editing, mapping and scripting so you can build your own. Version 8 adds playing aids (chords, phrases, scales, humanize), the Leap loop engine and real-time wavetable, FM and ring-mod oscillators.
+NI's sampler and the platform most commercial sample libraries are built for. The free Kontakt Player runs NI and licensed third-party instruments; the full version adds editing, mapping and scripting so you can build your own. NI's own libraries (Play Series, Session Strings, Action Strings and others) run in it, as do most third-party ones. Version 8 adds playing aids (chords, phrases, scales, humanize), the Leap loop engine and real-time wavetable, FM and ring-mod oscillators.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -148,6 +148,7 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - Store pages list formats only as "Stand-alone, VST3, AU, AAX" (macOS) and "Stand-alone, VST3, AAX" (Windows).
 - Used-by: SOS Inside Track (read at source). Many more Inside Track pieces mention Kontakt; kept the three clearest. Equipboard and Reddit not checked (Reddit blocked for the research tools).
 - Conflict of interest: none found.
+- NI-made Kontakt libraries are not listed separately (brief: sample and preset packs are out of scope); this listing stands for all of them.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

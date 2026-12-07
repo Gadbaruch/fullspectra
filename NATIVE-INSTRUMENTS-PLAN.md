@@ -83,8 +83,8 @@ Roughly 90 NI-made Kontakt instruments, many in near-identical families. Propose
 
 ## Progress
 - [x] Batch 1 platforms: 6 listings (c6f24fc)
-- [x] Batch 2 instruments: 19 listings (201bd8f)
-- [x] Batch 3 effects: 27 listings (6c88b0d)
+- [x] Batch 2 instruments: 19 drafted (201bd8f), 15 Reaktor-based later removed → 4 left
+- [x] Batch 3 effects: 27 drafted (6c88b0d), Molekular and The Finger later removed → 25 left
 - [x] Build passes, no warnings on NI listings (7 Dec 2026)
 
 ### Changes from the tables above (decided while drafting)
@@ -92,4 +92,5 @@ Roughly 90 NI-made Kontakt instruments, many in near-identical families. Propose
 - Freak filed under Effects › Modulation (ring mod / frequency shifter), not by pack.
 - Skipped: Enhanced EQ, Passive EQ, Vari Comp (Premium Tube Series no longer on the store, 7 Dec 2026).
 - Added: Kolor and Tape Wobble ($19 Guitar Rig 7 spin-offs, still sold).
-- Not drafted: ~90 NI Kontakt instruments (waiting on the family question).
+- Kontakt libraries: not listed; Kontakt is one listing (Gad, 7 Dec 2026: we don't show patches).
+- Reaktor-based products (15) removed after drafting: they are Reaktor patches, out of scope per the brief. Folded into the Reaktor listing.
