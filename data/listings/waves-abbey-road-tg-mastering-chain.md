@@ -110,7 +110,7 @@ A modular mastering chain modelled on the EMI TG12410 transfer console used in A
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves Abbey Road TG Mastering Chain launched'

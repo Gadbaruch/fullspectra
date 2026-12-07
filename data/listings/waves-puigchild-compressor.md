@@ -113,7 +113,7 @@ Models of the Fairchild 660 (mono) and 670 (stereo) tube compressors from produc
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by MusicRadar and KVR news: 'Waves releases Jack Joseph Puig plug-in collection (16 Jun 2008)'

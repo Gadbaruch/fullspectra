@@ -114,7 +114,7 @@ A suite of phasing, flanging, chorus and tremolo effects based on analogue modul
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2020-09 (first web-archive capture of the current waves.com product page); launch news not found

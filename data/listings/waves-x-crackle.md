@@ -80,7 +80,7 @@ Removes low-level crackles and surface noise from vinyl and damaged recordings u
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: restoration; filed under Spectral & granular.

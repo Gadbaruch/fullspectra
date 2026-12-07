@@ -97,7 +97,7 @@ A model of the BSS DPR-402 compressor/limiter/de-esser, used on rock, dance and 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2016-03 (first web-archive capture of the current waves.com product page); launch news not found

@@ -102,7 +102,7 @@ Analogue console summing in the box: put a channel instance on each track and a 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Waves' index text names the three consoles only as 'legendary'; confirm the console list (commonly reported as Spike/EMI TG, Mike/Neve 5116-style and Nevo/SSL 4000G) on the product page.

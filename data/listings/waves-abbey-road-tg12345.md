@@ -108,7 +108,7 @@ A model of the EMI TG12345 solid-state console channel from Abbey Road, used on 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: channel strip, filed under Multi-FX.

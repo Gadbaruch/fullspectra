@@ -102,7 +102,7 @@ A model of the vintage dbx 160 VCA compressor/limiter, made with dbx: very fast 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by MusicRadar news: 'Waves releases dbx 160 compressor/limiter plugin (shown at NAMM 2015)'

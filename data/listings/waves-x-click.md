@@ -88,7 +88,7 @@ Removes strong clicks, spikes, switching noise and crosstalk, ideal for restorin
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: restoration; filed under Spectral & granular.

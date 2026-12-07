@@ -93,7 +93,7 @@ A vocoder based on the classic analogue vocoder sound, combining audio signals (
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: vocoder, filed under Pitch & vocal.

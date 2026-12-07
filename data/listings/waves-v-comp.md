@@ -89,7 +89,7 @@ A compressor modelled on the vintage 2254-type hardware, with its fixed time con
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year

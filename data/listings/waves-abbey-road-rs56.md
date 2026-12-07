@@ -115,7 +115,7 @@ A model of Abbey Road's RS56 'Curve Bender' passive equaliser, originally a mast
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves release RS56 Universal Tone Control'

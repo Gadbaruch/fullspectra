@@ -101,7 +101,7 @@ A saturation chain from Abbey Road Studios: tube and transistor saturation from 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2019-12 (first web-archive capture of the current waves.com product page); launch news not found

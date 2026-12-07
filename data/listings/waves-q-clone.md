@@ -77,7 +77,7 @@ An EQ that clones hardware EQ curves: use its library of classic EQ captures, or
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: no archive capture of the product page; the plugin is probably older. Check the release year

@@ -102,7 +102,7 @@ A model of a rare vintage 1/4-inch reel-to-reel tape machine, developed with Edd
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: announced mid-2011 (Mix and Clyne Media press releases; first briefly released as MPX Master Tape)

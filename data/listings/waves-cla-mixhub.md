@@ -106,7 +106,7 @@ A console-style mixing plugin from Chris Lord-Alge: mix up to 64 tracks from one
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: console-style multi-channel strip, filed under Multi-FX.
