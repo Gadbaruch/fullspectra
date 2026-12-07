@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-07"
 last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
+differentiators:
+  - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
+    vs: [dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+  - text: Turns each session into a music video, auto-edited to your beat.
+    vs: [dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+  - text: The only app on this shelf made for Android phones as well as iPhone.
+    vs: [dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
 tags: [funky-design]
 keywords:
   - k: playful
@@ -85,7 +92,7 @@ featured: true
 ---
 
 ## Summary
-A mobile beat-making app where you tap and swipe to build loops, and its engine keeps everything in key and in the groove, so you can make something musical with no experience. Sound "jam-packs" span many styles. It adds two things most beat apps don't have: auto-edited music videos cut to your beat, and live jamming with other phones over Ableton Link. It's for beginners, casual creators and performers who want fast, gestural loop-jamming rather than detailed arrangement.
+A mobile beat-making app where you tap and swipe to build loops from sound "jam-packs" in many styles, with no musical experience needed. You can share sessions, remix other people's, and jam with other phones over Ableton Link. It's for beginners, casual creators and performers who want fast, gestural loop-jamming rather than detailed arrangement.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -114,3 +121,4 @@ A mobile beat-making app where you tap and swipe to build loops, and its engine 
 - 2026-12-07 keyword beginner-friendly removed (Gad): ease of use is the Level filter's job (difficulty: beginner), and playful was already there.
 - 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
 - 2026-12-07 image added from the App Store (cropped to the app screen)
+- 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every live-looping listing (Dublive, Loopy Pro, Traktor Play, Traktor Pro); comparison sentences moved out of the Summary. Ableton Link and session remixing left out: Loopy Pro and Traktor also sync over Link, and Dublive lets you remix others' canvases. schema_version stays 1 until v2 steps 3–5 are done.

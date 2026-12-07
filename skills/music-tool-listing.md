@@ -134,7 +134,9 @@ This is a status, not a keyword. It never counts as a quality word, and it never
 6. Keep **3–6 keywords**, ranked, each with a one-phrase reason.
 
 ## Step 6 — Write the listing
-Write a summary in your own words. No more than one short quoted line (under 15 words) per source, and never copy reviews or posts.
+**Differentiators (schema v13).** Before writing, read every live listing on the same shelf (same `category` path). Then write 2–4 one-sentence `differentiators`, each saying what sets this tool apart from those peers: a concrete feature, workflow, platform, price model or sound. Never a quality claim. Say "the only…" or "unlike the others here…" only when you've checked every peer; otherwise state the trait plainly. Put the checked peers' slugs in `vs`. A trait the whole shelf shares doesn't count. If the tool is the first on its shelf, compare with the closest shelf and say so in History.
+
+Write a summary in your own words. The summary says what it is, how it works and who it's for; comparisons belong in differentiators, not the summary. No more than one short quoted line (under 15 words) per source, and never copy reviews or posts.
 
 Save it with the Projects tool to `listings/<slug>.md` (slug = lowercase-hyphenated product name), using this template (and any newer fields the current schema version adds):
 
@@ -151,6 +153,9 @@ price: <model and price or unknown>
 first_release: <YYYY-MM or unknown> (confidence: high/medium/low)
 last_update: <YYYY-MM or unknown>
 keywords: [k1, k2, k3]
+differentiators:
+  - text: <one sentence: what sets it apart on its shelf>
+    vs: [<peer-slug>, <peer-slug>]
 difficulty: <beginner | intermediate | advanced | expert> (<one-line reason>)
 industry_use: <staple | used by notable artists | none found>
 risk_label: <none | use at your own risk>
@@ -165,7 +170,7 @@ url: <developer link>
 ---
 
 ## Summary
-2–3 sentences: what it is, what makes it different, who it's for.
+2–3 sentences: what it is, how it works, who it's for. (What sets it apart goes in `differentiators`.)
 
 ## Keywords
 - k1 — why

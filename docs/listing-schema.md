@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 12**
+**Current schema version: 13**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -236,6 +236,31 @@ Listing status (v12):
 - Decided by Gad: **drop the conflict-of-interest check** (from v2). Don't research or flag whether the curator or anyone else is connected to a product, and don't add "Conflict of interest: …" notes. It's Gad's site; his own or friends' products are listed like any other.
 - `disclosure` stays an optional field and is shown when a listing has one. No listing has one now: Jambl's and PatchWorld's were removed (Gad, 7 Dec 2026). Add one only when Gad asks.
 - Existing listings: the "Conflict of interest: none found" notes were removed from Missing (mechanical).
+
+### v13 — 2026-12-07 — differentiators
+What changed (decided by Gad):
+- **New field `differentiators`**: 2–4 one-sentence items saying what sets the tool apart from the **other tools on its shelf**. It's a core part of every listing and is shown right under the summary ("What sets it apart").
+  ```yaml
+  differentiators:
+    - text: Turns each session into a music video, auto-edited to your beat.
+      vs: [dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+  ```
+- **Rules:**
+  1. One sentence each (max 200 characters), naming something concrete: a feature, a workflow, a platform, a price model, a sound. A trait every tool on the shelf shares isn't a differentiator.
+  2. Compared with the listing's own shelf (same `category` path), never the whole library.
+  3. No quality claims (best, most powerful, cleanest…), as with keywords. The build rejects common praise words.
+  4. "The only…" / "unlike the others on this shelf…" only after reading every live listing on the shelf. Otherwise write it without the comparison, or "unlike most…".
+  5. `vs` lists the shelf peers (slugs) the claim was checked against. The build warns when a shelf gains a tool that isn't in `vs`: re-check the claim and add the slug.
+- **The Summary gets shorter**: what it is, how it works, who it's for. Comparison sentences ("unlike most beat apps…", "it's unusual because…") move into differentiators.
+- Required (at least 2) for listings at `schema_version: 13`; optional before that, so older listings stay valid.
+
+Backfill steps for v12 → v13:
+1. Read every live listing on the shelf, write 2–4 differentiators with `vs`, and move comparison sentences out of the Summary (judgement; since 7 Dec there's no review step, so apply and note in History).
+2. Work shelf by shelf, busiest shelves first, so one read of a shelf serves all its listings.
+
+Listing status (v13):
+- `jambl`, `patchworld`: applied early (first examples). They stay on `schema_version: 1` until their v2 steps are done.
+- Everyone else: pending.
 
 ## Template for new entries
 ```

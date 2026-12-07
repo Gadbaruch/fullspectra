@@ -70,7 +70,7 @@ See `docs/design-spec.md` for tokens and components. Summary:
 - **Rows**, spacious, not inside a card, separated by hairlines: large product image · name, developer, 2-line summary, keyword tags, demo/mention counts · small table with price, runs on, format, level, age.
 
 ### Listing page
-- Left: large product image + thumbnails. Right: name (large, thin), developer, summary, keyword tags, rainbow **Visit developer ↗** + store buttons, a note that we never host downloads, facts table (price + note, runs on, format, level + reason, around since / last update, industry use).
+- Left: large product image + thumbnails. Right: name (large, thin), developer, summary, **What sets it apart** (2–4 differentiators vs the other tools on its shelf; schema v13), keyword tags, rainbow **Visit developer ↗** + store buttons, a note that we never host downloads, facts table (price + note, runs on, format, level + reason, around since / last update, industry use).
 - Below, main column: **Why these keywords** · **Demos** (video slots) · **Mentions** (source, headline, our one-liner) · **Community** (tiles for Discord / forum / subreddit etc., official ones outlined in mint, "none found" greyed; official channels; Reddit sentiment) · **Used by** (sourced only).
 - Side column: **Alternatives** (same shelf) · **Related** (other categories, shared keywords) · **Links** · **Curation** (curator badge, reality check, disclosure note).
 

@@ -163,6 +163,12 @@ const jsonLd = {
         <div class="dev">by <a class="dev-link" href={`/developers/#${devSlug(d.developer)}`}>{d.developer}</a>{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
         {d.developer_note && <p class="dev-note">{d.developer_note}</p>}
         <p class="summary">{summary}</p>
+        {d.differentiators.length > 0 && (
+          <section class="diffs" aria-labelledby="diffs-h">
+            <h2 class="h2" id="diffs-h">WHAT SETS IT APART</h2>
+            <ul>{d.differentiators.map((x) => <li>{x.text}</li>)}</ul>
+          </section>
+        )}
         <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
         <div class="actions" data-pagefind-ignore>
           <span class="act-price"><Price d={d} /></span>
@@ -267,6 +273,11 @@ const jsonLd = {
   .dev { margin-top: 8px; font-size: 14px; color: var(--text-3); }
   .dev-note { margin: 4px 0 0; font-size: 12px; line-height: 1.5; color: var(--text-3); max-width: 60ch; }
   .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: var(--text-strong); }
+  .diffs { margin-top: 20px; }
+  .diffs .h2 { margin-bottom: 8px; }
+  .diffs ul { margin: 0; padding: 0; list-style: none; }
+  .diffs li { position: relative; padding: 5px 0 5px 18px; font-size: 15px; line-height: 1.55; color: var(--text-2); }
+  .diffs li::before { content: ''; position: absolute; left: 2px; top: 14px; width: 7px; height: 1px; background: var(--text-3); }
   .kws { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
   .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: var(--text-3b); }
@@ -302,7 +313,7 @@ const jsonLd = {
     .demos-block { margin-top: 0; }
     /* Phones: price and Visit right under the name, summary after. */
     .g-info { display: flex; flex-direction: column; }
-    .g-info .summary, .g-info .kws { order: 2; }
+    .g-info .summary, .g-info .diffs, .g-info .kws { order: 2; }
     .g-info .actions { margin-top: 18px; }
     .name { font-size: 34px; }
     .why { grid-template-columns: 1fr; gap: 2px; }
