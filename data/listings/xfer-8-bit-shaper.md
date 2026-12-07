@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: 8-Bit Shaper
 slug: xfer-8-bit-shaper
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2010"
 last_update_note: "Unknown: macOS v1.106, Windows v1.05; no dates on the freeware page"
 added: 2026-12-07
+differentiators:
+  - text: "The only free plugin on this shelf."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, fabfilter-saturn, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps]
+  - text: "Crushes to 8 bits through a 'bent' waveshaper, with filters before and after."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Reduces the signal to 8 bits."
@@ -38,7 +43,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-8-bit-shaper/interface.webp
+    alt: "8-Bit Shaper interface: pre-gain, pre-pan, post-gain and wet sliders around the shaper display"
+    source: "Image: Xfer Records"
+    permission: "composited 2026-12-07 at Gad's request from the interface graphics inside the official Mac installer from https://xferrecords.com/freeware (bmp00128.png faceplate, bmp00129.png slider track, bmp00130.png slider handle): sliders at mid, wet at full; the shaper curve and buttons are not shown; Xfer publishes no screenshot or manual; shown at 3x"
 demos:
   - title: "Free VST / AU - 8 Bit Shapper by XferRecords"
     youtube_id: "Dux6kXGbjK8"
@@ -74,8 +83,10 @@ A small free distortion that crushes the signal to 8 bits through a "bent" waves
 ## Missing / to check
 - Shelf: rekkerd calls it a waveshaper effect; filed under Saturation & distortion. Lo-fi & degrade is the alternative.
 - Age: 2010 release with no VST3 and Windows VST2 only. Reality confidence medium: it may not load in hosts that dropped VST2 (and Apple Silicon support not stated). Consider rejecting as legacy.
-- No images on Xfer's page.
+- Images: composited from the official installer's interface graphics (sliders only; the shaper curve is drawn by the plugin's code and is missing); replace with a real screenshot if one appears.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Saturation & distortion: described as a waveshaper (rekkerd launch news; Xfer's page lists name only).
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-07 interface image composited from the official installer's graphics (Gad)

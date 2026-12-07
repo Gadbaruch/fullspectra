@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: FilterFreak
 slug: soundtoys-filterfreak
 developer: Soundtoys
@@ -18,6 +18,13 @@ first_release_confidence: low
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+differentiators:
+  - text: "A programmable rhythm editor with groove drives the filter, alongside LFO, envelope follower, ADSR and sample-and-hold."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Seven saturation styles let the filters break up like hardware."
+    vs: *peers
+  - text: "Comes as FilterFreak 1 (one filter) and FilterFreak 2 (two filters)."
+    vs: *peers
 keywords:
   - k: warm
     why: "Resonant analog-style sweeps that self-oscillate."
@@ -145,3 +152,4 @@ Resonant analog-modelled filters (low-, high-, band-pass and band-reject, 2 to 8
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/eq-filter: soundtoys.com product page subtitle and description ("Resonant Analog Filter")
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

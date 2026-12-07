@@ -5,7 +5,7 @@ import { validateListingPath } from './lib/taxonomy';
 import { INSTRUMENTS } from './lib/filter-core';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 12;
+export const CURRENT_SCHEMA = 13;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';
@@ -20,6 +20,9 @@ export const PRICE_MODELS = ['free', 'paid', 'freemium', 'subscription', 'donati
 
 /** Keywords must be things a user could legitimately not want. */
 const QUALITY_WORDS = ['pro', 'professional', 'pristine', 'premium', 'best', 'great', 'excellent', 'high-quality', 'top', 'amazing', 'industry-standard', 'world-class', 'perfect'];
+
+/** Differentiators compare; they never praise. Matched as whole words in the text. */
+const PRAISE = /\b(best|greatest|most powerful|high-quality|world-class|industry-standard|amazing|perfect|excellent|stunning|incredible|ultimate)\b/i;
 
 const yearMonth = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'use "YYYY" or "YYYY-MM"');
 const link = z.object({ label: z.string().min(1), url: z.url() });
@@ -53,6 +56,11 @@ const listings = defineCollection({
         .array(z.object({ k: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'keywords are lowercase-hyphenated'), why: z.string().min(1) }))
         .min(3)
         .max(6),
+      // v13: what sets it apart from the other tools on its shelf. `vs` = shelf peers it was checked against.
+      differentiators: z
+        .array(z.object({ text: z.string().min(1).max(200), vs: z.array(z.string()).default([]) }))
+        .max(4)
+        .default([]),
       tags: z.array(z.enum(TAGS)).default([]), // explicit; some are also derived, see tagsOf()
       instrument: z.array(z.enum(INSTRUMENTS)).default([]), // v12: the real instrument(s) a tool is or reproduces; Instruments only
       industry_use: z.string(),
@@ -96,6 +104,13 @@ const listings = defineCollection({
       }
       if (d.category.startsWith('instruments/real-instruments/') && !d.instrument.length) {
         ctx.addIssue({ code: 'custom', path: ['instrument'], message: 'Real instruments listings need at least one `instrument` value' });
+      }
+      if (d.schema_version >= 13 && !d.fixture && d.differentiators.length < 2) {
+        ctx.addIssue({ code: 'custom', path: ['differentiators'], message: 'v13 listings need 2–4 differentiators' });
+      }
+      for (const [i, { text }] of d.differentiators.entries()) {
+        const m = text.match(PRAISE);
+        if (m) ctx.addIssue({ code: 'custom', path: ['differentiators', i, 'text'], message: `"${m[0]}" praises; differentiators compare, they never describe quality` });
       }
       for (const [i, { k }] of d.keywords.entries()) {
         if (QUALITY_WORDS.includes(k)) ctx.addIssue({ code: 'custom', path: ['keywords', i, 'k'], message: `"${k}" describes quality; keywords never do` });

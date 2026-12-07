@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Volcano 3"
 slug: fabfilter-volcano
 developer: FabFilter
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v3.09 (installer dated April 2026); Volcano 3 launched 18 Nov 2021"
 added: 2026-12-07
+differentiators:
+  - text: "Up to four analog-style filters in flexible routings, each with drive and self-oscillation."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Envelopes, LFOs, XLFOs and envelope followers modulate everything by drag and drop."
+    vs: *peers
+  - text: "Also runs as AUv3 on iPad."
+    vs: *peers
 keywords:
   - k: warm
     why: "Vintage-style filters with drive and non-linear behaviour."
@@ -152,3 +159,4 @@ A creative filter plugin with up to four analog-style filters in flexible routin
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under EQ & filter: fabfilter.com lists it as "Volcano 3 filter" under Creative
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

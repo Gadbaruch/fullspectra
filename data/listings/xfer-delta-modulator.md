@@ -38,7 +38,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-delta-modulator/interface.webp
+    alt: "Delta Modulator interface: SR, bits, input, output and dry-thru knobs with three toggles"
+    source: "Image: Xfer Records"
+    permission: "composited 2026-12-07 at Gad's request from the interface graphics inside the official Mac installer from https://xferrecords.com/freeware (bmp00128.png faceplate, bmp00131.png knob frames, bmp00129.png toggles): knobs at mid position, toggles off; Xfer publishes no screenshot or manual; shown at 3x"
 demos:
   - title: "Delta Modulator - FREE Bitcrusher VST Plugin"
     youtube_id: "qLWAhzPf15Y"
@@ -82,8 +86,9 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 
 ## Missing / to check
 - Windows build is v1.0 VST2 only; may not load in VST3-only hosts. Reality confidence medium; consider rejecting as legacy.
-- No images on Xfer's page.
+- Images: composited from the official installer's interface graphics (knobs at mid position, toggles off); replace with a real screenshot if one appears.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image composited from the official installer's graphics (Gad)

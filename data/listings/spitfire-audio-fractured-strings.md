@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Fractured Strings"
 slug: spitfire-audio-fractured-strings
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2022-09"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A small ensemble playing intervallic gestures and modal colours, with Scale Mode."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Made with Bleeding Fingers Music for cellular, ambient and neoclassical writing."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Intervallic articulations and new modal colours."
@@ -117,3 +122,4 @@ A small string ensemble (eight players plus violin and cello soloists) made with
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: string texture library. release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/hybrid; Gad, 7 Dec 2026: evolving-texture tool, not a realism goal
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

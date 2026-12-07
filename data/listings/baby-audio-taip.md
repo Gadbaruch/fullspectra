@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: TAIP
 slug: baby-audio-taip
 developer: Baby Audio
@@ -28,6 +28,13 @@ keywords:
     why: "Wear, noise and warble options."
   - k: vintage
     why: "Tape thickness and glue."
+differentiators:
+  - text: "Models a 1970s tape machine with machine learning, trained on test signals rather than music."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, fabfilter-saturn, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
+  - text: "Splits the tape character into separate controls, so you build your own flavour."
+    vs: *peers
+  - text: "Also runs on iPhone and iPad as an AUv3."
+    vs: *peers
 tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none
@@ -140,3 +147,4 @@ A tape saturator that uses machine learning (trained on generic test signals suc
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Spaced Out
 slug: baby-audio-spaced-out
 developer: Baby Audio
@@ -19,6 +19,13 @@ first_release_confidence: medium
 last_update: "2021"
 last_update_note: "v1.0.2 improved CPU by 20–25% and added wet-lock (Rekkerd); exact date unknown"
 added: 2026-12-07
+differentiators:
+  - text: "Delay, reverb and modulation in one wet-FX plugin, with a 16-step echo sequencer."
+    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, lindell-80-series, native-instruments-guitar-rig, soundtoys-effect-rack, surge-xt-effects, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel]
+  - text: "A joystick morphs through modulated reverb spaces."
+    vs: *peers
+  - text: "Over 50 parameters with no submenus, plus a dice button that generates chains."
+    vs: *peers
 keywords:
   - k: spacey
     why: "Space-echo-inspired delays into deep modulated reverbs."
@@ -136,3 +143,4 @@ A wet-FX plugin that unites delay, reverb and modulation: a 16-step echo sequenc
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.

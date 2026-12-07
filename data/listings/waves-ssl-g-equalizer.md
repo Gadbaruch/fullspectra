@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SSL G-Equalizer"
 slug: waves-ssl-g-equalizer
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "Models the SSL G Series EQ 292."
   - k: transparent
     why: "Clean, surgical at modest settings."
+differentiators:
+  - text: "Models the SSL G Series EQ292, licensed from Solid State Logic."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Pre-boost dip and pre-cut rise, with broad Q for extreme moves."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -96,3 +101,4 @@ A four-band EQ modelled on the SSL G Series EQ292, licensed from Solid State Log
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Modeling')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

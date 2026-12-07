@@ -24,6 +24,19 @@ export async function getListings(): Promise<Listing[]> {
     const off = d.keywords.map((k) => k.k).filter((k) => !FEELS.includes(k));
     if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in the Feels list: ${off.join(', ')}`);
   }
+  // Differentiators go stale when a shelf gains a tool: warn when a claim wasn't checked against a current peer.
+  const live = all.filter((e) => e.data.status === 'approved' && !e.data.fixture);
+  const slugs = new Set(all.map((e) => e.data.slug));
+  for (const e of live) {
+    const peers = live.filter((x) => x !== e && x.data.category === e.data.category).map((x) => x.data.slug);
+    for (const [i, df] of e.data.differentiators.entries()) {
+      if (!df.vs.length) continue;
+      const unknown = df.vs.filter((s) => !slugs.has(s));
+      if (unknown.length) warnings.push(`${e.id}: differentiator ${i + 1} checked against unknown slugs: ${unknown.join(', ')}`);
+      const unchecked = peers.filter((s) => !df.vs.includes(s));
+      if (unchecked.length) warnings.push(`${e.id}: differentiator ${i + 1} not checked against new shelf peers: ${unchecked.join(', ')}`);
+    }
+  }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
   cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "JJP Drums"
 slug: waves-jjp-drums
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Separate parallel chains for kick, snare and toms from Jack Joseph Puig."
+    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, lindell-80-series, native-instruments-guitar-rig, soundtoys-effect-rack, surge-xt-effects, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel]
+  - text: "Recreates his drum processing on records by Sheryl Crow and Goo Goo Dolls."
+    vs: *peers
 keywords:
   - k: gritty
     why: "Parallel compression punch."
@@ -103,3 +108,4 @@ A drum multi-effect from producer/mixer Jack Joseph Puig with parallel processin
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/multi-fx from Waves' official description (Waves lists it under 'Signature Series')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: OTT
 slug: xfer-ott
 developer: Xfer Records
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2022-05"
 last_update_note: "v1.33 brought a new resizable UI and VST3 (BPB, May 2022); later fixes up to v1.37 are undated on the freeware page"
 added: 2026-12-07
+differentiators:
+  - text: "One of three free plugins on this shelf."
+    vs: &peers [arturia-bus-peak, arturia-bus-transient, arturia-comp-diode-609, arturia-comp-fet-76, arturia-comp-tube-sta, arturia-comp-vca-65, baby-audio-beat-slammer, baby-audio-i-heart-ny, baby-audio-ihny-2, baby-audio-parallel-aggressor, brainworx-bx-clipper, brainworx-bx-glue, brainworx-bx-limiter-true-peak, brainworx-bx-townhouse-buss-compressor, brainworx-bx-xl, elysia-alpha-compressor, fabfilter-pro-c, fabfilter-pro-ds, fabfilter-pro-g, fabfilter-pro-l, fabfilter-pro-mb, native-instruments-solid-bus-comp, native-instruments-solid-dynamics, native-instruments-supercharger, native-instruments-supercharger-gt, native-instruments-transient-master, native-instruments-vc-160, native-instruments-vc-2a, native-instruments-vc-76, shadow-hills-mastering-compressor, soundtoys-devil-loc-deluxe, spl-iron, spl-transient-designer-plus, u-he-presswerk, unfiltered-audio-g8, unfiltered-audio-zip, vertigo-vsc-2, waves-abbey-road-rs124, waves-api-2500, waves-bass-rider, waves-bss-dpr-402, waves-c1-compressor, waves-c4-multiband-compressor, waves-c6-multiband-compressor, waves-cla-2a, waves-cla-3a, waves-cla-76, waves-dbx-160, waves-deesser, waves-emo-d5-dynamics, waves-h-comp-hybrid-compressor, waves-idx-intelligent-dynamics, waves-kramer-pie-compressor, waves-l1-ultramaximizer, waves-l2-ultramaximizer, waves-l3-16-multimaximizer, waves-l3-multimaximizer, waves-l4-ultramaximizer, waves-linear-phase-multiband-compressor, waves-magma-stressbox, waves-manny-marroquin-tone-shaper, waves-manny-marroquin-triple-d, waves-maxxvolume, waves-mv2, waves-oneknob-louder, waves-oneknob-pressure, waves-oneknob-pumper, waves-playlist-rider, waves-pse, waves-puigchild-compressor, waves-renaissance-axx, waves-renaissance-compressor, waves-renaissance-deesser, waves-renaissance-vox, waves-sibilance, waves-smack-attack, waves-spherix-immersive-compressor-limiter, waves-ssl-g-master-buss-compressor, waves-trans-x, waves-v-comp, waves-vocal-rider]
+  - text: "Upward and downward compression on three bands at once, blended in with one Depth knob."
+    vs: *peers
+  - text: "Based on a popular 'over the top' Ableton preset."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "Recreates an 'over the top' upward and downward multiband setting: loud and in your face."
@@ -38,7 +45,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-ott/interface.webp
+    alt: "OTT interface: depth, time, in gain and out gain knobs, the three-band display and upward/downward knobs"
+    source: "Image: Xfer Records"
+    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resources bmp00128.png faceplate, bmp00130.png knob, bmp00131.png value arc), extracted 2026-12-07 and composited at Gad's request: the six knobs placed on the faceplate at their factory defaults; the code-drawn band meters and value readouts are not shown; Xfer publishes no screenshot or manual; shown at 2x"
 demos:
   - title: "Getting started with the OTT plug-in (3 tips you need to know)"
     youtube_id: "0kxQjMyzSyE"
@@ -115,7 +126,7 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 (none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
 
 ## Missing / to check
-- Images: the freeware page has no product images; none added. Ask Xfer or skip.
+- Images: composited from the official installer's interface graphics (faceplate plus knobs at default values); the band meters and readouts are drawn by the plugin's code and are missing, so a real screenshot would be better.
 - Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
 - MusicRadar explainer and Attack round-up dates not recorded.
 - Reddit not searched (blocked for research tools).
@@ -123,3 +134,6 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image added from the official installer's interface graphics
+- 2026-12-07 image redone: knobs composited onto the faceplate from the installer's own graphics (Gad)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.

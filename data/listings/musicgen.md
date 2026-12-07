@@ -43,7 +43,11 @@ links:
     url: https://huggingface.co/facebook/musicgen-large
   - label: Weights licence
     url: https://github.com/facebookresearch/audiocraft/blob/main/LICENSE_weights
-images: []
+images:
+  - src: /images/tools/musicgen/ui-1.webp
+    alt: "MusicGen demo: text prompt, optional melody upload and Generate button"
+    source: "Image: screenshot of the official demo"
+    permission: "screenshot of Meta's official Hugging Face Space https://huggingface.co/spaces/facebook/MusicGen, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "Meta AudioCraft Tutorial  Generate Professional Royalty Free Loops and Tracks via AI"
     youtube_id: "8W3vHIOcfHY"
@@ -100,8 +104,9 @@ Meta's open text-to-music model, part of the AudioCraft research library. Type a
 - Licence read from the AudioCraft README (7 Dec 2026): "The models weights in this repository are released under the CC-BY-NC 4.0 license". Hugging Face cards tag cc-by-nc-4.0.
 - TechCrunch blocks automated fetches; title and date from search results.
 - Training data: Meta says 20,000 hours of licensed music (MusicTech). Not repeated on the page.
-- No official images (repo has none suitable).
+- Images: a screenshot of the official Hugging Face demo (facebook/MusicGen).
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official demo Space added (Gad: fix listings with no images)

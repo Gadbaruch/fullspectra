@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Pro-R 2"
 slug: fabfilter-pro-r
 developer: FabFilter
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v2.06 (installer dated April 2026); Pro-R 2 launched 2 Nov 2023"
 added: 2026-12-07
+differentiators:
+  - text: "Musical controls instead of acoustics jargon: one Space knob, plus a Decay Rate EQ for how long each frequency rings."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Handles surround up to Dolby Atmos and imports impulse responses."
+    vs: *peers
+  - text: "Also runs as AUv3 on iPad and as CLAP."
+    vs: *peers
 keywords:
   - k: transparent
     why: "The Clean style and Character control can give a natural, uncoloured decay."
@@ -150,3 +157,4 @@ An algorithmic reverb built around musical controls instead of room-acoustics ja
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Reverb: fabfilter.com lists it as "Pro-R 2 reverb" under Mixing and mastering
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

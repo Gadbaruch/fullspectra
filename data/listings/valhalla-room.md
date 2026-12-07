@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Valhalla Room
 slug: valhalla-room
 developer: Valhalla DSP
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2025"
 last_update_note: "v2.0.5 (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
+differentiators:
+  - text: "Twelve algorithms designed around how we hear space rather than a physical model."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Separate early and late controls, with a set of darker modes."
+    vs: *peers
 keywords:
   - k: transparent
     why: "True-stereo algorithmic reverb designed for natural spaces."
@@ -150,3 +155,4 @@ A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences an
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SILO"
 slug: unfiltered-audio-silo
 developer: "Unfiltered Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "Grain size, density and pitch controls go far past normal reverb."
   - k: lush
     why: "Dense, shimmering tails."
+differentiators:
+  - text: "The only granular reverb on this shelf: control grain size, shape, speed, pitch and spread."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "3D panning modes; also runs as AUv3 on iPad and iPhone."
+    vs: *peers
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -130,3 +135,4 @@ A granular reverb: incoming audio is cut into tiny grains whose size, shape, spe
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/reverb: reverb built from granular processing (PA: 'granular reverb')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

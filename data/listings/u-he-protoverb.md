@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Protoverb
 slug: u-he-protoverb
 developer: u-he
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.0.1 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
+differentiators:
+  - text: "Free 'research-ware' that builds up as many room resonances as possible, the opposite of most algorithmic reverbs."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Two randomise buttons and a shareable settings code."
+    vs: *peers
+  - text: "Runs on Linux."
+    vs: *peers
 tags: [funky-design]
 keywords:
   - k: experimental
@@ -107,7 +114,7 @@ used_by: []
 ---
 
 ## Summary
-A free 'research-ware' reverb that simulates the air in a room by building up as many room resonances as possible, the opposite of most algorithmic reverbs. You get two randomise buttons and a code you can copy and share; u-he collected favourite settings to inform its research. For anyone who likes happy accidents and natural-sounding rooms.
+A free 'research-ware' reverb that simulates the air in a room by building up as many room resonances as possible. You get two randomise buttons and a code you can copy and share; u-he collected favourite settings to inform its research. For anyone who likes happy accidents and natural-sounding rooms.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -122,3 +129,4 @@ A free 'research-ware' reverb that simulates the air in a room by building up as
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under effects/reverb from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_townhouse Buss Compressor"
 slug: brainworx-bx-townhouse-buss-compressor
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Saturation and punch when driven on a drum or mix bus."
   - k: transparent
     why: "At low ratios it gels a bus without obvious pumping."
+differentiators:
+  - text: "Models the one-off bus compressor built in 1978 at London's Townhouse studios from SSL console parts."
+    vs: &peers [arturia-bus-peak, arturia-bus-transient, arturia-comp-diode-609, arturia-comp-fet-76, arturia-comp-tube-sta, arturia-comp-vca-65, baby-audio-beat-slammer, baby-audio-i-heart-ny, baby-audio-ihny-2, baby-audio-parallel-aggressor, brainworx-bx-clipper, brainworx-bx-glue, brainworx-bx-limiter-true-peak, brainworx-bx-xl, elysia-alpha-compressor, fabfilter-pro-c, fabfilter-pro-ds, fabfilter-pro-g, fabfilter-pro-l, fabfilter-pro-mb, native-instruments-solid-bus-comp, native-instruments-solid-dynamics, native-instruments-supercharger, native-instruments-supercharger-gt, native-instruments-transient-master, native-instruments-vc-160, native-instruments-vc-2a, native-instruments-vc-76, shadow-hills-mastering-compressor, soundtoys-devil-loc-deluxe, spl-iron, spl-transient-designer-plus, u-he-presswerk, unfiltered-audio-g8, unfiltered-audio-zip, vertigo-vsc-2, waves-abbey-road-rs124, waves-api-2500, waves-bass-rider, waves-bss-dpr-402, waves-c1-compressor, waves-c4-multiband-compressor, waves-c6-multiband-compressor, waves-cla-2a, waves-cla-3a, waves-cla-76, waves-dbx-160, waves-deesser, waves-emo-d5-dynamics, waves-h-comp-hybrid-compressor, waves-idx-intelligent-dynamics, waves-kramer-pie-compressor, waves-l1-ultramaximizer, waves-l2-ultramaximizer, waves-l3-16-multimaximizer, waves-l3-multimaximizer, waves-l4-ultramaximizer, waves-linear-phase-multiband-compressor, waves-magma-stressbox, waves-manny-marroquin-tone-shaper, waves-manny-marroquin-triple-d, waves-maxxvolume, waves-mv2, waves-oneknob-louder, waves-oneknob-pressure, waves-oneknob-pumper, waves-playlist-rider, waves-pse, waves-puigchild-compressor, waves-renaissance-axx, waves-renaissance-compressor, waves-renaissance-deesser, waves-renaissance-vox, waves-sibilance, waves-smack-attack, waves-spherix-immersive-compressor-limiter, waves-ssl-g-master-buss-compressor, waves-trans-x, waves-v-comp, waves-vocal-rider, xfer-ott]
+  - text: "Brainworx says other plug-ins model the later SSL G-series compressor, while this one captures the earlier sound."
+    vs: *peers
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none
@@ -107,7 +112,7 @@ used_by:
 ---
 
 ## Summary
-A model of a one-off bus compressor built in 1978 by engineers at London's Townhouse studios from SSL console parts, before SSL sold an outboard bus compressor. Brainworx says other plug-ins model the later G-series compressor, while this one captures the earlier SSL bus compressor sound.
+A model of a one-off bus compressor built in 1978 by engineers at London's Townhouse studios from SSL console parts, before SSL sold an outboard bus compressor.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -123,3 +128,4 @@ A model of a one-off bus compressor built in 1978 by engineers at London's Townh
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/dynamics: plugin-alliance.com lists it as a compressor
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.

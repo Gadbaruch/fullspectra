@@ -43,7 +43,11 @@ links:
     url: https://renardo.org/
   - label: Source code (GitHub)
     url: https://github.com/e-lie/renardo
-images: []
+images:
+  - src: /images/tools/renardo/logo.webp
+    alt: "Renardo fox logo"
+    source: "Image: Renardo"
+    permission: "official repo, https://github.com/e-lie/renardo (src/renardo/foxdot_editor/img/deskicon.png, the app icon), downloaded 2026-12-07"
 demos:
   - title: "Renardo+OpenFrameworks Session"
     youtube_id: "5MEeiTC9ZqQ"
@@ -96,10 +100,11 @@ A maintained fork of FoxDot for live coding music in Python. Short lines of code
 - Status: 1.0 is alpha and the README says a deep refactor is under way; reality_confidence set to medium.
 - Two of the demos show FoxDot (the parent project), titled as such. No independent Renardo coverage found; the only mention is about FoxDot.
 - Licence: GPL-3.0 per README (GitHub licence detection shows NOASSERTION).
-- No official screenshot found; images empty.
+- Images: the official app icon (code-tool rule: no official editor screenshot found).
 - Should FoxDot itself get a listing? Original repo looks unmaintained; Renardo seemed the better pick.
 - Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live coding environment for Python".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official app icon added (Gad: fix listings with no images)

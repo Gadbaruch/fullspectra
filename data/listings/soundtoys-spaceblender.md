@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: SpaceBlender
 slug: soundtoys-spaceblender
 developer: Soundtoys
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+differentiators:
+  - text: "Shapes reverb envelopes (gate, reverse, decay, bloom) instead of rooms, from 100 ms to 60 seconds."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "An X/Y cursor morphs the shape as you play."
+    vs: *peers
+  - text: "Built by the team behind the Eventide DSP4000 'Black Hole'."
+    vs: *peers
 tags: [funky-design]
 keywords:
   - k: experimental
@@ -138,3 +145,4 @@ An experimental reverb for imaginary spaces. Instead of rooms it shapes reverb e
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/reverb: soundtoys.com product page subtitle and description ("experimental reverb / Imaginary Space Machine")
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

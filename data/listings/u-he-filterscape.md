@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Filterscape
 slug: u-he-filterscape
 developer: u-he
@@ -19,6 +19,13 @@ first_release_confidence: medium
 last_update: "2024-03"
 last_update_note: "v1.5.1 (rev. 15664, 27 Mar 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "A morphing EQ that glides between eight snapshots, with each band modulated from its own sources."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Three plug-ins in one package, including a virtual analogue synth."
+    vs: *peers
+  - text: "The only tool on this shelf that runs on Linux."
+    vs: *peers
 keywords:
   - k: experimental
     why: "An EQ that morphs between eight modulated snapshots."
@@ -124,3 +131,4 @@ Three plug-ins built around one morphing EQ that glides between eight snapshots,
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under effects/eq-filter from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

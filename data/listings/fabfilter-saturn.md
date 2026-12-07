@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Saturn 2"
 slug: fabfilter-saturn
 developer: FabFilter
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v2.13 (installer dated April 2026); Saturn 2 launched 19 May 2020"
 added: 2026-12-07
+differentiators:
+  - text: "28 styles, from tape and tube warmth to guitar amps, rectifiers and bit crushing."
+    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, elysia-karacter, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
+  - text: "Up to six bands, each with its own style, drive, dynamics and feedback."
+    vs: *peers
+  - text: "Modulate almost anything by drag and drop; also runs as AUv3 on iPad."
+    vs: *peers
 keywords:
   - k: warm
     why: "Subtle tube, tape and transformer styles for mixing and mastering."
@@ -150,3 +157,4 @@ A multiband distortion and saturation plugin with 28 styles, from barely-there t
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Saturation & distortion: fabfilter.com lists it as "Saturn 2 distortion/saturation" under Creative
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.

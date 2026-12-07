@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Hans Zimmer Strings"
 slug: spitfire-audio-hans-zimmer-strings
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: medium
 last_update: "2018-02"
 last_update_note: "an update walkthrough was published later (c. 2019); no dated changelog found"
 added: 2026-12-07
+differentiators:
+  - text: "344 string players recorded with Hans Zimmer, with up to 26 mic signals."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Unconventional techniques for very big, dense string writing."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "344 players for very large, forceful string writing."
@@ -128,3 +133,4 @@ A string section of 344 players recorded in AIR Studios’ Lyndhurst Hall with H
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/hybrid; the product page says the opposite of a realism goal: “The true magic of sampling is creating sounds that are impossible to recreate in reality.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

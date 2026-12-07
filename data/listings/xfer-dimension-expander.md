@@ -38,7 +38,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-dimension-expander/interface.webp
+    alt: "Dimension Expander interface: size and mix knobs with power switch"
+    source: "Image: Xfer Records"
+    permission: "interface graphic shipped inside the official Mac installer from https://xferrecords.com/freeware (plugin resource bmp00128.png), extracted 2026-12-07 at Gad's request; Xfer publishes no screenshot or manual; shown at 2x"
 demos:
   - title: "Dimension Expander - FREE Stereo Widening VST Plugin"
     youtube_id: "IWsnbfTlt8M"
@@ -88,7 +92,7 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 (none: 'vintage' is already proposed for the Effects feels)
 
 ## Missing / to check
-- Images: none on Xfer's freeware page.
+- Images: the interface graphic from the official installer (no screenshot or manual published).
 - First release: 2008 comes from a search summary of a KVR forum announcement thread (not read). Low confidence.
 - Shelf: Stereo & imaging (it is a stereo widener). Xfer's freeware page gives no description; Modulation (chorus-based) is the alternative.
 - Formats: VST2 + AU on macOS, VST on Windows; no VST3 listed. VST2 isn't a filter value.
@@ -98,3 +102,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: chorus-style spatial expander (BPB / rekkerd descriptions; Xfer's page lists name only).
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad; its own notes had flagged the missing shelf)
+- 2026-12-07 interface image added from the official installer's interface graphics

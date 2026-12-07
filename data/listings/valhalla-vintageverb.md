@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Valhalla VintageVerb
 slug: valhalla-vintageverb
 developer: Valhalla DSP
@@ -29,6 +29,11 @@ keywords:
     why: "Random Space, Chorus Space and huge decays up to about 70 seconds."
   - k: cheap-but-special
     why: "A $50 reverb that keeps turning up in big-name mix interviews."
+differentiators:
+  - text: "22 modes and three colour eras (1970s, 1980s, Now) of classic digital reverb."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Choose how much vintage converter colour to keep."
+    vs: *peers
 tags: [emulation]
 industry_use: staple
 risk_label: none
@@ -165,3 +170,4 @@ An algorithmic reverb with 22 modes and three colour eras (1970s, 1980s, Now) mo
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.

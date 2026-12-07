@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "AIR Studios Reverb"
 slug: spitfire-audio-air-studios-reverb
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-05"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A convolution reverb of AIR Studios' Lyndhurst Hall: place and aim a sound anywhere in the room."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Blend up to eight true-stereo mic signals."
+    vs: *peers
 keywords:
   - k: lush
     why: "Convolution of AIR’s Lyndhurst Hall, a big scoring room."
@@ -117,3 +122,4 @@ Spitfire’s first effect: a detailed convolution reverb of AIR Studios’ Lyndh
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under effects/reverb: shop type FX, description (convolution reverb). Engine: dedicated plug-in (AU, VST3, AAX) per tech specs.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
