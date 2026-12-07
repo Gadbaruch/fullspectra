@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://alexandernaut.com/fugue-machine-rubato/
 stores:
   - label: "App Store"
@@ -123,3 +124,4 @@ A MIDI sequencer built on one idea: a piano roll read by several playheads at on
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under MIDI tools: alexandernaut.com calls it a "Time-bending MIDI Sequencer"
 - 2026-12-07 images from alexandernaut.com; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.koalasampler.com/
 stores:
   - label: "App Store"
@@ -145,3 +146,4 @@ A pocket sampler for phones and tablets: record anything with the mic or load fi
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: App Store and site describe a sampler that records, sequences and exports whole tracks
 - 2026-12-07 images from the App Store page (cropped to the app); demos oEmbed-checked; Shabaka Hutchings interview read at musicradar.com
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

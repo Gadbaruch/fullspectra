@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://yurisizov.itch.io/boscaceoil-blue
 licence: "MIT"
 stores:
@@ -104,3 +105,4 @@ A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendl
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under New & experimental: itch.io: "a simple and beginner-friendly app for making music … Works in your browser too."
 - 2026-12-07 images from the itch.io page; demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://wotja.com/
 stores:
   - label: "App Store"
@@ -123,3 +124,4 @@ A generative music system that composes as it plays: pick a template or build yo
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under New & experimental: wotja.com calls it a "Generative Music Creator, Lab & DAW"
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
