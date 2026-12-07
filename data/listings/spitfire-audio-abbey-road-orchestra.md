@@ -1,0 +1,116 @@
+---
+schema_version: 11
+name: "Abbey Road Orchestra"
+slug: spitfire-audio-abbey-road-orchestra
+developer: Spitfire Audio
+developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
+category: instruments/sample-based/orchestral
+platforms: [macOS, Windows]
+platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+formats: [VST3, AU, AAX]
+price_usd: 249
+price_eur: 229
+price_model: paid
+price_note: "Sold per section: e.g. 1st Violins Core $249 / €229 (list, 7 Dec 2026); each section in Core and Professional tiers (violins, violas, cellos, basses, flutes, oboes, clarinets, bassoons, high / low / metal percussion)"
+difficulty: advanced
+difficulty_reason: "Built section by section for detailed orchestration, with deep legato and articulation sets."
+first_release: "2023-09"
+first_release_confidence: high
+last_update: "2023-09"
+last_update_note: "sections released over time; no dated update found"
+added: 2026-12-07
+keywords:
+  - k: realistic
+    why: "Section-by-section sampling with deep legatos."
+  - k: lush
+    why: "Full string sections in Abbey Road Studio One."
+  - k: warm
+    why: "Single Simon Rhodes mix in the Core tier."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core
+stores: []
+links:
+  - label: Developer
+    url: https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core
+  - label: Support
+    url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-abbey-road-orchestra/hero.webp
+    alt: "Abbey Road Orchestra product artwork"
+    source: "Image: Spitfire Audio"
+    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core, downloaded 2026-12-07"
+demos:
+  - title: "Abbey Road Orchestra 1st Violins Walkthrough"
+    youtube_id: "YkrLRM30gr4"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Walkthrough: Abbey Road Orchestra Symphonic Strings"
+    youtube_id: "g70a1J7js0c"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Spitfire Audio - Abbey Road Orchestra 1st Violins | Walkthrough and Impressions"
+    youtube_id: "g3JvFNXEBYc"
+    source: "blakus (YouTube)"
+    official: false
+  - title: "Abbey Road Orchestra 1st Violins - REVIEW"
+    youtube_id: "ekUsCtfo8SQ"
+    source: "Guy Michelmore (YouTube)"
+    official: false
+  - title: "Checking Out: Abbey Road Orchestra 1st Violins by Spitfire Audio"
+    youtube_id: "v8CcSKpwza4"
+    source: "Sample Library Review (YouTube)"
+    official: false
+  - title: "Spitfire Audio - Abbey Road Orchestra 1st Violins v CSS v CineStrings: SLOW LEGATOS"
+    youtube_id: "z8YWlN9l5Cs"
+    source: "Cinematic Composing (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicRadar"
+    title: "Spitfire Audio Abbey Road Orchestra Symphonic Strings Professional review"
+    url: https://www.musicradar.com/music-tech/plugins/spitfire-audio-abbey-road-orchestra-symphonic-strings-professional-review
+    note: "Review of the string sections bundle."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.spitfireaudio.com/
+      note: "Spitfire Audio help centre, FAQs and changelogs"
+    - type: Discord
+      status: none-found
+      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/spitfireaudiollp
+    - label: Instagram
+      url: https://www.instagram.com/spitfireaudio/
+    - label: TikTok
+      url: https://www.tiktok.com/@spitfireaudio
+    - label: Facebook
+      url: https://www.facebook.com/SpitfireAudio
+used_by: []
+used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
+---
+
+## Summary
+A section-by-section orchestra recorded at Abbey Road Studios, sold one section at a time (first violins, cellos, flutes and so on) in Core and Professional tiers. Built for composers who write each part individually and want detailed legatos.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Several products: the listing points to 1st Violins Core; consider linking the range page instead.
+- Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.
