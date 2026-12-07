@@ -61,7 +61,12 @@ Distinct instruments that could each get a listing later:
 - Sacconi Strings Quartet, Fractured Strings, Fragile String Evolutions, Glass and Steel, Hammers, Heirloom, Mercury, Phoenix, Polaris, Orbis, Resonate, Serendipity, Estatica, Impressionism, Tenebra, Jupiter by Trevor Horn, Château Piano, BBC SO Piano, Symphonic Organ, Union Chapel Organ, Shakespeare's Church Organ, Goldfinger Percussion, Ricotti Mallets, Ronroco, Joey Santiago Guitars, Ambient Guitars, MG Soft Acoustic / Nylon Guitar, Hearth and Hollow (3), Evo Grid 3, The Grange, Peter Flint Tape Rooms, Sound Dust 1–2, and the artist "Spotlight" libraries (Alev Lenz, Hainbach, Lea Bertucci, Aska Matsumiya, Darkstar, Gaika, Raven Bush, etc.)
 
 ## Progress
-- [ ] Batch 1 research (product pages, prices €/$, engine, images)
-- [ ] Demos (YouTube, official channel first)
-- [ ] Mentions + used-by search
-- [ ] Drafts committed; build passes
+- [x] Batch 1 research (product pages, prices €/$, engine, images): 31 drafts
+- [x] Demos (YouTube, official channel first; all checked with oEmbed)
+- [x] Mentions + used-by search (no sourced users found)
+- [x] Drafts committed; build passes with no Spitfire warnings
+
+## Findings that change the plan
+- **LABS has moved into Splice INSTRUMENT** (labs.spitfireaudio.com redirects to splice.com; LABS plug-in and LABS+ ended 31 Oct 2026). Drafted as `spitfire-audio-labs` with the change flagged; no image available.
+- **Originals now run in Splice INSTRUMENT**, not Spitfire's plug-in (free Splice account).
+- Engines: dedicated Spitfire plug-in = BBCSO, Abbey Road One/Two/Orchestra, Appassionata, Hans Zimmer Strings, Albion Colossus, both choirs, Radiophonic Workshop, AIR Studios Reverb. Kontakt Player = SSO, Studio Orchestra, Chamber Strings, Solo Strings, Symphonic Strings Evolutions, LCO Strings/Textures, Albion ONE/Legacy/Loegria/Iceni/Uist/Solstice/Tundra/Neo, HZ Percussion, HZ Piano. **Full Kontakt** = Spitfire Harp.
