@@ -1,0 +1,118 @@
+---
+schema_version: 11
+name: "CP-70 V"
+slug: arturia-cp-70-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/sample-based/pianos-keys
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 99
+price_eur: 99
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Plays like a piano; tone, layers and the 16-slot effects rig are optional."
+first_release: "2023-11"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.0.5 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: vintage
+    why: "Models the late-1970s electric grand."
+  - k: realistic
+    why: "Detailed recording of the real instrument."
+  - k: bright
+    why: "Punchy, cutting electro-acoustic tone."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/cp-70-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/cp-70-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/cp-70-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-cp-70-v/ui-1.webp
+    alt: "CP-70 V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cp-70-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-cp-70-v/ui-2.webp
+    alt: "CP-70 V: advanced view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cp-70-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | CP-70 V - Overview"
+    youtube_id: "jnf7OvB_HZI"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection X"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-x
+    date: "2024-05"
+    note: "Bundle review; finds the CP-70 V's tuning very accurate but its range is limited to the CP-70's."
+  - outlet: "CDM"
+    title: "Arturia V Collection X: Yamaha CP-70, rebuilt Mini V and Wurli, more"
+    url: https://cdm.link/2023/12/arturia-v-collection-x/
+    date: "2023-12"
+    note: "Launch hands-on."
+  - outlet: "Gearnews"
+    title: "Arturia V Collection X - Xpanded for Xmas"
+    url: https://www.gearnews.com/arturia-v-collection-x-xpanded-for-xmas/
+    date: "2023-12"
+    note: "Bundle news; praises the drag-and-drop pedalboard effects."
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection X review"
+    url: https://www.musicradar.com/reviews/arturia-v-collection-x-review
+    note: "Bundle review."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of Yamaha's CP-70 electric grand, the electro-acoustic piano of 1970s and 1980s pop and rock. Eight dynamic layers, tone controls and a 16-slot effects rig. For players who want that bright, punchy electric grand sound.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- bright: not in the instruments feels set; proposed because it names what the tool is known for.
+- Also considered, left out because the category already says it: electric-piano.
+
+## Missing / to check
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page

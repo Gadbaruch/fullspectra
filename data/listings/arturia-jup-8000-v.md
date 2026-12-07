@@ -1,0 +1,119 @@
+---
+schema_version: 11
+name: "Jup-8000 V"
+slug: arturia-jup-8000-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Familiar subtractive layout with arpeggiators and modulation added."
+first_release: "2025-04"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.0.1 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Thick supersaw leads and pads."
+  - k: vintage
+    why: "Models a late-1990s virtual analog."
+  - k: bright
+    why: "Cutting digital supersaw tone."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/jup-8000-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/jup-8000-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/jup-8000-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-jup-8000-v/ui-1.webp
+    alt: "Jup-8000 V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/jup-8000-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-jup-8000-v/ui-2.webp
+    alt: "Jup-8000 V: effects view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/jup-8000-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Jup-8000 V | Supersaw Digital Synthesizer | ARTURIA"
+    youtube_id: "taC-lzHmcSo"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Tutorials | Jup-8000 V - Overview"
+    youtube_id: "6es2YDRjh7w"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 11"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-11
+    date: "2025"
+    note: "Bundle review; flags a fixed oscillator phase offset that can cause cancellation on chords."
+  - outlet: "Gearnews"
+    title: "Their Biggest & Best Yet? Arturia V Collection 11 - Review"
+    url: https://www.gearnews.com/arturia-v-collection-11-review-synths/
+    date: "2025"
+    note: "Bundle review; singles out Jup-8000 V as nailing the hardware sound."
+  - outlet: "CDM"
+    title: "Arturia V Collection 11 hands-on: Pure LoFi, Jup-8000 join latest update"
+    url: https://cdm.link/v-collection-11/
+    date: "2025-04"
+    note: "Hands-on with the new instruments."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A synth inspired by Roland's JP-8000 virtual analog, known for the supersaw that drove late-1990s trance. Modern modulation, effects and arpeggiators. For trance and dance producers.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- bright: not in the instruments feels set; proposed because it names what the tool is known for.
+- Also considered, left out because the category already says it: supersaw.
+
+## Missing / to check
+- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: models a virtual analog (digital) synth; filed under analog-style as Arturia groups it with its analog synths.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

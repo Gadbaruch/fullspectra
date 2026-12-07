@@ -1,0 +1,119 @@
+---
+schema_version: 11
+name: "Wurli V"
+slug: arturia-wurli-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/sample-based/pianos-keys
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 99
+price_eur: 99
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Plays like an electric piano; effects are optional."
+first_release: "2012-04"
+first_release_confidence: medium
+last_update: "2025-10"
+last_update_note: "v3.0.4 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Mellow reed electric piano."
+  - k: vintage
+    why: "Models the classic Wurlitzer."
+  - k: gritty
+    why: "Driven bark when played hard."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/wurli-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/wurli-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/wurli-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-wurli-v/ui-1.webp
+    alt: "Wurli V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/wurli-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-wurli-v/ui-2.webp
+    alt: "Wurli V: advanced view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/wurli-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | Wurli V - Overview"
+    youtube_id: "zxbA4YxgxIU"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Wurlitzer V"
+    url: https://www.soundonsound.com/reviews/arturia-wurlitzer-v
+    date: "2013-07"
+    note: "Review of the original 2012 release: a near-unequivocal recommendation."
+  - outlet: "MusicRadar"
+    title: "Arturia Wurlitzer V review"
+    url: https://www.musicradar.com/reviews/tech/arturia-wurlitzer-v-558803
+    note: "Review of the original release (4/5): convincing and responsive, fiddly controls."
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection X"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-x
+    date: "2024-05"
+    note: "Bundle review; compares the rebuilt Wurli V3 with V2."
+  - outlet: "Synthtopia"
+    title: "Arturia Wurlitzer V Piano Review"
+    url: https://www.synthtopia.com/content/2012/04/30/arturia-wurlitzer-v-piano-review/
+    date: "2012-04"
+    note: "Review of the original release."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A physically modelled Wurlitzer electric piano, the characterful, funky keys heard on countless records. Arturia adds effects and tone controls. For soul, funk and pop keys.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: electric-piano.
+
+## Missing / to check
+- First release: Wurlitzer V launch reported April 2012 (Synthtopia).
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page

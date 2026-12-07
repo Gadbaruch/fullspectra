@@ -1,0 +1,147 @@
+---
+schema_version: 11
+name: "MiniFreak V"
+slug: arturia-minifreak-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/hybrid
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Two engines with many modes; the sequencer and LFO shapes add depth."
+first_release: "2022-12"
+first_release_confidence: high
+last_update: "2026-11"
+last_update_note: "v5.1.2 (2026-11-23, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: experimental
+    why: "Arturia pitches it as 'Master the chaos'."
+  - k: evolving
+    why: "Sequencer and custom LFOs for moving sounds."
+  - k: playful
+    why: "Lots of engines to try quickly."
+  - k: glassy
+    why: "Digital engines with bright, metallic tones."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/minifreak-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/minifreak-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/minifreak-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-minifreak-v/ui-1.webp
+    alt: "MiniFreak V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/minifreak-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-minifreak-v/ui-2.webp
+    alt: "MiniFreak V interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/minifreak-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | MiniFreak V - Overview"
+    youtube_id: "aKuz2hosDJk"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Tutorials | MiniFreak - Firmware Update 4.0 | Vocoder Edition"
+    youtube_id: "v8C1w7NiYSk"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Track Breakdown | MiniFreak FW 3.0 - Culprate"
+    youtube_id: "Acn2S9VAHQE"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "What's New? | MiniFreak FW 3.0"
+    youtube_id: "BXGwsp7vlZA"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "What's new | MiniFreak 5.0 Update | ARTURIA"
+    youtube_id: "LOQxDakPLsU"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "How to | MiniFreak / MiniFreak V - Cinematic Patches"
+    youtube_id: "BYXD6jsoiPk"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "How to | MiniFreak / MiniFreak V - External Processing"
+    youtube_id: "F5riAKHNQz8"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "How to | MiniFreak / MiniFreak V - Using Macros"
+    youtube_id: "7KapzwOTk9s"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia MiniFreak V"
+    url: https://www.soundonsound.com/reviews/arturia-minifreak-v
+    date: "2023-03"
+    note: "Review: loses the hardware's hands-on control but programming is easier."
+  - outlet: "MusicRadar"
+    title: "Arturia MiniFreak V review"
+    url: https://www.musicradar.com/reviews/arturia-minifreak-v
+    note: "Review: a near-identical copy of the hardware engine; price listed as the main con."
+  - outlet: "MusicTech"
+    title: "Arturia MiniFreak V review: A big-hitting hardware synth goes virtual"
+    url: https://musictech.com/reviews/software-instruments/arturia-minifreak-v-review-a-big-hitting-hardware-synth-goes-virtual/
+    note: "Review (9/10): the oscillator algorithms cover a huge range of voices."
+  - outlet: "CDM"
+    title: "Arturia now lets you choose hardware, software, or both for its synth: MiniFreak V tested"
+    url: https://cdm.link/2023/01/arturia-minifreak-v-tested/
+    date: "2023-01"
+    note: "Hands-on: some editor-like quirks; competes with Arturia's own Pigments."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+The software twin of Arturia's MiniFreak hardware: two digital engines with many modes (including wavetable, granular and physical models) through analog-style filters. Custom LFO shapes and a 64-step sequencer. For experimental and electronic producers.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: official Arturia videos only; independent demos not searched yet.
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: multi-engine digital/analog-style hybrid synth; no multi-engine shelf exists, filed under hybrid.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

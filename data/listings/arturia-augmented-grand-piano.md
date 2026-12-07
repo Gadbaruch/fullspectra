@@ -1,0 +1,111 @@
+---
+schema_version: 11
+name: "Augmented GRAND PIANO"
+slug: arturia-augmented-grand-piano
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/hybrid
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Preset-first; one morph control between the piano and the synth layer."
+first_release: "2022-10"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v2.0.2 (2025-10-10, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: realistic
+    why: "Recorded grand piano as the base layer."
+  - k: evolving
+    why: "Granular sustains and morphing layers."
+  - k: experimental
+    why: "Piano pushed into abstract, processed textures."
+  - k: lush
+    why: "Wide, effected piano pads."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/augmented-grand-piano/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/augmented-grand-piano/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/augmented-grand-piano
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-augmented-grand-piano/ui-1.webp
+    alt: "Augmented GRAND PIANO interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-grand-piano/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-augmented-grand-piano/ui-2.webp
+    alt: "Augmented GRAND PIANO interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-grand-piano/overview, downloaded 2026-12-07"
+demos: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Augmented Grand Piano"
+    url: https://www.soundonsound.com/reviews/arturia-augmented-grand-piano
+    date: "2023-01"
+    note: "Review: a deep hybrid sample/synth platform with four engines per note."
+  - outlet: "Synthtopia"
+    title: "Arturia Augmented Grand Piano ‘Ideal For Film Scoring, Video Game Soundtracks & Library Music Production’"
+    url: https://www.synthtopia.com/content/2022/10/18/arturia-augmented-grand-piano-ideal-for-film-scoring-video-game-soundtracks-library-music-production/
+    date: "2022-10"
+    note: "Launch news: Steinway recordings plus prepared and bowed techniques."
+  - outlet: "Gearnews"
+    title: "Introducing the Arturia Augmented Grand Piano instrument plugin"
+    url: https://www.gearnews.com/introducing-arturia-augmented-grand-piano/
+    date: "2022-10"
+    note: "Launch news."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A sampled grand piano fused with synthesis and effects, from a straight piano to granular, processed textures. Morph between the acoustic and synthetic layers. For producers and composers who want piano sounds that sit between real and abstract.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

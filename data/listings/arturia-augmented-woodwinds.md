@@ -1,0 +1,110 @@
+---
+schema_version: 11
+name: "Augmented WOODWINDS"
+slug: arturia-augmented-woodwinds
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/hybrid
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Preset-first; one morph control between sampled woodwinds and synthesis."
+first_release: "2023-11"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v2.0.2 (2025-10-10, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: realistic
+    why: "Recorded solo and ensemble woodwinds."
+  - k: evolving
+    why: "Morphing between reedy samples and synthesis."
+  - k: lush
+    why: "Orchestral pads and textures."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/augmented-woodwinds/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/augmented-woodwinds/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/augmented-woodwinds
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-augmented-woodwinds/ui-1.webp
+    alt: "Augmented WOODWINDS interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-woodwinds/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-augmented-woodwinds/ui-2.webp
+    alt: "Augmented WOODWINDS interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-woodwinds/overview, downloaded 2026-12-07"
+demos: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection X"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-x
+    date: "2024-05"
+    note: "Bundle review; better suited to film, TV and sound design than orchestral mock-ups."
+  - outlet: "CDM"
+    title: "Arturia V Collection X: Yamaha CP-70, rebuilt Mini V and Wurli, more"
+    url: https://cdm.link/2023/12/arturia-v-collection-x/
+    date: "2023-12"
+    note: "Hands-on; calls it the most gorgeous of the Augmented series so far."
+  - outlet: "Gearnews"
+    title: "Arturia V Collection X - Xpanded for Xmas"
+    url: https://www.gearnews.com/arturia-v-collection-x-xpanded-for-xmas/
+    date: "2023-12"
+    note: "Bundle review; nice to have but not a standout."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recorded and morphed with synth engines. Over 300 presets go from orchestral to hybrid atmospheres. For composers who want woodwind sounds that can turn synthetic.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: cinematic.
+
+## Missing / to check
+- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

@@ -1,0 +1,117 @@
+---
+schema_version: 11
+name: "Prophet-5 V"
+slug: arturia-prophet-5-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Arturia calls it as approachable as synths come."
+first_release: "2022-05"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.3.5 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Analog-modelled polysynth tone."
+  - k: vintage
+    why: "Models the late-1970s Prophet-5."
+  - k: lush
+    why: "Rich pads and chords."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/prophet-5-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/prophet-5-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/prophet-5-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-prophet-5-v/ui-1.webp
+    alt: "Prophet-5 V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/prophet-5-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-prophet-5-v/ui-2.webp
+    alt: "Prophet-5 V: advanced fx view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/prophet-5-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | Prophet-5 V - Overview"
+    youtube_id: "aOQOajraVMM"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 9"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-9
+    date: "2022-10"
+    note: "Bundle review; the split Prophet-5 V is clearer, with new Voice Dispersion."
+  - outlet: "Sound On Sound"
+    title: "Arturia Prophet V"
+    url: https://www.soundonsound.com/reviews/arturia-prophet-v
+    date: "2015-09"
+    note: "Review of the earlier combined Prophet V."
+  - outlet: "CDM"
+    title: "Review: Arturia Prophet V Digital/Analog Hybrid Soft Synth"
+    url: https://cdm.link/review-arturia-prophet-v-digitalanalog-hybrid-soft-synth/3/
+    note: "Review of the earlier combined Prophet V."
+  - outlet: "Attack Magazine"
+    title: "Arturia's Flagship V9 Collection In Review"
+    url: https://www.attackmagazine.com/reviews/gear-software/arturias-flagship-v9-collection-in-review/
+    note: "Bundle review covering the new Prophet-5 V."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of the Sequential Prophet-5 (Rev 2), the classic analog polysynth, with Poly-Mod and voice-to-voice variation. Arturia adds modulation and effects. For warm pads, basses and leads.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: poly-mod.
+
+## Missing / to check
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

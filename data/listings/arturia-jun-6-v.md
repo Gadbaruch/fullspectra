@@ -1,0 +1,112 @@
+---
+schema_version: 11
+name: "Jun-6 V"
+slug: arturia-jun-6-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Simple panel like the original; Arturia calls it ultra-easy."
+first_release: "2020-12"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.6.6 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Analog-modelled polysynth tone."
+  - k: vintage
+    why: "Models the 1982 Juno-6."
+  - k: lush
+    why: "Wide chords with the built-in chorus."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/jun-6-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/jun-6-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/jun-6-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-jun-6-v/ui-1.webp
+    alt: "Jun-6 V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/jun-6-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-jun-6-v/ui-2.webp
+    alt: "Jun-6 V interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/jun-6-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | Jun-6 V - Overview"
+    youtube_id: "JNjegdrDow0"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 8"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-8
+    date: "2021-02"
+    note: "Bundle review; close to the Juno-6, though the filter tracks differently from the reviewer's hardware."
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 8 review"
+    url: https://www.musicradar.com/reviews/arturia-v-collection-8
+    note: "Bundle review; captures the essence of the original."
+  - outlet: "Gearnews"
+    title: "Recreating the classic Roland Juno sound with plug-ins"
+    url: https://www.gearnews.com/roland-juno-plugins-synth/
+    note: "Round-up comparing Juno emulations."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A software Roland Juno-6, with its simple panel and built-in chorus. Arturia adds modulation, effects and more voices. For quick, wide 1980s polysynth chords, pads and basses.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: chorus.
+
+## Missing / to check
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

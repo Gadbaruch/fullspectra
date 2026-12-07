@@ -1,0 +1,105 @@
+---
+schema_version: 11
+name: "CS-80 V"
+slug: arturia-cs-80-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Many sliders and an expressive keyboard model; presets help."
+first_release: "2004"
+first_release_confidence: low
+last_update: "2025-10"
+last_update_note: "v4.3.4 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Big, cinematic polysynth pads and brass."
+  - k: vintage
+    why: "Models the 1977 Yamaha polysynth."
+  - k: warm
+    why: "Analog-modelled tone."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/cs-80v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/cs-80v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/cs-80v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-cs-80-v/ui-1.webp
+    alt: "CS-80 V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cs-80v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-cs-80-v/ui-2.webp
+    alt: "CS-80 V interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cs-80v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | CS-80 V - Overview"
+    youtube_id: "3EBZb_qut6c"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia CS80V"
+    url: https://www.soundonsound.com/reviews/arturia-cs80v
+    date: "2005-04"
+    note: "Review of an early version: imitates the original well; CPU-hungry, weak built-in effects."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A software Yamaha CS-80, the expressive polysynth heard on the Blade Runner soundtrack. It keeps the ribbon controller and polyphonic aftertouch, and adds modulation and effects. For players who want brassy, cinematic polysynth sounds.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: expressive.
+
+## Missing / to check
+- First release: CS-80V v1.2 was available by October 2004; launch date not confirmed.
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

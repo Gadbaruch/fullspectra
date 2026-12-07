@@ -1,0 +1,115 @@
+---
+schema_version: 11
+name: "CZ V"
+slug: arturia-cz-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/fm-additive
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Phase distortion is simpler than FM, but envelopes have many stages."
+first_release: "2019-04"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.9.4 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: vintage
+    why: "Models mid-1980s Casio synths."
+  - k: glassy
+    why: "Digital, bell and electric piano tones."
+  - k: cold
+    why: "Clean digital character."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/cz-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/cz-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/cz-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-cz-v/ui-1.webp
+    alt: "CZ V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cz-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-cz-v/ui-2.webp
+    alt: "CZ V interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/cz-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | CZ V - Overview"
+    youtube_id: "CV2sfUheZ0o"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 7"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-7
+    date: "2019"
+    note: "Bundle review; within the CZ-1's range the two are nearly indistinguishable."
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 7 review"
+    url: https://www.musicradar.com/reviews/arturia-v-collection-7
+    date: "2019"
+    note: "Bundle review; phase distortion between FM and analogue, strong basses."
+  - outlet: "Synthtopia"
+    title: "Arturia V Collection 7 Adds Mellotron, Synthi, Casio CZ & More"
+    url: https://www.synthtopia.com/content/2019/04/25/arturia-v-collection-7-adds-mellotron-synthi-casio-cz-more/
+    date: "2019-04"
+    note: "Launch news."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortion, a simpler cousin of FM. Arturia reverse-engineered the original code and added modern modulation. For producers after 1980s digital-but-warm synth tones.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: phase-distortion.
+
+## Missing / to check
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: phase distortion is FM-like but not FM; filed under fm-additive as the closest shelf.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page

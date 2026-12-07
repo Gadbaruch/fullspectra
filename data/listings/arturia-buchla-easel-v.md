@@ -1,0 +1,120 @@
+---
+schema_version: 11
+name: "Buchla Easel V"
+slug: arturia-buchla-easel-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/modular-synths
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: expert
+difficulty_reason: "West Coast synthesis works differently from typical synths; patching is central."
+first_release: "2017-11"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: experimental
+    why: "West Coast synthesis aimed at avant-garde music."
+  - k: evolving
+    why: "Built for complex, shifting, generative passages."
+  - k: vintage
+    why: "Models an early-1970s Buchla."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/buchla-easel-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/buchla-easel-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/buchla-easel-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-buchla-easel-v/ui-1.webp
+    alt: "Buchla Easel V: sc view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/buchla-easel-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-buchla-easel-v/ui-2.webp
+    alt: "Buchla Easel V: sc view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/buchla-easel-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | Buchla Easel V - Episode 1: Overview"
+    youtube_id: "V1CbVMcYUT0"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Tutorials | Buchla Easel V - Episode 2: Modulation and Control Sources"
+    youtube_id: "20E4h-z4ydI"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Tutorials | Buchla Easel V - Episode 3 : Additional features"
+    youtube_id: "Mqm7eNQ7YL8"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 6 review"
+    url: https://www.musicradar.com/reviews/arturia-v-collection-6
+    note: "Bundle review; good for evolving ambient backdrops and repeating patterns."
+  - outlet: "MusicTech"
+    title: "Arturia V Collection 6 Review"
+    url: https://musictech.com/reviews/arturia-v-collection-6-review/
+    note: "Bundle review that introduced Buchla Easel V."
+  - outlet: "Synthtopia"
+    title: "Arturia V Collection 6 Adds Buchla Music Easel, DX7, Fairlight & More"
+    url: https://www.synthtopia.com/content/2017/12/05/arturia-v-collection-6-adds-buchla-music-easel-dx7-fairlight-more/
+    date: "2017-12"
+    note: "Launch news; mentions the physics-based Gravity modulation."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of Don Buchla's Music Easel, the early-1970s West Coast modular instrument. Complex oscillators, AM and FM, low-pass gates and deep modulation make it good at evolving and generative music. For experimental musicians and sound designers.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: west-coast.
+
+## Missing / to check
+- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page

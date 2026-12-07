@@ -1,0 +1,113 @@
+---
+schema_version: 11
+name: "Vocoder V"
+slug: arturia-vocoder-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "16-band vocoder with a patch bay and sample player."
+first_release: "2020-12"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: vintage
+    why: "Classic analog vocoder sound."
+  - k: cold
+    why: "Robotic, synthetic voices."
+  - k: experimental
+    why: "Patch bay routing and sample player."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/vocoder-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/vocoder-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/vocoder-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-vocoder-v/ui-1.webp
+    alt: "Vocoder V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/vocoder-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-vocoder-v/ui-2.webp
+    alt: "Vocoder V interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/vocoder-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Tutorials | Vocoder V - Overview"
+    youtube_id: "sp_YogZ1zhI"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 8 review"
+    url: https://www.musicradar.com/reviews/arturia-v-collection-8
+    note: "Bundle review; rates Vocoder V among the best vocoders they have used."
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 8"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-8
+    date: "2021-02"
+    note: "Bundle review; the internal synth is the only carrier source."
+  - outlet: "MusicTech"
+    title: "Arturia V Collection 8 Review"
+    url: https://musictech.com/reviews/software-instruments/arturia-v-collection-8-review/
+    note: "Bundle review; fun to play, no live audio input in some DAWs."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A 16-band vocoder with a synth, patch bay routing, 11 effects and a sample player. Sing or feed audio in to make robotic and vocal-synth sounds. For producers who want classic vocoder effects.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: vocoder.
+
+## Missing / to check
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: Arturia groups Vocoder V with its analog synths; no vocoder shelf exists. Could also fit effects/pitch-vocal.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

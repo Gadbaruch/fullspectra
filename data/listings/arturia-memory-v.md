@@ -1,0 +1,122 @@
+---
+schema_version: 11
+name: "Memory V"
+slug: arturia-memory-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Familiar subtractive layout; 300+ presets to start from."
+first_release: "2026-05"
+first_release_confidence: high
+last_update: "2026-05"
+last_update_note: "v1.0.0 (2026-05-20, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Ladder-filter analog tone."
+  - k: vintage
+    why: "Models the 1982 Memorymoog."
+  - k: aggressive
+    why: "Arturia frames it as a powerful analog titan."
+  - k: lush
+    why: "Six-voice polyphonic pads."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/memory-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/memory-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/memory-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-memory-v/ui-1.webp
+    alt: "Memory V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/memory-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-memory-v/ui-2.webp
+    alt: "Memory V: effects view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/memory-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Memory V | Analog ladder titan | ARTURIA"
+    youtube_id: "X44JX9d6FgU"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Memory V | Overview Tutorial | ARTURIA"
+    youtube_id: "gvneYKrAaTU"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Memory V | How to Sound Design | ARTURIA"
+    youtube_id: "oLtaFyTASs8"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Memory V"
+    url: https://www.soundonsound.com/reviews/arturia-memory-v
+    date: "2026-07"
+    note: "Review: waveforms nearly indistinguishable from his Memorymoog."
+  - outlet: "MusicTech"
+    title: "Arturia Memory V review: the Memorymoog as a modern synth"
+    url: https://musictech.com/reviews/software-instruments/arturia-memory-v-review/
+    note: "Review (8/10): close to the hardware; the added modulation and arp are the draw."
+  - outlet: "Gearnews"
+    title: "Arturia Memory V - Thanks for the Memorymoog"
+    url: https://www.gearnews.com/arturia-memory-v-synths/
+    date: "2026-05"
+    note: "Hands-on; singles out MPE support and modulation."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of the 1982 Memorymoog, a six-voice analog polysynth with ladder filters. Over 300 presets for big basses, leads and pads. For producers who want a heavy analog polysynth.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

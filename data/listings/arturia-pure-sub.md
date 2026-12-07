@@ -1,0 +1,139 @@
+---
+schema_version: 11
+name: "Pure SUB"
+slug: arturia-pure-sub
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 79
+price_eur: 79
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: beginner
+difficulty_reason: "Three focused stages and a Sub Processor."
+first_release: "2026-08"
+first_release_confidence: high
+last_update: "2026-09"
+last_update_note: "v1.0.1 (2026-09-08, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: aggressive
+    why: "Built for heavy, driving bass."
+  - k: gritty
+    why: "Push processing hard on the harmonics."
+  - k: cold
+    why: "Modern, clean sub bass."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/pure-sub/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/pure-sub/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/pure-sub
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-pure-sub/ui-1.webp
+    alt: "Pure SUB interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/pure-sub/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-pure-sub/ui-2.webp
+    alt: "Pure SUB: effects view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/pure-sub/overview, downloaded 2026-12-07"
+demos:
+  - title: "Pure SUB | Bass Design Synthesizer | ARTURIA"
+    youtube_id: "sKQ2nV0ibE0"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | Overview | ARTURIA"
+    youtube_id: "vpOWhEdx2yk"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | How to Make a Wide Reese Bass | ARTURIA"
+    youtube_id: "htZSNcnr26w"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | How to Make a Classic House Bass | ARTURIA"
+    youtube_id: "k_M-hakvcCE"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | How to Make a Heavy Dubstep Wobble | ARTURIA"
+    youtube_id: "dpVBWcGZYOQ"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | How to Make a Punchy 808 Bass | ARTURIA"
+    youtube_id: "-whDx225ozA"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Pure SUB | How to Make an Evolving DnB Bass | ARTURIA"
+    youtube_id: "zqxGOKDNS9U"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "MusicTech"
+    title: "Master the drop with Arturia's new Pure SUB soft bass synthesizer"
+    url: https://musictech.com/news/gear/arturia-pure-sub/
+    date: "2026-08"
+    note: "Launch news."
+  - outlet: "Gearnews"
+    title: "Arturia Pure SUB: Get Ready for Some Serious Bass Face"
+    url: https://www.gearnews.com/arturia-pure-sub-synth/
+    date: "2026-08"
+    note: "Launch news: sub, harmonics and texture layers."
+  - outlet: "Synthtopia"
+    title: "Arturia Pure Sub Is A Bass-Focused Synth Designed For Modern Low-End"
+    url: https://www.synthtopia.com/content/2026/08/31/arturia-pure-sub-is-a-bass-focused-synth-designed-for-modern-low-end/
+    date: "2026-08"
+    note: "Launch news."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A dedicated bass synth. Shape the fundamental, harmonics and texture in separate stages, then use the Sub Processor (with Sub Regen) to keep a clean low end after heavy processing. For producers who want finished bass sounds fast.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: bass.
+
+## Missing / to check
+- Demos: official Arturia videos only; independent demos not searched yet.
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: a dedicated bass synth with no exact shelf; filed under analog-style as the closest subtractive home.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

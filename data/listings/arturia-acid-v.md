@@ -1,0 +1,129 @@
+---
+schema_version: 11
+name: "Acid V"
+slug: arturia-acid-v
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX, Standalone]
+price_usd: 149
+price_eur: 149
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's V Collection bundles"
+difficulty: intermediate
+difficulty_reason: "Classic 303 controls are simple; the 64-step sequencer, modulators and Advanced panel take longer."
+first_release: "2023-07"
+first_release_confidence: high
+last_update: "2025-10"
+last_update_note: "v1.1.5 (2025-10-09, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: gritty
+    why: "Built around the squelchy, distorted 303 bass line sound."
+  - k: vintage
+    why: "Models a 1980s bass line synth."
+  - k: aggressive
+    why: "Arturia frames it as corrosive, underground acid bass."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-instruments/acid-v/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-instruments/acid-v/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/acid-v
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-acid-v/ui-1.webp
+    alt: "Acid V interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/acid-v/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-acid-v/ui-2.webp
+    alt: "Acid V: effects view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-instruments/acid-v/overview, downloaded 2026-12-07"
+demos:
+  - title: "Acid V | Corrosive Bassline Machine | ARTURIA"
+    youtube_id: "WmFIDpPmba4"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Tutorials | Acid V - Overview"
+    youtube_id: "e4w-Bjq01x8"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Acid V | How To Make Acid Trance"
+    youtube_id: "Jl7y5RyAXtQ"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Acid V | How To Make Acid Bass"
+    youtube_id: "gyrNpwPwDXY"
+    source: "Arturia (YouTube)"
+    official: true
+  - title: "Acid V | How To Make Ambient Acid"
+    youtube_id: "yvtiGyix80I"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Acid V"
+    url: https://www.soundonsound.com/reviews/arturia-acid-v
+    date: "2023-10"
+    note: "Review: a close TB-303 clone whose additions invite exploration; finds the Advanced button awkwardly placed."
+  - outlet: "MusicTech"
+    title: "Arturia Acid V brings a clutch of useful additions to the little silver box"
+    url: https://musictech.com/reviews/software-instruments/arturia-acid-v-review/
+    note: "Review (9/10): praises the sound and extras; wishes the four effect slots could be reordered."
+  - outlet: "CDM"
+    title: "Arturia goes 303: Acid V bassline synth hands-on"
+    url: https://cdm.link/2023/08/arturia-goes-303-acid-v-bassline/
+    date: "2023-08"
+    note: "Hands-on: the modulation and polymetric sequencer are the highlights; no direct pattern switching."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of the Roland TB-303 bass line synth, with three modulators, 17 effects and a 64-step polymetric sequencer added on top. Program squelchy acid lines in the sequencer or play it from MIDI. For techno and acid producers who want the 303 sound and workflow inside their DAW.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: acid.
+
+## Missing / to check
+- Demos: official Arturia videos only; independent demos not searched yet.
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
