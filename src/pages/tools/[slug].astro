@@ -17,6 +17,13 @@ export async function getStaticPaths() {
 }
 const { item } = Astro.props as { item: Listing };
 const d = item.data;
+// "Used by" empty state: the default line plus the listing's note, without saying "none found" twice.
+const usedByNote = (d.used_by_note ?? '').trim();
+const usedByEmpty = /^none found\.?$/i.test(usedByNote)
+  ? 'No sourced use by notable producers found.'
+  : /^no sourced use/i.test(usedByNote)
+    ? usedByNote
+    : `No sourced use by notable producers found.${usedByNote && ` ${usedByNote}`}`;
 const ctx = resolvePath(d.category)!;
 const summary = summaryOf(item);
 const all = await getListings();
@@ -145,7 +152,7 @@ const jsonLd = {
             <ul class="used">
               {d.used_by.map((u) => <li><span style="color:var(--text)">{u.who}</span> — {u.what} <a href={u.source_url} {...ext} class="src">source ↗</a></li>)}
             </ul>
-          ) : <p class="para" style="margin:0">No sourced use by notable producers found.{d.used_by_note && ` ${d.used_by_note}`}</p>}
+          ) : <p class="para" style="margin:0">{usedByEmpty}</p>}
         </section>
       </div>
     </div>
