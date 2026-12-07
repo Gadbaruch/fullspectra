@@ -47,7 +47,11 @@ links:
     url: https://codeberg.org/froos/kabelsalat
   - label: ICLC 2025 paper
     url: https://iclc.toplap.org/2025/catalogue/paper/kabelsalat-live-coding-audio-visual-graphs-on-the-web-and-beyond.html
-images: []
+images:
+  - src: /images/tools/kabelsalat/ui-1.webp
+    alt: "Kabelsalat editor with patch code on the left and its generated cable graph on the right"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the official web app at https://kabel.salat.dev/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "eddyflux algorave set @ rudolf5"
     youtube_id: "MXz8131Ut0A"
@@ -86,7 +90,7 @@ A live-codable modular synthesizer in the browser: you write short JavaScript ch
 - none
 
 ## Missing / to check
-- No official image: the site is an app with no screenshots; no logo file found in the repo. Left empty.
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
 - Demos: both videos are by users; descriptions (per search results) say they use Kabelsalat. "eddyflux" may be Felix Roos's own artist name; not confirmed, so marked unofficial.
 - No press mentions found outside the ICLC paper (searched CDM, Synthtopia and others).
 - First release: GitHub repo started Jun 2024 (now moved to Codeberg). Medium confidence.
@@ -95,3 +99,4 @@ A live-codable modular synthesizer in the browser: you write short JavaScript ch
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "an experimental live-codable modular synthesizer", repo description "live coding audio graphs".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)

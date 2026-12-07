@@ -44,6 +44,11 @@ links:
     url: https://support.spitfireaudio.com/en/articles/12247087-what-is-splice-instrument-and-what-is-happening-to-labs
   - label: Support
     url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-labs/interface.webp
+    alt: "LABS playing in the Splice Instrument plugin (Originals Crystal Keys preset)"
+    source: "Image: Splice"
+    permission: "official LABS page, https://splice.com/instrument/labs-instrument (hero image), downloaded 2026-12-07; cropped to the plugin window"
 demos:
   - title: "A Full Tour of Splice INSTRUMENT with Spitfire Originals"
     youtube_id: "Edt-M054DEc"
@@ -129,7 +134,7 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 
 ## Missing / to check
 - Status change: LABS as a separate plug-in ended 31 Oct 2026; Gad decided (7 Dec 2026) to keep the listing as LABS, noting that it now installs in Splice INSTRUMENT.
-- Images: none; labs.spitfireaudio.com now redirects to splice.com and no official LABS image was found to download.
+- Images: one interface image from Splice's official LABS page (LABS now plays inside the Splice Instrument plugin).
 - Discontinued legacy packs (e.g. LABS Wurli) cannot be imported into INSTRUMENT (Splice FAQ).
 - Category: mixed instruments; filed orchestral provisionally (see taxonomy proposal).
 - Notable instruments not individually verified in INSTRUMENT: Soft Piano, Strings, Frozen Strings, Choir, Drums, etc.
@@ -142,3 +147,4 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 - 2026-12-07 Gad: keep the listing as LABS (not Splice INSTRUMENT)
 - 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-07 interface image added from Splice's official LABS page

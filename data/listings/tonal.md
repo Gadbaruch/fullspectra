@@ -43,7 +43,11 @@ links:
     url: https://tonaljs.github.io/tonal/
   - label: npm
     url: https://www.npmjs.com/package/tonal
-images: []
+images:
+  - src: /images/tools/tonal/logo.webp
+    alt: "Tonal logo"
+    source: "Image: Tonal"
+    permission: "official GitHub organisation avatar, https://github.com/tonaljs, downloaded 2026-12-07"
 demos:
   - title: "Harmony with Tonal.js ~ MMP 310"
     youtube_id: "vNnWMXc_-58"
@@ -78,7 +82,7 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - music-theory → suggest: new (or none; covered by Summary)
 
 ## Missing / to check
-- No official image: no screenshot or logo in the repo or docs. Left empty.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Maintainer shown by GitHub handle only (danigb); profile gives no full name.
 - Press mentions: none found.
 
@@ -86,3 +90,4 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: README "a music theory library for building composition tools"; GitHub "A music theory library for Javascript".
 - 2026-12-07 moved to Code › Audio & analysis libraries (music-theory analysis, makes no sound), decided by Gad.
 - 2026-12-07 approved by Gad ("approve Tonal too")
+- 2026-12-07 official logo added (Gad: fix listings with no images)

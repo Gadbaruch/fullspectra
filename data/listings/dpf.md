@@ -41,7 +41,11 @@ links:
     url: https://github.com/DISTRHO/DPF
   - label: Documentation
     url: https://distrho.github.io/DPF/
-images: []
+images:
+  - src: /images/tools/dpf/logo.webp
+    alt: "DISTRHO logo"
+    source: "Image: DISTRHO"
+    permission: "official GitHub organisation avatar, https://github.com/DISTRHO, downloaded 2026-12-07"
 demos: []
 mentions: []
 community:
@@ -71,6 +75,7 @@ A small C++ framework for building audio plugins with custom interfaces, popular
 - none
 
 ## Missing / to check
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - No demos or press mentions found (YouTube and news searches for "DPF" are swamped by unrelated results). Thin listing; consider whether it earns a place or should wait.
 - Platforms: macOS and Windows assumed from VST/CLAP targets; README doesn't list OSes explicitly. Check FEATURES.md.
 - Known DPF-based projects (e.g. DISTRHO's own Cardinal) not verified from a page; not used.
@@ -78,3 +83,4 @@ A small C++ framework for building audio plugins with custom interfaces, popular
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README says it lets developers "create plugins with custom UIs using a simple C++ API".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

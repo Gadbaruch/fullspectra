@@ -41,7 +41,11 @@ links:
     url: https://research.deezer.com/projects/spleeter.html
   - label: Source code (GitHub)
     url: https://github.com/deezer/spleeter
-images: []
+images:
+  - src: /images/tools/spleeter/logo.webp
+    alt: "Spleeter logo"
+    source: "Image: Deezer"
+    permission: "official repo, https://github.com/deezer/spleeter (images/spleeter_logo.png), downloaded 2026-12-07; resized from 25900 px wide"
 demos:
   - title: "spleeter demo"
     youtube_id: "XY_DmktIRIM"
@@ -103,10 +107,11 @@ Deezer's open-source stem splitter: give it a finished song and it separates voc
 ## Missing / to check
 - Weights licence: the README states "The code of Spleeter is MIT-licensed" and says nothing about the pretrained models. Shown as "no licence stated"; Gad to decide whether that's enough to list (hard rule: show AI model licences). Note: the README also contains a line addressed to AI agents about licensing questions; ignored as page content.
 - Maintenance: no release since Apr 2025 (2.4.2); repo still pushed in 2026.
-- No official image: only a logo (very wide banner); left empty like other AI model listings.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - CDM and MusicRadar dates set to Nov 2019 (launch month), not confirmed per article; SOS and MBW dates not captured.
 - First release: repo created Sep 2019, public launch Nov 2019 (per launch coverage). Medium confidence.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (transforms audio, like Demucs): GitHub "Deezer source separation library including pretrained models".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
