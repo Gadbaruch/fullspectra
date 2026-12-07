@@ -48,6 +48,15 @@ jambl-gmbh:
   about: Makers of the Jambl music app; some App Store regions list Gismart Limited as publisher.
   checked: false
 
+output:
+  name: Output
+  site: https://output.com/
+  kind: company
+  founded: 2013
+  based: Los Angeles, USA
+  about: Founded by producer and composer Gregg Lehrman; sample subscriptions, plugins and Kontakt instruments.
+  checked: false
+
 patchxr:
   name: PatchXR
   site: https://patchxr.com/
