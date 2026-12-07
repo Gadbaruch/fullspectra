@@ -142,7 +142,6 @@ A plugin for the master bus that listens to your session, works out its key, rhy
 - First release: MusicRadar launch article 25 Mar 2025; Sound On Sound ran a preview story in Dec 2023 (beta).
 - Re-imagine is trained on Output's catalogue and some Creative Commons content (Output FAQ); no public licence list.
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under utilities/sample-management: Output's description ('finds samples that fit your track') — a sample finder, not an instrument or effect

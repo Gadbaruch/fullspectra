@@ -109,7 +109,6 @@ Steinberg's mobile DAW for iPhone, iPad, Android and Chromebook: multitrack audi
 - first_release "2012" (Cubasis 1 for iPad) from general knowledge; low confidence.
 - "Projects can move to Cubase": long-standing Cubasis feature, not re-read on the current page; confirm.
 - Used by: nothing sourced found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it a "mobile DAW for iOS, Android and Chrome OS"

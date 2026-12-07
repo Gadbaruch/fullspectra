@@ -45,7 +45,11 @@ links:
     url: https://www.mutools.com/shop.html
   - label: Downloads
     url: https://www.mutools.com/mulab-app-downloads.html
-images: []
+images:
+  - src: /images/tools/mutools-mulab/ui-1.webp
+    alt: "MuLab 10 arrangement with coloured tracks, rack mixer and preset browser"
+    source: "Image: MuTools"
+    permission: "official site, https://www.mutools.com/mulab-product.html (mulab-overview-960x540.png), downloaded 2026-12-07"
 demos:
   - title: "MuLab 10 Launch"
     youtube_id: "SwfTBO7Xh_s"
@@ -77,7 +81,7 @@ A compact DAW with a built-in modular engine: you can patch your own synths, sam
 (none: all keywords are from the Workstations feels set)
 
 ## Missing / to check
-- Images: mutools.com blocks scripted downloads; save https://www.mutools.com/pics/mulab-overview-960x540.png by hand.
+- Images: the overview screenshot from the product page, saved through a browser (the site refuses plain downloads). It is the only screenshot on the page (960×540).
 - price_usd: only EUR is published; USD set equal as a placeholder.
 - first_release: MuLab 4 existed by 2012 (MuTools YouTube); earlier versions exist, first year not found.
 - The plugin version is VST2 only (not a filter value), so formats lists Standalone.
@@ -87,3 +91,4 @@ A compact DAW with a built-in modular engine: you can patch your own synths, sam
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: mutools.com calls it a tool "to create, record, edit and finalize your music"
 - 2026-12-07 demos oEmbed-checked; no images saved (site blocks downloads)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)

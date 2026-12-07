@@ -41,7 +41,11 @@ links:
     url: https://wavesurfer.xyz/
   - label: Source code (GitHub)
     url: https://github.com/katspaugh/wavesurfer.js
-images: []
+images:
+  - src: /images/tools/wavesurfer-js/ui-1.webp
+    alt: "A waveform rendered by wavesurfer.js"
+    source: "Image: wavesurfer.js"
+    permission: "official repo README, https://github.com/katspaugh/wavesurfer.js (README screenshot), downloaded 2026-12-07"
 demos:
   - title: "How To Add Music Wave On Website Using HTML CSS JavaScript | Wavesurfer Tutorial"
     youtube_id: "RJjz10PD16A"
@@ -81,9 +85,10 @@ An open-source library for interactive audio waveforms in the browser. Drop in a
 ## Missing / to check
 - Scope: visualisation/playback rather than sound generation; added to round out the shelf. Gad may prefer to drop it.
 - Maintainer real name not checked.
-- Only a small logo available as an official image; images empty. No press mentions.
-- Conflict of interest: none found.
+- Images: a waveform screenshot from the official README.
+- No press mentions found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site calls it "an open-source audio visualization library for creating interactive, customizable waveforms".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

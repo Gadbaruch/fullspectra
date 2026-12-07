@@ -41,7 +41,11 @@ links:
     url: https://meyda.js.org/
   - label: Source code (GitHub)
     url: https://github.com/meyda/meyda
-images: []
+images:
+  - src: /images/tools/meyda/logo.webp
+    alt: "Meyda logo"
+    source: "Image: Meyda"
+    permission: "official GitHub organisation avatar, https://github.com/meyda, downloaded 2026-12-07"
 demos: []
 mentions: []
 community:
@@ -68,10 +72,11 @@ A JavaScript library for audio feature extraction: it reads sound live through t
 - analysis → suggest: new
 
 ## Missing / to check
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - No demos found (YouTube results were generic feature-extraction tutorials in Python). No press mentions; the site links an academic paper (not read).
 - Last release Apr 2024.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site calls it "a JavaScript audio feature extraction library".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

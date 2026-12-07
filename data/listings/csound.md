@@ -45,7 +45,11 @@ links:
     url: https://csound.com/manual/intro/whats-new-in-csound-7
   - label: Source code (GitHub)
     url: https://github.com/csound/csound
-images: []
+images:
+  - src: /images/tools/csound/logo.webp
+    alt: "Csound logo"
+    source: "Image: Csound"
+    permission: "official site, https://csound.com/ (assets/img/cs-icon.jpg), downloaded 2026-12-07"
 demos:
   - title: "Embedded Musical Signal Processing with Csound 7 - From Microcontrollers to FPGAs - Aman Jagwani"
     youtube_id: "zK0-NVkJd7E"
@@ -130,9 +134,9 @@ One of the oldest sound and music languages still in active use, with more than 
 
 ## Missing / to check
 - First release: csound.com says "since 1985"; Csound is commonly dated to 1986 at MIT. Not confirmed from a primary source; 1986 kept with medium confidence.
-- Only a 200 px icon on the official site; no screenshot. Images empty.
-- Conflict of interest: none found.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: csound.com calls it "the free, open-source audio programming language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

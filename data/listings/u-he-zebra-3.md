@@ -141,7 +141,6 @@ u-he's flagship synth, rebuilt from scratch more than a decade after Zebra2. Mod
 - Dollar price: u-he's site shows euros from Italy; the dollar figure assumes u-he's usual same-number pricing (confirmed only for Diva, Hive 2 and Zebra 3 via Sweetwater). Confirm from a US connection.
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

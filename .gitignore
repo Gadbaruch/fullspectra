@@ -6,3 +6,4 @@ dist/
 .env.*
 .wrangler/
 !.env.example
+.gstack/

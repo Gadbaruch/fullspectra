@@ -115,7 +115,6 @@ A modular effects environment (Build Your Own Modular Effect): chain any of its 
 ## Missing / to check
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad

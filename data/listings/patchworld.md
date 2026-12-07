@@ -49,7 +49,19 @@ stores:
 links:
   - label: Developer
     url: https://patchxr.com/
-images: []
+images:
+  - src: /images/tools/patchworld/screen-8.webp
+    alt: "PatchWorld: playing modules in VR with a MIDI keyboard"
+    source: "Image: PatchXR"
+    permission: "official Steam store page, https://store.steampowered.com/app/2235310/PatchWorld/ (screenshot 8), downloaded 2026-12-07"
+  - src: /images/tools/patchworld/screen-1.webp
+    alt: "PatchWorld world with a patch of instruments"
+    source: "Image: PatchXR"
+    permission: "official Steam store page, https://store.steampowered.com/app/2235310/PatchWorld/ (screenshot 1), downloaded 2026-12-07"
+  - src: /images/tools/patchworld/screen-4.webp
+    alt: "PatchWorld stage with sequencer modules"
+    source: "Image: PatchXR"
+    permission: "official Steam store page, https://store.steampowered.com/app/2235310/PatchWorld/ (screenshot 4), downloaded 2026-12-07"
 demos: []
 mentions:
   - outlet: CDM
@@ -102,7 +114,6 @@ community:
       url: https://www.twitch.tv/patchxr
 used_by: []
 used_by_note: PatchXR runs invited artist residencies, which don't count as industry use.
-disclosure: Fullspectra's founder, Gad Baruch Hinkis, is credited as a contributor to PatchWorld.
 rank: 1
 featured: true
 ---
@@ -122,7 +133,7 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - Demo videos (official + independent).
 - PatchWorld Wiki: store pages mention it; find its URL.
 - Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
-- Product images from the PatchXR press kit.
+- Images: three Steam store screenshots; the PatchXR press kit could replace them.
 
 ## History
 - 2026-12-06 draft created by agent from a request by Gad
@@ -132,3 +143,5 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site and store pages.
 - 2026-12-06 schema v7 check: not in Instruments, no change.
 - 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/modular-patching; disclosure line made public (conflict: Gad is credited as a major contributor, xrmust.com). schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
+- 2026-12-07 images added from the Steam store page

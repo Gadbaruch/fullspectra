@@ -134,7 +134,7 @@ A modular groovebox for iPad, iPhone and Apple-silicon Macs: each track is a rac
 - Platform macOS = the iPad app on Apple-silicon Macs, not a native Mac build.
 - US App Store rating 4.8 from 334 ratings (lookup API, 7 Dec 2026), not shown on the site.
 - No reviews from SOS, MusicRadar or MusicTech found; Cult of Mac and Synthtopia only.
-- Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- Used by: none found. Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

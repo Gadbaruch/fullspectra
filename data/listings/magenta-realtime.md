@@ -45,7 +45,11 @@ links:
     url: https://github.com/magenta/magenta-realtime
   - label: Model weights (Hugging Face)
     url: https://huggingface.co/google/magenta-realtime-2
-images: []
+images:
+  - src: /images/tools/magenta-realtime/logo.webp
+    alt: "Magenta logo"
+    source: "Image: Google Magenta"
+    permission: "official GitHub organisation avatar, https://github.com/magenta, downloaded 2026-12-07"
 demos:
   - title: "Magenta RealTime Audio Prompting"
     youtube_id: "vHIf2UKXmp4"
@@ -95,9 +99,10 @@ Google's open-weights model for live music generation. Instead of rendering a fi
 - Platforms: README hardware table lists Apple chips; Linux/Colab inferred from Python inference. AUv3 from the repo's examples/mrt2/auv3 and the apps page link; pre-built app list not read in detail.
 - Name: listing covers MRT2; MRT (v1, Jun 2025) was the first release. Slug kept version-free.
 - Jordan Rudess used_by is light (short clip of him trying it). Gad's call.
-- No independent press found (only court filings in the Lyria lawsuit). No official images downloaded.
-- Conflict of interest: none found.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
+- No independent press found (only court filings in the Lyria lawsuit).
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "a state-of-the-art open-weights model for real-time music generation".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

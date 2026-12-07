@@ -142,7 +142,7 @@ A free code-based instrument: you write short Ruby-style programs and change the
 - Formats: the free app is Standalone; VST3/AU only in the paid plugin. price_model kept as open-source because the main app is free.
 - Web version licence is separate (LICENSE.md "Sonic Pi for the Web" section, not read in full).
 - industry_use "used by notable artists" rests on one official showcase entry (DJ_Dave); judgement call.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free instrument that you play by writing code" and a "live coding music studio".

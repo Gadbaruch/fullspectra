@@ -131,7 +131,6 @@ A psychoacoustic bass enhancer that creates harmonics so low frequencies are per
 - waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
 - Used-by: read 5 Sound On Sound Inside Track articles found by targeted search and kept 4 use(s) confirmed on the page; not exhaustive.
 - No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad

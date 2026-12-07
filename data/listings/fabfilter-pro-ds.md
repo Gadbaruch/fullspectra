@@ -127,7 +127,6 @@ A de-esser that listens for sibilance with an intelligent detector tuned for sin
 - Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
 - Images: one official press-kit screenshot; product-page feature shots could be added.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-- Conflict of interest: none found.
 - Category: FabFilter groups it with the mixing tools; a de-esser could also sit under Effects › Pitch & vocal. Filed under Dynamics as the core function.
 
 ## History

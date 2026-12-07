@@ -143,7 +143,6 @@ A multi-stage distortion plugin with 15+ distortion types, band splitting, mid-s
 ## Missing / to check
 - Last update: no dated changelog. Current v1.2.1 per Help Center; 2022 is a lower bound inferred from the M2 mention on the product page, not a published date.
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/saturation-distortion: Output calls it an 'Interactive Distortion Plugin' (product page, shop section 'Output FX Plugins')

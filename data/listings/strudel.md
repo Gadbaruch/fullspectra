@@ -45,7 +45,11 @@ links:
     url: https://strudel.cc/workshop/getting-started/
   - label: Source code (Codeberg)
     url: https://codeberg.org/uzu/strudel
-images: []
+images:
+  - src: /images/tools/strudel/ui-1.webp
+    alt: "Strudel REPL with a pattern in the code editor and the welcome panel"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the official web app at https://strudel.cc/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "2 Minute Deep Acid in Strudel (from scratch)"
     youtube_id: "HkgV_-nJOuE"
@@ -123,11 +127,12 @@ TidalCycles' pattern language, rewritten in JavaScript so it runs in a web page.
 - algorave → suggest: new
 
 ## Missing / to check
-- No official screenshot found (the site shows only the editor itself, and the Codeberg README has no images). Images left empty; a screenshot of strudel.cc would need Gad's OK.
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
 - Licence: AGPL-3.0 per the archived GitHub repo metadata; confirm on Codeberg.
 - industry_use: one sourced use (DJ_Dave, her own video); judgement call.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a web-based live coding environment that implements the Tidal Cycles algorithmic pattern language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)

@@ -113,7 +113,6 @@ Spitfire’s first effect: a detailed convolution reverb of AIR Studios’ Lyndh
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under effects/reverb: shop type FX, description (convolution reverb). Engine: dedicated plug-in (AU, VST3, AAX) per tech specs.

@@ -111,7 +111,7 @@ Pure Data with a modern interface, as a standalone app, an iOS app and a VST3, A
 ## Missing / to check
 - Filed under Workstations › Modular & patching: "A visual programming environment for audio… a free, open-source patching environment based on Pure Data" (plugdata.org).
 - Developer name: the site doesn't name a company; the GitHub org is plugdata-team and the App Store seller is Timothy Schoen. KVR's old news credits Octagon Audio.
-- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
 - Store patches are add-ons for this host: not listed.
 
 ## History

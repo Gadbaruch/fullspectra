@@ -43,7 +43,11 @@ links:
     url: https://tonaljs.github.io/tonal/
   - label: npm
     url: https://www.npmjs.com/package/tonal
-images: []
+images:
+  - src: /images/tools/tonal/chord-finder.webp
+    alt: "Tonal's Chord finder app: a piano keyboard with C, E, G and B highlighted as degrees 1, 3, 5 and 7, named Cmaj7"
+    source: "Image: Tonal"
+    permission: "screenshot of the official docs site app, https://tonaljs.github.io/tonal/apps/chord-finder/ (dark theme, notes C4 E4 G4 B4), captured 2026-12-07"
 demos:
   - title: "Harmony with Tonal.js ~ MMP 310"
     youtube_id: "vNnWMXc_-58"
@@ -78,12 +82,13 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - music-theory → suggest: new (or none; covered by Summary)
 
 ## Missing / to check
-- No official image: no screenshot or logo in the repo or docs. Left empty.
+- Image: screenshot of the official Chord finder app on the docs site ("Small music theory apps built with tonal"), the closest thing to a playground; the project has no logo or screenshot file.
 - Maintainer shown by GitHub handle only (danigb); profile gives no full name.
 - Press mentions: none found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: README "a music theory library for building composition tools"; GitHub "A music theory library for Javascript".
 - 2026-12-07 moved to Code › Audio & analysis libraries (music-theory analysis, makes no sound), decided by Gad.
 - 2026-12-07 approved by Gad ("approve Tonal too")
+- 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-07 image replaced at Gad's request (code-tool rule: playground screenshot over logo): screenshot of the official Chord finder app (docs site).

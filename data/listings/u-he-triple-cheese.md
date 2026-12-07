@@ -113,7 +113,6 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - Shelf: comb-filter synthesis is 'outside conventional synthesis', so Experimental; Physical modelling is the alternative (comb filters are related to plucked-string models, but u-he does not call it that).
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

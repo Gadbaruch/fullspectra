@@ -126,7 +126,6 @@ A model of the Mäag EQ4, an EQ with five bands plus its Air Band, a very high b
 - Plug-in launch year: MusicRadar review Apr 2012 matches the PA changelog (Feb 2012).
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Mäag Audio, partner brands), requested by Gad

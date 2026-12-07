@@ -111,7 +111,6 @@ A two-deck, beginner-focused version of Traktor Pro 4 built on the same engine. 
 - **Taxonomy:** filed under Workstations › Live & looping for lack of a DJ shelf (see Traktor Pro 4). NI store section: "DJ software".
 - Release: launch coverage says announced Oct 2025, available 3 Nov 2025 (search summaries; articles not opened).
 - Used-by: none found (expected, launched 2025).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

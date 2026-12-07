@@ -147,7 +147,6 @@ A granular effect plugin: put it on any track and it breaks the audio into grain
 - MusicTech and Synthtopia news pages are listed from search results (dates confirmed); body not re-read.
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
 - Sound On Sound has no Portal review (its Thermal review mentions Portal as a 2019 Gear of the Year pick).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/spectral-granular: Output calls it a 'Granular FX Plugin' (product page and shop section 'Output FX Plugins')

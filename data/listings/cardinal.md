@@ -127,7 +127,7 @@ VCV Rack's open-source engine repackaged as a conventional free plugin: AU, CLAP
 - Only a KVR product page found as a mention; no reviews from the main outlets turned up (searched musicradar, SOS, musictech, gearnews, synthtopia, CDM, rekkerd, BPB).
 - No official YouTube channel; the site's YouTube link points to Venus Theory's video.
 - Used by: none found (searched SOS, MusicRadar, MusicTech, Attack, CDM).
-- Reddit, Equipboard not checked. Conflict of interest: none found.
+- Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

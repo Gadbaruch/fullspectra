@@ -47,7 +47,11 @@ links:
     url: https://acids-ircam.github.io/rave_models_download
   - label: RAVE VST (Forum IRCAM)
     url: https://forum.ircam.fr/projects/detail/rave-vst/
-images: []
+images:
+  - src: /images/tools/rave/logo.webp
+    alt: "RAVE logo"
+    source: "Image: ACIDS (IRCAM)"
+    permission: "official repo, https://github.com/acids-ircam/RAVE (docs/rave.png), downloaded 2026-12-07"
 demos:
   - title: "IRCAM Tutorials / RAVE - Neural Synthesis in a DAW"
     youtube_id: "HC0L5ZH21kw"
@@ -101,9 +105,9 @@ A real-time neural audio model from IRCAM's ACIDS team. You train it on a set of
 - Licence: repository LICENSE file is CC BY-NC 4.0 (read 7 Dec 2026). The pretrained-models page shows no licence text; assumed same. Confirm with IRCAM before approving.
 - Developer names (Caillon, Esling) from memory of the RAVE paper, not read on a page this session.
 - Overlap: Neutone and other plugins host RAVE models; maybe related links later.
-- No official images.
-- Conflict of interest: none found.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "Realtime Audio Variational autoEncoder".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

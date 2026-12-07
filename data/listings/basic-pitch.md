@@ -43,7 +43,11 @@ links:
     url: https://github.com/spotify/basic-pitch
   - label: Spotify Engineering announcement
     url: https://engineering.atspotify.com/2022/6/meet-basic-pitch
-images: []
+images:
+  - src: /images/tools/basic-pitch/ui-1.webp
+    alt: "Basic Pitch web app with its audio drop zone and record button"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the official web app at https://basicpitch.spotify.com/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "Basic Pitch demo: Convert audio into MIDI using ML"
     youtube_id: "DhlvfgS73ZQ"
@@ -81,12 +85,13 @@ Spotify's free, open-source audio-to-MIDI converter. It listens to a recording o
 - audio-to-midi → suggest: new
 
 ## Missing / to check
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
 - URL: basicpitch.io (linked in the README) redirects to basicpitch.spotify.com (checked 7 Dec 2026).
 - Licence: README says Apache 2.0; Hugging Face model tag apache-2.0. Weights ship inside the package.
 - No independent press found by search (only Spotify's own engineering blog, used as a link).
 - Last release Aug 2024.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transcription model); Spotify calls it an "open source audio-to-MIDI converter".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)

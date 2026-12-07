@@ -110,7 +110,6 @@ A free host and browser that gathers NI instruments, effects, loops and samples,
 - Store page shows an older "Introducing Komplete Kontrol 2.1" video and copy; current version is 3.x.
 - No dedicated review of the software alone found; Reddit not checked.
 - Used-by: none found (expected for a browser/host).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

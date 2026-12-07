@@ -104,7 +104,6 @@ A FET compressor modelled with Softube on the classic 1176: very fast attack and
 - Sold only in the Vintage Compressors bundle on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - First release 2011 (low): from MusicRadar news numbering and NI video dates; not checked.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

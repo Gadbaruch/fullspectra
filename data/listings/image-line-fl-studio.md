@@ -140,7 +140,6 @@ A pattern-based DAW: you program drums and melodies in the Channel Rack and pian
 - FL Studio can also run as a plugin inside other DAWs (VST/AU); not confirmed on the current site, so formats stay Standalone.
 - FL Studio Mobile (iOS/Android) is a separate product: candidate for its own listing.
 - Reddit (r/FL_Studio) and Instagram/TikTok not checked (Reddit blocked for the research tools).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Image-Line says the editions let you "record vocals and instruments ... and finish full songs"

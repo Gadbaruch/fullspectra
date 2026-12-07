@@ -134,7 +134,7 @@ A free, open-source modular environment that its creator describes as a DAW with
 - Developer entry: "Ryan Challinor" (CDM lists the developer as "Community (original developer: Ryan Challinor)").
 - Formats: standalone only (it hosts VST/VST3/LV2 plugins per KVR, but isn't one).
 - YouTube channel @awwbees is the account that posted the official walkthrough.
-- Used by: none found. Equipboard not checked. Conflict of interest: none found.
+- Used by: none found. Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

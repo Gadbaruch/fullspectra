@@ -42,7 +42,11 @@ links:
     url: https://www.beepbox.co/
   - label: "Source code"
     url: https://github.com/johnnesky/beepbox
-images: []
+images:
+  - src: /images/tools/beepbox/ui-1.webp
+    alt: "BeepBox editor with the pattern grid, channel rows and song settings"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the official web app at https://www.beepbox.co/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "Lets Make A Music (With Beepbox)"
     youtube_id: "QP6QFV1wqDY"
@@ -71,7 +75,7 @@ A tiny online tool for sketching and sharing instrumental tunes: click notes int
 (none: all keywords are from the shared Feels list)
 
 ## Missing / to check
-- Images: beepbox.co has no product screenshots; add one only from an official source (or skip).
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
 - first_release: not verified.
 - Mods (JummBox, UltraBox and others) could be mentioned or listed separately.
 - Mentions: none added in this pass; look for independent reviews.
@@ -82,3 +86,4 @@ A tiny online tool for sketching and sharing instrumental tunes: click notes int
 - 2026-12-07 demos oEmbed-checked; no official images found
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)

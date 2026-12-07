@@ -173,7 +173,6 @@ A free virtual Eurorack studio: you pick modules from a library of more than 2,0
 - Formats: Pro also has VST2 (not a site filter value).
 - Reddit (r/vcvrack) and Equipboard not checked. Instagram/TikTok: official Instagram only.
 - Used by: Lars Huismann's notability is modest; keep or drop at review.
-- Conflict of interest: none found.
 - Single-host add-ons (VCV Library modules, VCV Host) are linked, not listed.
 
 ## History

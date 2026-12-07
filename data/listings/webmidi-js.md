@@ -96,7 +96,6 @@ A JavaScript library that makes MIDI in the browser easy: list connected devices
 - Image is the logo card (code-tool exception); no official screenshot (it has no interface).
 - Demo videos by "Floyd Steinberg" (unrelated to Steinberg the company) say they use WebMidi.js in titles/descriptions.
 - Developer bio from MIDI.org profile and Synthtopia; not checked against his own site.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: GitHub "Tame the Web MIDI API"; a browser library for sound and music.

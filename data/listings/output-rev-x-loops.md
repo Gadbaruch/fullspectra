@@ -109,7 +109,6 @@ A Kontakt loop instrument: 21 banks of reversed, heavily produced loops (drums, 
 - Last update: no dated changelog for Output's Kontakt engines; year shown is the original release.
 - Formats are those of the free Kontakt Player host (VST3, AU, AAX, standalone); the library itself is not a separate plugin.
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's description ('reverse loops' in the Rev Loops engine, key and tempo locked)

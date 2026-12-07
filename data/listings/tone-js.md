@@ -43,7 +43,11 @@ links:
     url: https://tonejs.github.io/
   - label: Source code (GitHub)
     url: https://github.com/Tonejs/Tone.js
-images: []
+images:
+  - src: /images/tools/tone-js/logo.webp
+    alt: "Tone.js logo"
+    source: "Image: Tone.js"
+    permission: "official GitHub organisation avatar, https://github.com/Tonejs, downloaded 2026-12-07"
 demos:
   - title: "Getting Started with Tone.js | Web Audio Tutorial - Pt.1"
     youtube_id: "ftGuDvm5zDQ"
@@ -104,9 +108,9 @@ A JavaScript framework for making interactive music in the browser. It wraps the
 ## Missing / to check
 - Version: GitHub "latest release" is 15.1.22 (Jul 2026) but the docs switcher lists 15.5.x builds (likely dev/next). Confirm what counts as current.
 - Developer attribution to Yotam Mann rests on Experiments with Google credits for projects, not a Tone.js page; check the repo's author field.
-- No official images.
-- Conflict of interest: none found.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a Web Audio framework for creating interactive music in the browser".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

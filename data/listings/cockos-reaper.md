@@ -117,7 +117,6 @@ A full-featured, very customisable DAW from a small independent developer: one v
 - first_release "2006" (REAPER 1.0) from general knowledge; low confidence.
 - No official Cockos YouTube channel found; reaper.fm/videos.php not checked. Reddit (r/Reaper) not checked.
 - price_eur: none published (USD only, VAT extra).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: reaper.fm calls it "a complete digital audio production application"

@@ -43,7 +43,11 @@ links:
     url: https://github.com/iPlug2/iPlug2
   - label: Starter template (iPlug2OOS)
     url: https://github.com/iPlug2/iPlug2OOS
-images: []
+images:
+  - src: /images/tools/iplug2/logo.webp
+    alt: "iPlug logo"
+    source: "Image: iPlug2"
+    permission: "official GitHub organisation avatar, https://github.com/iPlug2, downloaded 2026-12-07"
 demos:
   - title: "Oli Larkin - An Introduction to iPlug2"
     youtube_id: "YT_0TEftO54"
@@ -95,10 +99,10 @@ A lightweight C++ framework for audio plugins and apps. One codebase targets CLA
 ## Missing / to check
 - Platforms: Linux not listed as an official target on the site; omitted.
 - Only one mention found (LWN, ~2022, date not read). Press coverage thin.
-- No official screenshot; the site's web examples are live demos. Images empty.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Licence wording: "liberal zlib-like license" per site; exact licence file not read.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the site calls it "a simple-to-use C++ framework for developing cross-platform audio plug-ins/apps".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

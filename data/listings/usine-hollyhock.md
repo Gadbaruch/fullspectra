@@ -130,7 +130,7 @@ A modular environment for live performance and interactive installations: patch 
 - Formats: standalone; whether Usine itself also runs as a plugin was not checked.
 - The site's own project photos show installations, not the interface; images come from the HH7 manual instead.
 - YouTube channel @sensomusic is the uploader of BrainModular's videos (oEmbed); not linked from the site.
-- Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- Used by: none found. Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

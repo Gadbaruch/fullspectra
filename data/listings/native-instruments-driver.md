@@ -94,7 +94,6 @@ A filter and distortion effect from the designer of Massive: a resonant low-pass
 - First release 2012 (low): from video dates; not checked.
 - No dedicated review found.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

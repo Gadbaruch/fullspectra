@@ -14,8 +14,8 @@ price_model: paid
 price_note: "Artist $199 perpetual or $9.95/month · Professional $499 · Enterprise $1,990 · 30-day trial · academic licences"
 difficulty: advanced
 difficulty_reason: "A full 3D audio workstation with particles, virtual microphones and immersive formats; built for sound designers."
-first_release: "2014"
-first_release_confidence: low
+first_release: "2015"
+first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 2026); exact build date not checked"
 added: 2026-12-07
@@ -29,7 +29,7 @@ keywords:
     why: "Thousands of copies of a sound with randomised position, pitch, timing and movement."
   - k: spacey
     why: "Moving sources and virtual microphones turn a single sample into a sound field."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -103,8 +103,14 @@ community:
       url: https://www.twitter.com/soundparticles
     - label: "LinkedIn"
       url: https://www.linkedin.com/company/sound-particles/
-used_by: []
-used_by_note: "Trade coverage lists films and series (Dune, Star Wars: The Rise of Skywalker, Game of Thrones) but names no person; see Missing."
+used_by:
+  - who: "David Acord (supervising sound editor, Skywalker Sound)"
+    what: "Used it on Star Wars: The Rise of Skywalker to build the electrical storm elements of Palpatine's Force lightning (interview on the developer's blog)"
+    source_url: https://blog.soundparticles.com/short-interview-with-david-acord
+  - who: "Tim Farrell (sound designer)"
+    what: "Used it on Star Trek: Discovery and The Walking Dead for battle layers and alien textures (interview on the developer's blog)"
+    source_url: https://blog.soundparticles.com/interview-with-tim-farrell
+used_by_note: "Both from interviews on the developer's blog, in the artists' own words."
 ---
 
 ## Summary
@@ -116,10 +122,10 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - none
 
 ## Missing / to check
-- Used by: trade press (compasslist, IBC, Portugal Global) lists Dune, Star Wars: The Rise of Skywalker, Wonder Woman, Game of Thrones and Batman v Superman, and says David Farmer praised it. None names a person with a primary source read, so nothing added. Run the full famous-use search (SOS, Mix, A Sound Effect interviews).
+- Used by: Acord and Farrell come from interviews on the developer's blog (allowed source type, like a testimonials page). Other blog interviews: Dan Kenyon (Star Trek: Discovery), Kyrsten Mate (Skywalker Sound, The Great Wall) and Will Digby; not added. No independent A Sound Effect or SOS interview naming it was found.
 - `ai` tag: the built-in AI assistant controls the app (no generated audio, per the developer); tag set because it is part of how you shape the sound. Gad's call; remove if the tag should mean ML in the audio itself.
-- first_release: Compasslist says the first version came out a year before the company was founded (2015), and Mix says the work sped up for the 2014 AES Convention, so 2014, low confidence. developers.yaml says the company was founded in 2016; sources say 2015.
-- Shelf: the developer calls version 3 "a standalone immersive audio workstation", so New & experimental. Linux: the site mentions only Mac and Windows.
+- first_release: Mix says Sound Particles V1.0 came out in 2015 and the company was founded in 2016 (Compasslist also says 2016); month not found.
+- Shelf: the developer calls version 3 "a standalone immersive audio workstation", so New & experimental. Linux: not offered (the site lists Mac and Windows only). Equipboard: no page (searched 2026-12-07). (only its plugins have pages)
 - Price: Black Friday discounts ignored; list prices recorded (EUR Artist €199, Professional €489, Enterprise €1,950).
 
 ## History
@@ -127,3 +133,5 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-07 images from soundparticles.com (read in the browser pane); demos oEmbed-checked (all from the official channel)
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: SOS news title checked against the page; first_release moved to 2014 (Compasslist, Mix); official Facebook group and social channels added from the site footer; Linux not offered
+- 2026-12-07 first_release corrected to 2015 (Mix: V1.0 released 2015, company founded 2016); the earlier 2014 came from a search summary
+- 2026-12-07 resolved more Missing items: used_by added (David Acord, Tim Farrell) from interviews on the developer's blog, so industry_use set to used by notable artists; Equipboard checked (no page for the app)

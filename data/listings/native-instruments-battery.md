@@ -117,7 +117,6 @@ A drum sampler built around a grid of colour-coded cells: drop in samples or loa
 - First release 2002 (Wikipedia, medium).
 - No official NI YouTube walkthrough found for Battery 4.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

@@ -107,7 +107,7 @@ Runs on, Format, Price (slider over actual price; price model stays in data, may
 - Master keyword list with synonyms, definitions and the categories each keyword is valid in; drop keywords that cover more than ~30% of a category.
 
 ## Curation model
-Curated, not open. Curators send links; the `music-tool-listing` skill researches the listing (developer page, dates, publication search, social sweep, community links, Equipboard, sourced famous use, category, difficulty, keywords, conflict check) and Claude publishes it directly, with no approval step (Gad, 7 Dec 2026). Problems are fixed after the fact: anyone can send a **Report a problem** form from any listing or the footer, and removal requests are acted on first. Listings carry `schema_version`; rule changes are logged in `docs/listing-schema.md` with backfill steps. The public can suggest links (footer) into the same queue.
+Curated, not open. Curators send links; the `music-tool-listing` skill researches the listing (developer page, dates, publication search, social sweep, community links, Equipboard, sourced famous use, category, difficulty, keywords) and Claude publishes it directly, with no approval step (Gad, 7 Dec 2026). Problems are fixed after the fact: anyone can send a **Report a problem** form from any listing or the footer, and removal requests are acted on first. Listings carry `schema_version`; rule changes are logged in `docs/listing-schema.md` with backfill steps. The public can suggest links (footer) into the same queue.
 
 "Most famous / best scored" (card images, default sort) needs a defined score; until then curators pick the top 3 per category, shelf and sub-shelf.
 
@@ -117,13 +117,13 @@ Curated, not open. Curators send links; the `music-tool-listing` skill researche
 - No single-host add-ons (factory devices, packs, Max/Reaktor/VCV patches, Kontakt-only libraries): link them from the host's listing instead.
 - "Used by" only with a cited source.
 - Keywords never describe quality.
-- Conflicts of interest get a public disclosure line.
+- No conflict-of-interest check (Gad, 7 Dec 2026): it's Gad's site, and his own or friends' products are listed like any other. A `disclosure` line is optional and shown when a listing has one.
 - Third-party content: headline, link, a very short excerpt and our own summary only.
 - Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (its interface, or the hardware), never artwork, logos, studio photos or portraits. AI models show their licence.
 
 ## Listings so far
-- `data/listings/patchworld.md` — approved (disclosure needed: founder is a contributor).
-- `data/listings/jambl.md` — approved (disclosure needed: founder founded Jambl).
+- `data/listings/patchworld.md` — approved.
+- `data/listings/jambl.md` — approved.
 Both still need the v2 research steps (publication search, social sweep).
 
 ## Business model
@@ -133,7 +133,7 @@ Curated site + weekly "new & weird" newsletter. Revenue later: paid featured slo
 Infrastructure ~€0–50/month at the start; agent enrichment ~€10–50/month; main cost is review time.
 
 ## Risks
-Approval bottleneck; keyword quality; sourced-only "used by"; conflicts of interest; uneven social coverage; AI search eating directory traffic (build brand + newsletter); name confusion; product-image rights; AI model licences.
+Approval bottleneck; keyword quality; sourced-only "used by"; uneven social coverage; AI search eating directory traffic (build brand + newsletter); name confusion; product-image rights; AI model licences.
 
 ## Next steps
 1. **Build the MVP with Claude Code** (handover package: `CLAUDE.md`).

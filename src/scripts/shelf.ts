@@ -221,6 +221,7 @@ export function initShelf(root: HTMLElement) {
     if (t.dataset.dev) return set({ dev: toggle(s.dev, t.dataset.dev) });
     if (t.hasAttribute('data-dev-more')) { devOpen = !devOpen; return showDevs(); }
     if (t.dataset.stop) {
+      if (dragged) { dragged = false; return; } // a pointer press on the track already set it
       const k = t.closest<HTMLElement>('[data-slider]')!.dataset.slider as SliderKey;
       return set({ [k]: clickStop(s[k], Number(t.dataset.stop)) });
     }
@@ -235,6 +236,51 @@ export function initShelf(root: HTMLElement) {
     if (t.hasAttribute('data-open-filters')) return cardsMode && desktop.matches ? inline(!root.classList.contains('filters-open')) : sheet(true);
     if (t.hasAttribute('data-close-filters')) return sheet(false);
   });
+  // Range sliders: press anywhere on a track to move the nearest handle there, then drag it.
+  // The stop buttons stay for keyboard use; a pointer press sets `dragged` so its click is ignored.
+  let dragged = false;
+  for (const g of $$<HTMLElement>('[data-slider]')) {
+    const k = g.dataset.slider as SliderKey;
+    const n = Number(g.dataset.n);
+    const track = g.querySelector<HTMLElement>('.track')!;
+    const at = (x: number) => {
+      const r = track.getBoundingClientRect();
+      return Math.round(Math.max(0, Math.min(1, (x - r.left) / r.width)) * (n - 1));
+    };
+    let thumb: 0 | 1 | null = null;
+    const move = (i: number) => {
+      const [a, b] = s[k];
+      if (thumb === null) { if (i === a) return; thumb = i < a ? 0 : 1; }
+      const next: [number, number] = thumb === 0 ? [Math.min(i, b), b] : [a, Math.max(i, a)];
+      if (next[0] !== a || next[1] !== b) set({ [k]: next });
+    };
+    let active = false;
+    const onMove = (e: PointerEvent) => { if (active) move(at(e.clientX)); };
+    const end = () => {
+      if (!active) return;
+      active = false;
+      thumb = null;
+      track.classList.remove('dragging');
+      removeEventListener('pointermove', onMove);
+      removeEventListener('pointerup', end);
+      removeEventListener('pointercancel', end);
+      setTimeout(() => { dragged = false; }, 0); // after the click that follows pointerup
+    };
+    track.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      dragged = true;
+      active = true;
+      const i = at(e.clientX);
+      const [a, b] = s[k];
+      thumb = i < a ? 0 : i > b ? 1 : a === b ? null : i - a <= b - i ? 0 : 1;
+      track.classList.add('dragging');
+      addEventListener('pointermove', onMove);
+      addEventListener('pointerup', end);
+      addEventListener('pointercancel', end);
+      move(i);
+    });
+  }
   $<HTMLSelectElement>('[data-sort]')?.addEventListener('change', (e) => set({ sort: (e.target as HTMLSelectElement).value as FilterState['sort'] }));
 
   // Home / category (card mode) on desktop: the filter column stays folded away behind the
