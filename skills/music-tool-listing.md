@@ -5,7 +5,7 @@ description: "Turn a link to any music software (plugin, DAW, environment, web t
 
 # Fullspectra listing flow
 
-Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, AI models).
+Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, audio & analysis libraries, AI models).
 
 **Always read these two project docs first** (the Fullspectra project, named "Plugin Playground" in Claude, via the Projects tool):
 - `claude/product-brief.md`: the category tree, keyword rules, difficulty levels and content rules.
