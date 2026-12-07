@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "BBC Radiophonic Workshop"
 slug: spitfire-audio-bbc-radiophonic-workshop
 developer: Spitfire Audio

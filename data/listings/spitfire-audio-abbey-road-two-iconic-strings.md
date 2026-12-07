@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road Two: Iconic Strings"
 slug: spitfire-audio-abbey-road-two-iconic-strings
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/orchestral
+category: instruments/real-instruments/strings
+instrument: [bowed-strings]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -26,11 +27,13 @@ keywords:
     why: "Close, pop-session string sound."
   - k: realistic
     why: "Five players with expressive legatos."
+  - k: ensemble
+    why: "The sound of a whole section rather than a solo player."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/abbey-road-two-iconic-strings
@@ -112,8 +115,6 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Instrument (v12 field, pending): bowed-strings.
-- Real instruments: find the developer’s realism sentence before re-filing.
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -121,4 +122,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop types Orchestras/Strings and description. Core and Professional as one listing.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “these legatos represent a significant step forward in quality and realism”

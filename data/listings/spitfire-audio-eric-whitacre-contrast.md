@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eric Whitacre Contrast"
 slug: spitfire-audio-eric-whitacre-contrast
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/vocals-choirs
+category: instruments/hybrid
+instrument: [choir]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -29,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/eric-whitacre-contrast
@@ -100,4 +101,4 @@ A choir pushed to extremes: 245 techniques sung by 19 singers at AIR Studios, la
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: experimental choir textures, companion to Eric Whitacre Choir. release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (the Sample-based instrument shelves are going away)
+- 2026-12-07 v12 backfill: moved to instruments/hybrid; choir pushed into synthesis; not a realism goal

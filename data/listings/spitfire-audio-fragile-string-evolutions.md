@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Fragile String Evolutions"
 slug: spitfire-audio-fragile-string-evolutions
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/orchestral
+category: instruments/hybrid
+instrument: [bowed-strings]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -29,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/fragile-string-evolutions
@@ -89,7 +90,6 @@ Delicate, haunting chamber-string evolutions played by progressive UK string pla
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Instrument (v12 field, pending): bowed-strings.
 - Demos: 1 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -97,4 +97,4 @@ Delicate, haunting chamber-string evolutions played by progressive UK string pla
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: string evolutions. release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (Gad, 7 Dec 2026: evolving-texture tool, not a realism goal)
+- 2026-12-07 v12 backfill: moved to instruments/hybrid; Gad, 7 Dec 2026: evolving-texture tool, not a realism goal

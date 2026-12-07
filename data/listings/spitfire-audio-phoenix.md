@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Phoenix"
 slug: spitfire-audio-phoenix
 developer: Spitfire Audio

@@ -1,10 +1,10 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Spitfire Originals"
 slug: spitfire-audio-originals
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/orchestral
+category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "Runs in Splice INSTRUMENT (free plug-in and standalone app; free Splice account needed, no subscription) · macOS 12+, Windows 10+"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/collections/originals
@@ -129,4 +129,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): shop range ‘Orig!nals’ spans Pianos & Keys, Orchestras, Choir, Drums. Engine: Splice INSTRUMENT per Felt Piano product page.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/sample-based/samplers (the Sample-based instrument shelves are going away)
+- 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone

@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Heirloom"
 slug: spitfire-audio-heirloom
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
-category: instruments/sample-based/orchestral
+category: instruments/real-instruments/strings
+instrument: [bowed-strings]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -25,11 +26,13 @@ keywords:
     why: "Worn, imperfect sounds by design."
   - k: realistic
     why: "Recorded at Church Studios, London."
+  - k: ensemble
+    why: "The sound of a whole section rather than a solo player."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/heirloom
@@ -94,9 +97,6 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 ## Missing / to check
 - ‘lo-fi’ is our reading of the ‘worn’ sound described by the developer; check.
-- Instrument (v12 field, pending): bowed-strings.
-- Real instruments: find the developer’s realism sentence before re-filing.
-- Pending keyword: ensemble (full-orchestra / ensemble library).
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -104,4 +104,4 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: chamber ensemble (also piano and guitars). release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “The natural sounds of the players and their instruments captured during a performance.”

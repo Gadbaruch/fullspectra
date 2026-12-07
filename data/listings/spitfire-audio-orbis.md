@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Orbis"
 slug: spitfire-audio-orbis
 developer: Spitfire Audio

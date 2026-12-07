@@ -12,12 +12,12 @@ New single-host rule (product brief, on claude/listings-ableton-225004): never l
 - The artist-collaborations listing now covers only the 16 plug-in / INSTRUMENT libraries.
 - Suggestion for the Native Instruments Kontakt listing (not ours to edit): link to Spitfire's Kontakt libraries there.
 
-## Taxonomy v12 (Gad, 7 Dec 2026): Real instruments
-Paths not changed yet (v12 not on main). Each affected listing keeps its old path and gets a History line "re-file → …" plus the pending `instrument` value in Missing:
-- real-instruments/strings: BBC Symphony Orchestra, Abbey Road One / Two / Orchestra, Appassionata, Hans Zimmer Strings, Heirloom
+## Taxonomy v12 applied (schema 12, 7 Dec 2026)
+All 36 listings bumped to v12; the 24 moved listings have `backfill_review: pending` and a History line with the developer wording.
+- real-instruments/strings: BBC Symphony Orchestra, Abbey Road One / Two / Orchestra, Appassionata, Heirloom (`ensemble` keyword added)
 - real-instruments/keys: BBC SO Piano, Château Piano, Shakespeare's Church Organ · real-instruments/voices: Eric Whitacre Choir, Mervyn Warren Choir
-- hybrid: Fractured Strings, Fragile String Evolutions, Symphonic Motions, Woodwind Evolutions (Gad: texture tools, not realism; instrument values kept), Eric Whitacre Contrast, Ólafur Arnalds Cells, Impressionism, Aperture Cassette Symphony, Albion Colossus · samplers: Originals, LABS · experimental: Resonate
-- Developer realism sentence recorded for 3 (the keys listings); still to find for the batch 1 orchestral/choir listings and Heirloom.
+- hybrid: Hans Zimmer Strings (its page says sampling should create "sounds that are impossible to recreate in reality", so no realism goal; flagged), Symphonic Motions, Fractured Strings, Fragile String Evolutions, Woodwind Evolutions, Contrast, Cells, Impressionism, Aperture Cassette Symphony, Albion Colossus
+- samplers: Originals, LABS · experimental: Resonate (instrument: percussion)
 
 ## Grouping rules
 - **Editions are one listing.** Discover / Core / Professional (BBCSO, Abbey Road), Essentials / Professional, Solo Violin / Solo Cello inside Solo Strings: one listing per instrument, editions and prices in `price_note`.
