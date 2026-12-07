@@ -110,7 +110,7 @@ const jsonLd = {
           <h2 class="h2">MENTIONS · {d.mentions.length}</h2>
           {d.mentions.length ? d.mentions.map((m) => (
             <a class="mention" href={m.url} {...ext} style="text-decoration:none">
-              <span><span style="display:block;font-size:14px;color:var(--text)">{m.outlet}</span><span class="mono" style="display:block;font-size:10px;color:var(--text-3b);margin-top:3px">{[m.date, m.lang].filter(Boolean).join(' · ')}</span></span>
+              <span><span style="display:block;font-size:14px;color:var(--text)">{m.outlet}</span><span class="mono" style="display:block;font-size:10px;color:var(--text-3b);margin-top:3px">{[m.date && fmtYearMonth(m.date), m.lang].filter(Boolean).join(' · ')}</span></span>
               <span><span style="display:block;font-size:14px;color:var(--text-strong)">{m.title}</span><span style="display:block;font-size:13px;line-height:1.55;color:var(--text-2b);margin-top:4px">{m.note}</span></span>
               <span style="color:var(--text-3b)" aria-hidden="true">↗</span>
             </a>
