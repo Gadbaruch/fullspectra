@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://spotify.github.io/pedalboard/
 stores: []
 links:
@@ -96,3 +97,4 @@ A Python library for processing audio with effects: load a file, run it through 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
+- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://librosa.org/
 stores: []
 links:
@@ -96,3 +97,4 @@ The go-to Python library for analysing music and audio: load a track and get its
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "Python library for audio and music analysis".
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
+- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
