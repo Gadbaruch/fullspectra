@@ -71,17 +71,17 @@ Images: developer sites or official store pages only, converted to WebP, credite
 
 | Listing | Slug | Status |
 |---|---|---|
-| Gig Performer | deskew-gig-performer | todo |
-| Cantabile | cantabile | todo |
-| Element | kushview-element | todo |
-| PatchWork | blue-cat-patchwork | todo |
-| MainStage | apple-mainstage | todo |
-| Carla | carla | todo |
-| AUM | kymatica-aum | todo |
-| Camelot Pro | audio-modeling-camelot-pro | todo |
-| Unify | pluginguru-unify | todo |
-| SuperRack | waves-superrack | todo |
-| Metaplugin | ddmf-metaplugin | todo |
+| Gig Performer | deskew-gig-performer | drafted |
+| Cantabile | cantabile | drafted |
+| Element | kushview-element | drafted |
+| PatchWork | blue-cat-patchwork | drafted |
+| MainStage | apple-mainstage | drafted |
+| Carla | carla | drafted |
+| AUM | kymatica-aum | drafted |
+| Camelot Pro | audio-modeling-camelot-pro | drafted |
+| Unify | pluginguru-unify | drafted |
+| SuperRack | waves-superrack | skipped: Waves product pages returned 404, no official facts |
+| Metaplugin | ddmf-metaplugin | drafted |
 
 ## Decisions and open questions
 - One listing per product: Logic Pro and GarageBand cover Mac and iPad/iPhone (same name, same developer); FL Studio Mobile, Ableton Note, Cubasis stay separate (different names / products).
@@ -92,5 +92,5 @@ Images: developer sites or official store pages only, converted to WebP, credite
 - [x] full-daws (23 drafts; NanoStudio 2 skipped)
 - [x] new-experimental (9 drafts)
 - [x] browser-daws (8 drafts)
-- [ ] plugin-hosts
+- [x] plugin-hosts (10 drafts; SuperRack skipped)
 - [ ] build passes, report sent
