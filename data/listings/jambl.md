@@ -76,7 +76,6 @@ community:
     - label: SoundCloud
       url: http://soundcloud.com/jambl
 used_by: []
-disclosure: Jambl was founded by Fullspectra's founder, Gad Baruch Hinkis.
 rank: 1
 featured: true
 ---
@@ -109,3 +108,4 @@ A mobile beat-making app where you tap and swipe to build loops, and its engine 
 - 2026-12-06 schema v7 check: not in Instruments, no change.
 - 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/live-looping; disclosure line made public (conflict: Gad founded Jambl). schema_version stays 1 until v2 steps 3–5 are done.
 - 2026-12-07 keyword beginner-friendly removed (Gad): ease of use is the Level filter's job (difficulty: beginner), and playful was already there.
+- 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).

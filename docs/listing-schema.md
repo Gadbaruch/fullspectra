@@ -234,7 +234,7 @@ Listing status (v12):
 
 ### Conflict-check addendum — 2026-12-07 — no conflict-of-interest check (no version bump)
 - Decided by Gad: **drop the conflict-of-interest check** (from v2). Don't research or flag whether the curator or anyone else is connected to a product, and don't add "Conflict of interest: …" notes. It's Gad's site; his own or friends' products are listed like any other.
-- `disclosure` stays an optional field and is shown when a listing has one (Jambl, PatchWorld). Add one only when Gad asks.
+- `disclosure` stays an optional field and is shown when a listing has one. No listing has one now: Jambl's and PatchWorld's were removed (Gad, 7 Dec 2026). Add one only when Gad asks.
 - Existing listings: the "Conflict of interest: none found" notes were removed from Missing (mechanical).
 
 ## Template for new entries
