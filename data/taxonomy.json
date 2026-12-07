@@ -7,6 +7,7 @@
     "bright",
     "chaotic",
     "cheap-but-special",
+    "chiptune",
     "cinematic",
     "cold",
     "collaborative",
@@ -53,7 +54,7 @@
       "name": "Workstations",
       "accent": "#6FD3FF",
       "card_description": "DAWs, plugin hosts, loopers and patching environments.",
-      "intro": "The places where tracks get built: full DAWs, browser DAWs, plugin hosts, live loopers and modular patching environments. Filter by platform to see what runs on your setup.",
+      "intro": "The places where tracks get built: full DAWs, trackers, browser DAWs, plugin hosts, live loopers and modular patching environments. Filter by platform to see what runs on your setup.",
       "hint": "Filter by platform to see what runs on your setup.",
       "shelves": [
         {
@@ -85,16 +86,33 @@
           "sample_count": 24,
           "sample_top_products": [
             {
-              "name": "Renoise",
-              "dev": "Renoise"
-            },
-            {
               "name": "Ossia Score",
               "dev": "ossia"
             },
             {
               "name": "Zrythm",
               "dev": "Zrythm"
+            }
+          ]
+        },
+        {
+          "slug": "trackers",
+          "name": "Trackers",
+          "description": "Pattern editors where notes and effects are typed in vertical columns.",
+          "sub_shelves": [],
+          "sample_count": 7,
+          "sample_top_products": [
+            {
+              "name": "Renoise",
+              "dev": "Renoise"
+            },
+            {
+              "name": "OpenMPT",
+              "dev": "OpenMPT"
+            },
+            {
+              "name": "Furnace",
+              "dev": "tildearrow"
             }
           ]
         },
@@ -1008,7 +1026,7 @@
       "name": "Code",
       "accent": "#FFB98F",
       "card_description": "Live coding, audio languages, frameworks and AI models.",
-      "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web audio libraries and AI music models. Most are free or open source.",
+      "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web and audio-analysis libraries and AI music models. Most are free or open source.",
       "hint": "Most of these are free or open source.",
       "shelves": [
         {
@@ -1092,6 +1110,27 @@
             {
               "name": "Web Audio Modules",
               "dev": "WAM"
+            }
+          ]
+        },
+        {
+          "slug": "audio-analysis-libraries",
+          "name": "Audio & analysis libraries",
+          "description": "Code libraries for processing and analysing audio and music, from signals and files to notes, chords and scales.",
+          "sub_shelves": [],
+          "sample_count": 4,
+          "sample_top_products": [
+            {
+              "name": "librosa",
+              "dev": "open source"
+            },
+            {
+              "name": "Pedalboard",
+              "dev": "Spotify"
+            },
+            {
+              "name": "Essentia",
+              "dev": "MTG (UPF)"
             }
           ]
         },

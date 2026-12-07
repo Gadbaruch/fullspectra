@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://sardine.raphaelforment.fr/
 stores: []
 links:
@@ -101,7 +102,8 @@ A Python library that turns the interpreter into a live-coding instrument. You w
 - Activity: no release since Jul 2023 and last commit May 2025. The author's newer work may have moved elsewhere; check before approving.
 - Only one mention (the conference paper); no press found in CDM / Synthtopia searches.
 - YouTube channel link points to a video because the channel URL wasn't read from an official page.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live Coding Library for Python".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

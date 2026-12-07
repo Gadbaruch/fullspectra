@@ -31,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -112,7 +112,7 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "We've precisely modeled the tonewheel organ's components" (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: organ.
 
@@ -125,7 +125,6 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 - Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page

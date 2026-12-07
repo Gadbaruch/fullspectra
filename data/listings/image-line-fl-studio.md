@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.image-line.com/fl-studio
 stores: []
 links:
@@ -139,8 +140,8 @@ A pattern-based DAW: you program drums and melodies in the Channel Rack and pian
 - FL Studio can also run as a plugin inside other DAWs (VST/AU); not confirmed on the current site, so formats stay Standalone.
 - FL Studio Mobile (iOS/Android) is a separate product: candidate for its own listing.
 - Reddit (r/FL_Studio) and Instagram/TikTok not checked (Reddit blocked for the research tools).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Image-Line says the editions let you "record vocals and instruments ... and finish full songs"
 - 2026-12-07 images from image-line.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

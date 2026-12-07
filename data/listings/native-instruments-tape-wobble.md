@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/tape-wobble
 stores: []
 links:
@@ -93,8 +94,8 @@ A lo-fi tape effect pulled out of Guitar Rig 7 Pro: wow and flutter, saturation,
 - No dedicated review found; demos are Guitar Rig 7 lo-fi walkthroughs.
 - Release dates low confidence (Guitar Rig 7 era).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: NI description ("lo-fi" tape emulation)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

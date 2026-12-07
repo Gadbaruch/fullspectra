@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://cabbageaudio.com/
 stores: []
 links:
@@ -93,7 +94,7 @@ A framework for turning Csound code into DAW plugins. You write the sound in Cso
 - First release: Cabbage dates back to around 2008 (older Csound-based plugins); the current repo starts Oct 2016. Low confidence.
 - No press mentions found (searches returned only HISE). No official screenshot (site shows code and video thumbnails).
 - Overlap with Csound listing (Csound is the sound engine).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: cabbageaudio.com calls it "a framework for audio software development".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

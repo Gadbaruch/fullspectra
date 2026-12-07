@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.cantabilesoftware.com/
 stores: []
 links:
@@ -85,3 +86,4 @@ A Windows plugin host for live musicians, from a free Lite version to Performer 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: cantabilesoftware.com: "Software for Performing Musicians"
 - 2026-12-07 image from cantabilesoftware.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

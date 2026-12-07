@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://ossia.io/
 licence: "GPL-3.0 (to check)"
 stores: []
@@ -85,3 +86,4 @@ A free, open-source "intermedia sequencer" for interactive shows and installatio
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: the taxonomy names it as a sample product of this shelf; ossia.io calls it "a free, open-source, cross-platform intermedia sequencer"
 - 2026-12-07 image from ossia.io; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

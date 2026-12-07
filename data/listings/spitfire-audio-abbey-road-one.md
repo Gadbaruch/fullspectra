@@ -110,7 +110,7 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “we recorded a complete 90–piece symphonic orchestra the same way your favourite composer would: unmistakable acoustics, exceptional players, award-winning sound engineers and priceless microphones”
 - v12 instrument: bowed-strings, woodwind, brass, percussion.
@@ -123,7 +123,6 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 - Demos: 3 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for the Abbey Road One series (Orchestral Foundations + section volumes).

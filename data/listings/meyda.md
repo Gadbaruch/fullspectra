@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://meyda.js.org/
 stores: []
 links:
@@ -69,7 +70,7 @@ A JavaScript library for audio feature extraction: it reads sound live through t
 ## Missing / to check
 - No demos found (YouTube results were generic feature-extraction tutorials in Python). No press mentions; the site links an academic paper (not read).
 - Last release Apr 2024.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site calls it "a JavaScript audio feature extraction library".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

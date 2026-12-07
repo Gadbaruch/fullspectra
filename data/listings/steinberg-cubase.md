@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.steinberg.net/cubase/
 stores: []
 links:
@@ -133,8 +134,8 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - first_release "1989" (Cubase on Atari ST) from general knowledge; Wikipedia page could not be read. Medium confidence.
 - VST2 support on Apple silicon/Windows not re-checked for 16.
 - Equipboard, Reddit (r/cubase) and Instagram/TikTok not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it "the complete music production software"
 - 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

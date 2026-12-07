@@ -6,4 +6,8 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
+  // Renamed listings keep their old address working.
+  redirects: {
+    '/tools/audio-modeling-camelot-pro': '/tools/audio-modeling-camelot',
+  },
 });

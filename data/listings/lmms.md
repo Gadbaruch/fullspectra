@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://lmms.io/
 licence: "GPLv2"
 stores: []
@@ -96,7 +97,6 @@ A free, open-source music maker for Windows, Mac and Linux with a pattern editor
 
 ## Pending keywords
 - beat-making: already pending from FL Studio.
-- chiptune: new; not in the Workstations feels set.
 
 ## Missing / to check
 - Stable release is from 2020: check the status of 1.3 before approval.
@@ -107,3 +107,5 @@ A free, open-source music maker for Windows, Mac and Linux with a pattern editor
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: lmms.io presents it as a full production app (song editor, mixer, instruments)
 - 2026-12-07 image from lmms.io; demos oEmbed-checked (no official demo videos found)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.

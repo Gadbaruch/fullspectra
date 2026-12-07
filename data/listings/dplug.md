@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://dplug.org/
 stores: []
 links:
@@ -76,7 +77,7 @@ A lightweight, open-source framework for building audio plugins in the D program
 - No demos (YouTube search for "dplug" returns unrelated music) and no press mentions found. Thin listing.
 - Which plugin makers use it ("Made with Dplug" on dplug.org) not read in detail; the examples image shows third-party plugins, so it may need Gad's OK as a card image.
 - First release: repo created Nov 2013. Low confidence.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: dplug.org calls it an "opensource lightweight audio framework" to make plug-ins.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

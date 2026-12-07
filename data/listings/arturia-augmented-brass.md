@@ -31,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -107,7 +107,7 @@ Recorded brass blended with synth engines, with a control that morphs between th
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 stays in instruments/hybrid: Arturia describes a blend of recorded instruments and synthesis, not a realistic reproduction (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: brass (from the instruments named in the product page).
 
@@ -119,7 +119,6 @@ Recorded brass blended with synth engines, with a control that morphs between th
 - Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

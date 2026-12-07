@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://opendaw.org/
 licence: "AGPL-3.0"
 stores: []
@@ -90,3 +91,4 @@ A free, open-source DAW that runs in any modern browser, including on iPad, with
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: opendaw.org: "A complete music studio in your browser"
 - 2026-12-07 images from opendaw.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

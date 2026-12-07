@@ -30,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -106,7 +106,7 @@ A modelled Solina String Ensemble, the 1970s string machine heard in disco, funk
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/synths/analog-style. A string synth, not a realistic acoustic instrument; Arturia: "Our unparalleled analog modeling brings this vintage icon up to tempo" and "accurately mimicking the characteristics of analog oscillators, filters, and soft clipping" (arturia.com, fetched 7 Dec 2026).
 
 ## Pending keywords
@@ -117,7 +117,6 @@ A modelled Solina String Ensemble, the 1970s string machine heard in disco, funk
 - Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page

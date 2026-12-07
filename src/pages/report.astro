@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { WEB3FORMS_KEY } from '../config';
+const intro = 'Something wrong on Fullspectra? A fact, a dead link, an image or quote you own, or a listing that shouldn’t be here. Tell us and we’ll fix it. Removal requests from developers and rights holders are handled first.';
+const kinds = [
+  ['wrong-info', 'Wrong or outdated info'],
+  ['broken-link', 'Broken link or video'],
+  ['rights', 'Image, quote or rights issue'],
+  ['remove', 'Please remove this listing'],
+  ['other', 'Something else'],
+];
+---
+<Base title="Report a problem" description={intro}>
+  <PageHead title="Report a problem" intro={intro} />
+  <form class="report" action={WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined} method="post" data-report>
+    {WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}
+    <input type="hidden" name="subject" value="Fullspectra: problem report" />
+    <input type="hidden" name="from_name" value="Fullspectra report form" />
+    <label>
+      <span class="sec">WHICH PAGE <span class="opt-l">OPTIONAL</span></span>
+      <input type="text" name="page" data-page placeholder="Tool name or link to the page" />
+    </label>
+    <fieldset>
+      <legend class="sec">WHAT’S WRONG</legend>
+      <div class="kinds">
+        {kinds.map(([v, l], i) => (
+          <label class="kind"><input type="radio" name="kind" value={v} required checked={i === 0} /><span>{l}</span></label>
+        ))}
+      </div>
+    </fieldset>
+    <label>
+      <span class="sec">DETAILS</span>
+      <textarea name="details" rows="5" maxlength="2000" required placeholder="What’s wrong, and what it should say (a source link helps)."></textarea>
+    </label>
+    <label>
+      <span class="sec">YOUR EMAIL <span class="opt-l">OPTIONAL · ONLY TO REPLY</span></span>
+      <input type="email" name="email" autocomplete="email" placeholder="you@studio.com" />
+    </label>
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+    <div class="row-b">
+      <button type="submit" class="rainbow" style="height:42px;padding:0 20px">Send report</button>
+      <p role="status" aria-live="polite" class="msg"></p>
+    </div>
+  </form>
+</Base>
+<script>
+  import { postForm } from '../scripts/post-form';
+  const form = document.querySelector<HTMLFormElement>('form[data-report]')!;
+  // Listing pages link here with ?tool=<slug>&name=<name>; prefill so the report says which listing.
+  const q = new URLSearchParams(location.search);
+  const page = form.querySelector<HTMLInputElement>('[data-page]')!;
+  const slug = q.get('tool');
+  if (slug && /^[a-z0-9-]+$/.test(slug)) page.defaultValue = `${q.get('name') ?? slug} — ${location.origin}/tools/${slug}/`;
+  postForm(form, {
+    ok: 'Thanks! We got it and will look at it soon.',
+    off: 'Reports open very soon. Thanks!',
+    error: 'Something went wrong. Please try again in a minute.',
+  });
+</script>
+<style>
+  .report { max-width: 620px; display: flex; flex-direction: column; gap: 20px; }
+  label { display: flex; flex-direction: column; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kind { flex-direction: row; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 10px; box-shadow: 0 0 0 1px var(--border-5); font-size: 14px; cursor: pointer; }
+  .kind:has(input:checked) { box-shadow: 0 0 0 1px var(--text-3b); }
+  .kind input { margin: 0; accent-color: var(--text); }
+  .opt-l { margin-left: 8px; color: var(--text-3b); }
+  input[type='text'], input[type='email'], textarea { padding: 11px 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 15px; font-weight: 300; resize: vertical; }
+  input:focus, textarea:focus { box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--text-3b); }
+  input::placeholder, textarea::placeholder { color: var(--text-3b); }
+  .row-b { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .msg { margin: 0; font-size: 13px; color: var(--ut); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+</style>

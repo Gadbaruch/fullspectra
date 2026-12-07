@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/transient-master
 stores: []
 links:
@@ -102,8 +103,8 @@ A three-knob transient shaper based on a studio favourite: Attack and Sustain pu
 - 'Based on a studio favorite' (NI): likely the SPL Transient Designer; not tagged emulation since NI doesn't name it.
 - First release 2012 (low): from NI's video date.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/dynamics: NI description ("dynamics effect" that enhances attack)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

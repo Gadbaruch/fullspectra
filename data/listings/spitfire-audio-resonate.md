@@ -91,7 +91,7 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/drums-percussion/drum-kits → instruments/experimental.
 - Reason: resonance textures, not a realism goal.
 - v12 instrument: percussion.
@@ -103,7 +103,6 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 - Demos: 1 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under drum-kits (orchestral percussion; see proposal). release month from the official YouTube launch video's publish date.

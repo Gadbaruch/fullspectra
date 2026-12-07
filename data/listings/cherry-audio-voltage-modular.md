@@ -27,10 +27,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://cherryaudio.com/products/voltage-modular
 stores: []
 links:
@@ -130,8 +131,9 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 - Formats from the 2018 KVR launch news (AU, VST2, VST3, AAX, standalone); not rechecked on the current page.
 - Only one interface image on the product page (promo with a yellow frame); find a plain screenshot.
 - Used by: none found. CDM mentions David Abravanel's album *Janus* using Voltage sounds (not read; he is a CDM writer).
-- Reddit, Equipboard not checked. Conflict of interest: none found.
+- Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "the most feature-rich, sonically flexible software modular platform" with an in-app module store (cherryaudio.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

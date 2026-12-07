@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/wunderlich
 stores:
   - label: "Plugin Alliance"
@@ -114,8 +115,8 @@ A colour box modelled on a one-off NEOLD hardware unit built from rare component
 - url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, NEOLD, partner brands), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

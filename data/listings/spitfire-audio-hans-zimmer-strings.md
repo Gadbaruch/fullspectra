@@ -110,7 +110,7 @@ A string section of 344 players recorded in AIR Studios’ Lyndhurst Hall with H
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/hybrid.
 - Reason: the product page says the opposite of a realism goal: “The true magic of sampling is creating sounds that are impossible to recreate in reality.”.
 - v12 instrument: bowed-strings.
@@ -123,7 +123,6 @@ A string section of 344 players recorded in AIR Studios’ Lyndhurst Hall with H
 - Demos: 3 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.

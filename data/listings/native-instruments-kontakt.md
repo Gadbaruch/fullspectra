@@ -31,10 +31,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/kontakt
 stores: []
 links:
@@ -151,7 +152,6 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - First release 2002 from Wikipedia's Native Instruments history (Kontakt and Battery launched in 2002); not checked against a 2002 review.
 - Store pages list formats only as "Stand-alone, VST3, AU, AAX" (macOS) and "Stand-alone, VST3, AAX" (Windows).
 - Used-by: SOS Inside Track (read at source). Many more Inside Track pieces mention Kontakt; kept the three clearest. Equipboard and Reddit not checked (Reddit blocked for the research tools).
-- Conflict of interest: none found.
 - NI-made Kontakt libraries are not listed separately (brief: sample and preset packs are out of scope); this listing stands for all of them.
 
 ## History
@@ -159,3 +159,4 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - 2026-12-07 filed under instruments/sample-based/samplers: NI store breadcrumb "Sampler" and description ("virtual instrument platform", "sampling platform")
 - 2026-12-07 link to Output's Kontakt libraries added (those listings rejected as single-host add-ons), requested by Gad
 - 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

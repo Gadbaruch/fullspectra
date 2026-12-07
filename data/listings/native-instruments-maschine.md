@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/maschine-3
 stores: []
 links:
@@ -143,8 +144,8 @@ Beat-making and production software built around pads, groups, patterns and scen
 - Formats: the store page lists no plug-in formats; VST3/AU/AAX/Standalone come from the Maschine 3 software manual (search result summary of NI's PDF manual, 7 Dec 2026; not opened).
 - Maschine 3 launch month not confirmed (reviews are 2024).
 - Fred again.. SOS profile date not recorded.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/grooveboxes: NI description ("beat making", pads, patterns, scenes)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

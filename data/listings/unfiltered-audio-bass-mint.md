@@ -29,10 +29,11 @@ tags: []
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.unfilteredaudio.com/products/bass-mint
 stores:
   - label: "Plugin Alliance"
@@ -123,8 +124,8 @@ A low-end enhancer: it splits the signal at an adjustable frequency and treats t
 - First release: 2020-09 from the unfilteredaudio.com product listing date.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/eq-filter: low-end tone shaping with a band split
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

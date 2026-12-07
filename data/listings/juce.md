@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://juce.com/
 stores:
   - label: Licences (juce.com)
@@ -132,7 +133,7 @@ The most widely used C++ framework for audio software. One codebase builds VST3,
 - industry_use "staple" is based on company adoption (official list), not artist credits; Gad to decide if that's the right reading for frameworks.
 - First release year: JUCE is usually dated to 2004; rekkerd's oldest news is v1.50 (2009). Low confidence.
 - juce.com blocks curl; pages read via the web-fetch agent. No screenshot URLs available (lazy-loaded); images empty.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: juce.com calls it an "Open Source C++ Application Development Framework" for "applications and plug-ins".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

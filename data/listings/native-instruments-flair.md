@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/effects-series-mod-pack
 stores: []
 links:
@@ -101,8 +102,8 @@ A flanger that can be tuned to notes and chords: up to four comb-filter voices, 
 - Sold only in the Effects Series – Mod Pack on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - Release year from launch coverage and NI's walkthrough videos (2018, medium).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/modulation: NI description ("flanger")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

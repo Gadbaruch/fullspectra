@@ -112,7 +112,7 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “Abbey Road Two: Iconic Strings captures the sounds of five of London’s top string players (V1, V2, Va, Cello, Bass) down to the tiniest detail.”
 - v12 instrument: bowed-strings.
@@ -125,7 +125,6 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop types Orchestras/Strings and description. Core and Professional as one listing.

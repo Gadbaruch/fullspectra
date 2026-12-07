@@ -93,7 +93,7 @@ A Steinway Model D recorded in concerto position at Maida Vale Studio One, home 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “faithfully captures the live concert sound of a pristine Steinway Model D grand”
 - v12 instrument: piano.
@@ -106,7 +106,6 @@ A Steinway Model D recorded in concerto position at Maida Vale Studio One, home 
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: concert grand; Core and Professional editions grouped. release month from the official YouTube launch video's publish date.

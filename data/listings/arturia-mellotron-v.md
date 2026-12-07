@@ -31,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -113,7 +113,7 @@ A recreation of the Mellotron, the 1960s tape-replay keyboard heard with The Bea
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "65 original tape banks is utterly authentic, recorded directly from the actual tapes" (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: other-keys.
 
@@ -126,7 +126,6 @@ A recreation of the Mellotron, the 1960s tape-replay keyboard heard with The Bea
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Snow Patrol story on arturia.com; Equipboard lists Noel Gallagher and cites a Billboard interview with Men I Trust ("Pierre", Oncle Jazz), not verified; Men I Trust mention Arturia Mellotron sounds in a Reverb interview (page blocks automated reading). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page

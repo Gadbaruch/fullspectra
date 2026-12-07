@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://howlerjs.com/
 stores: []
 links:
@@ -81,7 +82,7 @@ A small JavaScript library that makes playing audio on the web reliable across b
 - Scope: playback library, not a music-making tool. Kept because it was named in the brief and is a common building block for web music players; Gad may prefer to drop it.
 - No press mentions found. No official images.
 - Last release 2023; maintenance pace slow.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it an "audio library for the modern web".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

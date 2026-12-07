@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://magenta.withgoogle.com/mrt2
 stores: []
 links:
@@ -95,7 +96,7 @@ Google's open-weights model for live music generation. Instead of rendering a fi
 - Name: listing covers MRT2; MRT (v1, Jun 2025) was the first release. Slug kept version-free.
 - Jordan Rudess used_by is light (short clip of him trying it). Gad's call.
 - No independent press found (only court filings in the Lyria lawsuit). No official images downloaded.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "a state-of-the-art open-weights model for real-time music generation".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -118,7 +118,6 @@ Ableton's free browser course in music making: interactive lessons on beats, mel
 - Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
 - Category: a course with playable grids; filed under Musical toys for now. Proposed: a "Learning" shelf (see report).
 - Demos are small channels (1k–7k views).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser lessons with playable grids, made for learning

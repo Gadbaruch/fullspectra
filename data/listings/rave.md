@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/acids-ircam/RAVE
 stores: []
 links:
@@ -101,7 +102,7 @@ A real-time neural audio model from IRCAM's ACIDS team. You train it on a set of
 - Developer names (Caillon, Esling) from memory of the RAVE paper, not read on a page this session.
 - Overlap: Neutone and other plugins host RAVE models; maybe related links later.
 - No official images.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "Realtime Audio Variational autoEncoder".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

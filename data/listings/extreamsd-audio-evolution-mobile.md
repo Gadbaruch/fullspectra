@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.extreamsd.com/
 stores:
   - label: App Store
@@ -79,3 +80,4 @@ A multitrack audio and MIDI studio for Android phones and tablets, iPhone and iP
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: extreamsd.com calls it "a multitrack audio/MIDI recording studio for Android and iOS"
 - 2026-12-07 images from the App Store listing; demo oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

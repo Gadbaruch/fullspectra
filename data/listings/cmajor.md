@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://cmajor.dev/
 stores: []
 links:
@@ -115,7 +116,7 @@ A C-style language made only for audio DSP, from the creator of JUCE. You write 
 - price_model open-source chosen for the GPL option; commercial licence prices not read.
 - First release: repo created May 2022; Cmajor was presented at ADC 2022 (video). Exact public 1.0 date not confirmed.
 - Only a logo as image.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: described as a C-family programming language for audio DSP on cmajor.dev and its GitHub.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

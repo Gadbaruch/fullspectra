@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/fm8
 stores: []
 links:
@@ -116,8 +117,8 @@ A six-operator FM synth (plus noise and filter operators) in a free-routing matr
 - Store lists VST, VST3, AU, AAX only; no standalone listed (FM7/older FM8 had one).
 - Sound On Sound FM8 review exists (search summary) but URL not confirmed, so not listed.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/fm-additive: NI description ("digital FM synthesizer")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

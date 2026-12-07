@@ -15,7 +15,7 @@ export const categories = (raw as { categories: Category[] }).categories;
 export const FEELS: readonly string[] = (raw as { feels: string[] }).feels;
 
 /** Top-level URL segments that a category slug must never take. */
-export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'developers', 'rss.xml', 'sitemap.xml'];
+export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'report', 'developers', 'rss.xml', 'sitemap.xml'];
 
 for (const c of categories) {
   if (RESERVED.includes(c.slug)) throw new Error(`taxonomy: category slug "${c.slug}" collides with a reserved route`);

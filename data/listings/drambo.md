@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.beepstreet.com/ios/drambo
 stores:
   - label: App Store
@@ -133,8 +134,9 @@ A modular groovebox for iPad, iPhone and Apple-silicon Macs: each track is a rac
 - Platform macOS = the iPad app on Apple-silicon Macs, not a native Mac build.
 - US App Store rating 4.8 from 334 ratings (lookup API, 7 Dec 2026), not shown on the site.
 - No reviews from SOS, MusicRadar or MusicTech found; Cult of Mac and Synthtopia only.
-- Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- Used by: none found. Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/grooveboxes: "Drambo is an innovative modular groovebox and audio-processing environment" with "a powerful sequencer" (beepstreet.com/ios/drambo)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

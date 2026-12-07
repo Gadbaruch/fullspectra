@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://kymatica.com/apps/aum
 stores:
   - label: "App Store"
@@ -83,3 +84,4 @@ The central hub of many iPad music setups: a mixer-style host where you load AUv
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: kymatica.com: connect AUv3, Inter-App Audio and Audiobus "in any configuration you want"
 - 2026-12-07 images from the App Store listing; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

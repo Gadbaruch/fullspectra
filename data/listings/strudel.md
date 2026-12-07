@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://strudel.cc/
 stores: []
 links:
@@ -125,7 +126,8 @@ TidalCycles' pattern language, rewritten in JavaScript so it runs in a web page.
 - No official screenshot found (the site shows only the editor itself, and the Codeberg README has no images). Images left empty; a screenshot of strudel.cc would need Gad's OK.
 - Licence: AGPL-3.0 per the archived GitHub repo metadata; confirm on Codeberg.
 - industry_use: one sourced use (DJ_Dave, her own video); judgement call.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a web-based live coding environment that implements the Tidal Cycles algorithmic pattern language".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

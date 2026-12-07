@@ -33,7 +33,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -113,7 +113,7 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 stays in instruments/hybrid: Arturia describes a blend of recorded instruments and synthesis, not a realistic reproduction (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: mallets (from the instruments named in the product page).
 
@@ -124,7 +124,6 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 - Demos: 0 official Arturia and 5 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked. A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: Two of the added demos show Augmented MALLETS Play, the free cut-down edition.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

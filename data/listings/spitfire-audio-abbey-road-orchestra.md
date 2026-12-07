@@ -106,7 +106,7 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “Meticulously recorded to allow for smooth and expressive transitions between notes, emulating the natural way a violinist shifts from one note to another without breaks. (1st Violins page; the range sells string, woodwind and percussion sections, no brass found on 7 Dec 2026)”
 - v12 instrument: bowed-strings, woodwind, percussion.
@@ -120,7 +120,6 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.

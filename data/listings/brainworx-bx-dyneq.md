@@ -29,10 +29,11 @@ tags: []
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/bx_dyneq-v2
 stores: []
 links:
@@ -111,8 +112,8 @@ A dynamic EQ: each band moves only when its frequency range gets louder or quiet
 - Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
 - Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
 - No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/eq-filter: plugin-alliance.com lists it as an EQ; description: dynamic EQ
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

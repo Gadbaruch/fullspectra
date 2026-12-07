@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.elementary.audio/
 stores: []
 links:
@@ -100,7 +101,7 @@ A JavaScript library for audio signal processing with a functional, declarative 
 - First release: early tutorials date from ~2021 (The Audio Programmer). Repo on GitHub starts Jan 2023 (moved). Medium confidence.
 - industry_use: one sourced use (Cristian Vogel); judgement call.
 - No official images (site has only an SVG logo).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a JavaScript library for digital audio signal processing".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

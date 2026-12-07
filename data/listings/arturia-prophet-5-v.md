@@ -127,7 +127,6 @@ A recreation of the Sequential Prophet-5 (Rev 2), the classic analog polysynth, 
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Leads (not used): Snow Patrol and Jenys stories on arturia.com. Rival Consoles' MusicRadar 'Prophet emulation' interview is about Repro-5, not Arturia. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page

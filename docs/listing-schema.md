@@ -15,7 +15,7 @@ This doc is how listings stay consistent when the rules change. **Every time we 
    1. List every listing in `listings/` whose `schema_version` is lower than current.
    2. For each, apply **only** the backfill steps for the versions it's missing. Don't redo work that isn't affected, and don't change approved content that the new version doesn't touch.
    3. Save the changes with `schema_version` bumped, and add a History line ("backfilled to vN: …").
-   4. **Approval status:**
+   4. **Approval status** (since 7 Dec 2026 there is no review step: Claude applies judgement changes directly and notes them in History; `backfill_review` stays `none`. The text below is kept for history):
       - Purely mechanical changes (renamed field, category renamed, keyword merged into its canonical form, new factual links) keep `status: approved`.
       - New judgement calls (new keywords, difficulty level, a category move, new "used by" claims) go into a `## Backfill to review` section on the listing, and the listing gets `backfill_review: pending`. Status stays approved, so the live listing isn't pulled.
    5. Show the reviewer one compact batch summary: per listing, what changed and what needs a decision. Accept replies like "approve all backfill", "approve jambl, patchworld: difficulty should be advanced".
@@ -217,6 +217,25 @@ Listing status (v12):
 - No interface image on the developer's own or official store pages → keep the current image, add "no official interface image found" to Missing, and recheck at the next refresh. Code tools with no interface (languages, libraries) may show the official editor/playground screenshot, else the logo until one exists.
 - Check existing listings (judgement): any image whose `alt` says artwork, logo, photo or portrait.
 - First application: 34 Spitfire listings moved from cover artwork to interface screenshots. Then Learning Synths (Ableton blog photo cropped to the app on a phone) and ChucK (miniAudicle editor screenshot). Left: Heirloom (no interface image on Spitfire's page), Labs (no image), Cmajor and Glicol (no official screenshot anywhere: site, docs or repos; logos stay under the code-tool exception).
+
+### Shelf addendum — 2026-12-07 — Code › Audio & analysis libraries (no version bump)
+- Decided by Gad: new Code shelf **Audio & analysis libraries** (`code/audio-analysis-libraries`) for libraries you call from code to process or analyse audio outside the browser (Python, C++…), e.g. librosa, Essentia, Pedalboard.
+- Browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks; models stay in AI music models.
+- Check existing listings (judgement): any Code listing that is mainly an audio-processing or analysis library → move here (Backfill to review if approved).
+- First application: Pedalboard, librosa and Essentia (drafts) moved from Plugin & app frameworks.
+- Music-theory libraries (notes, chords, scales; no sound of their own) also go here, in any language, including browser ones: Tonal (draft) moved from Web audio libraries, decided by Gad.
+
+### Trackers addendum — 2026-12-07 — Workstations › Trackers shelf (no version bump)
+- Decided by Gad: **trackers get their own shelf**, `workstations/trackers`: pattern editors where notes and effects are typed in vertical columns (ProTracker, FastTracker and Impulse Tracker style, chip trackers, modern tracker DAWs). They no longer go to New & experimental. A tracker that runs in the browser is filed here too; the Web platform filter covers it.
+- `tracker` is **not a keyword**: the shelf says it. `chiptune` is on the shared Feels list for the retro chip sound, on or off this shelf.
+- Hybrids (a tracker joined to a modular synth, like SunVox) go by what the developer leads with; note the alternative in Missing.
+- Check existing listings: any Workstations listing whose developer calls it a tracker → move here and note it in History.
+- First application: Renoise, OpenMPT, MilkyTracker, Furnace, Radium, SunVox and BassoonTracker.
+
+### Conflict-check addendum — 2026-12-07 — no conflict-of-interest check (no version bump)
+- Decided by Gad: **drop the conflict-of-interest check** (from v2). Don't research or flag whether the curator or anyone else is connected to a product, and don't add "Conflict of interest: …" notes. It's Gad's site; his own or friends' products are listed like any other.
+- `disclosure` stays an optional field and is shown when a listing has one. No listing has one now: Jambl's and PatchWorld's were removed (Gad, 7 Dec 2026). Add one only when Gad asks.
+- Existing listings: the "Conflict of interest: none found" notes were removed from Missing (mechanical).
 
 ## Template for new entries
 ```

@@ -93,7 +93,7 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
 - No sentence on the official product page says plainly that the aim is a realistic instrument (closest is “The natural sounds of the players and their instruments captured during a performance.”; spitfireaudio.com, checked 7 Dec 2026). Gad to confirm Real instruments or move to Hybrid.
 - v12 instrument: bowed-strings, woodwind, piano, guitar.
@@ -109,7 +109,6 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: chamber ensemble (also piano and guitars). release month from the official YouTube launch video's publish date.

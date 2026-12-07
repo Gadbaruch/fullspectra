@@ -113,7 +113,6 @@ A harmonic enhancer modelled on a classic studio exciter, with two modules, a re
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Category: an exciter/enhancer; no enhancer shelf exists, filed under eq-filter.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page

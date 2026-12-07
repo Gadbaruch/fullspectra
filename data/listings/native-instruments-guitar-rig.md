@@ -30,10 +30,11 @@ tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/guitar-rig-pro
 stores: []
 links:
@@ -132,8 +133,8 @@ A drag-and-drop rack of guitar and bass amps, cabinets, pedals and studio effect
 - First release 2004 (Wikipedia).
 - Rob Bisel's use: Guitar Rig version not stated (SZA SOS, 2023).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/multi-fx: NI description ("multi-effects rack and amp simulator")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

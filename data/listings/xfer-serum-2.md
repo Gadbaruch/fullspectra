@@ -171,7 +171,6 @@ Serum 2 is the second generation of Xfer's synth: still built around visual, dra
 - Used-by sources mostly predate Serum 2; noted in used_by_note.
 - Xfer also released Shrub (Nov 2026), a free stripped-down Serum for the M-VAVE FM-1 hardware with a browser editor (shrub.audio): hardware firmware, so out of scope; not listed.
 - Reddit not searched (blocked for research tools). Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Hybrid: Xfer's product title "Advanced Hybrid Synthesizer".

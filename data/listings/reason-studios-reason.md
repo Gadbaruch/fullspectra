@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.reasonstudios.com/reason
 stores: []
 links:
@@ -119,8 +120,8 @@ A DAW built around a virtual rack of synths, samplers, drum machines and effects
 - first_release "2000" (Reason 1.0, Propellerhead) from general knowledge; low confidence.
 - Reason Rack (separate product) could get its own listing under Instruments or Utilities.
 - Reddit (r/reasoners) and community forum not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: reasonstudios.com says Reason gives "all the tools you need to make music"
 - 2026-12-07 images from reasonstudios.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

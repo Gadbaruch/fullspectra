@@ -29,10 +29,11 @@ tags: [experimental]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.unfilteredaudio.com/products/sandman-pro
 stores:
   - label: "Plugin Alliance"
@@ -122,8 +123,8 @@ A delay that can freeze its buffer (Sleep mode) and turn the frozen audio into l
 - The simpler Sandman is folded in.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/delay: plugin-alliance.com lists it as a delay
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

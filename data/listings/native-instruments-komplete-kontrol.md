@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/komplete-kontrol
 stores: []
 links:
@@ -109,8 +110,8 @@ A free host and browser that gathers NI instruments, effects, loops and samples,
 - Store page shows an older "Introducing Komplete Kontrol 2.1" video and copy; current version is 3.x.
 - No dedicated review of the software alone found; Reddit not checked.
 - Used-by: none found (expected for a browser/host).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/plugin-hosts: NI description ("free plug-in that organizes all your sounds", hosts KOMPLETE and 750+ NKS plug-ins)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

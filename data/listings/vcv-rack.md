@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://vcvrack.com/Rack
 licence: "Rack Free is open source (GPL-3.0 per VCV; GitHub shows a custom licence file); Rack Pro is commercial"
 stores: []
@@ -172,9 +173,9 @@ A free virtual Eurorack studio: you pick modules from a library of more than 2,0
 - Formats: Pro also has VST2 (not a site filter value).
 - Reddit (r/vcvrack) and Equipboard not checked. Instagram/TikTok: official Instagram only.
 - Used by: Lars Huismann's notability is modest; keep or drop at review.
-- Conflict of interest: none found.
 - Single-host add-ons (VCV Library modules, VCV Host) are linked, not listed.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "the virtual modular platform based on Eurorack synthesizers" (vcvrack.com/Rack); brief names VCV Rack as a visual patcher for this shelf
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

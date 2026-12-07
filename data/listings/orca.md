@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://100r.co/site/orca.html
 stores:
   - label: itch.io (official)
@@ -115,7 +116,8 @@ A tiny programming language where every letter on a grid is an operator: some co
 ## Missing / to check
 - Mentions: no independent press write-up found in CDM / Synthtopia / MusicRadar / FACT searches; plenty of tutorials and a forum thread. Worth a second search.
 - YouTube channel URL (@hundredrabbits) inferred from the official channel name in oEmbed, not read from their site.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a flexible livecoding environment" and "not a synthesiser".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -91,7 +91,7 @@ Eric Whitacre’s electronic side, made alongside his album Eternity in an Hour:
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12: stays in instruments/hybrid.
 - Reason: electronics, felt piano and choir; already in Hybrid.
 - v12 instrument: piano, choir.
@@ -104,7 +104,6 @@ Eric Whitacre’s electronic side, made alongside his album Eternity in an Hour:
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: electronics, piano and choir in one instrument. Released Nov 2026 (official walkthrough 10 Nov 2026).

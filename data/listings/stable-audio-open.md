@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://huggingface.co/stabilityai/stable-audio-open-1.0
 stores: []
 links:
@@ -103,7 +104,7 @@ Stability AI's open-weights text-to-audio model, aimed at sounds rather than son
 - Stable Audio 3.0 (May 2026, per TechCrunch) adds newer open-weight models; consider updating this listing or adding a separate one.
 - TechCrunch blocks automated fetches; titles and dates from search results.
 - No official images.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

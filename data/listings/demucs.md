@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/adefossez/demucs
 stores: []
 links:
@@ -86,7 +87,7 @@ An open-source model for splitting a finished mix into stems: drums, bass, vocal
 - First release: original Meta repo from 2019 (paper and v1); medium confidence.
 - MusicRadar article date not captured.
 - No official images.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transforms audio rather than generating it); the README calls itself "the officially maintained Demucs".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

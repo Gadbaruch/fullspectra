@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/raum
 stores: []
 links:
@@ -106,8 +107,8 @@ A creative reverb with three modes: Grounded for rooms, Airy for smooth halls an
 - Price: store shows 'Free with Komplete Start'; earlier it sold for $49 (MusicRadar/KVR).
 - Used-by: none found at source.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/reverb: NI description ("creative reverb")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

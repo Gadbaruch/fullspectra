@@ -4,7 +4,7 @@ name: "OpenMPT"
 slug: openmpt
 developer: OpenMPT developers
 developer_note: "Open-source continuation of Olivier Lapicque's ModPlug Tracker"
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows]
 platforms_note: "Windows (runs under Wine elsewhere; not checked) · hosts VST plug-ins, ASIO output · libopenmpt playback library is cross-platform"
 formats: [Standalone]
@@ -19,8 +19,8 @@ last_update: "2026-10"
 last_update_note: "OpenMPT 1.32.12.00 (31 Oct 2026, openmpt.org)"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "Edits Impulse Tracker, FastTracker, Scream Tracker and ProTracker modules in a pattern grid."
+  - k: vintage
+    why: "Keeps the classic 1990s module formats and their workflow alive."
   - k: chiptune
     why: "Writes and plays the classic MOD/XM/IT/S3M module formats of the demoscene."
   - k: experimental
@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://openmpt.org/
 licence: "BSD-3-Clause"
 stores: []
@@ -71,7 +72,7 @@ A free, open-source tracker for Windows, based on the original ModPlug Tracker. 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker, chiptune: new; not in the Workstations feels set.
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - first_release: ModPlug Tracker dates to the late 1990s; OpenMPT became open source around 2004. Not verified.
@@ -82,3 +83,6 @@ A free, open-source tracker for Windows, based on the original ModPlug Tracker. 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: openmpt.org calls it "a popular tracker software for Windows"
 - 2026-12-07 image from openmpt.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.

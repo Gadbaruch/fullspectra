@@ -100,7 +100,7 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/vocals-choirs → instruments/real-instruments/voices.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
 - v12 instrument: choir.
@@ -112,7 +112,6 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 - Demos: 3 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.

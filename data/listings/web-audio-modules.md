@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.webaudiomodules.com/
 stores: []
 links:
@@ -86,7 +87,7 @@ A standard for audio plugins on the web, often described as "VSTs for the web". 
 - Activity slowing (SDK last push Jul 2024); site copyright 2024. reality_confidence medium.
 - It's a standard plus SDK rather than a single library; shelf fits loosely.
 - No press mentions found (only an old KVR forum thread).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site says "Audio plugins for the modern web"; listed in the taxonomy sample for this shelf.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

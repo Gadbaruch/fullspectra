@@ -1,11 +1,11 @@
 ---
 name: "music-tool-listing"
-description: "Turn a link to any music software (plugin, DAW, environment, web tool, toy, code or AI model) into a draft Fullspectra listing, handle approve / reject / change requests, and backfill past listings when the listing rules change."
+description: "Turn a link to any music software (plugin, DAW, environment, web tool, toy, code or AI model) into a published Fullspectra listing, handle complaints and change requests, and backfill past listings when the listing rules change."
 ---
 
 # Fullspectra listing flow
 
-Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, AI models).
+Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, audio & analysis libraries, AI models).
 
 **Always read these two project docs first** (the Fullspectra project, named "Plugin Playground" in Claude, via the Projects tool):
 - `claude/product-brief.md`: the category tree, keyword rules, difficulty levels and content rules.
@@ -81,7 +81,7 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
 
 **Never invent anything.** Every URL, date, format, price and usage claim must come from a page you actually read or a search result you actually saw. If you can't find it, write `unknown` and add it to *Missing*.
 
-## Step 3 — Reality and conflict check
+## Step 3 — Reality check
 Score confidence **high / medium / low** from:
 - a working download, purchase or launch page (for browser tools and toys: the page loads)
 - a developer presence (site, GitHub, socials, other products)
@@ -89,8 +89,6 @@ Score confidence **high / medium / low** from:
 - for GitHub or vibe-coded tools: recent commits, releases, README quality, signed builds
 
 Set the **risk label** to `use at your own risk` for unsigned or unknown-developer downloads, unofficial firmware, and vibe-coded tools without a track record.
-
-**Conflict of interest:** check whether the curator or reviewer (by name) appears as a founder, developer, contributor, employee or partner of the product. If so, flag it at the top of *Missing / to check* and suggest a public disclosure line.
 
 **Reject outright and say why:** cracked or pirated software, malware reports, dead projects with no usable version.
 
@@ -157,10 +155,12 @@ difficulty: <beginner | intermediate | advanced | expert> (<one-line reason>)
 industry_use: <staple | used by notable artists | none found>
 risk_label: <none | use at your own risk>
 reality_confidence: <high | medium | low>
-status: draft
+status: approved
 backfill_review: none
 curator: <name>
-approved_by: []
+approved_by: [claude]
+approved_on: <YYYY-MM-DD>
+added: <YYYY-MM-DD>
 url: <developer link>
 ---
 
@@ -209,38 +209,30 @@ url: <developer link>
 - ...
 
 ## History
-- <date> draft created by agent from link sent by <curator>
+- <date> created and published by agent from link sent by <curator>
 ```
 
-## Step 7 — Present for review
-Show the reviewer a short card in chat, not the whole file:
-- Name, developer, category, platforms/formats, price
-- Keywords and difficulty
-- Best demo link
-- Number of mentions found, and Reddit sentiment in a few words
-- Community links: which places to talk were found
-- Community links: which places to talk were found (e.g. "official Discord, no forum")
-- Industry use: status plus the top 1–2 sourced names
-- Reality confidence and risk label
-- **Conflict of interest** (if any), **Missing / to check** and **Pending keywords**
+## Step 7 — Publish (no approval step)
+_Since 7 Dec 2026 (Gad): Claude publishes listings directly; there is no approval step._
+- Before publishing, check the hard rules yourself: official links only, no single-host add-ons, "used by" only with a source you read, images only from the developer or an official store with `source` recorded, AI model licence shown. If a listing fails a hard rule you can't fix, don't publish it: set `status: rejected` with the reason in History.
+- Set `status: approved`, `approved_by: [claude]`, `approved_on` and `added` to today, run `npm run build` (it fails on invalid listings), commit and push to `main`, which deploys.
+- Judgement calls (keywords, difficulty, category, risk label) are yours. Note anything uncertain in *Missing / to check*; it doesn't block publishing. Pending keywords outside the Feels list may be added to the shared list in `data/taxonomy.json` when they're clearly needed; log it in DECISIONS.md.
+- Report to Gad afterwards with one line per listing (name, shelf, link), not a review card.
 
-End with: *Reply "approve", "reject: reason", or tell me what to change.*
-
-## Step 8 — Review loop (plain text)
-- **"approve"**: set `status: approved`, add the reviewer to `approved_by`, add a History line, and save. Any approved pending keywords move to the master list only when Gad confirms them.
-- **"reject: reason"**: set `status: rejected`, record the reason in History, and save. Don't delete the file; it prevents re-adding later.
-- **Any other text is a change request.** Apply it, re-check facts if the change involves one (for example "it's also on Linux" → verify; "X used it on Y" → find a source or add it as unsourced to Missing), show only what changed, set `status: changes-applied`, and ask again for approval. Record each change in History with the reviewer's name.
-- If the change request is really a **new rule for all listings** ("from now on, also add X"), apply it to this listing, then follow **Changing the rules (protocol)** above.
-- Approval can come from Gad or a named curator. Always record who.
+## Step 8 — Complaints and change requests
+- The public reports problems through **Report a problem** (`/report/`, linked on every listing and in the footer). Reports arrive by email via Web3Forms with the listing slug.
+- Gad forwards or pastes a complaint in plain text. Fix facts after re-checking the source. **Removal requests** (a developer asking to be taken down, an image or quote owner asking for removal, anything about cracks, rights or a wrong "used by"): act first, then check — remove the item (or set `status: rejected`), push, then reply with what changed.
+- Record each complaint and what was done in the listing's History.
+- If a change request is really a **new rule for all listings** ("from now on, also add X"), apply it here, then follow **Changing the rules (protocol)** above.
 
 ## Batch mode
-If several links come in at once, run the flow for each and present compact cards one after another. Accept replies like "approve 1 and 3, 2: change category to Delay".
+If several links come in at once, run the flow for each, publish them together in one commit, and report one line per listing.
 
 ## Hard rules
 - Never host or link to download mirrors. Link only to the developer's own page or official store.
 - No cracked or pirated software, ever.
 - No single-host add-ons (factory devices, packs, Max/Reaktor/VCV patches, Kontakt-only libraries). Link them from the host's listing.
-- No "used by" claims without a source you read. Unsourced claims from reviewers go to Missing until sourced.
+- No "used by" claims without a source you read. Unsourced claims go to Missing until sourced.
 - Don't scrape or log in to Instagram, TikTok or other social platforms; use search results and curator links only.
-- Backfills never silently change judgement calls on approved listings; those always go to Backfill to review.
+- Backfill judgement calls are applied directly and noted in History (no review step since 7 Dec 2026).
 - Unknown is fine; invented is not.

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.mutools.com/
 stores: []
 links:
@@ -89,4 +90,5 @@ A compact DAW with a built-in modular engine: you can patch your own synths, sam
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: mutools.com calls it a tool "to create, record, edit and finalize your music"
 - 2026-12-07 demos oEmbed-checked; no images saved (site blocks downloads)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)

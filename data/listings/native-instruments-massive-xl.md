@@ -30,10 +30,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/massive-xl
 stores: []
 links:
@@ -127,8 +128,8 @@ NI's flagship wavetable synth and the successor to Massive X. It adds an in-hous
 - Tagged ai: the Preset Generator uses an NI in-house model (MusicRadar). No dedicated review of XL found yet, only launch news.
 - Used-by: none found (launched Oct 2026). NI's 'Danja on Massive XL' video is NI-made artist content, not used here.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable synth, successor to Massive X)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

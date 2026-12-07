@@ -30,7 +30,7 @@ industry_use: "none found"
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -102,7 +102,7 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/guitars-bass → instruments/real-instruments/strings. Waves' catalogue description aims for realism: "The most elaborate and realistic-sounding slap bass plugin" (waves.com plugin catalogue, read 7 Dec 2026).
 - v12 instrument: bass.
 
@@ -114,7 +114,6 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 - waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
 - Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
 - No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad

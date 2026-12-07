@@ -31,10 +31,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.apple.com/logic-pro/
 stores:
   - label: Mac App Store
@@ -129,8 +130,8 @@ Apple's own DAW for Mac and iPad: recording, comping, MIDI and scoring on a time
 - iPad pricing: App Store shows it free to download with subscription inside; the older standalone iPad subscription ($4.99/month) may have been folded into Creator Studio; check.
 - Reddit (r/Logic_Studio) and Instagram/TikTok not checked (Reddit blocked for the research tools). Apple runs no Logic-specific social accounts that we found.
 - No official Apple Logic demo videos found on YouTube in search; demos are independent.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: apple.com calls it a music creation app "for Mac and iPad" with recording, beat-making, mixing and mastering; one listing covers Mac and iPad (same name)
 - 2026-12-07 price and versions from the App Store pages; images are official App Store screenshots; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

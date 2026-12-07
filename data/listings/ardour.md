@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://ardour.org/
 licence: "GPLv2"
 stores: []
@@ -115,8 +116,8 @@ A free, open-source DAW for recording, editing and mixing audio and MIDI, with a
 - first_release: Ardour's first public versions date to the mid-2000s; exact 1.0 date not verified.
 - Used by: no cited source found in this pass.
 - Reddit not checked (blocked for the research tools).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ardour.org describes it as a complete record, edit and mix application
 - 2026-12-07 images from ardour.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

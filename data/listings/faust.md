@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://faust.grame.fr/
 stores: []
 links:
@@ -122,7 +123,7 @@ A functional language for writing synths and effects: you describe the signal fl
 ## Missing / to check
 - First release year not confirmed (compiler copyright starts 2003; 2002 is the commonly cited date). Low confidence.
 - Overlap with Plugin & app frameworks: Faust also exports plugins. Filed under Audio languages per the developer's own "Functional Programming Language for Real Time Signal Processing".
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: faust.grame.fr calls it "a functional programming language for sound synthesis and audio processing".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

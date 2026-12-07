@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://mirack.app/
 stores:
   - label: App Store
@@ -120,8 +121,9 @@ A Eurorack-style modular for iPad, iPhone and Mac, grown from VCV Rack's code, w
 - 2020 news says the Mac version was a free download; the App Store now lists one $14.99 app with the same ID. Check whether the Mac version is still free.
 - Formats: Mac AU and VST3 from mirack.app; AUv3 on iOS.
 - Licensing history (2019): reported in KVR threads and gearnews; worth a reviewer look, but VCV's Andrew Belt was quoted as calling it resolved.
-- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Eurorack-style modular synthesizer, fx, and playground for iOS and macOS" (mirack.app), a VCV Rack fork
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -29,10 +29,11 @@ tags: [experimental]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.unfilteredaudio.com/products/battalion
 stores:
   - label: "Plugin Alliance"
@@ -125,8 +126,8 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - Placement: drum-synths; workstations/grooveboxes is an alternative because of the sequencer.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under instruments/drums-percussion/drum-synths: drums generated from synthesis (plus samples)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

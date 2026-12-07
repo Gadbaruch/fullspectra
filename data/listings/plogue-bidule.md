@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plogue.com/products/bidule.html
 stores:
   - label: "Plogue store (FastSpring)"
@@ -124,8 +125,9 @@ A modular environment and plugin host from Plogue: wire its own modules ("bidule
 - Formats: plugin downloads are "AU" and "VST/VSTi/VST3" (VST2 also); the plugin needs the registered standalone.
 - Platforms note "one key covers all of an individual's computers" from the store's licence text ("One key… for any of your stations"); schools need one key per station.
 - Changelog: plogue.com/bidule/help returns 403 to automated fetches; version and date taken from the downloads page.
-- Used by: none found. Reddit, Equipboard (stub page) not checked further. Conflict of interest: none found.
+- Used by: none found. Reddit, Equipboard (stub page) not checked further.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Bidule: The new standard in modular audio software" (plogue.com product page)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
