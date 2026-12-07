@@ -1,0 +1,131 @@
+---
+schema_version: 11
+name: "bx_oberhausen"
+slug: brainworx-bx-oberhausen
+developer: "Brainworx"
+developer_note: "German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows]
+platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · activated with a Plugin Alliance account"
+formats: [VST3, AU, AAX]
+price_usd: 125
+price_model: paid
+price_note: "List price $125 (plugin-alliance.com, 7 Dec 2026; on sale for $29.99 that day)"
+difficulty: intermediate
+difficulty_reason: "A classic subtractive layout, but the stereo unison and modulation add depth."
+first_release: "2019-04"
+first_release_confidence: high
+last_update: "2026-01"
+last_update_note: "Version 1.7.0 (13 Jan 2026, Plugin Alliance version history)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Models discrete analog circuits and a 2-pole state-variable filter."
+  - k: vintage
+    why: "Based on a classic analog synth expander module."
+  - k: lush
+    why: "A unison mode with mid/side stereo spreads stacked voices."
+tags: [emulation]
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.plugin-alliance.com/products/bx_oberhausen
+stores: []
+links:
+  - label: "Developer"
+    url: https://www.plugin-alliance.com/products/bx_oberhausen
+  - label: "Manual (PDF)"
+    url: https://files.plugin-alliance.com/products/bx_oberhausen/bx_oberhausen_manual.pdf
+images:
+  - src: /images/tools/brainworx-bx-oberhausen/ui.webp
+    alt: "bx_oberhausen interface"
+    source: "Image: Plugin Alliance"
+    permission: "official store product page, https://www.plugin-alliance.com/products/bx_oberhausen, downloaded 2026-12-07"
+demos:
+  - title: "Brainworx bx_oberhausen Trailer"
+    youtube_id: "ZovONbc2VWw"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "bx_oberhausen Overview"
+    youtube_id: "UD_jYCyywbw"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "bx_oberhausen Walkthrough | Plugin Alliance"
+    youtube_id: "SbWwCRJNnwQ"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "bx_oberhausen - Interview with Christian Diehl"
+    youtube_id: "zBTiDpWTxc8"
+    source: "Brainworx Audio (YouTube)"
+    official: true
+  - title: "This is bx_oberhausen - World Premiere Video!"
+    youtube_id: "dE0TRZia21g"
+    source: "PlugInGuruVideo (YouTube)"
+    official: false
+  - title: "Brainworx bx_oberhausen - analogue synthesizer plugin demo"
+    youtube_id: "4kesAJD5Ejs"
+    source: "Alfonse (YouTube)"
+    official: false
+  - title: "Brainworx Bx_Oberhausen Review | The Last Analog Based VST Synth You'll Ever Need"
+    youtube_id: "4NaPUjHsGk0"
+    source: "Prod By ThatGuyFace (YouTube)"
+    official: false
+  - title: "Bx_oberhausen VST Synth Review | LEGIT ANALOG EMULATION!?!?"
+    youtube_id: "B9YdukP4u8Y"
+    source: "Weaver Beats (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicRadar"
+    title: "Brainworx bx_oberhausen review"
+    url: https://www.musicradar.com/reviews/brainworx-bxoberhausen
+    date: "2019-06"
+    note: "Review."
+  - outlet: "MusicTech"
+    title: "Review: Brainworx bx_oberhausen"
+    url: https://musictech.com/reviews/software-instruments/brainworx-bx_oberhausen/
+    date: "2019-05"
+    note: "Review."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.plugin-alliance.com/hc/en-us
+      note: "Plugin Alliance help centre (linked from plugin-alliance.com)"
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@PluginAllianceTV/
+    - label: Instagram
+      url: https://www.instagram.com/pluginalliance/
+    - label: Facebook
+      url: https://www.facebook.com/pluginalliance
+used_by: []
+---
+
+## Summary
+Brainworx's first virtual instrument: a polyphonic subtractive synth modelled on a classic analog synth expander module (reviewers name the Oberheim SEM), with its 2-pole multimode filter, plus a unison mode and Brainworx mid/side stereo processing.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- The model is not named on the PA page; MusicRadar and MusicTech reviews compare it to the Oberheim SEM.
+- Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
+- Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
+- No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
+- 2026-12-07 filed under instruments/synths/analog-style: subtractive synth modelled on classic hardware (PA: 'recreation of a legend')
