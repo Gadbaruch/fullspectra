@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/nls-non-linear-summer
 stores: []
 links:
@@ -116,3 +117,4 @@ Analogue console summing in the box: put a channel instance on each track and a 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion from Waves' official description (Waves lists it under 'Modeling')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

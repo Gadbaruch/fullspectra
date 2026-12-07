@@ -28,10 +28,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/q10-equalizer
 stores: []
 links:
@@ -109,3 +110,4 @@ Waves' first plugin (1992): a ten-band paragraphic EQ with six curve types per b
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Equalizers')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

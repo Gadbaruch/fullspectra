@@ -30,10 +30,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/ovox-vocal-resynthesis
 stores: []
 links:
@@ -131,3 +132,4 @@ A voice-controlled synth and vocal effects processor: it analyses a vocal and re
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/hybrid from Waves' official description (Waves lists it under 'Virtual Instruments')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

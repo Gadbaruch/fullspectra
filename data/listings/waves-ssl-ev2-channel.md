@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/ssl-ev2-channel
 stores: []
 links:
@@ -119,3 +120,4 @@ A newer take on the SSL 4000 E channel, re-modelled for more analogue richness, 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/multi-fx from Waves' official description (Waves lists it under 'Channel Strip Plugins')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

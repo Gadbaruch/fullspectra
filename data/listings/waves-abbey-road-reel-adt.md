@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/reel-adt
 stores: []
 links:
@@ -122,3 +123,4 @@ A model of Abbey Road's Artificial Double Tracking, the tape-based doubling tech
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Effects')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

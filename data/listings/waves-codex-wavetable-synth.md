@@ -30,10 +30,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/codex
 stores: []
 links:
@@ -127,3 +128,4 @@ A polyphonic wavetable synth from Waves built on a granular wavetable engine: tw
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable from Waves' official description (Waves lists it under 'Synths & EMP')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

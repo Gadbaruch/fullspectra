@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/abbey-road-chambers
 stores: []
 links:
@@ -125,3 +126,4 @@ A model of the Abbey Road Studio Two echo chamber with its speakers and mics, pl
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/reverb from Waves' official description (Waves lists it under 'Reverb')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

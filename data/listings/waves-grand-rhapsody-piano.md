@@ -28,10 +28,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/grand-rhapsody-piano
 stores: []
 links:
@@ -113,3 +114,4 @@ A sampled Fazioli F228 concert grand recorded at Metropolis Studios in London, t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/sample-based/pianos-keys from Waves' official description (Waves lists it under 'Virtual Instruments')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
