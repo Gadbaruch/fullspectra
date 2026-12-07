@@ -1,0 +1,132 @@
+---
+schema_version: 11
+name: "EQ4"
+slug: maag-eq4
+developer: "Mäag Audio"
+developer_note: "Studio EQ maker known for its Air Band; the plug-in is sold through Plugin Alliance"
+category: effects/eq-filter
+platforms: [macOS, Windows]
+platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
+formats: [VST3, AU, AAX]
+price_usd: 115
+price_model: paid
+price_note: "List price $115 (plugin-alliance.com, 7 Dec 2026; on sale for $24.99 that day)"
+difficulty: beginner
+difficulty_reason: "Five bands plus the Air Band, with simple boost and cut."
+first_release: "2012-02"
+first_release_confidence: high
+last_update: "2024-08"
+last_update_note: "Version 1.16.1 (26 Aug 2024, Plugin Alliance version history)"
+added: 2026-12-07
+keywords:
+  - k: bright
+    why: "The Air Band boosts very high frequencies for openness."
+  - k: transparent
+    why: "Broad, gentle curves without harsh resonance."
+  - k: warm
+    why: "Low and sub bands add weight."
+tags: [emulation]
+industry_use: "used by notable artists"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://maag.audio/eq4-plugin/
+stores:
+  - label: "Plugin Alliance"
+    url: https://www.plugin-alliance.com/products/eq4
+links:
+  - label: "Developer"
+    url: https://maag.audio/eq4-plugin/
+  - label: "Plugin Alliance product page"
+    url: https://www.plugin-alliance.com/products/eq4
+  - label: "Manual (PDF)"
+    url: https://files.plugin-alliance.com/products/maag_eq4/maag_eq4_manual.pdf
+images:
+  - src: /images/tools/maag-eq4/ui.webp
+    alt: "EQ4 interface"
+    source: "Image: Plugin Alliance"
+    permission: "official store product page, https://www.plugin-alliance.com/products/eq4, downloaded 2026-12-07"
+demos:
+  - title: "Mäag Audio EQ4 1.2 Update - What's New? | Plugin Alliance"
+    youtube_id: "ewqB1gQ15-8"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "Maag Audio EQ4 Demo"
+    youtube_id: "EzQ5kmDeJS4"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "Mäag Audio EQ4 MS - Walkthrough | Plugin Alliance"
+    youtube_id: "v_9NmdNvlZI"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "Mäag Audio EQ4 - Quick Overview | Plugin Alliance"
+    youtube_id: "RMlevHthKCg"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "MAAG EQ4 PLUG-IN (PRODUCT REVIEW) #shorts"
+    youtube_id: "vJV93bC-_TY"
+    source: "Perfect Vocals Academy (YouTube)"
+    official: false
+    kind: short
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Mäag Audio EQ4"
+    url: https://www.soundonsound.com/reviews/maag-audio-eq4
+    date: "2013-08"
+    note: "Review."
+  - outlet: "MusicRadar"
+    title: "Plugin Alliance Mäag EQ4 review"
+    url: https://www.musicradar.com/reviews/tech/plugin-alliance-maag-eq4-540666
+    date: "2012-04"
+    note: "Review."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.plugin-alliance.com/hc/en-us
+      note: "Plugin Alliance help centre (PA sells and activates the plug-in)"
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: X
+      url: https://twitter.com/maagaudio
+    - label: Facebook
+      url: https://www.facebook.com/maagaudio
+    - label: Instagram
+      url: https://www.instagram.com/maagaudio
+    - label: YouTube
+      url: https://www.youtube.com/channel/UCnRNHNMw5TBAHPEm9Qyp18Q
+used_by:
+  - who: "Mitch McCarthy (mixer, Olivia Rodrigo 'Drivers License')"
+    what: "On the master and on keys. (SOS Inside Track, Apr 2021)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-olivia-rodrigo-drivers-license
+  - who: "Seeb (Espen Berg & Simen Eriksrud, Mike Posner 'I Took A Pill In Ibiza' remix)"
+    what: "Plugin Alliance Maag EQ on the lead vocal. (SOS Inside Track, Aug 2016)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-mike-posner-took-pill-ibiza
+---
+
+## Summary
+A model of the Mäag EQ4, an EQ with five bands plus its Air Band, a very high boost used to add openness to vocals and mixes.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- EQ2 and EQ4 M/S folded in (separate PA products).
+- Plug-in launch year: MusicRadar review Apr 2012 matches the PA changelog (Feb 2012).
+- Which Plugin Alliance subscription tiers include this plug-in was not checked.
+- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Mäag Audio, partner brands), requested by Gad
+- 2026-12-07 filed under effects/eq-filter: plugin-alliance.com lists it as an EQ
