@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Effect Rack
 slug: soundtoys-effect-rack
 developer: Soundtoys
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+differentiators:
+  - text: "Chains 14 Soundtoys effects in any order inside one plug-in."
+    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, lindell-80-series, native-instruments-guitar-rig, surge-xt-effects, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel]
+  - text: "A Recycle control feeds the whole chain back into itself."
+    vs: *peers
+  - text: "Hundreds of chain presets; the effects only work inside the rack."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Global Recycle feeds the rack's output back in for modulated reverbs and runaway delays."
@@ -137,3 +144,4 @@ A single plug-in that chains 14 Soundtoys effects (Crystallizer, Decapitator, De
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/multi-fx: soundtoys.com product page subtitle and description ("Creative Multi-Effects System")
 - 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.

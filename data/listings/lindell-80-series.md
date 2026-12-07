@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "80 Series"
 slug: lindell-80-series
 developer: "Lindell Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "Driving the preamp and line amp adds grit."
   - k: bright
     why: "The high shelf is used to open up the top."
+differentiators:
+  - text: "Models British console modules from a hand-wired vintage desk: preamp/EQs, a diode-bridge compressor/limiter and a line amp."
+    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, native-instruments-guitar-rig, soundtoys-effect-rack, surge-xt-effects, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel]
+  - text: "Several modules sold together rather than a single channel strip."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -130,3 +135,4 @@ An emulation of classic British console modules from a hand-wired vintage desk: 
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Lindell Audio, partner brands), requested by Gad
 - 2026-12-07 filed under effects/multi-fx: several processors combined in one plugin (channel strip)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.

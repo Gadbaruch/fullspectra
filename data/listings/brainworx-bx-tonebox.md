@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_tonebox"
 slug: brainworx-bx-tonebox
 developer: "Brainworx"
@@ -27,6 +27,11 @@ keywords:
     why: "Subtle settings add analog-style colour."
   - k: experimental
     why: "A Movement control adds controlled randomness."
+differentiators:
+  - text: "Six reorderable creative modules (Drive, Circuit, Drift, Comp, Noise, Filter), each with mid/side processing."
+    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, lindell-80-series, native-instruments-guitar-rig, soundtoys-effect-rack, surge-xt-effects, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel]
+  - text: "Global Scale and Movement controls set intensity and add controlled randomness."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -131,3 +136,4 @@ A creative multi-effect rack with six reorderable modules (Drive, Circuit, Drift
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/multi-fx: several processors combined in one plugin (PA feature list: six reorderable modules)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.
