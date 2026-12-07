@@ -232,12 +232,6 @@
               "sample_count": 21
             },
             {
-              "slug": "granular",
-              "name": "Granular",
-              "description": "Synths built from tiny grains of sound.",
-              "sample_count": 12
-            },
-            {
               "slug": "physical-modelling",
               "name": "Physical modelling",
               "description": "Synths that simulate real vibrating objects.",
@@ -276,6 +270,12 @@
               "name": "Samplers",
               "description": "Play and mangle your own samples.",
               "sample_count": 34
+            },
+            {
+              "slug": "granular",
+              "name": "Granular",
+              "description": "Instruments that rebuild recorded audio from tiny grains.",
+              "sample_count": 12
             },
             {
               "slug": "pianos-keys",

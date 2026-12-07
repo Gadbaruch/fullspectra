@@ -4,7 +4,7 @@ fixture: true
 name: "[Granular 2]"
 slug: fixture-instruments-synths-granular-2
 developer: "[Developer G]"
-category: instruments/synths/granular
+category: instruments/sample-based/granular
 platforms: ["macOS","Windows","Linux"]
 formats: ["CLAP","AAX","LV2","AU"]
 price_usd: 69

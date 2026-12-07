@@ -16,6 +16,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script is:inline>
+      // Currency before first paint: saved choice, else euros for eurozone browser locales.
+      try {
+        var c = localStorage.getItem('fs-cur');
+        if (c !== 'USD' && c !== 'EUR') {
+          var l = navigator.language || '';
+          c = /-(AT|BE|CY|DE|EE|ES|FI|FR|GR|HR|IE|IT|LT|LU|LV|MT|NL|PT|SI|SK)$/i.test(l) || /^(it|de|fr|es|nl|pt|fi|el|sk|sl|et|lv|lt|mt|hr)$/i.test(l) ? 'EUR' : 'USD';
+        }
+        document.documentElement.dataset.cur = c;
+      } catch (e) {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />

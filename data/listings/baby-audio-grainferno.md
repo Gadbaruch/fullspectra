@@ -4,13 +4,14 @@ name: Grainferno
 slug: baby-audio-grainferno
 developer: Baby Audio
 developer_note: "Independently owned; instruments and effects for desktop and iOS"
-category: instruments/synths/granular
+category: instruments/sample-based/granular
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · Standalone app included"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 129
+price_eur: 115
 price_model: paid
-price_note: "$129 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
 difficulty: advanced
 difficulty_reason: "Presets play instantly, but grains, two-source morphing and audio-rate grain synthesis take real study; MusicTech flags a steep curve for designing from scratch."
 first_release: "2026-03"
@@ -128,6 +129,7 @@ A granular instrument that breaks your samples into tiny grains and rebuilds the
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
 - Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.

@@ -9,6 +9,7 @@ platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2024-12"
 formats: [VST3, AU, AAX, AUv3]
 price_usd: 0
+price_eur: 0
 price_model: free
 price_note: "Free with a Baby Audio account (freebies page) · also free on the App Store"
 difficulty: beginner

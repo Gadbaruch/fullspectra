@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
 import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
 
@@ -65,11 +66,14 @@ export function fmtYearMonth(s: string) {
 export const LEVEL_LABEL = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced', expert: 'Expert' } as const;
 export const LEVEL_COLOR = { beginner: '#7EE08A', intermediate: '#F2E28A', advanced: '#FFB98F', expert: '#FF7F7F' } as const;
 
-export function priceLabel(d: Listing['data']) {
+/** Price text in USD or EUR. EUR uses the official euro price, else an estimate marked "≈". */
+export function priceLabel(d: Listing['data'], cur: Currency = 'USD') {
   if (d.price_model === 'free' || d.price_model === 'open-source') return 'Free';
-  if (d.price_model === 'freemium' || d.price_model === 'subscription') return d.price_usd === 0 ? (d.price_model === 'freemium' ? 'Freemium' : 'Free + subscription') : `From $${d.price_usd}`;
   if (d.price_model === 'donation') return 'Pay what you want';
-  return `$${d.price_usd % 1 ? d.price_usd.toFixed(2) : d.price_usd}`;
+  const { value, estimated } = priceIn(d, cur);
+  const n = `${estimated ? '≈' : ''}${SYMBOL[cur]}${value % 1 ? value.toFixed(2) : value}`;
+  if (d.price_model === 'freemium' || d.price_model === 'subscription') return d.price_usd === 0 ? (d.price_model === 'freemium' ? 'Freemium' : 'Free + subscription') : `From ${n}`;
+  return n;
 }
 
 /** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */

@@ -79,8 +79,8 @@ Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "wha
 
 1. **Workstations:** Full DAWs · New & experimental · Browser DAWs · Plugin hosts · Grooveboxes · Live & looping · Modular & patching (visual patchers: Max, Pure Data, VCV Rack).
 2. **Instruments:**
-   - **Synths:** Wavetable · Analog-style · FM & additive · Granular · Physical modelling · Modular synths
-   - **Sample-based:** Samplers · Pianos & keys · Orchestral · Guitars & bass · Vocals & choirs
+   - **Synths:** Wavetable · Analog-style · FM & additive · Physical modelling · Modular synths
+   - **Sample-based:** Samplers · Granular · Pianos & keys · Orchestral · Guitars & bass · Vocals & choirs
    - **Drums & percussion:** Drum kits · Drum samplers · Drum synths
    - **Hybrid** (samples + synthesis)
    - **Experimental:** sound generation outside conventional synthesis (neural/AI instruments, stranger methods). Defined by method, not mood.

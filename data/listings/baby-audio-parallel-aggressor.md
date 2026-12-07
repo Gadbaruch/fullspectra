@@ -9,8 +9,9 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
 formats: [VST3, AU, AAX]
 price_usd: 69
+price_eur: 59
 price_model: paid
-price_note: "$69 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
 difficulty: beginner
 difficulty_reason: "Two parallel faders and a few knobs; built for a fast workflow."
 first_release: "2020-07"
@@ -117,6 +118,7 @@ Parallel compression and parallel saturation in one plugin: it splits your track
 - aggressive: proposed for the Effects feels (already an Instruments feel). Compressors built to smash have no fitting Effects word; 'gritty' covers saturation, not punch.
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Shelf: Baby Audio calls it 'Parallel Saturation and Compression'; filed under Dynamics (Spank is the lead control). Saturation & distortion is the alternative.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

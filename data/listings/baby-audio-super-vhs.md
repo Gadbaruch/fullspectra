@@ -9,8 +9,9 @@ platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2023-07"
 formats: [VST3, AU, AAX, AUv3]
 price_usd: 69
+price_eur: 59
 price_model: paid
-price_note: "$69 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99 / €9.99 (App Store)"
 difficulty: beginner
 difficulty_reason: "Six one-knob effects; nothing to configure."
 first_release: "2020-03"
@@ -107,6 +108,7 @@ An 80s nostalgia channel strip of six one-knob effects: VHS static noise, consum
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Mentions are thin: find a full review (SOS / MusicTech).
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

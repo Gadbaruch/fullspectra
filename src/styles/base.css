@@ -32,7 +32,7 @@ a.card { color: var(--text); }
 .grid-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin-bottom: 30px; }
 
 .shot--img { padding: 0; overflow: hidden; }
-.shot--img { background: #12161D; }
+.shot--img { background: none; box-shadow: none; border-radius: 0; } /* no inner frame: the card is the frame */
 .shot--img img { width: 100%; height: 100%; object-fit: contain; padding: 8px; } /* show screenshots whole */
 .shot--empty { background: linear-gradient(160deg, #181D27, #12161D); }
 
@@ -48,3 +48,8 @@ a.card { color: var(--text); }
   .row-img { height: 160px; }
   .meta { grid-template-columns: 96px 1fr; }
 }
+
+/* Currency switch: both prices are in the HTML; html[data-cur] picks one. */
+.price-eur { display: none; }
+html[data-cur='EUR'] .price-eur { display: inline; }
+html[data-cur='EUR'] .price-usd { display: none; }

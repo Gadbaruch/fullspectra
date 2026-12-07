@@ -9,6 +9,7 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
 formats: [VST3, AU, AAX]
 price_usd: 0
+price_eur: 0
 price_model: free
 price_note: "Free with a Baby Audio account (freebies page)"
 difficulty: beginner

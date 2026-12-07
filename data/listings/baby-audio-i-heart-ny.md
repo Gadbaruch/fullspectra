@@ -9,8 +9,9 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
 formats: [VST3, AU, AAX]
 price_usd: 35
+price_eur: 35
 price_model: paid
-price_note: "€35 list on the EU store (≈$35); US price is loaded by script and wasn't readable. Also free with the Plugin Collection Plan."
+price_note: "List prices: euro from babyaud.io (7 Dec 2026); dollar price not confirmed · also free with the Plugin Collection Plan"
 difficulty: beginner
 difficulty_reason: "Two knobs and one fader; 'set and forget' (MusicTech)."
 first_release: "2019"
@@ -109,6 +110,7 @@ Baby Audio's first plugin, back in the catalogue: a two-knob parallel compressor
 - aggressive: proposed for the Effects feels (already an Instruments feel). Compressors built to smash have no fitting Effects word; 'gritty' covers saturation, not punch.
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Price: price_usd 35 is approximate (EU €35 list; originally $29 per KVR). Confirm the US price. First release year (2019) from MusicTech's review date; KVR news id 46161.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

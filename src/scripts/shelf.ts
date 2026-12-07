@@ -27,6 +27,12 @@ export function initShelf(root: HTMLElement) {
       feels: (el.dataset.feels ?? '').split(','),
     } satisfies RowData,
   }));
+  // Prices filter and sort in the currency picked in the header.
+  const cur = () => (document.documentElement.dataset.cur === 'EUR' ? 'EUR' : 'USD');
+  const sym = () => (cur() === 'EUR' ? '€' : '$');
+  const applyCur = () => { for (const r of rows) r.data.price = Number(cur() === 'EUR' ? r.el.dataset.priceEur : r.el.dataset.price); };
+  applyCur();
+  window.addEventListener('fs:currency', () => { applyCur(); render(); });
   const filtersEl = $<HTMLElement>('[data-filters]');
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
@@ -74,7 +80,7 @@ export function initShelf(root: HTMLElement) {
         const i = Number(st.dataset.stop);
         st.setAttribute('aria-pressed', String(i >= a && i <= b));
       });
-      const txt = rangeText(k, [a, b]);
+      const txt = rangeText(k, [a, b], sym());
       const val = g.querySelector('[data-val]') as HTMLElement;
       val.textContent = txt ?? val.dataset.any!;
       val.style.color = txt ? colorAt(cols, (a + b) / 2 / (n - 1)) : '#9AA3B5';
@@ -84,7 +90,7 @@ export function initShelf(root: HTMLElement) {
     const labels: string[] = [];
     for (const k of ['runs', 'fmt'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(RUNS_LABEL[v] ?? v)}" style="${tint(GROUP[k])}">${esc(RUNS_LABEL[v] ?? v)}${X}</button>`);
     for (const k of ['price', 'level'] as const) {
-      const t = rangeText(k, s[k]);
+      const t = rangeText(k, s[k], sym());
       const n = FULL[k][1];
       if (t) labels.push(`<button type="button" class="tag" data-rm="${k}" aria-label="Remove filter ${esc(t)}" style="${tint(colorAt(GRAD[k], (s[k][0] + s[k][1]) / 2 / n))}">${esc(t)}${X}</button>`);
     }

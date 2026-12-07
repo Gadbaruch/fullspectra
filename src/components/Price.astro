@@ -1,0 +1,9 @@
+---
+// A price in both currencies; CSS shows the one picked in the header (html[data-cur]).
+import { priceLabel, type Listing } from '../lib/listings';
+interface Props { d?: Listing['data']; usd?: string; eur?: string }
+const { d } = Astro.props;
+const usd = d ? priceLabel(d, 'USD') : Astro.props.usd!;
+const eur = d ? priceLabel(d, 'EUR') : Astro.props.eur!;
+---
+{usd === eur ? <span>{usd}</span> : <><span class="price-usd">{usd}</span><span class="price-eur" title={eur.startsWith('≈') ? 'Estimate from the US price' : undefined}>{eur}</span></>}

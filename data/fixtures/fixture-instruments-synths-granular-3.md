@@ -4,7 +4,7 @@ fixture: true
 name: "[Granular 3]"
 slug: fixture-instruments-synths-granular-3
 developer: "[Developer Q]"
-category: instruments/synths/granular
+category: instruments/sample-based/granular
 platforms: ["iOS"]
 formats: ["VST3","AU","LV2","AAX"]
 price_usd: 0

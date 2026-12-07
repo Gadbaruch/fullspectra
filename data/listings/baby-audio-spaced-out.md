@@ -9,8 +9,9 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
 formats: [VST3, AU, AAX]
 price_usd: 99
+price_eur: 89
 price_model: paid
-price_note: "$99 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
 difficulty: intermediate
 difficulty_reason: "Dice button and presets are instant; the step-sequenced echoes, joystick and 50+ hidden parameters take exploring."
 first_release: "2020-11"
@@ -125,6 +126,7 @@ A wet-FX plugin that unites delay, reverb and modulation: a 16-step echo sequenc
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Shelf: Baby Audio's title is 'Reverb, Delay and Modulation Plugin', so filed under Multi-FX; KVR files it as Delay.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

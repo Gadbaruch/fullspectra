@@ -4,7 +4,7 @@ fixture: true
 name: "[Granular 1]"
 slug: fixture-instruments-synths-granular-1
 developer: "[Developer J]"
-category: instruments/synths/granular
+category: instruments/sample-based/granular
 platforms: ["macOS"]
 formats: ["LV2","VST3"]
 price_usd: 599

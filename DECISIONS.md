@@ -46,3 +46,9 @@ Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided
 15. **Name:** "Fullspectra" in copy; logo all caps.
 
 **Stack:** Astro (static) + plain TypeScript islands + plain CSS tokens + Pagefind; hosting on Cloudflare Pages with Pages Functions + D1 for `/go` clicks and suggestions. Supabase or D1 + Access decided when the curator queue is built.
+
+## 2026-12-07
+- **Granular moves to Instruments › Sample-based** (Gad): granular instruments are built on recorded audio. Was Synths › Granular.
+- **Category cards:** no inner frame around the card image; the card is the frame (Gad).
+- **Currencies:** USD/EUR switch in the header, remembered in localStorage, default EUR for eurozone browser locales. Listings keep `price_usd` and may add official `price_eur`; missing euro prices show as a "≈€" estimate (fixed rate in `src/lib/currency.ts`). Filters and sorting use the chosen currency.
+- **List prices only.** Sale prices change too often to curate by hand; automating them is a later, separate piece of work.

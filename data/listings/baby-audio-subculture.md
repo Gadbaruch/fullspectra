@@ -9,8 +9,9 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
 formats: [VST3, AU, AAX]
 price_usd: 129
+price_eur: 115
 price_model: paid
-price_note: "$129 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
 difficulty: intermediate
 difficulty_reason: "Three engines plus saturation, compression and a mix section; defaults work, but tuning octaves, Root Boost and calibration takes care."
 first_release: "2026-07"
@@ -112,6 +113,7 @@ A pitch-tracking bass enhancer: it follows the note of any monophonic source and
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - Shelf: no bass-enhancer shelf exists. Filed under EQ & filter (pitch-tracking EQ + filter network); Saturation is the alternative. Maybe a sign we need a 'bass & sub' shelf.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

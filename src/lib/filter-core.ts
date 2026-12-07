@@ -95,8 +95,8 @@ export function anyActive(s: FilterState) {
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */
-export function rangeText(k: 'price' | 'level', r: [number, number]): string | null {
-  const labels = k === 'price' ? PRICE_LABELS : LEVEL_LABELS;
+export function rangeText(k: 'price' | 'level', r: [number, number], sym = '$'): string | null {
+  const labels = k === 'price' ? PRICE_LABELS.map((l) => l.replace('$', sym)) : LEVEL_LABELS;
   const n = labels.length;
   const [a, b] = r;
   if (a === 0 && b === n - 1) return null;

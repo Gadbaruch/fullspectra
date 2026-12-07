@@ -9,8 +9,9 @@ platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2024-02"
 formats: [VST3, AU, AAX, AUv3]
 price_usd: 99
+price_eur: 89
 price_model: paid
-price_note: "$99 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99 / €9.99 (App Store)"
 difficulty: beginner
 difficulty_reason: "Drive and output get you there; the extra tape-flavour controls are optional."
 first_release: "2021-09"
@@ -128,6 +129,7 @@ A tape saturator that uses machine learning (trained on generic test signals suc
 - vintage: proposed for the Effects feels (already an Instruments feel). Tape, spring and 80s-style effects are a big family; 'warm' alone doesn't say 'period sound'.
 
 ## Missing / to check
+- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
 - AI use: TAIP is an AI-modelled effect, not an AI music model; Baby Audio says the model was trained on generic material (sine sweeps, white noise). No licence field needed.
 - Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
 - Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.

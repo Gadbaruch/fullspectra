@@ -35,6 +35,7 @@ const listings = defineCollection({
       platforms_note: z.string().optional(),
       formats: z.array(z.enum(FORMATS)).min(1),
       price_usd: z.number().min(0),
+      price_eur: z.number().min(0).optional(), // official euro price, when the developer publishes one
       price_model: z.enum(PRICE_MODELS),
       price_note: z.string().optional(),
       difficulty: z.enum(LEVELS),

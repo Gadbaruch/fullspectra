@@ -1,4 +1,5 @@
 ---
+import Price from '../../components/Price.astro';
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
@@ -105,7 +106,7 @@ const jsonLd = {
       </div>
       <p class="go-note mono" data-pagefind-ignore>We never host downloads · links go straight to the developer and official stores</p>
       <dl class="facts" style="margin:26px 0 0" data-pagefind-ignore>
-        <dt>PRICE</dt><dd>{priceLabel(d)}{d.price_note && <span class="note">{d.price_note}</span>}</dd>
+        <dt>PRICE</dt><dd><Price d={d} />{d.price_note && <span class="note">{d.price_note}</span>}</dd>
         <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
         <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
         <dt>LEVEL</dt><dd><span style={`color:${levelCol}`}>{LEVEL_LABEL[d.difficulty]}</span><span class="note">{d.difficulty_reason}</span></dd>
