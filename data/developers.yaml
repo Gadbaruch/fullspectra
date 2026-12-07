@@ -199,7 +199,7 @@ bitwig:
 
 black-box-analog-design:
   name: Black Box Analog Design
-  site: https://www.plugin-alliance.com/products/hg-2
+  site: https://blackboxanalog.com/
   kind: company
   based: USA
   about: Tube studio hardware maker; the HG-2 plugin is sold through Plugin Alliance.
@@ -215,7 +215,7 @@ blue-cat-audio:
 
 brainworx:
   name: Brainworx
-  site: https://www.plugin-alliance.com/
+  site: https://brainworx.audio/
   kind: company
   based: Germany
   about: Plugin developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026).
@@ -462,7 +462,7 @@ lettopro-sa:
 
 lindell-audio:
   name: Lindell Audio
-  site: https://www.plugin-alliance.com/products/80-series
+  site: https://lindellaudio.com/
   kind: company
   about: Studio hardware and plugin brand; plugins use Brainworx's modelling and are sold through Plugin Alliance.
   checked: false
@@ -558,7 +558,7 @@ native-instruments:
 
 neold:
   name: NEOLD
-  site: https://www.plugin-alliance.com/products/warble
+  site: https://www.neold.com/
   kind: company
   about: Hardware maker behind the U2A compressor and WARBLE; plugins sold through Plugin Alliance.
   checked: false
@@ -702,7 +702,7 @@ sebastien-piquemal-sebpiq:
 
 shadow-hills-industries:
   name: Shadow Hills Industries
-  site: https://www.plugin-alliance.com/products/mastering-compressor
+  site: http://www.shadowhillsindustries.com/
   kind: company
   based: USA
   about: Boutique studio hardware maker; plugin modelled by Brainworx.
@@ -861,7 +861,7 @@ valhalla-dsp:
 
 vertigo-sound:
   name: Vertigo Sound
-  site: https://www.plugin-alliance.com/products/vsc-2
+  site: https://www.vertigosound.com/
   kind: company
   about: Studio hardware maker of the VSC-2 compressor.
   checked: false
