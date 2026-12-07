@@ -1,7 +1,7 @@
 ---
 schema_version: 12
 name: "Camelot"
-slug: audio-modeling-camelot-pro
+slug: audio-modeling-camelot
 developer: Audio Modeling
 developer_note: "Italy; also makes the SWAM instruments"
 category: workstations/plugin-hosts
@@ -43,15 +43,15 @@ links:
   - label: "Release notes"
     url: https://kb.audiomodeling.com/support/solutions/articles/206000050994-camelot-pro-release-notes
 images:
-  - src: /images/tools/audio-modeling-camelot-pro/ui-1.webp
+  - src: /images/tools/audio-modeling-camelot/ui-1.webp
     alt: "Camelot on iPad: setlists and song list"
     source: "Image: Audio Modeling"
     permission: "official App Store page, https://apps.apple.com/us/app/camelot-pro/id1326331127, downloaded 2026-12-07"
-  - src: /images/tools/audio-modeling-camelot-pro/ui-2.webp
+  - src: /images/tools/audio-modeling-camelot/ui-2.webp
     alt: "Camelot scene layers with hosted instruments and effects"
     source: "Image: Audio Modeling"
     permission: "official App Store page, https://apps.apple.com/us/app/camelot-pro/id1326331127, downloaded 2026-12-07"
-  - src: /images/tools/audio-modeling-camelot-pro/ui-3.webp
+  - src: /images/tools/audio-modeling-camelot/ui-3.webp
     alt: "Camelot mixer with backing-track channels"
     source: "Image: Audio Modeling"
     permission: "official App Store page, https://apps.apple.com/us/app/camelot-pro/id1326331127, downloaded 2026-12-07"
@@ -81,7 +81,6 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 
 ## Missing / to check
 - Name and price from the official product page (https://audiomodeling.com/products/camelot, read in a browser 7 Dec 2026): it calls the product "Camelot" and shows $149 / €149 with a 15-day trial. Earlier drafts used "Camelot Pro" and $139 from retailers. The iPad app is still called "Camelot Pro" on the App Store ($29.99 US, seller Audio Modeling Srl, lookup API).
-- Slug kept as audio-modeling-camelot-pro so image paths don't change; rename to audio-modeling-camelot at review if wanted.
 - Removed the earlier claim of a free version limited to 10 items: not on the official page.
 - Release-notes link still says "camelot-pro"; feature list now matches the official page.
 - Images: three iPad screenshots (v2.1) from the App Store listing. The official product page only has icons and an illustration.
@@ -94,3 +93,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-07 demos oEmbed-checked; no images
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
 - 2026-12-07 name changed to Camelot and price set to $149 / €149 from the official product page; App Store added as the iPad store
+- 2026-12-07 slug renamed from audio-modeling-camelot-pro to audio-modeling-camelot

@@ -78,7 +78,7 @@ Images: developer sites or official store pages only, converted to WebP, credite
 | MainStage | apple-mainstage | drafted |
 | Carla | carla | drafted |
 | AUM | kymatica-aum | drafted |
-| Camelot Pro | audio-modeling-camelot-pro | drafted |
+| Camelot | audio-modeling-camelot | drafted |
 | Unify | pluginguru-unify | drafted |
 | SuperRack | waves-superrack | skipped: Waves product pages returned 404, no official facts |
 | Metaplugin | ddmf-metaplugin | drafted |
