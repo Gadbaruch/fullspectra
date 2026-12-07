@@ -86,6 +86,11 @@ Delicate, haunting chamber-string evolutions played by progressive UK string pla
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/hybrid.
+- Reason: Gad, 7 Dec 2026: evolving-texture tool, not a realism goal.
+- v12 instrument: bowed-strings.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

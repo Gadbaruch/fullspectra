@@ -90,6 +90,11 @@ A string orchestra that answers your playing as if the players were in the room:
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/hybrid.
+- Reason: generative strings plus synths.
+- v12 instrument: bowed-strings.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

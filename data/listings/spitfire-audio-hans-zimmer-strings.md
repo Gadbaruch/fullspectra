@@ -109,6 +109,12 @@ A string section of 344 players recorded in AIR Studios’ Lyndhurst Hall with H
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/hybrid.
+- Reason: the product page says the opposite of a realism goal: “The true magic of sampling is creating sounds that are impossible to recreate in reality.”.
+- v12 instrument: bowed-strings.
+- New keyword: ensemble.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

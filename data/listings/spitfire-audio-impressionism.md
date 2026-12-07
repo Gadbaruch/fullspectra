@@ -90,6 +90,11 @@ Orchestral colours inspired by Impressionist painting: brass, strings, woodwinds
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/hybrid.
+- Reason: orchestral textures, not a realism goal.
+- v12 instrument: brass, bowed-strings, woodwind, plucked-strings, mallets.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
