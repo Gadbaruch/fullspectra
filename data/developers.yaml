@@ -94,6 +94,15 @@ andre-michelle-and-contributors:
   about: openDAW, an open-source browser DAW with GitHub sponsorship.
   checked: false
 
+andrew-sorensen-and-ben-swift:
+  name: Andrew Sorensen and Ben Swift
+  site: https://extemporelang.github.io/
+  kind: open-source
+  founded: 2011
+  about: Andrew Sorensen, live-coding composer and author of Impromptu and Extempore; Ben Swift, the most active current contributor.
+  checked: false
+  source: https://github.com/digego/extempore
+
 apogee:
   name: Apogee
   site: https://apogeedigital.com/
@@ -133,6 +142,15 @@ arturia:
   about: Software and hardware instruments, best known for its V Collection of classic synth recreations.
   checked: true
   source: https://en.wikipedia.org/wiki/Arturia
+
+aslp-lab-northwestern-polytechnical-university:
+  name: ASLP-lab (Northwestern Polytechnical University)
+  site: https://github.com/ASLP-lab
+  kind: research
+  based: Xi'an, China
+  about: Audio, speech and language processing lab at Northwestern Polytechnical University; makes DiffRhythm.
+  checked: false
+  source: https://github.com/ASLP-lab/DiffRhythm
 
 auburn-sounds-and-dplug-contributors:
   name: Auburn Sounds and Dplug contributors
@@ -281,6 +299,15 @@ csound-community:
   checked: true
   source: https://en.wikipedia.org/wiki/Csound
 
+david-ogborn:
+  name: David Ogborn
+  site: https://github.com/dktr0
+  kind: indie
+  size: solo
+  about: Live coder and academic; makes the Punctual language and leads the Estuary collaborative live-coding platform.
+  checked: false
+  source: https://iclc.toplap.org/2025/catalogue/paper/punctual-0-5-combinatorial-variation-in-a-live-notation-for.html
+
 ddmf:
   name: DDMF
   site: https://ddmf.eu/
@@ -288,6 +315,15 @@ ddmf:
   size: small
   about: Small independent plugin developer.
   checked: false
+
+deezer-research:
+  name: Deezer Research
+  site: https://research.deezer.com/
+  kind: research
+  based: Paris, France
+  about: Research team of the Deezer streaming service; open-sourced Spleeter.
+  checked: false
+  source: https://research.deezer.com/projects/spleeter.html
 
 deskew-technologies:
   name: Deskew Technologies
@@ -341,6 +377,15 @@ falktx-kxstudio:
   kind: open-source
   about: Filipe Coelho; part of the KXStudio project, also behind DISTRHO and Cardinal.
   checked: false
+
+felix-roos:
+  name: Felix Roos
+  site: https://codeberg.org/froos
+  kind: indie
+  size: solo
+  about: Co-creator of Strudel; makes Kabelsalat, a live-codable modular synth.
+  checked: false
+  source: https://iclc.toplap.org/2025/catalogue/paper/kabelsalat-live-coding-audio-visual-graphs-on-the-web-and-beyond.html
 
 fender:
   name: Fender
@@ -415,6 +460,16 @@ james-simpson-and-contributors:
   about: howler.js, created by James Simpson (GoldFire Studios).
   checked: false
 
+jean-philippe-cote:
+  name: Jean-Philippe Côté
+  site: https://webmidijs.org/
+  kind: indie
+  size: solo
+  based: Montréal, Canada
+  about: Developer and college teacher; makes WEBMIDI.js and sits on the W3C Audio Working Group.
+  checked: false
+  source: https://midi.org/innovation-award/webmidi-js
+
 john-nesky:
   name: John Nesky
   site: https://www.beepbox.co/
@@ -479,6 +534,15 @@ lettopro-sa:
   about: Makers of the Amped Studio browser DAW.
   checked: true
   source: https://ampedstudio.com/
+
+librosa-contributors:
+  name: librosa contributors
+  site: https://librosa.org/
+  kind: open-source
+  founded: 2012
+  about: Python audio-analysis library started by Brian McFee; community-maintained.
+  checked: false
+  source: https://github.com/librosa/librosa
 
 lindell-audio:
   name: Lindell Audio
@@ -554,6 +618,15 @@ motu:
   about: Mark of the Unicorn; makers of Digital Performer and audio interfaces.
   checked: true
   source: https://trademarks.justia.com/735/76/mark-of-the-73576513.html
+
+music-technology-group-upf:
+  name: Music Technology Group (UPF)
+  site: https://www.upf.edu/web/mtg
+  kind: research
+  based: Barcelona, Spain
+  about: Music technology research lab at Universitat Pompeu Fabra; makes Essentia and runs Freesound.
+  checked: false
+  source: https://essentia.upf.edu/
 
 mutools:
   name: MuTools
@@ -632,6 +705,15 @@ output:
   about: Founded by producer and composer Gregg Lehrman; sample subscriptions, plugins and Kontakt instruments.
   checked: true
   source: https://builtin.com/company/output
+
+overtone-contributors:
+  name: Overtone contributors
+  site: https://overtone.github.io/
+  kind: open-source
+  founded: 2010
+  about: Clojure music library started by Jeff Rose and Sam Aaron; community-maintained.
+  checked: false
+  source: https://github.com/overtone/overtone
 
 patchxr:
   name: PatchXR
@@ -847,6 +929,16 @@ tildearrow-and-contributors:
   about: Furnace, the open-source chiptune tracker.
   checked: false
 
+timo-hoogland:
+  name: Timo Hoogland
+  site: https://www.timohoogland.com/
+  kind: indie
+  size: solo
+  based: Netherlands
+  about: Live coder, drummer and educator; makes the Mercury live-coding language.
+  checked: false
+  source: https://tmhglnd.github.io/mercury/docs/about/about-mercury
+
 tomoya-matsuura-and-contributors:
   name: Tomoya Matsuura and contributors
   site: https://mimium.org/en
@@ -854,6 +946,15 @@ tomoya-matsuura-and-contributors:
   based: Japan
   about: mimium grew out of sound artist Tomoya Matsuura’s PhD research at Kyushu University.
   checked: false
+
+tonal-contributors:
+  name: Tonal contributors
+  site: https://github.com/tonaljs/tonal
+  kind: open-source
+  founded: 2015
+  about: JavaScript music-theory library maintained by GitHub user danigb.
+  checked: false
+  source: https://github.com/tonaljs/tonal
 
 topten-software:
   name: Topten Software
