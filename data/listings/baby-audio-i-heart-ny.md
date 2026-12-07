@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: I Heart NY
 slug: baby-audio-i-heart-ny
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025"
 last_update_note: "Re-released on the site in 2025 ('back by popular demand'); exact date unknown"
 added: 2026-12-07
+differentiators:
+  - text: "Two knobs that recreate New York parallel compression: a crushed, EQ'd and saturated copy faded in under the dry sound."
+    vs: &peers [arturia-bus-peak, arturia-bus-transient, arturia-comp-diode-609, arturia-comp-fet-76, arturia-comp-tube-sta, arturia-comp-vca-65, baby-audio-beat-slammer, baby-audio-ihny-2, baby-audio-parallel-aggressor, brainworx-bx-clipper, brainworx-bx-glue, brainworx-bx-limiter-true-peak, brainworx-bx-townhouse-buss-compressor, brainworx-bx-xl, elysia-alpha-compressor, fabfilter-pro-c, fabfilter-pro-ds, fabfilter-pro-g, fabfilter-pro-l, fabfilter-pro-mb, native-instruments-solid-bus-comp, native-instruments-solid-dynamics, native-instruments-supercharger, native-instruments-supercharger-gt, native-instruments-transient-master, native-instruments-vc-160, native-instruments-vc-2a, native-instruments-vc-76, shadow-hills-mastering-compressor, soundtoys-devil-loc-deluxe, spl-iron, spl-transient-designer-plus, u-he-presswerk, unfiltered-audio-g8, unfiltered-audio-zip, vertigo-vsc-2, waves-abbey-road-rs124, waves-api-2500, waves-bass-rider, waves-bss-dpr-402, waves-c1-compressor, waves-c4-multiband-compressor, waves-c6-multiband-compressor, waves-cla-2a, waves-cla-3a, waves-cla-76, waves-dbx-160, waves-deesser, waves-emo-d5-dynamics, waves-h-comp-hybrid-compressor, waves-idx-intelligent-dynamics, waves-kramer-pie-compressor, waves-l1-ultramaximizer, waves-l2-ultramaximizer, waves-l3-16-multimaximizer, waves-l3-multimaximizer, waves-l4-ultramaximizer, waves-linear-phase-multiband-compressor, waves-magma-stressbox, waves-manny-marroquin-tone-shaper, waves-manny-marroquin-triple-d, waves-maxxvolume, waves-mv2, waves-oneknob-louder, waves-oneknob-pressure, waves-oneknob-pumper, waves-playlist-rider, waves-pse, waves-puigchild-compressor, waves-renaissance-axx, waves-renaissance-compressor, waves-renaissance-deesser, waves-renaissance-vox, waves-sibilance, waves-smack-attack, waves-spherix-immersive-compressor-limiter, waves-ssl-g-master-buss-compressor, waves-trans-x, waves-v-comp, waves-vocal-rider, xfer-ott]
+  - text: "A low-end preservation filter keeps kicks and bass out of the crushed copy."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "High-ratio 'Spank' compression for New York-style punch."
@@ -120,3 +125,4 @@ Baby Audio's first plugin, back in the catalogue: a two-knob parallel compressor
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
