@@ -70,6 +70,10 @@ mentions:
     url: https://www.soundonsound.com/reviews/arturia-fx-collection
     date: "2020-04"
     note: "Covered in a review of the first FX Collection bundle, which includes it."
+  - outlet: "Tape Op"
+    title: "Arturia: 3 Filters & 3 Preamps You'll Actually Use Plug-Ins"
+    url: https://tapeop.com/reviews/gear/125/3-filters-3-preamps-youll-actually-use-plug-ins
+    note: "Review of the 3 Filters and 3 Preamps bundles."
 community:
   places:
     - type: Support
@@ -105,6 +109,7 @@ The Oberheim Matrix-12 filter as an effect, with its many modes and modulation. 
 - Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Chizzy story on arturia.com. Arturia's own stories and quotes are marketing.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
@@ -112,3 +117,4 @@ The Oberheim Matrix-12 filter as an effect, with its many modes and modulation. 
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

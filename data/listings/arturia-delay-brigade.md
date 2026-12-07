@@ -62,7 +62,17 @@ demos:
     youtube_id: "zvEYURcvDKo"
     source: "XNB (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia 3 Delays You'll Actually Use"
+    url: https://www.soundonsound.com/reviews/arturia-3-delays-youll-actually-use
+    date: "2019-11"
+    note: "Review of the bundle; describes Brigade's mellow bucket-brigade sound."
+  - outlet: "MusicRadar"
+    title: "Arturia 3 Delays You'll Actually use review"
+    url: https://www.musicradar.com/reviews/arturia-3-delays-youll-actually-use
+    date: "2019-10"
+    note: "Review of the 3 Delays bundle it launched in."
 community:
   places:
     - type: Support
@@ -96,8 +106,8 @@ A recreation of the Electro-Harmonix Memory Man bucket-brigade delay pedal. Satu
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 1 official Arturia and 1 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
@@ -105,3 +115,4 @@ A recreation of the Electro-Harmonix Memory Man bucket-brigade delay pedal. Satu
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/delay from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

@@ -80,7 +80,12 @@ demos:
     youtube_id: "I4Iynop87h4"
     source: "AreDoubleYou (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Gearnews"
+    title: "Arturia Mix DRUMS: Shape Your Drums to Perfection"
+    url: https://www.gearnews.com/arturia-mix-drums-studio/
+    date: "2025-06"
+    note: "Hands-on overview; notes it was developed with drummer and engineer Emre Ramazanoglu."
 community:
   places:
     - type: Support
@@ -114,7 +119,6 @@ A drum bus processor with analog-style compression, dual-engine saturation and E
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 4 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -123,3 +127,4 @@ A drum bus processor with analog-style compression, dual-engine saturation and E
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/multi-fx from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

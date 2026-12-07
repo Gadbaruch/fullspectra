@@ -72,7 +72,17 @@ demos:
     youtube_id: "BD_ei4W2ht0"
     source: "Лев Соколовский - Sound And Stuff (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia FX Collection 3 review"
+    url: https://www.musicradar.com/reviews/arturia-fx-collection-3
+    date: "2022-07"
+    note: "Covered in the FX Collection 3 review, where it was new."
+  - outlet: "CDM"
+    title: "Arturia FX Collection 3: now with tube and op-amp distortion and more enhancements"
+    url: https://cdm.link/arturia-fx-collection-3-now-with-tube-and-op-amp-distortion-and-more-enhancements/
+    date: "2022-06"
+    note: "Launch coverage of the new tube distortion."
 community:
   places:
     - type: Support
@@ -106,8 +116,8 @@ A tube saturator with triode and pentode modes, an air boost and presets for voc
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
@@ -115,3 +125,4 @@ A tube saturator with triode and pentode modes, an air boost and presets for voc
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

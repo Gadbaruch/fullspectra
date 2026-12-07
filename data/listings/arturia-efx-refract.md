@@ -68,7 +68,12 @@ demos:
     youtube_id: "dGi6tjmFDRY"
     source: "Alex Reid (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Gearnews"
+    title: "Arturia Efx REFRACT: FREE multi-effect plugin for Xmas!"
+    url: https://www.gearnews.com/arturia-efx-refract/
+    date: "2023-12"
+    note: "Launch news; it was first given away free."
 community:
   places:
     - type: Support
@@ -102,7 +107,6 @@ A stereo multi-effect built on super unison: it duplicates the signal into up to
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -111,3 +115,4 @@ A stereo multi-effect built on super unison: it duplicates the signal into up to
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/modulation from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

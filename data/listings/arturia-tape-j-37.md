@@ -72,7 +72,22 @@ demos:
     youtube_id: "Q3lW38fmTrA"
     source: "Arez Producer (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Tape J-37"
+    url: https://www.soundonsound.com/reviews/arturia-tape-j-37
+    date: "2025-11"
+    note: "Review of the Studer J37 recreation."
+  - outlet: "MusicRadar"
+    title: "Arturia Tape J-37 review"
+    url: https://www.musicradar.com/music-tech/fx/arturia-tape-j-37-review
+    date: "2025-06"
+    note: "Review: says it adds grit and harmonic weight to tracks."
+  - outlet: "Gearnews"
+    title: "Arturia Tape J37: A Recording Legend for Your DAW"
+    url: https://www.gearnews.com/arturia-tape-j37-plugin-studio/
+    date: "2024-12"
+    note: "Hands-on overview of the controls."
 community:
   places:
     - type: Support
@@ -106,7 +121,6 @@ A recreation of the Studer J37 tape machine, with four tape colour modes and a d
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -115,3 +129,4 @@ A recreation of the Studer J37 tape machine, with four tape colour modes and a d
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

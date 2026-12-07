@@ -76,7 +76,17 @@ demos:
     youtube_id: "3m4NZSoGJ6E"
     source: "Tyler.l (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Synth Anatomy"
+    title: "Arturia FX Collection 6 review: Efx Ambient, Pitch Shifter-910, and 37 more effects plugins"
+    url: https://synthanatomy.com/2026/02/arturia-fx-collection-6-review-efx-ambient-pitch-shifter-910-and-37-more-effects-plugins.html
+    date: "2026-02"
+    note: "Bundle review where it was new; inspiring for soundscapes but best used sparingly."
+  - outlet: "MusicRadar"
+    title: "Arturia's FX Collection 6 adds an ambient plugin specialising in \"novel, emotive textures\" and a souped-up H910 Harmonizer"
+    url: https://www.musicradar.com/music-tech/arturias-fx-collection-6-adds-an-ambient-plugin-specialising-in-novel-emotive-textures-and-a-souped-up-h910-harmonizer
+    date: "2026-02"
+    note: "Launch news for FX Collection 6."
 community:
   places:
     - type: Support
@@ -110,8 +120,8 @@ A dual-engine ambient effect with drag-and-drop modulation and spatial tools, fo
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
@@ -119,3 +129,4 @@ A dual-engine ambient effect with drag-and-drop modulation and spatial tools, fo
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/multi-fx from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

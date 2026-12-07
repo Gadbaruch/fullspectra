@@ -64,7 +64,11 @@ demos:
     youtube_id: "7X-N6SS8y2E"
     source: "Alonso Ararat (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Tape Op"
+    title: "Arturia: 3 Filters & 3 Preamps You'll Actually Use Plug-Ins"
+    url: https://tapeop.com/reviews/gear/125/3-filters-3-preamps-youll-actually-use-plug-ins
+    note: "Review of the preamp and filter bundles; finds the TridA EQ the most compelling of the three preamps."
 community:
   places:
     - type: Support
@@ -98,8 +102,8 @@ A recreation of the Trident A-Range channel strip, with its preamp and EQ. For t
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Category: a channel strip (preamp + EQ); no channel-strip shelf exists, filed under eq-filter.
 - Conflict of interest: none found.
@@ -108,3 +112,4 @@ A recreation of the Trident A-Range channel strip, with its preamp and EQ. For t
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

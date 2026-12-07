@@ -74,6 +74,16 @@ mentions:
     url: https://www.soundonsound.com/reviews/arturia-efx-fragments
     date: "2022-04"
     note: "Review of the granular effect."
+  - outlet: "MusicRadar"
+    title: "Arturia Efx Fragments review"
+    url: https://www.musicradar.com/reviews/arturia-efx-fragments
+    date: "2022-04"
+    note: "Review: a powerful granular effect that stays easy to use."
+  - outlet: "MusicTech"
+    title: "Arturia Efx Fragments review: A granular synthesis engine that opens new sonic worlds"
+    url: https://musictech.com/reviews/plug-ins/arturia-efx-fragments-review/
+    date: "2022-04"
+    note: "Review: makes granular processing approachable."
 community:
   places:
     - type: Support
@@ -116,3 +126,4 @@ A granular effect with rhythmic grain capture, 3D panning and built-in effects. 
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/spectral-granular from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

@@ -68,7 +68,17 @@ demos:
     youtube_id: "0mQm4ZJlUsY"
     source: "Alonso Ararat (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia FX Collection 2 review"
+    url: https://musicradar.com/reviews/arturia-fx-collection-2
+    date: "2021-07"
+    note: "Covered in the FX Collection 2 review, where it was new."
+  - outlet: "CDM"
+    title: "Arturia FX Collection 2 is a fantastically deep set of audio effects with some new additions"
+    url: https://cdm.link/arturia-fx-collection-ii-review/
+    date: "2021-06"
+    note: "Covered in the FX Collection 2 review, where it was new."
 community:
   places:
     - type: Support
@@ -102,8 +112,8 @@ A recreation of the Siemens Sitral transistor EQ, with variable low and high pas
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
 - Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
 
@@ -111,3 +121,4 @@ A recreation of the Siemens Sitral transistor EQ, with variable low and high pas
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

@@ -82,6 +82,11 @@ mentions:
     url: https://www.soundonsound.com/reviews/arturia-rev-ocean
     date: "2026-08"
     note: "Review of the reverb."
+  - outlet: "MusicTech"
+    title: "I’ve finally found a unique reverb in Arturia Rev Ocean"
+    url: https://musictech.com/reviews/plug-ins/arturia-rev-ocean-review/
+    date: "2026-07"
+    note: "Review: finds it a distinctive reverb with extra processing stages."
 community:
   places:
     - type: Support
@@ -123,3 +128,4 @@ A reverb built on a feedback delay network, aimed at smooth tails and vast, flui
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

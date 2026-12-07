@@ -82,6 +82,11 @@ mentions:
     url: https://www.soundonsound.com/reviews/arturia-dist-coldfire
     date: "2022-10"
     note: "Review of the dual distortion."
+  - outlet: "Gearnews"
+    title: "Arturia Dist Coldfire - French distortion factory"
+    url: https://www.gearnews.com/arturia-dist-coldfire-review-distortion-plugin/
+    date: "2022-08"
+    note: "Review: enthusiastic about the dual engines and modulation."
 community:
   places:
     - type: Support
@@ -123,3 +128,4 @@ A dual-engine distortion with an energetic interface and over 150 presets. Twist
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad
