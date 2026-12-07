@@ -43,7 +43,15 @@ links:
     url: https://www.toontrack.com/product/ezdrummer-3/
   - label: "Release notes"
     url: https://www.toontrack.com/release-notes/ezdrummer-3/
-images: []
+images:
+  - src: /images/tools/toontrack-ezdrummer-3/ui-1.webp
+    alt: "EZdrummer 3 with the Main Room kit, the drums and mixer preset menu open, and the Song Creator track of groove blocks below"
+    source: "Image: Toontrack"
+    permission: "official site, https://www.toontrack.com/product/ezdrummer-3/ (preset menu image), downloaded 2026-12-07"
+  - src: /images/tools/toontrack-ezdrummer-3/ui-2.webp
+    alt: "EZdrummer 3 with the Bright Room kit and the Toontrack preset submenu (hard and heavy, big and solid, subtle and acoustic)"
+    source: "Image: Toontrack"
+    permission: "official site, https://www.toontrack.com/product/ezdrummer-3/ (preset menu image), downloaded 2026-12-07"
 demos:
   - title: "EZdrummer 3 – Drum Software for Songwriters"
     youtube_id: "yhD6Eu5XDyY"
@@ -132,7 +140,7 @@ A drum instrument for songwriters: seven acoustic kits recorded at Hansa Studios
 - versatile → not on the Feels list (kits "from mellow and acoustic to bright, loud hard and heavy")
 
 ## Missing / to check
-- Images: none yet. Toontrack's interface screenshots (e.g. `ItAllStartsWithAnIdea_Interface-1536x1148.jpg`) are served from **cdn.toontrack.com**, which is still blocked here.
+- Images: two partial interface crops (kit view plus preset menu) from Toontrack's product page. The page's full-interface image is a photo with a person and a laptop, so it wasn't used; a full-window screenshot from Toontrack's press area would be better.
 - Used by, version unclear (not counted): Andy Sneap programmed demo drums for Judas Priest's Invincible Shield in "Toontrack's EZdrummer and Superior Drummer" (Sound On Sound Inside Track); Dave Lockwood used "EZdrummer" in SOS "Man vs Drum Machine". Neither names version 3.
 - Mentions: MusicTech's launch guide and buyer's guide seen only as search results (musictech.com not reachable). Gearnews launch news not tried.
 - Reddit: not searchable from this session; sentiment not recorded.

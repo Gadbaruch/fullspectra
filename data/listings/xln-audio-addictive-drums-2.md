@@ -45,7 +45,15 @@ links:
     url: https://www.xlnaudio.com/release_notes
   - label: "What's new in version 2.5"
     url: https://www.xlnaudio.com/blog/whats-new-in-addictive-drums-2-version-2-5
-images: []
+images:
+  - src: /images/tools/xln-audio-addictive-drums-2/ui-1.webp
+    alt: "Addictive Drums 2.5 Explore view: a drum kit in a wood-panelled room with the preset list and kit-piece knobs, with the Edit and mixer views behind it"
+    source: "Image: XLN Audio"
+    permission: "official site, https://www.xlnaudio.com/products/addictive_drums_2 (2.5 GUI image), downloaded 2026-12-07"
+  - src: /images/tools/xln-audio-addictive-drums-2/ui-2.webp
+    alt: "Addictive Drums 2.5 Edit view for the kick: tone designer, volume envelope, insert effects (EQ, compressor, tape, distortion) and the channel mixer"
+    source: "Image: XLN Audio"
+    permission: "official site, https://www.xlnaudio.com/products/addictive_drums_2 (FX edit feature image), downloaded 2026-12-07"
 demos:
   - title: "This is Addictive Drums 2"
     youtube_id: "Sc8vdKgS4p0"
@@ -132,7 +140,7 @@ A drum instrument built around multi-sampled acoustic kits, mix-ready presets an
 - mix-ready → not on the Feels list; a quality-leaning claim, probably leave out
 
 ## Missing / to check
-- Images: none yet. XLN's own interface screenshots (2.5 GUI, e.g. `pages/addictive_drums/2.5/addictive-drums-2-gui-lockup-1352px-2x.png` and `features/fx-edit-01-904px-2x.jpg`) are served from **assets.xlnaudio.com**, which is still blocked here. Plugin Boutique's screenshots were not used: it's a reseller (hard rule), and they show the pre-2.5 interface anyway.
+- Images: two 2.5 interface images from XLN's own page (assets.xlnaudio.com). Plugin Boutique's screenshots were not used (reseller).
 - Used by, version unclear (not counted): Jochem van der Saag programmed the drums on a David Foster-produced album "using the Addictive Drums plug-in" (Sound On Sound, Secrets of the Mix Engineers); the producer of Lukas Graham's "7 Years" used "Abbey Road '70s Drummer and Addictive Drums" (SOS Inside Track); Andrew Hung's 2021 album Devastations used "XLN Audio's Addictive Drums" (MusicRadar, 23 Jun 2021); Jagz Kooner (MusicRadar, 2013, v1 era) and Ari Levine (SOS, Bruno Mars era) also name "Addictive Drums". None states version 2; a curator could decide whether the family name is enough.
 - Carrtoons and Wendel Patrick are also quoted on the XLN page; left out to keep the list to the most notable names.
 - Mentions: MusicTech's "Addictive Drums 2 vs EZdrummer 3 vs Superior Drummer 3" buyer's guide and Gearnews' 2.5 news were seen only as search results (musictech.com not reachable; Gearnews not tried). rekkerd.org returned 403.

@@ -1499,9 +1499,10 @@ sonic-republic:
   name: Sonic Republic
   site: https://www.sonicrepublic.net/
   kind: indie
-  about: Maker of Pluginize!, a macOS plugin manager with per-bundle control of Waves and UAD plugins.
-  checked: false
-  source: https://www.kvraudio.com/product/pluginize-by-sonic-republic
+  size: solo
+  about: Independent macOS software studio started by a producer; Pluginize!, a plugin manager with per-bundle control of Waves and UAD plugins, is its first release.
+  checked: true
+  source: https://www.sonicrepublic.net/press-kit/
 
 xln-audio:
   name: XLN Audio
@@ -1530,3 +1531,32 @@ manda-audio:
   about: Daniel Mitschang-Manda's company; makes the free MT Power DrumKit 2.
   checked: false
   source: https://www.powerdrumkit.com/legal-notice.php
+
+izotope:
+  name: iZotope
+  site: https://www.izotope.com/
+  kind: company
+  founded: 2001
+  based: Cambridge, Massachusetts, USA
+  about: Makes Ozone, RX, Neutron and Nectar; part of Native Instruments since 2023.
+  checked: false
+  source: https://www.izotope.com/
+
+landr:
+  name: LANDR
+  site: https://www.landr.com/
+  kind: company
+  based: Montreal, Canada
+  about: Formerly MixGenius; online AI mastering, distribution and plug-ins; owns Reason Studios since 2025.
+  checked: false
+  source: https://www.landr.com/
+
+endel:
+  name: Endel
+  site: https://endel.io/
+  kind: startup
+  founded: 2018
+  based: Berlin, Germany
+  about: Endel Sound GmbH, a sound wellness company making adaptive, generated soundscapes.
+  checked: false
+  source: https://endel.io/
