@@ -690,6 +690,16 @@ lmms-community:
   about: Open-source DAW, originally Linux MultiMedia Studio.
   checked: false
 
+lukas-oppenheimer:
+  name: Lukas Oppenheimer
+  site: https://aquirosa.com/
+  kind: indie
+  based: Kaiserslautern, Germany
+  size: solo
+  about: Computer-music artist and coder; makes the aquirosa spectral plug-in.
+  checked: false
+  source: https://aquirosa.com/impressum
+
 m-a-p-and-hkust-with-partners:
   name: M-A-P and HKUST, with partners
   site: https://map-yue2.github.io/
@@ -1183,6 +1193,15 @@ tildearrow-and-contributors:
   kind: open-source
   about: Furnace, the open-source chiptune tracker.
   checked: false
+
+tim-exile:
+  name: Tim Exile
+  site: https://www.timexile.com/
+  kind: indie
+  based: London, UK
+  about: Musician and instrument builder; ex-Native Instruments collaborator and Endlesss founder, now making Finalist and Karst.
+  checked: false
+  source: https://www.timexile.com/finalist
 
 timo-hoogland:
   name: Timo Hoogland

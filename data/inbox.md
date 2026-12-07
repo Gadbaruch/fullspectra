@@ -7,9 +7,11 @@ once it's handled.
 
 ## To process
 
-- 2026-12-07 — https://aquirosa.com/
-- 2026-12-07 — https://www.timexile.com/everything-bundle — Tim Exile bundle page; probably several separate listings (one per product), not one listing for the bundle
-
 ## Done
 
+- 2026-12-07 — https://aquirosa.com/ → `aquirosa` (draft)
+- 2026-12-07 — https://www.timexile.com/everything-bundle → `tim-exile-finalist`, `tim-exile-karst` (drafts)
+
 ## Skipped
+
+- 2026-12-07 — Tim Exile bundle: SLOO, SLOR, Scapeshift, PTNSHIFT, FLOWS, S L O W — only run inside Reaktor / Reaktor Player (single-host add-on rule)
