@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "F6 Floating-Band Dynamic EQ"
 slug: waves-f6-floating-band-dynamic-eq
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Six floating bands, each with its own EQ plus compression or expansion."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Mid-side processing, sidechain and a real-time analyser."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Surgical dynamic EQ that only acts when needed."
@@ -117,3 +122,4 @@ A six-band dynamic EQ: each floating parametric band has its own EQ plus compres
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Equalizers')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

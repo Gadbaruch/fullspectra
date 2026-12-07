@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Smooth Operator Pro
 slug: baby-audio-smooth-operator-pro
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "Pro launch (April 2025); later updates not dated. Original Smooth Operator v1 dates from about 2021."
 added: 2026-12-07
+differentiators:
+  - text: "Set a target curve with EQ nodes, and it cuts mud, masking and harsh resonances only when and where they build up."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Works across the whole spectrum at once, or per band for surgical fixes."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Removes resonances only when and where they occur."
@@ -136,3 +141,4 @@ A dynamic resonance suppressor and spectral balancer: set a target curve with EQ
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.

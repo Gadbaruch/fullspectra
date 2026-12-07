@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Filter M12"
 slug: arturia-filter-m12
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.8.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The only Oberheim Matrix-12 filter on this shelf, with its many filter modes."
+    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, native-instruments-solid-eq, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter]
+  - text: "Built for deep creative filtering with modulation, not mix EQ."
+    vs: *peers
 keywords:
   - k: warm
     why: "Analog filter colour."
@@ -119,3 +124,4 @@ The Oberheim Matrix-12 filter as an effect, with its many modes and modulation. 
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.
