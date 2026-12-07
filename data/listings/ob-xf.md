@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://surge-synth-team.org/ob-xf/
 stores: []
 links:
@@ -110,3 +111,4 @@ A free, open-source virtual analog polysynth inspired by Oberheim's OB-X, carryi
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Analog-style: official page "inspired by the venerable Oberheim OB-X" (virtual analog synthesizer on the panel).
+- 2026-12-07 approved by Gad ("approve all")

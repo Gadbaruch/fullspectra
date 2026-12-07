@@ -28,10 +28,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/products/nerve
 stores: []
 links:
@@ -118,3 +119,4 @@ A drum machine plug-in for building beats from your own samples or its 2 GB fact
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).
+- 2026-12-07 approved by Gad ("approve all")

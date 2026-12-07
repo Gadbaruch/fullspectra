@@ -28,10 +28,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/products/cthulhu
 stores: []
 links:
@@ -107,3 +108,4 @@ A MIDI plug-in with two halves: a chord memoriser that plays full chords from si
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under MIDI tools: Xfer calls it "The Chord and Arp Monster. VST MIDI-FX Plug-In".
+- 2026-12-07 approved by Gad ("approve all")

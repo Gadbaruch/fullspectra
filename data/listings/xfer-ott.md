@@ -28,10 +28,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/freeware
 stores: []
 links:
@@ -122,3 +123,4 @@ A free three-band multiband compressor that pushes quiet detail up and loud peak
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
+- 2026-12-07 approved by Gad ("approve all")

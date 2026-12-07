@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://stochas.org/
 stores: []
 links:
@@ -114,3 +115,4 @@ A free, open-source step sequencer where every note can have a probability: whet
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".
+- 2026-12-07 approved by Gad ("approve all")

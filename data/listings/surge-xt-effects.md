@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://surge-synth-team.org/surge-xt/
 stores: []
 links:
@@ -85,3 +86,4 @@ The effects section of Surge XT as its own plug-in, installed alongside the synt
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Multi-FX: one plug-in giving access to Surge XT's full effect list.
+- 2026-12-07 approved by Gad ("approve all")

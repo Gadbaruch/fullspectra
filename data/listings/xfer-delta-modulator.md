@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/freeware
 stores: []
 links:
@@ -86,3 +87,4 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.
+- 2026-12-07 approved by Gad ("approve all")

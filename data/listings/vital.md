@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://vital.audio/
 stores: []
 links:
@@ -147,3 +148,4 @@ A spectral-warping wavetable synth: besides the usual wavetable morphing, it ben
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Vital Audio), requested by Gad. Filed under Wavetable: vital.audio title "Spectral warping wavetable synth".
+- 2026-12-07 approved by Gad ("approve all")

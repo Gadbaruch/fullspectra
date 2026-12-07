@@ -28,10 +28,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/products/lfo-tool
 stores: []
 links:
@@ -108,3 +109,4 @@ A drawable LFO that shapes volume, filter cutoff, resonance and pan in time with
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: Xfer's description "Powerful LFO Shaping" of volume, filter and pan.
+- 2026-12-07 approved by Gad ("approve all")

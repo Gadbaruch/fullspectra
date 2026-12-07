@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/freeware
 stores: []
 links:
@@ -96,3 +97,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: chorus-style spatial expander (BPB / rekkerd descriptions; Xfer's page lists name only).
+- 2026-12-07 approved by Gad ("approve all")

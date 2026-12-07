@@ -28,10 +28,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://xferrecords.com/products/serum-2
 stores: []
 links:
@@ -174,3 +175,4 @@ Serum 2 is the second generation of Xfer's synth: still built around visual, dra
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Hybrid: Xfer's product title "Advanced Hybrid Synthesizer".
+- 2026-12-07 approved by Gad ("approve all")

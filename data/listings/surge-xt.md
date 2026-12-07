@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://surge-synth-team.org/surge-xt/
 stores: []
 links:
@@ -148,3 +149,4 @@ A free, open-source hybrid synth with two full layers per patch, each with three
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Hybrid: official page "Synthesis method: Subtractive hybrid"; GitHub "hybrid synthesizer".
+- 2026-12-07 approved by Gad ("approve all")
