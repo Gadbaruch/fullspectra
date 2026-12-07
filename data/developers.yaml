@@ -1560,3 +1560,72 @@ endel:
   about: Endel Sound GmbH, a sound wellness company making adaptive, generated soundscapes.
   checked: false
   source: https://endel.io/
+
+vienna-symphonic-library:
+  name: Vienna Symphonic Library
+  site: https://www.vsl.co.at/
+  kind: company
+  about: Orchestral sample libraries and the Synchron Player, recorded on Synchron Stage Vienna.
+  checked: false
+  source: https://www.vsl.co.at/products/synchron/woodwinds
+
+orchestral-tools:
+  name: Orchestral Tools
+  site: https://www.orchestraltools.com/
+  kind: company
+  about: Makes the Berlin Series orchestral libraries and the free SINE player; trades as OT Distribution GmbH & Co KG.
+  checked: false
+  source: https://www.orchestraltools.com/berlin-percussion
+
+floppy-club:
+  name: Floppy Club
+  site: http://rytmos.club
+  kind: indie
+  based: Denmark
+  size: small
+  about: Studio of musicians Asger Strandby and Niels Böttcher; made Rytmos, a 2024 Apple Design Award winner for Interaction.
+  checked: false
+  source: https://developer.apple.com/news/?id=34m9vbvv
+
+sven-ahlgrimm:
+  name: Sven Ahlgrimm
+  site: https://www.oddada.com/
+  kind: indie
+  about: Developer and publisher of the music game ODDADA, made with Mathilde Hoffmann.
+  checked: false
+  source: https://store.steampowered.com/app/1627870/ODDADA/
+
+moog-music:
+  name: Moog Music
+  site: https://www.moogmusic.com/
+  kind: company
+  based: Asheville, North Carolina, USA
+  about: The synthesizer maker; also makes the Animoog apps.
+  checked: false
+  source: https://www.moogmusic.com/
+
+42tones:
+  name: 42tones
+  site: https://www.42tones.com/
+  kind: indie
+  about: Developer and publisher of SynthVR, a modular synth for VR.
+  checked: false
+  source: https://store.steampowered.com/app/1517890/SynthVR/
+
+google-arts-culture:
+  name: Google Arts & Culture
+  site: https://artsandculture.google.com/
+  kind: company
+  size: large
+  about: Google's cultural platform; published Blob Opera with artist David Li.
+  checked: false
+  source: https://experiments.withgoogle.com/blob-opera
+
+alex-bainter:
+  name: Alex Bainter
+  site: https://generative.fm/
+  kind: indie
+  size: solo
+  about: Musician and web developer who created Generative.fm in 2018 and composes its generators.
+  checked: false
+  source: https://docs.generative.fm/docs/introduction
