@@ -15,30 +15,30 @@ Images: developer sites or official store pages only, converted to WebP, credite
 
 | Listing | Slug | Status |
 |---|---|---|
-| Ableton Live | ableton-live | todo |
-| Logic Pro (Mac + iPad) | apple-logic-pro | todo |
-| GarageBand (Mac + iOS) | apple-garageband | todo |
-| FL Studio | image-line-fl-studio | todo |
-| Bitwig Studio | bitwig-studio | todo |
-| Cubase | steinberg-cubase | todo |
-| Nuendo | steinberg-nuendo | todo |
-| Cubasis | steinberg-cubasis | todo |
-| Pro Tools | avid-pro-tools | todo |
-| Fender Studio Pro (formerly Studio One) | fender-studio-pro | todo |
-| Reaper | cockos-reaper | todo |
-| Reason | reason-studios-reason | todo |
-| Ardour | ardour | todo |
-| Mixbus | harrison-mixbus | todo |
-| LMMS | lmms | todo |
-| Cakewalk Sonar | bandlab-cakewalk-sonar | todo |
-| Digital Performer | motu-digital-performer | todo |
-| LUNA | universal-audio-luna | todo |
-| Waveform | tracktion-waveform | todo |
-| Mixcraft | acoustica-mixcraft | todo |
-| n-Track Studio | n-track-studio | todo |
-| MuLab | mutools-mulab | todo |
-| NanoStudio 2 | blip-interactive-nanostudio-2 | todo |
-| Audio Evolution Mobile Studio | extreamsd-audio-evolution-mobile | todo |
+| Ableton Live | ableton-live | drafted |
+| Logic Pro (Mac + iPad) | apple-logic-pro | drafted |
+| GarageBand (Mac + iOS) | apple-garageband | drafted |
+| FL Studio | image-line-fl-studio | drafted |
+| Bitwig Studio | bitwig-studio | drafted |
+| Cubase | steinberg-cubase | drafted |
+| Nuendo | steinberg-nuendo | drafted |
+| Cubasis | steinberg-cubasis | drafted |
+| Pro Tools | avid-pro-tools | drafted |
+| Fender Studio Pro (formerly Studio One) | fender-studio-pro | drafted |
+| Reaper | cockos-reaper | drafted |
+| Reason | reason-studios-reason | drafted |
+| Ardour | ardour | drafted |
+| Mixbus | harrison-mixbus | drafted |
+| LMMS | lmms | drafted |
+| Cakewalk Sonar | bandlab-cakewalk-sonar | drafted |
+| Digital Performer | motu-digital-performer | drafted |
+| LUNA | universal-audio-luna | drafted |
+| Waveform | tracktion-waveform | drafted |
+| Mixcraft | acoustica-mixcraft | drafted |
+| n-Track Studio | n-track-studio | drafted |
+| MuLab | mutools-mulab | drafted |
+| NanoStudio 2 | blip-interactive-nanostudio-2 | skipped: site certificate broken, not found on the US App Store |
+| Audio Evolution Mobile Studio | extreamsd-audio-evolution-mobile | drafted |
 
 ## New & experimental (`workstations/new-experimental`)
 
@@ -89,7 +89,7 @@ Images: developer sites or official store pages only, converted to WebP, credite
 - Taxonomy proposals go to the final report, not into `data/taxonomy.json`.
 
 ## Progress
-- [ ] full-daws
+- [x] full-daws (23 drafts; NanoStudio 2 skipped)
 - [ ] new-experimental
 - [ ] browser-daws
 - [ ] plugin-hosts
