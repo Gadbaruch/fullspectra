@@ -28,10 +28,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.soundtoys.com/product/panman/
 stores: []
 links:
@@ -136,3 +137,4 @@ A rhythmic auto-panner modelled partly on obscure hardware panners like the Span
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Rhythmic Auto Panner")
+- 2026-12-07 approved by Gad

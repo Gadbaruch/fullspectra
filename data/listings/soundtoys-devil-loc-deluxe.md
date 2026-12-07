@@ -28,10 +28,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.soundtoys.com/product/devil-loc-deluxe/
 stores: []
 links:
@@ -140,3 +141,4 @@ An extreme compressor modelled on the Shure Level-Loc, a 1960s podium-mic limite
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/dynamics: soundtoys.com product page subtitle and description ("Audio Level Destroyer: aggressive compressor for drums")
+- 2026-12-07 approved by Gad

@@ -28,10 +28,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.soundtoys.com/product/microshift/
 stores: []
 links:
@@ -151,3 +152,4 @@ A stereo widener built on the classic studio trick of detuning and delaying each
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Make It Wide: classic stereo widening trick")
+- 2026-12-07 approved by Gad
