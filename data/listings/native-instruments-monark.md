@@ -27,7 +27,7 @@ keywords:
   - k: aggressive
     why: "Fat basses and screaming leads from a self-oscillating filter."
 tags: [emulation]
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: draft
@@ -94,7 +94,10 @@ community:
       url: https://www.instagram.com/nativeinstruments
     - label: Facebook
       url: https://www.facebook.com/NativeInstruments
-used_by: []
+used_by:
+  - who: "Objekt (TJ Hertz, producer)"
+    what: "Names the Monark VST among the NI tools he uses a lot. (MusicRadar interview, Aug 2022)."
+    source_url: https://www.musicradar.com/news/objekt-interview-1
 ---
 
 ## Summary
