@@ -1696,7 +1696,7 @@ madrona-labs:
   kind: indie
   founded: 2008
   size: small
-  about: Randy Jones's software instrument company: Aalto, Kaivo, Virta and Sumu.
+  about: "Randy Jones's software instrument company: Aalto, Kaivo, Virta and Sumu."
   checked: false
   source: https://madronalabs.com/about
 
