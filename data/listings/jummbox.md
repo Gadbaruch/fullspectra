@@ -88,7 +88,7 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- chiptune: new; not in the shared Feels list (also used by `beepbox`, `furnace`, `milkytracker`, `openmpt`, `lmms`).
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - Images: no official interface screenshot on jummb.us or in the GitHub README, so Gad asked for a screenshot of the app (7 Dec 2026). It shows the editor with a short melody the agent clicked in; the instrument (choir soprano) is the editor's random default. Replace with an official image if one appears.
@@ -103,3 +103,4 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 - 2026-12-07 demos oEmbed-checked.
 - 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.

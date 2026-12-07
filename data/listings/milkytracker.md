@@ -3,7 +3,7 @@ schema_version: 12
 name: "MilkyTracker"
 slug: milkytracker
 developer: MilkyTracker team
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS and Linux, plus many older and niche platforms (e.g. AmigaOS 4)"
 formats: [Standalone]
@@ -18,8 +18,8 @@ last_update: "2024-11"
 last_update_note: "v1.05.01 (28 Nov 2024, GitHub); 1.05 \"MilkySynth edition\" released 25 Nov 2024"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "Recreates the FastTracker II workflow and XM/MOD formats."
+  - k: vintage
+    why: "Recreates the FastTracker II look and workflow."
   - k: chiptune
     why: "A classic tool for module and chip-style music."
   - k: minimal
@@ -74,7 +74,7 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker, chiptune: new; not in the Workstations feels set.
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - Licence: COPYING says GPL v3 for MilkyTracker, New-BSD for the Milkyplay library.
@@ -87,3 +87,5 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: milkytracker.org presents it as an open-source tracker
 - 2026-12-07 image from milkytracker.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.

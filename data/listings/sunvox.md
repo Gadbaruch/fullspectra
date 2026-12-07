@@ -4,7 +4,7 @@ name: "SunVox"
 slug: sunvox
 developer: Alexander Zolotov (WarmPlace)
 developer_note: "Independent developer (NightRadio); also makes Virtual ANS and PixiTracker"
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows, macOS, Linux, iOS, Android]
 platforms_note: "Windows, macOS, Linux (also old devices such as Windows CE), iOS and Android · Android purchases through Google Play are restricted for Russian-registered developers; the site offers workarounds"
 formats: [Standalone]
@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: modular
     why: "Synths and effects are built by wiring modules together."
-  - k: tracker
-    why: "Patterns are written in tracker style and placed on a timeline."
+  - k: lightweight
+    why: "Small and fast; runs on phones and old handhelds as well as desktops."
   - k: experimental
     why: "Made for electronic music experiments and new sounds, on almost any device."
 industry_use: none found
@@ -74,10 +74,10 @@ A small, fast modular synthesizer joined to a tracker-style pattern sequencer, m
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker: new (see Renoise).
 - experimental: from the developer's own description ("electronic music experiments").
 
 ## Missing / to check
+- Shelf: filed under Trackers; it is equally a modular synth (the developer: a "modular synthesizer with pattern-based sequencer (tracker)"). Alternatives: New & experimental or Modular patching.
 - first_release: around 2008; not verified.
 - Android price and availability (Google Play restrictions) not checked.
 - Images are small (440 px).
@@ -88,3 +88,4 @@ A small, fast modular synthesizer joined to a tracker-style pattern sequencer, m
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: warmplace.ru calls it "a small, fast and powerful modular synthesizer with a pattern-based sequencer (tracker)"
 - 2026-12-07 images from warmplace.ru; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `lightweight` from the listing's own text.
