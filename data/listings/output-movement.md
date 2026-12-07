@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/movement
 stores: []
 links:
@@ -135,3 +136,4 @@ A rhythmic multi-effect: four tempo-synced rhythm engines (LFO, step sequencer, 
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/modulation: Output's description ('add extreme effects… rhythm engines', modulation of any parameter); Multi-FX noted as alternative
+- 2026-12-07 approved by Gad ("approve the Output listings")

@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/arcade
 stores: []
 links:
@@ -151,3 +152,4 @@ A subscription sampler plugin with a cloud library of royalty-free loops, one-sh
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's product page ('playable sampler and instruments plugin') and own-sample kits
+- 2026-12-07 approved by Gad ("approve the Output listings")

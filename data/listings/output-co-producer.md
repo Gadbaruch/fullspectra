@@ -29,10 +29,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/co-producer
 stores: []
 links:
@@ -145,3 +146,4 @@ A plugin for the master bus that listens to your session, works out its key, rhy
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under utilities/sample-management: Output's description ('finds samples that fit your track') — a sample finder, not an instrument or effect
+- 2026-12-07 approved by Gad ("approve the Output listings")

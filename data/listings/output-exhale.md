@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/exhale
 stores: []
 links:
@@ -122,3 +123,4 @@ A Kontakt vocal instrument: session singers, band leaders and choirs recorded an
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/vocals-choirs: Output's description ('modern vocal engine', recorded singers and choirs)
+- 2026-12-07 approved by Gad ("approve the Output listings")

@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/creator
 stores: []
 links:
@@ -103,3 +104,4 @@ A standalone desktop app for sketching songs: record a vocal, guitar or piano, t
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under workstations/new-experimental: Output calls it a 'music creation desktop app' with recording, arranging and stem export
+- 2026-12-07 approved by Gad ("approve the Output listings")

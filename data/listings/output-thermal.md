@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/thermal
 stores: []
 links:
@@ -146,3 +147,4 @@ A multi-stage distortion plugin with 15+ distortion types, band splitting, mid-s
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/saturation-distortion: Output calls it an 'Interactive Distortion Plugin' (product page, shop section 'Output FX Plugins')
+- 2026-12-07 approved by Gad ("approve the Output listings")

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://output.com/products/rev-x-loops
 stores: []
 links:
@@ -112,3 +113,4 @@ A Kontakt loop instrument: 21 banks of reversed, heavily produced loops (drums, 
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's description ('reverse loops' in the Rev Loops engine, key and tempo locked)
+- 2026-12-07 approved by Gad ("approve the Output listings")
