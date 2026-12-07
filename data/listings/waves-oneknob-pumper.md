@@ -23,8 +23,8 @@ keywords:
     why: "Breathing, pumping movement."
   - k: bright
     why: "Clears space for kicks."
-  - k: playful
-    why: "Instant EDM-style pumping."
+  - k: cold
+    why: "Mechanical, tempo-locked pumping typical of electronic music."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -92,7 +92,7 @@ A one-knob ducking effect that simulates sidechain compression in time with the 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- playful: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2014-11 (first web-archive capture of the current waves.com product page); launch news not found

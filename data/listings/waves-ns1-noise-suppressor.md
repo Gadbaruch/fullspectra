@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Suppresses background noise around speech."
-  - k: minimal
-    why: "A single control."
+  - k: bright
+    why: "Pulls background noise down so speech sits clearer."
   - k: cold
     why: "Clinical cleanup when pushed."
 industry_use: "none found"
@@ -104,7 +104,7 @@ A one-fader noise suppressor for voice that analyses the signal in real time and
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- minimal: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: filed under Pitch & vocal (voice clean-up).
