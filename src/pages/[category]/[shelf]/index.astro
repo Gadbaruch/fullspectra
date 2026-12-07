@@ -14,12 +14,14 @@ const all = await getListings();
 const items = under(all, c, s);
 const ctx = { category: c, shelf: s };
 const intro = introFor(ctx);
+// Sub-shelf tiles: only those with at least one tool.
+const tiles = s.sub_shelves.map((x) => ({ x, n: under(all, c, s, x).length })).filter((t) => t.n > 0);
 ---
 <Base title={`${s.name} · ${c.name}`} description={intro} ctx={ctx}>
   <PageHead ctx={ctx} title={s.name} intro={intro} />
-  {s.sub_shelves.length > 0 && (
+  {tiles.length > 0 && (
     <div class="grid-tiles">
-      {s.sub_shelves.map((x) => <SubShelfTile url={href.sub(c, s, x)} name={x.name} desc={x.description} count={countLabel(under(all, c, s, x).length)} />)}
+      {tiles.map(({ x, n }) => <SubShelfTile url={href.sub(c, s, x)} name={x.name} desc={x.description} count={countLabel(n)} />)}
     </div>
   )}
   <ShelfList items={items} category={c} />
