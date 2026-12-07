@@ -46,7 +46,7 @@ If anything here conflicts with the brief, follow the brief and tell me.
 ### Phase 4 — Search, feed, polish
 - Pagefind search (tools, developers, keywords).
 - Keyword pages: results grouped by category.
-- New & weird feed (sorted by date added; RSS).
+- ~~New & weird feed (sorted by date added; RSS).~~ Removed by Gad on 7 Dec 2026, may return later (see DECISIONS.md).
 - Newsletter signup behind an adapter (provider TBD).
 - SEO: clean URLs, metadata, Open Graph images, sitemap. Accessibility pass (WCAG 2.1 AA; thin type needs contrast checks). Core Web Vitals.
 

@@ -52,3 +52,4 @@ Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided
 - **Category cards:** no inner frame around the card image; the card is the frame (Gad).
 - **Currencies:** USD/EUR switch in the header, remembered in localStorage, default EUR for eurozone browser locales. Listings keep `price_usd` and may add official `price_eur`; missing euro prices show as a "≈€" estimate (fixed rate in `src/lib/currency.ts`). Filters and sorting use the chosen currency.
 - **List prices only.** Sale prices change too often to curate by hand; automating them is a later, separate piece of work.
+- **New & weird removed for now** (Gad): `/new/` page, its RSS feed, header link and sitemap entry are gone; the newsletter copy no longer uses the name. `new` stays a reserved slug so the page can come back (restore from git: `src/pages/new/`).
