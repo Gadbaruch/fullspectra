@@ -12,7 +12,7 @@ State on 7 Dec 2026: Live 12 is the shipping version (12.4.x); Live 13 is on pre
 ## How Live-only devices are recorded
 The schema has no "runs inside Live" format. Following the Reaktor Spark precedent (a Reaktor ensemble lists its host's formats), Live devices get `formats: [Standalone]` (Live itself is a standalone app), `platforms: [macOS, Windows]`, and a `platforms_note` that starts "Runs only inside Ableton Live". Price = the cheapest Live edition that includes the device (`price_note` names the editions). Proposed schema/format change for Gad: a "Host-only" / "Live device" format value.
 
-## Listable (14)
+## Listable (16)
 
 | Listing | Category | Why it's listable |
 |---|---|---|
@@ -30,9 +30,11 @@ The schema has no "runs inside Live" format. Following the Reaktor Spark precede
 | Hybrid Reverb | effects/reverb | Convolution + algorithmic reverb, Suite |
 | Echo | effects/delay | Modulation delay with tape/analog character, Suite |
 | Sampler | instruments/sample-based/samplers | Multisampling instrument, Suite |
+| Granulator III | instruments/sample-based/granular | Max for Live: **exception approved by Gad, 7 Dec 2026**. Robert Henke's granular synth, Suite |
+| Inspired by Nature | instruments/experimental | Max for Live: **exception approved by Gad, 7 Dec 2026**. Seven physics-driven devices with Dillon Bastan, one listing for the pack, Suite |
 
 ## Out of scope (flag, don't list)
-- **Max for Live devices** (brief: "patches/devices for Max for Live" are out): Granulator III, Inspired by Nature, CV Tools, PitchLoop89, Looplet, Expressive Chords, Classic Dynamics & EQ by Softube, Surround Panner, Bass, Poli, Drum Synth collection, Generators by Iftah, MIDI Tools by Philip Meyer. Granulator III and Inspired by Nature are the obvious candidates if Gad wants an exception.
+- **Max for Live devices** (brief: "patches/devices for Max for Live" are out): CV Tools, PitchLoop89, Looplet, Expressive Chords, Classic Dynamics & EQ by Softube, Surround Panner, Bass, Poli, Drum Synth collection, Generators by Iftah, MIDI Tools by Philip Meyer. (Granulator III and Inspired by Nature listed as exceptions, see above.)
 - **Sample and preset packs**: Electric Keyboards, Drum Booth, Lost and Found, Brass Quartet, Latin Percussion, Drone Lab, Beat Tools.
 - **Hardware**: Push, Move (and their standalone firmware).
 - **Services and learning sites without a tool**: Ableton Cloud (Note-to-Live sync), Making Music (book/site), Live Lite (an edition of Live).
@@ -53,5 +55,8 @@ The schema has no "runs inside Live" format. Following the Reaktor Spark precede
 - [x] Hybrid Reverb
 - [x] Echo
 - [x] Sampler
+- [x] Granulator III
+- [x] Inspired by Nature
 
 All 14 drafted 7 Dec 2026; `npm run build` passes (warnings only for 2 pending keywords).
+Granulator III and Inspired by Nature added 7 Dec 2026 as approved scope exceptions.
