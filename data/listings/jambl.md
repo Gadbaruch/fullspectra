@@ -21,8 +21,6 @@ added: 2026-12-06
 keywords:
   - k: playful
     why: Gesture- and tap-based, designed to feel like play.
-  - k: beginner-friendly
-    why: No theory or experience needed.
   - k: loop-based
     why: Built around a smart looper system.
   - k: scale-locked
@@ -109,3 +107,4 @@ A mobile beat-making app where you tap and swipe to build loops, and its engine 
 - 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site; no Discord or forum found.
 - 2026-12-06 schema v7 check: not in Instruments, no change.
 - 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/live-looping; disclosure line made public (conflict: Gad founded Jambl). schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-07 keyword beginner-friendly removed (Gad): ease of use is the Level filter's job (difficulty: beginner), and playful was already there.
