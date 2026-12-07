@@ -7,18 +7,18 @@ developer_note: "Italy; also makes the SWAM solo strings and woodwinds and Camel
 category: instruments/real-instruments/winds
 instrument: [brass]
 platforms: [macOS, Windows, iOS]
-platforms_note: "Fifteen instruments in three products: SWAM Trumpets (trumpets, flugelhorns, piccolo), SWAM Trombones (alto to double bass) and SWAM Horns and Tubas (French horns, euphonium, tubas) · desktop plug-in and standalone · iOS standalone, AUv3 and IAA (per the manual)"
+platforms_note: "Fifteen instruments in three products: SWAM Trumpets (trumpets, flugelhorns, piccolo), SWAM Trombones (alto to double bass) and SWAM Horns and Tubas (French horns, euphonium, tubas) · desktop plug-in and standalone: macOS 10.13–27, Windows 10/11, 64-bit; also VST2, and NKS via VST3 · iOS: one app per instrument, standalone + AUv3 (iOS/iPadOS 15+); the manual also mentions IAA · needs a continuous controller (expression pedal, breath, wind or MPE controller)"
 formats: [VST3, AU, AAX, Standalone, AUv3]
 price_usd: 599
 price_eur: 599
 price_model: paid
-price_note: "Solo Brass bundle €/$599 list on audiomodeling.com (sale price $401.33 seen in search results) · each product (Trumpets, Trombones, Horns and Tubas) €/$249 · trumpets and trombones also in the SWAM Big Band bundle ($599)"
+price_note: "Solo Brass bundle €/$599 on audiomodeling.com (vs €/$747 for the three products separately; 7 Dec 2026) · each product (Trumpets, Trombones, Horns and Tubas) €/$249 · trumpets and trombones also in the SWAM Big Band bundle (€/$599) · iOS: $29.99 per instrument app, or $119.99 each for the Trumpets, Trombones and Horns & Tubas bundles (App Store, 7 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "Each instrument loads like a plug-in, but realistic phrasing needs real-time control of dynamics with a breath controller or expression pedal."
 first_release: "2020"
 first_release_confidence: medium
-last_update: "2026-05"
-last_update_note: "V 3.12.1 on 14 May 2026 (Audio Modeling release notes); 3.12.0 on 28 Apr 2026 added new Ambiente rooms and support above 48 kHz"
+last_update: "2026-12"
+last_update_note: "iOS brass apps V 3.12.4 on 1–2 Dec 2026, after 3.12.3 (8 Oct) and 3.12.2 (16 Sep) (App Store version history: Trumpet, Tenor Trombone, Flugelhorn); desktop release notes last read at V 3.12.1 on 14 May 2026 (search results); 3.12.0 in late Apr 2026 added new Ambiente rooms and support above 48 kHz"
 added: 2026-12-07
 keywords:
   - k: realistic
@@ -35,12 +35,22 @@ backfill_review: none
 curator: Gad
 approved_by: []
 url: https://audiomodeling.com/bundles/swam-solo-brass
-stores: []
+stores:
+  - label: "App Store (SWAM Trumpets Bundle)"
+    url: https://apps.apple.com/us/app-bundle/swam-trumpets-bundle/id1551485041
+  - label: "App Store (SWAM Trombones Bundle)"
+    url: https://apps.apple.com/us/app-bundle/swam-trombones-bundle/id1551485768
+  - label: "App Store (SWAM Horns & Tubas Bundle)"
+    url: https://apps.apple.com/us/app-bundle/swam-horns-tubas-bundle/id1551486332
 links:
   - label: "Developer"
     url: https://audiomodeling.com/
   - label: "SWAM Solo Brass bundle"
     url: https://audiomodeling.com/bundles/swam-solo-brass
+  - label: "SWAM Trumpets"
+    url: https://audiomodeling.com/products/swam-trumpets
+  - label: "SWAM Trombones"
+    url: https://audiomodeling.com/products/swam-trombones
   - label: "SWAM Horns and Tubas"
     url: https://audiomodeling.com/products/swam-horns-and-tubas
   - label: "Manual (v3.8.0)"
@@ -105,11 +115,19 @@ community:
       note: "Audio Modeling Community forum, with SWAM instrument and user-demo categories"
     - type: Discord
       status: official
-      note: "Audio Modeling's vision statement invites readers to its Discord; invite URL not captured"
+      note: "Audio Modeling's vision statement invites readers to its Discord; invite URL not captured (not linked in the audiomodeling.com header or footer, 7 Dec 2026)"
     - type: Facebook group
       status: official
       note: "Knowledge base lists a SWAM Facebook group; URL not captured"
-  channels: []
+  channels:
+    - label: "YouTube"
+      url: https://www.youtube.com/audiomodeling
+    - label: "Instagram"
+      url: https://www.instagram.com/audiomodeling
+    - label: "Facebook"
+      url: https://www.facebook.com/audiomodeling
+    - label: "X"
+      url: https://twitter.com/audiomodeling
 used_by: []
 ---
 
@@ -122,12 +140,13 @@ Fifteen physically modelled solo brass instruments, from piccolo trumpet and flu
 - expressive → suggest: real-time
 
 ## Missing / to check
-- Research tools could only search, not open pages (WebFetch blocked for every host in this session). Facts come from search-result text of the pages linked here; recheck prices and formats directly.
+- Rechecked 7 Dec 2026 against audiomodeling.com (bundle, Trumpets, Trombones, Horns and Tubas, iOS, release-notes index, about pages) and the App Store. Still unread: kb.audiomodeling.com release notes, static.audiomodeling.com manual PDF and community.audiomodeling.com (all blocked for this session), so the desktop version history, the manual link and the forum URL are unconfirmed.
 - Naming: Audio Modeling now sells this as three products plus the "SWAM Solo Brass" bundle; listed here as one entry for the bundle. Decide whether to split into Trumpets / Trombones / Horns and Tubas.
-- Prices disagree across pages (bundle $599 list, $401.33 sale, $747 on an older Trumpets page, $549 at KVR). Using the $599 catalogue list price.
+- Price: audiomodeling.com shows the bundle at €/$599 with €/$747 as the separate-products total, no sale price on 7 Dec 2026. KVR's $549 not rechecked (blocked).
 - first_release: shown at NAMM in Jan 2020 with shipping planned for late February 2020 (KVR report); exact ship date not confirmed.
-- Release notes page lists up to 3.12.1 (May 2026); sibling Woodwinds/Strings had 3.12.x releases in Sep–Oct 2026, so Brass may have a newer one.
-- iOS: manual mentions AUv3/IAA apps; App Store URLs not found in this pass.
+- Desktop release notes (kb.audiomodeling.com, blocked) not reread: the iOS brass apps reached 3.12.4 on 1–2 Dec 2026, so desktop likely has 3.12.2+ too; confirm the desktop date.
+- iOS: App Store copy says standalone + AUv3; IAA only per the manual (not reread). No all-brass bundle on the App Store, only the three family bundles (now in stores).
+- Discord and Facebook group URLs still not captured: audiomodeling.com's footer links only YouTube, Instagram, Facebook page, X and LinkedIn.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Images are from the SWAM Trumpet iPhone app (App Store); desktop screenshots would be better.
 - Used by: dedicated searches found no producer credit. Equipboard and Reddit not checked.
@@ -137,3 +156,4 @@ Fifteen physically modelled solo brass instruments, from piccolo trumpet and flu
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Real instruments › Winds: the manual says the instruments "are based on Physical Modeling technology and do not make use of any samples"; the Trumpets page says they respond in real time to breath, lip tension and valve interaction (search-result text; pages not opened)
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against audiomodeling.com/bundles/swam-solo-brass, /products/swam-trumpets, /products/swam-trombones, /products/swam-horns-and-tubas, /ios, /support/release-notes, /about and the App Store pages for SWAM Trumpet, Tenor Trombone, Flugelhorn and the Trumpets, Trombones, Horns & Tubas and Big Band bundles: price note ($401.33 sale gone; €/$747 separate total; iOS prices), last_update 2026-05 → 2026-12 (iOS 3.12.4), system requirements, VST2/NKS and controller requirement added to platforms_note, three App Store bundle links and Trumpets/Trombones product links added, official YouTube/Instagram/Facebook/X channels added; Trumpets page wording (responds "in real time to breath, lip tension, and valve interaction") now read directly

@@ -182,9 +182,12 @@ audio-modeling:
   name: Audio Modeling
   site: https://audiomodeling.com/
   kind: company
-  based: Italy
-  about: Makers of the SWAM physically modelled instruments.
-  checked: false
+  founded: 2017
+  based: Meda, Italy
+  size: small
+  about: Founded by Stefano Lucato and Emanuele Parravicini; makers of the SWAM physically modelled instruments.
+  checked: true
+  source: https://audiomodeling.com/about
 
 audiotool:
   name: Audiotool
@@ -1364,7 +1367,7 @@ applied-acoustics-systems:
   founded: 1998
   based: Montreal, Canada
   about: Physical-modelling instruments and effects (Chromaphone, Tassman, Multiphonics CV-3).
-  checked: false
+  checked: true
   source: https://www.applied-acoustics.com/about/
 
 audio-damage:
