@@ -101,7 +101,7 @@ used_by: []
 ---
 
 ## Summary
-A delay with mid/side processing, modulation, ducking, distortion and chorus built in. Brainworx stresses that delay-time changes can be automated without clicks, for moving and experimental echoes.
+A delay with mid/side processing and a Mono Maker for the low end, plus modulation, ducking, distortion and chorus built in. Brainworx stresses that delay-time changes can be automated without clicks, for moving and experimental echoes.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

@@ -24,7 +24,7 @@ keywords:
   - k: transparent
     why: "Gentle settings tie a mix together without obvious squashing."
   - k: gritty
-    why: "A drive stage adds saturation before the compressor."
+    why: "XL saturation, transformer and distortion controls add grit."
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -99,7 +99,7 @@ used_by: []
 ---
 
 ## Summary
-A VCA bus compressor modelled on 1980s British console compressors, with Brainworx additions: separate low and high bands that can be compressed independently, sidechain filtering, mix and drive.
+A VCA bus compressor modelled on 1980s British console compressors, with Brainworx additions: low and high bands that can be compressed separately or linked, an emphasis section that tames harsh frequencies before compression, and a tone section with XL saturation, input transformer and distortion controls.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

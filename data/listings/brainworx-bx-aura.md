@@ -22,9 +22,9 @@ keywords:
   - k: spacey
     why: "Five reverb algorithms from realistic rooms to unreal spaces."
   - k: lush
-    why: "Long modulated tails."
+    why: "Space and Soft types for long ambient tails and pads."
   - k: experimental
-    why: "Modulation and shaping go past realistic reverb."
+    why: "Reverse and Echoes types, freeze and drive go past realistic reverb."
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -104,7 +104,7 @@ used_by: []
 ---
 
 ## Summary
-A creative reverb with five algorithms and controls for shaping the tail over time and across the stereo field, from natural rooms to large, unnatural spaces.
+A creative reverb with five types (Space, Room, Echoes, Soft and Reverse), ducking and gating, sidechain, filters, tempo sync, freeze and a drive section from warmth to heavy distortion.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

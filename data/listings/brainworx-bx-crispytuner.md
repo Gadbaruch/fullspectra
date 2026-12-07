@@ -23,8 +23,8 @@ keywords:
     why: "Natural correction in Simple mode."
   - k: glitchy
     why: "Hard settings give the stepped robotic tuning effect."
-  - k: bright
-    why: "Formant controls can make voices thinner or brighter."
+  - k: cold
+    why: "Extreme settings give a clean, mechanical, quantised pitch."
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -107,7 +107,7 @@ used_by: []
 ---
 
 ## Summary
-A vocal tuner with three ways in: a two-step Simple mode, an Advanced mode with more parameters, and a Graphical mode for drawing pitch corrections note by note. It covers subtle correction through to the hard-tuned effect.
+A vocal tuner with three ways in: a two-step Simple mode, an Advanced mode with more parameters, and a Graphical mode for drawing pitch corrections note by note, plus formant control, automatic scale detection and a zero-latency Live mode. It covers subtle correction through to the hard-tuned effect.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

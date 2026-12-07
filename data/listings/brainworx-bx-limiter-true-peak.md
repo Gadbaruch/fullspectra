@@ -24,7 +24,7 @@ keywords:
   - k: cold
     why: "A modern mastering limiter, not a vintage model."
   - k: gritty
-    why: "The built-in XL saturation stage adds density when pushed."
+    why: "The XL saturation control adds density and weight."
 tags: []
 industry_use: "used by notable artists"
 risk_label: none
@@ -115,7 +115,7 @@ used_by:
 ---
 
 ## Summary
-A mastering limiter designed around true-peak limiting, so inter-sample peaks stay below the ceiling after conversion. It includes loudness metering, mid/side and Mono Maker controls, and an XL saturation section from Brainworx's earlier limiters.
+A mastering limiter designed around true-peak limiting, so inter-sample peaks stay below the ceiling after conversion. It adds low and high pass filters, XL saturation and Foundation filters for final tone shaping, plus loudness, correlation and mid/side monitoring.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

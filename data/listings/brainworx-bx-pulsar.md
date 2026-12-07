@@ -24,7 +24,7 @@ keywords:
   - k: glitchy
     why: "An 8-step sequencer changes the delay pattern."
   - k: lo-fi
-    why: "Character types include degraded and vintage colours."
+    why: "Cassette, Dusty and BBD pedal-style modes for worn repeats."
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -112,7 +112,7 @@ used_by: []
 ---
 
 ## Summary
-Brainworx's flagship creative delay: five delay modes with several character types each, an 8-step sequencer, stereo modes, sidechain ducking, freeze and groove controls.
+Brainworx's flagship creative delay: five delay modes (Air, Magnetic tape, Circuit BBD, Aether granular and Reverse) with sub-types, an 8-step sequencer, stereo modes, sidechain ducking, freeze and groove controls.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

@@ -108,7 +108,7 @@ used_by: []
 ---
 
 ## Summary
-A guitar amp simulator with eight amp models (Brainworx names makers including ENGL, Friedman, Mesa, Chandler, Ampeg and Gallien-Krueger), cabinets, a noise gate and simple effects. It runs in any DAW, while many of Brainworx's other amp models are UAD-only.
+A guitar amp simulator with eight amps, built on Brainworx's experience modelling amps from makers such as Ampeg, ENGL, Friedman and Mesa. It runs in any DAW, while many of Brainworx's single-amp models are UAD-only.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

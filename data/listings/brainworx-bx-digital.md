@@ -12,7 +12,7 @@ price_usd: 150
 price_model: paid
 price_note: "List price $150 (plugin-alliance.com, 7 Dec 2026; on sale for $29.99 that day)"
 difficulty: intermediate
-difficulty_reason: "Standard parametric EQ bands are easy; mid/side, the Mono Maker and the dynamic bands take some learning."
+difficulty_reason: "Standard parametric EQ bands are easy; mid/side, the Mono Maker and the shifters take some learning."
 first_release: "2016-01"
 first_release_confidence: medium
 last_update: "2026-01"
@@ -127,7 +127,7 @@ used_by:
 ---
 
 ## Summary
-An 11-band parametric EQ built around mid/side processing: each band can work on the centre or the sides of a stereo signal, with a Mono Maker that collapses the low end to mono below a set frequency, Bass and Presence Shifters, dynamic EQ bands and mastering meters. Brainworx calls the original the first commercial M/S EQ plug-in.
+An 11-band parametric EQ built around mid/side processing: each band can work on the centre or the sides of a stereo signal, with a Mono Maker that collapses the low end to mono below a set frequency, Bass and Presence Shifters, a stereo widener and mastering meters. Brainworx calls the original the first commercial M/S EQ plug-in.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

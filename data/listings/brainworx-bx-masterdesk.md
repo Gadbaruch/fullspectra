@@ -117,7 +117,7 @@ used_by:
 ---
 
 ## Summary
-A complete mastering chain on one screen: tone controls, compressor with glue and clipper options, limiter, de-esser, stereo width and filters, with loudness targets for different genres. PRO adds variable ratio and release, linking and a modern/classic limiter switch.
+A complete mastering chain on one screen: EQ, compressor, limiter, de-esser, resonance filters, XL saturation and stereo tools such as the Mono Maker and width control. PRO adds a 3-band parametric EQ, variable ratio and release, clipper and glue options, a modern/classic limiter switch and new mid/side modes.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

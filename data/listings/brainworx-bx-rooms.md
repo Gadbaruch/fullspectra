@@ -103,7 +103,7 @@ used_by: []
 ---
 
 ## Summary
-An algorithmic reverb with a large set of rooms, halls, churches, plates and ambiences, plus Brainworx mid/side tools: filtering and panning of the reverb's centre and width. It uses Fiedler Audio's TrueSpace technology to vary the algorithms.
+An algorithmic reverb with a large set of rooms, halls, churches, plates and ambiences, plus Brainworx mid/side tools: filtering and panning of the reverb's centre and width. Its TrueSpace technology gives a continuous range of space types rather than a fixed list.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 

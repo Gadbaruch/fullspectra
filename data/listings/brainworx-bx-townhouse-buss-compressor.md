@@ -106,7 +106,7 @@ used_by:
 ---
 
 ## Summary
-A model of a one-off bus compressor built in 1978 by engineers at London's Townhouse studios from SSL console parts, before SSL sold an outboard bus compressor. It adds Brainworx extras such as a sidechain high-pass, mix control and stereo width.
+A model of a one-off bus compressor built in 1978 by engineers at London's Townhouse studios from SSL console parts, before SSL sold an outboard bus compressor. Brainworx says other plug-ins model the later G-series compressor, while this one captures the earlier SSL bus compressor sound.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
