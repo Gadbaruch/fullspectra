@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.ableton.com/en/note/
 stores:
   - label: "App Store"
@@ -146,3 +147,4 @@ Ableton's iOS sketchpad: finger-drum on 16 pads, play melodies on a 25-pad grid,
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Grooveboxes from ableton.com/en/note (pads, sampler, Session View clips)
+- 2026-12-07 approved by Gad ("Approve all 4")

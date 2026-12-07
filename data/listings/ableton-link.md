@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.ableton.com/en/link/
 stores: []
 links:
@@ -143,3 +144,4 @@ Ableton's open-source technology for keeping apps and devices in time over a loc
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Plugin & app frameworks: a library others build into their apps (GitHub README, ableton.com "Build Link into your application")
+- 2026-12-07 approved by Gad ("Approve all 4")
