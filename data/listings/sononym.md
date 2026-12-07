@@ -15,7 +15,7 @@ price_note: "$99 / €89 one-time licence, updates included up to version 2.5 ·
 difficulty: beginner
 difficulty_reason: "Point it at your sample folders and start browsing; similarity search is one click."
 first_release: "2018-08"
-first_release_confidence: medium
+first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
@@ -120,7 +120,6 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 
 ## Missing / to check
 - Tags: uses machine learning to analyse and compare samples but doesn't make or shape sound, so no `ai` tag under the v11 rule. Gad's call.
-- first_release: press release "Sononym announces the arrival of their machine-learning-powered sample browser" dated 15 Aug 2018; a SUPERBOOTH demo came in Apr 2018. Earlier public betas may exist.
 - Developer details (team size, city) not verified; the site has a German imprint (Impressum) not read.
 - Used by: Lidell and Tejada come from the developer's testimonials page (allowed source type); their original posts weren't opened.
 - Black Weeks sale (50% off to 9 Dec 2026) ignored; list price recorded.
@@ -130,3 +129,4 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Sample management: sononym.net calls it "a sample browser and manager"
 - 2026-12-07 images from the official press area; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: first_release confirmed: KVR release news 17 Aug 2018 and Product Hunt launch 26 Aug 2018; no earlier public beta found

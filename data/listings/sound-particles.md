@@ -14,7 +14,7 @@ price_model: paid
 price_note: "Artist $199 perpetual or $9.95/month · Professional $499 · Enterprise $1,990 · 30-day trial · academic licences"
 difficulty: advanced
 difficulty_reason: "A full 3D audio workstation with particles, virtual microphones and immersive formats; built for sound designers."
-first_release: "2016"
+first_release: "2014"
 first_release_confidence: low
 last_update: "2026"
 last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 2026); exact build date not checked"
@@ -88,9 +88,21 @@ community:
   places:
     - type: Discord
       status: none-found
+    - type: Facebook group
+      status: official
+      url: https://www.facebook.com/groups/soundparticles/
+      note: "Linked from soundparticles.com, 2026-12-07"
   channels:
     - label: "YouTube"
       url: https://www.youtube.com/channel/UCW_iEL_jS5oSf5wcafNMn5Q
+    - label: "Instagram"
+      url: https://www.instagram.com/soundparticles/
+    - label: "Facebook"
+      url: https://www.facebook.com/SoundParticles
+    - label: "X"
+      url: https://www.twitter.com/soundparticles
+    - label: "LinkedIn"
+      url: https://www.linkedin.com/company/sound-particles/
 used_by: []
 used_by_note: "Trade coverage lists films and series (Dune, Star Wars: The Rise of Skywalker, Game of Thrones) but names no person; see Missing."
 ---
@@ -104,14 +116,14 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - none
 
 ## Missing / to check
-- Sound On Sound news URL slug taken from a search result; title paraphrased from the result, check it.
 - Used by: trade press (compasslist, IBC, Portugal Global) lists Dune, Star Wars: The Rise of Skywalker, Wonder Woman, Game of Thrones and Batman v Superman, and says David Farmer praised it. None names a person with a primary source read, so nothing added. Run the full famous-use search (SOS, Mix, A Sound Effect interviews).
 - `ai` tag: the built-in AI assistant controls the app (no generated audio, per the developer); tag set because it is part of how you shape the sound. Gad's call; remove if the tag should mean ML in the audio itself.
-- first_release: sources disagree (2015 first version vs company founded 2016); low confidence.
-- Shelf: the developer calls version 3 "a standalone immersive audio workstation", so New & experimental. Linux support not checked. Community places not checked beyond the site header.
+- first_release: Compasslist says the first version came out a year before the company was founded (2015), and Mix says the work sped up for the 2014 AES Convention, so 2014, low confidence. developers.yaml says the company was founded in 2016; sources say 2015.
+- Shelf: the developer calls version 3 "a standalone immersive audio workstation", so New & experimental. Linux: the site mentions only Mac and Windows.
 - Price: Black Friday discounts ignored; list prices recorded (EUR Artist €199, Professional €489, Enterprise €1,950).
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under New & experimental: soundparticles.com calls Sound Particles 3 "a standalone immersive audio workstation powered by a 3D engine and a particle system"
 - 2026-12-07 images from soundparticles.com (read in the browser pane); demos oEmbed-checked (all from the official channel)
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: SOS news title checked against the page; first_release moved to 2014 (Compasslist, Mix); official Facebook group and social channels added from the site footer; Linux not offered

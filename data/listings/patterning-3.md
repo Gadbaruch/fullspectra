@@ -3,20 +3,20 @@ schema_version: 12
 name: "Patterning 3"
 slug: patterning-3
 developer: Olympia Noise Co.
-developer_note: "Small US studio of composer Ben Kamen; also makes Ribbons and dot Melody"
+developer_note: "Studio of composer Ben Kamen in Olympia, Washington; also makes Ribbons and dot Melody"
 category: workstations/grooveboxes
 platforms: [iOS, macOS]
 platforms_note: "iPad and iPhone; Apple Silicon Macs (standalone or AUv3)"
 formats: [Standalone, AUv3]
-price_usd: 0
-price_model: freemium
-price_note: "Free download on the App Store; song mode, sampler, effects, AUv3 and export unlock by in-app purchase (Studio upgrade $7.99, Studio Pack $12.99) · the developer site shows $29.99"
+price_usd: 29.99
+price_model: paid
+price_note: "$29.99 on the App Store (iPad and Mac) · a separate free app, Patterning: Drum Sequencer, starts free and unlocks song mode, sampler, effects, AUv3 and export with a one-time Patterning Studio in-app purchase"
 difficulty: intermediate
 difficulty_reason: "A beat in seconds on the circle; polymeters, automation and trigger conditions take time to master."
-first_release: "2015-08"
-first_release_confidence: medium
+first_release: "2024-05"
+first_release_confidence: high
 last_update: "2026-12"
-last_update_note: "3.3.1 on the App Store (2 Dec 2026); Patterning 3 itself came out in 2024"
+last_update_note: "3.3.1 on the App Store (2 Dec 2026); Patterning 3 came out May 2024, the original Patterning in 2015"
 added: 2026-12-07
 keywords:
   - k: visual
@@ -37,7 +37,9 @@ approved_by: [Gad]
 approved_on: 2026-12-07
 url: https://www.olympianoiseco.com/apps/patterning/
 stores:
-  - label: "App Store"
+  - label: "App Store (Patterning 3)"
+    url: https://apps.apple.com/us/app/patterning-3-drum-machine/id1631913793
+  - label: "App Store (free version)"
     url: https://apps.apple.com/us/app/patterning-drum-sequencer/id6778567476
 links:
   - label: "Developer"
@@ -95,7 +97,8 @@ community:
   places:
     - type: Discord
       status: official
-      note: "Discord linked in the site navigation; invite URL not recorded"
+      url: https://discord.com/invite/5kRcD2BXQR
+      note: "Linked from olympianoiseco.com/support/discord, 2026-12-07"
   channels:
     - label: "YouTube"
       url: https://www.youtube.com/OlympiaNoiseCo
@@ -115,13 +118,11 @@ A drum machine where each track is a ring on a circle instead of a row on a grid
 - none
 
 ## Missing / to check
-- Price is unclear: the App Store app (id6778567476, published Sep 2026) is a free download with in-app unlocks, while olympianoiseco.com shows "Buy now $29.99". Ask the developer or check which one buys what; price_usd set to 0 (freemium) for now.
-- first_release: the developer says Patterning has existed since 2015 (Synthtopia launch news Aug 2015); Patterning 3 arrived mid-2024 per the SOS review.
-- Developer location/founder: the App Store copy says it is "designed by a composer who has taught experimental electronic music"; Ben Kamen's name comes from a search summary of the channel video, not verified.
-- Discord invite URL not captured from the site.
+- Images come from the free app's store page (same interface as Patterning 3).
 - Used by: none found (only a general search run). Reddit not checked. Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: the developer calls it a "circular drum machine" with song mode, sampler and effects
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: the site's "Buy now $29.99" goes (via patterning.app) to the paid Patterning 3 app (id1631913793, iPad and Mac, May 2024), so price set to $29.99 paid and first_release to 2024-05; the free id6778567476 app added as a second store; Ben Kamen confirmed on his Bandcamp bio (Olympia, WA; teaches at Evergreen); Discord invite added
