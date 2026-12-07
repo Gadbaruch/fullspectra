@@ -45,7 +45,11 @@ links:
     url: https://github.com/ultraabox/ultrabox_typescript
   - label: "BeepBox (original)"
     url: https://www.beepbox.co/
-images: []
+images:
+  - src: /images/tools/ultrabox/ui-1.webp
+    alt: "UltraBox editor with a short melody in the pattern grid, the track editor and FM instrument settings"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the editor at https://ultraabox.github.io/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "BeepBox Radio episode 39: ULTRABOX!!!!!!!!!!!!!!!!!!!!"
     youtube_id: "MMof-Pu0CtI"
@@ -78,7 +82,7 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 - chiptune: new; not in the shared Feels list (also used by `beepbox`, `jummbox`, `furnace`, `milkytracker`, `openmpt`, `lmms`).
 
 ## Missing / to check
-- Images: the site and README show only an icon; no official interface screenshot found.
+- Images: the site and README show only an icon, so Gad asked for a screenshot of the app (7 Dec 2026). It shows the editor with a short melody the agent clicked in; the instrument (fm supersaw) is the editor's random default. Replace with an official image if one appears.
 - Developer: the site credits Neptendo and community contributors ("see credits"); developer entry is `checked: false`.
 - first_release: GitHub repository created Aug 2023, site archived from Jun 2023.
 - Two BeepBox mods (JummBox, UltraBox) drafted; Gad may want only one, or a note on `beepbox` linking the mods instead.
@@ -88,3 +92,4 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs next to BeepBox: ultraabox.github.io: "a mod of BeepBox that aims to combine every other beepmod into one."
 - 2026-12-07 versions from the patch notes and GitHub releases; demos oEmbed-checked.
+- 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.

@@ -42,7 +42,15 @@ links:
     url: https://dub.live/
   - label: "Release notes"
     url: https://dub.live/version
-images: []
+images:
+  - src: /images/tools/dublive/ui-1.webp
+    alt: "dublive player showing a public canvas with sampler, echo, feedback and a cutoff pad"
+    source: "Image: dublive (screenshot of the app)"
+    permission: "screenshot of the public canvas https://dub.live/samiam/dub/qWEJcDZ5dCRiLiaFLFJ2s/UFO-Dub (v0.3.58), taken 2026-12-07 at Gad's request; no official image exists"
+  - src: /images/tools/dublive/ui-2.webp
+    alt: "dublive player showing a canvas of round loop cells"
+    source: "Image: dublive (screenshot of the app)"
+    permission: "screenshot of the public canvas https://dub.live/samiam/dub/wTYkAZ6v3SYvsyTvOIdEA/Funky-Monkey (v0.3.58), taken 2026-12-07 at Gad's request; no official image exists"
 demos: []
 mentions: []
 community:
@@ -71,7 +79,7 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 - Developer: listed as "Dublive" because no person or company is named. An archived home page (May 2026) said "Studio Brooklyn / Berlin"; the current site doesn't. Developer entry is `checked: false`.
 - Name: the product writes itself "dublive" (lowercase) in the app and terms, "Dublive" in page titles. Kept lowercase as the display name; check Gad's preference.
 - Shelf: filed under Live & looping ("jam-first"). Alternatives: Browser DAWs (it records and arranges dubs) or Toys › Musical toys (very play-led). The developer calls it "a place to make music together — sample sounds, build canvases, and record dubs" (terms) and "A sound canvas you build as you play" (site description).
-- Images: no official interface image on dub.live (no product or press page, no store page found). The Explore page shows canvas thumbnails made by users. Needs an official screenshot or Gad's OK to use a screenshot of the app. Recheck at the next refresh.
+- Images: no official interface image on dub.live, so Gad asked for screenshots of the app (7 Dec 2026). Both show public canvases by the user @samiam in the dub player, cropped to the canvas and side panel; the canvas is cut off on the left as the player frames it. Replace with an official image if one appears, and remove on request.
 - iOS / Mac apps: the release notes (0.3.17, 0.3.36) mention iPhone and Mac apps; no App Store listing found. Android was linked on an archived page (May 2026). Platforms left as Web only until a store page exists.
 - First release: domain live since Sep 2022 (archive: "Dublive: new music production" holding page); release notes start at "0.2 — Private beta launch", 24 Sep 2026. first_release set to the beta.
 - Privacy note: the policy says "We keep a copy of AI requests for training purposes" but the app shows no AI feature we could find; check what this refers to.
@@ -80,3 +88,4 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad by name; official site found at dub.live and confirmed: Explore/Studio app, onboarding ("Play instruments nobody's heard before … Solo, or live with friends anywhere, in time"), beta notice, terms, privacy and release notes (/version) read in the browser. Filed under Live & looping: "a place to make music together — sample sounds, build canvases, and record dubs" (terms).
+- 2026-12-07 images: two screenshots of public canvases in the app (v0.3.58), at Gad's request.

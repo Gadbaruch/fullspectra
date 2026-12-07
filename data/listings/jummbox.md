@@ -45,7 +45,11 @@ links:
     url: https://github.com/jummbus/jummbox
   - label: "BeepBox (original)"
     url: https://www.beepbox.co/
-images: []
+images:
+  - src: /images/tools/jummbox/ui-1.webp
+    alt: "JummBox editor with a short melody in the pattern grid, the track editor and the instrument settings"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the editor at https://jummb.us/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "JummBox 2.0 Overview / Tutorial"
     youtube_id: "23mBH1Lw5oU"
@@ -86,7 +90,7 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 - chiptune: new; not in the shared Feels list (also used by `beepbox`, `furnace`, `milkytracker`, `openmpt`, `lmms`).
 
 ## Missing / to check
-- Images: no official interface screenshot on jummb.us or in the GitHub README. Recheck; a screenshot of the app itself would need Gad's OK.
+- Images: no official interface screenshot on jummb.us or in the GitHub README, so Gad asked for a screenshot of the app (7 Dec 2026). It shows the editor with a short melody the agent clicked in; the instrument (choir soprano) is the editor's random default. Replace with an official image if one appears.
 - first_release: GitHub repository created Oct 2019; JummBox Overview video from Jul 2019. Not confirmed.
 - Version: the site's patch notes list 2.6 as latest, GitHub tags go to v3.0.2. Check which version jummb.us serves.
 - The "Elsewhere" overview video is linked from jummb.us ("check out this overview video"); unclear whether it's the developer's channel, so marked unofficial.
@@ -96,3 +100,4 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs next to BeepBox: jummb.us: "an online tool for sketching and sharing chiptune melodies … a modification of the original BeepBox."
 - 2026-12-07 demos oEmbed-checked.
+- 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
