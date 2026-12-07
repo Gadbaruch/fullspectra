@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://map-yue2.github.io/
 stores: []
 links:
@@ -97,3 +98,4 @@ An open song-generation model from the M-A-P research community and HKUST. Give 
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "frontier music generation with symbolic planning, zero-shot covers, and agentic music editing".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.warmplace.ru/soft/sunvox/
 stores:
   - label: "App Store"
@@ -86,3 +87,4 @@ A small, fast modular synthesizer joined to a tracker-style pattern sequencer, m
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: warmplace.ru calls it "a small, fast and powerful modular synthesizer with a pattern-based sequencer (tracker)"
 - 2026-12-07 images from warmplace.ru; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

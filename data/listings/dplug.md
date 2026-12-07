@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://dplug.org/
 stores: []
 links:
@@ -80,3 +81,4 @@ A lightweight, open-source framework for building audio plugins in the D program
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: dplug.org calls it an "opensource lightweight audio framework" to make plug-ins.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

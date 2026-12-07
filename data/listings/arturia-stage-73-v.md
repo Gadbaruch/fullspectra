@@ -31,7 +31,7 @@ industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -118,7 +118,7 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "delivering completely faithful instruments that sound and play just like the ones that inspired them" (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: electric-piano.
 

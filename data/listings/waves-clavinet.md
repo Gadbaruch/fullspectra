@@ -30,7 +30,7 @@ industry_use: "none found"
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -93,7 +93,7 @@ A sampled D6-model Clavinet, the percussive, funky keyboard heard across 70s fun
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Waves' catalogue description aims for realism: "Accurately sampled from … the iconic D6 model Clavinet" (waves.com plugin catalogue, read 7 Dec 2026).
 - v12 instrument: other-keys.
 

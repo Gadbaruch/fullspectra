@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://signal.vercel.app/
 licence: "MIT"
 stores: []
@@ -75,3 +76,4 @@ A free, open-source MIDI editor that runs in the browser: a multitrack piano rol
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: its site calls it a "Fully Open-sourced Online MIDI Editor"
 - 2026-12-07 demo oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

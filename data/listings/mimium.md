@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://mimium.org/en
 stores: []
 links:
@@ -87,3 +88,4 @@ A small functional programming language for describing and generating music, des
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: mimium.org calls it "a programming language specialized for describing and generating music".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

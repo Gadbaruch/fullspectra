@@ -31,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: pending
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -113,7 +113,7 @@ A recreation of the Mellotron, the 1960s tape-replay keyboard heard with The Bea
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "65 original tape banks is utterly authentic, recorded directly from the actual tapes" (arturia.com, fetched 7 Dec 2026).
 - v12 instrument: other-keys.
 

@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.steinberg.net/cubase/
 stores: []
 links:
@@ -138,3 +139,4 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it "the complete music production software"
 - 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

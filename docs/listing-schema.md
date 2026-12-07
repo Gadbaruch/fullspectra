@@ -15,7 +15,7 @@ This doc is how listings stay consistent when the rules change. **Every time we 
    1. List every listing in `listings/` whose `schema_version` is lower than current.
    2. For each, apply **only** the backfill steps for the versions it's missing. Don't redo work that isn't affected, and don't change approved content that the new version doesn't touch.
    3. Save the changes with `schema_version` bumped, and add a History line ("backfilled to vN: …").
-   4. **Approval status:**
+   4. **Approval status** (since 7 Dec 2026 there is no review step: Claude applies judgement changes directly and notes them in History; `backfill_review` stays `none`. The text below is kept for history):
       - Purely mechanical changes (renamed field, category renamed, keyword merged into its canonical form, new factual links) keep `status: approved`.
       - New judgement calls (new keywords, difficulty level, a category move, new "used by" claims) go into a `## Backfill to review` section on the listing, and the listing gets `backfill_review: pending`. Status stays approved, so the live listing isn't pulled.
    5. Show the reviewer one compact batch summary: per listing, what changed and what needs a decision. Accept replies like "approve all backfill", "approve jambl, patchworld: difficulty should be advanced".

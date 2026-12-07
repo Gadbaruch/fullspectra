@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://radium.dog/
 licence: "GPL-2.0"
 stores: []
@@ -84,3 +85,4 @@ A music editor that mixes a tracker's vertical grid with graphical editing of no
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: radium.dog describes "a music editor with a new type of interface" that is also a DAW
 - 2026-12-07 image from radium.dog; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

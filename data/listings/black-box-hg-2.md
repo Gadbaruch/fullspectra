@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/hg-2
 stores:
   - label: "Plugin Alliance"
@@ -148,3 +149,4 @@ A model of the Black Box HG-2 tube processor: four vacuum-tube stages in series 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Black Box Analog Design, partner brands), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

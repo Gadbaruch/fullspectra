@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://iplug2.github.io/
 stores: []
 links:
@@ -100,3 +101,4 @@ A lightweight C++ framework for audio plugins and apps. One codebase targets CLA
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the site calls it "a simple-to-use C++ framework for developing cross-platform audio plug-ins/apps".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

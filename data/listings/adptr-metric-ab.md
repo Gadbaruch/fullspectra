@@ -29,10 +29,11 @@ tags: []
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://adptraudio.com/product/metric-ab/
 stores:
   - label: "Plugin Alliance"
@@ -132,3 +133,4 @@ A mix referencing tool: load reference tracks, loudness-match and switch between
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, ADPTR Audio, partner brands), requested by Gad
 - 2026-12-07 filed under utilities/metering-analysis: metering and comparison tool (PA: 'mix referencing and analysis plugin')
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

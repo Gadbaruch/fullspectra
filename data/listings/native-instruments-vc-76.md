@@ -30,10 +30,11 @@ tags: [emulation]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/vintage-compressors
 stores: []
 links:
@@ -108,3 +109,4 @@ A FET compressor modelled with Softube on the classic 1176: very fast attack and
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/dynamics: NI description (compressor type) and SOS review (model)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

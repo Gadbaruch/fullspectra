@@ -87,7 +87,7 @@ The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “providing composers and producers with a comprehensive range of authentic and inspirational organ sounds”
 - v12 instrument: organ.

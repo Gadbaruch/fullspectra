@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/facebookresearch/audiocraft
 stores: []
 links:
@@ -104,3 +105,4 @@ Meta's open text-to-music model, part of the AudioCraft research library. Type a
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

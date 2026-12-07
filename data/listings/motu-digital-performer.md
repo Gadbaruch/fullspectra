@@ -28,10 +28,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://motu.com/en-us/products/software/dp/
 stores: []
 links:
@@ -98,3 +99,4 @@ One of the longest-running DAWs, with deep MIDI, notation and audio editing and 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: motu.com presents DP as a complete DAW for recording, editing, mixing and scoring
 - 2026-12-07 image from motu.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

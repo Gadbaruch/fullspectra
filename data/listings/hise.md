@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://hise.dev/
 stores: []
 links:
@@ -125,3 +126,4 @@ An open-source toolkit for building virtual instruments and effects, especially 
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the developer calls it "the open source toolkit for building virtual instruments and audio effects".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

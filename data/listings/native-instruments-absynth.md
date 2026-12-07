@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/absynth
 stores: []
 links:
@@ -131,3 +132,4 @@ A semi-modular synth for evolving pads and strange textures. Three oscillator ch
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths: NI description ("semi-modular synthesizer")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

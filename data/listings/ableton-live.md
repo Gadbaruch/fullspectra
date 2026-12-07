@@ -31,10 +31,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.ableton.com/en/live/
 stores: []
 links:
@@ -165,3 +166,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ableton.com presents Live as a complete production environment (audio/MIDI tracks, arrangement, mixing, Core Library) and the taxonomy names it as this shelf's sample product
 - 2026-12-07 images from ableton.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 links added to Max for Live, Packs, Extensions SDK and the built-in devices by edition, requested by Gad: Live's own devices, packs and Max for Live are not listed separately (single-host rule)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

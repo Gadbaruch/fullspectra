@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/bx_subsynth
 stores: []
 links:
@@ -120,3 +121,4 @@ A subharmonic generator: it creates new low frequencies an octave below the inpu
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

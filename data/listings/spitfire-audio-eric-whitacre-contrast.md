@@ -91,7 +91,7 @@ A choir pushed to extremes: 245 techniques sung by 19 singers at AIR Studios, la
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/vocals-choirs → instruments/hybrid.
 - Reason: choir pushed into synthesis; not a realism goal.
 - v12 instrument: choir.

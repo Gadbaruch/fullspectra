@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://audiomodeling.com/
 stores: []
 links:
@@ -75,3 +76,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: retailers describe it as "Live Performance Workstation Software" with a plug-in host
 - 2026-12-07 demos oEmbed-checked; no images
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

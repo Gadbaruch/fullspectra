@@ -29,10 +29,11 @@ tags: []
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.unfilteredaudio.com/products/tails
 stores:
   - label: "Plugin Alliance"
@@ -128,3 +129,4 @@ A reverb made with the producer BT that keeps tails clean: it listens for transi
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/reverb: plugin-alliance.com lists it as a reverb
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

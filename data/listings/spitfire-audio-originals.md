@@ -115,7 +115,7 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/orchestral → instruments/sample-based/samplers.
 - Reason: the old Orchestral shelf is gone.
 

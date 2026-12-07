@@ -93,7 +93,7 @@ A Steinway Model D recorded in concerto position at Maida Vale Studio One, home 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
+## Backfill notes
 - v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
 - Realism wording (spitfireaudio.com product page, 7 Dec 2026): “faithfully captures the live concert sound of a pristine Steinway Model D grand”
 - v12 instrument: piano.

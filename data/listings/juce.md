@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://juce.com/
 stores:
   - label: Licences (juce.com)
@@ -136,3 +137,4 @@ The most widely used C++ framework for audio software. One codebase builds VST3,
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: juce.com calls it an "Open Source C++ Application Development Framework" for "applications and plug-ins".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

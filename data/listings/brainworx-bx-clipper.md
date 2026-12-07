@@ -29,10 +29,11 @@ tags: []
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/bx_clipper
 stores: []
 links:
@@ -124,3 +125,4 @@ A clipper for mixing and mastering: it cuts off waveform peaks above a ceiling s
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/dynamics: PA lists it with compressors and limiters; filed under dynamics because it controls peaks
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

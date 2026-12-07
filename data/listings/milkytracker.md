@@ -28,10 +28,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://milkytracker.org/
 licence: "GPL-3.0 (Milkyplay library BSD)"
 stores: []
@@ -85,3 +86,4 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: milkytracker.org presents it as an open-source tracker
 - 2026-12-07 image from milkytracker.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

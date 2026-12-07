@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/DISTRHO/DPF
 stores: []
 links:
@@ -77,3 +78,4 @@ A small C++ framework for building audio plugins with custom interfaces, popular
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README says it lets developers "create plugins with custom UIs using a simple C++ API".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

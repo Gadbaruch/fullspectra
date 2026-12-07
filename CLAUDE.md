@@ -56,6 +56,9 @@ Curator review queue (mobile-first) with auth and a database; the listing agent 
 ## Seed content
 Only two real listings exist. For development, generate clearly marked **fixture** listings (`fixture: true`, names in [brackets]) so every shelf has something to show; never ship fixtures to production. Real listings will come from the curation skill.
 
+## Publishing (since 7 Dec 2026)
+Claude makes listings and publishes them straight to the live site (`status: approved`, push to `main`). There is no approval step. Gad handles problems after the fact through the **Report a problem** form (`/report/`), which emails each report. Removal requests are acted on first. The hard rules below still apply and are Claude's to check before publishing.
+
 ## Hard rules
 - Never host or mirror downloads; link only to developers and official stores.
 - No cracked software.

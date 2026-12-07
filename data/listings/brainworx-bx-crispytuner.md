@@ -29,10 +29,11 @@ tags: []
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.plugin-alliance.com/products/bx_crispytuner
 stores: []
 links:
@@ -124,3 +125,4 @@ A vocal tuner with three ways in: a two-step Simple mode, an Advanced mode with 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal: plugin-alliance.com lists it under pitch and vocal
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

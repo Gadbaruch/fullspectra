@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/robbert-vdh/nih-plug
 stores: []
 links:
@@ -92,3 +93,4 @@ An audio plugin framework for Rust that builds VST3 and CLAP plugins from one co
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README calls it "an API-agnostic audio plugin framework written in Rust".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

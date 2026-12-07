@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://openmpt.org/
 licence: "BSD-3-Clause"
 stores: []
@@ -82,3 +83,4 @@ A free, open-source tracker for Windows, based on the original ModPlug Tracker. 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: openmpt.org calls it "a popular tracker software for Windows"
 - 2026-12-07 image from openmpt.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -29,10 +29,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.uaudio.com/collections/luna
 stores: []
 links:
@@ -114,3 +115,4 @@ Universal Audio's DAW, built for recording songs and bands, with built-in consol
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: UA calls it "our award-winning digital audio workstation for macOS and Windows"
 - 2026-12-07 images from uaudio.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

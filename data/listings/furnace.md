@@ -28,10 +28,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://tildearrow.org/furnace/
 licence: "GPL-2.0-or-later"
 stores: []
@@ -82,3 +83,4 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: a young open-source tracker focused on chip emulation
 - 2026-12-07 image from the official GitHub repository; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://ddmf.eu/metaplugin-chainer-vst-au-rtas-aax-wrapper/
 stores: []
 links:
@@ -77,3 +78,4 @@ A plugin that hosts other plugins: inside your DAW you build a routing graph of 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: ddmf.eu describes a plugin chainer and VST/AU to AAX wrapper
 - 2026-12-07 image from ddmf.eu; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

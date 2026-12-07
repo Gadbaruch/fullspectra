@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://github.com/sebpiq/WebPd
 stores: []
 links:
@@ -71,3 +72,4 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the README calls it "a compiler for the Pure Data audio programming language allowing to run .pd patches in web pages".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

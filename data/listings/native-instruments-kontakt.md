@@ -31,10 +31,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/kontakt
 stores: []
 links:
@@ -159,3 +160,4 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - 2026-12-07 filed under instruments/sample-based/samplers: NI store breadcrumb "Sampler" and description ("virtual instrument platform", "sampling platform")
 - 2026-12-07 link to Output's Kontakt libraries added (those listings rejected as single-host add-ons), requested by Gad
 - 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

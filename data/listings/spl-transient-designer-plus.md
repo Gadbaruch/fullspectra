@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://spl.audio/en/spl-produkt/transient-designer-plugin/
 stores:
   - label: "Plugin Alliance"
@@ -118,3 +119,4 @@ A transient shaper based on SPL's hardware: Attack and Sustain controls boost or
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, SPL, partner brands), requested by Gad
 - 2026-12-07 filed under effects/dynamics: plugin-alliance.com lists it under dynamics (transient shaper)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

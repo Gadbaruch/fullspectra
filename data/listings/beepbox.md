@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.beepbox.co/
 licence: "MIT"
 stores: []
@@ -79,3 +80,4 @@ A tiny online tool for sketching and sharing instrumental tunes: click notes int
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: beepbox.co: "an online tool for sketching and sharing instrumental music"
 - 2026-12-07 demos oEmbed-checked; no official images found
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

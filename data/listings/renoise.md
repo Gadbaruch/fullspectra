@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.renoise.com/
 stores: []
 links:
@@ -94,3 +95,4 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: renoise.com calls it a "complete, multi-platform and expandable Digital Audio Workstation" with a tracker-based approach
 - 2026-12-07 images from renoise.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

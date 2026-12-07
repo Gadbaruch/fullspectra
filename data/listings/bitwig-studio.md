@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.bitwig.com/overview/
 stores: []
 links:
@@ -145,3 +146,4 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: taxonomy names it as a sample product of this shelf; bitwig.com presents it as a full production DAW
 - 2026-12-07 images from bitwig.com; demos oEmbed-checked; used-by from Bitwig artist pages (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)

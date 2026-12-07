@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [claude]
+approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/battery
 stores: []
 links:
@@ -121,3 +122,4 @@ A drum sampler built around a grid of colour-coded cells: drop in samples or loa
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/drums-percussion/drum-samplers: NI description ("drum sampler")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
