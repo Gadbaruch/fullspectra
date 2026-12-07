@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.karst.systems/
 stores: []
 links:
@@ -116,3 +117,4 @@ A digital audio modular in the browser that treats building a system as composin
 
 ## History
 - 2026-12-07 draft created by agent from link sent by Gad (Tim Exile Everything Bundle page, inbox); filed under Modular & patching on the developer's wording: "a digital audio modular for building playable music systems"
+- 2026-12-07 approved by Gad ("approve 2 and 3")

@@ -30,6 +30,8 @@ keywords:
     why: "Low-latency modes down to 11 ms for playing or singing through it live."
   - k: playful
     why: "The developer pitches it for playful sound design."
+  - k: microtonal
+    why: "Over 100 microtonal and world tunings, Scala import and a tuning editor."
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -78,7 +80,7 @@ A spectral plug-in that bends a sound's frequencies along a curve you draw and p
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- microtonal → new (central to the product: 100+ tunings, Scala import, tuning editor); nothing in the Feels list covers it
+- none
 
 ## Missing / to check
 - Risk label: set to none. The developer is a named individual with a full impressum, docs, a trial and Paddle checkout. But the product is brand new (domain registered May 2026 per pluginslop), sold by one person, and has no track record. Consider "use at your own risk" if you want new solo plug-ins flagged.
@@ -94,3 +96,4 @@ A spectral plug-in that bends a sound's frequencies along a curve you draw and p
 
 ## History
 - 2026-12-07 draft created by agent from link sent by Gad (inbox); filed under Spectral & granular on the developer's wording: "a spectral warping and tuning audio plug-in"
+- 2026-12-07 change by Gad: added keyword microtonal (Gad added it to the Feels list); still a draft, awaiting approval

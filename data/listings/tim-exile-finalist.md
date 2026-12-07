@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://finalist.audio/
 stores: []
 links:
@@ -139,3 +140,4 @@ A stem mixer that does the technical work for you: drop up to 64 stems (or one f
 
 ## History
 - 2026-12-07 draft created by agent from link sent by Gad (Tim Exile Everything Bundle page, inbox); filed under Mastering assistants on the developer's wording: "the fast, fun and intuitive mixing and mastering tool". Bundle items SLOO, SLOR, Scapeshift, PTNSHIFT, FLOWS and S L O W left out: they only run in Reaktor / Reaktor Player (single-host add-on rule).
+- 2026-12-07 approved by Gad ("approve 2 and 3")

@@ -70,7 +70,7 @@ A free, open-source MIDI sequencer for desktop and mobile that rethinks the pian
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- microtonal: new; not in the Workstations feels set.
+- none (microtonal added to the Feels list by Gad, 2026-12-07)
 
 ## Missing / to check
 - first_release: repository created April 2017 (as helio-workstation); first public release not verified.
