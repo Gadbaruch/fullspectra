@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.2.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: gritty
     why: "Two distortion engines."

@@ -1,12 +1,12 @@
 ---
 import Price from '../../components/Price.astro';
 import Base from '../../layouts/Base.astro';
-import PageHead from '../../components/PageHead.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
 import Demo from '../../components/Demo.astro';
 import { resolvePath, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
+import { devSlug } from '../../lib/filter-core';
 import {
   getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
@@ -61,7 +61,6 @@ const jsonLd = {
 ---
 <Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
   <a class="back" href={backUrl} data-back>← Back to {backLabel}</a>
-  <PageHead ctx={ctx} title={d.name} crumbsOnly />
 
   <div class="lst" data-pagefind-body>
     <span hidden data-pagefind-meta={`developer:${d.developer}`}></span>
@@ -69,6 +68,7 @@ const jsonLd = {
     <span hidden data-pagefind-meta={`category:${ctx.category.key}`}></span>
     <span hidden data-pagefind-meta={`price:${priceLabel(d)}`}></span>
     <span hidden data-pagefind-filter={`category:${ctx.category.name}`}></span>
+    {d.images[0] && <span hidden data-pagefind-meta={`image:${d.images[0].src}`}></span>}
     <div class="col">
       <div class="g-gallery gallery" data-gallery data-pagefind-ignore>
         {d.images.length ? (
@@ -90,6 +90,8 @@ const jsonLd = {
         ) : (
           <div class="hero hero--ph" aria-hidden="true">PRODUCT IMAGE</div>
         )}
+      </div>
+      <div class="g-demos" data-pagefind-ignore>
         <section class="block demos-block">
           <h2 class="h2">DEMOS · {d.demos.length}</h2>
           {d.demos.length ? <Demo demos={d.demos} /> : <p class="none">No demo videos yet.</p>}
@@ -149,14 +151,17 @@ const jsonLd = {
     <div class="col">
       <div class="g-info">
         <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
-        <div class="dev">by {d.developer}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
+        <div class="dev">by <a class="dev-link" href={`/developers/#${devSlug(d.developer)}`}>{d.developer}</a>{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
         <p class="summary">{summary}</p>
         <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
-        <div class="actions">
+        <div class="actions" data-pagefind-ignore>
+          <span class="act-price"><Price d={d} /></span>
           <a class="rainbow" href={d.url} {...ext} style="text-decoration:none;height:40px;padding:0 20px;font-size:14px">Visit developer ↗</a>
           {d.stores.map((s) => <a class="btn2" href={s.url} {...ext} style="text-decoration:none;height:40px">{s.label} ↗</a>)}
         </div>
         <p class="go-note mono" data-pagefind-ignore>We never host downloads · links go straight to the developer and official stores</p>
+      </div>
+      <div class="g-facts">
         <dl class="facts" style="margin:26px 0 0" data-pagefind-ignore>
           <dt>PRICE</dt><dd><Price d={d} />{d.price_note && <span class="note">{d.price_note}</span>}</dd>
           <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
@@ -235,6 +240,9 @@ const jsonLd = {
   .lst { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 8px; }
   .col { min-width: 0; }
   .g-main { margin-top: 10px; }
+  .act-price { margin-right: 10px; font-size: 24px; font-weight: 300; color: var(--text); }
+  .dev-link { color: inherit; text-decoration: underline; text-decoration-color: var(--border-5); text-underline-offset: 3px; }
+  .dev-link:hover { color: var(--text-hi); }
   .g-aside { margin-top: 10px; }
   .hero { margin: 0; position: relative; }
   .hero img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; object-position: left center; border-radius: 6px; }
@@ -274,8 +282,13 @@ const jsonLd = {
   @media (max-width: 860px) {
     .lst { display: flex; flex-direction: column; gap: 24px; }
     .col { display: contents; }
-    .g-gallery, .g-info, .g-main, .g-aside { width: 100%; min-width: 0; }
-    .g-gallery { order: 1; } .g-info { order: 2; } .g-main { order: 3; margin-top: 0; } .g-aside { order: 4; margin-top: 0; }
+    .g-gallery, .g-info, .g-demos, .g-facts, .g-main, .g-aside { width: 100%; min-width: 0; }
+    .g-gallery { order: 1; } .g-info { order: 2; } .g-demos { order: 3; } .g-facts { order: 4; } .g-main { order: 5; margin-top: 0; } .g-aside { order: 6; margin-top: 0; }
+    .demos-block { margin-top: 0; }
+    /* Phones: price and Visit right under the name, summary after. */
+    .g-info { display: flex; flex-direction: column; }
+    .g-info .summary, .g-info .kws { order: 2; }
+    .g-info .actions { margin-top: 18px; }
     .name { font-size: 34px; }
     .why { grid-template-columns: 1fr; gap: 2px; }
     .mention { grid-template-columns: 1fr 20px; }

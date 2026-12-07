@@ -1,0 +1,21 @@
+---
+// Sections with nothing in them yet: listed in one quiet line instead of as empty cards.
+interface Props { items: { name: string; url: string }[] }
+const { items } = Astro.props;
+---
+{items.length > 0 && (
+  <p class="soon">
+    <span class="mono lbl">COMING SOON</span>
+    {items.map((x, i) => <Fragment>{i > 0 && <span aria-hidden="true"> · </span>}<a href={x.url}>{x.name}</a></Fragment>)}
+    <span class="sep" aria-hidden="true">—</span>
+    <a href="/suggest/" class="sug">know a tool that belongs there?</a>
+  </p>
+)}
+<style>
+  .soon { margin: 22px 0 0; font-size: 14px; color: var(--text-3); }
+  .lbl { margin-right: 10px; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
+  a { color: var(--text-2); text-decoration: none; }
+  a:hover { color: var(--text-hi); }
+  .sep { margin: 0 8px; }
+  .sug { color: var(--text-3); text-decoration: underline; text-underline-offset: 3px; }
+</style>

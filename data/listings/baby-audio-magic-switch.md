@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2023-11"
 last_update_note: "iOS v1.2 (App Store, 15 Nov 2023)"
 added: 2026-12-07
+tags: [minimal]
 keywords:
   - k: lush
     why: "Juno-inspired chorus, extra detuned."

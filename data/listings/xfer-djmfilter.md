@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2016"
 last_update_note: "Unknown: v1.25 (VST3 added) is current; no dates on the freeware page"
 added: 2026-12-07
+tags: [minimal]
 keywords:
   - k: minimal
     why: "A single DJ-mixer-style knob for high-pass and low-pass."

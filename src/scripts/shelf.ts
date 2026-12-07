@@ -1,6 +1,6 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
+  emptyState, FULL, GRAD, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_FEEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
 const GROUP = { inst: '#FFB98F', runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
@@ -53,6 +53,14 @@ export function initShelf(root: HTMLElement) {
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
   let s: FilterState = parseState(new URLSearchParams(location.search), feelsAllowed);
+  // Where a tag's Feel (Experimental, Generative…) exists on this shelf, it is the same filter: show it as the Feel.
+  const asFeel = s.tags.filter((t) => TAG_FEEL[t] && feelsAllowed.includes(TAG_FEEL[t]));
+  if (asFeel.length) {
+    s.tags = s.tags.filter((t) => !asFeel.includes(t));
+    for (const t of asFeel) if (!s.feels.includes(TAG_FEEL[t])) s.feels = [...s.feels, TAG_FEEL[t]];
+    const q = serializeState(s);
+    history.replaceState(history.state, '', location.pathname + (q ? `?${q}` : '') + location.hash);
+  }
   // A developer link carried over from another page only applies if that developer has tools here.
   const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
   s.dev = s.dev.filter((d) => knownDevs.has(d));
@@ -224,10 +232,20 @@ export function initShelf(root: HTMLElement) {
       if (k === 'inst' || k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
     }
     if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
-    if (t.hasAttribute('data-open-filters')) return sheet(true);
+    if (t.hasAttribute('data-open-filters')) return cardsMode && desktop.matches ? inline(!root.classList.contains('filters-open')) : sheet(true);
     if (t.hasAttribute('data-close-filters')) return sheet(false);
   });
   $<HTMLSelectElement>('[data-sort]')?.addEventListener('change', (e) => set({ sort: (e.target as HTMLSelectElement).value as FilterState['sort'] }));
+
+  // Home / category (card mode) on desktop: the filter column stays folded away behind the
+  // Filters button until opened, or until a filter is already set (shared link).
+  const cardsMode = root.dataset.mode === 'cards';
+  const desktop = matchMedia('(min-width: 861px)');
+  function inline(open: boolean) {
+    root.classList.toggle('filters-open', open);
+    openBtn.setAttribute('aria-expanded', String(open));
+  }
+  if (cardsMode && desktop.matches && anyActive(s)) inline(true);
 
   // Mobile filter sheet
   function sheet(open: boolean) {

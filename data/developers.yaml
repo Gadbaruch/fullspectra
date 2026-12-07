@@ -1,0 +1,131 @@
+# Developers: one entry per `developer:` value used in listings, keyed by its URL slug
+# (lowercase, dashes: "Valhalla DSP" → valhalla-dsp). The build warns about developers with no entry.
+#
+# name      exactly as listings spell `developer:`
+# site      the developer's own home page
+# kind      indie (owner-run, independent) · company (established business) · startup (funded, app-first)
+#           · open-source (volunteer or community project)
+# founded   year, when known
+# based     city and country, when known
+# size      solo (one person) · small (2–20) · medium (21–100) · large (100+), when known
+# about     one line, our own words
+# checked   true once a curator has checked every field against `source`; false = from research notes, still to check
+# source    where the facts come from (the developer's about page, a registry, an interview)
+
+arturia:
+  name: Arturia
+  site: https://www.arturia.com/
+  kind: company
+  founded: 1999
+  based: Grenoble, France
+  size: large
+  about: Software and hardware instruments, best known for its V Collection of classic synth recreations.
+  checked: false
+
+baby-audio:
+  name: Baby Audio
+  site: https://babyaud.io/
+  kind: indie
+  founded: 2019
+  about: Independently owned maker of character effects and instruments for desktop and iOS.
+  checked: false
+
+fabfilter:
+  name: FabFilter
+  site: https://www.fabfilter.com/
+  kind: indie
+  founded: 2002
+  based: Amsterdam, Netherlands
+  size: small
+  about: Founded by Frederik Slijkerman and Floris Klinkert; mixing and mastering plugins and synths.
+  checked: false
+
+jambl-gmbh:
+  name: Jambl GmbH
+  site: https://www.jambl.app/
+  kind: startup
+  based: Berlin, Germany
+  about: Makers of the Jambl music app; some App Store regions list Gismart Limited as publisher.
+  checked: false
+
+output:
+  name: Output
+  site: https://output.com/
+  kind: company
+  founded: 2013
+  based: Los Angeles, USA
+  about: Founded by producer and composer Gregg Lehrman; sample subscriptions, plugins and Kontakt instruments.
+  checked: false
+
+patchxr:
+  name: PatchXR
+  site: https://patchxr.com/
+  kind: startup
+  about: Swiss-Danish studio building music-making worlds for VR headsets.
+  checked: false
+
+soundtoys:
+  name: Soundtoys
+  site: https://www.soundtoys.com/
+  kind: company
+  founded: 1997
+  based: Burlington, Vermont, USA
+  size: small
+  about: Started as Wave Mechanics by engineers who had worked on the Eventide H3000; character effects.
+  checked: false
+
+surge-synth-team:
+  name: Surge Synth Team
+  site: https://surge-synth-team.org/
+  kind: open-source
+  founded: 2018
+  about: Volunteer team that took over Surge when it was open-sourced, and now maintains several other open synths.
+  checked: false
+
+u-he:
+  name: u-he
+  site: https://u-he.com/
+  kind: indie
+  founded: 2001
+  based: Berlin, Germany
+  size: small
+  about: Heckmann Audio GmbH, founded by Urs Heckmann; synths, effects and Eurorack modules.
+  checked: false
+
+valhalla-dsp:
+  name: Valhalla DSP
+  site: https://valhalladsp.com/
+  kind: indie
+  founded: 2009
+  based: Seattle, USA
+  size: small
+  about: Sean and Kristin Costello's reverb and delay company.
+  checked: false
+
+vital-audio:
+  name: Vital Audio
+  site: https://vital.audio/
+  kind: indie
+  founded: 2020
+  size: small
+  about: Matt Tytel's company, makers of the Vital synth; he also made the open-source Helm.
+  checked: false
+
+waves:
+  name: Waves
+  site: https://www.waves.com/
+  kind: company
+  founded: 1992
+  based: Tel Aviv, Israel
+  size: large
+  about: Waves Audio Ltd; plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers.
+  checked: false
+
+xfer-records:
+  name: Xfer Records
+  site: https://xferrecords.com/
+  kind: indie
+  based: Los Angeles, USA
+  size: small
+  about: Steve Duda's company, makers of Serum.
+  checked: false

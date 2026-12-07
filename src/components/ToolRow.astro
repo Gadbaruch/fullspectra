@@ -19,7 +19,7 @@ const img = d.images[0];
   <div class="row-body">
     <div class="row-head">
       <a class="row-name row-link" href={href.tool(d.slug)}>{d.name}</a>
-      <a class="row-dev" href={d.url} rel="nofollow noopener" target="_blank" aria-label={`${d.developer} website (opens in a new tab)`}>{d.developer} ↗</a>
+      <a class="row-dev" href={`/developers/#${devSlug(d.developer)}`} aria-label={`More from ${d.developer}`}>{d.developer}</a>
       {d.fixture && <span class="fixture-flag">FIXTURE</span>}
       {d.status === 'draft' && <span class="fixture-flag">DRAFT</span>}
     </div>
@@ -48,7 +48,7 @@ const img = d.images[0];
   .row-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
   .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: var(--text-3b); text-decoration: none; }
   .row-dev:hover { color: var(--text-hi); }
-  .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: var(--text-2b); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: var(--text-2b); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   button.row-tag { border: 0; cursor: pointer; font-family: inherit; }
   .row-tag { text-decoration: none; transition: filter var(--ease); }
@@ -59,6 +59,8 @@ const img = d.images[0];
   .row-level { margin-top: 4px; font-size: 14px; }
   .row-runs { margin-top: 10px; font-size: 10px; letter-spacing: .5px; color: var(--text-4); }
   @media (max-width: 860px) {
+    .row-img--photo { max-height: 64px; }
+    .row-summary { -webkit-line-clamp: 2 !important; font-size: 13px !important; }
     .row-key { text-align: left; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
     .row-key > * { margin: 0; }
   }

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-07"
 last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
+tags: [funky-design]
 keywords:
   - k: playful
     why: Gesture- and tap-based, designed to feel like play.

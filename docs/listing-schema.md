@@ -199,7 +199,8 @@ Listing status (v12):
   - Piano V, Stage-73 V, Wurli V, CP-70 V, Clavinet V, B-3 V, Farfisa V, Vox Continental V, Mellotron V → Real instruments › Keys, each with its product page's realism wording.
   - Solina V → Synths › Analog-style.
   - Augmented GRAND PIANO, STRINGS, BRASS, WOODWINDS, VOICES, MALLETS, YANGTZE, PERSIA: stay in Hybrid ("blend" wording) and get `instrument` values.
-- Batches on other branches (DAWs, Code, Native Instruments, Spitfire, Output, Plugin Alliance) were still at v11 when this landed: run the steps above when they merge.
+- Merged before v12 landed (Native Instruments, Output, Plugin Alliance and others, 192 listings): bumped. Output Exhale → Sample-based › Samplers (vocal phrase engine, not Voices); Output Analog Strings and Analog Brass & Winds stay in Hybrid with `instrument` values (judgement, pending).
+- Branches still open at v11 (e.g. Spitfire): run the steps above when they merge.
 
 ## Template for new entries
 ```

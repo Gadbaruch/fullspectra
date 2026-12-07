@@ -1,0 +1,124 @@
+---
+schema_version: 12
+name: "karacter"
+slug: elysia-karacter
+developer: "elysia"
+developer_note: "German maker of discrete Class A studio hardware; its plug-ins are developed by Brainworx and sold through Plugin Alliance"
+category: effects/saturation-distortion
+platforms: [macOS, Windows]
+platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
+formats: [VST3, AU, AAX]
+price_usd: 75
+price_model: paid
+price_note: "List price $75 (plugin-alliance.com, 7 Dec 2026; on sale for $24.99 that day)"
+difficulty: beginner
+difficulty_reason: "A few drive and colour controls."
+first_release: "2017-06"
+first_release_confidence: high
+last_update: "2026-03"
+last_update_note: "Version 1.11.0 (27 Mar 2026, Plugin Alliance version history)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Mild saturation fattens tracks."
+  - k: gritty
+    why: "Can be pushed to heavy distortion."
+  - k: bright
+    why: "Adds sparkle as well as weight."
+tags: [emulation]
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.plugin-alliance.com/products/karacter
+stores:
+  - label: "Plugin Alliance"
+    url: https://www.plugin-alliance.com/products/karacter
+links:
+  - label: "Developer"
+    url: https://www.plugin-alliance.com/products/karacter
+  - label: "Manual (PDF)"
+    url: https://files.plugin-alliance.com/products/elysia_karacter/elysia_karacter_manual.pdf
+images:
+  - src: /images/tools/elysia-karacter/ui.webp
+    alt: "karacter interface"
+    source: "Image: Plugin Alliance"
+    permission: "official store product page, https://www.plugin-alliance.com/products/karacter, downloaded 2026-12-07"
+demos:
+  - title: "karacter session 3 - mastering"
+    youtube_id: "hiic2q3Tw_I"
+    source: "elysia (YouTube)"
+    official: true
+  - title: "karacter session 1 - drums"
+    youtube_id: "FECDS-g55Qw"
+    source: "elysia (YouTube)"
+    official: true
+  - title: "karacter session 2 - synths & FX"
+    youtube_id: "X85slBRB1fk"
+    source: "elysia (YouTube)"
+    official: true
+  - title: "elysia karacter in Action - Demo"
+    youtube_id: "DMW9gQj4ahQ"
+    source: "Plugin Alliance (YouTube)"
+    official: true
+  - title: "Plugin Alliance - elysia karacter - Mixing With Mike Plugin of the Week"
+    youtube_id: "ucZFFzpjClQ"
+    source: "Mixing With Mike (YouTube)"
+    official: false
+  - title: "First Look - Karacter Saturation Plug-in From Plugin Alliance"
+    youtube_id: "kUGkvxVsC8w"
+    source: "Production Expert (YouTube)"
+    official: false
+  - title: "Elysia Karacter AB TEST with PLUGIN!"
+    youtube_id: "pmfcOdgUTHY"
+    source: "White Sea Studio (YouTube)"
+    official: false
+  - title: "PLUGIN VS HARDWARE - ELYSIA KARACTER"
+    youtube_id: "hr8R2dZmbJ4"
+    source: "Strob Studio Mixing & Mastering (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.plugin-alliance.com/hc/en-us
+      note: "Plugin Alliance help centre (PA sells and activates the plug-in)"
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@PluginAllianceTV/
+    - label: Instagram
+      url: https://www.instagram.com/pluginalliance/
+    - label: Facebook
+      url: https://www.facebook.com/pluginalliance
+used_by: []
+---
+
+## Summary
+A model of elysia's karacter, a discrete Class A stereo saturator nicknamed 'the colouring box', from mild warmth to full distortion. Sold as a bundle of plug-in versions.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Which versions the bundle contains was not itemised; check the manual.
+- elysia's own social channels not checked; Plugin Alliance channels listed instead.
+- url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
+- Which Plugin Alliance subscription tiers include this plug-in was not checked.
+- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, elysia, partner brands), requested by Gad
+- 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation

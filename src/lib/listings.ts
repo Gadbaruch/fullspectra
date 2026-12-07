@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
-import { devSlug } from './filter-core';
+import { devSlug, TAG_FEEL } from './filter-core';
 import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
@@ -45,17 +45,18 @@ export function under(list: Listing[], c: Category, s?: Shelf, x?: SubShelf) {
   return list.filter((e) => e.data.category === prefix || e.data.category.startsWith(prefix + '/'));
 }
 
-/** Top 3 for card image strips: featured first, then most known. */
+/** Top 3 for card image strips: ones with a product image first (a placeholder never leads), then featured, then most known. */
 export function topThree(list: Listing[]) {
   return [...list]
-    .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
+    .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.images.length > 0) - Number(a.data.images.length > 0) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
     .slice(0, 3);
 }
 
 /** Cross-category tags: the listing's own `tags`, plus ones that follow from other fields. */
 export function tagsOf(d: Listing['data']): string[] {
   const t = new Set<string>(d.tags);
-  if (d.keywords.some((k) => k.k === 'experimental')) t.add('experimental');
+  for (const [tag, feel] of Object.entries(TAG_FEEL)) if (d.keywords.some((k) => k.k === feel)) t.add(tag);
+  if (d.industry_use === 'staple') t.add('staple');
   if (d.price_model === 'open-source') t.add('open-source');
   if (d.category.startsWith('code/ai-music-models')) t.add('ai');
   return [...t];
@@ -107,3 +108,22 @@ export function keywordIndex(list: Listing[]) {
   for (const e of list) for (const { k } of e.data.keywords) m.set(k, [...(m.get(k) ?? []), e]);
   return m;
 }
+
+export type Developer = CollectionEntry<'developers'>['data'] & { slug: string };
+export const DEV_KIND_LABEL = { indie: 'Indie', company: 'Company', startup: 'Startup', 'open-source': 'Open source' } as const;
+export const DEV_KIND_COLOR = { indie: '#8EEBCB', company: '#9FB6FF', startup: '#FFB98F', 'open-source': '#B79CFF' } as const;
+export const DEV_SIZE_LABEL = { solo: 'One person', small: 'Small team', medium: 'Mid-size', large: 'Large' } as const;
+
+/** Developer facts from data/developers.yaml, by slug. Warns (once) about listing developers with no entry. */
+export async function getDevelopers(listings: Listing[]): Promise<Map<string, Developer>> {
+  const m = new Map<string, Developer>();
+  for (const e of await getCollection('developers')) {
+    if (e.id !== devSlug(e.data.name)) throw new Error(`developers.yaml: key "${e.id}" should be "${devSlug(e.data.name)}" for "${e.data.name}"`);
+    m.set(e.id, { ...e.data, slug: e.id });
+  }
+  const missing = [...new Set(listings.filter((e) => !e.data.fixture).map((e) => e.data.developer))].filter((n) => !m.has(devSlug(n)));
+  if (missing.length && !devWarned) console.warn(`\n[fullspectra] developers with no entry in data/developers.yaml: ${missing.join(', ')}\n`);
+  devWarned = true;
+  return m;
+}
+let devWarned = false;
