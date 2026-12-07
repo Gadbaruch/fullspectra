@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dist COLDFIRE"
 slug: arturia-dist-coldfire
 developer: Arturia

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Zebra Legacy
 slug: u-he-zebra-legacy
 developer: u-he

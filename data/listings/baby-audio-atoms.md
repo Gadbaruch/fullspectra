@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Atoms
 slug: baby-audio-atoms
 developer: Baby Audio

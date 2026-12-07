@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Comp VCA-65"
 slug: arturia-comp-vca-65
 developer: Arturia

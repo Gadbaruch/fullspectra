@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Bus EXCITER-104"
 slug: arturia-bus-exciter-104
 developer: Arturia

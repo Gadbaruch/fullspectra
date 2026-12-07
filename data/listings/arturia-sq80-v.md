@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SQ80 V"
 slug: arturia-sq80-v
 developer: Arturia

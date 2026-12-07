@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: FilterFreak
 slug: soundtoys-filterfreak
 developer: Soundtoys

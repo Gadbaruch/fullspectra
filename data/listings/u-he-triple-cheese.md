@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Triple Cheese
 slug: u-he-triple-cheese
 developer: u-he

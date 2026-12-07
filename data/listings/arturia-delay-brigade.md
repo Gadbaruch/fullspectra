@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Delay BRIGADE"
 slug: arturia-delay-brigade
 developer: Arturia

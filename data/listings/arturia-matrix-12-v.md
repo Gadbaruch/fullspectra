@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Matrix-12 V"
 slug: arturia-matrix-12-v
 developer: Arturia

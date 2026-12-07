@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CZ V"
 slug: arturia-cz-v
 developer: Arturia

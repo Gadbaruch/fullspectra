@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Twin 3"
 slug: fabfilter-twin
 developer: FabFilter

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Bus PEAK"
 slug: arturia-bus-peak
 developer: Arturia

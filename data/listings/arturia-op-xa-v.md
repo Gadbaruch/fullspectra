@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "OP-Xa V"
 slug: arturia-op-xa-v
 developer: Arturia

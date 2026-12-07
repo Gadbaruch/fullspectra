@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: MFM2
 slug: u-he-mfm2
 developer: u-he

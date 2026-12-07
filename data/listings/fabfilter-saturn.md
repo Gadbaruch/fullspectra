@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Saturn 2"
 slug: fabfilter-saturn
 developer: FabFilter

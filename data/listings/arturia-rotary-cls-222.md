@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rotary CLS-222"
 slug: arturia-rotary-cls-222
 developer: Arturia

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Little AlterBoy
 slug: soundtoys-little-alterboy
 developer: Soundtoys

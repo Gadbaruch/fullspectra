@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rev OCEAN"
 slug: arturia-rev-ocean
 developer: Arturia

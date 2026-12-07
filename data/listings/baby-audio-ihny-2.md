@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: IHNY-2
 slug: baby-audio-ihny-2
 developer: Baby Audio

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Filter M12"
 slug: arturia-filter-m12
 developer: Arturia

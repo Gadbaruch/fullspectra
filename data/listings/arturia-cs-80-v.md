@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CS-80 V"
 slug: arturia-cs-80-v
 developer: Arturia

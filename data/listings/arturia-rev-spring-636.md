@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rev SPRING-636"
 slug: arturia-rev-spring-636
 developer: Arturia

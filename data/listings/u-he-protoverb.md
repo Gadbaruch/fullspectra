@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Protoverb
 slug: u-he-protoverb
 developer: u-he

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Colour Copy
 slug: u-he-colour-copy
 developer: u-he

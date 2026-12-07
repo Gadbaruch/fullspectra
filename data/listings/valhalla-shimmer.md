@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Valhalla Shimmer
 slug: valhalla-shimmer
 developer: Valhalla DSP

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "KORG MS-20 V"
 slug: arturia-korg-ms-20-v
 developer: Arturia

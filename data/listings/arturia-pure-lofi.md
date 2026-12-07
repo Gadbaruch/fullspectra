@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pure LoFi"
 slug: arturia-pure-lofi
 developer: Arturia

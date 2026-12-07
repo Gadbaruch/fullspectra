@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Transit 2
 slug: baby-audio-transit-2
 developer: Baby Audio

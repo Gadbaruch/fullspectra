@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Flanger BL-20"
 slug: arturia-flanger-bl-20
 developer: Arturia

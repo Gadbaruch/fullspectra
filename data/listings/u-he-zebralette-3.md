@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Zebralette 3
 slug: u-he-zebralette-3
 developer: u-he

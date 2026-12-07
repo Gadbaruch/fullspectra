@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Volcano 3"
 slug: fabfilter-volcano
 developer: FabFilter

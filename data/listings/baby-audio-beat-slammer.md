@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Beat Slammer
 slug: baby-audio-beat-slammer
 developer: Baby Audio

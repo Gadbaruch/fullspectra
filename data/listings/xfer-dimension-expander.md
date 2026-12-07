@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Dimension Expander
 slug: xfer-dimension-expander
 developer: Xfer Records

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Valhalla Delay
 slug: valhalla-delay
 developer: Valhalla DSP
