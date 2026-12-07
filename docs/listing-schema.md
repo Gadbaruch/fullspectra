@@ -225,6 +225,13 @@ Listing status (v12):
 - First application: Pedalboard, librosa and Essentia (drafts) moved from Plugin & app frameworks.
 - Music-theory libraries (notes, chords, scales; no sound of their own) also go here, in any language, including browser ones: Tonal (draft) moved from Web audio libraries, decided by Gad.
 
+### Trackers addendum — 2026-12-07 — Workstations › Trackers shelf (no version bump)
+- Decided by Gad: **trackers get their own shelf**, `workstations/trackers`: pattern editors where notes and effects are typed in vertical columns (ProTracker, FastTracker and Impulse Tracker style, chip trackers, modern tracker DAWs). They no longer go to New & experimental. A tracker that runs in the browser is filed here too; the Web platform filter covers it.
+- `tracker` is **not a keyword**: the shelf says it. `chiptune` is on the shared Feels list for the retro chip sound, on or off this shelf.
+- Hybrids (a tracker joined to a modular synth, like SunVox) go by what the developer leads with; note the alternative in Missing.
+- Check existing listings: any Workstations listing whose developer calls it a tracker → move here and note it in History.
+- First application: Renoise, OpenMPT, MilkyTracker, Furnace, Radium, SunVox and BassoonTracker.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

@@ -3,7 +3,7 @@ schema_version: 12
 name: "Furnace"
 slug: furnace
 developer: tildearrow and contributors
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS and Linux (packaged by several Linux distributions)"
 formats: [Standalone]
@@ -18,8 +18,8 @@ last_update: "2025-06"
 last_update_note: "v0.6.8.3 (12 Jun 2025, GitHub release)"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "A pattern-based tracker with per-chip channels."
+  - k: detailed
+    why: "Each chip's own parameters and quirks are exposed channel by channel."
   - k: chiptune
     why: "Emulates many classic console and computer sound chips (FM, PSG and wavetable)."
   - k: hardware-like
@@ -72,7 +72,7 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker, chiptune: new; not in the Workstations feels set.
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - Release cadence: last tagged GitHub release is June 2025; check for newer builds before approval.
@@ -84,3 +84,5 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: a young open-source tracker focused on chip emulation
 - 2026-12-07 image from the official GitHub repository; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `detailed` from the listing's own text.

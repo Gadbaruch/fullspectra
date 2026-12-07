@@ -4,7 +4,7 @@ name: "Radium"
 slug: radium
 developer: Kjetil Matheussen
 developer_note: "Independent developer"
-category: workstations/new-experimental
+category: workstations/trackers
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows 8+, macOS 14+, Linux (glibc 2.34+) · hosts AU, LADSPA, LV2, VST and VST3 plug-ins · built-in Pure Data support"
 formats: [Standalone]
@@ -19,8 +19,8 @@ last_update: "2026-12"
 last_update_note: "8.4.58 (tag dated 4 Dec 2026, GitHub)"
 added: 2026-12-07
 keywords:
-  - k: tracker
-    why: "A tracker-style vertical editor where notes and effects are also edited graphically."
+  - k: visual
+    why: "Notes, pitch, velocity and effects are drawn as lines right in the tracker grid."
   - k: modular
     why: "A modular mixer and instrument graph, with Pure Data built in."
   - k: experimental
@@ -75,7 +75,7 @@ A music editor that mixes a tracker's vertical grid with graphical editing of no
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- tracker: new (see Renoise).
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - Image is from version 6; newer screenshots would help.
@@ -86,3 +86,4 @@ A music editor that mixes a tracker's vertical grid with graphical editing of no
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: radium.dog describes "a music editor with a new type of interface" that is also a DAW
 - 2026-12-07 image from radium.dog; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `visual` from the listing's own text.
