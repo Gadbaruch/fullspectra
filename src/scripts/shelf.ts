@@ -1,6 +1,6 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
+  emptyState, FULL, GRAD, RUNS_LABEL, type SliderKey, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
 const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
@@ -22,6 +22,7 @@ export function initShelf(root: HTMLElement) {
     data: {
       price: Number(el.dataset.price),
       level: el.dataset.level ?? '',
+      year: el.dataset.year ? Number(el.dataset.year) : undefined,
       runs: (el.dataset.runs ?? '').split(','),
       fmt: (el.dataset.fmt ?? '').split(','),
       dev: el.dataset.dev ?? '',
@@ -115,7 +116,7 @@ export function initShelf(root: HTMLElement) {
     showDevs();
     // Sliders
     for (const g of $$<HTMLElement>('[data-slider]')) {
-      const k = g.dataset.slider as 'price' | 'level';
+      const k = g.dataset.slider as SliderKey;
       const n = Number(g.dataset.n);
       const [a, b] = s[k];
       const p = (i: number) => `${((i / (n - 1)) * 100).toFixed(3)}%`;
@@ -140,7 +141,7 @@ export function initShelf(root: HTMLElement) {
     const labels: string[] = [];
     const labelOf = (k: 'runs' | 'fmt' | 'dev', v: string) => (k === 'dev' ? devName(v) : RUNS_LABEL[v] ?? v);
     for (const k of ['runs', 'fmt', 'dev'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(labelOf(k, v))}" style="${tint(GROUP[k])}">${esc(labelOf(k, v))}${X}</button>`);
-    for (const k of ['price', 'level'] as const) {
+    for (const k of ['price', 'level', 'released'] as const) {
       const t = rangeText(k, s[k], sym());
       const n = FULL[k][1];
       if (t) labels.push(`<button type="button" class="tag" data-rm="${k}" aria-label="Remove filter ${esc(t)}" style="${tint(colorAt(GRAD[k], (s[k][0] + s[k][1]) / 2 / n))}">${esc(t)}${X}</button>`);
@@ -190,7 +191,7 @@ export function initShelf(root: HTMLElement) {
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
     $<HTMLElement>('[data-empty]').hidden = !((rows.length || cards.length) && shown === 0);
-    const n = s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0);
+    const n = s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0) + (rangeText('released', s.released) ? 1 : 0);
     $<HTMLElement>('[data-filter-count]').textContent = n ? String(n) : '';
     const sortEl = $<HTMLSelectElement>('[data-sort]');
     if (sortEl) sortEl.value = s.sort;
@@ -208,12 +209,12 @@ export function initShelf(root: HTMLElement) {
     if (t.dataset.dev) return set({ dev: toggle(s.dev, t.dataset.dev) });
     if (t.hasAttribute('data-dev-more')) { devOpen = !devOpen; return showDevs(); }
     if (t.dataset.stop) {
-      const k = t.closest<HTMLElement>('[data-slider]')!.dataset.slider as 'price' | 'level';
+      const k = t.closest<HTMLElement>('[data-slider]')!.dataset.slider as SliderKey;
       return set({ [k]: clickStop(s[k], Number(t.dataset.stop)) });
     }
     if (t.dataset.rm) {
       const [k, v] = t.dataset.rm.split(/:(.*)/s);
-      if (k === 'price' || k === 'level') return set({ [k]: [...FULL[k]] });
+      if (k === 'price' || k === 'level' || k === 'released') return set({ [k]: [...FULL[k]] });
       if (k === 'feel') return set({ feels: s.feels.filter((x) => x !== v) });
       if (k === 'tag') return set({ tags: s.tags.filter((x) => x !== v) });
       if (k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });

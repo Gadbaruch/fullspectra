@@ -5,7 +5,7 @@ import { getListings, keywordIndex } from '../lib/listings';
 export const GET: APIRoute = async ({ site }) => {
   const all = (await getListings()).filter((e) => !e.data.fixture);
   const paths = [
-    '/', '/feels/', '/suggest/',
+    '/', '/feels/', '/developers/', '/suggest/',
     ...categories.flatMap((c) => [href.category(c), ...c.shelves.flatMap((s) => [href.shelf(c, s), ...s.sub_shelves.map((x) => href.sub(c, s, x))])]),
     ...all.map((e) => href.tool(e.data.slug)),
     ...[...keywordIndex(all).keys()].map((k) => `/feels/${k}/`),

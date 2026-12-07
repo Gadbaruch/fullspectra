@@ -45,6 +45,21 @@ describe('matches', () => {
     expect(devSlug('Valhalla DSP')).toBe('valhalla-dsp');
     expect(devSlug('Jambl GmbH')).toBe('jambl-gmbh');
   });
+  it('release year range', () => {
+    const y = (year: number) => ({ ...row, year });
+    expect(matches(y(2008), st('released=3-6'))).toBe(false); // since 2015
+    expect(matches(y(2015), st('released=3-6'))).toBe(true);
+    expect(matches(y(2019), st('released=0-3'))).toBe(false); // up to 2015
+    expect(matches(y(2004), st('released=0-0'))).toBe(true); // before 2005
+    expect(matches(y(2005), st('released=0-0'))).toBe(false);
+    expect(matches(row, st('released=3-6'))).toBe(true); // no year: not filtered out
+    expect(serializeState(st('released=3-6'))).toBe('released=3-6');
+    expect(rangeText('released', [3, 6])).toBe('Since 2015');
+    expect(rangeText('released', [0, 2])).toBe('Up to 2010');
+    expect(rangeText('released', [0, 0])).toBe('Before 2005');
+    expect(rangeText('released', [2, 4])).toBe('2010–2020');
+    expect(rangeText('released', [0, 6])).toBeNull();
+  });
   it('options within a group widen (OR)', () => {
     expect(matches(row, st('runs=Linux,Windows'))).toBe(true);
     expect(matches(row, st('runs=Linux'))).toBe(false);

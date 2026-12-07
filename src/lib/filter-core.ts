@@ -17,7 +17,13 @@ export const devSlug = (name: string) =>
 export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
-export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'] } as const;
+/** Release year (from first_release). Stop 0 = no lower bound ("Older"); the last stop = this year,
+ *  and as an upper bound means no limit ("Now"). */
+export const THIS_YEAR = new Date().getFullYear();
+export const RELEASE_STOPS = [0, 2005, 2010, 2015, 2020, 2023, THIS_YEAR] as const;
+export const RELEASE_LABELS = ['Older', '2005', '2010', '2015', '2020', '2023', 'Now'];
+export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'] } as const;
+export type SliderKey = 'price' | 'level' | 'released';
 
 export interface FilterState {
   feels: string[];
@@ -27,6 +33,7 @@ export interface FilterState {
   fmt: string[];
   price: [number, number]; // stop indices
   level: [number, number];
+  released: [number, number];
   sort: SortKey;
 }
 
@@ -35,15 +42,16 @@ export interface RowData {
   dev?: string;
   price: number;
   level: string;
+  year?: number; // first release year
   runs: string[];
   fmt: string[];
   feels: string[];
 }
 
-export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number] };
+export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number] };
 
 export function emptyState(): FilterState {
-  return { feels: [], tags: [], dev: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
+  return { feels: [], tags: [], dev: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], released: [...FULL.released], sort: 'known' };
 }
 
 const list = (v: string | null, allowed?: readonly string[]) =>
@@ -67,6 +75,7 @@ export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[])
     fmt: list(q.get('fmt'), FORMATS),
     price: range(q.get('price'), FULL.price),
     level: range(q.get('level'), FULL.level),
+    released: range(q.get('released'), FULL.released),
     sort: sort && sort in SORTS ? (sort as SortKey) : 'known',
   };
 }
@@ -83,6 +92,7 @@ export function serializeState(s: FilterState): string {
   if (s.dev.length) q.set('dev', s.dev.join(','));
   if (!isFull(s.price, FULL.price)) q.set('price', s.price.join('-'));
   if (!isFull(s.level, FULL.level)) q.set('level', s.level.join('-'));
+  if (!isFull(s.released, FULL.released)) q.set('released', s.released.join('-'));
   if (s.sort !== 'known') q.set('sort', s.sort);
   return q.toString().replace(/%2C/g, ',');
 }
@@ -104,15 +114,30 @@ export function matches(r: RowData, s: FilterState): boolean {
   if (r.price < lo || r.price > hi) return false;
   const lv = LEVELS.indexOf(r.level as (typeof LEVELS)[number]);
   if (lv < s.level[0] || lv > s.level[1]) return false;
+  if (r.year !== undefined && !isFull(s.released, FULL.released)) {
+    const [a, b] = s.released;
+    const last = RELEASE_STOPS.length - 1;
+    const lo = a === 0 ? -Infinity : RELEASE_STOPS[a];
+    const hi = b === last ? Infinity : b === 0 ? RELEASE_STOPS[1] - 1 : RELEASE_STOPS[b];
+    if (r.year < lo || r.year > hi) return false;
+  }
   return true;
 }
 
 export function anyActive(s: FilterState) {
-  return s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
+  return s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level) || !isFull(s.released, FULL.released);
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */
-export function rangeText(k: 'price' | 'level', r: [number, number], sym = '$'): string | null {
+export function rangeText(k: SliderKey, r: [number, number], sym = '$'): string | null {
+  if (k === 'released') {
+    const L = RELEASE_LABELS, last = L.length - 1, [a, b] = r;
+    if (a === 0 && b === last) return null;
+    if (a === b) return a === 0 ? `Before ${L[1]}` : a === last ? 'This year' : `Released in ${L[a]}`;
+    if (a === 0) return `Up to ${L[b]}`;
+    if (b === last) return `Since ${L[a]}`;
+    return `${L[a]}–${L[b]}`;
+  }
   const labels = k === 'price' ? PRICE_LABELS.map((l) => l.replace('$', sym)) : LEVEL_LABELS;
   const n = labels.length;
   const [a, b] = r;

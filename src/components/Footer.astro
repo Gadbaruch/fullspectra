@@ -22,7 +22,7 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
     </div>
   </div>
   <div class="wrap foot-line">
-    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, ORGANISED FOR HUMANS.</span><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
+    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, ORGANISED FOR HUMANS.</span><a href="/developers/" class="foot-link">ALL DEVELOPERS</a><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
   </div>
 </footer>
 <script>
@@ -44,5 +44,7 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
   .news-row { display: flex; gap: 8px; margin-top: 14px; max-width: 520px; }
   .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
   .news-msg { margin: 10px 0 0; font-size: 13px; color: var(--ut); min-height: 1em; }
+  .foot-link { color: var(--text-3b); text-decoration: none; }
+  .foot-link:hover { color: var(--text-hi); }
   .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--text-3b); border-top: 1px solid var(--hair); }
 </style>

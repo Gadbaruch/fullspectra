@@ -10,7 +10,7 @@ import ToolRow from './ToolRow.astro';
 import type { Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
-import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, devSlug } from '../lib/filter-core';
+import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, devSlug, RELEASE_LABELS } from '../lib/filter-core';
 
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
 const { items, category, mode = 'rows' } = Astro.props;
@@ -35,6 +35,7 @@ const pct = (i: number, n: number) => `${((i / (n - 1)) * 100).toFixed(3)}%`;
 const sliders = [
   { key: 'price', label: 'Price', any: 'Any price', labels: PRICE_LABELS, grad: `linear-gradient(90deg, ${GRAD.price.join(', ')})` },
   { key: 'level', label: 'Level', any: 'All levels', labels: LEVEL_LABELS, grad: `linear-gradient(90deg, ${GRAD.level.join(', ')})` },
+  { key: 'released', label: 'Released', any: 'Any year', labels: RELEASE_LABELS, grad: `linear-gradient(90deg, ${GRAD.released.join(', ')})` },
 ];
 const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2 L4.2 7.4 L8.2 2.8" fill="none" stroke="#0C0F14" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>`;
 ---
@@ -131,9 +132,12 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
               </button>
             ))}
             <p class="dev-none" data-dev-none hidden>No developer by that name here.</p>
-            {devs.length > DEV_SHOWN && (
-              <button type="button" class="ghost dev-more" data-dev-more aria-expanded="false">Show all {devs.length}</button>
-            )}
+            <div class="dev-foot">
+              {devs.length > DEV_SHOWN && (
+                <button type="button" class="ghost dev-more" data-dev-more aria-expanded="false">Show all {devs.length}</button>
+              )}
+              <a class="dev-page" href="/developers/">All developers →</a>
+            </div>
           </div>
         )}
 
@@ -188,7 +192,10 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .dev-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: var(--text); font: 300 13px var(--font); }
   .dev-opt .dev-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .dev-opt .dev-n { font-size: 10px; color: var(--text-3b); }
-  .dev-more { padding: 0; margin-top: 4px; }
+  .dev-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
+  .dev-more { padding: 0; }
+  .dev-page { margin-left: auto; font-size: 12px; color: var(--text-3); }
+  .dev-page:hover { color: var(--text-hi); }
   .dev-none { margin: 4px 0 0; font-size: 12px; color: var(--text-3); }
   .shelf-list[data-mode='cards'] .list-head { margin-bottom: 14px; }
   .empty { padding: 40px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 14px; }
