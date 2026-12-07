@@ -64,6 +64,14 @@ demos:
     youtube_id: "04-9UUYC4ko"
     source: "CatSynth TV (YouTube)"
     official: false
+  - title: "Arturia ARP 2600v Becomes A Virtual Classic"
+    youtube_id: "l1bEVzG2Rlk"
+    source: "gearwire (YouTube)"
+    official: false
+  - title: "Arturia ARP 2600 v3 Tutorial - Part 1: Overview & Modular Basics"
+    youtube_id: "QfsiDs4QO6o"
+    source: "pointblank music school (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia ARP 2600V review"
@@ -110,7 +118,7 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 
 ## Missing / to check
 - First release: ARP 2600 V first released October 2004 (Arturia press release).
-- Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 0 official Arturia and 5 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more.
 - Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Discord and subreddit not checked.
@@ -121,3 +129,4 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

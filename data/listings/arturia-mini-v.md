@@ -64,6 +64,14 @@ demos:
     youtube_id: "U3rJOp2bZWQ"
     source: "Ian Waugh (YouTube)"
     official: false
+  - title: "Arturia Mini V4 Sound Demo - Minimoog Update  - V Collection X"
+    youtube_id: "7YkYmqHnl4Q"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia Mini V4 | No Talking |"
+    youtube_id: "9koiQF-jBZg"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection X"
@@ -120,7 +128,7 @@ A recreation of the Minimoog Model D, the monosynth behind countless leads and b
 
 ## Missing / to check
 - First release: Minimoog V announced at NAMM, January 2004 (Arturia press release).
-- Demos: 1 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 1 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Leads (not used): John Nathaniel and Victor Le Masne stories on arturia.com; Men I Trust say they use Arturia's Minimoog sounds (Reverb interview, page blocks automated reading, not verified). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -130,3 +138,4 @@ A recreation of the Minimoog Model D, the monosynth behind countless leads and b
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

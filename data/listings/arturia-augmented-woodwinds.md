@@ -60,6 +60,10 @@ demos:
     youtube_id: "q3mAy5RLaPg"
     source: "Walter Giroldi (YouTube)"
     official: false
+  - title: "Augmented WOODWINDS (ARTURIA) | VST Preview [FREE Demo] - LIVE @yahweh_music_studio"
+    youtube_id: "mk_oLf20Dsk"
+    source: "Yahweh Music Live (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection X"
@@ -108,7 +112,7 @@ Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recor
 - Also considered, left out because the category already says it: cinematic.
 
 ## Missing / to check
-- Demos: 0 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target. A second, wider search (7 Dec 2026) added more.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -117,3 +121,4 @@ Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recor
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

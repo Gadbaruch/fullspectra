@@ -60,6 +60,14 @@ demos:
     youtube_id: "gXDsELj3xio"
     source: "Simon Le Grec (YouTube)"
     official: false
+  - title: "ARTURIA - Phaser BI-TRON Software Effects | Plugin Demo Test Based on MU-TRON BI-Phase 🎸"
+    youtube_id: "TCgL7sCeYRA"
+    source: "Alberto Martinez Del Rio Guitar (YouTube)"
+    official: false
+  - title: "Arturia 3 Modulation FX Review"
+    youtube_id: "AmhgWP-4DF0"
+    source: "Ask.Audio (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Modulations"
@@ -107,7 +115,7 @@ A recreation of the Mu-Tron Bi-Phase double phaser pedal, with two sweep generat
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: 0 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: One added demo reviews the whole 3 Modulation FX bundle.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
@@ -118,3 +126,4 @@ A recreation of the Mu-Tron Bi-Phase double phaser pedal, with two sweep generat
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

@@ -64,6 +64,10 @@ demos:
     youtube_id: "5f3cokJz5ZI"
     source: "CatSynth TV (YouTube)"
     official: false
+  - title: "The Complete Arturia FX Collection 3 Review: Is it Worth the Money?"
+    youtube_id: "97f07iY1bm4"
+    source: "Alex Reid (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia FX Collection 3 review"
@@ -107,7 +111,7 @@ An amp-style distortion and saturation effect based on a classic preamp pedal, w
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: 2 official Arturia and 1 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 2 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: The added demo reviews the whole FX Collection 3 bundle; check it shows OPAMP-21 before approving.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
@@ -118,3 +122,4 @@ An amp-style distortion and saturation effect based on a classic preamp pedal, w
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

@@ -66,6 +66,14 @@ demos:
     youtube_id: "PnomWfch_4c"
     source: "A Joe-Blog Composer (YouTube)"
     official: false
+  - title: "Arturia Augmented Mallets Play Demo"
+    youtube_id: "p2_zkdaeGMU"
+    source: "One Man And His Songs (YouTube)"
+    official: false
+  - title: "OMG! NEW & (FREE) Arturia Augmented Mallets Are Game-Changing! 😱🎶"
+    youtube_id: "wjmu0Mhfk8I"
+    source: "Emlyn In The Mix (YouTube)"
+    official: false
 mentions:
   - outlet: "CDM"
     title: "Freebies: Mallets get Arturia's Augmented treatment"
@@ -107,7 +115,7 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target. Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
+- Demos: 0 official Arturia and 5 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked. A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: Two of the added demos show Augmented MALLETS Play, the free cut-down edition.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -116,3 +124,4 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

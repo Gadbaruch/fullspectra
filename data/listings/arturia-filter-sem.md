@@ -60,6 +60,14 @@ demos:
     youtube_id: "anWB4-OMmqI"
     source: "XNB (YouTube)"
     official: false
+  - title: "Arturia FILTER SEM - Tutorial"
+    youtube_id: "KQ8pVSdSMmM"
+    source: "UDi Audio (YouTube)"
+    official: false
+  - title: "Arturia: 3 Filters & 3 Preamps In Action"
+    youtube_id: "VLdvcC1bzuk"
+    source: "Doctor Mix (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -102,7 +110,7 @@ The Oberheim SEM's state-variable filter as an effect, with modulation and extra
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: 1 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 1 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: One added demo covers the 3 Filters and 3 Preamps bundles together.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
@@ -113,3 +121,4 @@ The Oberheim SEM's state-variable filter as an effect, with modulation and extra
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad

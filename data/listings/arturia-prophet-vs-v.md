@@ -60,6 +60,14 @@ demos:
     youtube_id: "g-d9RiN_CuI"
     source: "musictrackjp (YouTube)"
     official: false
+  - title: "Arturia Prophet V Demo and Tutorial (Prophet 5 and VS modes)"
+    youtube_id: "KNEHIq2aTfc"
+    source: "CatSynth TV (YouTube)"
+    official: false
+  - title: "Arturia Prophet V - Overview"
+    youtube_id: "PHoeKFoUpjo"
+    source: "Plugin Boutique (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 9"
@@ -107,7 +115,7 @@ A recreation of the Sequential Prophet-VS vector synth, mixing four digital wave
 - Also considered, left out because the category already says it: vector.
 
 ## Missing / to check
-- Demos: 1 official Arturia and 1 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: The added demos show the older Prophet V, which combined the Prophet-5 and VS before Arturia split them in 2022.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: vector synthesis with digital waveforms; filed under wavetable as the closest shelf.
@@ -117,3 +125,4 @@ A recreation of the Sequential Prophet-VS vector synth, mixing four digital wave
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/wavetable from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 more independent demos added by agent, requested by Gad
