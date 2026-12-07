@@ -7,9 +7,11 @@ interface Props { ctx: Resolved; levelShelf: boolean }
 const { ctx, levelShelf } = Astro.props;
 const { category: c, shelf, sub } = ctx;
 const col = c.accent;
-const kids = shelf?.sub_shelves ?? [];
 const on = (b: boolean, w = 1) => (b ? `--a:${col};box-shadow:inset 0 -${w}px 0 ${col}` : undefined);
 const all = await getListings();
+// Sub-shelves with no tools are hidden, unless it's the page you're on.
+const subsOf = (s: NonNullable<typeof shelf>) => s.sub_shelves.filter((x) => (sub?.slug === x.slug && shelf?.slug === s.slug) || under(all, c, s, x).length > 0);
+const kids = shelf ? subsOf(shelf) : [];
 const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.name.toLowerCase()}`;
 ---
 <nav aria-label="Shelves" class="tree tree-2 desk">
@@ -52,9 +54,9 @@ const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.nam
     {c.shelves.map((s) => (
       <li>
         <a class="tree-item" href={href.shelf(c, s)} style={levelShelf && shelf?.slug === s.slug && !sub ? `--a:${col}` : 'color:var(--text-nav)'} aria-current={levelShelf && shelf?.slug === s.slug && !sub ? 'page' : undefined}>{s.name}<span class="n">{under(all, c, s).length}</span></a>
-        {s.sub_shelves.length > 0 && (
+        {subsOf(s).length > 0 && (
           <ul class="sub">
-            {s.sub_shelves.map((x) => (
+            {subsOf(s).map((x) => (
               <li><a class="tree-item" href={href.sub(c, s, x)} style={sub?.slug === x.slug && shelf?.slug === s.slug ? `--a:${col}` : 'color:var(--text-2b)'} aria-current={sub?.slug === x.slug && shelf?.slug === s.slug ? 'page' : undefined}>{x.name}<span class="n">{under(all, c, s, x).length}</span></a></li>
             ))}
           </ul>
