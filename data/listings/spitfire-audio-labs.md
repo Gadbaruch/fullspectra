@@ -136,7 +136,6 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 - Demos: 2 official Spitfire Audio and 5 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): mixed free collection of mostly cinematic and acoustic sounds. Engine: Splice INSTRUMENT per splice.com/instrument/labs-instrument.

@@ -94,7 +94,6 @@ A small stereo delay pulled out of Guitar Rig 7 Pro, built for ambient echoes an
 - No dedicated review or demo found; demos are Guitar Rig 7 lo-fi walkthroughs and may not show this exact module.
 - Release dates low confidence: Guitar Rig 7 (2023) included it; standalone sale seen on KVR around 2024.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

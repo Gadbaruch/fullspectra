@@ -124,7 +124,6 @@ A dual-engine distortion with an energetic interface and over 150 presets. Twist
 - Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page

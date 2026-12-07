@@ -90,7 +90,6 @@ A free one-knob tube compressor inspired by a boutique tube unit, with Punch and
 - First release 2014 (low): from MusicRadar review numbering; not checked.
 - No official NI walkthrough found.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

@@ -148,7 +148,6 @@ A subscription sampler plugin with a cloud library of royalty-free loops, one-sh
 - Category: Output calls it a 'playable sampler and instruments plugin'; filed under Samplers (you can load your own samples). It is also a sample library service; no shelf for that.
 - Arcade Overtures (Spitfire) and BMG 'The Crate' are content partnerships inside Arcade, not separate products.
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's product page ('playable sampler and instruments plugin') and own-sample kits

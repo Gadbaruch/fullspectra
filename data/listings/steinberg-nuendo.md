@@ -113,7 +113,6 @@ Steinberg's post-production DAW: everything in Cubase plus tools for film, TV an
 - Steinberg's page showed both €999 and €799; €799 may be a sale or a competitive crossgrade. Check.
 - Game-audio middleware integration (Wwise/FMOD) not re-read on the current page; summary keeps it general.
 - Used by: only one older independent source. Steinberg reference stories (PlatinumGames, The Queen) are developer-published; could be added as official pages after reading.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it an "Advanced Audio Post-Production Solution"; it's a complete DAW, so not a utility

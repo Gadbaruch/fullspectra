@@ -116,7 +116,6 @@ A recreation of the Neve 33609 diode-bridge compressor and limiter. For smooth b
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/dynamics from the Arturia FX Collection grouping and the product page

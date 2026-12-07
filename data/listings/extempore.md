@@ -115,7 +115,6 @@ A live-coding environment where you can change not only the music but the synths
 - Licence: README text is BSD 3-clause in form; no SPDX file in the repo. Recorded as "BSD 3-Clause style".
 - Few recent independent mentions; older coverage is mostly about Sorensen and Impromptu.
 - Audio languages would also fit (xtlang); filed under Live coding because the project describes itself as a live "cyber-physical programming" environment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "A cyber-physical programming environment", docs centre on live coding.

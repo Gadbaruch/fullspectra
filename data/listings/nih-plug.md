@@ -89,7 +89,6 @@ An audio plugin framework for Rust that builds VST3 and CLAP plugins from one co
 - Maintenance mode: should the listing point to the community fork (codeberg.org/BillyDM/nih-plug) as the main URL instead? Gad's call.
 - Licence: ISC per GitHub metadata; README says the plugins are under various licences.
 - No official images. Few demos (only independent tutorials).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README calls it "an API-agnostic audio plugin framework written in Rust".

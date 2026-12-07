@@ -81,7 +81,6 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - No official image: no screenshot or logo in the repo or docs. Left empty.
 - Maintainer shown by GitHub handle only (danigb); profile gives no full name.
 - Press mentions: none found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: README "a music theory library for building composition tools"; GitHub "A music theory library for Javascript".

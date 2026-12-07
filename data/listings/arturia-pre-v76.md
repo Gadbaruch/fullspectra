@@ -112,7 +112,6 @@ A recreation of the V76 tube preamp with the V612 EQ, the sound of 1960s pop. Fo
 - Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
 - Discord and subreddit not checked.
 - Category: a preamp + EQ; no channel-strip shelf exists, filed under saturation-distortion.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page

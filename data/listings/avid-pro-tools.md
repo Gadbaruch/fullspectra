@@ -125,7 +125,6 @@ Avid's DAW for recording, editing and mixing, long the default in commercial stu
 - Avid's user forum (DUC, duc.avid.com) returns 403 to the research tools and isn't linked from the Pro Tools page; add it after a manual check. Channels are Avid's company accounts (site footer).
 - first_release "1991" (Pro Tools by Digidesign) from general knowledge; medium confidence.
 - Intro limits (track count etc.) not read.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: avid.com calls it a "Professional DAW for Recording, Editing, and Mixing"

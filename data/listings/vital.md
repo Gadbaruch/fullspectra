@@ -144,7 +144,6 @@ A spectral-warping wavetable synth: besides the usual wavetable morphing, it ben
 - Licence: the GitHub source (last push May 2023) is an older version; forum users say current builds aren't published. Licence line says so.
 - Image is a frame from Vital's own demo video on vital.audio (the site has no still screenshots, only a logo).
 - Reddit not searched (blocked for research tools).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Vital Audio), requested by Gad. Filed under Wavetable: vital.audio title "Spectral warping wavetable synth".

@@ -107,7 +107,6 @@ A recreation of a classic early-1980s digital hall reverb (the Lexicon 224, per 
 - Made with Softube: the plug-in carries the Softube logo and NI says the pair was 'brought to life by Softube'.
 - Sold only in the Reverb Classics bundle with RC 48 on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

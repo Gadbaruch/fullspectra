@@ -117,7 +117,6 @@ A free 'research-ware' reverb that simulates the air in a room by building up as
 ## Missing / to check
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

@@ -121,7 +121,6 @@ A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortio
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: phase distortion is FM-like but not FM; filed under fm-additive as the closest shelf.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page

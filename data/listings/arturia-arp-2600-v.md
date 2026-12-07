@@ -123,7 +123,6 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Discord and subreddit not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page

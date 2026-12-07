@@ -144,7 +144,6 @@ A modular DSP lab for building synths, samplers, effects and sequencers, either 
 - Store lists formats as "Stand-alone, VST, AU, AAX"; KVR's 6.5.0 news says VST3 was added, so VST3 is listed. VST2 status on Apple Silicon not checked.
 - Erik Wiegand is an NI insider (see used_by_note); Tim Exile's custom Reaktor rig (MusicRadar video) not read.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 - Reaktor ensembles sold by NI are not listed separately (brief: Reaktor patches are out of scope). Folded in here: Razor, Kontour, Monark, Super 8, Reaktor Spark, Rounds, Reaktor Prism, Form, Skanner XT, Flesh, The Mouth, TRK-01, Polyplex, Molekular, The Finger. Drafts for them were removed on 7 Dec 2026 (in git history at 6c88b0d). Super 8 may now also ship as a native VST3 (MusicTech); worth a check if it should be a listing of its own.
 

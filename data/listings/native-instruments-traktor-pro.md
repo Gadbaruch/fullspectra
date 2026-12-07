@@ -140,7 +140,6 @@ NI's four-deck DJ software. Version 4 adds stem separation (iZotope RX tech) so 
 - First release 2000: Wikipedia (first Traktor version); the "Traktor Pro" name dates from later.
 - Carl Cox: DJ TechTools page text couldn't be extracted cleanly; claim is from the article title and lead (read 7 Dec 2026).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

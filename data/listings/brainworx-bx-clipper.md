@@ -120,7 +120,6 @@ A clipper for mixing and mastering: it cuts off waveform peaks above a ceiling s
 - Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
 - Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
 - No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad

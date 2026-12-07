@@ -92,7 +92,6 @@ A research-grade library for analysing audio and music, from Barcelona's Music T
 - No independent press mentions found (KVR forum only).
 - Versioning is odd: last stable GitHub release 2.0.1 (2014); current releases are 2.1 beta builds on PyPI. No Windows wheel on PyPI; Windows left out of platforms. Web = Essentia.js (separate repo, last checked stale in batch 1).
 - First release: GitHub repo from Jun 2013 (open-sourced then); low confidence.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "C++ library for audio and music analysis, description and synthesis".

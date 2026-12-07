@@ -154,7 +154,6 @@ A delay covering tape echo (modelled on RE-201/301 behaviour), bucket brigade, e
 - Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-06 approved by Gad (schema v11 category check done)

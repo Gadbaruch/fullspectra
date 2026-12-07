@@ -120,7 +120,6 @@ A gate that does more than cut noise: a cycle mode for stutter, AM and tremolo e
 - unfilteredaudio.com has no page for this product (404 on 7 Dec 2026), so url is the Plugin Alliance page.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad

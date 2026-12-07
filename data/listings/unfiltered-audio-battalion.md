@@ -126,7 +126,6 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - Placement: drum-synths; workstations/grooveboxes is an alternative because of the sequencer.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad

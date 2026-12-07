@@ -85,7 +85,6 @@ Spotify's free, open-source audio-to-MIDI converter. It listens to a recording o
 - Licence: README says Apache 2.0; Hugging Face model tag apache-2.0. Weights ship inside the package.
 - No independent press found by search (only Spotify's own engineering blog, used as a link).
 - Last release Aug 2024.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transcription model); Spotify calls it an "open source audio-to-MIDI converter".

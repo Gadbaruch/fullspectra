@@ -100,7 +100,6 @@ A standalone desktop app for sketching songs: record a vocal, guitar or piano, t
 - Category: no DAW plugins and a loop palette; filed as a new take on a DAW (New & experimental). Toys was considered but you can realistically finish tracks with it.
 - Only one independent demo found (Spasciz, ~1,100 views).
 - Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under workstations/new-experimental: Output calls it a 'music creation desktop app' with recording, arranging and stem export

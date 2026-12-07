@@ -115,7 +115,6 @@ Manley's first original EQ plug-in, designed with its hardware designers: a mid/
 - Production Expert reports it may later become hardware.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Manley, partner brands), requested by Gad

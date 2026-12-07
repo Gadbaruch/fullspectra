@@ -106,7 +106,6 @@ A phaser with up to 12 notches, Spread and Center controls to place them, and an
 - Sold only in the Effects Series – Mod Pack on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - Release year from launch coverage and NI's walkthrough videos (2018, medium).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

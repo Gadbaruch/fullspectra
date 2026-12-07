@@ -102,7 +102,6 @@ A ring modulator and frequency shifter with an oscillator you can tune, sweep or
 - Sold only in the Effects Series – Crush Pack on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - MusicRadar calls Freak the standout of the pack.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

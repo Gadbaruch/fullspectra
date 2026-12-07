@@ -120,7 +120,6 @@ A DAW built around a virtual rack of synths, samplers, drum machines and effects
 - first_release "2000" (Reason 1.0, Propellerhead) from general knowledge; low confidence.
 - Reason Rack (separate product) could get its own listing under Instruments or Utilities.
 - Reddit (r/reasoners) and community forum not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: reasonstudios.com says Reason gives "all the tools you need to make music"

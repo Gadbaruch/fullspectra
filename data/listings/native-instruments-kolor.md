@@ -96,7 +96,6 @@ A distortion pulled out of Guitar Rig 7 Pro with ten algorithms modelled on clas
 - No dedicated review or demo found; demos are Guitar Rig 7 lo-fi walkthroughs.
 - Release dates low confidence (Guitar Rig 7 era).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

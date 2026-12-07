@@ -143,7 +143,6 @@ A compressor with 14 compression styles, from clean mastering and bus glue to vi
 - Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
 - Images: one official press-kit screenshot; product-page feature shots could be added.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Dynamics: fabfilter.com lists it as "Pro-C 3 compressor" under Mixing and mastering

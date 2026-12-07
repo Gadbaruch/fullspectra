@@ -124,7 +124,6 @@ A preset player for Arturia's instruments: over 28 synth and keyboard emulations
 - Leads (not used): Blu2th story on arturia.com and a B&H video; Malay says channel ORANGE used 'the Arturia stuff' (Splice, V Collection in general, not this product). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Category: a preset player for Arturia's emulations; no preset-player shelf exists, filed under hybrid. Analog Lab Play (free) folded into this listing.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

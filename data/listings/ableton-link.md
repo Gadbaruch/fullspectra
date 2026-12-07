@@ -140,7 +140,6 @@ Ableton's open-source technology for keeping apps and devices in time over a loc
 - Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
 - Category: listed as the developer library (GitHub). For musicians it is a feature of the apps that support it; Utilities › Routing would be the user-facing alternative.
 - Link 5.0 is in beta (Nov 2026); stable is 4.1.1.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Plugin & app frameworks: a library others build into their apps (GitHub README, ableton.com "Build Link into your application")

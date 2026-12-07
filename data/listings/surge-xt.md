@@ -145,7 +145,6 @@ A free, open-source hybrid synth with two full layers per patch, each with three
 - First release: XT 1.0 on 18 Jan 2022 (KVR). Surge itself dates from Vember Audio's commercial release (mid-2000s, not checked) and was open-sourced Sep 2018.
 - Main image shows the synth inside a DAW on a monitor (the cleanest official screenshot without award badges).
 - Reddit not searched.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Hybrid: official page "Synthesis method: Subtractive hybrid"; GitHub "hybrid synthesizer".

@@ -121,7 +121,6 @@ A model of SPL's Vitalizer Mk3-T program EQ: a psychoacoustic processor that add
 - SOS Inside Tracks (Ellie Goulding 'River', Justin Bieber 'Purpose', The Greatest Showman) mention the SPL Vitalizer, but as the UAD version or hardware; not used.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, SPL, partner brands), requested by Gad

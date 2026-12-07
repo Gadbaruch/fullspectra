@@ -123,7 +123,6 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 - Leads (not used): John Nathaniel story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Category: digital waveforms (including looping 'transwaves'); filed under wavetable as the closest shelf.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/wavetable from the Arturia V Collection grouping and the product page

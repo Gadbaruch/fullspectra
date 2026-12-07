@@ -128,7 +128,6 @@ A mix referencing tool: load reference tracks, loudness-match and switch between
 ## Missing / to check
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, ADPTR Audio, partner brands), requested by Gad

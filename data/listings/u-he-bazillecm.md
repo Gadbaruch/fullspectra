@@ -107,7 +107,6 @@ A compact, free version of Bazille, first made for Computer Music magazine reade
 - u-he hosts the installer with the magazine publisher's permission 'until their online platform is established', so availability may change. A u-he forum overview says Linux builds come via the magazine; the u-he page lists Linux too. Beatzille (the Beat magazine edition) is only available from Beat, so not listed.
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

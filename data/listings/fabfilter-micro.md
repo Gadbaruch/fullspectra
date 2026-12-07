@@ -102,7 +102,6 @@ FabFilter's smallest plugin: one low-pass or high-pass filter taken from the One
 - Used by: none found on FabFilter artist pages or in the SOS Inside Track search.
 - Images: one official press-kit screenshot; product-page feature shots could be added.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under EQ & filter: fabfilter.com lists it as "Micro filter" under Basic plug-ins

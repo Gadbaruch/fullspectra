@@ -106,7 +106,6 @@ Deezer's open-source stem splitter: give it a finished song and it separates voc
 - No official image: only a logo (very wide banner); left empty like other AI model listings.
 - CDM and MusicRadar dates set to Nov 2019 (launch month), not confirmed per article; SOS and MBW dates not captured.
 - First release: repo created Sep 2019, public launch Nov 2019 (per launch coverage). Medium confidence.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (transforms audio, like Demucs): GitHub "Deezer source separation library including pretrained models".

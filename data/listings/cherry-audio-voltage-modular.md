@@ -131,7 +131,7 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 - Formats from the 2018 KVR launch news (AU, VST2, VST3, AAX, standalone); not rechecked on the current page.
 - Only one interface image on the product page (promo with a yellow frame); find a plain screenshot.
 - Used by: none found. CDM mentions David Abravanel's album *Janus* using Voltage sounds (not read; he is a CDM writer).
-- Reddit, Equipboard not checked. Conflict of interest: none found.
+- Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

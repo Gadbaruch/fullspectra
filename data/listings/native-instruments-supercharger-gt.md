@@ -100,7 +100,6 @@ The expanded Supercharger: tube-style compression with three saturation types (M
 - Filed under Dynamics.
 - First release 2014 (low): from MusicRadar news numbering; not checked.
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

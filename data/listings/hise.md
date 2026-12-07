@@ -122,7 +122,6 @@ An open-source toolkit for building virtual instruments and effects, especially 
 - hise.audio now redirects to hise.dev; site's licensing section and commercial price not read.
 - KVR news pages blocked to curl; titles from search results, dates unknown.
 - First release: KVR shows v0.99 builds around 2016; repo created Aug 2016.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the developer calls it "the open source toolkit for building virtual instruments and audio effects".

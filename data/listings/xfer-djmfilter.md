@@ -72,7 +72,6 @@ A free one-knob DJ filter in the style of club mixer filters: turn left for low-
 - No reviews or mentions found; no images on Xfer's page.
 - The freeware page spells it "DFMFilter" in one line; product is DJMFilter.
 - Consider whether a one-knob freebie this thin is worth listing.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under EQ & filter: it is a DJ-style HP/LP filter.

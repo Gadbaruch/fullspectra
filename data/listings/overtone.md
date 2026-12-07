@@ -101,7 +101,6 @@ A Clojure library for making music with code: it talks to the SuperCollider soun
 - Activity is slow: last release Nov 2024, last commit Oct 2025. Still usable; check again at next refresh.
 - CDM article date not captured (2013–2014 era).
 - Recent independent mentions: none found; YouTube demos are mostly 2014–2019 talks.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.

@@ -105,7 +105,6 @@ A drawable LFO that shapes volume, filter cutoff, resonance and pan in time with
 - Formats: Xfer says VST, AU and AAX (2+64-bit); VST3 not stated. VST2 is not a filter value.
 - Release date: earliest official video 17 Mar 2011; MusicRadar review May 2011. Last update unknown.
 - Only one mention found; no recent review.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: Xfer's description "Powerful LFO Shaping" of volume, filter and pan.
