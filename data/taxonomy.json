@@ -1098,9 +1098,9 @@
         {
           "slug": "audio-analysis-libraries",
           "name": "Audio & analysis libraries",
-          "description": "Code libraries for processing and analysing audio files and signals.",
+          "description": "Code libraries for processing and analysing audio and music, from signals and files to notes, chords and scales.",
           "sub_shelves": [],
-          "sample_count": 3,
+          "sample_count": 4,
           "sample_top_products": [
             {
               "name": "librosa",

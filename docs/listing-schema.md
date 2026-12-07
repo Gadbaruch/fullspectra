@@ -223,6 +223,7 @@ Listing status (v12):
 - Browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks; models stay in AI music models.
 - Check existing listings (judgement): any Code listing that is mainly an audio-processing or analysis library → move here (Backfill to review if approved).
 - First application: Pedalboard, librosa and Essentia (drafts) moved from Plugin & app frameworks.
+- Music-theory libraries (notes, chords, scales; no sound of their own) also go here, in any language, including browser ones: Tonal (draft) moved from Web audio libraries, decided by Gad.
 
 ## Template for new entries
 ```

@@ -7,6 +7,7 @@ Gad: add an "Audio & analysis libraries" shelf and move Pedalboard, librosa and 
 - **Taxonomy:** `code/audio-analysis-libraries` ("Code libraries for processing and analysing audio files and signals."), between Web audio libraries and AI music models; new shelf icon; brief and `docs/listing-schema.md` (addendum, no version bump) updated; fixtures regenerated.
 - **Rule of thumb:** a library you call from code to process or analyse audio (Python, C++…) goes here; browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks.
 - *Undo:* revert this commit; the three listings go back to `code/plugin-app-frameworks`.
+- **Follow-up (same day):** Gad: move Tonal here too. Music-theory libraries that make no sound belong on this shelf in any language, browser ones included; shelf description widened to "…audio and music, from signals and files to notes, chords and scales." *Undo:* set Tonal back to `code/web-audio-libraries`.
 
 ## 2026-12-07 — No single-host add-ons
 Gad: don't list packs, Max for Live devices or factory plugins that only work in one product (Max patches, Reaktor, Kontakt…); link the platform from the host's listing instead.
