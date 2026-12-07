@@ -44,15 +44,15 @@ Images: developer sites or official store pages only, converted to WebP, credite
 
 | Listing | Slug | Status |
 |---|---|---|
-| Renoise | renoise | todo |
-| Zrythm | zrythm | todo |
-| ossia score | ossia-score | todo |
-| SunVox | sunvox | todo |
-| OpenMPT | openmpt | todo |
-| Furnace | furnace | todo |
-| MilkyTracker | milkytracker | todo |
-| Radium | radium | todo |
-| Helio | helio | todo |
+| Renoise | renoise | drafted |
+| Zrythm | zrythm | drafted |
+| ossia score | ossia-score | drafted |
+| SunVox | sunvox | drafted |
+| OpenMPT | openmpt | drafted |
+| Furnace | furnace | drafted |
+| MilkyTracker | milkytracker | drafted |
+| Radium | radium | drafted |
+| Helio | helio | drafted |
 
 ## Browser DAWs (`workstations/browser-daws`)
 
@@ -90,7 +90,7 @@ Images: developer sites or official store pages only, converted to WebP, credite
 
 ## Progress
 - [x] full-daws (23 drafts; NanoStudio 2 skipped)
-- [ ] new-experimental
+- [x] new-experimental (9 drafts)
 - [ ] browser-daws
 - [ ] plugin-hosts
 - [ ] build passes, report sent
