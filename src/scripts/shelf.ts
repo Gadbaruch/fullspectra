@@ -1,6 +1,6 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, type SliderKey, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
+  emptyState, FULL, GRAD, RUNS_LABEL, type SliderKey, TAG_LABEL, TAG_FEEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
 const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
@@ -52,10 +52,11 @@ export function initShelf(root: HTMLElement) {
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
   let s: FilterState = parseState(new URLSearchParams(location.search), feelsAllowed);
-  // Where Experimental is a Feel, the Experimental tag is the same filter: show it as the Feel.
-  if (feelsAllowed.includes('experimental') && s.tags.includes('experimental')) {
-    s.tags = s.tags.filter((t) => t !== 'experimental');
-    if (!s.feels.includes('experimental')) s.feels = [...s.feels, 'experimental'];
+  // Where a tag's Feel (Experimental, Generative…) exists on this shelf, it is the same filter: show it as the Feel.
+  const asFeel = s.tags.filter((t) => TAG_FEEL[t] && feelsAllowed.includes(TAG_FEEL[t]));
+  if (asFeel.length) {
+    s.tags = s.tags.filter((t) => !asFeel.includes(t));
+    for (const t of asFeel) if (!s.feels.includes(TAG_FEEL[t])) s.feels = [...s.feels, TAG_FEEL[t]];
     const q = serializeState(s);
     history.replaceState(history.state, '', location.pathname + (q ? `?${q}` : '') + location.hash);
   }

@@ -6,7 +6,7 @@ import PageHead from '../../components/PageHead.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
 import { categories, href } from '../../lib/taxonomy';
 import { keywordColor, tint } from '../../lib/colors';
-import { TAG_COLOR, RELEASE_STOPS, THIS_YEAR } from '../../lib/filter-core';
+import { TAGS, TAG_LABEL, TAG_COLOR, RELEASE_STOPS, THIS_YEAR } from '../../lib/filter-core';
 import { getListings, keywordIndex, under, tagsOf, topThree, type Listing } from '../../lib/listings';
 
 const all = await getListings();
@@ -14,11 +14,19 @@ const idx = keywordIndex(all);
 const sinceIdx = RELEASE_STOPS.indexOf(2023);
 
 // High-level entry points. Each opens the library filtered across every category.
+const TAG_DESC: Record<string, string> = {
+  ai: 'Built on machine learning, from models to AI-assisted plugins.',
+  emulation: 'Modelled on a specific piece of classic hardware.',
+  experimental: 'Unusual ideas and new ways to make sound.',
+  'open-source': 'Source code you can read, change and build yourself.',
+  staple: 'Tools with at least three cited uses by well-known producers and engineers.',
+  realistic: 'Instruments that aim to sound like the real, acoustic thing.',
+  'funky-design': 'Interfaces that look like nothing else.',
+  minimal: 'A handful of controls, or just one.',
+  generative: 'Tools that write, vary or evolve music on their own.',
+};
 const broad = [
-  { name: 'AI', desc: 'Tools built on machine learning, from models to AI-assisted plugins.', col: TAG_COLOR.ai, url: '/?tag=ai', test: (e: Listing) => tagsOf(e.data).includes('ai') },
-  { name: 'Emulation', desc: 'Modelled on a specific piece of classic hardware.', col: TAG_COLOR.emulation, url: '/?tag=emulation', test: (e: Listing) => tagsOf(e.data).includes('emulation') },
-  { name: 'Experimental', desc: 'Unusual ideas and new ways to make sound.', col: TAG_COLOR.experimental, url: '/?tag=experimental', test: (e: Listing) => tagsOf(e.data).includes('experimental') },
-  { name: 'Open source', desc: 'Source code you can read, change and build yourself.', col: TAG_COLOR['open-source'], url: '/?tag=open-source', test: (e: Listing) => tagsOf(e.data).includes('open-source') },
+  ...TAGS.map((t) => ({ name: TAG_LABEL[t], desc: TAG_DESC[t], col: TAG_COLOR[t], url: `/?tag=${t}`, test: (e: Listing) => tagsOf(e.data).includes(t) })),
   { name: 'Free', desc: 'Costs nothing to get started.', col: '#8EEBCB', url: '/?price=0-0', test: (e: Listing) => e.data.price_usd === 0 },
   { name: 'For beginners', desc: 'Easy to pick up with no experience.', col: '#F2E28A', url: '/?level=0-0', test: (e: Listing) => e.data.difficulty === 'beginner' },
   { name: `New since 2023`, desc: `First released in the last ${THIS_YEAR - 2023 + 1} years.`, col: '#9FB6FF', url: `/?released=${sinceIdx}-${RELEASE_STOPS.length - 1}`, test: (e: Listing) => Number(e.data.first_release.slice(0, 4)) >= 2023 },
@@ -118,7 +126,8 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
   .sec { margin: 0 0 14px; font-size: 11px; font-weight: 400; letter-spacing: 1.6px; color: var(--text-3b); }
   .sub { margin: -6px 0 16px; font-size: 13px; color: var(--text-3); }
 
-  .broad { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .broad { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 1100px) { .broad { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .tile { display: flex; flex-direction: column; border-radius: var(--r-card); background: var(--p1); box-shadow: 0 0 0 1px var(--border-2); overflow: hidden; text-decoration: none; color: var(--text); transition: box-shadow var(--ease), transform var(--ease); }
   .tile:hover { box-shadow: 0 0 0 1px var(--border-4); transform: translateY(-1px); }
   .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); height: 64px; background: var(--p0); }

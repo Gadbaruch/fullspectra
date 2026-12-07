@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
-import { devSlug } from './filter-core';
+import { devSlug, TAG_FEEL } from './filter-core';
 import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
@@ -55,7 +55,8 @@ export function topThree(list: Listing[]) {
 /** Cross-category tags: the listing's own `tags`, plus ones that follow from other fields. */
 export function tagsOf(d: Listing['data']): string[] {
   const t = new Set<string>(d.tags);
-  if (d.keywords.some((k) => k.k === 'experimental')) t.add('experimental');
+  for (const [tag, feel] of Object.entries(TAG_FEEL)) if (d.keywords.some((k) => k.k === feel)) t.add(tag);
+  if (d.industry_use === 'staple') t.add('staple');
   if (d.price_model === 'open-source') t.add('open-source');
   if (d.category.startsWith('code/ai-music-models')) t.add('ai');
   return [...t];
