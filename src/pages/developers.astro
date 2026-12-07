@@ -50,7 +50,7 @@ const intro = `All ${devs.length} developers in the library, with how many of th
   <div class="head mono" aria-hidden="true"><span>DEVELOPER</span><span>TOOLS</span><span>FIRST ADDED</span><span>LAST ADDED</span></div>
   <div data-list>
     {devs.map((d) => (
-      <details class="dev" data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)}>
+      <details class="dev" id={d.slug} data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)}>
         <summary>
           <span class="name">{d.name}</span>
           <span class="mono n">{d.items.length}</span>
@@ -95,6 +95,13 @@ const intro = `All ${devs.length} developers in the library, with how many of th
     none.hidden = shown > 0;
   }
   find.addEventListener('input', render);
+  // /developers/#u-he opens and shows that developer (developer names on listings link here).
+  function openHash() {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  }
+  openHash();
+  window.addEventListener('hashchange', openHash);
   sort.addEventListener('change', render);
 </script>
 
@@ -107,7 +114,8 @@ const intro = `All ${devs.length} developers in the library, with how many of th
   .sort select option { background: var(--field-2); color: var(--text); }
   .head, summary { display: grid; grid-template-columns: minmax(0, 1fr) 70px 130px 130px; gap: 16px; align-items: baseline; }
   .head { padding: 0 0 8px 22px; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); border-bottom: 1px solid var(--hair); }
-  .dev { border-bottom: 1px solid var(--hair); }
+  .dev { border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
+  .dev:target summary .name { color: var(--text-hi); }
   summary { position: relative; padding: 14px 0 14px 22px; cursor: pointer; list-style: none; }
   summary::-webkit-details-marker { display: none; }
   summary::before { content: '›'; position: absolute; left: 4px; top: 12px; color: var(--text-3b); transition: transform var(--ease); }

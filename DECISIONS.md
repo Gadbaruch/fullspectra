@@ -67,3 +67,16 @@ Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided
 - **Developers filter** (Gad): last group in the filter column on every level. Developers on the page, most tools first; six show, "Show all" opens the rest, and a search box finds any by name. Several can be ticked (OR). In the URL as `dev=<slug>` (e.g. `valhalla-dsp`) and carried from home and category cards into shelves. On the home page it doubles as the running list of every manufacturer we cover, with tool counts.
 - **Released filter** (Gad): a range slider after Level, by first release year: Older · 2005 · 2010 · 2015 · 2020 · 2023 · Now (`released=<a>-<b>` in the URL). "Since 2015" hides anything first released before 2015. Uses `first_release`, not `last_update`, so an old product that's still updated is filtered by its age.
 - **`/developers/` page** (Gad): every developer (fixtures left out) with tool count, first and last date added, and a fold-out list of their tools (where filed, release year, date added). Search by name; sort by name, most tools, latest added or longest since added (for periodic checks). Linked from the footer and the Developers filter group. `developers` is now a reserved slug.
+
+## 2026-12-07 — UX review fixes (branch `ux-review-fixes`)
+From Claude's critical UX/UI review of the live site; Gad asked for all of it.
+- **Empty sections don't show as empty cards.** Categories (home) and shelves (category pages) with no tools are listed in one "Coming soon" line under the grid; empty categories are dimmed in the category bar. An empty category page says so.
+- **Card image strips put tools with a product image first**, ahead of `featured`, so a placeholder never leads a card. Card dots are hidden on touch screens (the strip only swipes on hover).
+- **Listing page:** price sits beside "Visit developer"; on phones the order is image → name, price, Visit → summary → demos → facts → press/community → related. The path line is gone (back link + shelf bars are enough). Buttons are kept out of the search index.
+- **Developer names link inside the site** (`/developers/#<slug>`, which opens that developer). Going to the developer's website is the Visit button's job.
+- **Home and category filters fold behind a "Filters" button on desktop**; they open by themselves when a link already carries a filter.
+- **Feels is in the category bar** (right end), so the site's signature way of browsing has an entry point.
+- **Experimental shows once:** on shelves where it is a Feel, the Experimental tag is hidden and a carried-over `tag=experimental` becomes `feel=experimental`.
+- **Search results show the product image.**
+- **Mobile:** one-row header (smaller logo, 32px currency buttons), a fade at the right of the category bar to show it scrolls, compact tool rows (small image beside the name).
+- **Polish:** shelf bar fits at 1280px, row summaries get two lines, light-mode accent text a little darker, sort label "best known".

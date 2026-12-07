@@ -52,6 +52,13 @@ export function initShelf(root: HTMLElement) {
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
   let s: FilterState = parseState(new URLSearchParams(location.search), feelsAllowed);
+  // Where Experimental is a Feel, the Experimental tag is the same filter: show it as the Feel.
+  if (feelsAllowed.includes('experimental') && s.tags.includes('experimental')) {
+    s.tags = s.tags.filter((t) => t !== 'experimental');
+    if (!s.feels.includes('experimental')) s.feels = [...s.feels, 'experimental'];
+    const q = serializeState(s);
+    history.replaceState(history.state, '', location.pathname + (q ? `?${q}` : '') + location.hash);
+  }
   // A developer link carried over from another page only applies if that developer has tools here.
   const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
   s.dev = s.dev.filter((d) => knownDevs.has(d));
@@ -220,10 +227,20 @@ export function initShelf(root: HTMLElement) {
       if (k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
     }
     if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
-    if (t.hasAttribute('data-open-filters')) return sheet(true);
+    if (t.hasAttribute('data-open-filters')) return cardsMode && desktop.matches ? inline(!root.classList.contains('filters-open')) : sheet(true);
     if (t.hasAttribute('data-close-filters')) return sheet(false);
   });
   $<HTMLSelectElement>('[data-sort]')?.addEventListener('change', (e) => set({ sort: (e.target as HTMLSelectElement).value as FilterState['sort'] }));
+
+  // Home / category (card mode) on desktop: the filter column stays folded away behind the
+  // Filters button until opened, or until a filter is already set (shared link).
+  const cardsMode = root.dataset.mode === 'cards';
+  const desktop = matchMedia('(min-width: 861px)');
+  function inline(open: boolean) {
+    root.classList.toggle('filters-open', open);
+    openBtn.setAttribute('aria-expanded', String(open));
+  }
+  if (cardsMode && desktop.matches && anyActive(s)) inline(true);
 
   // Mobile filter sheet
   function sheet(open: boolean) {

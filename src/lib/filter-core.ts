@@ -14,7 +14,7 @@ export const TAG_COLOR: Record<string, string> = { ai: '#6FD3FF', emulation: '#F
 /** URL-safe developer id: "Valhalla DSP" → "valhalla-dsp". */
 export const devSlug = (name: string) =>
   name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
+export const SORTS = { known: 'best known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
 /** Release year (from first_release). Stop 0 = no lower bound ("Older"); the last stop = this year,

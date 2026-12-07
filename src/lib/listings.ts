@@ -45,10 +45,10 @@ export function under(list: Listing[], c: Category, s?: Shelf, x?: SubShelf) {
   return list.filter((e) => e.data.category === prefix || e.data.category.startsWith(prefix + '/'));
 }
 
-/** Top 3 for card image strips: featured first, then most known. */
+/** Top 3 for card image strips: ones with a product image first (a placeholder never leads), then featured, then most known. */
 export function topThree(list: Listing[]) {
   return [...list]
-    .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
+    .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.images.length > 0) - Number(a.data.images.length > 0) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
     .slice(0, 3);
 }
 
