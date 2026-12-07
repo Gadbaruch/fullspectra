@@ -1,0 +1,73 @@
+---
+schema_version: 11
+name: WebPd
+slug: webpd
+developer: Sébastien Piquemal (sebpiq)
+developer_note: "Independent developer; sponsor-funded open-source project"
+category: code/web-audio-libraries
+platforms: [Web]
+platforms_note: "Compiler (command line, Node.js and a web compiler) that turns Pure Data patches into JavaScript or AssemblyScript/WebAssembly for web pages"
+formats: [Library]
+price_usd: 0
+price_model: open-source
+price_note: "Free and open source (LGPL-3.0)"
+licence: "LGPL-3.0"
+difficulty: advanced
+difficulty_reason: "Needs Pure Data patching skills plus some web development to embed the result."
+first_release: "2012"
+first_release_confidence: low
+last_update: "2025-10"
+last_update_note: "npm 1.0.0-alpha.14 (19 Oct 2025); repo commits until Jul 2026 (GitHub)"
+added: 2026-12-07
+keywords:
+  - k: low-level
+    why: "Compiles a patch's audio graph into plain, readable JavaScript or WebAssembly."
+  - k: generative
+    why: "Pitched for publishing generative musical works on the web."
+  - k: experimental
+    why: "Still alpha; a white-box approach to running Pd outside Pd."
+industry_use: none found
+risk_label: none
+reality_confidence: medium
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://github.com/sebpiq/WebPd
+stores: []
+links:
+  - label: Developer (GitHub)
+    url: https://github.com/sebpiq/WebPd
+images: []
+demos: []
+mentions: []
+community:
+  places:
+    - type: GitHub Issues
+      status: official
+      url: https://github.com/sebpiq/WebPd/issues
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels: []
+used_by: []
+used_by_note: "None found."
+---
+
+## Summary
+A compiler that turns Pure Data patches into code that runs in a web page. It converts the patch's audio graph into readable JavaScript or WebAssembly, so a generative piece or instrument made in Pd can be published online and run without Pd installed.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Status: 1.0 still alpha; reality_confidence medium. No demos or press found.
+- First release: repo created Jan 2012 (an earlier WebPd generation); current compiler is a rewrite. Low confidence.
+- Out-of-scope check: the brief excludes Pd *patches*, not tools that run Pd; this is a compiler, so it should be in scope. Gad to confirm.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the README calls it "a compiler for the Pure Data audio programming language allowing to run .pd patches in web pages".
