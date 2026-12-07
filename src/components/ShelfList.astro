@@ -10,7 +10,7 @@ import ToolRow from './ToolRow.astro';
 import type { Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
-import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR } from '../lib/filter-core';
+import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, devSlug } from '../lib/filter-core';
 
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
 const { items, category, mode = 'rows' } = Astro.props;
@@ -19,6 +19,15 @@ const feels = mode === 'rows' ? (category?.feels ?? []) : [];
 // Format filter: hide Library unless something on this page is a library; hide the group
 // entirely when every tool is a library (Code shelves).
 const usedFmt = new Set(items.flatMap((i) => i.data.formats));
+// Developers on this page, most tools first. The first few show; the rest open with "Show all",
+// and a search box finds any of them (also our running list of manufacturers we cover).
+const DEV_SHOWN = 6;
+const devMap = new Map<string, { name: string; n: number }>();
+for (const i of items) {
+  const k = devSlug(i.data.developer);
+  devMap.set(k, { name: i.data.developer, n: (devMap.get(k)?.n ?? 0) + 1 });
+}
+const devs = [...devMap].map(([slug, v]) => ({ slug, ...v })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
 const fmtOptions = FORMATS.filter((f) => f !== 'Library' || usedFmt.has('Library'));
 const showFormat = items.length === 0 || items.some((i) => i.data.formats.some((f) => f !== 'Library'));
 
@@ -104,6 +113,30 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
           </div>
         )}
 
+        {devs.length > 1 && (
+          <div role="group" aria-label="Developers" class="devs" data-devs>
+            <div style="display:flex;justify-content:space-between;align-items:baseline">
+              <div class="sec">DEVELOPERS</div>
+              <div class="mono dev-total">{devs.length}</div>
+            </div>
+            {devs.length > DEV_SHOWN && (
+              <label class="dev-search">
+                <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"></circle><path d="M11 11 L15 15" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg>
+                <input type="search" data-dev-search placeholder="Find a developer" aria-label="Find a developer" autocomplete="off" />
+              </label>
+            )}
+            {devs.map((d, i) => (
+              <button type="button" class="opt dev-opt" aria-pressed="false" data-dev={d.slug} data-name={d.name.toLowerCase()} data-extra={i >= DEV_SHOWN ? '' : undefined} hidden={i >= DEV_SHOWN} style="width:100%">
+                <span class="box" set:html={check} /><span class="dev-name">{d.name}</span><span class="mono dev-n">{d.n}</span>
+              </button>
+            ))}
+            <p class="dev-none" data-dev-none hidden>No developer by that name here.</p>
+            {devs.length > DEV_SHOWN && (
+              <button type="button" class="ghost dev-more" data-dev-more aria-expanded="false">Show all {devs.length}</button>
+            )}
+          </div>
+        )}
+
         <button type="button" class="ghost" style="align-self:flex-start;padding:0" data-clear>Clear all filters</button>
       </div>
       <div class="sheet-foot">
@@ -150,6 +183,13 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .sort select { appearance: none; border: 0; background: none; color: var(--text-nav); font: inherit; padding: 2px 14px 2px 2px; margin-right: -12px; cursor: pointer; }
   .sort select option { background: var(--field-2); color: var(--text); }
   .sort-wrap span { pointer-events: none; font-size: 11px; }
+  .dev-total { font-size: 10px; color: var(--text-3b); }
+  .dev-search { display: flex; align-items: center; gap: 8px; height: 30px; margin: 2px 0 6px; padding: 0 10px; border-radius: 8px; color: var(--text-3); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-3); }
+  .dev-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: var(--text); font: 300 13px var(--font); }
+  .dev-opt .dev-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dev-opt .dev-n { font-size: 10px; color: var(--text-3b); }
+  .dev-more { padding: 0; margin-top: 4px; }
+  .dev-none { margin: 4px 0 0; font-size: 12px; color: var(--text-3); }
   .shelf-list[data-mode='cards'] .list-head { margin-bottom: 14px; }
   .empty { padding: 40px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 14px; }
   .empty a { color: var(--text); }

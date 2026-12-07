@@ -3,7 +3,7 @@ import {
   emptyState, FULL, GRAD, RUNS_LABEL, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
-const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF' };
+const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
 const tint = (col: string) => `--c:${col}`;
 const OFF = 'color:var(--text-2b);background:var(--chip-off);box-shadow:inset 0 0 0 1px var(--border-3)';
 const X = '<span class="x"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></span>';
@@ -24,6 +24,7 @@ export function initShelf(root: HTMLElement) {
       level: el.dataset.level ?? '',
       runs: (el.dataset.runs ?? '').split(','),
       fmt: (el.dataset.fmt ?? '').split(','),
+      dev: el.dataset.dev ?? '',
       feels: (el.dataset.feels ?? '').split(','),
       tags: (el.dataset.tags ?? '').split(',').filter(Boolean),
     } satisfies RowData,
@@ -50,6 +51,9 @@ export function initShelf(root: HTMLElement) {
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
   let s: FilterState = parseState(new URLSearchParams(location.search), feelsAllowed);
+  // A developer link carried over from another page only applies if that developer has tools here.
+  const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
+  s.dev = s.dev.filter((d) => knownDevs.has(d));
 
   const set = (next: Partial<FilterState>) => {
     s = { ...s, ...next };
@@ -58,6 +62,32 @@ export function initShelf(root: HTMLElement) {
     render();
   };
   const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
+
+  // Developers group: first few shown, "Show all" expands, the search box filters by name.
+  // A ticked developer always stays visible.
+  let devOpen = false;
+  const devOpts = $$<HTMLButtonElement>('button.dev-opt');
+  const devSearch = $<HTMLInputElement>('[data-dev-search]');
+  const devMore = $<HTMLButtonElement>('[data-dev-more]');
+  const devName = (slug: string) => devOpts.find((b) => b.dataset.dev === slug)?.querySelector('.dev-name')?.textContent ?? slug;
+  function showDevs() {
+    const q = (devSearch?.value ?? '').trim().toLowerCase();
+    let any = false;
+    for (const b of devOpts) {
+      const on = s.dev.includes(b.dataset.dev!);
+      const vis = q ? b.dataset.name!.includes(q) : devOpen || !b.hasAttribute('data-extra') || on;
+      b.hidden = !vis;
+      any ||= vis;
+    }
+    const none = $<HTMLElement>('[data-dev-none]');
+    if (none) none.hidden = any;
+    if (devMore) {
+      devMore.hidden = !!q;
+      devMore.setAttribute('aria-expanded', String(devOpen));
+      devMore.textContent = devOpen ? 'Show fewer' : `Show all ${devOpts.length}`;
+    }
+  }
+  devSearch?.addEventListener('input', showDevs);
 
   function render() {
     // Feels chips
@@ -75,13 +105,14 @@ export function initShelf(root: HTMLElement) {
     // Keyword tags on tool rows act as feel filters too
     for (const b of $$<HTMLButtonElement>('[data-row-feel]')) b.setAttribute('aria-pressed', String(s.feels.includes(b.dataset.rowFeel!)));
     // Checkboxes
-    for (const k of ['runs', 'fmt'] as const) {
+    for (const k of ['runs', 'fmt', 'dev'] as const) {
       for (const b of $$<HTMLButtonElement>(`button.opt[data-${k}]`)) {
         const on = s[k].includes(b.dataset[k]!);
         b.setAttribute('aria-pressed', String(on));
         (b.querySelector('.box') as HTMLElement).style.background = on ? GROUP[k] : 'none';
       }
     }
+    showDevs();
     // Sliders
     for (const g of $$<HTMLElement>('[data-slider]')) {
       const k = g.dataset.slider as 'price' | 'level';
@@ -107,7 +138,8 @@ export function initShelf(root: HTMLElement) {
     // Active labels
     const box = $<HTMLElement>('[data-active]');
     const labels: string[] = [];
-    for (const k of ['runs', 'fmt'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(RUNS_LABEL[v] ?? v)}" style="${tint(GROUP[k])}">${esc(RUNS_LABEL[v] ?? v)}${X}</button>`);
+    const labelOf = (k: 'runs' | 'fmt' | 'dev', v: string) => (k === 'dev' ? devName(v) : RUNS_LABEL[v] ?? v);
+    for (const k of ['runs', 'fmt', 'dev'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(labelOf(k, v))}" style="${tint(GROUP[k])}">${esc(labelOf(k, v))}${X}</button>`);
     for (const k of ['price', 'level'] as const) {
       const t = rangeText(k, s[k], sym());
       const n = FULL[k][1];
@@ -158,7 +190,7 @@ export function initShelf(root: HTMLElement) {
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
     $<HTMLElement>('[data-empty]').hidden = !((rows.length || cards.length) && shown === 0);
-    const n = s.feels.length + s.tags.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0);
+    const n = s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0);
     $<HTMLElement>('[data-filter-count]').textContent = n ? String(n) : '';
     const sortEl = $<HTMLSelectElement>('[data-sort]');
     if (sortEl) sortEl.value = s.sort;
@@ -173,6 +205,8 @@ export function initShelf(root: HTMLElement) {
     if (t.dataset.rowFeel) return set({ feels: toggle(s.feels, t.dataset.rowFeel) });
     if (t.dataset.runs) return set({ runs: toggle(s.runs, t.dataset.runs) });
     if (t.dataset.fmt) return set({ fmt: toggle(s.fmt, t.dataset.fmt) });
+    if (t.dataset.dev) return set({ dev: toggle(s.dev, t.dataset.dev) });
+    if (t.hasAttribute('data-dev-more')) { devOpen = !devOpen; return showDevs(); }
     if (t.dataset.stop) {
       const k = t.closest<HTMLElement>('[data-slider]')!.dataset.slider as 'price' | 'level';
       return set({ [k]: clickStop(s[k], Number(t.dataset.stop)) });
@@ -182,7 +216,7 @@ export function initShelf(root: HTMLElement) {
       if (k === 'price' || k === 'level') return set({ [k]: [...FULL[k]] });
       if (k === 'feel') return set({ feels: s.feels.filter((x) => x !== v) });
       if (k === 'tag') return set({ tags: s.tags.filter((x) => x !== v) });
-      if (k === 'runs' || k === 'fmt') return set({ [k]: s[k].filter((x) => x !== v) });
+      if (k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
     }
     if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
     if (t.hasAttribute('data-open-filters')) return sheet(true);

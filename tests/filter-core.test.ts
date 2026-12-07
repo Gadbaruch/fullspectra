@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive } from '../src/lib/filter-core';
+import { devSlug, parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive } from '../src/lib/filter-core';
 
 const row = { price: 49, level: 'intermediate', runs: ['macOS', 'Windows'], fmt: ['VST3', 'AU'], feels: ['warm', 'gritty', 'lush'] };
 const st = (q: string) => parseState(new URLSearchParams(q), ['warm', 'gritty', 'lush', 'cold']);
@@ -36,6 +36,14 @@ describe('matches', () => {
     expect(matches(row, st('tag=ai'))).toBe(false);
     expect(st('tag=ai,shiny').tags).toEqual(['ai']);
     expect(serializeState(st('feel=warm&tag=ai,emulation'))).toBe('feel=warm&tag=ai,emulation');
+  });
+  it('developers widen (OR) and need a slug', () => {
+    const d = { ...row, dev: 'valhalla-dsp' };
+    expect(matches(d, st('dev=u-he,valhalla-dsp'))).toBe(true);
+    expect(matches(d, st('dev=u-he'))).toBe(false);
+    expect(st('dev=u-he,Bad Name,valhalla-dsp').dev).toEqual(['u-he', 'valhalla-dsp']);
+    expect(devSlug('Valhalla DSP')).toBe('valhalla-dsp');
+    expect(devSlug('Jambl GmbH')).toBe('jambl-gmbh');
   });
   it('options within a group widen (OR)', () => {
     expect(matches(row, st('runs=Linux,Windows'))).toBe(true);

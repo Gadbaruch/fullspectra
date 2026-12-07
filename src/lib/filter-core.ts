@@ -11,6 +11,9 @@ export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone'
 export const TAGS = ['ai', 'emulation', 'experimental', 'open-source'] as const;
 export const TAG_LABEL: Record<string, string> = { ai: 'AI', emulation: 'Emulation', experimental: 'Experimental', 'open-source': 'Open source' };
 export const TAG_COLOR: Record<string, string> = { ai: '#6FD3FF', emulation: '#FFB98F', experimental: '#8EEBCB', 'open-source': '#B79CFF' };
+/** URL-safe developer id: "Valhalla DSP" → "valhalla-dsp". */
+export const devSlug = (name: string) =>
+  name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
@@ -19,6 +22,7 @@ export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A
 export interface FilterState {
   feels: string[];
   tags: string[];
+  dev: string[];
   runs: string[];
   fmt: string[];
   price: [number, number]; // stop indices
@@ -28,6 +32,7 @@ export interface FilterState {
 
 export interface RowData {
   tags?: string[];
+  dev?: string;
   price: number;
   level: string;
   runs: string[];
@@ -38,7 +43,7 @@ export interface RowData {
 export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number] };
 
 export function emptyState(): FilterState {
-  return { feels: [], tags: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
+  return { feels: [], tags: [], dev: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], sort: 'known' };
 }
 
 const list = (v: string | null, allowed?: readonly string[]) =>
@@ -57,6 +62,7 @@ export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[])
   return {
     feels: list(q.get('feel'), feelsAllowed),
     tags: list(q.get('tag'), TAGS),
+    dev: list(q.get('dev')).filter((d) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(d)),
     runs: list(q.get('runs'), RUNS),
     fmt: list(q.get('fmt'), FORMATS),
     price: range(q.get('price'), FULL.price),
@@ -74,6 +80,7 @@ export function serializeState(s: FilterState): string {
   if (s.tags.length) q.set('tag', s.tags.join(','));
   if (s.runs.length) q.set('runs', s.runs.join(','));
   if (s.fmt.length) q.set('fmt', s.fmt.join(','));
+  if (s.dev.length) q.set('dev', s.dev.join(','));
   if (!isFull(s.price, FULL.price)) q.set('price', s.price.join('-'));
   if (!isFull(s.level, FULL.level)) q.set('level', s.level.join('-'));
   if (s.sort !== 'known') q.set('sort', s.sort);
@@ -82,7 +89,7 @@ export function serializeState(s: FilterState): string {
 
 /**
  * Feels and tags: a tool must have every selected one (they narrow).
- * Runs on / Format: any selected option matches (OR within a group).
+ * Runs on / Format / Developer: any selected option matches (OR within a group).
  * Groups combine with AND.
  */
 export function matches(r: RowData, s: FilterState): boolean {
@@ -90,6 +97,7 @@ export function matches(r: RowData, s: FilterState): boolean {
   if (s.tags.some((t) => !(r.tags ?? []).includes(t))) return false;
   if (s.runs.length && !s.runs.some((x) => r.runs.includes(x))) return false;
   if (s.fmt.length && !s.fmt.some((x) => r.fmt.includes(x))) return false;
+  if (s.dev.length && !s.dev.includes(r.dev ?? '')) return false;
   const lo = PRICE_STOPS[s.price[0]];
   const hiIdx = s.price[1];
   const hi = hiIdx === PRICE_STOPS.length - 1 ? Infinity : PRICE_STOPS[hiIdx];
@@ -100,7 +108,7 @@ export function matches(r: RowData, s: FilterState): boolean {
 }
 
 export function anyActive(s: FilterState) {
-  return s.feels.length + s.tags.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
+  return s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level);
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */

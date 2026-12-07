@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
+import { devSlug } from './filter-core';
 import { categories, resolvePath, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
@@ -64,7 +65,7 @@ export function tagsOf(d: Listing['data']): string[] {
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, runs: d.platforms, fmt: d.formats, feels: [] as string[] };
+  return { tags: tagsOf(d), dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, runs: d.platforms, fmt: d.formats, feels: [] as string[] };
 }
 
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
