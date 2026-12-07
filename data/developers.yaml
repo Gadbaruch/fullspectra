@@ -1409,8 +1409,8 @@ rogue-amoeba:
   kind: company
   founded: 2002
   based: Boston, USA
-  about: Mac audio utilities company; makes Loopback, Audio Hijack and SoundSource.
-  checked: false
+  about: Mac audio utilities company formed by Paul Kafasis, Alex Lagutin and Quentin Carnicelli; makes Loopback, Audio Hijack and SoundSource.
+  checked: true
   source: https://rogueamoeba.com/company/presskit/
 
 scaler-music:
@@ -1438,4 +1438,4 @@ sonic-charge:
   size: small
   about: Magnus and Fredrik Lidström's plugin studio; makes Microtonic, Synplant and Permut8.
   checked: false
-  source: https://www.kvraudio.com/news/sonic_charge_microtonic_released_1381
+  source: https://soniccharge.com/microtonic

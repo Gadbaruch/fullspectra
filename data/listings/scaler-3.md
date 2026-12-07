@@ -6,17 +6,17 @@ developer: Scaler Music
 developer_note: "Originally published by Plugin Boutique; now sold under the Scaler Music name"
 category: utilities/midi-tools
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.14+ (Apple Silicon native) · Windows 8+ · 64-bit only · also VST2 · iPad version (iPadOS 16.6+) is a separate App Store purchase"
+platforms_note: "macOS 10.14+ (Apple Silicon native) · Windows 8+ · 64-bit only · also VST2 · iPad version (iPadOS 16.0+; the App Store also lists Apple Vision, visionOS 1.0+) is a separate App Store purchase"
 formats: [VST3, AU, AAX, AUv3, Standalone]
 price_usd: 99
 price_model: paid
-price_note: "$99 list (offered at $69 at the 3.4 launch, Nov 2026) · $29 upgrade from Scaler 1/2 · iPad version $19.99 (intro $14.99 until 31 Mar 2026)"
+price_note: "$99 list (offered at $69 at the 3.4 launch, Nov 2026) · $29 upgrade from Scaler 1/2 · iPad version $12.99 on the App Store on 7 Dec 2026 during a 35%-off end-of-year sale (regular price not shown)"
 difficulty: intermediate
 difficulty_reason: "Chord suggestions work at once, but reviewers say the feature set is deep and takes time to learn."
 first_release: "2025-03"
 first_release_confidence: high
 last_update: "2026-11"
-last_update_note: "3.4.0 released 11 Nov 2026 (redesigned Discover & Variations, Dynamic Sketch Lanes), per the Scaler forum"
+last_update_note: "3.4.0 released 11 Nov 2026 (redesigned Discover & Variations, Dynamic Sketch Lanes), per the Scaler forum; iPad 3.4 reached the App Store on 23 Nov 2026"
 added: 2026-12-07
 keywords:
   - k: scale-locked
@@ -105,7 +105,7 @@ community:
     - type: Forum
       status: official
       url: https://forum.scalermusic.com/
-      note: "Developer's community forum (announcements and release notes posted there; seen in search results 2026-12-07)"
+      note: "Developer's community forum, linked as the Support link on the App Store page (announcements and release notes posted there)"
     - type: Discord
       status: none-found
     - type: Subreddit
@@ -126,14 +126,16 @@ A chord and composition assistant: it detects the key of your music, suggests ch
 - songwriting / composition → suggest: new
 
 ## Missing / to check
-- Research limits: WebFetch could not reach any site from this session (scalerplugin.com, kvraudio.com, youtube.com all blocked), so every fact here comes from search-result text, not pages read. Recheck the product page and price before approval.
-- Developer URL: Gad sent https://www.scalerplugin.com/; search results point to scalermusic.com as the current site. Confirm which is canonical.
+- Research limits: scalermusic.com refuses automated requests (403) and Plugin Boutique, KVR and review sites are blocked from this session. iPad facts were rechecked on the App Store page on 2026-12-07; every desktop fact (macOS 10.14+/Windows 8+, 64-bit, formats incl. VST2/AAX, $99 list, $69 launch offer, $29 upgrade, 3.4.0 on 11 Nov 2026, first release Mar 2025) still comes from search-result text and is unverified.
+- Developer URL: the App Store page's Website link is https://scalermusic.com/products/scaler-3/ (resolved: scalermusic.com is canonical, not scalerplugin.com); the page itself still returns 403 to automated requests.
+- iPad regular price: the App Store showed $12.99 (35% off) on 7 Dec 2026; the earlier $19.99 regular price from search results is not shown there.
+- iPad version history on the App Store starts at 3.2.1 (19 Mar 2026); the iPad launch date (Synthtopia, 22 Mar 2026) not confirmed on the App Store page.
 - Classification: it now hosts instruments and has a multitrack arranger (standalone). Core function is still MIDI chord/melody generation, so filed in MIDI tools as requested; Workstations › composition-style shelf is the alternative.
 - Windows standalone not explicitly confirmed on the spec text seen (macOS spec lists standalone; retailer says it runs standalone).
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Images are from the iPad version (App Store); scalermusic.com refused automated requests (403). Swap in desktop screenshots if preferred.
-- Famous use: none read. Leads: Equipboard page https://equipboard.com/items/scaler-music-scaler-3 (Clarence Clarity listed, for Scaler 2); chord-set presets credited to Carl Cox, Josh Abrahams and MJ Cole (presets, not use).
-- Social channels beyond YouTube (Instagram, Facebook group, Discord) not found; check the site footer.
+- Famous use: none read. Leads: Equipboard page https://equipboard.com/items/scaler-music-scaler-3 (Clarence Clarity listed, for Scaler 2); chord-set presets credited to Carl Cox, MJ Cole and The Temper Trap per the App Store page (presets, not use). The App Store quotes endorsements from David Wills and Daryl Bennett (marketing quotes, not sourced use).
+- Social channels beyond YouTube (Instagram, Facebook group, Discord) not found; the site footer could not be read (403).
 - Mention dates for SOS, MusicTech and Rekkerd not seen.
 - Reddit not searchable from this session.
 
@@ -141,3 +143,4 @@ A chord and composition assistant: it detects the key of your music, suggests ch
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under MIDI tools: developer calls Scaler 3 "a music theory workstation" with chord detection, suggestions and MIDI output (wording seen in search results; page not opened)
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against the App Store page (apps.apple.com/us/app/scaler-3/id6749147552) and the YouTube channel page; scalermusic.com refused automated requests (403), so desktop facts are unchanged and unverified: platforms_note iPadOS 16.6+ → 16.0+ (adds Apple Vision listing); price_note iPad "$19.99 (intro $14.99 until 31 Mar 2026)" → "$12.99 on 7 Dec 2026 in a 35%-off sale"; last_update_note adds iPad 3.4 on 23 Nov 2026; forum confirmed as the App Store Support link; developer URL confirmed as the App Store Website link. Confirmed: seller Scaler Music, AUv3 + standalone on iPad, MIDI output, "Music Theory Workstation" subtitle, Diatonic/Borrowed/Adventurous suggestions, YouTube channel is "Scaler Music".

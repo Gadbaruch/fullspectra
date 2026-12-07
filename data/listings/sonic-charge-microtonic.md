@@ -6,17 +6,17 @@ developer: Sonic Charge
 developer_note: "Magnus Lidström's brand (he designed Reason's Malström); Microtonic was its first product"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.13+ · Windows 7+ · 64-bit hosts · also VST 2.4 · standalone app on Mac only · no iOS version found"
+platforms_note: "macOS 10.13+ · Windows 7+ (user guide; the product page still says XP or later) · 64-bit hosts only · also VST 2.4 · standalone app on Mac only · no iOS version found"
 formats: [VST3, AU, Standalone]
 price_usd: 99
 price_model: paid
-price_note: "$99 on the developer's site · demo available · free Vintage Tonic expansion bundled at Plugin Boutique"
+price_note: "$99 on the developer's site · 3-week free trial · also in the $279 Sonic Charge plug-in bundle · free Vintage Tonic expansion bundled at Plugin Boutique"
 difficulty: intermediate
 difficulty_reason: "Patterns and randomised kits come quickly, but shaping drums from oscillators and noise takes basic synthesis knowledge."
 first_release: "2003-12"
 first_release_confidence: high
 last_update: "2022-11"
-last_update_note: "3.3.4 (7 Nov 2022, added VST3) per the user guide's change history; still the current version in the 2024 installer"
+last_update_note: "3.3.4 (7 Nov 2022, added VST3) per the user guide's change history; the current multi-installer is dated 2024.08.30 and the Jan 2024 skins pack targets 3.3.4"
 added: 2026-12-07
 keywords:
   - k: hardware-like
@@ -105,12 +105,22 @@ community:
     - type: Forum
       status: official
       url: https://soniccharge.com/forum
-      note: "Developer's own forum (forum topics seen in search results, 2026-12-07; page not opened)"
+      note: "Developer's own forum, with a Microtonic section (https://soniccharge.com/forum/3-microtonic); opened 2026-12-07"
     - type: Discord
       status: none-found
     - type: Subreddit
       status: none-found
-  channels: []
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/malstrom72
+    - label: Instagram
+      url: https://www.instagram.com/soniccharge/
+    - label: Facebook
+      url: https://www.facebook.com/SonicCharge
+    - label: X
+      url: https://twitter.com/soniccharge
+    - label: SoundCloud
+      url: https://soundcloud.com/malstrom
   sentiment: "KVR user reviews praise the sound, the developer's support and the free Patternarium pattern library; recurring complaints are the dated interface, 16-step patterns and seeing only one drum at a time."
 ---
 
@@ -124,12 +134,15 @@ An eight-channel drum synthesizer with its own pattern sequencer, where every hi
 - randomise / morph → suggest: playful (already used)
 
 ## Missing / to check
-- Research limits: WebFetch could not reach any site from this session (soniccharge.com, kvraudio.com, youtube.com all blocked), so every fact here comes from search-result text, not pages read. Recheck the product page before approval.
+- Research limits: product page, download page, forum and user guide PDF were read on 2026-12-07; kvraudio.com and other review sites are still blocked from this session, so mentions, sentiment and the Plugin Boutique Vintage Tonic offer come from search-result text.
+- Windows requirement: the user guide (v3.3.4) says Windows 7 and 64-bit VST 2.4/VST3 hosts; the product page tooltip still says Windows XP or later. Kept Windows 7+.
+- Current Microtonic version inside the 2024.08.30 installer not stated on the download page (3.3.4 is the last version in the guide's change history).
+- Plugin Boutique Vintage Tonic bundle: not checked (pluginboutique.com blocked). The download page lists Vintage Tonic as a patch package for paying customers.
+- developer_note: the Malström (Reason) credit is not stated on the pages read; the site's YouTube and SoundCloud handles are "malstrom72"/"malstrom". The site footer names the company NuEdge Development.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- iOS: no Microtonic iOS/AUv3 app found on the App Store. The related hardware is the Teenage Engineering PO-32 Tonic.
-- Formats: VST 2.4 also supported (not a filter value). No AAX or CLAP mentioned anywhere.
+- iOS: no Microtonic iOS/AUv3 app found on the App Store (a 2021 forum thread asking for an iPad/AUv3 version is still open). The related hardware is the Teenage Engineering PO-32 Tonic (the user guide documents PO-32 transfer).
+- Formats: VST 2.4 also supported (not a filter value). No AAX or CLAP mentioned on the product page or in the guide.
 - Famous use: none read. Leads to check: MusicRadar Flying Lotus interview (search summary says he used it heavily), MusicTech Mason interview, Equipboard item page https://equipboard.com/items/sonic-charge-microtonic (Ran-D, DJ Umek, Jody Wisternoff listed).
-- Official social channels (YouTube, Instagram etc.) not found; check the footer of soniccharge.com. Forum URL assumed to be https://soniccharge.com/forum (topic URLs seen under it).
 - Mention dates for MusicRadar, Tape Op and Attack not seen.
 - Reddit not searchable from this session.
 - Equipboard: https://equipboard.com/items/sonic-charge-microtonic (seen in search results, not opened).
@@ -138,3 +151,4 @@ An eight-channel drum synthesizer with its own pattern sequencer, where every hi
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Drum synths: developer describes it as "a unique drum and percussion synthesizer combined with a pattern based drum-machine engine" (wording quoted in search results from soniccharge.com and a demo video)
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against soniccharge.com/microtonic, /download, /forum and the Microtonic User Guide PDF: platforms_note adds the product page's Windows XP wording conflict; price_note "demo available" → "3-week free trial" + $279 bundle; last_update_note no longer claims 3.3.4 is in the 2024 installer; forum confirmed (Microtonic section); 5 official channels added from the site footer (YouTube, Instagram, Facebook, X, SoundCloud). Confirmed: name, developer, url, $99, macOS 10.13+, 64-bit, standalone Mac only, VST 2.4/VST3/AU, first release 1.0 on 9 Dec 2003, 3.3.4 on 7 Nov 2022, description wording.

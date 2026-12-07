@@ -3,18 +3,18 @@ schema_version: 12
 name: "Loopback"
 slug: rogue-amoeba-loopback
 developer: Rogue Amoeba
-developer_note: "Mac audio software company formed in 2002; also makes Audio Hijack and SoundSource"
+developer_note: "Boston-based Mac audio software company formed in 2002; also makes Audio Hijack and SoundSource"
 category: utilities/routing
 platforms: [macOS]
-platforms_note: "Mac only · current version needs macOS 14.5+ · a separate variant installs automatically on macOS 11–14.4.1 · older versions on the legacy downloads page"
+platforms_note: "Mac only · current version 2.5.1 runs on macOS 14.5 to 27 · since 2.5.0 older macOS versions use the legacy downloads page (2.3.5 was the last variant for macOS 11–14.4.1)"
 formats: [Standalone]
 price_usd: 99
 price_model: paid
-price_note: "$99 single-user licence · free trial with limits · $134 bundled with Audio Hijack"
+price_note: "$99 single-user licence (one user, one or more Macs) · free trial with every feature, but noise is added after 20 minutes on an active device · $49 upgrade from Loopback 1 · $134 bundled with Audio Hijack"
 difficulty: beginner
 difficulty_reason: "A virtual device that passes an app's audio to another takes minutes; multichannel mapping takes a little more reading."
 first_release: "2016-01"
-first_release_confidence: medium
+first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "2.5.1 (26 Oct 2026): Control Center source on macOS 27, updated ARK audio engine"
 added: 2026-12-07
@@ -95,7 +95,21 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels: []
+  channels:
+    - label: Blog
+      url: https://weblog.rogueamoeba.com/
+    - label: Instagram
+      url: https://www.instagram.com/rogueamoeba/
+    - label: Facebook
+      url: https://www.facebook.com/RogueAmoeba
+    - label: Bluesky
+      url: https://bsky.app/profile/rogueamoeba.com
+    - label: Mastodon
+      url: https://mastodon.social/@RogueAmoeba
+    - label: Threads
+      url: https://www.threads.net/@RogueAmoeba
+    - label: Micro.blog
+      url: https://micro.blog/RogueAmoeba
   sentiment: "Reviews and a KVR forum thread call it stable and easy, a replacement for the old Soundflower; price is the usual complaint."
 ---
 
@@ -108,16 +122,16 @@ A Mac utility for passing audio between apps and devices. You create virtual aud
 - virtual audio device / routing → suggest: new (function, probably not a Feel)
 
 ## Missing / to check
-- Research limits: WebFetch could not reach any site from this session (rogueamoeba.com, youtube.com blocked), so every fact here comes from search-result text, not pages read. Recheck before approval.
-- first_release: Synthtopia launch news is dated 30 Jan 2016; the exact Loopback 1.0 date not confirmed on Rogue Amoeba's own pages (confidence medium).
-- Trial terms wording ("limitations applied in trial mode") from the buy page snippet; the exact limit not confirmed.
+- Research limits: the product page, buy page, release notes, trial and legacy support articles, company page and press kit on rogueamoeba.com were read on 2026-12-07; review sites (MusicRadar, Macworld, KVR etc.) are still blocked from this session, so mentions and sentiment come from search-result text.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- Community and official channels: none found in search; Rogue Amoeba has a blog (weblog.rogueamoeba.com) and support centre. Check the site footer for social accounts.
+- Blog URL https://weblog.rogueamoeba.com/ is linked from the company and product pages but could not be opened (host blocked from this session).
+- Community: no official forum, Discord or subreddit linked from rogueamoeba.com (support is by email). Official social accounts and blog added from the company page.
 - Famous use: no producer use found (dedicated searches not possible beyond search summaries). Equipboard brand page exists: https://equipboard.com/brands/rogue-amoeba (not opened).
-- Mention dates for MusicRadar, Macworld, Production Expert and MacStories not seen.
+- Mention dates for MusicRadar, Macworld, Production Expert and MacStories not seen (the product page says Macworld gave it 4.5/5 in both 2016 and 2019).
 - Reddit not searchable from this session.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Routing: Rogue Amoeba sells it as an audio routing tool for macOS (Loopback 2 press release calls it "our more-successful-than-expected audio routing tool")
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against rogueamoeba.com/loopback/, /loopback/buy.php, the Loopback release notes (loopback/releasenotes.php redirects there), the trial and legacy-download support articles, /company/ and /company/presskit/: platforms_note corrected (2.5.0 dropped the automatic macOS 11–14.4.1 variant; current build is for macOS 14.5 to 27); price_note adds trial limit (noise after 20 min) and $49 upgrade; first_release confirmed as 1.0.0 on 11 Jan 2016 (confidence medium → high); developer_note adds Boston; 7 official channels added (blog, Instagram, Facebook, Bluesky, Mastodon, Threads, Micro.blog). Confirmed: name, url, Mac only, $99, $134 Audio Hijack bundle, 2.5.1 on 26 Oct 2026, all link URLs load, "audio routing tool" wording (press kit).
