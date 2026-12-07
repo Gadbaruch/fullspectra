@@ -29,8 +29,8 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: approved
-backfill_review: pending
+status: rejected
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -111,9 +111,6 @@ A Kontakt vocal instrument: session singers, band leaders and choirs recorded an
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
-- v12 move: instruments/sample-based/vocals-choirs → instruments/sample-based/samplers. Vocals & choirs is gone; Exhale is a vocal phrase/texture engine ("recorded and heavily processed into 500 presets"), not a realistic voice instrument, so it is not Real instruments › Voices.
-
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
@@ -127,4 +124,5 @@ A Kontakt vocal instrument: session singers, band leaders and choirs recorded an
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/vocals-choirs: Output's description ('modern vocal engine', recorded singers and choirs)
 - 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 v12: moved to instruments/sample-based/samplers (vocal phrase engine, not realism); judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead
+- 2026-12-07 v12 (mechanical): path moved from the removed instruments/sample-based/vocals-choirs to instruments/sample-based/samplers so the rejected listing still validates. Agent, requested by Gad

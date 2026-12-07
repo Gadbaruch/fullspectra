@@ -5,7 +5,6 @@ slug: output-analog-strings
 developer: Output
 developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: instruments/hybrid
-instrument: [bowed-strings]
 platforms: [macOS, Windows]
 platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,8 +29,8 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: approved
-backfill_review: pending
+status: rejected
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -112,9 +111,6 @@ A Kontakt strings instrument that blends a 60-piece and a 22-piece string orches
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
-- v12 stays in instruments/hybrid (blends a recorded string orchestra with synths); instrument: bowed-strings.
-
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
@@ -129,4 +125,4 @@ A Kontakt strings instrument that blends a 60-piece and a 22-piece string orches
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('where beauty meets the machine': sampled orchestras plus legendary synths); same precedent as Arturia Augmented STRINGS
 - 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 v12: stays in Hybrid; instrument bowed-strings; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead

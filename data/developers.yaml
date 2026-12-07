@@ -3,14 +3,121 @@
 #
 # name      exactly as listings spell `developer:`
 # site      the developer's own home page
-# kind      indie (owner-run, independent) · company (established business) · startup (funded, app-first)
-#           · open-source (volunteer or community project)
+# kind      indie (owner-run, independent) · company (established business) · startup (funded, young)
+#           · open-source (volunteer or community project) · research (university or company research lab)
 # founded   year, when known
 # based     city and country, when known
 # size      solo (one person) · small (2–20) · medium (21–100) · large (100+), when known
 # about     one line, our own words
 # checked   true once a curator has checked every field against `source`; false = from research notes, still to check
 # source    where the facts come from (the developer's about page, a registry, an interview)
+
+ableton:
+  name: Ableton
+  site: https://www.ableton.com/
+  kind: company
+  founded: 1999
+  based: Berlin, Germany
+  size: large
+  about: Makers of Live, plus the Push and Move controllers and the Note app.
+  checked: false
+
+ace-studio-and-stepfun:
+  name: ACE Studio and StepFun
+  site: https://github.com/ACE-Music
+  kind: startup
+  about: ACE Studio makes an AI-singing DAW and the hosted ACE Music service; StepFun is an AI lab.
+  checked: false
+
+acids-team-ircam:
+  name: ACIDS team, IRCAM
+  site: https://github.com/acids-ircam
+  kind: research
+  based: Paris, France
+  size: small
+  about: Antoine Caillon and Philippe Esling's research group; also behind nn~ for Max and Pure Data.
+  checked: false
+
+acoustica:
+  name: Acoustica
+  site: https://acoustica.com/
+  kind: company
+  based: USA
+  about: Makers of Mixcraft; also sells Cherry Audio plugins in its store.
+  checked: false
+
+adptr-audio:
+  name: ADPTR Audio
+  site: https://adptraudio.com/
+  kind: indie
+  about: Plugin developer; sold through Plugin Alliance and its own site.
+  checked: false
+
+alex-mclean-and-tidalcycles-contributors:
+  name: Alex McLean and TidalCycles contributors
+  site: https://tidalcycles.org/
+  kind: open-source
+  about: Created by Alex McLean (yaxu) from his research into rhythm and pattern; now a community project on Codeberg.
+  checked: false
+
+alexander-zolotov-warmplace:
+  name: Alexander Zolotov (WarmPlace)
+  site: https://www.warmplace.ru/
+  kind: indie
+  size: solo
+  about: NightRadio; makes SunVox, Virtual ANS and PixiTracker.
+  checked: false
+
+alexandre-defossez:
+  name: Alexandre Défossez
+  site: https://github.com/adefossez
+  kind: open-source
+  size: solo
+  about: Created Demucs at Meta AI research; now maintains it in his own repository.
+  checked: false
+
+ampeg:
+  name: Ampeg
+  site: https://ampeg.com/
+  kind: company
+  founded: 1946
+  based: USA
+  size: large
+  about: Bass amplifier maker; its plugins are sold through Plugin Alliance.
+  checked: false
+
+andre-michelle-and-contributors:
+  name: André Michelle and contributors
+  site: https://opendaw.org/
+  kind: open-source
+  about: openDAW, an open-source browser DAW with GitHub sponsorship.
+  checked: false
+
+apogee:
+  name: Apogee
+  site: https://apogeedigital.com/
+  kind: company
+  founded: 1985
+  based: USA
+  about: Audio interface and plugin maker; its plugins moved to Plugin Alliance in 2026.
+  checked: false
+
+apple:
+  name: Apple
+  site: https://www.apple.com/
+  kind: company
+  founded: 1976
+  based: Cupertino, USA
+  size: large
+  about: Logic Pro, MainStage and GarageBand. Logic began as Notator Logic by C-Lab/Emagic, bought by Apple in 2002.
+  checked: false
+
+ardour-community:
+  name: Ardour community
+  site: https://ardour.org/
+  kind: open-source
+  about: Open-source DAW project led by Paul Davis; also the base of Harrison Mixbus.
+  checked: false
 
 arturia:
   name: Arturia
@@ -22,12 +129,188 @@ arturia:
   about: Software and hardware instruments, best known for its V Collection of classic synth recreations.
   checked: false
 
+auburn-sounds-and-dplug-contributors:
+  name: Auburn Sounds and Dplug contributors
+  site: https://dplug.org/
+  kind: open-source
+  based: France
+  about: Started by Auburn Sounds (Guillaume Piolat), who make commercial plugins with it.
+  checked: false
+
+audio-modeling:
+  name: Audio Modeling
+  site: https://audiomodeling.com/
+  kind: company
+  based: Italy
+  about: Makers of the SWAM physically modelled instruments.
+  checked: false
+
+audiotool:
+  name: Audiotool
+  site: https://www.audiotool.com/
+  kind: company
+  based: Germany
+  about: Browser-based music studio and community.
+  checked: false
+
+avid:
+  name: Avid
+  site: https://www.avid.com/
+  kind: company
+  founded: 1987
+  based: Burlington, Massachusetts, USA
+  size: large
+  about: Pro Tools began at Digidesign, bought by Avid in 1995.
+  checked: false
+
 baby-audio:
   name: Baby Audio
   site: https://babyaud.io/
   kind: indie
   founded: 2019
   about: Independently owned maker of character effects and instruments for desktop and iOS.
+  checked: false
+
+bandlab-technologies:
+  name: BandLab Technologies
+  site: https://www.bandlab.com/
+  kind: company
+  based: Singapore
+  size: large
+  about: Makers of the BandLab social music platform; also owns Cakewalk.
+  checked: false
+
+bandlab-technologies-cakewalk:
+  name: BandLab Technologies (Cakewalk)
+  site: https://www.cakewalk.com/
+  kind: company
+  based: Singapore
+  size: large
+  about: BandLab bought Cakewalk in 2018; makers of Sonar and Cakewalk Next.
+  checked: false
+
+bitwig:
+  name: Bitwig
+  site: https://www.bitwig.com/
+  kind: company
+  based: Berlin, Germany
+  about: Bitwig GmbH, makers of Bitwig Studio.
+  checked: false
+
+black-box-analog-design:
+  name: Black Box Analog Design
+  site: https://www.plugin-alliance.com/products/hg-2
+  kind: company
+  based: USA
+  about: Tube studio hardware maker; the HG-2 plugin is sold through Plugin Alliance.
+  checked: false
+
+blue-cat-audio:
+  name: Blue Cat Audio
+  site: https://www.bluecataudio.com/
+  kind: indie
+  based: France
+  about: Plugin developer; makers of PatchWork and other hosting and analysis tools.
+  checked: false
+
+brainworx:
+  name: Brainworx
+  site: https://www.plugin-alliance.com/
+  kind: company
+  based: Germany
+  about: Plugin developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026).
+  checked: false
+
+charlie-roberts-and-contributors:
+  name: Charlie Roberts and contributors
+  site: https://gibber.cc/
+  kind: open-source
+  about: Gibber, created by creative-coding researcher Charlie Roberts.
+  checked: false
+
+christoph-hart:
+  name: Christoph Hart
+  site: https://hise.dev/
+  kind: open-source
+  about: HISE (originally Hart Instruments Sampler Engine), built on JUCE.
+  checked: false
+
+chuck-team-stanford-ccrma:
+  name: ChucK Team (Stanford CCRMA)
+  site: https://chuck.stanford.edu/
+  kind: research
+  based: Stanford, USA
+  about: Created in the early 2000s at Princeton by Ge Wang and Perry R. Cook; now developed at Stanford's CCRMA and elsewhere.
+  checked: false
+
+cmajor-software:
+  name: Cmajor Software
+  site: https://cmajor.dev/
+  kind: company
+  size: small
+  about: Led by Julian Storer (creator of JUCE) and Cesare Ferrari; successor to their SOUL language.
+  checked: false
+
+cockos:
+  name: Cockos
+  site: https://www.cockos.com/
+  kind: indie
+  founded: 2004
+  based: Rosendale, New York, USA
+  size: small
+  about: Cockos Incorporated, makers of REAPER.
+  checked: false
+
+csound-community:
+  name: Csound community
+  site: https://csound.com/
+  kind: open-source
+  founded: 1985
+  about: Descends from Barry Vercoe's MUSIC-N work at MIT; now developed by an international team.
+  checked: false
+
+ddmf:
+  name: DDMF
+  site: https://ddmf.eu/
+  kind: indie
+  size: small
+  about: Small independent plugin developer.
+  checked: false
+
+deskew-technologies:
+  name: Deskew Technologies
+  site: https://gigperformer.com/
+  kind: indie
+  about: Makers of the Gig Performer live plugin host.
+  checked: false
+
+distrho:
+  name: DISTRHO
+  site: https://github.com/DISTRHO
+  kind: open-source
+  about: Open-source audio project led by Filipe Coelho (falkTX), also behind Carla and Cardinal.
+  checked: false
+
+elie-gavoty-and-contributors:
+  name: Elie Gavoty and contributors
+  site: https://renardo.org/
+  kind: open-source
+  about: Renardo, a maintained fork of FoxDot by Ryan Kirkbride.
+  checked: false
+
+elysia:
+  name: elysia
+  site: https://www.elysia.com/
+  kind: company
+  based: Germany
+  about: Maker of discrete Class A studio hardware; its plugins are developed by Brainworx.
+  checked: false
+
+extream-software-development:
+  name: eXtream Software Development
+  site: https://www.extreamsd.com/
+  kind: indie
+  about: Davy Wentzler; makers of Audio Evolution Mobile and USB Audio Player PRO.
   checked: false
 
 fabfilter:
@@ -40,12 +323,275 @@ fabfilter:
   about: Founded by Frederik Slijkerman and Floris Klinkert; mixing and mastering plugins and synths.
   checked: false
 
+falktx-kxstudio:
+  name: falkTX (KXStudio)
+  site: https://kx.studio/
+  kind: open-source
+  about: Filipe Coelho; part of the KXStudio project, also behind DISTRHO and Cardinal.
+  checked: false
+
+fender:
+  name: Fender
+  site: https://www.fender.com/
+  kind: company
+  founded: 1946
+  based: USA
+  size: large
+  about: Owns PreSonus since 2021; Studio One became Fender Studio Pro with version 8 in January 2026.
+  checked: false
+
+google-magenta-team:
+  name: Google (Magenta team)
+  site: https://magenta.withgoogle.com/
+  kind: research
+  about: Google's open music-research project.
+  checked: false
+
+grame-cncm:
+  name: GRAME-CNCM
+  site: https://www.grame.fr/
+  kind: research
+  based: Lyon, France
+  about: National centre for musical creation; its research department makes Faust, with INRIA co-maintaining parts.
+  checked: false
+
+harrison-audio:
+  name: Harrison Audio
+  site: https://harrisonaudio.com/
+  kind: company
+  founded: 1975
+  based: USA
+  about: Console maker, now part of Solid State Logic; Mixbus is built on Ardour.
+  checked: false
+
+hundred-rabbits:
+  name: Hundred Rabbits
+  site: https://100r.co/
+  kind: indie
+  based: On a sailboat
+  size: small
+  about: Rek Bell and Devine Lu Linvega; small, low-power open-source tools.
+  checked: false
+
+image-line:
+  name: Image-Line
+  site: https://www.image-line.com/
+  kind: company
+  founded: 1994
+  based: Ghent, Belgium
+  about: FL Studio began as FruityLoops in 1998.
+  checked: false
+
 jambl-gmbh:
   name: Jambl GmbH
   site: https://www.jambl.app/
   kind: startup
   based: Berlin, Germany
   about: Makers of the Jambl music app; some App Store regions list Gismart Limited as publisher.
+  checked: false
+
+james-simpson-and-contributors:
+  name: James Simpson and contributors
+  site: https://howlerjs.com/
+  kind: open-source
+  about: howler.js, created by James Simpson (GoldFire Studios).
+  checked: false
+
+john-nesky:
+  name: John Nesky
+  site: https://www.beepbox.co/
+  kind: open-source
+  size: solo
+  about: Independent developer of the open-source BeepBox.
+  checked: false
+
+juce-raw-material-software-pace:
+  name: JUCE (Raw Material Software / PACE)
+  site: https://juce.com/
+  kind: company
+  about: Created by Julian Storer; owned by ROLI from 2014 and by PACE Anti-Piracy since 2020.
+  checked: false
+
+katspaugh-and-contributors:
+  name: katspaugh and contributors
+  site: https://wavesurfer.xyz/
+  kind: open-source
+  founded: 2012
+  about: wavesurfer.js, supported by sponsors.
+  checked: false
+
+kiive-audio:
+  name: Kiive Audio
+  site: https://www.plugin-alliance.com/products/tape-face
+  kind: company
+  about: Studio hardware and plugin maker; sold through Plugin Alliance.
+  checked: false
+
+kjetil-matheussen:
+  name: Kjetil Matheussen
+  site: https://radium.dog/
+  kind: open-source
+  size: solo
+  about: Independent developer of Radium.
+  checked: false
+
+kushview:
+  name: Kushview
+  site: https://kushview.net/
+  kind: indie
+  size: small
+  about: Small independent developer of the Element plugin host.
+  checked: false
+
+kymatica:
+  name: Kymatica
+  site: https://kymatica.com/
+  kind: indie
+  based: Sweden
+  size: solo
+  about: Jonatan Liljedahl, Kymatica AB; makers of AUM.
+  checked: false
+
+lettopro-sa:
+  name: LettoPro SA
+  site: https://ampedstudio.com/
+  kind: company
+  based: Switzerland
+  about: Makers of the Amped Studio browser DAW.
+  checked: false
+
+lindell-audio:
+  name: Lindell Audio
+  site: https://www.plugin-alliance.com/products/80-series
+  kind: company
+  about: Studio hardware and plugin brand; plugins use Brainworx's modelling and are sold through Plugin Alliance.
+  checked: false
+
+lmms-community:
+  name: LMMS community
+  site: https://lmms.io/
+  kind: open-source
+  about: Open-source DAW, originally Linux MultiMedia Studio.
+  checked: false
+
+m-a-p-and-hkust-with-partners:
+  name: M-A-P and HKUST, with partners
+  site: https://map-yue2.github.io/
+  kind: research
+  based: Hong Kong
+  about: Multimodal Art Projection open research community with HKUST; partners include NYU, Stanford, MBZUAI and ACE Studio.
+  checked: false
+
+maag-audio:
+  name: Mäag Audio
+  site: https://maag.audio/
+  kind: company
+  based: USA
+  about: Studio EQ maker known for its Air Band.
+  checked: false
+
+manley:
+  name: Manley
+  site: https://www.manley.com/
+  kind: company
+  based: USA
+  about: Tube studio hardware maker; its plugins are sold through Plugin Alliance.
+  checked: false
+
+meta-fair:
+  name: Meta (FAIR)
+  site: https://ai.meta.com/research/
+  kind: research
+  about: Meta's AI research lab; released MusicGen in the AudioCraft library.
+  checked: false
+
+meyda-core-team:
+  name: Meyda core team
+  site: https://meyda.js.org/
+  kind: open-source
+  size: small
+  about: Hugh Rawlinson, Nevo Segal, Jakub Fiala and Sam Wray.
+  checked: false
+
+milkytracker-team:
+  name: MilkyTracker team
+  site: https://milkytracker.org/
+  kind: open-source
+  about: Open-source tracker in the style of FastTracker II.
+  checked: false
+
+motu:
+  name: MOTU
+  site: https://motu.com/
+  kind: company
+  founded: 1980
+  based: Cambridge, Massachusetts, USA
+  about: Mark of the Unicorn; makers of Digital Performer and audio interfaces.
+  checked: false
+
+mutools:
+  name: MuTools
+  site: https://www.mutools.com/
+  kind: indie
+  based: Belgium
+  size: small
+  about: Small independent developer of MuLab.
+  checked: false
+
+n-track-software:
+  name: n-Track Software
+  site: https://ntrack.com/
+  kind: indie
+  based: Italy
+  about: n-Track S.r.l., makers of n-Track Studio.
+  checked: false
+
+native-instruments:
+  name: Native Instruments
+  site: https://www.native-instruments.com/
+  kind: company
+  founded: 1996
+  based: Berlin, Germany
+  size: large
+  about: Started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026.
+  checked: false
+
+neold:
+  name: NEOLD
+  site: https://www.plugin-alliance.com/products/warble
+  kind: company
+  about: Hardware maker behind the U2A compressor and WARBLE; plugins sold through Plugin Alliance.
+  checked: false
+
+nick-thompson:
+  name: Nick Thompson
+  site: https://www.elementary.audio/
+  kind: open-source
+  size: solo
+  about: Audio developer behind Elementary.
+  checked: false
+
+oli-larkin-and-iplug2-contributors:
+  name: Oli Larkin and iPlug2 contributors
+  site: https://iplug2.github.io/
+  kind: open-source
+  founded: 2018
+  about: Reworking of iPlug, first released in 2008 in Cockos' WDL library.
+  checked: false
+
+openmpt-developers:
+  name: OpenMPT developers
+  site: https://openmpt.org/
+  kind: open-source
+  about: Open-source continuation of Olivier Lapicque's ModPlug Tracker.
+  checked: false
+
+ossia:
+  name: ossia
+  site: https://ossia.io/
+  kind: open-source
+  based: Bordeaux, France
+  about: Open-source project from ossia.io, LaBRI and SCRIME.
   checked: false
 
 output:
@@ -64,6 +610,112 @@ patchxr:
   about: Swiss-Danish studio building music-making worlds for VR headsets.
   checked: false
 
+peter-rudenko:
+  name: Peter Rudenko
+  site: https://helio.fm/
+  kind: open-source
+  size: solo
+  about: Independent open-source developer of Helio.
+  checked: false
+
+pluginguru:
+  name: PlugInGuru
+  site: https://www.pluginguru.com/
+  kind: indie
+  size: small
+  about: Makers of Unify and sound libraries.
+  checked: false
+
+qichao-lan-chaosprint-and-contributors:
+  name: Qichao Lan (chaosprint) and contributors
+  site: https://glicol.org/
+  kind: open-source
+  based: Oslo, Norway
+  about: Glicol, developed during Qichao Lan's PhD at the University of Oslo (RITMO).
+  checked: false
+
+raphael-forment-and-contributors:
+  name: Raphaël Forment and contributors
+  site: https://sardine.raphaelforment.fr/
+  kind: open-source
+  based: France
+  about: Sardine, by French live coder and researcher Raphaël Forment (BuboBubo).
+  checked: false
+
+reason-studios:
+  name: Reason Studios
+  site: https://www.reasonstudios.com/
+  kind: company
+  founded: 1994
+  based: Stockholm, Sweden
+  about: Formerly Propellerhead Software; makers of Reason.
+  checked: false
+
+renoise:
+  name: Renoise
+  site: https://www.renoise.com/
+  kind: indie
+  size: small
+  about: Small independent team; also makes the Redux sampler plugin.
+  checked: false
+
+robbert-van-der-helm-and-contributors:
+  name: Robbert van der Helm and contributors
+  site: https://github.com/robbert-vdh/nih-plug
+  kind: open-source
+  about: NIH-plug; Robbert also wrote yabridge. A community fork continues on Codeberg.
+  checked: false
+
+rory-walsh-and-contributors:
+  name: Rory Walsh and contributors
+  site: https://cabbageaudio.com/
+  kind: open-source
+  based: Ireland
+  about: Cabbage, led by Rory Walsh, a lecturer and Csound developer.
+  checked: false
+
+ryohey:
+  name: ryohey
+  site: https://signal.vercel.app/
+  kind: open-source
+  based: Japan
+  size: solo
+  about: Independent developer; Signal started as a weekend project.
+  checked: false
+
+sam-aaron-and-contributors:
+  name: Sam Aaron and contributors
+  site: https://sonic-pi.net/
+  kind: open-source
+  founded: 2012
+  based: Cambridge, UK
+  about: Sonic Pi began at the Cambridge University Computer Lab with Raspberry Pi; now community funded.
+  checked: false
+
+sebastien-piquemal-sebpiq:
+  name: Sébastien Piquemal (sebpiq)
+  site: https://github.com/sebpiq
+  kind: open-source
+  size: solo
+  about: Independent developer of WebPd; sponsor-funded.
+  checked: false
+
+shadow-hills-industries:
+  name: Shadow Hills Industries
+  site: https://www.plugin-alliance.com/products/mastering-compressor
+  kind: company
+  based: USA
+  about: Boutique studio hardware maker; plugin modelled by Brainworx.
+  checked: false
+
+soundation:
+  name: Soundation
+  site: https://soundation.com/
+  kind: company
+  based: Stockholm, Sweden
+  about: Browser-based music studio.
+  checked: false
+
 soundtoys:
   name: Soundtoys
   site: https://www.soundtoys.com/
@@ -74,12 +726,99 @@ soundtoys:
   about: Started as Wave Mechanics by engineers who had worked on the Eventide H3000; character effects.
   checked: false
 
+soundtrap:
+  name: Soundtrap
+  site: https://www.soundtrap.com/
+  kind: company
+  founded: 2012
+  based: Stockholm, Sweden
+  about: Browser-based collaborative music studio.
+  checked: false
+
+spl:
+  name: SPL
+  site: https://spl.audio/
+  kind: company
+  based: Germany
+  about: Sound Performance Lab, a studio hardware maker; plugins sold through Plugin Alliance.
+  checked: false
+
+spotify-audio-intelligence-lab:
+  name: Spotify (Audio Intelligence Lab)
+  site: https://basicpitch.spotify.com/
+  kind: research
+  about: Spotify's audio research team; open-sourced Basic Pitch.
+  checked: false
+
+stability-ai:
+  name: Stability AI
+  site: https://stability.ai/
+  kind: startup
+  based: London, UK
+  about: Makers of the commercial Stable Audio service and the open-weights Stable Audio Open.
+  checked: false
+
+steinberg:
+  name: Steinberg
+  site: https://www.steinberg.net/
+  kind: company
+  founded: 1984
+  based: Hamburg, Germany
+  size: large
+  about: Part of Yamaha since 2005; created the VST plugin format.
+  checked: false
+
+strudel-contributors:
+  name: Strudel contributors
+  site: https://strudel.cc/
+  kind: open-source
+  founded: 2022
+  about: Started by Alex McLean and Felix Roos as a JavaScript TidalCycles; now a collective on Codeberg.
+  checked: false
+
+supercollider-community:
+  name: SuperCollider community
+  site: https://supercollider.github.io/
+  kind: open-source
+  founded: 1996
+  about: Created by James McCartney; free software under the GPL since 2002.
+  checked: false
+
 surge-synth-team:
   name: Surge Synth Team
   site: https://surge-synth-team.org/
   kind: open-source
   founded: 2018
   about: Volunteer team that took over Surge when it was open-sourced, and now maintains several other open synths.
+  checked: false
+
+tildearrow-and-contributors:
+  name: tildearrow and contributors
+  site: https://tildearrow.org/furnace/
+  kind: open-source
+  about: Furnace, the open-source chiptune tracker.
+  checked: false
+
+tomoya-matsuura-and-contributors:
+  name: Tomoya Matsuura and contributors
+  site: https://mimium.org/en
+  kind: open-source
+  based: Japan
+  about: mimium grew out of sound artist Tomoya Matsuura’s PhD research at Kyushu University.
+  checked: false
+
+topten-software:
+  name: Topten Software
+  site: https://www.cantabilesoftware.com/
+  kind: indie
+  about: Makers of the Cantabile live plugin host.
+  checked: false
+
+tracktion:
+  name: Tracktion
+  site: https://www.tracktion.com/
+  kind: company
+  about: Tracktion Corporation; Waveform, instruments and the open-source Tracktion Engine.
   checked: false
 
 u-he:
@@ -92,6 +831,24 @@ u-he:
   about: Heckmann Audio GmbH, founded by Urs Heckmann; synths, effects and Eurorack modules.
   checked: false
 
+unfiltered-audio:
+  name: Unfiltered Audio
+  site: https://www.unfilteredaudio.com/
+  kind: indie
+  based: USA
+  size: small
+  about: Experimental effects and instruments; sold through Plugin Alliance and its own site.
+  checked: false
+
+universal-audio:
+  name: Universal Audio
+  site: https://www.uaudio.com/
+  kind: company
+  based: Scotts Valley, California, USA
+  size: large
+  about: Apollo and Volt interfaces, UAD plugins and the LUNA DAW.
+  checked: false
+
 valhalla-dsp:
   name: Valhalla DSP
   site: https://valhalladsp.com/
@@ -100,6 +857,13 @@ valhalla-dsp:
   based: Seattle, USA
   size: small
   about: Sean and Kristin Costello's reverb and delay company.
+  checked: false
+
+vertigo-sound:
+  name: Vertigo Sound
+  site: https://www.plugin-alliance.com/products/vsc-2
+  kind: company
+  about: Studio hardware maker of the VSC-2 compressor.
   checked: false
 
 vital-audio:
@@ -121,6 +885,14 @@ waves:
   about: Waves Audio Ltd; plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers.
   checked: false
 
+web-audio-modules-community:
+  name: Web Audio Modules community
+  site: https://www.webaudiomodules.com/
+  kind: open-source
+  founded: 2015
+  about: Plugin standard first proposed by Jari Kleimola and Oli Larkin; WAM 2.0 (2021) includes Michel Buffa's team at Université Côte d'Azur.
+  checked: false
+
 xfer-records:
   name: Xfer Records
   site: https://xferrecords.com/
@@ -128,4 +900,18 @@ xfer-records:
   based: Los Angeles, USA
   size: small
   about: Steve Duda's company, makers of Serum.
+  checked: false
+
+yotam-mann-and-tone-js-contributors:
+  name: Yotam Mann and Tone.js contributors
+  site: https://tonejs.github.io/
+  kind: open-source
+  about: Tone.js, by creative coder Yotam Mann, who also built Google's Chrome Music Lab with it.
+  checked: false
+
+zrythm-contributors:
+  name: Zrythm contributors
+  site: https://www.zrythm.org/
+  kind: open-source
+  about: Open-source DAW led by Alexandros Theodotou.
   checked: false

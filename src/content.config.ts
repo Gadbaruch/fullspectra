@@ -111,7 +111,7 @@ const listings = defineCollection({
 });
 
 /** Who makes the tools: data/developers.yaml, keyed by devSlug(name). Shown on /developers. */
-export const DEV_KINDS = ['indie', 'company', 'startup', 'open-source'] as const;
+export const DEV_KINDS = ['indie', 'company', 'startup', 'open-source', 'research'] as const;
 export const DEV_SIZES = ['solo', 'small', 'medium', 'large'] as const;
 const developers = defineCollection({
   loader: file('./data/developers.yaml'),
@@ -119,7 +119,7 @@ const developers = defineCollection({
     name: z.string().min(1),
     site: z.url(),
     kind: z.enum(DEV_KINDS),
-    founded: z.number().int().min(1950).max(2100).optional(),
+    founded: z.number().int().min(1800).max(2100).optional(),
     based: z.string().optional(),
     size: z.enum(DEV_SIZES).optional(),
     about: z.string().optional(),

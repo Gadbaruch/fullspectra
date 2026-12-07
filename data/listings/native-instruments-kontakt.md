@@ -46,6 +46,10 @@ links:
     url: https://support.native-instruments.com/support/solutions/articles/69000879296-native-instruments-macos-compatibility
   - label: Support
     url: https://support.native-instruments.com/
+  - label: "Output libraries for Kontakt (Analog Strings, Analog Brass & Winds, Exhale, Rev, Rev X Loops, Signal, Substance)"
+    url: https://output.com/products
+  - label: "Spitfire Audio libraries for Kontakt (Albion, LCO, Evolutions, Composer Toolkits and more)"
+    url: https://www.spitfireaudio.com/
 images:
   - src: /images/tools/native-instruments-kontakt/ui-1.webp
     alt: "Kontakt 8 browser with the Conflux instrument loaded"
@@ -153,3 +157,5 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/sample-based/samplers: NI store breadcrumb "Sampler" and description ("virtual instrument platform", "sampling platform")
+- 2026-12-07 link to Output's Kontakt libraries added (those listings rejected as single-host add-ons), requested by Gad
+- 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page

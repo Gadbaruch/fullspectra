@@ -5,7 +5,6 @@ slug: output-analog-brass-and-winds
 developer: Output
 developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: instruments/hybrid
-instrument: [brass, woodwind]
 platforms: [macOS, Windows]
 platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,8 +29,8 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: approved
-backfill_review: pending
+status: rejected
+backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -116,9 +115,6 @@ A Kontakt instrument that fuses an 18-piece brass section, an 18-piece wind sect
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
-## Backfill to review
-- v12 stays in instruments/hybrid (fuses recorded brass and wind sections with synths); instrument: brass, woodwind.
-
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
@@ -133,4 +129,4 @@ A Kontakt instrument that fuses an 18-piece brass section, an 18-piece wind sect
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('supercharging orchestral sounds with legendary synths'); same precedent as Arturia Augmented BRASS
 - 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 v12: stays in Hybrid; instrument brass, woodwind; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead

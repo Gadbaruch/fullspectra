@@ -199,8 +199,15 @@ Listing status (v12):
   - Piano V, Stage-73 V, Wurli V, CP-70 V, Clavinet V, B-3 V, Farfisa V, Vox Continental V, Mellotron V → Real instruments › Keys, each with its product page's realism wording.
   - Solina V → Synths › Analog-style.
   - Augmented GRAND PIANO, STRINGS, BRASS, WOODWINDS, VOICES, MALLETS, YANGTZE, PERSIA: stay in Hybrid ("blend" wording) and get `instrument` values.
-- Merged before v12 landed (Native Instruments, Output, Plugin Alliance and others, 192 listings): bumped. Output Exhale → Sample-based › Samplers (vocal phrase engine, not Voices); Output Analog Strings and Analog Brass & Winds stay in Hybrid with `instrument` values (judgement, pending).
+- Merged before v12 landed (Native Instruments, Plugin Alliance, Ableton and others): bumped. Output Exhale, Analog Strings and Analog Brass & Winds were rejected the same day as Kontakt-only add-ons (scope addendum); Exhale's path moved mechanically from the removed `vocals-choirs` to `sample-based/samplers` so it still validates.
 - Branches still open at v11 (e.g. Spitfire): run the steps above when they merge.
+
+### Scope addendum — 2026-12-07 — single-host add-ons (no version bump)
+- Decided by Gad: **never list anything that only works inside one specific product**: factory instruments and effects of a DAW or app (e.g. Live's Operator, Roar), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries, presets and sample packs. This tightens the old "patches/devices … out of scope" line, which drafts had read as allowing exceptions.
+- The host is listed; its listing links to the add-on platforms and stores (`links`), e.g. Ableton Live → Max for Live, Packs, Extensions SDK.
+- Test: can someone use it without one particular product (standalone app, web tool, or plug-in in any standard host)? If not, it's an add-on.
+- Check existing listings (judgement): any listing that only runs inside one product (e.g. Reaktor ensembles such as Reaktor Spark / Prism, Kontakt-only libraries) → flag in Missing as out of scope and ask the reviewer whether to reject it and add a link on the host's listing instead.
+- First application: the Ableton batch dropped 12 drafts (Live's built-in devices, Granulator III, Inspired by Nature, Max for Live, Extensions SDK) and added links on `ableton-live`.
 
 ## Template for new entries
 ```

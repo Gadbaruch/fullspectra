@@ -94,7 +94,8 @@ Placement rules:
 - **Web is a platform, not a category** ("Web browser" in Runs on).
 - **Real instruments** is by goal, not technique: realism as the developer describes it. Synth emulations stay in Synths, blends of recorded instruments and synthesis in Hybrid, drum kits in Drums & percussion.
 - **Code** holds things you write, run or build on. A finished app goes in its functional category even if AI-powered. A **playable AI instrument** goes in Instruments › Experimental; a **raw model** goes in Code › AI music models.
-- Out of scope: patches/devices for Max, Max for Live, Pure Data, Reaktor, VCV Rack; sample and preset packs; hardware firmware.
+- **Out of scope: single-host add-ons.** We never list anything that only works inside one specific product: its factory instruments and effects (e.g. Live's Operator or Roar, Logic's Alchemy), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries and other content that needs one specific player, presets and sample packs. The host itself is listed (Live, Max, Reaktor, Kontakt, VCV Rack), and its listing links to these add-on platforms and stores (e.g. Ableton Live → Max for Live, Packs). Hardware firmware is also out of scope.
+- **Test:** could someone use it without one particular product (a standalone app, a web tool, or a plug-in in any standard host)? If not, it's an add-on: add a link on the host's listing, not a listing.
 
 ### Filters ("Will it work for me?")
 Runs on, Format, Price (slider over actual price; price model stays in data, maybe a filter later), Level (slider). DAW / "my setup" filter deferred.
@@ -113,6 +114,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill builds th
 ## Hard rules
 - Never host downloads; link straight to developers and official stores. (Click counting via `/go/<slug>` was dropped on 6 Dec 2026; see DECISIONS.md.)
 - No cracked software.
+- No single-host add-ons (factory devices, packs, Max/Reaktor/VCV patches, Kontakt-only libraries): link them from the host's listing instead.
 - "Used by" only with a cited source.
 - Keywords never describe quality.
 - Conflicts of interest get a public disclosure line.
