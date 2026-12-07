@@ -12,6 +12,15 @@
 # checked   true once a curator has checked every field against `source`; false = from research notes, still to check
 # source    where the facts come from (the developer's about page, a registry, an interview)
 
+a-tasty-pixel:
+  name: A Tasty Pixel
+  site: https://loopypro.com/
+  kind: indie
+  size: solo
+  about: Michael Tyson's studio; makes Loopy Pro and made the original Loopy and Audiobus.
+  checked: false
+  source: https://loopypro.com/
+
 ableton:
   name: Ableton
   site: https://www.ableton.com/
@@ -68,6 +77,15 @@ alexander-zolotov-warmplace:
   size: solo
   about: NightRadio; makes SunVox, Virtual ANS and PixiTracker.
   checked: false
+
+alexandernaut:
+  name: Alexandernaut
+  site: https://alexandernaut.com/
+  kind: indie
+  size: solo
+  about: Makes the Fugue Machine sequencers and Arpeggionome for iOS and Mac.
+  checked: false
+  source: https://alexandernaut.com/
 
 alexandre-defossez:
   name: Alexandre Défossez
@@ -275,6 +293,15 @@ brainworx:
   about: Plugin developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026).
   checked: false
 
+brian-eno-and-peter-chilvers:
+  name: Brian Eno and Peter Chilvers
+  site: https://www.generativemusic.com/
+  kind: indie
+  size: small
+  about: The ambient composer and the musician and software designer behind Bloom, Trope, Scape and Reflection.
+  checked: false
+  source: https://www.generativemusic.com/bloom.html
+
 charlie-roberts-and-contributors:
   name: Charlie Roberts and contributors
   site: https://gibber.cc/
@@ -389,6 +416,14 @@ dublive:
   checked: false
   source: https://dub.live/terms
 
+elf-audio:
+  name: Elf Audio
+  site: https://elf-audio.com/
+  kind: indie
+  about: Marek Bereza's studio behind Koala Sampler and Koala FX.
+  checked: false
+  source: https://www.koalasampler.com/
+
 elie-gavoty-and-contributors:
   name: Elie Gavoty and contributors
   site: https://renardo.org/
@@ -448,6 +483,15 @@ fender:
   checked: true
   source: https://en.wikipedia.org/wiki/Fender_(company)
 
+google-creative-lab:
+  name: Google Creative Lab
+  site: https://experiments.withgoogle.com/
+  kind: company
+  size: large
+  about: Google's in-house creative team; made Chrome Music Lab with outside collaborators.
+  checked: false
+  source: https://experiments.withgoogle.com/song-maker
+
 google-magenta-team:
   name: Google (Magenta team)
   site: https://magenta.withgoogle.com/
@@ -502,6 +546,16 @@ image-line:
   about: FL Studio began as FruityLoops in 1998.
   checked: true
   source: https://en.wikipedia.org/wiki/Image-Line
+
+intermorphic:
+  name: Intermorphic
+  site: https://wotja.com/
+  kind: indie
+  size: small
+  based: UK
+  about: A brother team making generative music software since SSEYO Koan in 1990; now Wotja.
+  checked: false
+  source: https://wotja.com/
 
 jambl-gmbh:
   name: Jambl GmbH
@@ -774,6 +828,15 @@ oli-larkin-and-iplug2-contributors:
   about: Reworking of iPlug, first released in 2008 in Cockos' WDL library.
   checked: false
 
+olympia-noise-co:
+  name: Olympia Noise Co.
+  site: https://www.olympianoiseco.com/
+  kind: indie
+  size: small
+  about: Makes Patterning, Ribbons and dot Melody for iPad and Mac.
+  checked: false
+  source: https://www.olympianoiseco.com/apps/patterning/
+
 openmpt-developers:
   name: OpenMPT developers
   site: https://openmpt.org/
@@ -867,6 +930,15 @@ raphael-forment-and-contributors:
   based: France
   about: Sardine, by French live coder and researcher Raphaël Forment (BuboBubo).
   checked: false
+
+really-interactive:
+  name: Really Interactive
+  site: https://www.virtuoso-vr.com/
+  kind: indie
+  size: small
+  about: VR studio behind the music sandbox Virtuoso, published by Fast Travel Games.
+  checked: false
+  source: https://store.steampowered.com/app/1213710/Virtuoso/
 
 reason-studios:
   name: Reason Studios
@@ -968,6 +1040,25 @@ softube:
   about: Plugin and hardware maker known for component-modelled emulations and the Modular platform.
   checked: false
   source: https://www.softube.com/modular
+
+sononym:
+  name: Sononym
+  site: https://www.sononym.net/
+  kind: indie
+  size: small
+  about: Makes the Sononym sample browser with similarity search.
+  checked: false
+  source: https://www.sononym.net/press/
+
+sound-particles:
+  name: Sound Particles
+  site: https://soundparticles.com/
+  kind: company
+  founded: 2016
+  based: Leiria, Portugal
+  about: Nuno Fonseca's 3D-audio company; makes Sound Particles, SkyDust and spatial plugins.
+  checked: false
+  source: https://www.mixonline.com/business/view-from-the-top-nuno-fonseca-ceo-founder-sound-particles
 
 soundation:
   name: Soundation
@@ -1076,6 +1167,15 @@ surge-synth-team:
   founded: 2018
   about: Volunteer team that took over Surge when it was open-sourced, and now maintains several other open synths.
   checked: false
+
+survios:
+  name: Survios
+  site: https://survios.com/
+  kind: company
+  based: Los Angeles, USA
+  about: VR game studio; makes Electronauts and Raw Data.
+  checked: false
+  source: https://survios.com/studio/game/electronauts/
 
 tildearrow-and-contributors:
   name: tildearrow and contributors

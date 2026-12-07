@@ -38,6 +38,8 @@ licence: "MIT"
 stores:
   - label: "itch.io"
     url: https://yurisizov.itch.io/boscaceoil-blue
+  - label: "Steam"
+    url: https://store.steampowered.com/app/3570850/
 links:
   - label: "Developer"
     url: https://yurisizov.itch.io/boscaceoil-blue
