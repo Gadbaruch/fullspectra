@@ -53,20 +53,29 @@ Source: spitfireaudio.com product sitemap (199 products on 7 Dec 2026) and the s
 - Spitfire Scoring Essentials, Starter Scoring Trio, Classic Cinematic, Cinematic Force, Symphonic Extras: bundles/compilations → skip.
 - Eric Whitacre The Collection, Ólafur Arnalds The Collection, BT The Collection, Aperture The Stack: bundles → skip.
 
-## Batch 2: proposed, not drafted (Gad to choose)
-Distinct instruments that could each get a listing later:
-- Ólafur Arnalds Evolutions, Chamber Evolutions, Stratus, Cells, Composer Toolkit
-- Eric Whitacre Contrast, Eternity; Hans Zimmer Drums; Bernard Herrmann / Hauschka / British Drama / Contemporary Drama Composer Toolkits
-- Spitfire Symphonic Motions, Woodwind Evolutions, Orchestral Swarm, Percussion Swarm, Kepler Orchestra, Aperture (Orchestra / Strings / Cassette Symphony)
-- Sacconi Strings Quartet, Fractured Strings, Fragile String Evolutions, Glass and Steel, Hammers, Heirloom, Mercury, Phoenix, Polaris, Orbis, Resonate, Serendipity, Estatica, Impressionism, Tenebra, Jupiter by Trevor Horn, Château Piano, BBC SO Piano, Symphonic Organ, Union Chapel Organ, Shakespeare's Church Organ, Goldfinger Percussion, Ricotti Mallets, Ronroco, Joey Santiago Guitars, Ambient Guitars, MG Soft Acoustic / Nylon Guitar, Hearth and Hollow (3), Evo Grid 3, The Grange, Peter Flint Tape Rooms, Sound Dust 1–2, and the artist "Spotlight" libraries (Alev Lenz, Hainbach, Lea Bertucci, Aska Matsumiya, Darkstar, Gaika, Raven Bush, etc.)
+## Batch 2: drafted on this branch (Gad, 7 Dec 2026: "draft batch 2")
+56 listings. Engine: P = Spitfire plug-in, KP = Kontakt Player, K = full Kontakt, I = Splice INSTRUMENT.
+- **Orchestral** (instruments/sample-based/orchestral): Ólafur Arnalds Evolutions (KP), Chamber Evolutions (KP), Cells (P); Bernard Herrmann Composer Toolkit (KP); British Drama Toolkit + Brass and Reeds add-on (KP / P); Symphonic Motions (P); Woodwind Evolutions (P); Fragile String Evolutions (P); Orchestral Swarm (KP); Kepler Orchestra (KP); Evo Grid 3 (K); Aperture Orchestra + Aperture Strings (KP); Aperture Cassette Symphony (P); Sacconi Strings (K); Fractured Strings (P); Alternative Solo Strings (KP); Heirloom (P); Impressionism (P)
+- **Pianos & keys**: Ólafur Arnalds Stratus (KP), Composer Toolkit (KP); Hauschka Composer Toolkit (KP); Château Piano (P); BBC SO Piano Core + Professional (P); Symphonic Organ (KP); Union Chapel Organ (K); Shakespeare's Church Organ (P)
+- **Vocals & choirs**: Eric Whitacre Contrast (P)
+- **Guitars & bass**: Ronroco (KP), Joey Santiago Guitars (K), Ambient Guitars (KP), MG Soft Acoustic Guitar (KP), MG Soft Nylon Guitar (KP)
+- **Samplers**: Serendipity (KP); Hearth and Hollow, 3 products grouped (KP)
+- **Drums & percussion / drum-kits**: Hans Zimmer Drums (KP), The Grange (KP), Hammers (P), Percussion Swarm (KP), Resonate (P), Goldfinger Percussion (K), Glass and Steel (K), Ricotti Mallets (K)
+- **Hybrid**: Eric Whitacre Eternity (I, new Nov 2026); Contemporary Drama Toolkit (KP); Phoenix (P, new Sep 2026); Polaris (P); BT Phobos (P); Orbis (P); Jupiter by Trevor Horn (P); eDNA Earth (KP)
+- **Experimental**: Mercury (P); Tenebra (P); Samuel Sim Chrysalis (K); Tape Rooms (KP); Sound Dust Vol. 1–2 (K); **Spitfire Audio artist collaborations** (one grouped listing, about 22 small artist libraries: Hainbach, Lea Bertucci ×2, Darkstar, Alex Epton, Alev Lenz, Raven Bush, Nok Cultural Ensemble, GAIKA, Glotman, Smith-Rolla, OPW ×3, Trinz, BlankFor.ms, Fink, Estática, Feathered Flute, Afterglow, Soft String Textures, GAZE, Crystal Bowls)
+
+Grouping decisions to confirm: Aperture Strings into Aperture Orchestra; BDT Brass and Reeds into BDT; BBCSO Piano editions; Hearth and Hollow (3); Sound Dust (2); the artist-collaborations range (name is ours).
 
 ## Progress
 - [x] Batch 1 research (product pages, prices €/$, engine, images): 31 drafts
 - [x] Demos (YouTube, official channel first; all checked with oEmbed)
 - [x] Mentions + used-by search (no sourced users found)
 - [x] Drafts committed; build passes with no Spitfire warnings
+- [x] LABS kept as LABS (Gad, 7 Dec 2026)
+- [x] Batch 2: 56 drafts; every demo checked with oEmbed; build passes with no Spitfire warnings
 
 ## Findings that change the plan
-- **LABS has moved into Splice INSTRUMENT** (labs.spitfireaudio.com redirects to splice.com; LABS plug-in and LABS+ ended 31 Oct 2026). Drafted as `spitfire-audio-labs` with the change flagged; no image available.
+- **LABS has moved into Splice INSTRUMENT** (labs.spitfireaudio.com redirects to splice.com; LABS plug-in and LABS+ ended 31 Oct 2026). Gad decided (7 Dec 2026) to keep the listing as LABS; no image available.
 - **Originals now run in Splice INSTRUMENT**, not Spitfire's plug-in (free Splice account).
-- Engines: dedicated Spitfire plug-in = BBCSO, Abbey Road One/Two/Orchestra, Appassionata, Hans Zimmer Strings, Albion Colossus, both choirs, Radiophonic Workshop, AIR Studios Reverb. Kontakt Player = SSO, Studio Orchestra, Chamber Strings, Solo Strings, Symphonic Strings Evolutions, LCO Strings/Textures, Albion ONE/Legacy/Loegria/Iceni/Uist/Solstice/Tundra/Neo, HZ Percussion, HZ Piano. **Full Kontakt** = Spitfire Harp.
+- Engines: dedicated Spitfire plug-in = BBCSO, Abbey Road One/Two/Orchestra, Appassionata, Hans Zimmer Strings, Albion Colossus, both choirs, Radiophonic Workshop, AIR Studios Reverb. Kontakt Player = SSO, Studio Orchestra, Chamber Strings, Solo Strings, Symphonic Strings Evolutions, LCO Strings/Textures, Albion ONE/Legacy/Loegria/Iceni/Uist/Solstice/Tundra/Neo, HZ Percussion, HZ Piano. **Full Kontakt** = Spitfire Harp. Batch 2 engines are in the list above; Estática and Eric Whitacre Eternity run in Splice INSTRUMENT.
+- **Used by (batch 2)**: Orchestral Swarm and Fractured Strings carry a used_by entry sourced only to Spitfire's own product page (Blue Planet II, "(ocean) bloom", Frozen Planet II via Bleeding Fingers, who co-made the libraries). Flagged for Gad.

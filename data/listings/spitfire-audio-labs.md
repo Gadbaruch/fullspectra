@@ -123,7 +123,7 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Status change: LABS as a separate plug-in ended 31 Oct 2026; Gad to decide whether this listing should become ‘Splice INSTRUMENT’ (developer Splice) or stay as LABS.
+- Status change: LABS as a separate plug-in ended 31 Oct 2026; Gad decided (7 Dec 2026) to keep the listing as LABS, noting that it now installs in Splice INSTRUMENT.
 - Images: none; labs.spitfireaudio.com now redirects to splice.com and no official LABS image was found to download.
 - Discontinued legacy packs (e.g. LABS Wurli) cannot be imported into INSTRUMENT (Splice FAQ).
 - Category: mixed instruments; filed orchestral provisionally (see taxonomy proposal).
@@ -135,3 +135,4 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): mixed free collection of mostly cinematic and acoustic sounds. Engine: Splice INSTRUMENT per splice.com/instrument/labs-instrument.
+- 2026-12-07 Gad: keep the listing as LABS (not Splice INSTRUMENT)
