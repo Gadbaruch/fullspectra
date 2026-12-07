@@ -107,3 +107,22 @@ export function keywordIndex(list: Listing[]) {
   for (const e of list) for (const { k } of e.data.keywords) m.set(k, [...(m.get(k) ?? []), e]);
   return m;
 }
+
+export type Developer = CollectionEntry<'developers'>['data'] & { slug: string };
+export const DEV_KIND_LABEL = { indie: 'Indie', company: 'Company', startup: 'Startup', 'open-source': 'Open source' } as const;
+export const DEV_KIND_COLOR = { indie: '#8EEBCB', company: '#9FB6FF', startup: '#FFB98F', 'open-source': '#B79CFF' } as const;
+export const DEV_SIZE_LABEL = { solo: 'One person', small: 'Small team', medium: 'Mid-size', large: 'Large' } as const;
+
+/** Developer facts from data/developers.yaml, by slug. Warns (once) about listing developers with no entry. */
+export async function getDevelopers(listings: Listing[]): Promise<Map<string, Developer>> {
+  const m = new Map<string, Developer>();
+  for (const e of await getCollection('developers')) {
+    if (e.id !== devSlug(e.data.name)) throw new Error(`developers.yaml: key "${e.id}" should be "${devSlug(e.data.name)}" for "${e.data.name}"`);
+    m.set(e.id, { ...e.data, slug: e.id });
+  }
+  const missing = [...new Set(listings.filter((e) => !e.data.fixture).map((e) => e.data.developer))].filter((n) => !m.has(devSlug(n)));
+  if (missing.length && !devWarned) console.warn(`\n[fullspectra] developers with no entry in data/developers.yaml: ${missing.join(', ')}\n`);
+  devWarned = true;
+  return m;
+}
+let devWarned = false;

@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
 
@@ -101,4 +101,22 @@ const listings = defineCollection({
     }),
 });
 
-export const collections = { listings };
+/** Who makes the tools: data/developers.yaml, keyed by devSlug(name). Shown on /developers. */
+export const DEV_KINDS = ['indie', 'company', 'startup', 'open-source'] as const;
+export const DEV_SIZES = ['solo', 'small', 'medium', 'large'] as const;
+const developers = defineCollection({
+  loader: file('./data/developers.yaml'),
+  schema: z.object({
+    name: z.string().min(1),
+    site: z.url(),
+    kind: z.enum(DEV_KINDS),
+    founded: z.number().int().min(1950).max(2100).optional(),
+    based: z.string().optional(),
+    size: z.enum(DEV_SIZES).optional(),
+    about: z.string().optional(),
+    checked: z.boolean().default(false),
+    source: z.url().optional(),
+  }),
+});
+
+export const collections = { listings, developers };

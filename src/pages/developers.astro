@@ -3,7 +3,8 @@
 // tools themselves. Doubles as the curators' coverage list (who we've done, who's gone stale).
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import { getListings, fmtDate } from '../lib/listings';
+import { getListings, getDevelopers, fmtDate, DEV_KIND_LABEL, DEV_KIND_COLOR, DEV_SIZE_LABEL } from '../lib/listings';
+import { tint } from '../lib/colors';
 import { devSlug } from '../lib/filter-core';
 import { resolvePath, href } from '../lib/taxonomy';
 
@@ -11,12 +12,15 @@ const all = (await getListings()).filter((e) => !e.data.fixture);
 const byDev = new Map<string, typeof all>();
 for (const e of all) byDev.set(e.data.developer, [...(byDev.get(e.data.developer) ?? []), e]);
 
+const info = await getDevelopers(all);
+const SIZE_RANGE = { solo: '1', small: '2–20', medium: '21–100', large: '100+' } as const;
 const iso = (d: Date) => d.toISOString().slice(0, 10);
 const devs = [...byDev].map(([name, items]) => {
   const sorted = [...items].sort((a, b) => b.data.added.getTime() - a.data.added.getTime() || a.data.name.localeCompare(b.data.name));
   return {
     name,
     slug: devSlug(name),
+    info: info.get(devSlug(name)),
     items: sorted,
     first: sorted[sorted.length - 1].data.added,
     last: sorted[0].data.added,
@@ -27,7 +31,9 @@ const where = (p: string) => {
   const r = resolvePath(p)!;
   return [r.category.name, r.shelf?.name, r.sub?.name].filter(Boolean).join(' › ');
 };
-const intro = `All ${devs.length} developers in the library, with how many of their tools we list and when we added them.`;
+const intro = `All ${devs.length} developers in the library, who they are, and when we added their tools.`;
+const kinds = (Object.keys(DEV_KIND_LABEL) as (keyof typeof DEV_KIND_LABEL)[]).map((k) => ({ k, n: devs.filter((d) => d.info?.kind === k).length })).filter((x) => x.n);
+const DEV = import.meta.env.DEV;
 ---
 <Base title="Developers" description={intro}>
   <PageHead title="Developers" intro={intro} />
@@ -43,28 +49,44 @@ const intro = `All ${devs.length} developers in the library, with how many of th
         <option value="count">most tools</option>
         <option value="recent">latest added</option>
         <option value="stale">longest since added</option>
+        <option value="founded">oldest first</option>
       </select>
     </label>
   </div>
 
-  <div class="head mono" aria-hidden="true"><span>DEVELOPER</span><span>TOOLS</span><span>FIRST ADDED</span><span>LAST ADDED</span></div>
+  <div class="kinds" role="group" aria-label="Type of developer">
+    <button type="button" data-kind="" aria-pressed="true">All <span class="mono">{devs.length}</span></button>
+    {kinds.map((x) => <button type="button" class="kw" data-kind={x.k} aria-pressed="false" style={tint(DEV_KIND_COLOR[x.k])}>{DEV_KIND_LABEL[x.k]} <span class="mono">{x.n}</span></button>)}
+  </div>
+
+  <div class="head mono" aria-hidden="true"><span>DEVELOPER</span><span>TYPE</span><span>FOUNDED</span><span>TOOLS</span><span>LAST ADDED</span></div>
   <div data-list>
     {devs.map((d) => (
-      <details class="dev" id={d.slug} data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)}>
+      <details class="dev" id={d.slug} data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)} data-kind={d.info?.kind ?? ''} data-founded={d.info?.founded ?? 9999}>
         <summary>
           <span class="name">{d.name}</span>
-          <span class="mono n">{d.items.length}</span>
-          <span class="mono date"><span class="lbl">First </span>{fmtDate(d.first)}</span>
-          <span class="mono date"><span class="lbl">Last </span>{fmtDate(d.last)}</span>
+          <span class="kind">{d.info && <span class="kw" style={tint(DEV_KIND_COLOR[d.info.kind])}>{DEV_KIND_LABEL[d.info.kind]}</span>}</span>
+          <span class="mono yr"><span class="lbl">Founded </span>{d.info?.founded ?? '—'}</span>
+          <span class="mono n"><span class="lbl">Tools </span>{d.items.length}</span>
+          <span class="mono date"><span class="lbl">Last added </span>{fmtDate(d.last)}</span>
         </summary>
         <div class="body">
-          <a class="filter" href={`/?dev=${d.slug}`}>Show {d.items.length === 1 ? 'it' : `all ${d.items.length}`} in the library →</a>
+          {d.info?.about && <p class="about">{d.info.about}</p>}
+          <p class="dfacts mono">
+            {[d.info?.founded && `Founded ${d.info.founded}`, d.info?.based, d.info?.size && `${DEV_SIZE_LABEL[d.info.size]} (${SIZE_RANGE[d.info.size]} people)`, `First added ${fmtDate(d.first)}`].filter(Boolean).join(' · ')}
+            {DEV && d.info && !d.info.checked && <span class="check"> · TO CHECK</span>}
+            {DEV && !d.info && <span class="check"> · NO ENTRY IN data/developers.yaml</span>}
+          </p>
+          <p class="links">
+            {d.info && <a class="site" href={d.info.site} rel="noopener" target="_blank">{d.info.site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')} ↗</a>}
+            <a class="filter" href={`/?dev=${d.slug}`}>Show {d.items.length === 1 ? 'it' : `all ${d.items.length}`} in the library →</a>
+          </p>
           <ul>
             {d.items.map((e) => (
               <li>
                 <a href={href.tool(e.data.slug)}>{e.data.name}</a>
                 <span class="where">{where(e.data.category)}</span>
-                <span class="mono meta">released {e.data.first_release.slice(0, 4)} · added {fmtDate(e.data.added)}{e.data.status === 'draft' && ' · DRAFT'}</span>
+                <span class="mono tmeta">released {e.data.first_release.slice(0, 4)} · added {fmtDate(e.data.added)}{e.data.status === 'draft' && ' · DRAFT'}</span>
               </li>
             ))}
           </ul>
@@ -72,7 +94,7 @@ const intro = `All ${devs.length} developers in the library, with how many of th
       </details>
     ))}
   </div>
-  <p class="none" data-none hidden>No developer by that name yet. <a href="/suggest/">Suggest one?</a></p>
+  <p class="none" data-none hidden>No developer like that yet. <a href="/suggest/">Suggest one?</a></p>
 </Base>
 
 <script>
@@ -86,11 +108,19 @@ const intro = `All ${devs.length} developers in the library, with how many of th
     count: (a, b) => Number(b.dataset.count) - Number(a.dataset.count) || by.name(a, b),
     recent: (a, b) => b.dataset.last!.localeCompare(a.dataset.last!) || by.name(a, b),
     stale: (a, b) => a.dataset.last!.localeCompare(b.dataset.last!) || by.name(a, b),
+    founded: (a, b) => Number(a.dataset.founded) - Number(b.dataset.founded) || by.name(a, b),
   };
+  const kindBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-kind]')].filter((b) => b.tagName === 'BUTTON');
+  let kind = '';
+  kindBtns.forEach((b) => b.addEventListener('click', () => {
+    kind = kind === b.dataset.kind ? '' : b.dataset.kind!;
+    kindBtns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.kind === kind)));
+    render();
+  }));
   function render() {
     const q = find.value.trim().toLowerCase();
     let shown = 0;
-    for (const r of rows) { r.hidden = !!q && !r.dataset.name!.includes(q); if (!r.hidden) shown++; }
+    for (const r of rows) { r.hidden = (!!q && !r.dataset.name!.includes(q)) || (!!kind && r.dataset.kind !== kind); if (!r.hidden) shown++; }
     [...rows].sort(by[sort.value] ?? by.name).forEach((r) => list.appendChild(r));
     none.hidden = shown > 0;
   }
@@ -112,7 +142,14 @@ const intro = `All ${devs.length} developers in the library, with how many of th
   .sort { font-size: 13px; color: var(--text-3); display: inline-flex; gap: 6px; align-items: center; }
   .sort select { border: 0; background: none; color: var(--text-nav); font: inherit; cursor: pointer; }
   .sort select option { background: var(--field-2); color: var(--text); }
-  .head, summary { display: grid; grid-template-columns: minmax(0, 1fr) 70px 130px 130px; gap: 16px; align-items: baseline; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
+  .kinds button { height: 28px; padding: 0 11px; border: 0; border-radius: 999px; font: 13px var(--font); cursor: pointer; }
+  .kinds button[data-kind=''] { background: none; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .kinds button[aria-pressed='false']:not([data-kind='']) { opacity: .55; }
+  .kinds button[aria-pressed='true'] { opacity: 1; }
+  .kinds button[data-kind=''][aria-pressed='true'] { color: var(--text-hi); background: var(--hover); }
+  .kinds .mono { margin-left: 5px; font-size: 10px; opacity: .7; }
+  .head, summary { display: grid; grid-template-columns: minmax(0, 1fr) 110px 80px 60px 120px; gap: 16px; align-items: center; }
   .head { padding: 0 0 8px 22px; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); border-bottom: 1px solid var(--hair); }
   .dev { border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
   .dev:target summary .name { color: var(--text-hi); }
@@ -122,25 +159,33 @@ const intro = `All ${devs.length} developers in the library, with how many of th
   .dev[open] summary::before { transform: rotate(90deg); }
   summary:hover .name { color: var(--text-hi); }
   .name { font-size: 17px; font-weight: 300; }
-  .n, .date { font-size: 12px; color: var(--text-2b); }
+  .n, .date, .yr { font-size: 12px; color: var(--text-2b); }
+  .kind .kw { height: 22px; padding: 0 9px; font-size: 11px; }
+  .about { margin: 0 0 6px; max-width: 680px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
+  .dfacts { margin: 0 0 10px; font-size: 11px; color: var(--text-3b); }
+  .check { color: #F2A65A; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 10px; }
+  .site { font-size: 13px; color: var(--text); }
+  .site:hover { color: var(--text-hi); }
   .lbl { display: none; }
   .body { padding: 0 0 18px 22px; }
-  .filter { display: inline-block; margin-bottom: 10px; font-size: 13px; color: var(--text-2); }
+  .filter { font-size: 13px; color: var(--text-2); }
   .filter:hover { color: var(--text-hi); }
   ul { list-style: none; margin: 0; padding: 0; }
   li { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr) auto; gap: 4px 16px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--hair); font-size: 14px; }
   li a { color: var(--text); }
   li a:hover { color: var(--text-hi); }
   .where { color: var(--text-3); font-size: 13px; }
-  .meta { font-size: 11px; color: var(--text-3b); white-space: nowrap; }
+  .tmeta { font-size: 11px; color: var(--text-3b); white-space: nowrap; }
   .none { padding: 30px 0; color: var(--text-3); font-size: 14px; }
   .none a { color: var(--text); }
   @media (max-width: 720px) {
     .head { display: none; }
-    summary { grid-template-columns: minmax(0, 1fr) auto; row-gap: 2px; }
-    .date { grid-column: 1 / -1; }
+    summary { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; column-gap: 12px; }
+    .yr, .n, .date { grid-column: 1 / -1; display: inline; }
+    .yr, .n { display: none; }
     .lbl { display: inline; }
     li { grid-template-columns: 1fr; }
-    .meta { white-space: normal; }
+    .tmeta { white-space: normal; }
   }
 </style>

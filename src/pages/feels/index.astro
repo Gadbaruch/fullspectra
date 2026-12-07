@@ -1,36 +1,170 @@
 ---
+// Feels, from broad to narrow: high-level entry points that cut across the whole library (tags and
+// a few filter presets), then the most common feels, then each shelf with the feels that matter there.
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
-import { categories } from '../../lib/taxonomy';
+import { categories, href } from '../../lib/taxonomy';
 import { keywordColor, tint } from '../../lib/colors';
-import { getListings, keywordIndex, under } from '../../lib/listings';
+import { TAG_COLOR, RELEASE_STOPS, THIS_YEAR } from '../../lib/filter-core';
+import { getListings, keywordIndex, under, tagsOf, topThree, type Listing } from '../../lib/listings';
+
 const all = await getListings();
 const idx = keywordIndex(all);
-const intro = 'Feels describe what a tool is like, not how good it is. Every category has its own set; pick one to see matching tools, grouped by what they are.';
+const sinceIdx = RELEASE_STOPS.indexOf(2023);
+
+// High-level entry points. Each opens the library filtered across every category.
+const broad = [
+  { name: 'AI', desc: 'Tools built on machine learning, from models to AI-assisted plugins.', col: TAG_COLOR.ai, url: '/?tag=ai', test: (e: Listing) => tagsOf(e.data).includes('ai') },
+  { name: 'Emulation', desc: 'Modelled on a specific piece of classic hardware.', col: TAG_COLOR.emulation, url: '/?tag=emulation', test: (e: Listing) => tagsOf(e.data).includes('emulation') },
+  { name: 'Experimental', desc: 'Unusual ideas and new ways to make sound.', col: TAG_COLOR.experimental, url: '/?tag=experimental', test: (e: Listing) => tagsOf(e.data).includes('experimental') },
+  { name: 'Open source', desc: 'Source code you can read, change and build yourself.', col: TAG_COLOR['open-source'], url: '/?tag=open-source', test: (e: Listing) => tagsOf(e.data).includes('open-source') },
+  { name: 'Free', desc: 'Costs nothing to get started.', col: '#8EEBCB', url: '/?price=0-0', test: (e: Listing) => e.data.price_usd === 0 },
+  { name: 'For beginners', desc: 'Easy to pick up with no experience.', col: '#F2E28A', url: '/?level=0-0', test: (e: Listing) => e.data.difficulty === 'beginner' },
+  { name: `New since 2023`, desc: `First released in the last ${THIS_YEAR - 2023 + 1} years.`, col: '#9FB6FF', url: `/?released=${sinceIdx}-${RELEASE_STOPS.length - 1}`, test: (e: Listing) => Number(e.data.first_release.slice(0, 4)) >= 2023 },
+].map((b) => { const items = all.filter(b.test); return { ...b, items, tops: topThree(items) }; }).filter((b) => b.items.length);
+
+// The feels people meet most often, across categories.
+const ranked = [...idx].map(([k, items]) => ({ k, n: items.length })).sort((a, b) => b.n - a.n || a.k.localeCompare(b.k));
+const TOP = 14;
+const top = ranked.slice(0, TOP);
+const rest = ranked.slice(TOP).sort((a, b) => a.k.localeCompare(b.k));
+const max = top[0]?.n ?? 1;
+
+// Each shelf with listings, and its four most common feels (links open the shelf filtered by that feel).
+const shelves = categories.map((c) => ({
+  c,
+  rows: c.shelves.map((s) => {
+    const items = under(all, c, s);
+    const counts = new Map<string, number>();
+    for (const e of items) for (const { k } of e.data.keywords) if (c.feels.includes(k)) counts.set(k, (counts.get(k) ?? 0) + 1);
+    const feels = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 4).map(([k]) => k);
+    return { s, n: items.length, feels };
+  }).filter((r) => r.n),
+})).filter((g) => g.rows.length);
+
+const intro = 'Start broad, then narrow down. Feels describe what a tool is like, never how good it is.';
 ---
 <Base title="Feels" description={intro}>
   <PageHead title="Feels" intro={intro} />
-  {categories.map((c) => {
-    const inCat = under(all, c);
-    return (
-      <section class="cat">
-        <h2><CategoryIcon k={c.key} size={18} />{c.name}</h2>
+
+  <section aria-labelledby="h-broad">
+    <h2 id="h-broad" class="mono sec">ACROSS THE LIBRARY</h2>
+    <div class="broad">
+      {broad.map((b) => (
+        <a class="tile" href={b.url} style={`--a:${b.col}`}>
+          <span class="thumbs" aria-hidden="true">
+            {[0, 1, 2].map((i) => {
+              const t = b.tops[i];
+              return t?.data.images[0] ? <img src={t.data.images[0].src} alt="" loading="lazy" /> : <span class="blank"></span>;
+            })}
+          </span>
+          <span class="t-name"><i class="dot"></i>{b.name}</span>
+          <span class="t-desc">{b.desc}</span>
+          <span class="t-n mono">{b.items.length} {b.items.length === 1 ? 'tool' : 'tools'} →</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section aria-labelledby="h-top">
+    <h2 id="h-top" class="mono sec">MOST COMMON FEELS</h2>
+    <ol class="top">
+      {top.map((f) => (
+        <li>
+          <a href={`/feels/${f.k}/`} style={`--a:${keywordColor(f.k)};--w:${Math.max(6, Math.round((f.n / max) * 100))}%`}>
+            <span class="f-name">{f.k}</span>
+            <span class="bar" aria-hidden="true"><i></i></span>
+            <span class="mono f-n">{f.n}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+    {rest.length > 0 && (
+      <details class="more">
+        <summary>All {ranked.length} feels</summary>
         <div class="chips">
-          {c.feels.map((f) => {
-            const n = inCat.filter((e) => e.data.keywords.some((k) => k.k === f)).length;
-            return idx.has(f)
-              ? <a class="kw kw-link" href={`/feels/${f}/`} style={tint(keywordColor(f)) + ';height:28px;padding:0 11px;font-size:13px'}>{f}<span class="n">{n}</span></a>
-              : <span class="kw" style="height:28px;padding:0 11px;font-size:13px;color:var(--text-3b);box-shadow:inset 0 0 0 1px var(--border-2)">{f}</span>;
-          })}
+          {rest.map((f) => <a class="kw kw-link" href={`/feels/${f.k}/`} style={tint(keywordColor(f.k))}>{f.k}<span class="n">{f.n}</span></a>)}
         </div>
-      </section>
-    );
-  })}
+      </details>
+    )}
+  </section>
+
+  <section aria-labelledby="h-shelves">
+    <h2 id="h-shelves" class="mono sec">BY SHELF</h2>
+    <p class="sub">Each shelf has its own feels. These are the most common on each; open a shelf to see them all.</p>
+    <div class="cats">
+      {shelves.map((g) => (
+        <div class="cat" style={`--a:${g.c.accent}`}>
+          <h3><CategoryIcon k={g.c.key} size={16} /><a href={href.category(g.c)}>{g.c.name}</a></h3>
+          <ul>
+            {g.rows.map((r) => (
+              <li>
+                <a class="shelf" href={href.shelf(g.c, r.s)}>{r.s.name}<span class="mono">{r.n}</span></a>
+                <span class="sf">
+                  {r.feels.map((k) => <a class="kw kw-link" href={`${href.shelf(g.c, r.s)}?feel=${k}`} style={tint(keywordColor(k))}>{k}</a>)}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
 </Base>
+
 <style>
-  .cat { padding: 22px 0; border-top: 1px solid var(--hair); }
-  h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 17px; font-weight: 300; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .n { margin-left: 8px; font-family: var(--mono); font-size: 10px; opacity: .6; }
+  section { margin-bottom: 44px; }
+  .sec { margin: 0 0 14px; font-size: 11px; font-weight: 400; letter-spacing: 1.6px; color: var(--text-3b); }
+  .sub { margin: -6px 0 16px; font-size: 13px; color: var(--text-3); }
+
+  .broad { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .tile { display: flex; flex-direction: column; border-radius: var(--r-card); background: var(--p1); box-shadow: 0 0 0 1px var(--border-2); overflow: hidden; text-decoration: none; color: var(--text); transition: box-shadow var(--ease), transform var(--ease); }
+  .tile:hover { box-shadow: 0 0 0 1px var(--border-4); transform: translateY(-1px); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); height: 64px; background: var(--p0); }
+  .thumbs img, .thumbs .blank { width: 100%; height: 64px; object-fit: cover; display: block; }
+  .thumbs img + img, .thumbs img + .blank, .thumbs .blank + img, .thumbs .blank + .blank { border-left: 1px solid var(--hair); }
+  .t-name { display: flex; align-items: center; gap: 9px; padding: 14px 16px 0; font-size: 17px; font-weight: 300; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--a); flex: none; }
+  .t-desc { padding: 6px 16px 0; font-size: 13px; line-height: 1.45; color: var(--text-2b); flex: 1; }
+  .t-n { padding: 12px 16px 14px; font-size: 11px; color: var(--text-3b); }
+  .tile:hover .t-n { color: var(--text); }
+
+  .top { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 32px; }
+  .top a { display: grid; grid-template-columns: 150px minmax(0, 1fr) 32px; align-items: center; gap: 12px; padding: 7px 0; text-decoration: none; color: var(--text); border-bottom: 1px solid var(--hair); }
+  .top a:hover .f-name { color: var(--text-hi); }
+  .f-name { font-size: 15px; font-weight: 300; }
+  .bar { height: 4px; border-radius: 2px; background: var(--hover); overflow: hidden; }
+  .bar i { display: block; width: var(--w); height: 100%; background: var(--a); opacity: .75; }
+  .f-n { font-size: 11px; color: var(--text-3b); text-align: right; }
+  .more { margin-top: 14px; }
+  .more summary { cursor: pointer; font-size: 13px; color: var(--text-2); }
+  .more summary:hover { color: var(--text-hi); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .n { margin-left: 7px; font-family: var(--mono); font-size: 10px; opacity: .6; }
+
+  .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 28px 40px; }
+  h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 6px; font-size: 16px; font-weight: 300; }
+  h3 a { color: var(--text); }
+  h3 a:hover { color: var(--text-hi); }
+  .cat ul { list-style: none; margin: 0; padding: 0; }
+  .cat li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--hair); }
+  .shelf { font-size: 14px; color: var(--text); }
+  .shelf:hover { color: var(--text-hi); }
+  .shelf .mono { margin-left: 8px; font-size: 10px; color: var(--text-3b); }
+  .sf { display: flex; flex-wrap: wrap; gap: 5px; }
+  .sf .kw { height: 24px; padding: 0 9px; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .broad { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .thumbs { height: 48px; }
+    .thumbs img, .thumbs .blank { height: 48px; }
+    .t-desc { display: none; }
+    .t-name { font-size: 15px; padding: 10px 12px 0; }
+    .t-n { padding: 6px 12px 10px; }
+    .top { grid-template-columns: 1fr; }
+    .top a { grid-template-columns: 120px minmax(0, 1fr) 28px; }
+    .cats { grid-template-columns: 1fr; }
+    .cat li { grid-template-columns: 1fr; gap: 6px; }
+  }
 </style>
