@@ -90,4 +90,5 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: README "a music theory library for building composition tools"; GitHub "A music theory library for Javascript".
 - 2026-12-07 moved to Code › Audio & analysis libraries (music-theory analysis, makes no sound), decided by Gad.
 - 2026-12-07 approved by Gad ("approve Tonal too")
-- 2026-12-07 image added at Gad's request: screenshot of the official Chord finder app (docs site).
+- 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-07 image replaced at Gad's request (code-tool rule: playground screenshot over logo): screenshot of the official Chord finder app (docs site).

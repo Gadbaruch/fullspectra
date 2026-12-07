@@ -128,13 +128,14 @@ A live looper for iPhone and iPad that grows into a whole performance studio. Yo
 
 ## Missing / to check
 - Reddit sentiment not checked directly (blocked for the research tools); sentiment line is from Synthtopia comments and KVR forum posts seen in search results.
-- Mentions: no Sound On Sound / MusicRadar review found; only news coverage.
+- Mentions: searched again 2026-12-07; still no Sound On Sound, MusicRadar or MusicTech review, only news coverage.
 - Dub FX claim comes from the developer's own spotlight page (allowed source type); no independent source read. Other spotlight artists (Markus K, kristof7s, Inkie, Tic2DaToc, Inby, Max Yar) not added: less well known.
 - The app is in Apple's "Free" tier with an in-app unlock; price_usd set to 0 (freemium) per the schema rule.
 - Mac version not released yet; recheck platforms when it ships.
-- Equipboard: not checked.
+- Equipboard: no page (searched 2026-12-07). (only the older Loopy HD has one)
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Live & looping: loopypro.com calls it "Live looper. Boundless DAW" and a "flexible live music studio"
 - 2026-12-07 images from the App Store page; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved more Missing items: Equipboard checked (no page); review search repeated, none found

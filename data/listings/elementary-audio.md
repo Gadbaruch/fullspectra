@@ -41,7 +41,11 @@ links:
     url: https://www.elementary.audio/
   - label: Source code (GitHub)
     url: https://github.com/elemaudio/elementary
-images: []
+images:
+  - src: /images/tools/elementary-audio/logo.webp
+    alt: "Elementary logo"
+    source: "Image: Elementary Audio"
+    permission: "official site, https://www.elementary.audio/ (Lockup.svg), downloaded 2026-12-07"
 demos:
   - title: "Introducing Elementary Audio (by Nick Thompson)"
     youtube_id: "AvCdrflFHu8"
@@ -100,8 +104,9 @@ A JavaScript library for audio signal processing with a functional, declarative 
 - Activity: no release since Dec 2024. Still MIT and documented; reality_confidence kept high but worth a look.
 - First release: early tutorials date from ~2021 (The Audio Programmer). Repo on GitHub starts Jan 2023 (moved). Medium confidence.
 - industry_use: one sourced use (Cristian Vogel); judgement call.
-- No official images (site has only an SVG logo).
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a JavaScript library for digital audio signal processing".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

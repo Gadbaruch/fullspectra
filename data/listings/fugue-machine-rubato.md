@@ -118,10 +118,11 @@ A MIDI sequencer built on one idea: a piano roll read by several playheads at on
 ## Missing / to check
 - Fugue Machine Classic (2015, $9.99, iOS only, still sold) is the older app; listed only as a link. Decide whether it deserves its own listing.
 - Shelf: the developer calls it a "MIDI sequencer"; filed in Utilities › MIDI tools (generators and sequencing helpers). Alternative: Workstations › New & experimental.
-- Used by: none found. Reddit not checked. Equipboard not checked.
+- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: no page (searched 2026-12-07).
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under MIDI tools: alexandernaut.com calls it a "Time-bending MIDI Sequencer"
 - 2026-12-07 images from alexandernaut.com; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: App Store lookup shows 1.1.0 (29 Jun 2025) is still the latest build; its notes add AUv3 on Mac, and CDM's Drum Trigs article dates from mid-2025
+- 2026-12-07 resolved more Missing items: Equipboard checked (no page)

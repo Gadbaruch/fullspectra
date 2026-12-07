@@ -43,7 +43,11 @@ stores:
 links:
   - label: Developer
     url: https://www.jambl.app/
-images: []
+images:
+  - src: /images/tools/jambl/interface.webp
+    alt: "Jambl's play screen with drum, bass, chords and melody pads"
+    source: "Image: Jambl"
+    permission: "official App Store page, https://apps.apple.com/app/id1125826534 (5th iPhone screenshot), downloaded 2026-12-07; cropped to the phone screen"
 demos: []
 mentions:
   - outlet: homeandsmart.de
@@ -97,7 +101,7 @@ A mobile beat-making app where you tap and swipe to build loops, and its engine 
 - Demo videos.
 - Community: is there a private or invite-only Discord or user group? Gad would know.
 - Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
-- Product images from the Jambl press kit.
+- Images: one App Store screenshot cropped to the app screen; the press kit could add more.
 
 ## History
 - 2026-12-06 draft created by agent from a request by Gad
@@ -109,3 +113,4 @@ A mobile beat-making app where you tap and swipe to build loops, and its engine 
 - 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/live-looping; disclosure line made public (conflict: Gad founded Jambl). schema_version stays 1 until v2 steps 3–5 are done.
 - 2026-12-07 keyword beginner-friendly removed (Gad): ease of use is the Level filter's job (difficulty: beginner), and playful was already there.
 - 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
+- 2026-12-07 image added from the App Store (cropped to the app screen)

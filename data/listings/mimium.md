@@ -45,7 +45,11 @@ links:
     url: https://github.com/mimium-org/mimium-rs
   - label: FARM 2021 paper
     url: https://zenodo.org/records/5044732
-images: []
+images:
+  - src: /images/tools/mimium/logo.webp
+    alt: "mimium logo"
+    source: "Image: mimium"
+    permission: "official GitHub organisation avatar, https://github.com/mimium-org, downloaded 2026-12-07"
 demos: []
 mentions:
   - outlet: "FARM 2021 (ACM SIGPLAN)"
@@ -83,8 +87,9 @@ A small functional programming language for describing and generating music, des
 - No YouTube demos found (search results swamped by unrelated "minimum" songs). Talks exist as slides (ADC Japan 2026).
 - No press coverage beyond the academic paper; FARM paper date given as Aug 2021 (ICFP 2021 week), not checked on the page.
 - First release: the original C++ repo was created Feb 2020; the project began in 2019 (IPA Mitou). Low confidence.
-- No official screenshot; images empty.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: mimium.org calls it "a programming language specialized for describing and generating music".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
