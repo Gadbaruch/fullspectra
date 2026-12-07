@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://u-he.com/products/plug-ins/filterscape/
 stores: []
 links:
@@ -123,3 +124,4 @@ Three plug-ins built around one morphing EQ that glides between eight snapshots,
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under effects/eq-filter from u-he's product description and shop section
+- 2026-12-07 approved by Gad
