@@ -3,7 +3,7 @@ schema_version: 11
 name: "ossia score"
 slug: ossia-score
 developer: ossia
-developer_note: "Open-source project from SCRIME / LaBRI, University of Bordeaux, with Jean-Michaël Celerier"
+developer_note: "Open-source project; copyright ossia.io, LaBRI and SCRIME (Bordeaux)"
 category: workstations/new-experimental
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS and Linux · speaks OSC, MIDI, DMX, HTTP, serial, MQTT and more"

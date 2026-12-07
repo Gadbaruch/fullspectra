@@ -3,7 +3,7 @@ schema_version: 11
 name: "Radium"
 slug: radium
 developer: Kjetil Matheussen
-developer_note: "Independent developer, Norway"
+developer_note: "Independent developer"
 category: workstations/new-experimental
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows 8+, macOS 14+, Linux (glibc 2.34+) · hosts AU, LADSPA, LV2, VST and VST3 plug-ins · built-in Pure Data support"

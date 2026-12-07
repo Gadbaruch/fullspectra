@@ -3,7 +3,7 @@ schema_version: 11
 name: "Mixcraft"
 slug: acoustica-mixcraft
 developer: Acoustica
-developer_note: "US developer; sister company of Cherry Audio"
+developer_note: "US developer; sells Cherry Audio plugins in its store"
 category: workstations/full-daws
 platforms: [Windows]
 platforms_note: "Windows only · hosts VST plug-ins and supports audio interfaces and controllers"

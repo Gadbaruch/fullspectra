@@ -93,4 +93,4 @@ Images: developer sites or official store pages only, converted to WebP, credite
 - [x] new-experimental (9 drafts)
 - [x] browser-daws (8 drafts)
 - [x] plugin-hosts (10 drafts; SuperRack skipped)
-- [ ] build passes, report sent
+- [x] build passes (npm run build, 7 Dec 2026; only pending-keyword warnings), report sent
