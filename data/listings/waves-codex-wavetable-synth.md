@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Codex Wavetable Synth"
 slug: waves-codex-wavetable-synth
 developer: Waves

@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[AI music models 1]"
 slug: fixture-code-ai-music-models-1
-developer: "[Developer X]"
+developer: "[Developer C]"
 category: code/ai-music-models
-platforms: ["Web"]
+platforms: ["Linux","Windows"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
 difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2021-05"
-last_update: "2026"
-added: 2026-10-24
+first_release: "2009-10"
+last_update: "2016"
+added: 2026-06-04
 keywords:
-  - { k: high-level, why: "[Why this keyword fits.]" }
-  - { k: live, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: low-level, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: real-time, why: "[Why this keyword fits.]" }
+  - { k: live, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

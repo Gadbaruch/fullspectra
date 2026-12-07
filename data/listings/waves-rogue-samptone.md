@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rogue SampTone"
 slug: waves-rogue-samptone
 developer: Waves

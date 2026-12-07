@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Comeback Kid
 slug: baby-audio-comeback-kid
 developer: Baby Audio

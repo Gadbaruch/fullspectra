@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "eMo Q4 Equalizer"
 slug: waves-emo-q4-equalizer
 developer: Waves

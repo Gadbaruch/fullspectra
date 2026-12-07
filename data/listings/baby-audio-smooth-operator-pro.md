@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Smooth Operator Pro
 slug: baby-audio-smooth-operator-pro
 developer: Baby Audio

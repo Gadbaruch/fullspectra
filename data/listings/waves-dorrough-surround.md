@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dorrough Surround"
 slug: waves-dorrough-surround
 developer: Waves

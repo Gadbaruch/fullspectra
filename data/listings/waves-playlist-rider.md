@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Playlist Rider"
 slug: waves-playlist-rider
 developer: Waves

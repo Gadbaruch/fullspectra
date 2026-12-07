@@ -24,6 +24,15 @@ describe('alternatives', () => {
   });
 });
 
+describe('alternatives by instrument', () => {
+  it('puts the same instrument first, then shared keywords', () => {
+    const P = (slug: string, instrument: string[], keywords: string[]) => ({ slug, name: slug, category: 'instruments/real-instruments/keys', keywords, instrument });
+    const piano = P('piano', ['piano'], ['warm', 'lush', 'vintage']);
+    const pool = [piano, P('organ', ['organ'], ['warm', 'lush', 'vintage']), P('grand', ['piano'], ['cold']), P('upright', ['piano', 'other-keys'], ['warm'])];
+    expect(alternatives(piano, pool).map((m) => m.item.slug)).toEqual(['upright', 'grand', 'organ']);
+  });
+});
+
 describe('related', () => {
   it('only other categories with a shared keyword', () => {
     const r = related(me, all);

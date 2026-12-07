@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Tape J-37"
 slug: arturia-tape-j-37
 developer: Arturia

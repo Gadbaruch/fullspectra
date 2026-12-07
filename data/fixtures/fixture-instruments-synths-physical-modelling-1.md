@@ -6,18 +6,20 @@ slug: fixture-instruments-synths-physical-modelling-1
 developer: "[Developer J]"
 category: instruments/synths/physical-modelling
 platforms: ["macOS"]
-formats: ["LV2","VST3"]
-price_usd: 599
-price_model: paid
+formats: ["CLAP","AU","LV2"]
+price_usd: 29
+price_model: subscription
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2011-07"
-last_update: "2011"
-added: 2026-11-21
+first_release: "2016-07"
+last_update: "2022"
+added: 2026-07-23
 keywords:
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
+  - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

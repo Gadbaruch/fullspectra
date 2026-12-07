@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Z-Noise"
 slug: waves-z-noise
 developer: Waves

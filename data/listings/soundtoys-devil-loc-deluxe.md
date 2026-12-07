@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Devil-Loc Deluxe
 slug: soundtoys-devil-loc-deluxe
 developer: Soundtoys

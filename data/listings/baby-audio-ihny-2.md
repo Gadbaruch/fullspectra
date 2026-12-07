@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: IHNY-2
 slug: baby-audio-ihny-2
 developer: Baby Audio
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "iOS v1.0.2 (App Store, 11 Jan 2023); desktop changelog not checked"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: aggressive
     why: "Built as 'the hardest hitting compressor'; parallel smash."

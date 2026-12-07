@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Timeless 3"
 slug: fabfilter-timeless
 developer: FabFilter

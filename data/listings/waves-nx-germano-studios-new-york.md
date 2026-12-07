@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Nx Germano Studios New York"
 slug: waves-nx-germano-studios-new-york
 developer: Waves

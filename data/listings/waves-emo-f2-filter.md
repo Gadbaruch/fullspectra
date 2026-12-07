@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "eMo F2 Filter"
 slug: waves-emo-f2-filter
 developer: Waves

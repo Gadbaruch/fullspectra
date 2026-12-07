@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Kramer HLS Channel"
 slug: waves-kramer-hls-channel
 developer: Waves

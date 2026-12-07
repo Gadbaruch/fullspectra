@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: SpaceBlender
 slug: soundtoys-spaceblender
 developer: Soundtoys
@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: experimental
     why: "Soundtoys call it an experimental reverb for unreal spaces."

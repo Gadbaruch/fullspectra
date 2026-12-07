@@ -1,0 +1,81 @@
+---
+schema_version: 12
+name: "BeepBox"
+slug: beepbox
+developer: John Nesky
+developer_note: "Independent developer"
+category: workstations/browser-daws
+platforms: [Web]
+platforms_note: "Runs in the browser; songs are stored in the URL"
+formats: [Standalone]
+price_usd: 0
+price_model: free
+price_note: "Free; tips welcome · source code under MIT licence"
+difficulty: beginner
+difficulty_reason: "Click to add notes in a small grid and it plays back instantly; no setup at all."
+first_release: "2017"
+first_release_confidence: low
+last_update: "2026-08"
+last_update_note: "Last change to the GitHub repository on 7 Aug 2026"
+added: 2026-12-07
+keywords:
+  - k: minimal
+    why: "A tiny pattern editor where the whole song lives in the page address."
+  - k: playful
+    why: "Made for quick sketching and sharing of tunes, with instant playback."
+  - k: chiptune
+    why: "Its simple synth voices and drums suit retro, game-style music."
+tags: [open-source]
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.beepbox.co/
+licence: "MIT"
+stores: []
+links:
+  - label: "Developer"
+    url: https://www.beepbox.co/
+  - label: "Source code"
+    url: https://github.com/johnnesky/beepbox
+images: []
+demos:
+  - title: "Lets Make A Music (With Beepbox)"
+    youtube_id: "QP6QFV1wqDY"
+    source: "ShifterChaos (YouTube)"
+    official: false
+  - title: "Making Music for Non-Musicians! Funtorial :)"
+    youtube_id: "_WIhhX_4M0c"
+    source: "DataPotato (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: GitHub
+      status: official
+      url: https://github.com/johnnesky/beepbox
+  channels: []
+used_by: []
+---
+
+## Summary
+A tiny online tool for sketching and sharing instrumental tunes: click notes into a grid, arrange patterns, and the whole song is saved in the page address, so sharing is just copying a link. It's free, open source and a common first step into making game-style music; several fan-made versions build on it.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- chiptune: new (see Furnace).
+
+## Missing / to check
+- Images: beepbox.co has no product screenshots; add one only from an official source (or skip).
+- first_release: not verified.
+- Mods (JummBox, UltraBox and others) could be mentioned or listed separately.
+- Mentions: none added in this pass; look for independent reviews.
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: beepbox.co: "an online tool for sketching and sharing instrumental music"
+- 2026-12-07 demos oEmbed-checked; no official images found

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PS22 Stereo Maker"
 slug: waves-ps22-stereo-maker
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Triple Cheese
 slug: u-he-triple-cheese
 developer: u-he
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: experimental
     why: "Makes sound with three comb filters instead of oscillators."

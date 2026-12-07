@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "IR360 Convolution Reverb"
 slug: waves-ir360-convolution-reverb
 developer: Waves

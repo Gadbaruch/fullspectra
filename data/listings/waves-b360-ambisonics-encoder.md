@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "B360 Ambisonics Encoder"
 slug: waves-b360-ambisonics-encoder
 developer: Waves

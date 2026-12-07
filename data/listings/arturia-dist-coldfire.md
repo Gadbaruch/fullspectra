@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dist COLDFIRE"
 slug: arturia-dist-coldfire
 developer: Arturia
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.2.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: gritty
     why: "Two distortion engines."

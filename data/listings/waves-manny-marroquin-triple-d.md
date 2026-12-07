@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Manny Marroquin Triple D"
 slug: waves-manny-marroquin-triple-d
 developer: Waves

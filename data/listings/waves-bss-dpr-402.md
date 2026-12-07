@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "BSS DPR-402"
 slug: waves-bss-dpr-402
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Sibilance"
 slug: waves-sibilance
 developer: Waves

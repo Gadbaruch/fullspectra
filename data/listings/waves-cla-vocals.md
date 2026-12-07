@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CLA Vocals"
 slug: waves-cla-vocals
 developer: Waves

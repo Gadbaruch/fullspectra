@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Simplon"
 slug: fabfilter-simplon
 developer: FabFilter
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v1.42 (installer dated April 2026)"
 added: 2026-12-07
+tags: [minimal]
 keywords:
   - k: gritty
     why: "Ranges from moderate overdrive to raw, self-oscillating filters."

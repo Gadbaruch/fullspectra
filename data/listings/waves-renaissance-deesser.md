@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Renaissance DeEsser"
 slug: waves-renaissance-deesser
 developer: Waves

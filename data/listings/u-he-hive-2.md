@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Hive 2
 slug: u-he-hive-2
 developer: u-he

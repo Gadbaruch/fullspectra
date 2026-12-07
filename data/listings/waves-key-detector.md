@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Key Detector"
 slug: waves-key-detector
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "EQ SITRAL-295"
 slug: arturia-eq-sitral-295
 developer: Arturia

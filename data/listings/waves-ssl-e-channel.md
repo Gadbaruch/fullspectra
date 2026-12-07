@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SSL E-Channel"
 slug: waves-ssl-e-channel
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "dbx 160 Compressor / Limiter"
 slug: waves-dbx-160
 developer: Waves

@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Plugin managers 2]"
 slug: fixture-utilities-plugin-managers-2
-developer: "[Developer K]"
+developer: "[Developer S]"
 category: utilities/plugin-managers
-platforms: ["Windows","macOS"]
-formats: ["AAX"]
-price_usd: 49
+platforms: ["Linux","Windows","macOS"]
+formats: ["Standalone"]
+price_usd: 149
 price_model: paid
-difficulty: expert
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2011-09"
-last_update: "2013"
-added: 2026-07-17
+first_release: "2023-11"
+last_update: "2026"
+added: 2026-10-13
 keywords:
-  - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: visual, why: "[Why this keyword fits.]" }
+  - { k: lightweight, why: "[Why this keyword fits.]" }
   - { k: hands-on, why: "[Why this keyword fits.]" }
-  - { k: detailed, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

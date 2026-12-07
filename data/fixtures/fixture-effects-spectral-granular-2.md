@@ -5,19 +5,19 @@ name: "[Spectral & granular 2]"
 slug: fixture-effects-spectral-granular-2
 developer: "[Developer M]"
 category: effects/spectral-granular
-platforms: ["Windows","Linux","macOS"]
-formats: ["VST3"]
-price_usd: 599
+platforms: ["Linux","Windows"]
+formats: ["AAX"]
+price_usd: 9
 price_model: paid
-difficulty: intermediate
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2018-04"
-last_update: "2024"
-added: 2026-12-03
+first_release: "2005-05"
+last_update: "2007"
+added: 2026-06-25
 keywords:
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
+  - { k: bright, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

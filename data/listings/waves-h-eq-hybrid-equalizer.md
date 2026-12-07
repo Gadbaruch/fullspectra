@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "H-EQ Hybrid Equalizer"
 slug: waves-h-eq-hybrid-equalizer
 developer: Waves

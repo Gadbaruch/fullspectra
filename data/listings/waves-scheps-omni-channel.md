@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Scheps Omni Channel 2"
 slug: waves-scheps-omni-channel
 developer: Waves

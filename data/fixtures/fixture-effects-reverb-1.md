@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Reverb 1]"
 slug: fixture-effects-reverb-1
-developer: "[Developer Q]"
+developer: "[Developer Y]"
 category: effects/reverb
 platforms: ["Linux","Windows","macOS"]
-formats: ["CLAP","VST3","LV2","AU"]
-price_usd: 19
+formats: ["VST3","AU","AAX"]
+price_usd: 9
 price_model: paid
-difficulty: advanced
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2006-01"
-last_update: "2011"
-added: 2026-10-22
+first_release: "2005-11"
+last_update: "2010"
+added: 2026-01-25
 keywords:
   - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: glitchy, why: "[Why this keyword fits.]" }
-  - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

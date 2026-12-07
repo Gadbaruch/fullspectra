@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "WNS Noise Suppressor"
 slug: waves-wns-noise-suppressor
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "DX7 V"
 slug: arturia-dx7-v
 developer: Arturia

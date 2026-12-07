@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Renaissance Bass"
 slug: waves-renaissance-bass
 developer: Waves

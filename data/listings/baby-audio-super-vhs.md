@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Super VHS
 slug: baby-audio-super-vhs
 developer: Baby Audio
@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2023-07"
 last_update_note: "iOS v1.0 (App Store, 27 Jul 2023); desktop changelog not checked"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: lo-fi
     why: "VHS noise, 8-bit sample-rate reduction and pitch drift."

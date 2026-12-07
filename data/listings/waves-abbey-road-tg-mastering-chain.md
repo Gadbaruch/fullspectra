@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road TG Mastering Chain"
 slug: waves-abbey-road-tg-mastering-chain
 developer: Waves

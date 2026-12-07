@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "C1 Compressor"
 slug: waves-c1-compressor
 developer: Waves

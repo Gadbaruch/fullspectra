@@ -5,21 +5,20 @@ name: "[Samplers 1]"
 slug: fixture-instruments-sample-based-samplers-1
 developer: "[Developer S]"
 category: instruments/sample-based/samplers
-platforms: ["Linux"]
-formats: ["AUv3","Standalone"]
-price_usd: 49
-price_model: subscription
-difficulty: beginner
+platforms: ["Linux","Windows"]
+formats: ["LV2"]
+price_usd: 99
+price_model: paid
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-03"
-last_update: "2026"
-added: 2026-09-20
+first_release: "2007-03"
+last_update: "2009"
+added: 2026-03-22
 keywords:
-  - { k: glassy, why: "[Why this keyword fits.]" }
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: aggressive, why: "[Why this keyword fits.]" }
-  - { k: evolving, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: realistic, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Beat Slammer
 slug: baby-audio-beat-slammer
 developer: Baby Audio
@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2023-12"
 last_update_note: "v1.0 (shown in the interface)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: aggressive
     why: "Made for smashing and squashing drums and beats."

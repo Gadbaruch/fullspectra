@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Uhbik 2
 slug: u-he-uhbik-2
 developer: u-he

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Renaissance Axx"
 slug: waves-renaissance-axx
 developer: Waves

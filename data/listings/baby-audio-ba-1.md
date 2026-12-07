@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: BA-1
 slug: baby-audio-ba-1
 developer: Baby Audio

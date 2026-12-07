@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 11**
+**Current schema version: 12**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -167,6 +167,49 @@ Listing status (v11):
 - Set `emulation` when the product models specific hardware or a hardware type (a named synth, tape machine, plate, BBD delay…), and `ai` when it uses machine learning in how it makes or shapes sound.
 - `experimental` (from the keyword), `open-source` (from `price_model`) and `ai` (for Code › AI music models) are derived automatically; no need to repeat them.
 - Optional, so older listings stay valid; add tags when a listing is next touched.
+
+### v12 — 2026-12-07 — Real instruments shelf + `instrument` field
+What changed (decided by Gad):
+- **New shelf Instruments › Real instruments**, with sub-shelves by type: Keys · Strings · Winds · Percussion · Voices.
+- **Rule:** a tool goes in Real instruments when the developer's own description says it aims to reproduce an acoustic or electromechanical instrument realistically. Sampled, modelled or both all qualify. Technique doesn't decide the shelf for these tools.
+  - Emulations of synthesizers stay in Synths (Solina V → Analog-style).
+  - Tools that blend recorded instruments with synthesis into new sounds stay in Hybrid (Arturia's Augmented series).
+  - Drum kits, acoustic included, stay in Drums & percussion. Percussion holds mallets, timpani, orchestral and hand percussion.
+  - Full-orchestra and ensemble libraries: file by their main section (usually Strings). `ensemble` is a new Instruments Feel for the sound of a section rather than a solo player.
+  - Vocal phrase and chop tools aren't Voices: they go to Sample-based › Samplers (or Hybrid).
+  - The v11 rule still applies: the evidence is the developer's wording, recorded in History.
+- **Sample-based** now holds only Samplers and Granular. Its instrument sub-shelves are gone: `pianos-keys` → `real-instruments/keys`, `orchestral` → strings / winds / percussion, `guitars-bass` → `strings`, `vocals-choirs` → `voices`.
+- **Physical modelling** keeps models that don't reproduce a specific real instrument (resonators, abstract strings and membranes). A modelled piano goes to Keys.
+- **New optional field `instrument`** (closed list): `piano`, `electric-piano`, `organ`, `other-keys`, `bowed-strings`, `plucked-strings`, `guitar`, `bass`, `woodwind`, `brass`, `mallets`, `percussion`, `voice`, `choir`.
+  - The real instrument a tool *is* or reproduces, never the sounds in its presets (Mellotron V is `other-keys`, not strings or choir).
+  - Full-orchestra and multi-section libraries list every section they include (e.g. `bowed-strings, brass, woodwind, percussion`), so the Instrument filter finds them under each section.
+  - `bass` is bass guitar and double bass, never synth bass.
+  - Only for Instruments listings. Required (at least one) in Real instruments; optional elsewhere in Instruments, e.g. Hybrid tools built around a real instrument.
+  - Shown as an "Instrument" filter (any of the ticked values) on shelf pages where the tools are more than one instrument. Alternatives rank tools with the same instrument first.
+  - A 4th tree level (e.g. Keys › Pianos / Organs) comes only when a type passes ~40 tools, and will be cut along these values.
+
+Backfill steps for v11 → v12:
+1. Listings outside Instruments, and Instruments listings not on the old Sample-based instrument sub-shelves or in Hybrid / Physical modelling: nothing to change; bump `schema_version` (mechanical).
+2. Listings on `sample-based/pianos-keys`, `orchestral`, `guitars-bass`, `vocals-choirs`: re-file by the rule above against the developer's wording (judgement → Backfill to review).
+3. Listings in Hybrid and Physical modelling that reproduce a real instrument: check the developer's wording for a realism goal; move to Real instruments if it's there (judgement → Backfill to review).
+4. Set `instrument` on every Real instruments listing, and on other Instruments listings built around a real instrument (judgement → Backfill to review).
+
+Listing status (v12):
+- All listings at v11 on main (187) bumped; nothing else changed for those outside the steps below.
+- Arturia (judgement, `backfill_review: pending`):
+  - Piano V, Stage-73 V, Wurli V, CP-70 V, Clavinet V, B-3 V, Farfisa V, Vox Continental V, Mellotron V → Real instruments › Keys, each with its product page's realism wording.
+  - Solina V → Synths › Analog-style.
+  - Augmented GRAND PIANO, STRINGS, BRASS, WOODWINDS, VOICES, MALLETS, YANGTZE, PERSIA: stay in Hybrid ("blend" wording) and get `instrument` values.
+- Merged before v12 landed (Native Instruments, Plugin Alliance, Ableton and others): bumped. Output Exhale, Analog Strings and Analog Brass & Winds were rejected the same day as Kontakt-only add-ons (scope addendum); Exhale's path moved mechanically from the removed `vocals-choirs` to `sample-based/samplers` so it still validates.
+- Branches still open at v11 (e.g. Spitfire): run the steps above when they merge.
+- Waves (234, merged after v12): bumped. Bass Fingers and Bass Slapper → Real instruments › Strings (`bass`); Clavinet, Electric 88, Electric 200, Electric Grand 80 and Grand Rhapsody → Real instruments › Keys, each with Waves' realism wording (judgement, `backfill_review: pending`).
+
+### Scope addendum — 2026-12-07 — single-host add-ons (no version bump)
+- Decided by Gad: **never list anything that only works inside one specific product**: factory instruments and effects of a DAW or app (e.g. Live's Operator, Roar), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries, presets and sample packs. This tightens the old "patches/devices … out of scope" line, which drafts had read as allowing exceptions.
+- The host is listed; its listing links to the add-on platforms and stores (`links`), e.g. Ableton Live → Max for Live, Packs, Extensions SDK.
+- Test: can someone use it without one particular product (standalone app, web tool, or plug-in in any standard host)? If not, it's an add-on.
+- Check existing listings (judgement): any listing that only runs inside one product (e.g. Reaktor ensembles such as Reaktor Spark / Prism, Kontakt-only libraries) → flag in Missing as out of scope and ask the reviewer whether to reject it and add a link on the host's listing instead.
+- First application: the Ableton batch dropped 12 drafts (Live's built-in devices, Granulator III, Inspired by Nature, Max for Live, Extensions SDK) and added links on `ableton-live`.
 
 ## Template for new entries
 ```

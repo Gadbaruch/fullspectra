@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "IDX Intelligent Dynamics"
 slug: waves-idx-intelligent-dynamics
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Spark 2"
 slug: arturia-spark-2
 developer: Arturia

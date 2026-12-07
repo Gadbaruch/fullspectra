@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Protoverb
 slug: u-he-protoverb
 developer: u-he
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.0.1 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: experimental
     why: "Research-ware: random settings of a hidden delay network."

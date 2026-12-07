@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eddie Kramer Effects Channel"
 slug: waves-eddie-kramer-effects-channel
 developer: Waves

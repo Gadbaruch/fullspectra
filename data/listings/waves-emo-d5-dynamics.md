@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "eMo D5 Dynamics"
 slug: waves-emo-d5-dynamics
 developer: Waves

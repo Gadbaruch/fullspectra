@@ -97,10 +97,14 @@ Set the **risk label** to `use at your own risk` for unsigned or unknown-develop
 ## Step 4 — Classify
 - **File by the official description, not the name.** Read how the developer describes and categorises the product (product page copy, the shop/menu section it sits in, the manual's first paragraph) and file it by what it actually is. Never infer the shelf from the product name ("UberMod" is a multitap delay, so Delay, not Modulation). If the developer's description is genuinely split, file it by its core function and note the alternative in *Missing / to check*. Record the evidence in History ("filed under Delay: developer shop section and description").
 - **Category path:** use the category tree in the brief (6 top categories: Workstations, Instruments, Effects, Utilities, Toys, Code), filed at the deepest level that exists, 2–3 levels (for example `Effects > Reverb`, `Instruments > Synths > Wavetable`, `Code > AI music models`). A playable AI instrument goes in `Instruments > Experimental`; a raw model in `Code > AI music models`.
+  - **Real instruments (schema v12).** If the developer says the product aims to reproduce an acoustic or electromechanical instrument realistically (sampled, modelled or both), file it under `Instruments > Real instruments > Keys / Strings / Winds / Percussion / Voices` and set `instrument` (closed list in `docs/listing-schema.md` v12: the instrument it *is*, not its presets). Synth emulations stay in Synths; blends of recorded instruments with synthesis stay in Hybrid (set `instrument` there too); drum kits stay in Drums & percussion; full orchestras go by their main section with the `ensemble` Feel. Quote the realism wording in History.
   - **Web is a platform, not a category.** A browser synth goes under Instruments, a browser DAW under Workstations, a web stem splitter under Utilities, and so on, with platform `Web`.
   - **Toys** is only for things built for play or exploration rather than production. Test: if someone could realistically make a track with it, it goes in a tool category instead. If unsure, say so in *Missing / to check*.
   - **Code** holds things you write, run or build on (languages, libraries, frameworks, models). A finished app goes in its functional category even if it's AI-powered. Visual patchers (Max, Pure Data, VCV Rack) go in Workstations › Modular & patching. For AI models, record the licence.
-- **Out of scope:** patches/devices for Max, Max for Live, Pure Data, Reaktor, VCV Rack; sample or preset packs; hardware firmware. Flag these instead of listing them.
+- **Out of scope: single-host add-ons.** Never list anything that only works inside one specific product: its factory instruments and effects (Live's Operator, Wavetable, Roar…; Logic's Alchemy…), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries and other content tied to one player, presets and sample packs. Also out: hardware firmware.
+  - **Test:** can someone use it without one particular product (standalone app, web tool, or plug-in in any standard host)? If not, it's an add-on.
+  - **Instead:** list the host (Live, Max, Reaktor, Kontakt, VCV Rack) and add links on the host's listing to its add-on platforms and stores (e.g. Ableton Live → Max for Live, Packs, Extensions). Tell the curator what you skipped.
+  - Don't make exceptions on your own; only Gad can, and none currently stand.
 - **Platforms:** macOS, Windows, Linux, iOS/iPadOS, Android, Web, VR.
 - **Formats:** VST3, VST2, AU, AUv3, AAX, CLAP, LV2, standalone, web app. Leave empty if not applicable.
 - **Price model:** free, paid (with price), freemium, subscription, open source.
@@ -235,6 +239,7 @@ If several links come in at once, run the flow for each and present compact card
 ## Hard rules
 - Never host or link to download mirrors. Link only to the developer's own page or official store.
 - No cracked or pirated software, ever.
+- No single-host add-ons (factory devices, packs, Max/Reaktor/VCV patches, Kontakt-only libraries). Link them from the host's listing.
 - No "used by" claims without a source you read. Unsourced claims from reviewers go to Missing until sourced.
 - Don't scrape or log in to Instagram, TikTok or other social platforms; use search results and curator links only.
 - Backfills never silently change judgement calls on approved listings; those always go to Backfill to review.

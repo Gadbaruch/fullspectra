@@ -5,21 +5,19 @@ name: "[Delay 1]"
 slug: fixture-effects-delay-1
 developer: "[Developer B]"
 category: effects/delay
-platforms: ["Linux"]
-formats: ["LV2","AAX"]
-price_usd: 149
-price_model: paid
-difficulty: intermediate
+platforms: ["Linux","Windows"]
+formats: ["AU"]
+price_usd: 0
+price_model: free
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2007-01"
-last_update: "2007"
-added: 2026-11-04
+first_release: "2025-03"
+last_update: "2026"
+added: 2026-02-18
 keywords:
-  - { k: glitchy, why: "[Why this keyword fits.]" }
-  - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: dark, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

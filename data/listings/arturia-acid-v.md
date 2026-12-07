@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Acid V"
 slug: arturia-acid-v
 developer: Arturia

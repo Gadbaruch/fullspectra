@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "TRACT SPL Meter"
 slug: waves-tract-spl-meter
 developer: Waves

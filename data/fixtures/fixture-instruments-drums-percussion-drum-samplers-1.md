@@ -3,21 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Drum samplers 1]"
 slug: fixture-instruments-drums-percussion-drum-samplers-1
-developer: "[Developer K]"
+developer: "[Developer P]"
 category: instruments/drums-percussion/drum-samplers
-platforms: ["Linux"]
-formats: ["CLAP","VST3","AU","AAX"]
-price_usd: 0
-price_model: free
-difficulty: expert
+platforms: ["Linux","Windows","macOS"]
+formats: ["AUv3","Standalone"]
+price_usd: 19
+price_model: paid
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2018-05"
-last_update: "2025"
-added: 2026-03-20
+first_release: "2014-02"
+last_update: "2021"
+added: 2026-04-11
 keywords:
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: ensemble, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

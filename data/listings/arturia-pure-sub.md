@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pure SUB"
 slug: arturia-pure-sub
 developer: Arturia

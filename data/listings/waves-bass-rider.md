@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Bass Rider"
 slug: waves-bass-rider
 developer: Waves

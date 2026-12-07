@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Jup-8000 V"
 slug: arturia-jup-8000-v
 developer: Arturia

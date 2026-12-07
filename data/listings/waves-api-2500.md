@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "API 2500"
 slug: waves-api-2500
 developer: Waves

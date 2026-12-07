@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SSL G-Channel"
 slug: waves-ssl-g-channel
 developer: Waves

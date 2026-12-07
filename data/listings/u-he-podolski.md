@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Podolski
 slug: u-he-podolski
 developer: u-he

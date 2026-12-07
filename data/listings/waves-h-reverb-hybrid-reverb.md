@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "H-Reverb Hybrid Reverb"
 slug: waves-h-reverb-hybrid-reverb
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road King's Microphones"
 slug: waves-abbey-road-kings-microphones
 developer: Waves

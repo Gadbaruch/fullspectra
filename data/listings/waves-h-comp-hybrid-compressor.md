@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "H-Comp Hybrid Compressor"
 slug: waves-h-comp-hybrid-compressor
 developer: Waves

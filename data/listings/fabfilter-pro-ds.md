@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro-DS"
 slug: fabfilter-pro-ds
 developer: FabFilter

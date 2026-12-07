@@ -1,10 +1,11 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
+import { INSTRUMENTS } from './lib/filter-core';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 11;
+export const CURRENT_SCHEMA = 12;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';
@@ -13,7 +14,8 @@ export const PLATFORMS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 
 export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
 export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as const;
 /** Cross-category tags (filter values). Some are also derived: see tagsOf() in lib/listings.ts. */
-export const TAGS = ['ai', 'emulation', 'experimental', 'open-source'] as const;
+export { TAGS } from './lib/filter-core';
+import { TAGS } from './lib/filter-core';
 export const PRICE_MODELS = ['free', 'paid', 'freemium', 'subscription', 'donation', 'open-source'] as const;
 
 /** Keywords must be things a user could legitimately not want. */
@@ -51,7 +53,8 @@ const listings = defineCollection({
         .array(z.object({ k: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'keywords are lowercase-hyphenated'), why: z.string().min(1) }))
         .min(3)
         .max(6),
-      tags: z.array(z.enum(TAGS)).default([]), // explicit; experimental/open-source/ai are also derived
+      tags: z.array(z.enum(TAGS)).default([]), // explicit; some are also derived, see tagsOf()
+      instrument: z.array(z.enum(INSTRUMENTS)).default([]), // v12: the real instrument(s) a tool is or reproduces; Instruments only
       industry_use: z.string(),
       risk_label: z.string(),
       reality_confidence: z.enum(['high', 'medium', 'low']),
@@ -88,6 +91,12 @@ const listings = defineCollection({
     .superRefine((d, ctx) => {
       const pathErr = validateListingPath(d.category);
       if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
+      if (d.instrument.length && !d.category.startsWith('instruments/')) {
+        ctx.addIssue({ code: 'custom', path: ['instrument'], message: '`instrument` is only for listings under Instruments' });
+      }
+      if (d.category.startsWith('instruments/real-instruments/') && !d.instrument.length) {
+        ctx.addIssue({ code: 'custom', path: ['instrument'], message: 'Real instruments listings need at least one `instrument` value' });
+      }
       for (const [i, { k }] of d.keywords.entries()) {
         if (QUALITY_WORDS.includes(k)) ctx.addIssue({ code: 'custom', path: ['keywords', i, 'k'], message: `"${k}" describes quality; keywords never do` });
       }
@@ -101,4 +110,22 @@ const listings = defineCollection({
     }),
 });
 
-export const collections = { listings };
+/** Who makes the tools: data/developers.yaml, keyed by devSlug(name). Shown on /developers. */
+export const DEV_KINDS = ['indie', 'company', 'startup', 'open-source', 'research'] as const;
+export const DEV_SIZES = ['solo', 'small', 'medium', 'large'] as const;
+const developers = defineCollection({
+  loader: file('./data/developers.yaml'),
+  schema: z.object({
+    name: z.string().min(1),
+    site: z.url(),
+    kind: z.enum(DEV_KINDS),
+    founded: z.number().int().min(1800).max(2100).optional(),
+    based: z.string().optional(),
+    size: z.enum(DEV_SIZES).optional(),
+    about: z.string().optional(),
+    checked: z.boolean().default(false),
+    source: z.url().optional(),
+  }),
+});
+
+export const collections = { listings, developers };

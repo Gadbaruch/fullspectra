@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Greg Wells VoiceCentric"
 slug: waves-greg-wells-voicecentric
 developer: Waves

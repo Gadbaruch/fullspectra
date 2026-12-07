@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Stereo & imaging 2]"
 slug: fixture-effects-stereo-imaging-2
-developer: "[Developer E]"
+developer: "[Developer L]"
 category: effects/stereo-imaging
-platforms: ["Linux","Windows","macOS"]
-formats: ["AUv3","Standalone"]
-price_usd: 0
-price_model: free
+platforms: ["macOS"]
+formats: ["CLAP","LV2"]
+price_usd: 9
+price_model: paid
 difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2010-11"
-last_update: "2017"
-added: 2026-09-28
+first_release: "2010-09"
+last_update: "2011"
+added: 2026-04-24
 keywords:
-  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: bright, why: "[Why this keyword fits.]" }
+  - { k: spacey, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

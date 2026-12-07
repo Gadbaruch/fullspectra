@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Greg Wells PianoCentric"
 slug: waves-greg-wells-pianocentric
 developer: Waves

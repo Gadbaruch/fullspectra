@@ -23,7 +23,7 @@ const PRICES = [0, 0, 9, 19, 29, 39, 49, 69, 99, 149, 199, 299, 499, 599];
 // Real listings may use any word from the shared list in data/taxonomy.json.
 const FIXTURE_FEELS = {
   ws: ['playful', 'minimal', 'modular', 'experimental', 'loop-based', 'collaborative', 'immersive', 'linear', 'generative', 'hardware-like'],
-  in: ['warm', 'cold', 'gritty', 'lush', 'glassy', 'aggressive', 'vintage', 'realistic', 'evolving', 'lo-fi', 'experimental', 'playful'],
+  in: ['warm', 'cold', 'gritty', 'lush', 'glassy', 'aggressive', 'vintage', 'realistic', 'ensemble', 'evolving', 'lo-fi', 'experimental', 'playful'],
   fx: ['cold', 'spacey', 'transparent', 'lush', 'dark', 'bright', 'warm', 'gritty', 'glitchy', 'lo-fi', 'vintage', 'experimental', 'cheap-but-special'],
   ut: ['minimal', 'visual', 'automatic', 'hands-on', 'lightweight', 'detailed'],
   ty: ['playful', 'generative', 'social', 'meditative', 'chaotic', 'immersive', 'educational'],
@@ -42,6 +42,14 @@ function profile(cat, shelf) {
 }
 
 const yaml = (v) => JSON.stringify(v);
+// Real instruments need an `instrument` value; cycle through the family's values so each shelf shows the filter.
+const INST = {
+  keys: ['piano', 'electric-piano', 'organ', 'other-keys'],
+  strings: ['bowed-strings', 'guitar', 'bass', 'plucked-strings'],
+  winds: ['woodwind', 'brass'],
+  percussion: ['mallets', 'percussion'],
+  voices: ['choir', 'voice'],
+};
 let n = 0;
 const dev = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 
@@ -68,6 +76,7 @@ for (const cat of tax.categories) {
           `slug: ${slug}`,
           `developer: ${yaml(`[Developer ${pick([...dev])}]`)}`,
           `category: ${path}`,
+          ...(path.startsWith('instruments/real-instruments/') ? [`instrument: ${yaml([INST[leaf.slug][(i - 1) % INST[leaf.slug].length]])}`] : []),
           `platforms: ${yaml(platforms)}`,
           `formats: ${yaml(formats)}`,
           `price_usd: ${price}`,

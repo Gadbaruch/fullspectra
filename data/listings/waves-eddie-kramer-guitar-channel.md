@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eddie Kramer Guitar Channel"
 slug: waves-eddie-kramer-guitar-channel
 developer: Waves

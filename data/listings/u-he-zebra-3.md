@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Zebra 3
 slug: u-he-zebra-3
 developer: u-he

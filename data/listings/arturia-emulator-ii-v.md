@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Emulator II V"
 slug: arturia-emulator-ii-v
 developer: Arturia

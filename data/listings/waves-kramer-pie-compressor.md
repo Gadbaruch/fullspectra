@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Kramer PIE Compressor"
 slug: waves-kramer-pie-compressor
 developer: Waves

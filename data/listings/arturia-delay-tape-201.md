@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Delay TAPE-201"
 slug: arturia-delay-tape-201
 developer: Arturia

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road Studio 3"
 slug: waves-abbey-road-studio-3
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Nx Virtual Mix Room"
 slug: waves-nx-virtual-mix-room
 developer: Waves

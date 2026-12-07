@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "GTR Solo"
 slug: waves-gtr-solo
 developer: Waves

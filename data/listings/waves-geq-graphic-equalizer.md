@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "GEQ Graphic Equalizer"
 slug: waves-geq-graphic-equalizer
 developer: Waves

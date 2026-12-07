@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Cobalt Saphira"
 slug: waves-cobalt-saphira
 developer: Waves

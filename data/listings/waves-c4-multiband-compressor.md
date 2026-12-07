@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "C4 Multiband Compressor"
 slug: waves-c4-multiband-compressor
 developer: Waves

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Magic Dice
 slug: baby-audio-magic-dice
 developer: Baby Audio
@@ -19,6 +19,7 @@ first_release_confidence: low
 last_update: "2025-06"
 last_update_note: "iOS v1.3 (App Store, 18 Jun 2025)"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: spacey
     why: "Random reverb, delay and modulation chains from Spaced Out."

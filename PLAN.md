@@ -127,7 +127,7 @@ type SubShelf = { slug: string; name: string; description: string; intro?: strin
 ```
 `sample_count` and `sample_top_products` are dropped from the build: counts are computed from listings, card images come from `featured` listings (placeholder frames until images exist). In dev, fixtures fill every shelf.
 
-**Path mapping:** a listing's `category` is `cat/shelf` or `cat/shelf/sub`. Validation: the path must exist in the taxonomy, and if the shelf has sub-shelves the listing must be filed at a sub-shelf (rule: "filed at the deepest level that exists"). A tool appears on its sub-shelf, its shelf ("All") and in its category's counts. One path per listing for now; `also_in` (secondary shelves) is a possible later field.
+**Path mapping:** a listing's `category` is `cat/shelf` or `cat/shelf/sub`. Validation: the path must exist in the taxonomy, and if the shelf has sub-shelves the listing must be filed at a sub-shelf (rule: "filed at the deepest level that exists"). A tool appears on its sub-shelf, its shelf ("All") and in its category's counts. One path per listing. `also_in` (secondary shelves) was considered again for v12 and not adopted: cross-cuts go through filters (`instrument`, tags) instead.
 
 ### Listing schema v8 (Zod, sketch)
 ```ts

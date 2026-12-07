@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Curves AQ"
 slug: waves-curves-aq
 developer: Waves

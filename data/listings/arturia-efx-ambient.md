@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Efx AMBIENT"
 slug: arturia-efx-ambient
 developer: Arturia
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.0.0 (2026-02-12, Arturia downloads page)"
 added: 2026-12-07
+tags: [minimal]
 keywords:
   - k: spacey
     why: "Immersive spatial textures."

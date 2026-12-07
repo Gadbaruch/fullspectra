@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "C6 Multiband Compressor"
 slug: waves-c6-multiband-compressor
 developer: Waves

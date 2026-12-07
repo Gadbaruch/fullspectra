@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Metering & analysis 3]"
 slug: fixture-utilities-metering-analysis-3
-developer: "[Developer M]"
+developer: "[Developer Z]"
 category: utilities/metering-analysis
-platforms: ["macOS","Windows"]
-formats: ["CLAP","AAX","VST3"]
-price_usd: 199
+platforms: ["Windows","macOS"]
+formats: ["VST3","AU","AAX"]
+price_usd: 599
 price_model: paid
-difficulty: expert
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-02"
-last_update: "2022"
-added: 2026-05-16
+first_release: "2006-04"
+last_update: "2013"
+added: 2026-01-12
 keywords:
-  - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: automatic, why: "[Why this keyword fits.]" }
-  - { k: hands-on, why: "[Why this keyword fits.]" }
   - { k: visual, why: "[Why this keyword fits.]" }
-  - { k: lightweight, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: detailed, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "L1 Ultramaximizer"
 slug: waves-l1-ultramaximizer
 developer: Waves

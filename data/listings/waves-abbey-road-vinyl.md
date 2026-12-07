@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road Vinyl"
 slug: waves-abbey-road-vinyl
 developer: Waves

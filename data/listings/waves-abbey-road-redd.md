@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road REDD Consoles"
 slug: waves-abbey-road-redd
 developer: Waves

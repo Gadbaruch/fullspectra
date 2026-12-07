@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Manny Marroquin EQ"
 slug: waves-manny-marroquin-eq
 developer: Waves

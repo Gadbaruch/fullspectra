@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Atoms
 slug: baby-audio-atoms
 developer: Baby Audio
@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2024-11"
 last_update_note: "iOS v1.0.2 (App Store, 21 Nov 2024); desktop changelog not checked"
 added: 2026-12-07
+tags: [funky-design]
 keywords:
   - k: evolving
     why: "Modulation keeps the model shifting and regenerating."

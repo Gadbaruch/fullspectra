@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Waves Tune Real-Time"
 slug: waves-tune-real-time
 developer: Waves

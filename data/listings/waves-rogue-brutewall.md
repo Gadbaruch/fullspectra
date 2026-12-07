@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rogue Brutewall"
 slug: waves-rogue-brutewall
 developer: Waves

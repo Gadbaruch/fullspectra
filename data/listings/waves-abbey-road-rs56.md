@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road RS56 Passive EQ"
 slug: waves-abbey-road-rs56
 developer: Waves

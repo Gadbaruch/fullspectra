@@ -3,21 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Metering & analysis 1]"
 slug: fixture-utilities-metering-analysis-1
-developer: "[Developer L]"
+developer: "[Developer B]"
 category: utilities/metering-analysis
-platforms: ["macOS","Windows","Linux"]
+platforms: ["macOS","Windows"]
 formats: ["Standalone"]
-price_usd: 39
+price_usd: 99
 price_model: paid
 difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2006-07"
-last_update: "2012"
-added: 2026-01-27
+first_release: "2013-05"
+last_update: "2018"
+added: 2026-08-15
 keywords:
+  - { k: hands-on, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: detailed, why: "[Why this keyword fits.]" }
   - { k: visual, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
   - { k: lightweight, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

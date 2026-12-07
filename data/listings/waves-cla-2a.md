@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "CLA-2A"
 slug: waves-cla-2a
 developer: Waves
