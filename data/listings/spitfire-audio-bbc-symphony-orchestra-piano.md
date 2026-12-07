@@ -1,0 +1,105 @@
+---
+schema_version: 11
+name: "BBC Symphony Orchestra Piano"
+slug: spitfire-audio-bbc-symphony-orchestra-piano
+developer: Spitfire Audio
+developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
+category: instruments/sample-based/pianos-keys
+platforms: [macOS, Windows]
+platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_model: paid
+price_note: "Core $99 · Professional $189 (spitfireaudio.com, 7 Dec 2026); the Professional page says a Discover edition also exists (price not checked)"
+difficulty: intermediate
+difficulty_reason: "Preset-led instrument with a simple main page; deeper controls are optional."
+first_release: "2023-06"
+first_release_confidence: medium
+last_update: "2023-06"
+last_update_note: "no dated update found"
+added: 2026-12-07
+keywords:
+  - k: realistic
+    why: "A Steinway Model D at Maida Vale, concerto position."
+  - k: warm
+    why: "Blends with the BBC Symphony Orchestra mics."
+  - k: lush
+    why: "Up to 15 signals in Professional."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-core
+stores: []
+links:
+  - label: Developer
+    url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-core
+  - label: "Professional edition"
+    url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-professional
+  - label: Support
+    url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-bbc-symphony-orchestra-piano/hero.webp
+    alt: "BBC Symphony Orchestra Piano product artwork"
+    source: "Image: Spitfire Audio"
+    permission: "official product page, https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-core, downloaded 2026-12-07"
+demos:
+  - title: "NEW: BBC Symphony Orchestra Piano Walkthrough"
+    youtube_id: "5NJS4ahbEUo"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Four ways to write scores with piano and orchestra with the BBC Symphony Orchestra Piano"
+    youtube_id: "j1olKHuIfB8"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Spitfire's New Piano Is Beautiful | BBCSO Piano First Look"
+    youtube_id: "rM6cn5CvcNg"
+    source: "PraiseTracks (Simeon Amburgey) (YouTube)"
+    official: false
+  - title: "Spitfire Audio | BBC Symphony Orchestra Piano | VST Review"
+    youtube_id: "oDqIXfELMq8"
+    source: "Alvin S Wong Music (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.spitfireaudio.com/
+      note: "Spitfire Audio help centre, FAQs and changelogs"
+    - type: Discord
+      status: none-found
+      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/spitfireaudiollp
+    - label: Instagram
+      url: https://www.instagram.com/spitfireaudio/
+    - label: TikTok
+      url: https://www.tiktok.com/@spitfireaudio
+    - label: Facebook
+      url: https://www.facebook.com/SpitfireAudio
+used_by: []
+used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
+---
+
+## Summary
+A Steinway Model D recorded in concerto position at Maida Vale Studio One, home of the BBC Symphony Orchestra, with the same mic positions so it sits inside the orchestra. Professional adds close mics, pedal and hammer volume and 15 signals.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Discover edition mentioned on the product page; its price and availability not checked.
+- Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: concert grand; Core and Professional editions grouped. release month from the official YouTube launch video's publish date.

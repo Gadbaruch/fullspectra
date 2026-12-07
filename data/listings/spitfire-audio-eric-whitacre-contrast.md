@@ -1,0 +1,102 @@
+---
+schema_version: 11
+name: "Eric Whitacre Contrast"
+slug: spitfire-audio-eric-whitacre-contrast
+developer: Spitfire Audio
+developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
+category: instruments/sample-based/vocals-choirs
+platforms: [macOS, Windows]
+platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+formats: [VST3, AU, AAX]
+price_usd: 299
+price_model: paid
+price_note: "$299 (US list price on spitfireaudio.com, 7 Dec 2026)"
+difficulty: intermediate
+difficulty_reason: "Preset-led instrument with a simple main page; deeper controls are optional."
+first_release: "2023-10"
+first_release_confidence: medium
+last_update: "2023-10"
+last_update_note: "no dated update found"
+added: 2026-12-07
+keywords:
+  - k: evolving
+    why: "Choral textures that shift on the Evo Grid."
+  - k: experimental
+    why: "245 extended vocal techniques and an eDNA synth engine."
+  - k: lush
+    why: "19 singers recorded at AIR Studios."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.spitfireaudio.com/products/eric-whitacre-contrast
+stores: []
+links:
+  - label: Developer
+    url: https://www.spitfireaudio.com/products/eric-whitacre-contrast
+  - label: Support
+    url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-eric-whitacre-contrast/hero.webp
+    alt: "Eric Whitacre Contrast product artwork"
+    source: "Image: Spitfire Audio"
+    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-contrast, downloaded 2026-12-07"
+demos:
+  - title: "Eric Whitacre Contrast Walkthrough"
+    youtube_id: "RInRRXVA93A"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "First Look: Eric Whitacre Contrast by Spitfire Audio"
+    youtube_id: "x7uge4w1O8Q"
+    source: "Sample Library Review (YouTube)"
+    official: false
+  - title: "Spitfire Contrast - Eric Whitacre Choir - first look review"
+    youtube_id: "t6smlDbW_D4"
+    source: "Implied Music (YouTube)"
+    official: false
+  - title: "Spitfire Audio | Contrast"
+    youtube_id: "c5lH-sBuRqo"
+    source: "Tim Shoebridge (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.spitfireaudio.com/
+      note: "Spitfire Audio help centre, FAQs and changelogs"
+    - type: Discord
+      status: none-found
+      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/spitfireaudiollp
+    - label: Instagram
+      url: https://www.instagram.com/spitfireaudio/
+    - label: TikTok
+      url: https://www.tiktok.com/@spitfireaudio
+    - label: Facebook
+      url: https://www.facebook.com/SpitfireAudio
+used_by: []
+used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
+---
+
+## Summary
+A choir pushed to extremes: 245 techniques sung by 19 singers at AIR Studios, layered on the Evo Grid and transformed in an eDNA synth engine. Includes presets by Ryan Lott, Kaitlyn Aurelia Smith and Clark.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: 1 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: experimental choir textures, companion to Eric Whitacre Choir. release month from the official YouTube launch video's publish date.
