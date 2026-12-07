@@ -118,12 +118,13 @@ An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap th
 - none
 
 ## Missing / to check
-- One listing covers Bloom and Bloom: 10 Worlds (same idea, same makers). Decide whether 10 Worlds needs its own listing. 10 Worlds hasn't been updated since Feb 2019; check it still runs on current iOS/Android.
-- Images come from the Bloom App Store page; they show the iPad app, check they reflect version 3.2.
-- Reddit and Instagram not checked. Equipboard not checked.
+- One listing covers Bloom and Bloom: 10 Worlds (same idea, same makers). Decide whether 10 Worlds needs its own listing. 10 Worlds hasn't been updated since Feb 2019 but is still sold on the App Store (iOS 11 or later) and Google Play as of 2026-12-07; not tested on a device.
+- Images come from the current Bloom App Store page (version 3.2).
+- Reddit not checked (blocked for the research tools); Instagram not checked. Equipboard: no page (searched 2026-12-07).
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Generative pieces: the developers call it "an endless music machine" that "plays itself"; built for play and listening rather than producing tracks
 - 2026-12-07 images from the App Store page; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: Google Play link for Bloom: 10 Worlds (from generativemusic.com) and the generativemusicapps YouTube channel added
+- 2026-12-07 resolved more Missing items: 10 Worlds confirmed still on sale on both stores; images confirmed as the current store page; Equipboard checked (no page)

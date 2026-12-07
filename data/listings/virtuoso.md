@@ -118,10 +118,11 @@ A VR music sandbox with seven instruments invented for virtual reality: floating
 ## Missing / to check
 - Toys test: you can record and share loops, but reviewers describe it as a beginner/casual tool limited to its own instruments, so Toys › VR & XR worlds. Alternative: Workstations › Live & looping.
 - Steam price showed a $3.99 sale; list price $19.99 recorded.
-- Used by: none found. Reddit not checked.
+- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: no page (searched 2026-12-07).
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: the developer calls it "your own virtual music stage" and a "VR musical sandbox"
 - 2026-12-07 images from the Steam store page; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: developer confirmed as Really Interactive, Stockholm (launch press releases on Game Developer); last_update from Steam news (Steam Frame release, Nov 2026)
+- 2026-12-07 resolved more Missing items: Equipboard checked (no page)

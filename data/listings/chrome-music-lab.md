@@ -72,6 +72,11 @@ mentions:
     url: https://www.engadget.com/2016/03/09/chrome-music-lab-browser/
     date: "2016-03"
     note: "Launch news."
+  - outlet: MusicRadar
+    title: "Google's Chrome Music Lab is educational and addictive"
+    url: https://www.musicradar.com/news/tech/googles-chrome-music-lab-is-educational-and-addictive-635625
+    date: "2016-03"
+    note: "Launch news."
   - outlet: CDM
     title: "Google are giving away experiments to teach music and code"
     url: https://cdm.link/2016/03/google-are-giving-away-experiments-to-teach-music-and-code/
@@ -102,7 +107,7 @@ A free set of browser experiments from Google that make music ideas easy to see 
 
 ## Missing / to check
 - Image: the share image is a composite of the experiments' icons/illustrations (each mirrors its interface, but they are stylised). No real interface screenshot found on Google's own pages; Gad to decide whether this passes the image rule, or take one from the GitHub repo if any experiment README has one.
-- Mentions: Engadget and CDM launch news added (titles checked, articles not read in full); no education-outlet coverage searched.
+- Mentions: Engadget, MusicRadar and CDM launch news (titles checked, articles not read in full). Education outlets searched: Common Sense Education has a review (Jan 2024) but its page didn't load for us; TeachersFirst and TCEA have classroom write-ups; not added.
 - The format field has no "web app" value; set to Standalone, as other web tools do.
 - Toys test: Song Maker can make short songs, but the site is built for learning and play, so Toys › Musical toys.
 
@@ -111,3 +116,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 - 2026-12-07 image from musiclab.chromeexperiments.com; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: first_release confirmed by Google's launch post "Introducing Chrome Music Lab" (Google Developers Blog, 11 Mar 2016) and Engadget (9 Mar 2016); Engadget and CDM launch news added as mentions
+- 2026-12-07 resolved more Missing items: MusicRadar launch news added; education outlets searched

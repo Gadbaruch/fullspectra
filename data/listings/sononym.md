@@ -3,7 +3,7 @@ schema_version: 12
 name: "Sononym"
 slug: sononym
 developer: Sononym
-developer_note: "Small independent team (press contact Bjørn Næsby Nielsen); German imprint"
+developer_note: "Small independent company in Berlin (Sononym UG), run by Bjørn Næsby Nielsen"
 category: utilities/sample-management
 platforms: [macOS, Windows, Linux]
 platforms_note: "Windows 64-bit, Linux 64-bit, macOS (Apple Silicon and Intel) · one licence covers all platforms"
@@ -120,13 +120,14 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 
 ## Missing / to check
 - Tags: uses machine learning to analyse and compare samples but doesn't make or shape sound, so no `ai` tag under the v11 rule. Gad's call.
-- Developer details (team size, city) not verified; the site has a German imprint (Impressum) not read.
+- Team size not found.
 - Used by: Lidell and Tejada come from the developer's testimonials page (allowed source type); their original posts weren't opened.
 - Black Weeks sale (50% off to 9 Dec 2026) ignored; list price recorded.
-- Equipboard not checked.
+- Equipboard: no page (searched 2026-12-07).
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Sample management: sononym.net calls it "a sample browser and manager"
 - 2026-12-07 images from the official press area; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: first_release confirmed: KVR release news 17 Aug 2018 and Product Hunt launch 26 Aug 2018; no earlier public beta found
+- 2026-12-07 resolved more Missing items: developer from the Impressum: Sononym UG, Berlin, represented by Bjørn Næsby Nielsen; Equipboard checked (no page)
