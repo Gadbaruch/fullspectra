@@ -153,6 +153,7 @@ const jsonLd = {
       <div class="g-info">
         <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
         <div class="dev">by <a class="dev-link" href={`/developers/#${devSlug(d.developer)}`}>{d.developer}</a>{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
+        {d.developer_note && <p class="dev-note">{d.developer_note}</p>}
         <p class="summary">{summary}</p>
         <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
         <div class="actions" data-pagefind-ignore>
@@ -256,6 +257,7 @@ const jsonLd = {
   .thumb-btn img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border-radius: 4px; }
   .name { margin: 0; font-weight: 200; font-size: 44px; letter-spacing: -.5px; line-height: 1.1; }
   .dev { margin-top: 8px; font-size: 14px; color: var(--text-3); }
+  .dev-note { margin: 4px 0 0; font-size: 12px; line-height: 1.5; color: var(--text-3); max-width: 60ch; }
   .summary { margin: 18px 0 0; font-size: 16px; line-height: 1.65; color: var(--text-strong); }
   .kws { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
