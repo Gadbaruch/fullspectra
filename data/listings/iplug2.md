@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: iPlug2
 slug: iplug2
 developer: Oli Larkin and iPlug2 contributors

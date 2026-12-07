@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Prophet-5 V"
 slug: arturia-prophet-5-v
 developer: Arturia

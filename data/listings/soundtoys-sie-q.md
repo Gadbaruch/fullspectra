@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Sie-Q
 slug: soundtoys-sie-q
 developer: Soundtoys

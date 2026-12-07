@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Analog Brass & Winds"
 slug: output-analog-brass-and-winds
 developer: Output

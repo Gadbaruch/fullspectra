@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro-Q 4"
 slug: fabfilter-pro-q
 developer: FabFilter

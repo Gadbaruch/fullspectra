@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Kontakt 8"
 slug: native-instruments-kontakt
 developer: Native Instruments

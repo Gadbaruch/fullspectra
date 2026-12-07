@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: 8-Bit Shaper
 slug: xfer-8-bit-shaper
 developer: Xfer Records

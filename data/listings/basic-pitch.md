@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Basic Pitch
 slug: basic-pitch
 developer: Spotify (Audio Intelligence Lab)

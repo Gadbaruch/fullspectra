@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Comp FET-76"
 slug: arturia-comp-fet-76
 developer: Arturia

@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Stage-73 V"
 slug: arturia-stage-73-v
 developer: Arturia
 developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
-category: instruments/sample-based/pianos-keys
+category: instruments/real-instruments/keys
+instrument: [electric-piano]
 platforms: [macOS, Windows]
 platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +31,7 @@ industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -117,6 +118,10 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "delivering completely faithful instruments that sound and play just like the ones that inspired them" (arturia.com, fetched 7 Dec 2026).
+- v12 instrument: electric-piano.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 - Also considered, left out because the category already says it: electric-piano.
@@ -133,3 +138,4 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in the product page wording), instrument electric-piano; judgement → Backfill to review. Agent, requested by Gad

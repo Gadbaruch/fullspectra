@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_digital V3"
 slug: brainworx-bx-digital
 developer: "Brainworx"

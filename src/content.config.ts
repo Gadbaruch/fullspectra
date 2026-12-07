@@ -2,9 +2,10 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
+import { INSTRUMENTS } from './lib/filter-core';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 11;
+export const CURRENT_SCHEMA = 12;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';
@@ -53,6 +54,7 @@ const listings = defineCollection({
         .min(3)
         .max(6),
       tags: z.array(z.enum(TAGS)).default([]), // explicit; some are also derived, see tagsOf()
+      instrument: z.array(z.enum(INSTRUMENTS)).default([]), // v12: the real instrument(s) a tool is or reproduces; Instruments only
       industry_use: z.string(),
       risk_label: z.string(),
       reality_confidence: z.enum(['high', 'medium', 'low']),
@@ -89,6 +91,12 @@ const listings = defineCollection({
     .superRefine((d, ctx) => {
       const pathErr = validateListingPath(d.category);
       if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
+      if (d.instrument.length && !d.category.startsWith('instruments/')) {
+        ctx.addIssue({ code: 'custom', path: ['instrument'], message: '`instrument` is only for listings under Instruments' });
+      }
+      if (d.category.startsWith('instruments/real-instruments/') && !d.instrument.length) {
+        ctx.addIssue({ code: 'custom', path: ['instrument'], message: 'Real instruments listings need at least one `instrument` value' });
+      }
       for (const [i, { k }] of d.keywords.entries()) {
         if (QUALITY_WORDS.includes(k)) ctx.addIssue({ code: 'custom', path: ['keywords', i, 'k'], message: `"${k}" describes quality; keywords never do` });
       }

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Delay ETERNITY"
 slug: arturia-delay-eternity
 developer: Arturia

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Driver"
 slug: native-instruments-driver
 developer: Native Instruments

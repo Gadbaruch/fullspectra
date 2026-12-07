@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dist OPAMP-21"
 slug: arturia-dist-opamp-21
 developer: Arturia

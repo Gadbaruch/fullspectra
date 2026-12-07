@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: OB-Xf
 slug: ob-xf
 developer: Surge Synth Team

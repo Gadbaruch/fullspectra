@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Psyche Delay"
 slug: native-instruments-psyche-delay
 developer: Native Instruments

@@ -3,23 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Hybrid 2]"
 slug: fixture-instruments-hybrid-2
-developer: "[Developer Z]"
+developer: "[Developer P]"
 category: instruments/hybrid
-platforms: ["macOS"]
-formats: ["AUv3","Standalone"]
-price_usd: 49
+platforms: ["macOS","Linux","Windows"]
+formats: ["VST3","AU","LV2","AAX"]
+price_usd: 29
 price_model: paid
 difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2005-11"
-last_update: "2012"
-added: 2026-01-18
+first_release: "2022-02"
+last_update: "2022"
+added: 2026-12-07
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: evolving, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

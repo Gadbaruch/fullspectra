@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_delay 2500"
 slug: brainworx-bx-delay-2500
 developer: "Brainworx"

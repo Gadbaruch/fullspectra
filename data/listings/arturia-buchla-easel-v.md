@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Buchla Easel V"
 slug: arturia-buchla-easel-v
 developer: Arturia

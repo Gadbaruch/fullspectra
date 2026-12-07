@@ -3,19 +3,19 @@ schema_version: 8
 fixture: true
 name: "[Wavetable 1]"
 slug: fixture-instruments-synths-wavetable-1
-developer: "[Developer F]"
+developer: "[Developer T]"
 category: instruments/synths/wavetable
 platforms: ["macOS"]
-formats: ["LV2","VST3","CLAP","AU"]
+formats: ["CLAP","AU","LV2","AAX"]
 price_usd: 499
 price_model: subscription
-difficulty: advanced
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-03"
-last_update: "2025"
-added: 2026-04-01
+first_release: "2009-03"
+last_update: "2011"
+added: 2026-01-12
 keywords:
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
   - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: glassy, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Filter MS-20"
 slug: arturia-filter-ms-20
 developer: Arturia

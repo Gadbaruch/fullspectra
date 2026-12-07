@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: ACE
 slug: u-he-ace
 developer: u-he

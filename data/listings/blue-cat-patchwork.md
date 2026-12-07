@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "PatchWork"
 slug: blue-cat-patchwork
 developer: Blue Cat Audio

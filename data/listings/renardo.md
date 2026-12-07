@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Renardo
 slug: renardo
 developer: Elie Gavoty and contributors

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "openDAW"
 slug: opendaw
 developer: André Michelle and contributors

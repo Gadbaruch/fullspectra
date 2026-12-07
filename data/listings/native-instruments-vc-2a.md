@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "VC 2A"
 slug: native-instruments-vc-2a
 developer: Native Instruments

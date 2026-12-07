@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Vitalizer Mk3-T"
 slug: spl-vitalizer-mk3-t
 developer: "SPL"

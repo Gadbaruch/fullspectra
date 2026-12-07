@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "ARP 2600 V"
 slug: arturia-arp-2600-v
 developer: Arturia

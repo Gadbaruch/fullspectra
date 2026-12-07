@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "n-Track Studio"
 slug: n-track-studio
 developer: n-Track Software

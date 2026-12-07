@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "alpha compressor V2"
 slug: elysia-alpha-compressor
 developer: "elysia"

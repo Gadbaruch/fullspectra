@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Maschine 3"
 slug: native-instruments-maschine
 developer: Native Instruments

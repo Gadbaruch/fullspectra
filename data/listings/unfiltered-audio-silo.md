@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SILO"
 slug: unfiltered-audio-silo
 developer: "Unfiltered Audio"

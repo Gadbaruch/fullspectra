@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Drum kits 1]"
 slug: fixture-instruments-drums-percussion-drum-kits-1
-developer: "[Developer B]"
+developer: "[Developer M]"
 category: instruments/drums-percussion/drum-kits
-platforms: ["Windows","Linux"]
-formats: ["LV2","VST3"]
-price_usd: 9
-price_model: paid
+platforms: ["macOS"]
+formats: ["AUv3","Standalone"]
+price_usd: 69
+price_model: subscription
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2024-04"
-last_update: "2024"
-added: 2026-08-03
+first_release: "2015-06"
+last_update: "2020"
+added: 2026-05-23
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: realistic, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

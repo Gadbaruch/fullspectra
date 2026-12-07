@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "G8"
 slug: unfiltered-audio-g8
 developer: "Unfiltered Audio"

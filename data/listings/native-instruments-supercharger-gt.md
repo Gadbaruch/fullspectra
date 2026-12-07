@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Supercharger GT"
 slug: native-instruments-supercharger-gt
 developer: Native Instruments

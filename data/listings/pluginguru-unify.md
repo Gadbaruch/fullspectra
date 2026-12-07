@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Unify"
 slug: pluginguru-unify
 developer: PlugInGuru

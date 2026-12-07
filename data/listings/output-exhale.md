@@ -1,10 +1,10 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Exhale"
 slug: output-exhale
 developer: Output
 developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
-category: instruments/sample-based/vocals-choirs
+category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
@@ -125,3 +125,4 @@ A Kontakt vocal instrument: session singers, band leaders and choirs recorded an
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/vocals-choirs: Output's description ('modern vocal engine', recorded singers and choirs)
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead
+- 2026-12-07 v12 (mechanical): path moved from the removed instruments/sample-based/vocals-choirs to instruments/sample-based/samplers so the rejected listing still validates. Agent, requested by Gad

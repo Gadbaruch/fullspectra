@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Guitar Rig 7 Pro"
 slug: native-instruments-guitar-rig
 developer: Native Instruments

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: wavesurfer.js
 slug: wavesurfer-js
 developer: katspaugh and contributors

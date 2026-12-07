@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "VSC-2"
 slug: vertigo-vsc-2
 developer: "Vertigo Sound"

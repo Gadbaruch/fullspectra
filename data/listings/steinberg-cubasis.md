@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Cubasis"
 slug: steinberg-cubasis
 developer: Steinberg

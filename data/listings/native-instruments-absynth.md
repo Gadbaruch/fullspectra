@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Absynth 6"
 slug: native-instruments-absynth
 developer: Native Instruments

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pitch SHIFTER-910"
 slug: arturia-pitch-shifter-910
 developer: Arturia

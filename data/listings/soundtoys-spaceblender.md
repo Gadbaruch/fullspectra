@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: SpaceBlender
 slug: soundtoys-spaceblender
 developer: Soundtoys

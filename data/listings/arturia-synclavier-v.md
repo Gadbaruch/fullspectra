@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Synclavier V"
 slug: arturia-synclavier-v
 developer: Arturia

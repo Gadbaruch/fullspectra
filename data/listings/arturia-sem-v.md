@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "SEM V"
 slug: arturia-sem-v
 developer: Arturia

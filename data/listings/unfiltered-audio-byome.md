@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "BYOME"
 slug: unfiltered-audio-byome
 developer: "Unfiltered Audio"

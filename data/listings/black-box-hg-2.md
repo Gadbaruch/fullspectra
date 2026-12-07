@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "HG-2"
 slug: black-box-hg-2
 developer: "Black Box Analog Design"

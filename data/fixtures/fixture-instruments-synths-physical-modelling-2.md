@@ -3,19 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Physical modelling 2]"
 slug: fixture-instruments-synths-physical-modelling-2
-developer: "[Developer K]"
+developer: "[Developer M]"
 category: instruments/synths/physical-modelling
-platforms: ["iOS"]
-formats: ["CLAP","AAX","VST3"]
-price_usd: 599
+platforms: ["Linux","Windows"]
+formats: ["AAX","AU","LV2","CLAP"]
+price_usd: 99
 price_model: paid
-difficulty: expert
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2020-03"
-last_update: "2026"
-added: 2026-02-09
+first_release: "2014-03"
+last_update: "2021"
+added: 2026-02-18
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
   - { k: lo-fi, why: "[Why this keyword fits.]" }
 industry_use: "[status]"

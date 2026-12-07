@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_oberhausen"
 slug: brainworx-bx-oberhausen
 developer: "Brainworx"

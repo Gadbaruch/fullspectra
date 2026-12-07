@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: YuE2
 slug: yue
 developer: M-A-P and HKUST, with partners

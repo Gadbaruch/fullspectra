@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Sonic Pi
 slug: sonic-pi
 developer: Sam Aaron and contributors

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Tone.js
 slug: tone-js
 developer: Yotam Mann and Tone.js contributors

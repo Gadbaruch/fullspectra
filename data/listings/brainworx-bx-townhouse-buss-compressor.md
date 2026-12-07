@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_townhouse Buss Compressor"
 slug: brainworx-bx-townhouse-buss-compressor
 developer: "Brainworx"

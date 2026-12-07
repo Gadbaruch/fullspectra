@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Valhalla Freq Echo
 slug: valhalla-freq-echo
 developer: Valhalla DSP

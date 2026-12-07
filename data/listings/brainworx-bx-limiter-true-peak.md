@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_limiter True Peak"
 slug: brainworx-bx-limiter-true-peak
 developer: "Brainworx"

@@ -32,6 +32,14 @@ function profile(cat, shelf) {
 }
 
 const yaml = (v) => JSON.stringify(v);
+// Real instruments need an `instrument` value; cycle through the family's values so each shelf shows the filter.
+const INST = {
+  keys: ['piano', 'electric-piano', 'organ', 'other-keys'],
+  strings: ['bowed-strings', 'guitar', 'bass', 'plucked-strings'],
+  winds: ['woodwind', 'brass'],
+  percussion: ['mallets', 'percussion'],
+  voices: ['choir', 'voice'],
+};
 let n = 0;
 const dev = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 
@@ -58,6 +66,7 @@ for (const cat of tax.categories) {
           `slug: ${slug}`,
           `developer: ${yaml(`[Developer ${pick([...dev])}]`)}`,
           `category: ${path}`,
+          ...(path.startsWith('instruments/real-instruments/') ? [`instrument: ${yaml([INST[leaf.slug][(i - 1) % INST[leaf.slug].length]])}`] : []),
           `platforms: ${yaml(platforms)}`,
           `formats: ${yaml(formats)}`,
           `price_usd: ${price}`,

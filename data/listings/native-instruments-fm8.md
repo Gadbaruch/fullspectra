@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "FM8"
 slug: native-instruments-fm8
 developer: Native Instruments

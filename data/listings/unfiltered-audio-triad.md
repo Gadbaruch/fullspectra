@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "TRIAD"
 slug: unfiltered-audio-triad
 developer: "Unfiltered Audio"

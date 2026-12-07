@@ -1,7 +1,7 @@
 ---
 import Price from './Price.astro';
 // Filter column + results, at every level of the library.
-// Shelf / sub-shelf (mode 'rows'): Feels, Tags, Price, Level, Runs on, Format · count, sort, tool rows.
+// Shelf / sub-shelf (mode 'rows'): Feels, Instrument (when mixed), Tags, Price, Level, Runs on, Format · count, sort, tool rows.
 // Home / category (mode 'cards'): Tags, Price, Level, Runs on, Format · the card grid (slot); cards
 // show how many of their tools match, hide at zero, and pass the filters on when clicked.
 // Everything is server-rendered; the script only shows/hides and reorders. Filter state lives in
@@ -10,7 +10,7 @@ import ToolRow from './ToolRow.astro';
 import type { Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
-import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, TAG_FEEL, devSlug, RELEASE_LABELS } from '../lib/filter-core';
+import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, TAG_FEEL, devSlug, RELEASE_LABELS, INSTRUMENTS, INSTRUMENT_LABEL } from '../lib/filter-core';
 
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
 const { items, category, mode = 'rows' } = Astro.props;
@@ -27,6 +27,9 @@ for (const i of items) {
   const k = devSlug(i.data.developer);
   devMap.set(k, { name: i.data.developer, n: (devMap.get(k)?.n ?? 0) + 1 });
 }
+// Instrument filter: shelf pages only, and only when the tools here are more than one kind of instrument.
+const usedInst = new Set(items.flatMap((i) => i.data.instrument));
+const instOptions = mode === 'rows' ? INSTRUMENTS.filter((v) => usedInst.has(v)) : [];
 const devs = [...devMap].map(([slug, v]) => ({ slug, ...v })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
 const fmtOptions = FORMATS.filter((f) => f !== 'Library' || usedFmt.has('Library'));
 const showFormat = items.length === 0 || items.some((i) => i.data.formats.some((f) => f !== 'Library'));
@@ -64,6 +67,15 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
                 <button type="button" class="chip" aria-pressed="false" data-feel={f} data-col={keywordColor(f)} style="height:26px;padding:0 9px">{f}</button>
               ))}
             </div>
+          </div>
+        )}
+
+        {instOptions.length > 1 && (
+          <div role="group" aria-label="Instrument">
+            <div class="sec">INSTRUMENT</div>
+            {instOptions.map((v) => (
+              <button type="button" class="opt" aria-pressed="false" data-inst={v} style="width:100%"><span class="box" set:html={check} />{INSTRUMENT_LABEL[v]}</button>
+            ))}
           </div>
         )}
 

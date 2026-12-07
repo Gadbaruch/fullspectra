@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Transient Master"
 slug: native-instruments-transient-master
 developer: Native Instruments

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "LUNA"
 slug: universal-audio-luna
 developer: Universal Audio

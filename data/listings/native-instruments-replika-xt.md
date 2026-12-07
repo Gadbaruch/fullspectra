@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Replika XT"
 slug: native-instruments-replika-xt
 developer: Native Instruments

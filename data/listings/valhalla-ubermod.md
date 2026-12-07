@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Valhalla UberMod
 slug: valhalla-ubermod
 developer: Valhalla DSP

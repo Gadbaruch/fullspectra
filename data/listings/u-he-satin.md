@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Satin
 slug: u-he-satin
 developer: u-he

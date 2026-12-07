@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: howler.js
 slug: howler-js
 developer: James Simpson and contributors

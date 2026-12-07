@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Massive XL"
 slug: native-instruments-massive-xl
 developer: Native Instruments

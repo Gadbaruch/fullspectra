@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Multi-FX 1]"
 slug: fixture-effects-multi-fx-1
-developer: "[Developer W]"
+developer: "[Developer X]"
 category: effects/multi-fx
-platforms: ["Linux","Windows"]
-formats: ["CLAP","LV2","AU"]
-price_usd: 0
-price_model: free
-difficulty: expert
+platforms: ["macOS","Windows"]
+formats: ["CLAP","AAX"]
+price_usd: 299
+price_model: paid
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2011-06"
-last_update: "2011"
-added: 2026-11-16
+first_release: "2005-10"
+last_update: "2005"
+added: 2026-12-24
 keywords:
+  - { k: spacey, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: bright, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

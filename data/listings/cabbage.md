@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Cabbage
 slug: cabbage
 developer: Rory Walsh and contributors

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Web Audio Modules (WAM 2.0)
 slug: web-audio-modules
 developer: Web Audio Modules community

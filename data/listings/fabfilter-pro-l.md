@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro-L 2"
 slug: fabfilter-pro-l
 developer: FabFilter

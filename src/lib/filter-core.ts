@@ -19,6 +19,14 @@ export const TAG_COLOR: Record<string, string> = {
 };
 /** Tags that a listing also gets from a Feel keyword. On shelves where that Feel exists, the tag is shown as the Feel. */
 export const TAG_FEEL: Record<string, string> = { experimental: 'experimental', realistic: 'realistic', minimal: 'minimal', generative: 'generative' };
+/** Instrument families (listing field `instrument`): the real instrument a tool is or reproduces, not the sounds in its presets.
+ *  Grouped by the Real instruments sub-shelf they usually sit on; a 4th tree level can later split a type by these values. */
+export const INSTRUMENTS = ['piano', 'electric-piano', 'organ', 'other-keys', 'bowed-strings', 'plucked-strings', 'guitar', 'bass', 'woodwind', 'brass', 'mallets', 'percussion', 'voice', 'choir'] as const;
+export const INSTRUMENT_LABEL: Record<string, string> = {
+  piano: 'Piano', 'electric-piano': 'Electric piano', organ: 'Organ', 'other-keys': 'Other keyboards',
+  'bowed-strings': 'Bowed strings', 'plucked-strings': 'Harp & plucked strings', guitar: 'Guitar', bass: 'Bass',
+  woodwind: 'Woodwind', brass: 'Brass', mallets: 'Mallets', percussion: 'Percussion', voice: 'Solo voice', choir: 'Choir',
+};
 /** URL-safe developer id: "Valhalla DSP" → "valhalla-dsp". */
 export const devSlug = (name: string) =>
   name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -37,6 +45,7 @@ export interface FilterState {
   feels: string[];
   tags: string[];
   dev: string[];
+  inst: string[];
   runs: string[];
   fmt: string[];
   price: [number, number]; // stop indices
@@ -48,6 +57,7 @@ export interface FilterState {
 export interface RowData {
   tags?: string[];
   dev?: string;
+  inst?: string[];
   price: number;
   level: string;
   year?: number; // first release year
@@ -59,7 +69,7 @@ export interface RowData {
 export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number] };
 
 export function emptyState(): FilterState {
-  return { feels: [], tags: [], dev: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], released: [...FULL.released], sort: 'known' };
+  return { feels: [], tags: [], dev: [], inst: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], released: [...FULL.released], sort: 'known' };
 }
 
 const list = (v: string | null, allowed?: readonly string[]) =>
@@ -79,6 +89,7 @@ export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[])
     feels: list(q.get('feel'), feelsAllowed),
     tags: list(q.get('tag'), TAGS),
     dev: list(q.get('dev')).filter((d) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(d)),
+    inst: list(q.get('inst'), INSTRUMENTS),
     runs: list(q.get('runs'), RUNS),
     fmt: list(q.get('fmt'), FORMATS),
     price: range(q.get('price'), FULL.price),
@@ -95,6 +106,7 @@ export function serializeState(s: FilterState): string {
   const q = new URLSearchParams();
   if (s.feels.length) q.set('feel', s.feels.join(','));
   if (s.tags.length) q.set('tag', s.tags.join(','));
+  if (s.inst.length) q.set('inst', s.inst.join(','));
   if (s.runs.length) q.set('runs', s.runs.join(','));
   if (s.fmt.length) q.set('fmt', s.fmt.join(','));
   if (s.dev.length) q.set('dev', s.dev.join(','));
@@ -107,12 +119,13 @@ export function serializeState(s: FilterState): string {
 
 /**
  * Feels and tags: a tool must have every selected one (they narrow).
- * Runs on / Format / Developer: any selected option matches (OR within a group).
+ * Instrument / Runs on / Format / Developer: any selected option matches (OR within a group).
  * Groups combine with AND.
  */
 export function matches(r: RowData, s: FilterState): boolean {
   if (s.feels.some((f) => !r.feels.includes(f))) return false;
   if (s.tags.some((t) => !(r.tags ?? []).includes(t))) return false;
+  if (s.inst.length && !s.inst.some((x) => (r.inst ?? []).includes(x))) return false;
   if (s.runs.length && !s.runs.some((x) => r.runs.includes(x))) return false;
   if (s.fmt.length && !s.fmt.some((x) => r.fmt.includes(x))) return false;
   if (s.dev.length && !s.dev.includes(r.dev ?? '')) return false;
@@ -133,7 +146,7 @@ export function matches(r: RowData, s: FilterState): boolean {
 }
 
 export function anyActive(s: FilterState) {
-  return s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level) || !isFull(s.released, FULL.released);
+  return s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level) || !isFull(s.released, FULL.released);
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */

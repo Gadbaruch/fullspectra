@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Cakewalk Sonar"
 slug: bandlab-cakewalk-sonar
 developer: BandLab Technologies (Cakewalk)

@@ -1,30 +1,31 @@
 ---
 schema_version: 8
 fixture: true
-name: "[Granular 3]"
-slug: fixture-instruments-synths-granular-3
-developer: "[Developer Q]"
+name: "[Granular 2]"
+slug: fixture-instruments-sample-based-granular-2
+developer: "[Developer K]"
 category: instruments/sample-based/granular
-platforms: ["iOS"]
-formats: ["VST3","AU","LV2","AAX"]
-price_usd: 0
-price_model: free
-difficulty: expert
+platforms: ["Linux"]
+formats: ["CLAP","AAX","AU"]
+price_usd: 69
+price_model: paid
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2009-09"
-last_update: "2012"
-added: 2026-12-12
+first_release: "2024-02"
+last_update: "2026"
+added: 2026-12-19
 keywords:
+  - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
   - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high
 status: approved
 curator: fixture
 url: https://example.com/
-rank: 3
+rank: 2
 featured: false
 ---
 

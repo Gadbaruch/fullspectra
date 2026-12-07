@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Dent 2"
 slug: unfiltered-audio-dent-2
 developer: "Unfiltered Audio"

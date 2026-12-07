@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "VC 76"
 slug: native-instruments-vc-76
 developer: Native Instruments

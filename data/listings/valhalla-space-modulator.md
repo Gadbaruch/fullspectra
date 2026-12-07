@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Valhalla Space Modulator
 slug: valhalla-space-modulator
 developer: Valhalla DSP

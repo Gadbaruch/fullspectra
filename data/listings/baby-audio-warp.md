@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Warp
 slug: baby-audio-warp
 developer: Baby Audio

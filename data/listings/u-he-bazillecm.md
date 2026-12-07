@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: BazilleCM
 slug: u-he-bazillecm
 developer: u-he

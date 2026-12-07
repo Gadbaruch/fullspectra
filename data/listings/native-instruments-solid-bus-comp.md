@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Solid Bus Comp"
 slug: native-instruments-solid-bus-comp
 developer: Native Instruments

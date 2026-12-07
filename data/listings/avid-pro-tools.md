@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro Tools"
 slug: avid-pro-tools
 developer: Avid

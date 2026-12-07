@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Piano V"
 slug: arturia-piano-v
 developer: Arturia
 developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
-category: instruments/sample-based/pianos-keys
+category: instruments/real-instruments/keys
+instrument: [piano]
 platforms: [macOS, Windows]
 platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -111,6 +112,10 @@ Twelve physically modelled pianos, from concert grands to unusual metal- and gla
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "Advanced physical modeling engine (no samples needed)"; "Ultra-real, no samples needed" (arturia.com, fetched 7 Dec 2026).
+- v12 instrument: piano.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 - Also considered, left out because the category already says it: physical-modelling.
@@ -126,3 +131,4 @@ Twelve physically modelled pianos, from concert grands to unusual metal- and gla
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in the product page wording), instrument piano; judgement → Backfill to review. Agent, requested by Gad

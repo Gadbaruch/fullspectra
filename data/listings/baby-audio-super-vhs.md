@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Super VHS
 slug: baby-audio-super-vhs
 developer: Baby Audio

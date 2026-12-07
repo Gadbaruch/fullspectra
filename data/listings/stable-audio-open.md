@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Stable Audio Open
 slug: stable-audio-open
 developer: Stability AI

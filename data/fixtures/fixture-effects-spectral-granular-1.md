@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Spectral & granular 1]"
 slug: fixture-effects-spectral-granular-1
-developer: "[Developer B]"
+developer: "[Developer E]"
 category: effects/spectral-granular
-platforms: ["iOS"]
+platforms: ["macOS"]
 formats: ["AUv3","Standalone"]
-price_usd: 39
+price_usd: 99
 price_model: paid
-difficulty: intermediate
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2017-10"
+first_release: "2018-01"
 last_update: "2020"
-added: 2026-02-26
+added: 2026-01-14
 keywords:
-  - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: dark, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
+  - { k: bright, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

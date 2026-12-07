@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Modulation 3]"
 slug: fixture-effects-modulation-3
-developer: "[Developer N]"
+developer: "[Developer C]"
 category: effects/modulation
-platforms: ["macOS"]
-formats: ["AU","VST3"]
-price_usd: 0
-price_model: free
-difficulty: beginner
+platforms: ["iOS"]
+formats: ["CLAP","AAX","AU"]
+price_usd: 99
+price_model: paid
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2010-07"
-last_update: "2014"
-added: 2026-05-24
+first_release: "2018-01"
+last_update: "2025"
+added: 2026-08-16
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: transparent, why: "[Why this keyword fits.]" }
-  - { k: bright, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: spacey, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

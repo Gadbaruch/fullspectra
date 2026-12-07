@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Solid EQ"
 slug: native-instruments-solid-eq
 developer: Native Instruments

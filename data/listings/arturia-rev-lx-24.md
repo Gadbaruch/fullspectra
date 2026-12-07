@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rev LX-24"
 slug: arturia-rev-lx-24
 developer: Arturia

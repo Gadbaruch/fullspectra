@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Efx MOTIONS"
 slug: arturia-efx-motions
 developer: Arturia

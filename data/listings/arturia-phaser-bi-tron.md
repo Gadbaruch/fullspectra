@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Phaser BI-TRON"
 slug: arturia-phaser-bi-tron
 developer: Arturia

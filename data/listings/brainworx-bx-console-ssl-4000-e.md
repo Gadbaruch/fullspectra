@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_console SSL 4000 E"
 slug: brainworx-bx-console-ssl-4000-e
 developer: "Brainworx"

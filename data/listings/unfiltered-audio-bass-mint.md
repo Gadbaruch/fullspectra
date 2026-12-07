@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Bass-Mint"
 slug: unfiltered-audio-bass-mint
 developer: "Unfiltered Audio"

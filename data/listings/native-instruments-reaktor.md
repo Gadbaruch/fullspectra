@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Reaktor 6"
 slug: native-instruments-reaktor
 developer: Native Instruments

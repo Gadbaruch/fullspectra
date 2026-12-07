@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "TAILS"
 slug: unfiltered-audio-tails
 developer: "Unfiltered Audio"

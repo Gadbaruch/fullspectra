@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Clavinet V"
 slug: arturia-clavinet-v
 developer: Arturia
 developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
-category: instruments/sample-based/pianos-keys
+category: instruments/real-instruments/keys
+instrument: [other-keys]
 platforms: [macOS, Windows]
 platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -106,6 +107,10 @@ A physically modelled Hohner Clavinet, the funky, percussive keyboard of Superst
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Arturia's product page aims for realism: "Even the golden ears in your audience will think you used the real thing." (arturia.com, fetched 7 Dec 2026).
+- v12 instrument: other-keys.
+
 ## Pending keywords
 - funky: not in the instruments feels set; proposed because it names what the tool is known for.
 - Also considered, left out because the category already says it: physical-modelling.
@@ -121,3 +126,4 @@ A physically modelled Hohner Clavinet, the funky, percussive keyboard of Superst
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in the product page wording), instrument other-keys; judgement → Backfill to review. Agent, requested by Gad

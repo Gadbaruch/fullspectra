@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "80 Series"
 slug: lindell-80-series
 developer: "Lindell Audio"

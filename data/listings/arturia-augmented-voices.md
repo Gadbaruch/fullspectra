@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Augmented VOICES"
 slug: arturia-augmented-voices
 developer: Arturia
 developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
 category: instruments/hybrid
+instrument: [choir]
 platforms: [macOS, Windows]
 platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -110,6 +111,10 @@ Recorded choirs and vocal textures blended with synth engines, with over 500 pre
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 stays in instruments/hybrid: Arturia describes a blend of recorded instruments and synthesis, not a realistic reproduction (arturia.com, fetched 7 Dec 2026).
+- v12 instrument: choir (from the instruments named in the product page).
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 - Also considered, left out because the category already says it: ethereal.
@@ -125,3 +130,4 @@ Recorded choirs and vocal textures blended with synth engines, with over 500 pre
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 v12: checked against the realism rule, stays in Hybrid; instrument choir; judgement → Backfill to review. Agent, requested by Gad

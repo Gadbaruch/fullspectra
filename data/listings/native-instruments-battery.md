@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Battery 4"
 slug: native-instruments-battery
 developer: Native Instruments

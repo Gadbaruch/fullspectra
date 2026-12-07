@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Tape Wobble"
 slug: native-instruments-tape-wobble
 developer: Native Instruments

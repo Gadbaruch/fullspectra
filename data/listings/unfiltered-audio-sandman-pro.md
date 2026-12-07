@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Sandman Pro"
 slug: unfiltered-audio-sandman-pro
 developer: "Unfiltered Audio"

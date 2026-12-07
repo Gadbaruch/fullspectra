@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: NIH-plug
 slug: nih-plug
 developer: Robbert van der Helm and contributors

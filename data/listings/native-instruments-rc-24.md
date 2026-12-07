@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "RC 24"
 slug: native-instruments-rc-24
 developer: Native Instruments

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Magic Dice
 slug: baby-audio-magic-dice
 developer: Baby Audio

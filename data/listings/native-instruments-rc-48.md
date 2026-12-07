@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "RC 48"
 slug: native-instruments-rc-48
 developer: Native Instruments

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Traktor Play"
 slug: native-instruments-traktor-play
 developer: Native Instruments

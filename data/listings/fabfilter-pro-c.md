@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro-C 3"
 slug: fabfilter-pro-c
 developer: FabFilter

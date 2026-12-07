@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Digital Performer"
 slug: motu-digital-performer
 developer: MOTU

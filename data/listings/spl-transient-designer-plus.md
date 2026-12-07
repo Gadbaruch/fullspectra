@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Transient Designer Plus"
 slug: spl-transient-designer-plus
 developer: "SPL"

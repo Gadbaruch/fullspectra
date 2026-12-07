@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "bx_dynEQ V2"
 slug: brainworx-bx-dyneq
 developer: "Brainworx"

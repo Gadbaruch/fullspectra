@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Pitch Drift
 slug: baby-audio-pitch-drift
 developer: Baby Audio

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Shadow Hills Mastering Compressor"
 slug: shadow-hills-mastering-compressor
 developer: "Shadow Hills Industries"

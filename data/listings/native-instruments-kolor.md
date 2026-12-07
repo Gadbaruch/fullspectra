@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Kolor"
 slug: native-instruments-kolor
 developer: Native Instruments

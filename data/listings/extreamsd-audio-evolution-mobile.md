@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Audio Evolution Mobile Studio"
 slug: extreamsd-audio-evolution-mobile
 developer: eXtream Software Development

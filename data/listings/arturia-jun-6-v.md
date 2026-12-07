@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Jun-6 V"
 slug: arturia-jun-6-v
 developer: Arturia

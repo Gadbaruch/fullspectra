@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: ChucK
 slug: chuck
 developer: ChucK Team (Stanford CCRMA)

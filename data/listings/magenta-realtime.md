@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Magenta RealTime 2
 slug: magenta-realtime
 developer: Google (Magenta team)

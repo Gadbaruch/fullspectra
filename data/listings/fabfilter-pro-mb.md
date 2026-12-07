@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Pro-MB"
 slug: fabfilter-pro-mb
 developer: FabFilter

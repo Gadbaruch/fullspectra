@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Filter MINI"
 slug: arturia-filter-mini
 developer: Arturia

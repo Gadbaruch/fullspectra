@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "EQ4"
 slug: maag-eq4
 developer: "Mäag Audio"

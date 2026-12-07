@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Rev PLATE-140"
 slug: arturia-rev-plate-140
 developer: Arturia

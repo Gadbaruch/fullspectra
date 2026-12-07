@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: Serum 2
 slug: xfer-serum-2
 developer: Xfer Records

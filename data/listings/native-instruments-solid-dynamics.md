@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Solid Dynamics"
 slug: native-instruments-solid-dynamics
 developer: Native Instruments

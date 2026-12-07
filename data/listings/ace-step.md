@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: ACE-Step 1.5
 slug: ace-step
 developer: ACE Studio and StepFun

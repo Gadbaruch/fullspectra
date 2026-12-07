@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "LO-FI-AF"
 slug: unfiltered-audio-lo-fi-af
 developer: "Unfiltered Audio"

@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Flair"
 slug: native-instruments-flair
 developer: Native Instruments

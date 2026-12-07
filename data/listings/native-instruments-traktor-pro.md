@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Traktor Pro 4"
 slug: native-instruments-traktor-pro
 developer: Native Instruments

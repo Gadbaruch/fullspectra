@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: RAVE
 slug: rave
 developer: ACIDS team, IRCAM
