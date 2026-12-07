@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Crystalline
 slug: baby-audio-crystalline
 developer: Baby Audio
@@ -19,6 +19,13 @@ first_release_confidence: medium
 last_update: "2023-09"
 last_update_note: "iOS v1.3.1 (App Store, 2 Sep 2023); desktop changelog not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Tempo-synced pre-delay and decay, a built-in ducker, and low-end and harshness taming."
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+  - text: "Spaces that ignore physics, such as huge rooms with short tails, plus freeze, shimmer and reverse."
+    vs: *peers
+  - text: "Also runs on iPhone and iPad as an AUv3."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Built for clean, pristine algorithmic reverb."
@@ -136,3 +143,4 @@ A modern algorithmic reverb aimed at clean, pristine spaces that sit in a mix: t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
