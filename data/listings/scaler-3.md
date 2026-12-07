@@ -43,6 +43,40 @@ links:
     url: https://scalermusic.com/products/scaler-3/
   - label: "What's new in Scaler 3 (Plugin Boutique help)"
     url: https://help.pluginboutique.com/hc/en-us/articles/35864679857684-What-s-new-in-Scaler-3
+images:
+  - src: /images/tools/scaler-3/ui-1.webp
+    alt: "Scaler 3 on iPad: the Discover view with chord bubbles above a chord sketch and keyboard"
+    source: "Image: Scaler Music"
+    permission: "official store page, https://apps.apple.com/app/scaler-3/id6749147552 (iPad screenshot, cropped to the device below the caption), downloaded 2026-12-07"
+  - src: /images/tools/scaler-3/ui-2.webp
+    alt: "Scaler 3 running as an AUv3 inside a host on iPad, with its chord wheel and keyboard"
+    source: "Image: Scaler Music"
+    permission: "official store page, https://apps.apple.com/app/scaler-3/id6749147552 (iPad screenshot, cropped to the device below the caption), downloaded 2026-12-07"
+demos:
+  - title: "Scaler 3 - Suggest Mode Tutorial"
+    youtube_id: "JK-K3RIKLOQ"
+    source: "Scaler Music (YouTube)"
+    official: true
+  - title: "Scaler 3: What's New in 3.1 - Live Sync and More!"
+    youtube_id: "aFwAWbGhiX0"
+    source: "Scaler Music (YouTube)"
+    official: true
+  - title: "Scaler 3 iPad Launch Tutorial"
+    youtube_id: "etMGqGHqh5c"
+    source: "Scaler Music (YouTube)"
+    official: true
+  - title: "Scaler 3 - Keys Lock Tutorial"
+    youtube_id: "y2XTBR2wQ04"
+    source: "Scaler Music (YouTube)"
+    official: true
+  - title: "Scaler 3: Music Theory Made Easy for Beginners"
+    youtube_id: "83htO6cfTi0"
+    source: "Collective Intelligence (YouTube)"
+    official: false
+  - title: "What's New in Scaler 3 "
+    youtube_id: "tb1vQGrYUxs"
+    source: "In Depth Overview (YouTube)"
+    official: false
 mentions:
   - outlet: Sound On Sound
     title: "Scaler Music Scaler 3"
@@ -96,12 +130,14 @@ A chord and composition assistant: it detects the key of your music, suggests ch
 - Developer URL: Gad sent https://www.scalerplugin.com/; search results point to scalermusic.com as the current site. Confirm which is canonical.
 - Classification: it now hosts instruments and has a multitrack arranger (standalone). Core function is still MIDI chord/melody generation, so filed in MIDI tools as requested; Workstations › composition-style shelf is the alternative.
 - Windows standalone not explicitly confirmed on the spec text seen (macOS spec lists standalone; retailer says it runs standalone).
-- Demos: none in frontmatter because oEmbed checks were impossible. Candidates seen in YouTube results, to verify: What's New in Scaler 3 (tb1vQGrYUxs), Scaler 3 iPad Launch Tutorial (etMGqGHqh5c), Scaler 3: What's New in 3.1 - Live Sync and More! (aFwAWbGhiX0), Scaler 3 - Suggest Mode Tutorial (JK-K3RIKLOQ, Davide Carbone), Scaler 3 - Keys Lock Tutorial (y2XTBR2wQ04), Scaler 3: Music Theory Made Easy for Beginners (83htO6cfTi0, independent). The official-looking ones are probably from the Scaler Music channel; confirm uploader.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
+- Images are from the iPad version (App Store); scalermusic.com refused automated requests (403). Swap in desktop screenshots if preferred.
 - Famous use: none read. Leads: Equipboard page https://equipboard.com/items/scaler-music-scaler-3 (Clarence Clarity listed, for Scaler 2); chord-set presets credited to Carl Cox, Josh Abrahams and MJ Cole (presets, not use).
 - Social channels beyond YouTube (Instagram, Facebook group, Discord) not found; check the site footer.
 - Mention dates for SOS, MusicTech and Rekkerd not seen.
 - Reddit not searchable from this session.
-- Images: not collected (see report).
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under MIDI tools: developer calls Scaler 3 "a music theory workstation" with chord detection, suggestions and MIDI output (wording seen in search results; page not opened)
+- 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

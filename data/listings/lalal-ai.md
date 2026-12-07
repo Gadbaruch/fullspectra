@@ -48,7 +48,36 @@ links:
     url: https://lalal.ai/android-app/
   - label: "Changelog"
     url: https://lalal.ai/changelog
-demos: []
+images:
+  - src: /images/tools/lalal-ai/ui-1.webp
+    alt: "LALAL.AI desktop app: split history list and the stem preview panel"
+    source: "Image: LALAL.AI"
+    permission: "official site, https://www.lalal.ai/desktop-app/, downloaded 2026-12-07"
+demos:
+  - title: "ZigZag Production Studio Tests the LALAL.AI Stem Splitter"
+    youtube_id: "VswQDZwcGIM"
+    source: "LALAL AI (YouTube)"
+    official: true
+  - title: "Stem Separation for Audio AND Video Files! "
+    youtube_id: "8nwK7xXxrZY"
+    source: "LALAL.AI Stem Separation Demo (YouTube)"
+    official: false
+  - title: "Stem Isolation Done Right - Advanced AI Vocal Remover "
+    youtube_id: "NIHDyI7vbBk"
+    source: "LALAL.AI (YouTube)"
+    official: false
+  - title: "The Most Impressive Stem Splitter I've Tested - LALAL.AI"
+    youtube_id: "OklrkEX0_GA"
+    source: "Spinlight Studio (YouTube)"
+    official: false
+  - title: "Logic Pro 11 // Stem Splitter vs. LALAL.AI (3 Songs Compared)"
+    youtube_id: "R-QX01g8a08"
+    source: "MusicTechHelpGuy (YouTube)"
+    official: false
+  - title: "Having Fun with The Beatles and LALAL.AI - The Incredible Music Stem Splitter"
+    youtube_id: "ab8qHWJTwWQ"
+    source: "Parlogram (YouTube)"
+    official: false
 mentions:
   - outlet: "Attack Magazine"
     title: "Is LALAL.AI The Best Stem Isolator On The Market?"
@@ -92,7 +121,7 @@ An AI stem splitter that pulls vocals, drums, bass, guitars, piano, strings, win
 - Research tools could not open lalal.ai, YouTube (oEmbed), the App Store or most outlets in this session; facts come from search results only (including lalal.ai's own pages as shown in search). Recheck everything against the developer site before approval.
 - Price: conflicting third-party figures (Lite $90/yr, Pro $180/yr in Oct 2026; older pay-per-minute packs; App Store lists 25 min $4.99 / 90 min $14.99). Free Starter plan seen in reviews; confirm on lalal.ai/pricing and set price_note from it. If no free tier, switch price_model to subscription.
 - Formats: plugin is VST3 (Windows, macOS, Linux) and AU in beta (macOS); no AAX. Linux local processing not confirmed.
-- Demos: none oEmbed-checked, so none listed. Candidates seen in search (third-party unless noted): 8nwK7xXxrZY, -T6Dwy3fuv8, ab8qHWJTwWQ, OklrkEX0_GA, NIHDyI7vbBk, R-QX01g8a08, VswQDZwcGIM; short -naQPSiZwQ0 (plugin, poster unknown).
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Community: lalal.ai's blog says it is on Instagram, Facebook, X, TikTok, Reddit and YouTube; handles seen only on third-party pages (instagram.com/lalalaiapp, twitter.com/ai_lalal). Discord unconfirmed. Take links from the site footer.
 - Google Play: official Android app exists per lalal.ai; store URL not found. Add it.
 - Mention dates for Attack, Mix (reportedly 2023) and MusicTech not seen; notes are from search summaries.
@@ -102,3 +131,5 @@ An AI stem splitter that pulls vocals, drums, bass, guitars, piano, strings, win
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: the company calls it a stem splitter ("the world's first 10-stem splitter" with its Phoenix model)
+- 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
+- 2026-12-07 1 official interface image(s) added (sources in permission)

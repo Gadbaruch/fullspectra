@@ -43,7 +43,48 @@ links:
     url: https://www.applied-acoustics.com/chromaphone-3/videos/
   - label: "Press release"
     url: https://www.applied-acoustics.com/press/aas-chromaphone-3-press-release/
-demos: []
+images:
+  - src: /images/tools/aas-chromaphone-3/ui-1.webp
+    alt: "Chromaphone 3 home view: two resonators (A and B) with macro knobs and the keyboard"
+    source: "Image: Applied Acoustics Systems"
+    permission: "official site, https://www.applied-acoustics.com/chromaphone-3/ (hero image), downloaded 2026-12-07"
+  - src: /images/tools/aas-chromaphone-3/ui-2.webp
+    alt: "Chromaphone 3 effects rack: equalizer, phaser, delay, compressor and reverb"
+    source: "Image: Applied Acoustics Systems"
+    permission: "official site, https://www.applied-acoustics.com/chromaphone-3/ (main features), downloaded 2026-12-07"
+demos:
+  - title: "Macros & MIDI controlled sound variations with the Chromaphone 3 acoustic object synthesizer plug-in"
+    youtube_id: "eUHhHJmb_yA"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "Multitimbrality: working with layers with the Chromaphone 3 acoustic object synthesizer plug-in"
+    youtube_id: "iH5q4h33Zis"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "Making Trap Beats using Chromaphone 3 with Chambers"
+    youtube_id: "iQh7S3XanFc"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "Welcome to the Chromaphone 3 acoustic object synthesizer plug-in"
+    youtube_id: "jVZC5_GHCw0"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "Managing user content with the Chromaphone 3 acoustic object synthesizer plug-in"
+    youtube_id: "q3yEFxG3ytw"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "The resonator module with the Chromaphone 3 acoustic object synthesizer plug-in"
+    youtube_id: "u71hXeGMac8"
+    source: "Applied Acoustics Systems (YouTube)"
+    official: true
+  - title: "Chromaphone 3 Demo"
+    youtube_id: "2ly1gDEIeMw"
+    source: "JamesGilbertMusic (YouTube)"
+    official: false
+  - title: "Chromaphone 3 Demo Track - Malls Of Yesteryear"
+    youtube_id: "NU2kGNztL_k"
+    source: "ANR (YouTube)"
+    official: false
 mentions:
   - outlet: MusicRadar
     title: "AAS Chromaphone 3 review"
@@ -83,10 +124,11 @@ A two-layer synth that builds sounds from simulated acoustic objects: a mallet a
 - Research tools could only search, not open pages (WebFetch blocked for applied-acoustics.com, youtube.com and every other host). Facts come from search-result text; recheck current price and latest version on the product page.
 - last_update: 3.2.0 listed on KVR without a date; find the AAS changelog.
 - Standalone: the manual explains launching it standalone; confirm on the product page.
-- Demos: none listed because YouTube oEmbed could not be reached. Candidates seen in search: jVZC5_GHCw0 ("Welcome to the Chromaphone 3 acoustic object synthesizer plug-in", likely AAS), iH5q4h33Zis (layers), u71hXeGMac8 (resonator module), eUHhHJmb_yA (macros), q3yEFxG3ytw (user content), iQh7S3XanFc ("Making Trap Beats using Chromaphone 3 with Chambers"), 2ly1gDEIeMw ("Chromaphone 3 Demo"), NU2kGNztL_k (demo track).
-- Images: none (no page could be opened).
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Used by: leads only, not read: MusicRadar interview with Beatrice Dillon (uses Chromaphone for drum sounds), MusicTech and MusicRadar pieces with Oliver Nelson (marimba-like sounds), MusicRadar interview with Galen Tipton. Versions not stated; read before adding. AAS artist pages (Amon Tobin, Richard Devine) are sound-pack authors, not usage claims.
 - Official social channel URLs not captured (AAS has a /social-links/ page). Reddit and Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Synths › Physical modelling: AAS calls it an "acoustic object synthesizer" built on eight physically modelled resonators that "uses no sampling nor wave tables"
+- 2026-12-07 demos added after YouTube oEmbed checks (8 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

@@ -47,7 +47,40 @@ links:
     url: https://static.audiomodeling.com/manuals/brass/SWAM%20Solo%20Brass%20v3.8.0%20-%20User%20Manual.pdf
   - label: "Release notes"
     url: https://kb.audiomodeling.com/support/solutions/articles/206000050991-swam-solo-brass-release-notes
-demos: []
+images:
+  - src: /images/tools/audio-modeling-swam-solo-brass/ui-1.webp
+    alt: "SWAM Trumpet on iPhone: the instrument home view with mute selector"
+    source: "Image: Audio Modeling"
+    permission: "official store page, https://apps.apple.com/us/app/swam-trumpet/id1457864409 (iPhone screenshot), downloaded 2026-12-07"
+  - src: /images/tools/audio-modeling-swam-solo-brass/ui-2.webp
+    alt: "SWAM Trumpet expression controls: pitch bend, vibrato, velocity and expression meters"
+    source: "Image: Audio Modeling"
+    permission: "official store page, https://apps.apple.com/us/app/swam-trumpet/id1457864409 (iPhone screenshot), downloaded 2026-12-07"
+demos:
+  - title: "Swam Brass In-Depth Tutorial With Doctor Mix"
+    youtube_id: "lSAl8FcWO9w"
+    source: "Audio Modeling (YouTube)"
+    official: true
+  - title: "Audio Modeling SWAM Trumpet C - Demo 2"
+    youtube_id: "30rCfgQPTAU"
+    source: "SoundForMore MusicTech Tutorials (YouTube)"
+    official: false
+  - title: "Audio Modeling SWAM Trumpet - Demo 1"
+    youtube_id: "9wz0WTC-Xy8"
+    source: "SoundForMore MusicTech Tutorials (YouTube)"
+    official: false
+  - title: "Yasu: [DEMO] SWAM Solo BrassTRUMPETS [Audio Modeling]"
+    youtube_id: "P41qPLkrcPY"
+    source: "Yasunari Nishio (YouTube)"
+    official: false
+  - title: "SWAM Solo Brassを始めよう【日本語字幕版】"
+    youtube_id: "aPi9c0z7YTU"
+    source: "Media Integration, Inc. (メディア・インテグレーション) (YouTube)"
+    official: false
+  - title: "Swam Brass Pt 3 Trombones Demo Review Comparison of all 5 trombones (Audio Modeling iOS / Desktop)"
+    youtube_id: "hsgr9Sx2FE0"
+    source: "Gavinski’s Tutorials (YouTube)"
+    official: false
 mentions:
   - outlet: KVR Audio
     title: "Audio Modeling releases SWAM Solo Brass v1.5.0"
@@ -95,10 +128,12 @@ Fifteen physically modelled solo brass instruments, from piccolo trumpet and flu
 - first_release: shown at NAMM in Jan 2020 with shipping planned for late February 2020 (KVR report); exact ship date not confirmed.
 - Release notes page lists up to 3.12.1 (May 2026); sibling Woodwinds/Strings had 3.12.x releases in Sep–Oct 2026, so Brass may have a newer one.
 - iOS: manual mentions AUv3/IAA apps; App Store URLs not found in this pass.
-- Demos: none listed because YouTube oEmbed could not be reached to verify them. Candidates seen in search: lSAl8FcWO9w ("Swam Brass In-Depth Tutorial With Doctor Mix"), aPi9c0z7YTU ("SWAM Solo Brassを始めよう【日本語字幕版】"), 9wz0WTC-Xy8 ("Audio Modeling SWAM Trumpet - Demo 1"), 30rCfgQPTAU ("Audio Modeling SWAM Trumpet C - Demo 2"), hsgr9Sx2FE0 (trombones comparison), P41qPLkrcPY ("Yasu: [DEMO] SWAM Solo Brass TRUMPETS"); an Audio Modeling "SWAM TRUMPETS" playlist exists (PLT7gu1yXoV4GkNNmXd6HaV4Ed7Ysti95j).
-- Images: none (no page could be opened).
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
+- Images are from the SWAM Trumpet iPhone app (App Store); desktop screenshots would be better.
 - Used by: dedicated searches found no producer credit. Equipboard and Reddit not checked.
 - Sentiment (KVR user reviews, from search snippets): very positive on realism; mention a learning curve and that it needs continuous MIDI controllers. A user on Audio Modeling's own forum preferred sample-based brass for realism.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Real instruments › Winds: the manual says the instruments "are based on Physical Modeling technology and do not make use of any samples"; the Trumpets page says they respond in real time to breath, lip tension and valve interaction (search-result text; pages not opened)
+- 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

@@ -45,7 +45,28 @@ links:
     url: https://www.audiodamage.com/blogs/news/audio-damage-updates-2026
   - label: "KVR product page"
     url: https://www.kvraudio.com/product/quanta-2-by-audio-damage
-demos: []
+images:
+  - src: /images/tools/audio-damage-quanta-2/ui-1.webp
+    alt: "Quanta 2 interface: touch-playable waveform, oscillators, granular controls and MPE keyboard strips"
+    source: "Image: Audio Damage"
+    permission: "official store page, https://apps.apple.com/us/app/quanta-2/id6670520767 (iPad screenshot, cropped to the interface above the caption), downloaded 2026-12-07"
+demos:
+  - title: "Quanta 2 by Audio Damage (No Talking)"
+    youtube_id: "57WIEDLx25U"
+    source: "Elektronick Musick (YouTube)"
+    official: false
+  - title: "Quanta 2 Granular Synth Demo"
+    youtube_id: "NmPU4Mp0KLc"
+    source: "Red Sky Lullaby (YouTube)"
+    official: false
+  - title: "Cinematic Pads Made Easy with Quanta 2"
+    youtube_id: "n2nTNq4ixtE"
+    source: "MUSIC BY AZUMA (YouTube)"
+    official: false
+  - title: "Quanta 2 by Audio Damage for iPad - How To App on iOS! - EP 1445 S13"
+    youtube_id: "r2Rt4cu6boI"
+    source: "Jade Starr Music (YouTube)"
+    official: false
 mentions:
   - outlet: MusicRadar
     title: "Audio Damage heaps on the features for new Quanta 2 granular synth"
@@ -92,11 +113,13 @@ A granular synthesizer that breaks any loaded sample into up to 100 grains per v
 - Desktop standalone app: not confirmed; `Standalone` is from the iPad app.
 - Latest version number for the June 2026 update not confirmed (KVR shows 2.2.2).
 - MusicTech and Rekkerd dates not seen (launch was late Aug 2022). No full review of Quanta 2 found; Sound On Sound and MusicRadar reviewed the original Quanta (2018).
-- Demos: none added; oEmbed checks blocked. Candidates seen in search, to verify: "Quanta 2 by Audio Damage (No Talking)" (57WIEDLx25U), "Quanta 2 Granular Synth Demo" (NmPU4Mp0KLc), "Cinematic Pads Made Easy with Quanta 2" (n2nTNq4ixtE), "Quanta 2 by Audio Damage for iPad - How To App on iOS! - EP 1445 S13" (r2Rt4cu6boI).
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
+- Image is from the iPad version (App Store); the Audio Damage product page was not checked for a desktop screenshot.
 - Famous use: none found. The original Quanta had presets by Chris Carter, Richard Devine, Marcus Fisher and Joseph Fraioli (per MusicRadar); preset design is not "used by", so not added.
 - Official channels and Discord: not checked on the developer site.
-- Images: not gathered.
 - Reddit, Instagram, TikTok, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Sample-based › Granular: Audio Damage calls it a "Granular Synthesizer Plugin" that grains any audio file you load (alternative: Synths › Granular, which does not exist in the tree)
+- 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
+- 2026-12-07 1 official interface image(s) added (sources in permission)

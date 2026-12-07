@@ -48,7 +48,40 @@ links:
     url: https://moises.ai/features
   - label: "Help centre: VST plugin"
     url: https://help.moises.ai/hc/en-us/sections/11228139061532-VST-Plugin
-demos: []
+images:
+  - src: /images/tools/moises/ui-1.webp
+    alt: "Moises on iPhone: detected chords shown bar by bar with playback controls"
+    source: "Image: Moises Systems"
+    permission: "official store page, https://apps.apple.com/us/app/id1515796612 (iPhone screenshot, cropped to the phone above the caption), downloaded 2026-12-07"
+  - src: /images/tools/moises/ui-2.webp
+    alt: "Moises on iPhone: per-stem volume sliders for a separated song"
+    source: "Image: Moises Systems"
+    permission: "official store page, https://apps.apple.com/us/app/id1515796612 (iPhone screenshot, cropped to the phone above the caption), downloaded 2026-12-07"
+demos:
+  - title: "How to Use Moises Studio in Fender Studio Pro"
+    youtube_id: "VCNWebfGHys"
+    source: "Moises (YouTube)"
+    official: true
+  - title: "You Won't Believe How Good This App Is "
+    youtube_id: "09gCh84ZtSc"
+    source: "Moises Full Review (YouTube)"
+    official: false
+  - title: "High-Quality Stems in Minutes with Moises AI"
+    youtube_id: "7ZzdIvfQDX4"
+    source: "How to Digital (YouTube)"
+    official: false
+  - title: "How to Remove Vocals, Drums, Bass & Guitar From Any Song "
+    youtube_id: "Kcq9ns4_9g8"
+    source: "Moises AI Tutorial (YouTube)"
+    official: false
+  - title: "Moises AI Stem Separation"
+    youtube_id: "LJ70X7ukuYE"
+    source: "Pro Tools Tutorials with WTLMix Academy (YouTube)"
+    official: false
+  - title: "How to Use Stem Separation to Practice Smarter "
+    youtube_id: "ylBV5q5X4VY"
+    source: "Moises Essentials (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Case Study: The evolving world of stem separation"
@@ -92,7 +125,8 @@ A musician's practice and production app that splits songs into stems with AI, t
 - Price: conflicting figures (App Store Premium $5.99/mo, Pro $29.99/mo; other sources $3.99 / $9.99 from the web pricing page). Free-tier limits vary by region. Confirm on moises.ai/pricing.
 - First release: iOS app launched late 2020 per Moises/Apple; a web version may be earlier. Founding year and HQ not confirmed (patent lists a co-inventor in Salt Lake City).
 - Plugin: AU, VST3, AAX, not real-time, needs internet (help centre, per search). Check.
-- Demos: none oEmbed-checked, so none listed. Candidates seen in search: NBmJklnDnZE, ylBV5q5X4VY ("Moises Essentials", likely official), 7ZzdIvfQDX4, 09gCh84ZtSc, Kcq9ns4_9g8, LJ70X7ukuYE, VCNWebfGHys.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
+- Images are iPhone screenshots (App Store); the moises.ai home page images are lifestyle photos, not used.
 - Community: socials seen only on third-party directories (youtube.com/c/MoisesAI, instagram.com/moises.ai, twitter.com/moises_ai); no Discord found. Take links from the site footer.
 - Used by: leads only, not added. Charlie Puth says he has used Moises for years (MusicTech news; he is now Moises' Chief Music Officer, so a company-linked source); producer David King on stem separation in Fender Studio Pro (MusicTech) may refer to Moises. Read both before adding. Also check moises.ai/built-with-artists.
 - Scope: Moises also sells AI Studio (generative accompaniment) and other tools; this listing covers the stem-separation app. Consider whether AI Studio needs its own listing.
@@ -101,3 +135,5 @@ A musician's practice and production app that splits songs into stems with AI, t
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: App Store copy leads with "AI Audio Separation" of vocals, drums, guitar, bass, piano and strings; the app is also a practice tool
+- 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

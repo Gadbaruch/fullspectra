@@ -45,7 +45,36 @@ links:
     url: http://www.borderlands-granular.com/app/changelog.html
   - label: "Original research (Stanford CCRMA)"
     url: https://ccrma.stanford.edu/~carlsonc/256b/final
-demos: []
+images:
+  - src: /images/tools/borderlands-granular/ui-1.webp
+    alt: "Borderlands Granular on iPad: sample waveforms laid out on the canvas with grain clouds as circles"
+    source: "Image: Chris Carlson"
+    permission: "official store page, https://apps.apple.com/us/app/borderlands-granular/id561369733 (iPad screenshot), downloaded 2026-12-07"
+  - src: /images/tools/borderlands-granular/ui-2.webp
+    alt: "Borderlands Granular cloud parameters arranged around a selected grain cloud"
+    source: "Image: Chris Carlson"
+    permission: "official store page, https://apps.apple.com/us/app/borderlands-granular/id561369733 (iPad screenshot), downloaded 2026-12-07"
+  - src: /images/tools/borderlands-granular/ui-3.webp
+    alt: "Borderlands Granular clouds moving along drawn paths across overlapping samples"
+    source: "Image: Chris Carlson"
+    permission: "official store page, https://apps.apple.com/us/app/borderlands-granular/id561369733 (iPad screenshot), downloaded 2026-12-07"
+demos:
+  - title: "Borderlands Granular 2.1 - Waterfall Input / Overdub, Automated Sounds, Semitone Pitch, ADSR"
+    youtube_id: "McDpDSzFT9Y"
+    source: "Borderlands Granular (YouTube)"
+    official: true
+  - title: "Borderlands Granular Chords Demo"
+    youtube_id: "5MYf9XoxLxA"
+    source: "Rob Jackson Music (YouTube)"
+    official: false
+  - title: "Borderlands Granular Soundscapes on iPad"
+    youtube_id: "nLOznqHqHu4"
+    source: "Fungi Tapes (YouTube)"
+    official: false
+  - title: "Vocal Drones │ Borderlands Granular for iPad │ haQ attaQ 114"
+    youtube_id: "sZ8zaGuaeBk"
+    source: "Jakob Haq (YouTube)"
+    official: false
 mentions:
   - outlet: Sound On Sound
     title: "Borderlands Granular"
@@ -97,12 +126,13 @@ A granular instrument for iPad where your samples become a landscape on screen a
 - Network: WebFetch could not reach borderlands-granular.com (host not allowed in this session); facts come from search results (App Store, Synthtopia, CDM, Rekkerd, SOS). Recheck the developer site, including social links.
 - Last update: the 2.1.4 date (25 Nov) has no year in the result; 2026 inferred from its iOS 27 reference (medium confidence). Regional App Store pages still show 2.1.3.
 - Price: $19.99 on the US App Store; other regions and older articles show $3.99–$29.99. Recheck before approval.
-- Demos: none added; oEmbed checks blocked. Candidates seen in search, to verify: "Borderlands Granular 2.1 - Waterfall Input / Overdub, Automated Sounds, Semitone Pitch, ADSR" (McDpDSzFT9Y, possibly the developer's), "Vocal Drones │ Borderlands Granular for iPad │ haQ attaQ 114" (sZ8zaGuaeBk), "Borderlands Granular Soundscapes on iPad" (nLOznqHqHu4), "Borderlands Granular Chords Demo" (5MYf9XoxLxA). Official demo videos are on Vimeo (vimeo.com/123064763, vimeo.com/123532153), which the schema can't embed.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - SOS review date not seen.
 - Developer's bio (aaassembly.org) says the app has been used in film scores and live performance; no named, sourced user found. App Store mentions artist presets from several electronic musicians: names not seen.
 - A 2025 Sound Methods podcast interview with Carlson mentions iPhone compatibility; recheck platforms when it ships.
-- Images: not gathered (App Store and developer pages not fetchable).
 - Reddit, Instagram, TikTok, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Sample-based › Granular: press and App Store describe it as a granular synthesizer that plays grains taken from loaded audio files
+- 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
+- 2026-12-07 3 official interface image(s) added (sources in permission)

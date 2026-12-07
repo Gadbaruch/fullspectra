@@ -43,6 +43,28 @@ links:
     url: https://rogueamoeba.com/support/releasenotes/?product=Loopback
   - label: "Knowledge base"
     url: https://rogueamoeba.com/support/knowledgebase/?showCategory=Loopback
+images:
+  - src: /images/tools/rogue-amoeba-loopback/ui-1.webp
+    alt: "Loopback window: a virtual device wiring Music, Farrago and a USB microphone to output channels and monitors"
+    source: "Image: Rogue Amoeba"
+    permission: "official site, https://rogueamoeba.com/loopback/ (tour image), downloaded 2026-12-07"
+demos:
+  - title: "Route audio apps to livestream with Loopback (Mac only)"
+    youtube_id: "MZQKg3OxX10"
+    source: "Blast Radio (YouTube)"
+    official: false
+  - title: "Using Loopback for multitrack recording"
+    youtube_id: "c_cgAGnuStU"
+    source: "Guy Serle (YouTube)"
+    official: false
+  - title: "23. Loopback & BlackHole Audio Routing"
+    youtube_id: "mmvgSvWafQE"
+    source: "MacinMind Software (YouTube)"
+    official: false
+  - title: "🎧  LoopBack Internal Audio Routing for MAC"
+    youtube_id: "vi0ahbXx96M"
+    source: "Optomod (YouTube)"
+    official: false
 mentions:
   - outlet: MusicRadar
     title: "Rogue Amoeba Loopback review"
@@ -89,12 +111,13 @@ A Mac utility for passing audio between apps and devices. You create virtual aud
 - Research limits: WebFetch could not reach any site from this session (rogueamoeba.com, youtube.com blocked), so every fact here comes from search-result text, not pages read. Recheck before approval.
 - first_release: Synthtopia launch news is dated 30 Jan 2016; the exact Loopback 1.0 date not confirmed on Rogue Amoeba's own pages (confidence medium).
 - Trial terms wording ("limitations applied in trial mode") from the buy page snippet; the exact limit not confirmed.
-- Demos: none in frontmatter because oEmbed checks were impossible, and no official Rogue Amoeba video was identified. Candidates seen in YouTube results, to verify: For Music Teachers: Using Loopback by Rogue Amoeba (yNr2sP92YAs), Route audio apps to livestream with Loopback (MZQKg3OxX10), LoopBack Internal Audio Routing for MAC (vi0ahbXx96M), Using Loopback for multitrack recording (c_cgAGnuStU), Loopback & BlackHole Audio Routing (mmvgSvWafQE). Uploaders unknown.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Community and official channels: none found in search; Rogue Amoeba has a blog (weblog.rogueamoeba.com) and support centre. Check the site footer for social accounts.
 - Famous use: no producer use found (dedicated searches not possible beyond search summaries). Equipboard brand page exists: https://equipboard.com/brands/rogue-amoeba (not opened).
 - Mention dates for MusicRadar, Macworld, Production Expert and MacStories not seen.
 - Reddit not searchable from this session.
-- Images: not collected (see report). Rogue Amoeba has a press kit page, preferred source.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Routing: Rogue Amoeba sells it as an audio routing tool for macOS (Loopback 2 press release calls it "our more-successful-than-expected audio routing tool")
+- 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
+- 2026-12-07 1 official interface image(s) added (sources in permission)

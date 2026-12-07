@@ -43,6 +43,40 @@ links:
     url: https://soniccharge.com/public/Microtonic%20User%20Guide.pdf
   - label: "Downloads"
     url: https://soniccharge.com/download
+images:
+  - src: /images/tools/sonic-charge-microtonic/ui-1.webp
+    alt: "Microtonic plugin window: eight drum channels, the selected patch's oscillator, noise and envelope controls, and the step sequencer"
+    source: "Image: Sonic Charge"
+    permission: "official site, https://soniccharge.com/microtonic, downloaded 2026-12-07"
+  - src: /images/tools/sonic-charge-microtonic/ui-2.webp
+    alt: "Microtonic with the pattern matrix open over the drum channel controls"
+    source: "Image: Sonic Charge"
+    permission: "official site, https://soniccharge.com/microtonic, downloaded 2026-12-07"
+demos:
+  - title: "Microtonic Demonstration"
+    youtube_id: "YdYlnL07Wig"
+    source: "Sonic Charge (YouTube)"
+    official: true
+  - title: "Introduction to Sonic Charge MicroTonic"
+    youtube_id: "dAg8lUXbls4"
+    source: "Sonic Charge (YouTube)"
+    official: true
+  - title: "Sonic Charge Microtonic Drum Machine (No Talking)"
+    youtube_id: "3hWyMAB5oGM"
+    source: "Elektronick Musick (YouTube)"
+    official: false
+  - title: "Sonic Charge Microtonic New Skins Preview"
+    youtube_id: "7LdFwF6jrrU"
+    source: "bitkaster (YouTube)"
+    official: false
+  - title: "Hear Sonic Charge Microtonic in Action – Drum Synth Plugin Demo"
+    youtube_id: "qLQWQeICyk8"
+    source: "Autodafe (YouTube)"
+    official: false
+  - title: "Drum Sound Design using Microtonic - The Techniques Explained"
+    youtube_id: "yBiMCccm1sg"
+    source: "Music Production Tutorials with Danny J Lewis (YouTube)"
+    official: false
 mentions:
   - outlet: MusicRadar
     title: "Sonic Charge MicroTonic 3 review"
@@ -91,15 +125,16 @@ An eight-channel drum synthesizer with its own pattern sequencer, where every hi
 
 ## Missing / to check
 - Research limits: WebFetch could not reach any site from this session (soniccharge.com, kvraudio.com, youtube.com all blocked), so every fact here comes from search-result text, not pages read. Recheck the product page before approval.
-- Demos: none in frontmatter because oEmbed checks were impossible. Candidates seen in YouTube results, to verify: Microtonic Demonstration (YdYlnL07Wig), Sonic Charge Microtonic New Skins Preview (7LdFwF6jrrU, described as an official update), Sonic Charge Microtonic - Preset Showcase (qLQWQeICyk8), Introduction to Sonic Charge MicroTonic (dAg8lUXbls4, Dan Worrall per search summary), Drum Sound Design using Microtonic (yBiMCccm1sg), Sonic Charge Microtonic Drum Machine (No Talking) (3hWyMAB5oGM). Uploaders unknown.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - iOS: no Microtonic iOS/AUv3 app found on the App Store. The related hardware is the Teenage Engineering PO-32 Tonic.
 - Formats: VST 2.4 also supported (not a filter value). No AAX or CLAP mentioned anywhere.
 - Famous use: none read. Leads to check: MusicRadar Flying Lotus interview (search summary says he used it heavily), MusicTech Mason interview, Equipboard item page https://equipboard.com/items/sonic-charge-microtonic (Ran-D, DJ Umek, Jody Wisternoff listed).
 - Official social channels (YouTube, Instagram etc.) not found; check the footer of soniccharge.com. Forum URL assumed to be https://soniccharge.com/forum (topic URLs seen under it).
 - Mention dates for MusicRadar, Tape Op and Attack not seen.
 - Reddit not searchable from this session.
-- Images: not collected (see report).
 - Equipboard: https://equipboard.com/items/sonic-charge-microtonic (seen in search results, not opened).
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Drum synths: developer describes it as "a unique drum and percussion synthesizer combined with a pattern based drum-machine engine" (wording quoted in search results from soniccharge.com and a demo video)
+- 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

@@ -43,7 +43,40 @@ links:
     url: https://github.com/Anjok07/ultimatevocalremovergui
   - label: "Releases"
     url: https://github.com/Anjok07/ultimatevocalremovergui/releases
-demos: []
+images:
+  - src: /images/tools/ultimate-vocal-remover/ui-1.webp
+    alt: "Ultimate Vocal Remover v5.6 main window: input/output, process method, model choice and Start Processing"
+    source: "Image: Anjok07 / Ultimate Vocal Remover"
+    permission: "official repository README, https://github.com/Anjok07/ultimatevocalremovergui, downloaded 2026-12-07"
+demos:
+  - title: "How To Remove Vocals From A Song (UVR5 Quick Guide)"
+    youtube_id: "9EaOJhj2f7A"
+    source: "Matt Perdition (YouTube)"
+    official: false
+  - title: "UVR5 Tutorial with Audio Examples "
+    youtube_id: "9kzlr6otFqU"
+    source: "Audio Source Separation using Neural Networks (YouTube)"
+    official: false
+  - title: "How to extract vocals from ANY song (UVR 5)"
+    youtube_id: "dMv2y9wfqb0"
+    source: "Janne Tower (YouTube)"
+    official: false
+  - title: "How to remove vocals from a song with Ultimate Vocal Remover"
+    youtube_id: "w-rFZ6eGAIo"
+    source: "UKE SONG (YouTube)"
+    official: false
+  - title: "How to extract vocals from ANY song with Ultimate Vocal Remover (UVR 5)"
+    youtube_id: "ykOKwz3eRUQ"
+    source: "soundlearn (YouTube)"
+    official: false
+  - title: "Split Songs into Stems with Ultimate Vocal Remover 5  – Step by Step Tutorial!"
+    youtube_id: "z8LJ6MJfS5E"
+    source: "The Budget Guitarist! (YouTube)"
+    official: false
+  - title: "How to Separate Vocals and Instruments Using Ultimate Vocal Remover For Free"
+    youtube_id: "zUqwRxFdtVQ"
+    source: "Philoeruditeconcepts (YouTube)"
+    official: false
 mentions:
   - outlet: "Bedroom Producers Blog"
     title: "Remove Vocals For FREE With Ultimate Vocal Remover"
@@ -84,7 +117,7 @@ A free, open-source desktop app that splits finished songs into vocals, instrume
 
 ## Missing / to check
 - Research tools could not open ultimatevocalremover.com, YouTube (oEmbed), MusicRadar or Bedroom Producers Blog in this session; facts come from the GitHub repo pages (fetched) and search results. Recheck price/donation link, social links and the download page on the developer site.
-- Demos: none oEmbed-checked, so none listed. Candidates seen in search (all third-party): w-rFZ6eGAIo, ykOKwz3eRUQ, z8LJ6MJfS5E, 9kzlr6otFqU, dMv2y9wfqb0, 9EaOJhj2f7A, zUqwRxFdtVQ.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - first_release: GitHub shows v2.2.0-GUI dated "20 Jul" with no year; it predates v4.0.1 (13 Nov) and the "July 2021" beta model pack, so 2020-07 is an inference (low). Check the release datetime or commit log.
 - last_update: release pages show no years; 2025-01 is read from the patch file name UVR_Patch_1_15_25. A third-party PyPI changelog mentions a v5.6.1. Check.
 - Mention dates for MusicRadar, MusicTech and SOS not seen; mention notes are from search summaries, not full reads.
@@ -95,3 +128,5 @@ A free, open-source desktop app that splits finished songs into vocals, instrume
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Stem separation: the GitHub README calls it a "GUI for a Vocal Remover that uses Deep Neural Networks"
+- 2026-12-07 demos added after YouTube oEmbed checks (7 verified)
+- 2026-12-07 1 official interface image(s) added (sources in permission)

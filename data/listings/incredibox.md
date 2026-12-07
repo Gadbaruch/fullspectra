@@ -53,7 +53,24 @@ links:
     url: https://www.incredibox.com/info/faq
   - label: "Studio"
     url: https://www.sofarsogood.fr/
-demos: []
+images:
+  - src: /images/tools/incredibox/ui-1.webp
+    alt: "Incredibox version 9: the row of beatboxers above the sound icons you drag onto them"
+    source: "Image: So Far So Good"
+    permission: "press kit, https://www.incredibox.com/info/press, downloaded 2026-12-07"
+  - src: /images/tools/incredibox/ui-2.webp
+    alt: "Incredibox version 2: black-and-white beatboxers with the sound icon palette"
+    source: "Image: So Far So Good"
+    permission: "press kit, https://www.incredibox.com/info/press, downloaded 2026-12-07"
+demos:
+  - title: "Incredibox - Official Demo 2012 - So Far So Good"
+    youtube_id: "MVF_JWD_dP0"
+    source: "Incredibox (YouTube)"
+    official: true
+  - title: "Incredibox - Official trailer - Available now on iOS, Android, MacOS and Windows"
+    youtube_id: "eMdLqaeWP-k"
+    source: "Incredibox (YouTube)"
+    official: true
 mentions:
   - outlet: Common Sense Media
     title: "Incredibox - Parents' Guide & Website Review"
@@ -90,14 +107,15 @@ A music game where you build a track by dressing a row of animated beatboxers: e
 
 ## Missing / to check
 - Network: WebFetch could not reach incredibox.com (host not allowed in this session), so all facts come from search results (App Store, Google Play, Steam, Wikipedia, the Incredibox press/FAQ pages as quoted in search). Recheck against the developer site.
-- Demos: none added. YouTube oEmbed checks were blocked. Candidates seen in search, to verify: "Incredibox - Official trailer - Available now on iOS, Android, MacOS and Windows" (eMdLqaeWP-k), "Incredibox - Official Demo 2012 - So Far So Good" (MVF_JWD_dP0), "Incredibox - Purple City || Official Gameplay" (TrgGZDerXaE). Channel owner not confirmed for any.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - Microsoft Store link: the press page says Windows 10 is sold through the Microsoft Store; no URL seen.
 - Mentions: no music-press review found (searched MusicRadar, MusicTech, Synthtopia, CDM, Gearnews, KVR); Kotaku date not confirmed (looks like 2012).
 - Price: $4.99 on the US App Store and Steam; Google Play showed $5.99 and $1.99 in different regional snapshots. Prices vary by region.
 - Studio base: press page says Lyon; the studio's own site says it started in Saint-Étienne in 2006. Founding year 2011 (Wikipedia) vs 2012 (a Clubic interview).
 - Common Sense Media raises a cultural-representation concern about the "Brazil" and "Jeevan" versions; curator to decide whether that belongs in the summary.
-- Images: not gathered (developer site and App Store pages not fetchable).
 - Famous use: none found (no outlet or artist source surfaced). Reddit, Instagram, TikTok, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Music games: Steam lists it as "a music game" that lets you create music with a crew of beatboxers; the press page calls it "a fun, interactive music experience"
+- 2026-12-07 demos added after YouTube oEmbed checks (2 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)

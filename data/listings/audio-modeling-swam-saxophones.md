@@ -47,7 +47,24 @@ links:
     url: https://static.audiomodeling.com/manuals/woodwinds/SWAM%20Solo%20Woodwinds%20v3.8.0%20-%20User%20Manual.pdf
   - label: "Release notes"
     url: https://kb.audiomodeling.com/support/solutions/articles/206000050989-swam-solo-woodwinds-release-notes
-demos: []
+images:
+  - src: /images/tools/audio-modeling-swam-saxophones/ui-1.webp
+    alt: "SWAM Tenor Sax on iPhone: the instrument home view with articulation selector"
+    source: "Image: Audio Modeling"
+    permission: "official store page, https://apps.apple.com/us/app/swam-tenor-sax/id1458095196 (iPhone screenshot), downloaded 2026-12-07"
+  - src: /images/tools/audio-modeling-swam-saxophones/ui-2.webp
+    alt: "SWAM Tenor Sax controls: growl, breath noise, flutter, key noise and overblow"
+    source: "Image: Audio Modeling"
+    permission: "official store page, https://apps.apple.com/us/app/swam-tenor-sax/id1458095196 (iPhone screenshot), downloaded 2026-12-07"
+demos:
+  - title: "How to make the tone of a classical sax with SWAM Saxophone"
+    youtube_id: "xR_IZ6Se0lE"
+    source: "Audio Modeling (YouTube)"
+    official: true
+  - title: "SWAM (Audio Modeling) Saxophones Demo"
+    youtube_id: "MzGlZ_h20iA"
+    source: "Emmanuel Yohan Lazzara (YouTube)"
+    official: false
 mentions:
   - outlet: Sound On Sound
     title: "Audio Modeling SWAM Solo Instruments"
@@ -80,8 +97,8 @@ Physically modelled soprano, alto, tenor and baritone saxophones that you play r
 
 ## Missing / to check
 - Research tools could only search, not open pages (WebFetch blocked for audiomodeling.com, youtube.com and all other hosts in this session). Facts come from search-result text of the pages linked here; recheck the product page, price and formats directly.
-- Demos: none listed because YouTube oEmbed could not be reached to verify them. Candidates seen in search: MzGlZ_h20iA ("SWAM (Audio Modeling) Saxophones Demo"), zHQLU82qYpQ / 5kK9mBIXLys / ghlgYakzpDc / CUM54R4OS7Q ("Audio Modeling - Swam Saxophones V3" series), HKd_AW_DZCg ("【DEMO】AudioModeling SWAM SAX V3"), xR_IZ6Se0lE ("How to make the tone of a classical sax with SWAM Saxophone"); uploaders unknown. An Audio Modeling blog post with Doctor Mix exists: https://audiomodeling.com/blog/swam-saxophones-in-action-with-stefano-lucato-and-doctor-mix
-- Images: none (no page could be opened); look for the interface screenshot on the product page and the App Store pages.
+- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
+- Images are from the SWAM Tenor Sax iPhone app (App Store); audiomodeling.com loads its product images by script. Desktop screenshots would be better.
 - first_release: the saxophone family became SWAM instruments after The Sax Brothers (Kontakt) was discontinued in May 2018; KVR lists SWAM Saxophones for ROLI Noise in Dec 2018. Exact desktop launch date not found.
 - Method: the manual describes a hybrid of sample morphing and physical modelling; the product copy says it goes beyond sample libraries. Consider wording on the page.
 - AAX/VST3 per retailer listings and search results; iOS: separate apps (iOS 12–15+ depending on snapshot); confirm current App Store prices.
@@ -91,3 +108,5 @@ Physically modelled soprano, alto, tenor and baritone saxophones that you play r
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Real instruments › Winds: Audio Modeling describes the saxes as "one of the most expressive, realistic" virtual instruments and as going "beyond traditional sample libraries" (wording from search results of the product page and retailer copy; page not opened)
+- 2026-12-07 demos added after YouTube oEmbed checks (2 verified)
+- 2026-12-07 2 official interface image(s) added (sources in permission)
