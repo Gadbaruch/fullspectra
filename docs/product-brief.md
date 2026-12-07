@@ -122,8 +122,8 @@ Curated, not open. Curators send links; the `music-tool-listing` skill researche
 - Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (its interface, or the hardware), never artwork, logos, studio photos or portraits. AI models show their licence.
 
 ## Listings so far
-- `data/listings/patchworld.md` — approved (disclosure needed: founder is a contributor).
-- `data/listings/jambl.md` — approved (disclosure needed: founder founded Jambl).
+- `data/listings/patchworld.md` — approved.
+- `data/listings/jambl.md` — approved.
 Both still need the v2 research steps (publication search, social sweep).
 
 ## Business model

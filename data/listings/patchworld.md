@@ -102,7 +102,6 @@ community:
       url: https://www.twitch.tv/patchxr
 used_by: []
 used_by_note: PatchXR runs invited artist residencies, which don't count as industry use.
-disclosure: Fullspectra's founder, Gad Baruch Hinkis, is credited as a contributor to PatchWorld.
 rank: 1
 featured: true
 ---
@@ -132,3 +131,4 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site and store pages.
 - 2026-12-06 schema v7 check: not in Instruments, no change.
 - 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/modular-patching; disclosure line made public (conflict: Gad is credited as a major contributor, xrmust.com). schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
