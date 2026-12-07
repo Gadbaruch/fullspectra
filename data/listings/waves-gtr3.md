@@ -111,7 +111,7 @@ A guitar and bass amp and effects suite, originally co-developed with Paul Reed 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: amp simulator; filed under Saturation & distortion (no Amps shelf).

@@ -89,7 +89,7 @@ An electric guitar multi-effect with Eddie Kramer emulating his chain on classic
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by KVR Audio news: 'Waves releases the Eddie Kramer Collection (18 Aug 2009)'

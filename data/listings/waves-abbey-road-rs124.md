@@ -111,7 +111,7 @@ A model of Abbey Road's rare RS124 compressors, modified Altec units heard on ev
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Gearnews: 'Waves Abbey Road RS124 Tube Compressor plug-in: More Altec for your money!'

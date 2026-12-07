@@ -97,7 +97,7 @@ A model of the API 2500 stereo bus compressor, with its switchable feedback/feed
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2008-01 (Sound On Sound review 'Waves API Collection'); launch news not found

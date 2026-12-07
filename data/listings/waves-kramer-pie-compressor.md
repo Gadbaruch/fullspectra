@@ -100,7 +100,7 @@ A model of a vintage Pye compressor used at Olympic Studios, developed with Eddi
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by Dec 2010 (Sound On Sound review of Kramer HLS & PIE); KVR launch news undated in search

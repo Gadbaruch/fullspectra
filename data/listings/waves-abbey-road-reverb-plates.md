@@ -113,7 +113,7 @@ Models of the four EMT 140 reverb plates at Abbey Road Studios, used on recordin
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2016-02 (first web-archive capture of the current waves.com product page); launch news not found

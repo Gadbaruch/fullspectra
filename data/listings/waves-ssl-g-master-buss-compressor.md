@@ -94,7 +94,7 @@ A model of the master bus compressor in the centre section of the SSL 4000 G con
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by May 2006 (Computer Music review of the SSL 4000 Collection)

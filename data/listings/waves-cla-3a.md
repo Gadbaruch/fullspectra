@@ -98,7 +98,7 @@ A model of the LA-3A, the early-70s solid-state sibling of the LA-2A, with its q
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Mix magazine (press release): 'Waves CLA Classic Compressors, available mid-July 2009'

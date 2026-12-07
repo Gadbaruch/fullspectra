@@ -106,7 +106,7 @@ A newer take on the SSL 4000 E channel, re-modelled for more analogue richness, 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: channel strip, filed under Multi-FX.

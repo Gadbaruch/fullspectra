@@ -109,7 +109,7 @@ Models of Abbey Road's REDD valve consoles (REDD.17 and REDD.37/.51), with their
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: Waves lists these under Equalizers; they are console channel strips, so Multi-FX is the alternative.

@@ -106,7 +106,7 @@ A three-band EQ modelled on the classic 1073 console EQ and mic preamp module, d
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2014-01 (first web-archive capture of the current waves.com product page); launch news not found

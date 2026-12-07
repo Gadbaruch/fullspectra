@@ -106,7 +106,7 @@ A model of the tube-powered Aphex Aural Exciter, made with Aphex from one of the
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: harmonic exciter, filed under Saturation & distortion.

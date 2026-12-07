@@ -94,7 +94,7 @@ A model of a vintage Helios console channel strip, developed with Eddie Kramer, 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- vintage: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - Shelf: channel strip (preamp + EQ); EQ & filter is the alternative.
