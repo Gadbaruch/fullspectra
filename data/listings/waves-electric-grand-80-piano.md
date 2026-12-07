@@ -21,7 +21,7 @@ added: 2026-12-07
 keywords:
   - k: vintage
     why: "The electric grand sound of 1980s records."
-  - k: bright
+  - k: glassy
     why: "A thin, chiming tone that cuts through dense mixes."
   - k: realistic
     why: "Faithfully sampled from the original instrument."
@@ -92,7 +92,7 @@ A sampled 'Electric Grand 80': an electric/acoustic grand of the kind that defin
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- bright: not in the Instruments feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2016-12 (first web-archive capture of the current waves.com product page); launch news not found

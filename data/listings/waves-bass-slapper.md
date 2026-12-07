@@ -23,8 +23,8 @@ keywords:
     why: "Sampled slap and pop articulations of a real bass."
   - k: playful
     why: "Thumb-slap and pop funk energy."
-  - k: bright
-    why: "The snappy, bright top end of slapped strings."
+  - k: aggressive
+    why: "Hard thumb slaps and popped strings with a percussive attack."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -101,7 +101,7 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- bright: not in the Instruments feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2017-11 (first web-archive capture of the current waves.com product page); launch news not found

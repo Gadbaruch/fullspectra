@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: experimental
     why: "Extreme pitch and formant shifts for character voices."
-  - k: playful
-    why: "Real-time vocal mangling you can perform."
+  - k: bright
+    why: "Pitched-up, high-formant voices at the other extreme from its deep settings."
   - k: dark
     why: "Lowered pitch and formant for deep vocal effects."
 industry_use: "none found"
@@ -109,7 +109,7 @@ A real-time vocal pitch and formant shifter with zero latency, built around two 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- playful: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Gearnews: 'Waves Audio Vocal Bender: A new real-time voice manipulation plug-in'

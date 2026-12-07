@@ -23,8 +23,8 @@ keywords:
     why: "Up to eight harmony voices from one vocal."
   - k: experimental
     why: "Formant, filter and modulation per voice for unusual stacks."
-  - k: playful
-    why: "Instant harmonies to try ideas quickly."
+  - k: spacey
+    why: "Panned, delayed harmony voices spread one vocal wide."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -115,7 +115,7 @@ A vocal harmoniser that generates up to eight harmony voices from a single vocal
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- playful: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves Harmony is now available'
