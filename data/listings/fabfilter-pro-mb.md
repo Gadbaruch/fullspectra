@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.fabfilter.com/products/pro-mb-multiband-compressor-plug-in
 stores:
   - label: App Store (iPad)
@@ -143,3 +144,4 @@ A multiband compressor and expander where you add bands only where they're neede
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Dynamics: fabfilter.com lists it as "Pro-MB multiband compressor" under Mixing and mastering
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad

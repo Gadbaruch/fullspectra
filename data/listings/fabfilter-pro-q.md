@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.fabfilter.com/products/pro-q-4-equalizer-plug-in
 stores:
   - label: App Store (iPad)
@@ -155,3 +156,4 @@ A parametric EQ with up to 24 bands drawn and dragged on a large spectrum displa
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under EQ & filter: fabfilter.com lists it as "Pro-Q 4 equalizer" under Mixing and mastering
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad

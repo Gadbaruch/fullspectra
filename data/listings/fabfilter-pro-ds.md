@@ -29,10 +29,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.fabfilter.com/products/pro-ds-de-esser-plug-in
 stores:
   - label: App Store (iPad)
@@ -132,3 +133,4 @@ A de-esser that listens for sibilance with an intelligent detector tuned for sin
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Dynamics: fabfilter.com lists it as "Pro-DS de-esser" under Mixing and mastering; a de-esser is a frequency-dependent compressor. Alternative: Effects › Pitch & vocal (voice processing)
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad

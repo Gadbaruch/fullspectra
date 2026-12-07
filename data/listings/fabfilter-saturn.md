@@ -31,10 +31,11 @@ keywords:
 industry_use: staple
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.fabfilter.com/products/saturn-2-multiband-distortion-saturation-plug-in
 stores:
   - label: App Store (iPad)
@@ -149,3 +150,4 @@ A multiband distortion and saturation plugin with 28 styles, from barely-there t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Saturation & distortion: fabfilter.com lists it as "Saturn 2 distortion/saturation" under Creative
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad
