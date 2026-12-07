@@ -4,6 +4,12 @@ Side session for Gad, 7 Dec 2026. Plugin Alliance-only file; delete once the dra
 
 Plugin Alliance (PA) is a store and platform: it sells plug-ins made by many partner brands. Each listing's `developer` is the brand that makes the plug-in; Plugin Alliance goes under `stores`. Brainworx and PA share a founder (Dirk Ulrich) and PA is Brainworx's own shop, so Brainworx listings point their `url` at the PA product page.
 
+## Status (7 Dec 2026)
+- All 56 first-pass drafts written (`status: draft`), committed per brand (Brainworx, Unfiltered Audio, partners); `npm run build` passes with no warnings from these files.
+- Slugs: `brainworx-bx-*`, `unfiltered-audio-*`, `spl-*`, `shadow-hills-mastering-compressor`, `black-box-hg-2`, `elysia-*`, `lindell-80-series`, `neold-*`, `adptr-metric-ab`, `ampeg-svt-vr`, `maag-eq4`, `kiive-tape-face`, `vertigo-vsc-2`, `apogee-clearmountain-domain`, `manley-ecliptic`.
+- Categories settled from the "(check)" rows below: LION → `instruments/synths/fm-additive`; Battalion stays `instruments/drums-percussion/drum-synths`.
+- Open checks are in each listing's "Missing / to check"; the main ones are in the report to Gad.
+
 ## Sources
 - `plugin-alliance.com/products.json` (Shopify): full catalogue, vendor (= brand), list price (`compare_at_price`; the day's sale price is ignored), images.
 - Each PA product page embeds per-product metadata: supported formats, dated version history (first entry = first release on PA, latest = last update), manual link, official YouTube video and playlist.
