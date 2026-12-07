@@ -160,7 +160,6 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - Live 13 is announced for early 2027: update version, images and price note on release.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). Large unofficial subreddit r/ableton not verified.
 - Equipboard page not checked.
-- Conflict of interest: none found. Gad's Jambl lists Ableton Link support; not a conflict for this listing.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ableton.com presents Live as a complete production environment (audio/MIDI tracks, arrangement, mixing, Core Library) and the taxonomy names it as this shelf's sample product

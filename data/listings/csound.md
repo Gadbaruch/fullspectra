@@ -131,7 +131,6 @@ One of the oldest sound and music languages still in active use, with more than 
 ## Missing / to check
 - First release: csound.com says "since 1985"; Csound is commonly dated to 1986 at MIT. Not confirmed from a primary source; 1986 kept with medium confidence.
 - Only a 200 px icon on the official site; no screenshot. Images empty.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: csound.com calls it "the free, open-source audio programming language".

@@ -115,7 +115,6 @@ A programming language for real-time sound where time is part of the code: you s
 ## Missing / to check
 - Images: only the logo; the site has no UI screenshot.
 - Mentions are old (Synthtopia 2008/09). Newer coverage not found.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer calls it "a programming language for real-time sound synthesis and music creation".

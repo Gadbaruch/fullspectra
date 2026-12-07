@@ -141,7 +141,6 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 - Release date of 6.1 and 6.1.10.
 - Used by: developer artist pages only; run an independent search before approval.
 - Reddit (r/Bitwig) and Instagram/TikTok not checked; there's an unofficial Bitwig Discord in search results, not verified.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: taxonomy names it as a sample product of this shelf; bitwig.com presents it as a full production DAW

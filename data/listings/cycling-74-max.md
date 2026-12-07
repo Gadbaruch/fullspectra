@@ -172,7 +172,7 @@ A visual programming environment for building your own music software: connect o
 - Subscription prices not confirmed (only the student plan, $90/year, was seen).
 - Developer entry: base city, size and the Ableton relationship not checked this session (left out).
 - Max for Live, RNBO, packages and patches are add-ons or companions that need Max/Live: linked, not listed.
-- Reddit (r/MaxMSP), Equipboard not checked. Conflict of interest: none found.
+- Reddit (r/MaxMSP), Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

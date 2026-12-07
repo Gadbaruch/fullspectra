@@ -112,7 +112,6 @@ A small string ensemble (eight players plus violin and cello soloists) made with
 - Demos: 1 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: the only source is Spitfire’s own product page, and Bleeding Fingers co-made the library. Gad to decide whether a developer claim about collaborators counts.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: string texture library. release month from the official YouTube launch video's publish date.

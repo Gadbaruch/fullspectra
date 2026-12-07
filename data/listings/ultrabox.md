@@ -80,7 +80,7 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- chiptune: new; not in the shared Feels list (also used by `beepbox`, `jummbox`, `furnace`, `milkytracker`, `openmpt`, `lmms`).
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
 - Images: the site and README show only an icon, so Gad asked for a screenshot of the app (7 Dec 2026). It shows the editor with a short melody the agent clicked in; the instrument (fm supersaw) is the editor's random default. Replace with an official image if one appears.
@@ -95,3 +95,4 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 - 2026-12-07 versions from the patch notes and GitHub releases; demos oEmbed-checked.
 - 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.

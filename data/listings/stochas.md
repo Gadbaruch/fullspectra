@@ -111,7 +111,6 @@ A free, open-source step sequencer where every note can have a probability: whet
 - Developer: listed as Surge Synth Team (current maintainer). Original commercial release date by Audio Vitamins not found; first_release is the open-source release (Aug 2020).
 - Formats: macOS DMG and Windows installer contents not inspected; README mentions AU and standalone. KVR's title also lists CLAP (unverified, left out).
 - Linux format (VST3?) not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".

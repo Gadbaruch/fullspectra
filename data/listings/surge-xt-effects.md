@@ -82,7 +82,6 @@ The effects section of Surge XT as its own plug-in, installed alongside the synt
 - Effect list not enumerated here (the synth page says 27 algorithms per a search summary; not read on the official page).
 - No dedicated demos found; demos left empty.
 - Consider merging into the Surge XT listing instead of a separate entry.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Multi-FX: one plug-in giving access to Surge XT's full effect list.

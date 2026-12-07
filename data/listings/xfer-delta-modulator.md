@@ -83,7 +83,6 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 ## Missing / to check
 - Windows build is v1.0 VST2 only; may not load in VST3-only hosts. Reality confidence medium; consider rejecting as legacy.
 - No images on Xfer's page.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.

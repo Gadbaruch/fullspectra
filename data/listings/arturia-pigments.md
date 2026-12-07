@@ -157,7 +157,6 @@ Arturia's own flagship synth: wavetable, virtual analog, granular, sampling, har
 - Leads (not used): Virtual Riot, ill.Gates, Dem Jointz, Chizzy, Jenys and Flosstradamus stories on arturia.com; Equipboard lists Disclosure and Plaid (sources not checked). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
 - Category: multi-engine synth (wavetable, VA, granular, sample, harmonic, modal); no multi-engine shelf exists, filed under hybrid. Pigments Play (free) folded into this listing.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page

@@ -111,7 +111,6 @@ A model of Ampeg's SVT-VR 300-watt tube bass amp and 8x10 cabinet: preamp, power
 - url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Ampeg, partner brands), requested by Gad

@@ -144,7 +144,6 @@ A model of the Black Box HG-2 tube processor: four vacuum-tube stages in series 
 - url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Black Box Analog Design, partner brands), requested by Gad

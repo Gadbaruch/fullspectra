@@ -121,7 +121,7 @@ A Eurorack-style modular for iPad, iPhone and Mac, grown from VCV Rack's code, w
 - 2020 news says the Mac version was a free download; the App Store now lists one $14.99 app with the same ID. Check whether the Mac version is still free.
 - Formats: Mac AU and VST3 from mirack.app; AUv3 on iOS.
 - Licensing history (2019): reported in KVR threads and gearnews; worth a reviewer look, but VCV's Andrew Belt was quoted as calling it resolved.
-- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad

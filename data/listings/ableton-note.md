@@ -143,7 +143,6 @@ Ableton's iOS sketchpad: finger-drum on 16 pads, play melodies on a 25-pad grid,
 - Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
 - Category: Ableton calls it "a playable iOS app for forming new musical ideas"; it works like a pocket groovebox (pads, sampler, clips). Workstations › Live & looping is the alternative.
 - Price was $5.99 / €6.99 at launch (Engadget); now $6.99 / €7.99 on the App Store.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Grooveboxes from ableton.com/en/note (pads, sampler, Session View clips)

@@ -108,7 +108,6 @@ A recreation of the 1980s flagship digital hall reverb (the Lexicon 480L, per re
 - Sold only in the Reverb Classics bundle with RC 24 on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
 - Image is from the Reverb Classics page's overview section (older NI frame).
 - Reddit, Equipboard not checked.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad

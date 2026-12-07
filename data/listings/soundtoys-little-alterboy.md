@@ -142,7 +142,6 @@ A monophonic voice manipulator: real-time pitch and formant shifting (change ran
 - No euro price: soundtoys.com lists dollars only.
 - Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
 - No official Discord or forum found on soundtoys.com (header/footer and support link checked).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad

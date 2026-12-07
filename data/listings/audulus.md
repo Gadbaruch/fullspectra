@@ -131,7 +131,7 @@ A node-based modular environment for Mac, iPad and iPhone: connect ready-made mo
 - First release 2012-05 from Synthtopia's "Audulus Modular Audio Processor For Mac" (30 May 2012); exact launch not confirmed.
 - Official channels: the site links none; a YouTube account named "audulus" posts tutorials (channel URL not confirmed).
 - Platforms note: iOS 18 minimum from the App Store lookup (Mac minimum not checked).
-- Used by: none found. Reddit, Equipboard not checked. Conflict of interest: none found.
+- Used by: none found. Reddit, Equipboard not checked.
 - Pro Modules are in-app add-ons for this host only: not listed separately.
 
 ## History

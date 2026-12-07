@@ -76,7 +76,6 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 (none: all keywords are from the shared Feels list)
 
 ## Missing / to check
-- **Asked for by name by Gad.** Conflict-of-interest check: the site names no founder, team or company (no about page; terms and privacy only give hello@dub.live). If Gad or another curator is connected to dublive, add a disclosure line before approval.
 - Developer: listed as "Dublive" because no person or company is named. An archived home page (May 2026) said "Studio Brooklyn / Berlin"; the current site doesn't. Developer entry is `checked: false`.
 - Name: the product writes itself "dublive" (lowercase) in the app and terms, "Dublive" in page titles. Kept lowercase as the display name; check Gad's preference.
 - Shelf: filed under Live & looping ("jam-first"). Alternatives: Browser DAWs (it records and arranges dubs) or Toys › Musical toys (very play-led). The developer calls it "a place to make music together — sample sounds, build canvases, and record dubs" (terms) and "A sound canvas you build as you play" (site description).

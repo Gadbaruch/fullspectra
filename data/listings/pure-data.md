@@ -139,7 +139,7 @@ The open-source visual programming language for sound and media, started by Mill
 - puredata.info sits behind a bot check; content read in the browser.
 - No official YouTube channel found; demos are independent tutorials.
 - Used by: one sourced claim. Ryoji Ikeda (FACT) and Myriam Bleau (CDM) mentions were search snippets only; not read. Equipboard not checked.
-- Reddit (r/puredata) not checked. Conflict of interest: none found.
+- Reddit (r/puredata) not checked.
 - Externals, abstractions and patches are add-ons: not listed. plugdata has its own listing.
 
 ## History

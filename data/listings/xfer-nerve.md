@@ -115,7 +115,6 @@ A drum machine plug-in for building beats from your own samples or its 2 GB fact
 - Formats: Xfer says "VSTi or AudioUnit"; VST2 is not a filter value, so only AU shows in filters. A Production Expert video mentions an AAX version; not on Xfer's page.
 - Screenshot is the long-standing UI on Xfer's page; current version unknown.
 - Release: official intro video 26 Feb 2010; MusicRadar review Jun 2010.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).

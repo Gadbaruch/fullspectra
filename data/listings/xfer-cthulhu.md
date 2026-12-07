@@ -104,7 +104,6 @@ A MIDI plug-in with two halves: a chord memoriser that plays full chords from si
 - Formats: Xfer's page says VST, AU or AAX hosts; VST3 is from KVR's product title (not on Xfer's page). Check in the installer.
 - MusicRadar review month not recorded (2013 from the search summary; not fetched).
 - Last update unknown.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under MIDI tools: Xfer calls it "The Chord and Arp Monster. VST MIDI-FX Plug-In".

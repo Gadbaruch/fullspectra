@@ -113,7 +113,6 @@ A free website from Ableton that teaches synthesis by doing: short interactive l
 - Category: a learning site with a real synth; filed under Musical toys for now. Proposed: a "Learning" shelf (see report).
 - Image: only the official artwork (og image); no UI screenshot found on ableton.com.
 - Only one independent demo video found (small channel).
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser synth made for learning and play, not production

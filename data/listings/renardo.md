@@ -98,7 +98,7 @@ A maintained fork of FoxDot for live coding music in Python. Short lines of code
 - Licence: GPL-3.0 per README (GitHub licence detection shows NOASSERTION).
 - No official screenshot found; images empty.
 - Should FoxDot itself get a listing? Original repo looks unmaintained; Renardo seemed the better pick.
-- Reddit not searched. Conflict of interest: none found.
+- Reddit not searched.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live coding environment for Python".

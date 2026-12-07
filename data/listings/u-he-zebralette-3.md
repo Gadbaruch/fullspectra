@@ -133,7 +133,6 @@ A free synth built around a single oscillator taken from Zebra 3: draw and morph
 - The older Zebralette (Legacy, based on Zebra2) is still free but not listed separately; its page now points to Zebra Legacy.
 - Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
 - No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad

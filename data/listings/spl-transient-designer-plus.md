@@ -114,7 +114,6 @@ A transient shaper based on SPL's hardware: Attack and Sustain controls boost or
 - First release: 2016-01 from the PA changelog start (version 1.0); an earlier SPL Transient Designer plug-in may exist.
 - Which Plugin Alliance subscription tiers include this plug-in was not checked.
 - No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, SPL, partner brands), requested by Gad

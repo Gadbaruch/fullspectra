@@ -110,7 +110,6 @@ The audio engine behind Tracktion's Waveform DAW, open-sourced as a JUCE module 
 - Commercial licence tiers and prices: only 2018 figures found (KVR); check the current Tracktion page before showing any.
 - Tagged releases lag behind development (v3.2.0, May 2025; develop branch active Dec 2026).
 - Image shows a tutorial demo app from the official repo, not Waveform.
-- Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: README describes a JUCE module for building sequencer-based audio applications.
