@@ -84,7 +84,17 @@ demos:
     youtube_id: "CFvpam23I1c"
     source: "tomesoTV (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia Spark 2 review"
+    url: https://www.musicradar.com/reviews/tech/arturia-spark-2-603841
+    date: "2014-07"
+    note: "Review of the launch version; singles out the new Modular drum-synthesis section."
+  - outlet: "Resident Advisor"
+    title: "Arturia - Spark 2 / SparkLE · Tech Review"
+    url: https://ra.co/reviews/15384
+    date: "2014-07"
+    note: "Review of the software alongside the SparkLE controller."
 community:
   places:
     - type: Support
@@ -117,7 +127,7 @@ A drum instrument combining synthesised and sampled drums with a pattern sequenc
 
 ## Missing / to check
 - Demos: 5 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
+- Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -126,3 +136,4 @@ A drum instrument combining synthesised and sampled drums with a pattern sequenc
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under workstations/grooveboxes from the Arturia drums product page and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

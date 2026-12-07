@@ -64,7 +64,16 @@ demos:
     youtube_id: "04-9UUYC4ko"
     source: "CatSynth TV (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia ARP 2600V review"
+    url: https://www.musicradar.com/reviews/tech/arturia-arp-2600v-23162
+    date: "2007-11"
+    note: "Review of an early version: authentic ARP sound with the sequencer and modular routing; can seem confusing at first."
+  - outlet: "Sound On Sound"
+    title: "Arturia 2600V"
+    url: https://www.soundonsound.com/reviews/arturia-2600v
+    note: "In-depth review of the first version, testing how closely it matches the hardware."
 community:
   places:
     - type: Support
@@ -102,7 +111,7 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 ## Missing / to check
 - First release: ARP 2600 V first released October 2004 (Arturia press release).
 - Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
+- Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -111,3 +120,4 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

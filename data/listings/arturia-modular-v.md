@@ -68,7 +68,12 @@ demos:
     youtube_id: "fgYmjD2VQ-8"
     source: "One Man And His Songs (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia Moog Modular V"
+    url: https://www.soundonsound.com/reviews/arturia-moog-modular-v
+    date: "2003-07"
+    note: "Review of the first version (v1.1)."
 community:
   places:
     - type: Support
@@ -103,7 +108,7 @@ A recreation of the 1960s Moog modular systems that started modular synthesis. A
 ## Missing / to check
 - First release: Modular V v2.0 was out by July 2004, so v1 is older; launch date not confirmed.
 - Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
+- Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -112,3 +117,4 @@ A recreation of the 1960s Moog modular systems that started modular synthesis. A
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

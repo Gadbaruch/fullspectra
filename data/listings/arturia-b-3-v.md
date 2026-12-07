@@ -72,7 +72,17 @@ demos:
     youtube_id: "Yeh3uLI3epM"
     source: "One Man And His Songs (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia V Collection 7"
+    url: https://www.soundonsound.com/reviews/arturia-v-collection-7?page=2
+    date: "2019-06"
+    note: "Bundle review; says version 2 sounds much better than the first and adds seven organ models."
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 5 review"
+    url: https://www.musicradar.com/reviews/tech/arturia-v-collection-5-639675
+    date: "2016-07"
+    note: "Bundle review of V Collection 5, which added B-3 V among several new organs; covers the organs only briefly."
 community:
   places:
     - type: Support
@@ -106,7 +116,7 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 
 ## Missing / to check
 - Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
+- Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -115,3 +125,4 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad

@@ -80,7 +80,30 @@ demos:
     youtube_id: "MHmsiZoBeN0"
     source: "DKS SYNTH LAB (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "MusicRadar"
+    title: "Arturia V Collection 5 review"
+    url: https://www.musicradar.com/reviews/tech/arturia-v-collection-5-639675
+    date: "2016-07"
+    note: "Bundle review where it was new; calls Synclavier V the standout of V Collection 5."
+  - outlet: "Resident Advisor"
+    title: "Arturia - Synclavier V · Tech Review"
+    url: https://ra.co/reviews/19332
+    date: "2016-06"
+    note: "Review of the launch version; covers the keyboard and screen-style editing views."
+  - outlet: "Tape Op"
+    title: "Arturia: Synclavier V"
+    url: https://tapeop.com/reviews/gear/118/synclavier-v
+    note: "Review of the launch version."
+  - outlet: "Tape Op"
+    title: "Arturia: Synclavier V (Re-Synthesis Update, V2)"
+    url: https://tapeop.com/reviews/gear/130/synclavier-v-re-synthesis-update-v2
+    note: "Follow-up review of version 2, which added the sample library and resynthesis."
+  - outlet: "MusicRadar"
+    title: "Arturia’s Synclavier V 2 can resynthesize a sound from a single sample"
+    url: https://www.musicradar.com/news/arturias-synclavier-v-2-can-resynthesize-a-sound-from-a-single-sample
+    date: "2018-10"
+    note: "News of the version 2 update."
 community:
   places:
     - type: Support
@@ -114,7 +137,7 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 
 ## Missing / to check
 - Demos: 4 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
+- Mentions: the independent reviews found cover early versions; no review of the current version found.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -123,3 +146,4 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad
