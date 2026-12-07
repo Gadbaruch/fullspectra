@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://learningmusic.ableton.com/
 stores: []
 links:
@@ -121,3 +122,4 @@ Ableton's free browser course in music making: interactive lessons on beats, mel
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser lessons with playable grids, made for learning
+- 2026-12-07 approved by Gad ("Approve all 4")
