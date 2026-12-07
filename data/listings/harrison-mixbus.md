@@ -1,0 +1,104 @@
+---
+schema_version: 11
+name: "Mixbus"
+slug: harrison-mixbus
+developer: Harrison Audio
+developer_note: "US console maker, now part of Solid State Logic; Mixbus is built on Ardour"
+category: workstations/full-daws
+platforms: [macOS, Windows, Linux]
+platforms_note: "macOS (Apple Silicon and Intel), Windows and Linux downloads listed on the Harrison store"
+formats: [Standalone]
+price_usd: 29.99
+price_model: paid
+price_note: "Two editions: Mixbus 12 ($29.99) and Mixbus 12 Pro ($99.99, adds SSL 9000 J channel strip and Dolby Atmos tools), as shown on store.harrisonaudio.com on 7 Dec 2026"
+difficulty: intermediate
+difficulty_reason: "The console-style mixer is quick to read if you know analog desks; the Ardour-based editing side takes longer."
+first_release: "2009"
+first_release_confidence: medium
+last_update: "2026-11"
+last_update_note: "Mixbus 12.1 (Harrison 'What's New in Mixbus 12.1' video, about Nov 2026); Mixbus 12 launched July 2026"
+added: 2026-12-07
+keywords:
+  - k: hardware-like
+    why: "Laid out like a Harrison analog console, with an EQ, compressor and knobs on every channel strip."
+  - k: linear
+    why: "A classic multitrack timeline for recording and editing, based on Ardour."
+  - k: mixing-focused
+    why: "Built-in console processing, bus summing and tape saturation aim it at mixing."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://store.harrisonaudio.com/all-products/mixbus-12
+stores: []
+links:
+  - label: Developer
+    url: https://store.harrisonaudio.com/all-products/mixbus-12
+  - label: Support
+    url: https://support.harrisonaudio.com/
+images:
+  - src: /images/tools/harrison-mixbus/ui-1.webp
+    alt: "Mixbus mixer with knob-per-function channel strips"
+    source: "Image: Harrison Audio"
+    permission: "official site, https://store.harrisonaudio.com/all-products/mixbus-12 (image hosted on solidstatelogic.com, Mixbus 11 feature shot), downloaded 2026-12-07"
+  - src: /images/tools/harrison-mixbus/ui-2.webp
+    alt: "Mixbus focus channel strip with Harrison EQ"
+    source: "Image: Harrison Audio"
+    permission: "official site, https://store.harrisonaudio.com/all-products/mixbus-12 (image hosted on solidstatelogic.com, Mixbus 11 feature shot), downloaded 2026-12-07"
+  - src: /images/tools/harrison-mixbus/ui-3.webp
+    alt: "Mixbus MIDI editor"
+    source: "Image: Harrison Audio"
+    permission: "official site, https://store.harrisonaudio.com/all-products/mixbus-12 (image hosted on solidstatelogic.com, Mixbus 11 feature shot), downloaded 2026-12-07"
+demos:
+  - title: "What's New in Mixbus 12.1"
+    youtube_id: "WpB_Ng6CMvI"
+    source: "Harrison Audio (YouTube)"
+    official: true
+  - title: "Mixbus 12 Is Clean"
+    youtube_id: "ojVAJd3u2PQ"
+    source: "Dawn Shift Audio (YouTube)"
+    official: false
+  - title: "Taking Harrison Mixbus 12 PRO For a Spin"
+    youtube_id: "7rRoffr4Dqc"
+    source: "Vigilante Stylez (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Harrison Mixbus 11"
+    url: https://www.soundonsound.com/reviews/harrison-mixbus-11
+    note: "Full review of the previous version."
+  - outlet: "Gearnews"
+    title: "Harrison Mixbus"
+    url: https://www.gearnews.com/harrison-audio-mixbus/
+    note: "Overview of the DAW and its console-style approach."
+community:
+  places:
+    - type: Forum
+      status: unofficial
+      url: https://discourse.ardour.org/
+      note: "Mixbus users post on the Ardour forum (e.g. Mixbus 12 threads)"
+  channels: []
+used_by: []
+---
+
+## Summary
+A DAW laid out like a Harrison analog mixing console: every channel has its own EQ, compressor and bus sends, with tape-style saturation on the mix busses. Underneath it's built on Ardour, so recording, editing and MIDI work like a classic timeline DAW. The Pro edition adds SSL 9000 J channel processing and Dolby Atmos tools; both editions are low-priced and run on Mac, Windows and Linux.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- mixing-focused: new; not in the Workstations feels set.
+
+## Missing / to check
+- Price: the Harrison store showed $29.99 / $99.99 on 7 Dec 2026; retailer launch pages give regular prices of $49.99 / $149.99. Check whether the store price is a sale.
+- last_update: 12.1 date approximated from Harrison's YouTube upload; check the release notes.
+- Images: feature shots from the Mixbus 11 era used on the current store page.
+- Official social channels and forum not confirmed; used-by not found.
+- Reddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Harrison sells it as "The Analog Console Inspired DAW"
+- 2026-12-07 images from the Harrison store page; demos oEmbed-checked
