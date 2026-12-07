@@ -2,10 +2,12 @@
   "note": "Taxonomy v11 (schema v8). `slug` fields are permanent URL segments: change a name freely, change a slug only with a redirect. Counts and card images are computed from listings at build time; `sample_*` fields are legacy placeholders and are ignored by the site.",
   "feels": [
     "aggressive",
+    "audiovisual",
     "automatic",
     "bright",
     "chaotic",
     "cheap-but-special",
+    "cinematic",
     "cold",
     "collaborative",
     "dark",
