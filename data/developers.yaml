@@ -1629,3 +1629,81 @@ alex-bainter:
   about: Musician and web developer who created Generative.fm in 2018 and composes its generators.
   checked: false
   source: https://docs.generative.fm/docs/introduction
+
+hit-n-mix:
+  name: Hit'n'Mix
+  site: https://hitnmix.com/
+  kind: company
+  founded: 2009
+  based: London, UK
+  about: Makes RipX, AI software that separates finished songs into editable notes; a subsidiary of Neuratron Group (PhotoScore, AudioScore).
+  checked: false
+  source: https://hitnmix.com/company-info/
+
+sonic-academy:
+  name: Sonic Academy
+  site: https://www.sonicacademy.com/
+  kind: company
+  about: Music-production tutorial site that also makes the KICK and ANA plug-ins.
+  checked: false
+  source: https://www.kvraudio.com/news/sonic-academy-releases-kick-3-62006
+
+d16-group:
+  name: D16 Group
+  site: https://d16.pl/
+  kind: company
+  about: Plug-in developer known for emulations of classic Roland drum machines and synths, and for the PunchBox kick designer.
+  checked: false
+  source: https://d16.pl/punchbox2
+
+vb-audio:
+  name: VB-Audio
+  site: https://vb-audio.com/
+  kind: indie
+  based: France
+  about: Vincent Burel's company, making virtual audio devices for Windows since 1999, including Voicemeeter and VB-Cable.
+  checked: false
+  source: https://vb-audio.com/
+
+jack-contributors:
+  name: JACK contributors
+  site: https://jackaudio.org/
+  kind: open-source
+  founded: 2002
+  about: Volunteer project behind the JACK sound server, started by Paul Davis; JACK2 led by Stéphane Letz.
+  checked: false
+  source: https://jackaudio.org/
+
+algonaut:
+  name: Algonaut
+  site: https://algonaut.audio/
+  kind: company
+  about: Makes Atlas, a drum sampler that uses AI to map sample libraries by sound.
+  checked: false
+  source: https://www.soundonsound.com/reviews/algonaut-atlas-2
+
+loopmasters:
+  name: Loopmasters
+  site: https://www.loopcloud.com/
+  kind: company
+  about: Sample-pack label behind the Loopcloud subscription library and plug-ins (Loopmasters Ltd).
+  checked: false
+  source: https://www.loopcloud.com/
+
+madrona-labs:
+  name: Madrona Labs
+  site: https://madronalabs.com/
+  kind: indie
+  founded: 2008
+  size: small
+  about: Randy Jones's software instrument company: Aalto, Kaivo, Virta and Sumu.
+  checked: false
+  source: https://madronalabs.com/about
+
+decomposer:
+  name: Decomposer
+  site: https://decomposer.de/
+  kind: indie
+  about: Makes the Sitala drum sampler; the site is run by Directed Edge, Inc.
+  checked: false
+  source: https://decomposer.de/sitala/
