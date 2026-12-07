@@ -1,0 +1,153 @@
+---
+schema_version: 11
+name: "Volcano 3"
+slug: fabfilter-volcano
+developer: FabFilter
+developer_note: "Amsterdam; founded 2002 by Frederik Slijkerman and Floris Klinkert"
+category: effects/eq-filter
+platforms: [macOS, Windows, iOS]
+platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
+formats: [VST3, AU, AAX, CLAP, AUv3]
+price_usd: 149
+price_eur: 129
+price_model: paid
+price_note: "$149 list \u00b7 30-day full trial \u00b7 iPad version $24.99 on the App Store \u00b7 also in FabFilter bundles"
+difficulty: intermediate
+difficulty_reason: "Filter sweeps are instant; routing four filters and building modulation takes time (MusicTech finds modulation sliders fiddly)."
+first_release: "2005-05"
+first_release_confidence: high
+last_update: "2026-04"
+last_update_note: "v3.09 (installer dated April 2026); Volcano 3 launched 18 Nov 2021"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Vintage-style filters with drive and non-linear behaviour."
+  - k: gritty
+    why: "FabFilter itself describes them as gritty and creamy; they self-oscillate."
+  - k: experimental
+    why: "Endless modulation, from rhythmic sweeps to synthesising drums from noise."
+industry_use: staple
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.fabfilter.com/products/volcano-3-filter-plug-in
+stores:
+  - label: App Store (iPad)
+    url: https://apps.apple.com/us/app/fabfilter-volcano-3/id1594574554
+links:
+  - label: Developer
+    url: https://www.fabfilter.com/products/volcano-3-filter-plug-in
+  - label: Manual (PDF)
+    url: https://www.fabfilter.com/downloads/pdf/help/ffvolcano3-manual.pdf
+  - label: Online help
+    url: https://www.fabfilter.com/help/volcano
+images:
+  - src: /images/tools/fabfilter-volcano/ui.webp
+    alt: "Volcano 3 interface"
+    source: "Image: FabFilter"
+    permission: "press kit, https://www.fabfilter.com/press (Volcano 3 press kit), downloaded 2026-12-07; official screenshot of the current version"
+demos:
+  - title: "Introduction to FabFilter Volcano 3"
+    youtube_id: "a94R5T4dSsM"
+    source: "FabFilter (YouTube)"
+    official: true
+  - title: "Synthesizing Kick Drums with FabFilter Volcano 3"
+    youtube_id: "CZ1IznOnroA"
+    source: "FabFilter (YouTube)"
+    official: true
+  - title: "Synthesizing Snare Drums with FabFilter Volcano 3"
+    youtube_id: "IyzXl0urbDU"
+    source: "FabFilter (YouTube)"
+    official: true
+  - title: "Synthesizing Hats and Shakers with FabFilter Volcano 3"
+    youtube_id: "dZAm57M5SuQ"
+    source: "FabFilter (YouTube)"
+    official: true
+  - title: "FabFilter Volcano 3 Review"
+    youtube_id: "-7ptiEdcmpA"
+    source: "This Is Onesto (YouTube)"
+    official: false
+  - title: "Volcano 3 Creative Filter - Silent Knob Tweaking / Walkthrough"
+    youtube_id: "G5AU4Xz1ulo"
+    source: "Gavinski's Tutorials (YouTube)"
+    official: false
+  - title: "Is Volcano 3 the most underrated mixing tools?"
+    youtube_id: "17Purt9SC28"
+    source: "Smart DSP (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicTech"
+    title: "FabFilter Volcano 3 review"
+    url: https://musictech.com/reviews/plug-ins/fabfilter-volcano-3-review/
+    note: "10/10; welcomes the new filter shapes, finds modulation sliders a bit fiddly."
+  - outlet: "gearnews"
+    title: "Fabfilter Volcano 3: new filters, new design, more of the good stuff!"
+    url: https://www.gearnews.com/fabfilter-volcano-3-new-filters-new-design-more-of-the-good-stuff/
+    note: "Launch news (Nov 2021)."
+  - outlet: "Sound On Sound"
+    title: "FabFilter Twin 2 \u2022 Timeless 2 \u2022 Volcano 2"
+    url: https://www.soundonsound.com/reviews/fabfilter-twin-2-timeless-2-volcano-2
+    note: "Older review of the previous generation."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://www.fabfilter.com/forum
+      note: "FabFilter user forum, linked from the site header"
+    - type: Support
+      status: official
+      url: https://www.fabfilter.com/support
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/fabfilter
+    - label: Instagram
+      url: https://www.instagram.com/fabfilter_plugins
+    - label: Facebook
+      url: https://www.facebook.com/fabfilter
+    - label: Bluesky
+      url: https://bsky.app/profile/fabfilter.com
+used_by:
+  - who: "Noisia"
+    what: "Called Volcano 2 their standard filter plugin (FabFilter artist page)."
+    source_url: https://www.fabfilter.com/artists/noisia
+  - who: "Groove Armada"
+    what: "Have used Volcano and Saturn on Groove Armada tracks (FabFilter artist page)."
+    source_url: https://www.fabfilter.com/artists/groove-armada
+  - who: "Celldweller (Klayton)"
+    what: "Uses FabFilter filters including Volcano on his records (FabFilter artist page)."
+    source_url: https://www.fabfilter.com/artists/celldweller
+  - who: "James Hannigan (film and game composer)"
+    what: "Uses Volcano 2 for adding character in his scores (FabFilter artist page)."
+    source_url: https://www.fabfilter.com/artists/james-hannigan
+  - who: "Extrawelt"
+    what: "Use Volcano and Saturn to bring life to sterile sounds (FabFilter artist page)."
+    source_url: https://www.fabfilter.com/artists/extrawelt
+used_by_note: "Entries marked 'FabFilter artist page' come from testimonials published by the developer; several refer to earlier versions."
+---
+
+## Summary
+A creative filter plugin with up to four analog-style filters in flexible routings, each with drive, self-oscillation and many shapes (now including bell, shelf, notch and all-pass). Envelopes, LFOs, XLFOs and envelope followers can modulate everything by drag and drop. It's for filter sweeps, rhythmic movement and sound design; FabFilter even shows it synthesising kicks, snares and hats.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
+- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
+- Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
+- Images: one official press-kit screenshot; product-page feature shots could be added.
+- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under EQ & filter: fabfilter.com lists it as "Volcano 3 filter" under Creative
+- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
