@@ -1,9 +1,9 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, type SliderKey, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
+  emptyState, FULL, GRAD, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
-const GROUP = { runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
+const GROUP = { inst: '#FFB98F', runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
 const tint = (col: string) => `--c:${col}`;
 const OFF = 'color:var(--text-2b);background:var(--chip-off);box-shadow:inset 0 0 0 1px var(--border-3)';
 const X = '<span class="x"><svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg></span>';
@@ -26,6 +26,7 @@ export function initShelf(root: HTMLElement) {
       runs: (el.dataset.runs ?? '').split(','),
       fmt: (el.dataset.fmt ?? '').split(','),
       dev: el.dataset.dev ?? '',
+      inst: (el.dataset.inst ?? '').split(',').filter(Boolean),
       feels: (el.dataset.feels ?? '').split(','),
       tags: (el.dataset.tags ?? '').split(',').filter(Boolean),
     } satisfies RowData,
@@ -55,6 +56,8 @@ export function initShelf(root: HTMLElement) {
   // A developer link carried over from another page only applies if that developer has tools here.
   const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
   s.dev = s.dev.filter((d) => knownDevs.has(d));
+  // Instrument values only apply where the Instrument group is shown (Instruments shelves that mix instruments).
+  s.inst = s.inst.filter((v) => root.querySelector(`button.opt[data-inst="${CSS.escape(v)}"]`));
 
   const set = (next: Partial<FilterState>) => {
     s = { ...s, ...next };
@@ -106,7 +109,7 @@ export function initShelf(root: HTMLElement) {
     // Keyword tags on tool rows act as feel filters too
     for (const b of $$<HTMLButtonElement>('[data-row-feel]')) b.setAttribute('aria-pressed', String(s.feels.includes(b.dataset.rowFeel!)));
     // Checkboxes
-    for (const k of ['runs', 'fmt', 'dev'] as const) {
+    for (const k of ['inst', 'runs', 'fmt', 'dev'] as const) {
       for (const b of $$<HTMLButtonElement>(`button.opt[data-${k}]`)) {
         const on = s[k].includes(b.dataset[k]!);
         b.setAttribute('aria-pressed', String(on));
@@ -139,8 +142,8 @@ export function initShelf(root: HTMLElement) {
     // Active labels
     const box = $<HTMLElement>('[data-active]');
     const labels: string[] = [];
-    const labelOf = (k: 'runs' | 'fmt' | 'dev', v: string) => (k === 'dev' ? devName(v) : RUNS_LABEL[v] ?? v);
-    for (const k of ['runs', 'fmt', 'dev'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(labelOf(k, v))}" style="${tint(GROUP[k])}">${esc(labelOf(k, v))}${X}</button>`);
+    const labelOf = (k: 'inst' | 'runs' | 'fmt' | 'dev', v: string) => (k === 'dev' ? devName(v) : k === 'inst' ? INSTRUMENT_LABEL[v] ?? v : RUNS_LABEL[v] ?? v);
+    for (const k of ['inst', 'runs', 'fmt', 'dev'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(labelOf(k, v))}" style="${tint(GROUP[k])}">${esc(labelOf(k, v))}${X}</button>`);
     for (const k of ['price', 'level', 'released'] as const) {
       const t = rangeText(k, s[k], sym());
       const n = FULL[k][1];
@@ -191,7 +194,7 @@ export function initShelf(root: HTMLElement) {
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
     $<HTMLElement>('[data-empty]').hidden = !((rows.length || cards.length) && shown === 0);
-    const n = s.feels.length + s.tags.length + s.dev.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0) + (rangeText('released', s.released) ? 1 : 0);
+    const n = s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0) + (rangeText('released', s.released) ? 1 : 0);
     $<HTMLElement>('[data-filter-count]').textContent = n ? String(n) : '';
     const sortEl = $<HTMLSelectElement>('[data-sort]');
     if (sortEl) sortEl.value = s.sort;
@@ -204,6 +207,7 @@ export function initShelf(root: HTMLElement) {
     if (t.dataset.feel) return set({ feels: toggle(s.feels, t.dataset.feel) });
     if (t.dataset.tag) return set({ tags: toggle(s.tags, t.dataset.tag) });
     if (t.dataset.rowFeel) return set({ feels: toggle(s.feels, t.dataset.rowFeel) });
+    if (t.dataset.inst) return set({ inst: toggle(s.inst, t.dataset.inst) });
     if (t.dataset.runs) return set({ runs: toggle(s.runs, t.dataset.runs) });
     if (t.dataset.fmt) return set({ fmt: toggle(s.fmt, t.dataset.fmt) });
     if (t.dataset.dev) return set({ dev: toggle(s.dev, t.dataset.dev) });
@@ -217,7 +221,7 @@ export function initShelf(root: HTMLElement) {
       if (k === 'price' || k === 'level' || k === 'released') return set({ [k]: [...FULL[k]] });
       if (k === 'feel') return set({ feels: s.feels.filter((x) => x !== v) });
       if (k === 'tag') return set({ tags: s.tags.filter((x) => x !== v) });
-      if (k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
+      if (k === 'inst' || k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
     }
     if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
     if (t.hasAttribute('data-open-filters')) return sheet(true);

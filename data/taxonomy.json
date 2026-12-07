@@ -1,5 +1,5 @@
 {
-  "note": "Taxonomy v11 (schema v8). `slug` fields are permanent URL segments: change a name freely, change a slug only with a redirect. Counts and card images are computed from listings at build time; `sample_*` fields are legacy placeholders and are ignored by the site.",
+  "note": "Taxonomy v12 (schema v12). `slug` fields are permanent URL segments: change a name freely, change a slug only with a redirect. Counts and card images are computed from listings at build time; `sample_*` fields are legacy placeholders and are ignored by the site.",
   "categories": [
     {
       "key": "ws",
@@ -190,8 +190,8 @@
       "slug": "instruments",
       "name": "Instruments",
       "accent": "#B79CFF",
-      "card_description": "Synths, samplers, drum machines and modelled instruments.",
-      "intro": "Everything that turns MIDI into sound: synths, sample-based instruments, drums, hybrids and experiments. Use Feels to separate the realistic from the characterful.",
+      "card_description": "Synths, samplers, drums and realistic acoustic and electric instruments.",
+      "intro": "Everything that turns MIDI into sound: synths, real instruments, samplers, drums, hybrids and experiments. Use Feels to separate the realistic from the characterful.",
       "hint": "Use Feels to separate the realistic from the characterful.",
       "feels": [
         "warm",
@@ -202,6 +202,7 @@
         "aggressive",
         "vintage",
         "realistic",
+        "ensemble",
         "evolving",
         "lo-fi",
         "experimental",
@@ -222,7 +223,7 @@
             {
               "slug": "analog-style",
               "name": "Analog-style",
-              "description": "Subtractive synths modelled on classic hardware.",
+              "description": "Synths modelled on classic analog hardware, string machines included.",
               "sample_count": 72
             },
             {
@@ -234,7 +235,7 @@
             {
               "slug": "physical-modelling",
               "name": "Physical modelling",
-              "description": "Synths that simulate real vibrating objects.",
+              "description": "Synths built on models of vibrating objects that aren't a specific real instrument: resonators, strings, membranes.",
               "sample_count": 14
             },
             {
@@ -261,14 +262,67 @@
           ]
         },
         {
+          "slug": "real-instruments",
+          "name": "Real instruments",
+          "description": "Realistic pianos, organs, strings, winds, percussion and voices, sampled or modelled.",
+          "intro": "Instruments whose goal is to sound and play like the real thing, whether they're built from recordings, physical models or both. Drum kits stay in Drums & percussion.",
+          "sub_shelves": [
+            {
+              "slug": "keys",
+              "name": "Keys",
+              "description": "Pianos, electric pianos, organs and other keyboards.",
+              "sample_count": 27
+            },
+            {
+              "slug": "strings",
+              "name": "Strings",
+              "description": "Bowed strings, harp, guitars and basses.",
+              "sample_count": 30
+            },
+            {
+              "slug": "winds",
+              "name": "Winds",
+              "description": "Woodwinds and brass.",
+              "sample_count": 14
+            },
+            {
+              "slug": "percussion",
+              "name": "Percussion",
+              "description": "Mallets, timpani, orchestral and hand percussion. Drum kits are in Drums & percussion.",
+              "sample_count": 8
+            },
+            {
+              "slug": "voices",
+              "name": "Voices",
+              "description": "Solo voices and choirs.",
+              "sample_count": 9
+            }
+          ],
+          "sample_count": 88,
+          "sample_top_products": [
+            {
+              "name": "Keyscape",
+              "dev": "Spectrasonics"
+            },
+            {
+              "name": "Pianoteq",
+              "dev": "Modartt"
+            },
+            {
+              "name": "BBC Symphony Orchestra",
+              "dev": "Spitfire Audio"
+            }
+          ]
+        },
+        {
           "slug": "sample-based",
           "name": "Sample-based",
-          "description": "Instruments built on recorded audio.",
+          "description": "Instruments for playing and reshaping recorded audio.",
           "sub_shelves": [
             {
               "slug": "samplers",
               "name": "Samplers",
-              "description": "Play and mangle your own samples.",
+              "description": "Play and mangle your own samples, vocal chops and phrases included.",
               "sample_count": 34
             },
             {
@@ -276,45 +330,21 @@
               "name": "Granular",
               "description": "Instruments that rebuild recorded audio from tiny grains.",
               "sample_count": 12
-            },
-            {
-              "slug": "pianos-keys",
-              "name": "Pianos & keys",
-              "description": "Sampled pianos, electric pianos and organs.",
-              "sample_count": 27
-            },
-            {
-              "slug": "orchestral",
-              "name": "Orchestral",
-              "description": "Strings, brass, woodwinds and ensembles.",
-              "sample_count": 31
-            },
-            {
-              "slug": "guitars-bass",
-              "name": "Guitars & bass",
-              "description": "Sampled guitars and basses.",
-              "sample_count": 15
-            },
-            {
-              "slug": "vocals-choirs",
-              "name": "Vocals & choirs",
-              "description": "Sampled voices, choirs and vocal phrases.",
-              "sample_count": 9
             }
           ],
-          "sample_count": 116,
+          "sample_count": 46,
           "sample_top_products": [
             {
               "name": "Kontakt",
               "dev": "Native Instruments"
             },
             {
-              "name": "Keyscape",
-              "dev": "Spectrasonics"
+              "name": "Sampler",
+              "dev": "Ableton"
             },
             {
-              "name": "LABS",
-              "dev": "Spitfire"
+              "name": "Portal",
+              "dev": "Output"
             }
           ]
         },
@@ -361,7 +391,7 @@
         {
           "slug": "hybrid",
           "name": "Hybrid",
-          "description": "Instruments that combine samples and synthesis.",
+          "description": "Instruments that combine samples and synthesis into new sounds.",
           "sub_shelves": [],
           "sample_count": 11,
           "sample_top_products": [

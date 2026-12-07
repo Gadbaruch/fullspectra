@@ -65,7 +65,7 @@ export function tagsOf(d: Listing['data']): string[] {
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, feels: [] as string[] };
+  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, feels: [] as string[] };
 }
 
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;

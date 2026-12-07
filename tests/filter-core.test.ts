@@ -37,6 +37,15 @@ describe('matches', () => {
     expect(st('tag=ai,shiny').tags).toEqual(['ai']);
     expect(serializeState(st('feel=warm&tag=ai,emulation'))).toBe('feel=warm&tag=ai,emulation');
   });
+  it('instruments widen (OR), unknown values are dropped', () => {
+    const p = { ...row, inst: ['piano'] };
+    expect(matches(p, st('inst=piano,organ'))).toBe(true);
+    expect(matches(p, st('inst=organ'))).toBe(false);
+    expect(matches(row, st('inst=piano'))).toBe(false);
+    expect(st('inst=organ,kazoo').inst).toEqual(['organ']);
+    expect(serializeState(st('feel=warm&inst=piano,organ'))).toBe('feel=warm&inst=piano,organ');
+    expect(anyActive(st('inst=piano'))).toBe(true);
+  });
   it('developers widen (OR) and need a slug', () => {
     const d = { ...row, dev: 'valhalla-dsp' };
     expect(matches(d, st('dev=u-he,valhalla-dsp'))).toBe(true);

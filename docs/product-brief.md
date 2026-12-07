@@ -74,13 +74,14 @@ See `docs/design-spec.md` for tokens and components. Summary:
 - Below, main column: **Why these keywords** · **Demos** (video slots) · **Mentions** (source, headline, our one-liner) · **Community** (tiles for Discord / forum / subreddit etc., official ones outlined in mint, "none found" greyed; official channels; Reddit sentiment) · **Used by** (sourced only).
 - Side column: **Alternatives** (same shelf) · **Related** (other categories, shared keywords) · **Links** · **Curation** (curator badge, reality check, disclosure note).
 
-## Taxonomy (v11, schema v7)
+## Taxonomy (v12, schema v12)
 Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "what is it"; feels answer "what is it like".** A third level is added only where a shelf would otherwise hold more than ~40 tools.
 
 1. **Workstations:** Full DAWs · New & experimental · Browser DAWs · Plugin hosts · Grooveboxes · Live & looping · Modular & patching (visual patchers: Max, Pure Data, VCV Rack).
 2. **Instruments:**
    - **Synths:** Wavetable · Analog-style · FM & additive · Physical modelling · Modular synths
-   - **Sample-based:** Samplers · Granular · Pianos & keys · Orchestral · Guitars & bass · Vocals & choirs
+   - **Real instruments:** Keys · Strings · Winds · Percussion · Voices. Tools that aim to reproduce an acoustic or electromechanical instrument realistically, sampled or modelled. Split by an Instrument filter (piano, organ, bowed strings, brass…); a 4th level only past ~40 tools per type.
+   - **Sample-based:** Samplers · Granular
    - **Drums & percussion:** Drum kits · Drum samplers · Drum synths
    - **Hybrid** (samples + synthesis)
    - **Experimental:** sound generation outside conventional synthesis (neural/AI instruments, stranger methods). Defined by method, not mood.
@@ -91,6 +92,7 @@ Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "wha
 
 Placement rules:
 - **Web is a platform, not a category** ("Web browser" in Runs on).
+- **Real instruments** is by goal, not technique: realism as the developer describes it. Synth emulations stay in Synths, blends of recorded instruments and synthesis in Hybrid, drum kits in Drums & percussion.
 - **Code** holds things you write, run or build on. A finished app goes in its functional category even if AI-powered. A **playable AI instrument** goes in Instruments › Experimental; a **raw model** goes in Code › AI music models.
 - Out of scope: patches/devices for Max, Max for Live, Pure Data, Reaktor, VCV Rack; sample and preset packs; hardware firmware.
 

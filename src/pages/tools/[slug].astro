@@ -21,7 +21,7 @@ const summary = summaryOf(item);
 const all = await getListings();
 
 // Alternatives / related
-const rel = (e: Listing) => ({ slug: e.data.slug, name: e.data.name, category: e.data.category, keywords: e.data.keywords.map((k) => k.k), fixture: e.data.fixture, rank: e.data.rank, e });
+const rel = (e: Listing) => ({ slug: e.data.slug, name: e.data.name, category: e.data.category, keywords: e.data.keywords.map((k) => k.k), instrument: e.data.instrument, fixture: e.data.fixture, rank: e.data.rank, e });
 const me = rel(item);
 const pool = all.map(rel);
 const alts = alternatives(me, pool);

@@ -14,7 +14,7 @@ const d = item.data;
 const img = d.images[0];
 ---
 <div class="row"
-  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)}>
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
     <div class="row-head">
