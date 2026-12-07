@@ -106,6 +106,12 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “Meticulously recorded to allow for smooth and expressive transitions between notes, emulating the natural way a violinist shifts from one note to another without breaks. (1st Violins page; the range sells string, woodwind and percussion sections, no brass found on 7 Dec 2026)”
+- v12 instrument: bowed-strings, woodwind, percussion.
+- New keyword: ensemble.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

@@ -120,6 +120,10 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/sample-based/samplers.
+- Reason: the old Orchestral shelf is gone.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

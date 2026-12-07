@@ -104,6 +104,11 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/vocals-choirs → instruments/real-instruments/voices.
+- No sentence on the official product page says plainly that the aim is a realistic instrument (closest is “a choir that captures the breathtaking range of our most personal musical instrument”; spitfireaudio.com, checked 7 Dec 2026). Gad to confirm Real instruments or move to Hybrid.
+- v12 instrument: choir.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

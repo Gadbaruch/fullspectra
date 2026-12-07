@@ -93,6 +93,12 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
+- No sentence on the official product page says plainly that the aim is a realistic instrument (closest is “The natural sounds of the players and their instruments captured during a performance.”; spitfireaudio.com, checked 7 Dec 2026). Gad to confirm Real instruments or move to Hybrid.
+- v12 instrument: bowed-strings, woodwind, piano, guitar.
+- New keyword: ensemble.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

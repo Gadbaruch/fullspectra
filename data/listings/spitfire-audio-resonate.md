@@ -91,6 +91,11 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/drums-percussion/drum-kits → instruments/experimental.
+- Reason: resonance textures, not a realism goal.
+- v12 instrument: percussion.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

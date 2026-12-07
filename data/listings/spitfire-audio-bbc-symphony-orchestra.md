@@ -132,6 +132,12 @@ A complete symphony orchestra (strings, brass, woodwinds, percussion) recorded w
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/real-instruments/strings.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “a staggering 1,000,000+ samples at your fingertips, sounding exactly as they would if you had the orchestra in the room (Professional page)”
+- v12 instrument: bowed-strings, plucked-strings, woodwind, brass, percussion, other-keys.
+- New keyword: ensemble.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

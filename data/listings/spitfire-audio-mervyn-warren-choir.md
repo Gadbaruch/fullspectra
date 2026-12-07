@@ -100,6 +100,11 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/vocals-choirs → instruments/real-instruments/voices.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
+- v12 instrument: choir.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 

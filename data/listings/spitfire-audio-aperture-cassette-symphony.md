@@ -91,6 +91,11 @@ The Aperture orchestra (solo players up to full symphony) resampled through 200 
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 move: instruments/sample-based/orchestral → instruments/hybrid.
+- Reason: orchestra resampled through cassette players.
+- v12 instrument: bowed-strings, brass, woodwind, percussion.
+
 ## Pending keywords
 (none: all keywords are from the category feels set)
 
