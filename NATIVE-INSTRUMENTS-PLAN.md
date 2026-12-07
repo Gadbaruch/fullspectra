@@ -82,7 +82,14 @@ Roughly 90 NI-made Kontakt instruments, many in near-identical families. Propose
 - World: Spotlight Collection (7).
 
 ## Progress
-- [ ] Batch 1 platforms
-- [ ] Batch 2 instruments
-- [ ] Batch 3 effects
-- [ ] Build passes
+- [x] Batch 1 platforms: 6 listings (c6f24fc)
+- [x] Batch 2 instruments: 19 listings (201bd8f)
+- [x] Batch 3 effects: 27 listings (6c88b0d)
+- [x] Build passes, no warnings on NI listings (7 Dec 2026)
+
+### Changes from the tables above (decided while drafting)
+- Massive filed under Wavetable (oscillators are wavetables; NI also says "virtual-analog").
+- Freak filed under Effects › Modulation (ring mod / frequency shifter), not by pack.
+- Skipped: Enhanced EQ, Passive EQ, Vari Comp (Premium Tube Series no longer on the store, 7 Dec 2026).
+- Added: Kolor and Tape Wobble ($19 Guitar Rig 7 spin-offs, still sold).
+- Not drafted: ~90 NI Kontakt instruments (waiting on the family question).
