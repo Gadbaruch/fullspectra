@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.sononym.net/
 stores: []
 links:
@@ -128,3 +129,4 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Sample management: sononym.net calls it "a sample browser and manager"
 - 2026-12-07 images from the official press area; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

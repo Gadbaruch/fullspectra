@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.virtuoso-vr.com/
 stores:
   - label: "Meta Quest"
@@ -124,3 +125,4 @@ A VR music sandbox with seven instruments invented for virtual reality: floating
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: the developer calls it "your own virtual music stage" and a "VR musical sandbox"
 - 2026-12-07 images from the Steam store page; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

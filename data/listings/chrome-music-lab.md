@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://musiclab.chromeexperiments.com/
 stores: []
 links:
@@ -99,3 +100,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Musical toys: the site calls itself "a website that makes learning music more accessible through fun, hands-on experiments"
 - 2026-12-07 image from musiclab.chromeexperiments.com; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

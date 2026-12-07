@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.olympianoiseco.com/apps/patterning/
 stores:
   - label: "App Store"
@@ -123,3 +124,4 @@ A drum machine where each track is a ring on a circle instead of a row on a grid
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: the developer calls it a "circular drum machine" with song mode, sampler and effects
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

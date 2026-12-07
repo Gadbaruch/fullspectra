@@ -32,10 +32,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://soundparticles.com/products/soundparticles/overview
 stores: []
 links:
@@ -113,3 +114,4 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under New & experimental: soundparticles.com calls Sound Particles 3 "a standalone immersive audio workstation powered by a 3D engine and a particle system"
 - 2026-12-07 images from soundparticles.com (read in the browser pane); demos oEmbed-checked (all from the official channel)
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

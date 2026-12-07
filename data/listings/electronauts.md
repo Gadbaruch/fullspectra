@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://survios.com/studio/game/electronauts/
 stores:
   - label: "Steam"
@@ -116,3 +117,4 @@ A VR music game where you remix real tracks from a floating stage. Song stems be
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: Steam/Meta copy calls it a VR-exclusive "interactive sonic environment" to DJ, remix and perform
 - 2026-12-07 images from the Steam store page; demos oEmbed-checked (one 403 dropped)
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)

@@ -30,10 +30,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://loopypro.com/
 stores:
   - label: "App Store"
@@ -136,3 +137,4 @@ A live looper for iPhone and iPad that grows into a whole performance studio. Yo
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Live & looping: loopypro.com calls it "Live looper. Boundless DAW" and a "flexible live music studio"
 - 2026-12-07 images from the App Store page; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
