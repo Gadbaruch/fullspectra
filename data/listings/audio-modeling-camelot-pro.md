@@ -1,16 +1,17 @@
 ---
 schema_version: 12
-name: "Camelot Pro"
+name: "Camelot"
 slug: audio-modeling-camelot-pro
 developer: Audio Modeling
 developer_note: "Italy; also makes the SWAM instruments"
 category: workstations/plugin-hosts
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS, Windows and iPad (per release notes and retailer listings) · plugin host, mixer, set lists, score reader, backing tracks and MIDI routing"
+platforms_note: "macOS 10.14–27 (hosts AU, VST, VST3) · Windows 10/11 (hosts VST, VST3) · iPad, iOS 11+ (hosts AUv3), sold on the App Store as Camelot Pro"
 formats: [Standalone]
-price_usd: 139
+price_usd: 149
+price_eur: 149
 price_model: paid
-price_note: "$139 at retailers (Audio Modeling's own product page was not reachable) · a free version limited to 10 items has been offered"
+price_note: "$149 / €149 on audiomodeling.com for Mac and Windows (7 Dec 2026), taxes included, 15-day trial · iPad app $29.99 on the US App Store"
 difficulty: intermediate
 difficulty_reason: "An all-in-one live workstation; set lists and layers are approachable, but there's a lot to configure."
 first_release: "2018"
@@ -33,7 +34,9 @@ backfill_review: none
 curator: Gad
 approved_by: []
 url: https://audiomodeling.com/products/camelot
-stores: []
+stores:
+  - label: "App Store (iPad)"
+    url: https://apps.apple.com/us/app/camelot-pro/id1326331127
 links:
   - label: "Developer"
     url: https://audiomodeling.com/products/camelot
@@ -77,8 +80,10 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - live-performance: new (see Gig Performer).
 
 ## Missing / to check
-- **Official product page found (7 Dec 2026, in a browser): https://audiomodeling.com/products/camelot.** It names the product "Camelot" (not "Camelot Pro"), lists €149 with a 15-day trial, macOS 10.14–27 (AU, VST, VST3), Windows 10/11 (VST, VST3) and iPad (AUv3, iOS 11+). The iPad App Store app is still called "Camelot Pro" ($29.99 US, seller Audio Modeling Srl). Recheck name, price and features against this page; they still come from retailers.
-- iPad app not found in a US App Store search; confirm platforms.
+- Name and price from the official product page (https://audiomodeling.com/products/camelot, read in a browser 7 Dec 2026): it calls the product "Camelot" and shows $149 / €149 with a 15-day trial. Earlier drafts used "Camelot Pro" and $139 from retailers. The iPad app is still called "Camelot Pro" on the App Store ($29.99 US, seller Audio Modeling Srl, lookup API).
+- Slug kept as audio-modeling-camelot-pro so image paths don't change; rename to audio-modeling-camelot at review if wanted.
+- Removed the earlier claim of a free version limited to 10 items: not on the official page.
+- Release-notes link still says "camelot-pro"; feature list now matches the official page.
 - Images: three iPad screenshots (v2.1) from the App Store listing. The official product page only has icons and an illustration.
 - first_release not verified. Used by: none found.
 - Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
@@ -88,3 +93,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: retailers describe it as "Live Performance Workstation Software" with a plug-in host
 - 2026-12-07 demos oEmbed-checked; no images
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
+- 2026-12-07 name changed to Camelot and price set to $149 / €149 from the official product page; App Store added as the iPad store
