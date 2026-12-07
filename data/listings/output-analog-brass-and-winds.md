@@ -29,7 +29,7 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: approved
+status: rejected
 backfill_review: none
 curator: Gad
 approved_by: [Gad]
@@ -129,3 +129,4 @@ A Kontakt instrument that fuses an 18-piece brass section, an 18-piece wind sect
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('supercharging orchestral sounds with legendary synths'); same precedent as Arturia Augmented BRASS
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead
