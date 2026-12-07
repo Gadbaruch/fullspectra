@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-eric-whitacre-eternity/hero.webp
-    alt: "Eric Whitacre Eternity product artwork"
+  - src: /images/tools/spitfire-audio-eric-whitacre-eternity/interface.webp
+    alt: "Eric Whitacre Eternity interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-eternity, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-eternity (EW_Eternity_GUI_dual-layer.png), downloaded 2026-12-07"
 demos:
   - title: "Eric Whitacre Eternity Walkthrough with Eric Whitacre and Paul Thomson"
     youtube_id: "s7SfZyotuQg"

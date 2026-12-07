@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-chateau-piano/hero.webp
-    alt: "Château Piano product artwork"
+  - src: /images/tools/spitfire-audio-chateau-piano/interface.webp
+    alt: "Château Piano interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/chateau-piano, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/chateau-piano (Chateau_GUI.avif), downloaded 2026-12-07"
 demos:
   - title: "Introducing Château Piano by Spitfire Audio"
     youtube_id: "CcZHEGagzjk"

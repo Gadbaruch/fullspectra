@@ -1,0 +1,36 @@
+---
+// A store's current sale, read nightly from the official store (src/lib/prices.ts). List prices stay
+// in the listing; this only adds a line. `chip` = the small tag used in tool rows.
+// Both currencies are in the HTML; html[data-cur] shows one. A sale older than its `until` day is
+// hidden by the script in Base.astro, so a page that wasn't rebuilt can't keep a dead sale.
+import { salesOf, saleUntil } from '../lib/sales';
+import { SYMBOL } from '../lib/currency';
+import type { Cur, Sale } from '../lib/prices';
+interface Props { slug: string; chip?: boolean }
+const { slug, chip } = Astro.props;
+const sales = salesOf(slug);
+const money = (cur: Cur, n: number) => `${SYMBOL[cur]}${n % 1 ? n.toFixed(2) : n}`;
+const fmtDay = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const cls = (cur: Cur) => (cur === 'USD' ? 'price-usd' : 'price-eur');
+const entries = (['USD', 'EUR'] as Cur[]).map((cur) => [cur, sales[cur]] as [Cur, Sale | undefined]);
+---
+{entries.some(([, s]) => s) && (chip
+  ? entries.map(([cur, s]) => s && <span class={`sale-chip ${cls(cur)}`} data-sale-until={saleUntil(s.checked)} title={`${money(cur, s.current)} at ${s.store}${s.platform ? ` (${s.platform})` : ''}, list ${money(cur, s.regular)}`}>SALE −{Math.round(s.pct * 100)}%</span>)
+  : entries.map(([cur, s]) => s && (
+      <span class={`sale ${cls(cur)}`} data-sale-until={saleUntil(s.checked)}>
+        On sale{s.platform && ` for ${s.platform}`}: <strong>{money(cur, s.current)}</strong>{' '}<s>{money(cur, s.regular)}</s>{' '}<span class="sale-pct">−{Math.round(s.pct * 100)}%</span>{' '}
+        at <a href={s.url} rel="nofollow noopener" target="_blank">{s.store} ↗</a>{' '}
+        <span class="sale-when mono">checked {fmtDay(s.checked)}</span>
+      </span>
+    )))}
+<style is:global>
+  .sale { display: block; margin-top: 6px; color: #8EEBCB; font-size: 13.5px; }
+  .sale.price-eur, .sale-chip.price-eur, .sale[hidden], .sale-chip[hidden] { display: none; }
+  html[data-cur='EUR'] .sale.price-eur:not([hidden]) { display: block; }
+  html[data-cur='EUR'] .sale-chip.price-eur:not([hidden]) { display: inline-block; }
+  .sale strong { font-weight: 600; }
+  .sale s { color: #858EA0; }
+  .sale a { color: inherit; }
+  .sale-when { margin-left: 8px; font-size: 10px; letter-spacing: .5px; color: #7C8597; }
+  .sale-chip { display: inline-block; margin-top: 4px; padding: 2px 6px; border-radius: 3px; font-family: var(--mono); font-size: 10px; letter-spacing: .6px; color: #0C0F14; background: #8EEBCB; }
+</style>

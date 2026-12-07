@@ -44,10 +44,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-bbc-symphony-orchestra-piano/hero.webp
-    alt: "BBC Symphony Orchestra Piano product artwork"
+  - src: /images/tools/spitfire-audio-bbc-symphony-orchestra-piano/interface.webp
+    alt: "BBC Symphony Orchestra Piano interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-core, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/bbc-symphony-orchestra-piano-core (smc0575_gui.png), downloaded 2026-12-07"
 demos:
   - title: "NEW: BBC Symphony Orchestra Piano Walkthrough"
     youtube_id: "5NJS4ahbEUo"

@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-resonate/hero.webp
-    alt: "Resonate product artwork"
+  - src: /images/tools/spitfire-audio-resonate/interface.webp
+    alt: "Resonate interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/resonate, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/resonate (ResonateEvoGridUI1.png), downloaded 2026-12-07"
 demos:
   - title: "OUT NOW: Resonate — The End Of Sound"
     youtube_id: "5PP8Q-_VTus"

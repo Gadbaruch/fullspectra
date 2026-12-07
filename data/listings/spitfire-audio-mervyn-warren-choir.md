@@ -43,10 +43,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-mervyn-warren-choir/hero.webp
-    alt: "Mervyn Warren Choir product artwork"
+  - src: /images/tools/spitfire-audio-mervyn-warren-choir/interface.webp
+    alt: "Mervyn Warren Choir interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/mervyn-warren-choir, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/mervyn-warren-choir (smc0734_carousel_ui__01.png), downloaded 2026-12-07"
 demos:
   - title: "Introducing: Mervyn Warren Choir | Spitfire Audio"
     youtube_id: "jHqEEo8K_XE"

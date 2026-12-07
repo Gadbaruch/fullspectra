@@ -44,10 +44,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-air-studios-reverb/hero.webp
-    alt: "AIR Studios Reverb product artwork"
+  - src: /images/tools/spitfire-audio-air-studios-reverb/interface.webp
+    alt: "AIR Studios Reverb interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/air-studios-reverb, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/air-studios-reverb (smc0353_UI-Mixer.png), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: AIR Studios Reverb"
     youtube_id: "52VZ2p4yEJ0"

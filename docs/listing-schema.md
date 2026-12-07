@@ -211,6 +211,20 @@ Listing status (v12):
 - Check existing listings (judgement): any listing that only runs inside one product (e.g. Reaktor ensembles such as Reaktor Spark / Prism, Kontakt-only libraries) → flag in Missing as out of scope and ask the reviewer whether to reject it and add a link on the host's listing instead.
 - First application: the Ableton batch dropped 12 drafts (Live's built-in devices, Granulator III, Inspired by Nature, Max for Live, Extensions SDK) and added links on `ableton-live`.
 
+### Image addendum — 2026-12-07 — show the product itself (no version bump)
+- Decided by Gad: **product images always show the product itself**: the plugin or app interface (or the hardware for a hardware product). Never cover or box artwork, logos, studio or room photos, artist portraits, lifestyle shots or banners.
+- Take the interface screenshot from the official product page (Spitfire pages name them `GUI`, `UI` or `interface`). If the only interface view sits inside a composite with other photos, crop to the interface and say so in `permission`. A suite or collection shows one of its instruments' interfaces and the `alt` says which one.
+- No interface image on the developer's own or official store pages → keep the current image, add "no official interface image found" to Missing, and recheck at the next refresh. Code tools with no interface (languages, libraries) may show the official editor/playground screenshot, else the logo until one exists.
+- Check existing listings (judgement): any image whose `alt` says artwork, logo, photo or portrait.
+- First application: 34 Spitfire listings moved from cover artwork to interface screenshots. Then Learning Synths (Ableton blog photo cropped to the app on a phone) and ChucK (miniAudicle editor screenshot). Left: Heirloom (no interface image on Spitfire's page), Labs (no image), Cmajor and Glicol (no official screenshot anywhere: site, docs or repos; logos stay under the code-tool exception).
+
+### Shelf addendum — 2026-12-07 — Code › Audio & analysis libraries (no version bump)
+- Decided by Gad: new Code shelf **Audio & analysis libraries** (`code/audio-analysis-libraries`) for libraries you call from code to process or analyse audio outside the browser (Python, C++…), e.g. librosa, Essentia, Pedalboard.
+- Browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks; models stay in AI music models.
+- Check existing listings (judgement): any Code listing that is mainly an audio-processing or analysis library → move here (Backfill to review if approved).
+- First application: Pedalboard, librosa and Essentia (drafts) moved from Plugin & app frameworks.
+- Music-theory libraries (notes, chords, scales; no sound of their own) also go here, in any language, including browser ones: Tonal (draft) moved from Web audio libraries, decided by Gad.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

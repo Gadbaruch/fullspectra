@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-hammers/hero.webp
-    alt: "Hammers product artwork"
+  - src: /images/tools/spitfire-audio-hammers/interface.webp
+    alt: "Hammers interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/hammers, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/hammers (gui_articulations.jpg), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Hammers by Charlie Clouser"
     youtube_id: "HnQanz6FAr0"

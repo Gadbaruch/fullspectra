@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-woodwind-evolutions/hero.webp
-    alt: "Woodwind Evolutions product artwork"
+  - src: /images/tools/spitfire-audio-woodwind-evolutions/interface.webp
+    alt: "Woodwind Evolutions interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/woodwind-evolutions, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/woodwind-evolutions (woods_gridcrop.jpg), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Woodwind Evolutions"
     youtube_id: "DDvo5zjMFdE"

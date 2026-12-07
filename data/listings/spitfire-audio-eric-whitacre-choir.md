@@ -43,10 +43,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-eric-whitacre-choir/hero.webp
-    alt: "Eric Whitacre Choir product artwork"
+  - src: /images/tools/spitfire-audio-eric-whitacre-choir/interface.webp
+    alt: "Eric Whitacre Choir interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-choir, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/eric-whitacre-choir (EricWhitacreChoirGUI.avif), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Eric Whitacre Choir"
     youtube_id: "ca1G-4nMXtg"

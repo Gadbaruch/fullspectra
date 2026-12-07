@@ -45,10 +45,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-abbey-road-orchestra/hero.webp
-    alt: "Abbey Road Orchestra product artwork"
+  - src: /images/tools/spitfire-audio-abbey-road-orchestra/interface.webp
+    alt: "Abbey Road Orchestra interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core (smc0593_UI.avif), downloaded 2026-12-07"
 demos:
   - title: "Abbey Road Orchestra 1st Violins Walkthrough"
     youtube_id: "YkrLRM30gr4"

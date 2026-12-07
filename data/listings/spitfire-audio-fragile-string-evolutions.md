@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-fragile-string-evolutions/hero.webp
-    alt: "Fragile String Evolutions product artwork"
+  - src: /images/tools/spitfire-audio-fragile-string-evolutions/interface.webp
+    alt: "Fragile String Evolutions interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/fragile-string-evolutions, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/fragile-string-evolutions (fragile_gridcrop.jpg), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Fragile String Evolutions"
     youtube_id: "x43dW5bRLM0"

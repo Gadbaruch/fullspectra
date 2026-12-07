@@ -5,7 +5,7 @@ description: "Turn a link to any music software (plugin, DAW, environment, web t
 
 # Fullspectra listing flow
 
-Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, AI models).
+Use this whenever someone sends a link (or product name) to add to **Fullspectra**, the curated music software discovery guide, replies to a draft listing with approval, rejection or changes, or asks to backfill / update past listings. It covers every kind of music software: workstations, instruments, effects (incl. MIDI tools), utilities, toys, and code (live coding, audio languages, frameworks, web audio libraries, audio & analysis libraries, AI models).
 
 **Always read these two project docs first** (the Fullspectra project, named "Plugin Playground" in Claude, via the Projects tool):
 - `claude/product-brief.md`: the category tree, keyword rules, difficulty levels and content rules.
@@ -66,7 +66,7 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
    - Take Discord invites from the developer's **current** site; invites in old press releases often expire. If two invites differ, note it.
    - Include an unofficial community only if it's clearly active and about the product (e.g. a large subreddit), labelled unofficial.
    - Write "none found" per type when nothing turns up. Don't join servers, log in or scrape.
-6. **Images:** take 1–4 current product images from the developer's own site (product page, press/media page) or official store pages (App Store, Steam, Meta…). Never from image search, resellers or fan sites. Prefer a press kit or explicit permission if one exists. Download them to `public/images/tools/<slug>/`, check the screenshot shows the current version, and record `source` (public credit) and `permission` (page URL, date, and official site / press kit / written permission). Remove on request.
+6. **Images:** take 1–4 current product images from the developer's own site (product page, press/media page) or official store pages (App Store, Steam, Meta…). Never from image search, resellers or fan sites. Prefer a press kit or explicit permission if one exists. Download them to `public/images/tools/<slug>/`, check every image shows the product itself (the plugin or app interface, or the hardware; never cover artwork, logos, studio or room photos, portraits or banners; crop a composite to the interface and note it) and that the screenshot shows the current version, and record `source` (public credit) and `permission` (page URL, date, and official site / press kit / written permission). Remove on request.
 7. **Equipboard:** look for the product's Equipboard page; link it if found.
 8. **Famous use (dedicated search, never skip).** A "none found" from one general query is not enough; run every one of these, one query per product (a maker's whole catalogue can share the batch):
    - Sound On Sound: `"<product>"` with allowed_domains soundonsound.com (Inside Track, Talkback, Session Notes).

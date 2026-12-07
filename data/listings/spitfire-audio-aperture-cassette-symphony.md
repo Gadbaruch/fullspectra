@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-aperture-cassette-symphony/hero.webp
-    alt: "Aperture Cassette Symphony product artwork"
+  - src: /images/tools/spitfire-audio-aperture-cassette-symphony/interface.webp
+    alt: "Aperture Cassette Symphony interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/aperture-cassette-symphony, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/aperture-cassette-symphony (UIv2.avif), downloaded 2026-12-07"
 demos:
   - title: "Aperture Cassette Symphony Trailer"
     youtube_id: "yxTElYfOis4"

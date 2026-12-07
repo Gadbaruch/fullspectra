@@ -41,10 +41,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-bt-phobos/hero.webp
-    alt: "BT Phobos product artwork"
+  - src: /images/tools/spitfire-audio-bt-phobos/interface.webp
+    alt: "BT Phobos interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/bt-phobos, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/bt-phobos (smc0073_gui_main.jpg), downloaded 2026-12-07"
 demos:
   - title: "Spitfire Presents: BT Phobos"
     youtube_id: "_wfN0ckP7j8"

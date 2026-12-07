@@ -1,0 +1,576 @@
+{
+  "updated": "2026-12-07T07:20:39.641Z",
+  "listings": {
+    "baby-audio-atoms": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6569241930",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 17.99,
+            "current": 17.99
+          },
+          "EUR": {
+            "regular": 19.99,
+            "current": 19.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/atoms",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 39
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 35
+          }
+        }
+      }
+    ],
+    "baby-audio-ba-1": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6449602868",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 17.99,
+            "current": 17.99
+          },
+          "EUR": {
+            "regular": 19.99,
+            "current": 19.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/ba-1",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 49
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 44
+          }
+        }
+      }
+    ],
+    "baby-audio-comeback-kid": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6446279607",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/comeback-kid-delay-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 69,
+            "current": 29
+          },
+          "EUR": {
+            "regular": 59,
+            "current": 27
+          }
+        }
+      }
+    ],
+    "baby-audio-crystalline": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1609936795",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 5.99,
+            "current": 5.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/crystalline",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 5
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 5
+          }
+        }
+      }
+    ],
+    "baby-audio-grainferno": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/grainferno",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 59
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 49
+          }
+        }
+      }
+    ],
+    "baby-audio-humanoid": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6618145781",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 19.99,
+            "current": 19.99
+          },
+          "EUR": {
+            "regular": 22.99,
+            "current": 22.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/humanoid",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 49
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 44
+          }
+        }
+      }
+    ],
+    "baby-audio-hyperwarp": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/hyperwarp",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 49
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 44
+          }
+        }
+      }
+    ],
+    "baby-audio-i-heart-ny": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/i-heart-ny-parallel-compression-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 39,
+            "current": 19
+          },
+          "EUR": {
+            "regular": 35,
+            "current": 18
+          }
+        }
+      }
+    ],
+    "baby-audio-ihny-2": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1639903928",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/ihny-2",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 39
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 35
+          }
+        }
+      }
+    ],
+    "baby-audio-magic-dice": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1597777029",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "baby-audio-magic-switch": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1604356083",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "baby-audio-parallel-aggressor": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/parallel-aggressor-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 69,
+            "current": 29
+          },
+          "EUR": {
+            "regular": 59,
+            "current": 27
+          }
+        }
+      }
+    ],
+    "baby-audio-pitch-drift": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1659406720",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "baby-audio-smooth-operator-pro": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/smooth-operator-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 59
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 49
+          }
+        }
+      }
+    ],
+    "baby-audio-spaced-out": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/spaced-out-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 29
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 27
+          }
+        }
+      }
+    ],
+    "baby-audio-subculture": [
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/subculture",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 69
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 59
+          }
+        }
+      }
+    ],
+    "baby-audio-super-vhs": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6446288776",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/super-vhs-multi-fx-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 69,
+            "current": 29
+          },
+          "EUR": {
+            "regular": 59,
+            "current": 27
+          }
+        }
+      }
+    ],
+    "baby-audio-taip": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6446287957",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/taip-plugin",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 99,
+            "current": 29
+          },
+          "EUR": {
+            "regular": 89,
+            "current": 27
+          }
+        }
+      }
+    ],
+    "baby-audio-tekno": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6752663225",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 17.99,
+            "current": 17.99
+          },
+          "EUR": {
+            "regular": 19.99,
+            "current": 19.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/tekno",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 59
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 49
+          }
+        }
+      }
+    ],
+    "baby-audio-transit-2": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6753751150",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 19.99,
+            "current": 19.99
+          },
+          "EUR": {
+            "regular": 22.99,
+            "current": 22.99
+          }
+        }
+      },
+      {
+        "source": "fastspring",
+        "store": "babyaud.io",
+        "url": "https://babyaud.io/transit",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 129,
+            "current": 69
+          },
+          "EUR": {
+            "regular": 115,
+            "current": 59
+          }
+        }
+      }
+    ],
+    "baby-audio-warp": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6738417201",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "jambl": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1125826534",
+        "platform": "iOS",
+        "checked": "2026-12-07",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ]
+  }
+}

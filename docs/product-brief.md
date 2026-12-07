@@ -88,7 +88,7 @@ Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "wha
 3. **Effects:** Reverb · Delay · Saturation & distortion · Dynamics · EQ & filter · Modulation · Stereo & imaging · Pitch & vocal · Spectral & granular · Multi-FX · Lo-fi & degrade. (Third level likely later for Saturation, Dynamics, Reverb.)
 4. **Utilities:** Metering & analysis · Routing · Sample management · Plugin managers · Stem separation · Mastering assistants · MIDI tools.
 5. **Toys:** Musical toys · Music games · VR & XR worlds · Generative pieces. Test: if you could realistically make a track with it, it's a tool instead.
-6. **Code:** Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · AI music models.
+6. **Code:** Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · Audio & analysis libraries · AI music models.
 
 Placement rules:
 - **Web is a platform, not a category** ("Web browser" in Runs on).
@@ -119,7 +119,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill researche
 - Keywords never describe quality.
 - Conflicts of interest get a public disclosure line.
 - Third-party content: headline, link, a very short excerpt and our own summary only.
-- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. AI models show their licence.
+- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (its interface, or the hardware), never artwork, logos, studio photos or portraits. AI models show their licence.
 
 ## Listings so far
 - `data/listings/patchworld.md` — approved (disclosure needed: founder is a contributor).

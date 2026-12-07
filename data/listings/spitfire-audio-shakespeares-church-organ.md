@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-shakespeares-church-organ/hero.webp
-    alt: "Shakespeare's Church Organ product artwork"
+  - src: /images/tools/spitfire-audio-shakespeares-church-organ/interface.webp
+    alt: "Shakespeare's Church Organ interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/shakespeares-church-organ, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/shakespeares-church-organ (smc0772_UI.avif), downloaded 2026-12-07"
 demos:
   - title: "Shakespeare's Church Organ & The RSC: Trailer & Walkthrough"
     youtube_id: "bpOcfm2sENU"

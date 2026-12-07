@@ -103,6 +103,7 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- No official interface image found (spitfireaudio.com/products/heirloom, checked 7 Dec 2026): the page shows only cover art, a walkthrough thumbnail and studio photos. Image is cover art until one appears (image rule, 7 Dec 2026).
 - ‘lo-fi’ is our reading of the ‘worn’ sound described by the developer; check.
 - Real instruments: no plain realism sentence on the product page (checked 7 Dec 2026); Gad to confirm the shelf.
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).

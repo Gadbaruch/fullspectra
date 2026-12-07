@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-fractured-strings/hero.webp
-    alt: "Fractured Strings product artwork"
+  - src: /images/tools/spitfire-audio-fractured-strings/interface.webp
+    alt: "Fractured Strings interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/fractured-strings, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/fractured-strings (GUI_cine.png), downloaded 2026-12-07"
 demos:
   - title: "OUT NOW: Fractured Strings - A New Force Of Nature"
     youtube_id: "3nzy3lY5-2E"

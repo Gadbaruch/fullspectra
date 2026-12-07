@@ -42,10 +42,10 @@ links:
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
-  - src: /images/tools/spitfire-audio-symphonic-motions/hero.webp
-    alt: "Spitfire Symphonic Motions product artwork"
+  - src: /images/tools/spitfire-audio-symphonic-motions/interface.webp
+    alt: "Spitfire Symphonic Motions interface"
     source: "Image: Spitfire Audio"
-    permission: "official product page, https://www.spitfireaudio.com/products/spitfire-symphonic-motions, downloaded 2026-12-07"
+    permission: "official product page, https://www.spitfireaudio.com/products/spitfire-symphonic-motions (SymphonicMotionsGUI.png), downloaded 2026-12-07"
 demos:
   - title: "Walkthrough: Spitfire Symphonic Motions"
     youtube_id: "c0KpvEY6Gxc"

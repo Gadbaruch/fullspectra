@@ -41,10 +41,10 @@ links:
   - label: "What's new (Ableton blog)"
     url: https://www.ableton.com/en/blog/new-in-learning-synths-export-to-live-record-your-creations-and-more/
 images:
-  - src: /images/tools/ableton-learning-synths/ui-1.webp
-    alt: "Learning Synths artwork with waveform shapes"
+  - src: /images/tools/ableton-learning-synths/interface.webp
+    alt: "Learning Synths lesson on pulse width modulation, open on a phone"
     source: "Image: Ableton"
-    permission: "official site, https://learningsynths.ableton.com/ (og image), downloaded 2026-12-07"
+    permission: "official site, https://www.ableton.com/en/blog/learn-synthesis-in-your-browser/ (learningsynths_blog_800x400_aw2.jpg), downloaded 2026-12-07; cropped to the phone showing the app"
 demos:
   - title: "Ableton - Learning Synths Online"
     youtube_id: "8mpJ9cJ5CRo"
