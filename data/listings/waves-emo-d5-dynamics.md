@@ -1,0 +1,111 @@
+---
+schema_version: 11
+name: "eMo D5 Dynamics"
+slug: waves-emo-d5-dynamics
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 149
+price_model: paid
+price_note: "List price $149 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: intermediate
+difficulty_reason: "Five processors in one interface, designed for live consoles."
+first_release: "2015"
+first_release_confidence: medium
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: transparent
+    why: "Clean dynamics for stage or studio."
+  - k: cold
+    why: "Utilitarian, precise processing."
+  - k: bright
+    why: "De-esser and compressor for clarity."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/emo-d5-dynamics
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/emo-d5-dynamics
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-emo-d5-dynamics/product-1.webp
+    alt: "eMo D5 Dynamics interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/emo-d5-dynamics.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Waves eMo D5 Dynamics Plugin – In-Depth Tutorial"
+    youtube_id: "VmksJTnqu-Q"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Behind Linkin Park’s Live Mix – the eMo D5 Dynamics Plugin"
+    youtube_id: "mWDgSbDVNpA"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Mixing Linkin Park in the Studio with the eMo D5 Dynamics Plugin"
+    youtube_id: "uYjDqTQfcoU"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "⚡Waves eMo D5 Dynamics⚡ -Revisión en Español-"
+    youtube_id: "QbOuhMlmacI"
+    source: "Alonso Ararat (YouTube)"
+    official: false
+  - title: "eMo D5 Dynamics05"
+    youtube_id: "qy81mjt_M5E"
+    source: "【DTM】【プラグイン紹介】SSS がらくてぃっく すぺぇす (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+Five dynamics processors (gate, leveller, de-esser, compressor and limiter) in one interface, using parallel detection, made for Waves' eMotion LV1 live mixer and usable in the studio. For live and studio engineers who want a complete dynamics chain.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: available by 2015-09 (first web-archive capture of the current waves.com product page); launch news not found
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/dynamics from Waves' official description (Waves lists it under 'Compressors')

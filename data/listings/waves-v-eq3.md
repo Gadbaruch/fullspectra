@@ -1,0 +1,105 @@
+---
+schema_version: 11
+name: "V-EQ3"
+slug: waves-v-eq3
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/eq-filter
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 129
+price_model: paid
+price_note: "List price $129 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "Simple vintage-style EQ."
+first_release: "2013"
+first_release_confidence: low
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Rich analogue tone."
+  - k: vintage
+    why: "Combines characteristics of the 1066 and 1073 modules."
+  - k: bright
+    why: "Classic high shelf."
+tags: [emulation]
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/v-eq3
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/v-eq3
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-v-eq3/product-1.webp
+    alt: "V-EQ3 interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/v-eq3-v2.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "You Need This Free EQ Plugin (Neve Emulation) | Waves V-EQ3 Review"
+    youtube_id: "yornKZAYLvQ"
+    source: "Jacob Restituto (YouTube)"
+    official: false
+  - title: "Waves VEQ 3 and VEQ 4 Review"
+    youtube_id: "swp9AViJmTQ"
+    source: "chillcomputerguy (YouTube)"
+    official: false
+  - title: "21. Эквализация клавишных. Waves V-EQ3, SSL EQ [2012 г. Курс Романа Стикса «Сведение аудиозаписей»]"
+    youtube_id: "taiLcZNw1eg"
+    source: "AudioMasterClass 🔊 (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A vintage-style equaliser combining characteristics of the Neve 1066 and 1073 console modules for rich analogue tone. For mixers who want quick, musical console EQ.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- vintage: not in the Effects feels set
+
+## Missing / to check
+- First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year
+- Demos: no official Waves video matched; independent videos only.
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Modeling')
