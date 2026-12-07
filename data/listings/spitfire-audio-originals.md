@@ -129,3 +129,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): shop range ‘Orig!nals’ spans Pianos & Keys, Orchestras, Choir, Drums. Engine: Splice INSTRUMENT per Felt Piano product page.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/sample-based/samplers (the Sample-based instrument shelves are going away)

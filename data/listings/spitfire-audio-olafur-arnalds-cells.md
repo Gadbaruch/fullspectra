@@ -100,3 +100,4 @@ A string orchestra that answers your playing as if the players were in the room:
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: generative string orchestra plus synths. release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (the Sample-based instrument shelves are going away)

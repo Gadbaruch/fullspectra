@@ -94,6 +94,9 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 ## Missing / to check
 - ‘lo-fi’ is our reading of the ‘worn’ sound described by the developer; check.
+- Instrument (v12 field, pending): bowed-strings.
+- Real instruments: find the developer’s realism sentence before re-filing.
+- Pending keyword: ensemble (full-orchestra / ensemble library).
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -101,3 +104,4 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: chamber ensemble (also piano and guitars). release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)

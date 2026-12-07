@@ -4,6 +4,21 @@ Draft listings for Spitfire Audio's current software (branch `claude/listings-sp
 
 Source: spitfireaudio.com product sitemap (199 products on 7 Dec 2026) and the shop's own "Type" filter (Orchestras, Brass, Choir & Vocals, Drums, Experimental, Folk & World, FX, Guitars, Hybrid, Percussion, Pianos & Keys…). LABS lives on labs.spitfireaudio.com.
 
+## Scope change: Kontakt-only libraries dropped (Gad, 7 Dec 2026)
+New single-host rule (product brief, on claude/listings-ableton-225004): never list anything that only works inside one product. Everything that runs only in Kontakt / Kontakt Player was removed; anything with its own Spitfire plug-in or Splice INSTRUMENT stays. 36 listings remain (was 87). The tables below are the original drafting record.
+- Batch 1 removed (18): harp, albion-iceni, albion-iv-uist, albion-legacy, albion-loegria, albion-neo, albion-one, albion-solstice, albion-tundra, chamber-strings, hans-zimmer-percussion, hans-zimmer-piano, lco-strings, lco-textures, solo-strings, studio-orchestra, symphonic-strings-evolutions, symphony-orchestra
+- Batch 2 removed (33, same rule): evo-grid-3, glass-and-steel, goldfinger-percussion, joey-santiago-guitars, ricotti-mallets, sacconi-strings, samuel-sim-chrysalis, sound-dust, union-chapel-organ, alternative-solo-strings, ambient-guitars, aperture-orchestra, bernard-herrmann-composer-toolkit, british-drama-toolkit, contemporary-drama-toolkit, edna-earth, hans-zimmer-drums, hauschka-composer-toolkit, hearth-and-hollow, kepler-orchestra, mg-soft-acoustic-guitar, mg-soft-nylon-guitar, olafur-arnalds-chamber-evolutions, olafur-arnalds-composer-toolkit, olafur-arnalds-evolutions, olafur-arnalds-stratus, orchestral-swarm, percussion-swarm, ronroco, serendipity, symphonic-organ, tape-rooms, the-grange
+- British Drama Toolkit went too (Kontakt Player); its Brass and Reeds add-on uses Spitfire's plug-in and could become its own listing.
+- The artist-collaborations listing now covers only the 16 plug-in / INSTRUMENT libraries.
+- Suggestion for the Native Instruments Kontakt listing (not ours to edit): link to Spitfire's Kontakt libraries there.
+
+## Taxonomy v12 (Gad, 7 Dec 2026): Real instruments
+Paths not changed yet (v12 not on main). Each affected listing keeps its old path and gets a History line "re-file → …" plus the pending `instrument` value in Missing:
+- real-instruments/strings: BBC Symphony Orchestra, Abbey Road One / Two / Orchestra, Appassionata, Hans Zimmer Strings, Symphonic Motions, Fractured Strings, Fragile String Evolutions, Heirloom
+- real-instruments/winds: Woodwind Evolutions · real-instruments/keys: BBC SO Piano, Château Piano, Shakespeare's Church Organ · real-instruments/voices: Eric Whitacre Choir, Mervyn Warren Choir
+- hybrid: Eric Whitacre Contrast, Ólafur Arnalds Cells, Impressionism, Aperture Cassette Symphony, Albion Colossus · samplers: Originals, LABS · experimental: Resonate
+- Developer realism sentence recorded for 6; still to find for the batch 1 orchestral/choir listings and Heirloom.
+
 ## Grouping rules
 - **Editions are one listing.** Discover / Core / Professional (BBCSO, Abbey Road), Essentials / Professional, Solo Violin / Solo Cello inside Solo Strings: one listing per instrument, editions and prices in `price_note`.
 - **Series sold as separate section libraries are one listing** when the parts are one recording project (Abbey Road One volumes, Abbey Road Orchestra sections, Spitfire Studio Orchestra).

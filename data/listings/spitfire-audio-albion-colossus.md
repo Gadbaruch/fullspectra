@@ -113,3 +113,4 @@ Two full orchestras (chamber and symphonic) with heavy guitars, percussion, drum
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: Albion range of all-in-one orchestral libraries (shop range Albions, product description). Engine: dedicated plug-in (unlike the other Albions).
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (the Sample-based instrument shelves are going away)

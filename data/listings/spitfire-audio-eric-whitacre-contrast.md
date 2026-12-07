@@ -100,3 +100,4 @@ A choir pushed to extremes: 245 techniques sung by 19 singers at AIR Studios, la
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: experimental choir textures, companion to Eric Whitacre Choir. release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (the Sample-based instrument shelves are going away)

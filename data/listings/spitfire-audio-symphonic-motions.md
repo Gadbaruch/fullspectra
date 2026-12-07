@@ -93,6 +93,7 @@ Large string sections playing rebowed movements and tempo-locked rhythms, combin
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Instrument (v12 field, pending): bowed-strings.
 - Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -100,3 +101,4 @@ Large string sections playing rebowed movements and tempo-locked rhythms, combin
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: rhythmic string performances. release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer wording: “offering the flexibility to design expressive shorts and intricate rhythmic patterns with ease, enhancing the realism of your scores”

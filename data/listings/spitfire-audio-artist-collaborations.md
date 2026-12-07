@@ -6,11 +6,11 @@ developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/experimental
 platforms: [macOS, Windows]
-platforms_note: "Mostly Spitfire Audio plug-in; Estática runs in Splice INSTRUMENT; Feathered Flute, Afterglow, Soft String Textures, GAZE, Crystal Bowls and The Shoe Factory run in Kontakt / free Kontakt Player. All installed with the Spitfire Audio app · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+platforms_note: "Spitfire Audio plug-in; Estática runs in Splice INSTRUMENT. Installed with the Spitfire Audio app · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
 price_usd: 29
 price_model: paid
-price_note: "Most $29; BlankFor.ms Tape Synths and Fink Signatures $49; Kontakt Player ones $49–99 (spitfireaudio.com, 7 Dec 2026)"
+price_note: "Most $29; BlankFor.ms Tape Synths and Fink Signatures $49 (spitfireaudio.com, 7 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Small preset-based instruments with a few macro controls."
 first_release: "2020-11"
@@ -45,8 +45,6 @@ links:
     url: https://www.spitfireaudio.com/products/fink-signatures
   - label: "Estática"
     url: https://www.spitfireaudio.com/products/estatica
-  - label: "Aska Matsumiya — Crystal Bowls"
-    url: https://www.spitfireaudio.com/products/aska-matsumiya-crystal-bowls
   - label: Support
     url: https://support.spitfireaudio.com/
 images:
@@ -73,10 +71,6 @@ demos:
     official: true
   - title: "Walkthrough: Fink Signatures"
     youtube_id: "95ZZGf48SIA"
-    source: "Spitfire Audio (YouTube)"
-    official: true
-  - title: "OUT NOW: Aska Matsumiya — Crystal Bowls"
-    youtube_id: "T82swgKynfQ"
     source: "Spitfire Audio (YouTube)"
     official: true
   - title: "My new software instrument with @spitfireaudiollp made from vintage test equipment"
@@ -107,7 +101,7 @@ used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborator
 ---
 
 ## Summary
-Small, low-cost libraries made with individual artists. Mostly $29–49 in Spitfire’s plug-in: Hainbach (Landfill Totems), Lea Bertucci (Acoustic Shadows, Xtended Vox), Darkstar (Haunted House), Alex Epton (Entropy), Alev Lenz (3), Raven Bush (Moonglades), Nok Cultural Ensemble (Tape Percussion), GAIKA (War Island), Yair Elazar Glotman (Speculative Memories), Henrietta Smith-Rolla (Spectrum), Oliver Patrice Weder (OPW, The Pool Project), Trinz (Colours PST), BlankFor.ms (Tape Synths), Fink (Signatures), and Mabe Fratti and Concepción Huerta (Estática). A few run in Kontakt Player at $49–99: Jon Meyer (The Feathered Flute), Fred Poirier (Afterglow), Dan Keen (Soft String Textures), Skyscapeparadise (GAZE), Aska Matsumiya (Crystal Bowls) and Oliver Patrice Weder (The Shoe Factory).
+Small, low-cost libraries made with individual artists, $29–49 each in Spitfire’s plug-in: Hainbach (Landfill Totems), Lea Bertucci (Acoustic Shadows, Xtended Vox), Darkstar (Haunted House), Alex Epton (Entropy), Alev Lenz (3), Raven Bush (Moonglades), Nok Cultural Ensemble (Tape Percussion), GAIKA (War Island), Yair Elazar Glotman (Speculative Memories), Henrietta Smith-Rolla (Spectrum), Oliver Patrice Weder (OPW, The Pool Project), Trinz (Colours PST), BlankFor.ms (Tape Synths), Fink (Signatures), and Mabe Fratti and Concepción Huerta (Estática).
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -115,12 +109,12 @@ Small, low-cost libraries made with individual artists. Mostly $29–49 in Spitf
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Grouping and listing name are ours; Gad to decide whether some (e.g. Fink Signatures, Crystal Bowls) deserve their own listings.
+- Grouping and listing name are ours; Gad to decide whether some (e.g. Fink Signatures) deserve their own listings.
 - Hero image is Hainbach — Landfill Totems’ artwork.
-- Demos: 6 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Demos: 5 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
 - Conflict of interest: none found.
 
 ## History
-- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: about 22 small artist libraries grouped, like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: 16 small artist libraries grouped (Kontakt-only artist libraries left out under the single-host rule), like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.

@@ -112,6 +112,8 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Instrument (v12 field, pending): bowed-strings.
+- Real instruments: find the developer’s realism sentence before re-filing.
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -119,3 +121,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop types Orchestras/Strings and description. Core and Professional as one listing.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)

@@ -136,3 +136,4 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): mixed free collection of mostly cinematic and acoustic sounds. Engine: Splice INSTRUMENT per splice.com/instrument/labs-instrument.
 - 2026-12-07 Gad: keep the listing as LABS (not Splice INSTRUMENT)
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/sample-based/samplers (the Sample-based instrument shelves are going away)

@@ -89,6 +89,7 @@ The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- Instrument (v12 field, pending): organ.
 - Demos: 2 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -96,3 +97,4 @@ The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: pipe organ. release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/keys; developer wording: “the magnificent and reverent sound of the pipe organ was captured”

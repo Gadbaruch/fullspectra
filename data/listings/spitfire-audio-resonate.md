@@ -100,3 +100,4 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under drum-kits (orchestral percussion; see proposal). release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/experimental (the Sample-based instrument shelves are going away)

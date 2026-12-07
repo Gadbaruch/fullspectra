@@ -103,6 +103,8 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 
 ## Missing / to check
 - Mentions: no review found on SOS / MusicRadar / MusicTech; Sound On Sound’s AIR Studios Reverb review discusses it briefly.
+- Instrument (v12 field, pending): bowed-strings.
+- Real instruments: find the developer’s realism sentence before re-filing.
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -110,3 +112,4 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
