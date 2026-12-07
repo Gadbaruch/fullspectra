@@ -1,10 +1,10 @@
 ---
 schema_version: 8
 fixture: true
-name: "[Music games 3]"
-slug: fixture-toys-music-games-3
+name: "[Musical toys 3]"
+slug: fixture-toys-musical-toys-3
 developer: "[Developer M]"
-category: toys/music-games
+category: toys/musical-toys
 platforms: ["Web","iOS"]
 formats: ["Standalone"]
 price_usd: 499
@@ -30,4 +30,4 @@ featured: false
 ---
 
 ## Summary
-[Fixture. One or two sentences in our words about a music games tool: what it is, what makes it different and who it's for.]
+[Fixture. One or two sentences in our words about a musical toys tool: what it is, what makes it different and who it's for.]

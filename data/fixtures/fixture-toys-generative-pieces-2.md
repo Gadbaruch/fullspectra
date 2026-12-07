@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Generative pieces 2]"
 slug: fixture-toys-generative-pieces-2
-developer: "[Developer U]"
+developer: "[Developer L]"
 category: toys/generative-pieces
-platforms: ["Web","iOS"]
+platforms: ["macOS","Android"]
 formats: ["Standalone"]
-price_usd: 149
-price_model: paid
-difficulty: beginner
+price_usd: 499
+price_model: subscription
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2018-08"
-last_update: "2020"
-added: 2026-04-01
+first_release: "2009-12"
+last_update: "2009"
+added: 2026-12-27
 keywords:
-  - { k: immersive, why: "[Why this keyword fits.]" }
+  - { k: educational, why: "[Why this keyword fits.]" }
   - { k: meditative, why: "[Why this keyword fits.]" }
-  - { k: chaotic, why: "[Why this keyword fits.]" }
+  - { k: social, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

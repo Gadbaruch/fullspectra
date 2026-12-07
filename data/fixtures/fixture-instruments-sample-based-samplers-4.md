@@ -1,10 +1,10 @@
 ---
 schema_version: 8
 fixture: true
-name: "[Modular synths 4]"
-slug: fixture-instruments-synths-modular-synths-4
+name: "[Samplers 4]"
+slug: fixture-instruments-sample-based-samplers-4
 developer: "[Developer P]"
-category: instruments/synths/modular-synths
+category: instruments/sample-based/samplers
 platforms: ["macOS","Windows"]
 formats: ["AAX","AU"]
 price_usd: 69
@@ -31,4 +31,4 @@ featured: false
 ---
 
 ## Summary
-[Fixture. One or two sentences in our words about a modular synths tool: what it is, what makes it different and who it's for.]
+[Fixture. One or two sentences in our words about a samplers tool: what it is, what makes it different and who it's for.]

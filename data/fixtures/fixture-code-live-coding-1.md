@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Live coding 1]"
 slug: fixture-code-live-coding-1
-developer: "[Developer L]"
+developer: "[Developer H]"
 category: code/live-coding
-platforms: ["Linux","Web","Windows","macOS"]
+platforms: ["macOS","Web","Windows","Linux"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: beginner
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-02"
-last_update: "2026"
-added: 2026-02-08
+first_release: "2014-05"
+last_update: "2021"
+added: 2026-02-10
 keywords:
   - { k: high-level, why: "[Why this keyword fits.]" }
-  - { k: low-level, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: real-time, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: low-level, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

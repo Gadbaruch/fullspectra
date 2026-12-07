@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Plugin & app frameworks 1]"
 slug: fixture-code-plugin-app-frameworks-1
-developer: "[Developer T]"
+developer: "[Developer R]"
 category: code/plugin-app-frameworks
-platforms: ["Web"]
+platforms: ["Windows","Web","macOS","Linux"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: beginner
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-12"
-last_update: "2023"
-added: 2026-08-11
+first_release: "2024-01"
+last_update: "2026"
+added: 2026-06-26
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: low-level, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
-  - { k: high-level, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
+  - { k: low-level, why: "[Why this keyword fits.]" }
+  - { k: high-level, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

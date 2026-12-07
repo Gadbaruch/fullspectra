@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Audio languages 2]"
 slug: fixture-code-audio-languages-2
-developer: "[Developer J]"
+developer: "[Developer M]"
 category: code/audio-languages
-platforms: ["macOS","Windows","Linux","Web"]
+platforms: ["Linux","Web"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: beginner
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2009-03"
-last_update: "2014"
-added: 2026-05-08
+first_release: "2010-07"
+last_update: "2013"
+added: 2026-10-03
 keywords:
-  - { k: real-time, why: "[Why this keyword fits.]" }
-  - { k: high-level, why: "[Why this keyword fits.]" }
   - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: live, why: "[Why this keyword fits.]" }
+  - { k: high-level, why: "[Why this keyword fits.]" }
+  - { k: low-level, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

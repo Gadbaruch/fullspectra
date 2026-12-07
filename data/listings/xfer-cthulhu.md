@@ -4,7 +4,7 @@ name: Cthulhu
 slug: xfer-cthulhu
 developer: Xfer Records
 developer_note: "Steve Duda's company, makers of Serum"
-category: effects/midi-tools
+category: utilities/midi-tools
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ · Windows 7 SP1+ · Also VST2 · Logic MIDI FX version installed automatically · AAX needs Pro Tools 11+ · Not supported in Reason (no MIDI out)"
 formats: [VST3, AU, AAX]

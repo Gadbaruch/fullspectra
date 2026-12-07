@@ -3,21 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Web audio libraries 2]"
 slug: fixture-code-web-audio-libraries-2
-developer: "[Developer X]"
+developer: "[Developer S]"
 category: code/web-audio-libraries
 platforms: ["Web"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: expert
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-01"
-last_update: "2023"
-added: 2026-10-27
+first_release: "2015-06"
+last_update: "2019"
+added: 2026-02-08
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: live, why: "[Why this keyword fits.]" }
   - { k: low-level, why: "[Why this keyword fits.]" }
-  - { k: high-level, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

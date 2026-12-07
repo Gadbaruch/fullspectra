@@ -19,7 +19,7 @@ const ctx = { category: c };
     <div class="grid-cards">
       {c.shelves.map((s) => {
         const items = under(all, c, s);
-        return <Card url={href.shelf(c, s)} name={s.name} desc={s.description} count={countLabel(items.length)} tops={topThree(items)} items={items} />;
+        return <Card url={href.shelf(c, s)} name={s.name} desc={s.description} count={countLabel(items.length)} tops={topThree(items)} icon={c.key} shelf={s.slug} items={items} />;
       })}
     </div>
   </ShelfList>

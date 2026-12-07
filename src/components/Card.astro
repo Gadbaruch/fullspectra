@@ -2,16 +2,17 @@
 import { filterData, type Listing } from '../lib/listings';
 import type { CatKey } from '../lib/taxonomy';
 import CategoryIcon from './CategoryIcon.astro';
-interface Props { url: string; name: string; desc: string; count: string; tops: Listing[]; icon?: CatKey; items?: Listing[] }
-const { url, name, desc, count, tops, icon, items } = Astro.props;
-// The strip always has 3 slides so the 7.5s swipe loop stays in step; empty slots show a blank frame.
+import ShelfIcon from './ShelfIcon.astro';
+interface Props { url: string; name: string; desc: string; count: string; tops: Listing[]; icon?: CatKey; shelf?: string; items?: Listing[] }
+const { url, name, desc, count, tops, icon, shelf, items } = Astro.props;
+// The triptych always has 3 slides so the 4.8s loop stays in step; empty slots show a blank frame.
 const slides = [0, 1, 2].map((i) => tops[i]);
 ---
 <a class="card" href={url} data-href={url} data-card={items ? JSON.stringify(items.map(filterData)) : undefined}>
   <span class="media" aria-hidden="true">
-    <span class="strip">
+    <span class="tri">
       {slides.map((t) => (
-        <span class="slide">
+        <span class="tri-slide">
           {t && t.data.images[0] ? (
             <span class="shot shot--img"><img src={t.data.images[0].src} alt="" loading="lazy" /></span>
           ) : t ? (
@@ -25,7 +26,7 @@ const slides = [0, 1, 2].map((i) => tops[i]);
     <span class="dots"><i></i><i></i><i></i></span>
   </span>
   <span style="display:block;padding:16px 18px 18px">
-    <span style="display:flex;align-items:center;gap:10px;font-size:19px;font-weight:300">{icon && <CategoryIcon k={icon} size={18} />}{name}</span>
+    <span style="display:flex;align-items:center;gap:10px;font-size:19px;font-weight:300">{icon && (shelf ? <ShelfIcon k={icon} slug={shelf} size={18} /> : <CategoryIcon k={icon} size={18} />)}{name}</span>
     <span style="display:block;margin-top:6px;font-size:13px;line-height:1.5;color:var(--text-2b)">{desc}</span>
     <span data-card-count style="display:block;margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--text-3b)">{count}</span>
   </span>

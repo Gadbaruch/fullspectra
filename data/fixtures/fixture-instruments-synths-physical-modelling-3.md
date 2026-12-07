@@ -1,10 +1,10 @@
 ---
 schema_version: 8
 fixture: true
-name: "[Granular 3]"
-slug: fixture-instruments-synths-granular-3
+name: "[Physical modelling 3]"
+slug: fixture-instruments-synths-physical-modelling-3
 developer: "[Developer Q]"
-category: instruments/sample-based/granular
+category: instruments/synths/physical-modelling
 platforms: ["iOS"]
 formats: ["VST3","AU","LV2","AAX"]
 price_usd: 0
@@ -29,4 +29,4 @@ featured: false
 ---
 
 ## Summary
-[Fixture. One or two sentences in our words about a granular tool: what it is, what makes it different and who it's for.]
+[Fixture. One or two sentences in our words about a physical modelling tool: what it is, what makes it different and who it's for.]

@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Multi-FX 3]"
 slug: fixture-effects-multi-fx-3
-developer: "[Developer X]"
+developer: "[Developer H]"
 category: effects/multi-fx
-platforms: ["macOS","Windows"]
-formats: ["CLAP","AAX"]
-price_usd: 49
-price_model: subscription
+platforms: ["Linux","Windows"]
+formats: ["VST3","AU"]
+price_usd: 0
+price_model: free
 difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2005-10"
-last_update: "2005"
-added: 2026-12-24
+first_release: "2012-01"
+last_update: "2019"
+added: 2026-09-19
 keywords:
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
   - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

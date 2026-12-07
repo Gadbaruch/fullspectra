@@ -4,7 +4,7 @@ name: Stochas
 slug: stochas
 developer: Surge Synth Team
 developer_note: "Made by Audio Vitamins (UK), open-sourced in 2020 and now maintained by the Surge Synth Team"
-category: effects/midi-tools
+category: utilities/midi-tools
 platforms: [macOS, Windows, Linux]
 platforms_note: "Release builds for macOS, Windows and Linux x86-64 (GitHub)"
 formats: [VST3, AU, Standalone]

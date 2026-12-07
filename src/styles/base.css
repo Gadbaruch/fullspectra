@@ -37,7 +37,8 @@ a.card { color: var(--text); }
 
 .shot--img { padding: 0; overflow: hidden; }
 .shot--img { background: none; box-shadow: none; border-radius: 0; } /* no inner frame: the card is the frame */
-.shot--img img { width: 100%; height: 100%; object-fit: contain; padding: 8px; } /* show screenshots whole */
+.shot--img img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); } /* zoomed in to fill the triptych frames (Gad) */
+.tri-slide .shot { box-shadow: 0 6px 18px rgba(0,0,0,.35), inset 0 0 0 1px var(--border-3); }
 .shot--empty { background: linear-gradient(160deg, var(--p0), var(--p2)); }
 
 .fixture-flag { font-family: var(--mono); font-size: 9px; letter-spacing: 1.5px; color: var(--flag); opacity: .8; }

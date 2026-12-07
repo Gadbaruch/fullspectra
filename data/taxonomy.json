@@ -421,8 +421,8 @@
       "slug": "effects",
       "name": "Effects",
       "accent": "#FF8FC0",
-      "card_description": "Processors for audio and MIDI, from clean to wild.",
-      "intro": "Tools that shape audio or MIDI after it is made, from reverb and saturation to spectral processing and MIDI generators. Clean, coloured and plain strange options sit on the same shelf.",
+      "card_description": "Audio processors, from clean to wild.",
+      "intro": "Tools that shape audio after it is made, from reverb and saturation to spectral processing. Clean, coloured and plain strange options sit on the same shelf.",
       "hint": "Clean, coloured and plain strange options sit on the same shelf.",
       "feels": [
         "cold",
@@ -669,27 +669,6 @@
               "dev": "Aberrant DSP"
             }
           ]
-        },
-        {
-          "slug": "midi-tools",
-          "name": "MIDI tools",
-          "description": "Generators, arpeggiators and chord helpers.",
-          "sub_shelves": [],
-          "sample_count": 31,
-          "sample_top_products": [
-            {
-              "name": "Scaler 2",
-              "dev": "Plugin Boutique"
-            },
-            {
-              "name": "Captain Chords",
-              "dev": "Mixed In Key"
-            },
-            {
-              "name": "Cthulhu",
-              "dev": "Xfer Records"
-            }
-          ]
         }
       ],
       "sample_top_products": [
@@ -712,8 +691,8 @@
       "slug": "utilities",
       "name": "Utilities",
       "accent": "#8EEBCB",
-      "card_description": "Meters, routing, sample tools and stem splitters.",
-      "intro": "The helpers around the music: meters, routing, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
+      "card_description": "Meters, routing, MIDI tools, sample tools and stem splitters.",
+      "intro": "The helpers around the music: meters, routing, MIDI generators and chord helpers, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
       "hint": "Most of these don’t change your sound, they save time.",
       "feels": [
         "minimal",
@@ -847,6 +826,27 @@
             {
               "name": "Master Plan",
               "dev": "Musician on a Mission"
+            }
+          ]
+        },
+        {
+          "slug": "midi-tools",
+          "name": "MIDI tools",
+          "description": "Generators, arpeggiators and chord helpers.",
+          "sub_shelves": [],
+          "sample_count": 31,
+          "sample_top_products": [
+            {
+              "name": "Scaler 2",
+              "dev": "Plugin Boutique"
+            },
+            {
+              "name": "Captain Chords",
+              "dev": "Mixed In Key"
+            },
+            {
+              "name": "Cthulhu",
+              "dev": "Xfer Records"
             }
           ]
         }

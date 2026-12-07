@@ -1,0 +1,61 @@
+---
+// One line icon per first-level shelf, drawn like CategoryIcon (20×20, 1.3 stroke, currentColor,
+// tinted with the category's accent). Unknown slugs fall back to the category icon, so a new
+// shelf in taxonomy.json never renders without one.
+import type { CatKey } from '../lib/taxonomy';
+import CategoryIcon from './CategoryIcon.astro';
+interface Props { k: CatKey; slug: string; size?: number }
+const { k, slug, size = 20 } = Astro.props;
+const col = { ws: '#6FD3FF', in: '#B79CFF', fx: '#FF8FC0', ut: '#8EEBCB', ty: '#F2E28A', co: '#FFB98F' }[k];
+const D: Record<string, string> = {
+  // Workstations
+  'full-daws': '<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 7 H18"/><path d="M4.5 10 H10 M8 12.5 H15 M5 15 H9" stroke-width="2"/>',
+  'new-experimental': '<path d="M10 2 L11.6 8.4 L18 10 L11.6 11.6 L10 18 L8.4 11.6 L2 10 L8.4 8.4 Z"/><path d="M16 2.5 V5.5 M14.5 4 H17.5"/>',
+  'browser-daws': '<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 6.8 H18"/><circle cx="4.4" cy="4.9" r=".5" fill="currentColor"/><circle cx="6.3" cy="4.9" r=".5" fill="currentColor"/><path d="M4 12 H5.5 L7 9 L9 15 L11 10 L12.5 13 L14 11.5 H16"/>',
+  'plugin-hosts': '<rect x="3" y="2.5" width="14" height="15" rx="1.5"/><path d="M3 7.5 H17 M3 12.5 H17"/><circle cx="6" cy="5" r=".8" fill="currentColor"/><circle cx="6" cy="10" r=".8" fill="currentColor"/><circle cx="6" cy="15" r=".8" fill="currentColor"/><path d="M9 5 H14 M9 10 H14 M9 15 H14"/>',
+  'grooveboxes': '<rect x="2.5" y="2.5" width="15" height="15" rx="2"/><rect x="5" y="5" width="4" height="4" rx=".8"/><rect x="11" y="5" width="4" height="4" rx=".8" fill="currentColor"/><rect x="5" y="11" width="4" height="4" rx=".8" fill="currentColor"/><rect x="11" y="11" width="4" height="4" rx=".8"/>',
+  'live-looping': '<path d="M16.5 10 A6.5 6.5 0 1 1 14.6 5.4"/><path d="M15.2 2 V5.8 H11.4"/><circle cx="10" cy="10" r="1.6" fill="currentColor" stroke="none"/>',
+  'modular-patching': '<circle cx="5" cy="5" r="2.2"/><circle cx="15" cy="15" r="2.2"/><circle cx="15" cy="5" r="2.2"/><path d="M5 7.2 C5 14, 9 15, 12.8 15"/><circle cx="5" cy="5" r=".7" fill="currentColor"/><circle cx="15" cy="15" r=".7" fill="currentColor"/>',
+  // Instruments
+  'synths': '<path d="M2 14 L7 5 V14 L12 5 V14 L17 5 V14"/><path d="M2 17 H18"/>',
+  'sample-based': '<path d="M2 10 H3 M5 7 V13 M7.5 4 V16 M10 8 V12 M12.5 5 V15 M15 7.5 V12.5 M17.5 9.5 V10.5"/>',
+  'drums-percussion': '<ellipse cx="10" cy="9" rx="7" ry="2.5"/><path d="M3 9 V15 C3 16.4, 17 16.4, 17 15 V9"/><path d="M6 2.5 L9.5 7.5 M14.5 2.5 L11 7.5"/>',
+  'hybrid': '<path d="M2 10 C3.5 5, 5.5 5, 7 10 S10 15, 10 10"/><path d="M12.5 7 V13 M15 4.5 V15.5 M17.5 8 V12"/>',
+  'experimental': '<circle cx="10" cy="10" r="2"/><ellipse cx="10" cy="10" rx="8" ry="3.2"/><ellipse cx="10" cy="10" rx="8" ry="3.2" transform="rotate(60 10 10)"/><ellipse cx="10" cy="10" rx="8" ry="3.2" transform="rotate(120 10 10)"/>',
+  // Effects
+  'reverb': '<circle cx="4" cy="10" r="1.2" fill="currentColor"/><path d="M7 7 A4 4 0 0 1 7 13 M10 4.5 A7.5 7.5 0 0 1 10 15.5 M13 2 A11 11 0 0 1 13 18" />',
+  'delay': '<circle cx="4" cy="10" r="2.4" fill="currentColor" stroke="none"/><circle cx="9.5" cy="10" r="2"/><circle cx="14" cy="10" r="1.5" opacity=".7"/><circle cx="17.5" cy="10" r="1" opacity=".45"/>',
+  'saturation-distortion': '<path d="M2 10 C3 6, 4 5, 5 5 H8 C9 5, 10 8, 10 10 S11 15, 12 15 H15 C16 15, 17 14, 18 10"/><path d="M2 3 H18 M2 17 H18" stroke-dasharray="1.5 2" opacity=".6"/>',
+  'dynamics': '<path d="M2 14 H8 L18 9"/><path d="M8 14 L18 4" opacity=".45" stroke-dasharray="1.5 2"/><path d="M2 17.5 H18"/><circle cx="8" cy="14" r="1.1" fill="currentColor"/>',
+  'eq-filter': '<path d="M2 12 C5 12, 6 12, 7.5 9 S9.5 4, 10.5 7 S12 12.5, 14 12.5 C15.5 12.5, 16.5 14, 18 17"/><path d="M2 16 H18" opacity=".5"/><circle cx="9.5" cy="5.5" r="1.1" fill="currentColor"/>',
+  'modulation': '<path d="M2 10 C4 4, 6 4, 8 10 S12 16, 14 10 S17 5, 18 7"/><path d="M2 10 C4 14, 6 14, 8 10 S12 5, 14 10 S17 14, 18 12" opacity=".5"/>',
+  'stereo-imaging': '<circle cx="7.5" cy="10" r="5"/><circle cx="12.5" cy="10" r="5"/><path d="M1.5 3.5 L3 5 M18.5 3.5 L17 5" />',
+  'pitch-vocal': '<rect x="7" y="2" width="6" height="10" rx="3"/><path d="M4.5 9.5 A5.5 5.5 0 0 0 15.5 9.5 M10 15 V18 M7 18 H13"/>',
+  'spectral-granular': '<circle cx="4" cy="15" r=".9" fill="currentColor"/><circle cx="7" cy="11" r=".9" fill="currentColor"/><circle cx="7" cy="16" r=".9" fill="currentColor"/><circle cx="10" cy="6" r=".9" fill="currentColor"/><circle cx="10" cy="12" r=".9" fill="currentColor"/><circle cx="10" cy="16" r=".9" fill="currentColor"/><circle cx="13" cy="9" r=".9" fill="currentColor"/><circle cx="13" cy="14" r=".9" fill="currentColor"/><circle cx="16" cy="4" r=".9" fill="currentColor"/><circle cx="16" cy="11" r=".9" fill="currentColor"/><circle cx="16" cy="16" r=".9" fill="currentColor"/>',
+  'multi-fx': '<path d="M10 2.5 L18 6.5 L10 10.5 L2 6.5 Z"/><path d="M2 10 L10 14 L18 10"/><path d="M2 13.5 L10 17.5 L18 13.5"/>',
+  'lo-fi-degrade': '<path d="M2 12 V8 H5 V5 H8 V8 H10 V12 H12 V15 H15 V12 H18 V8"/>',
+  // Utilities
+  'metering-analysis': '<path d="M3.5 17 V11 M7.5 17 V6 M11.5 17 V9 M15.5 17 V3" stroke-width="2.6"/><path d="M2 17.5 H18"/>',
+  'routing': '<circle cx="3.5" cy="10" r="1.5"/><path d="M5 10 H8 C10 10, 10 4.5, 13 4.5 H17 M8 10 C10 10, 10 15.5, 13 15.5 H17 M8 10 H17"/><path d="M15.5 3 L17 4.5 L15.5 6 M15.5 8.5 L17 10 L15.5 11.5 M15.5 14 L17 15.5 L15.5 17"/>',
+  'sample-management': '<path d="M2 5 V15.5 A1.5 1.5 0 0 0 3.5 17 H16.5 A1.5 1.5 0 0 0 18 15.5 V7.5 A1.5 1.5 0 0 0 16.5 6 H9.5 L8 4 H3 A1 1 0 0 0 2 5 Z"/><path d="M6 12 H7 M8.5 10 V14 M10.5 9 V15 M12.5 10.5 V13.5 M14 12 H15"/>',
+  'plugin-managers': '<path d="M7 2 V6 M13 2 V6"/><path d="M4.5 6 H15.5 V9.5 A5.5 5.5 0 0 1 4.5 9.5 Z"/><path d="M10 15 V18"/>',
+  'stem-separation': '<path d="M2 10 H7"/><path d="M7 10 C10 10, 10 4, 13 4 H18 M7 10 H18 M7 10 C10 10, 10 16, 13 16 H18"/><circle cx="7" cy="10" r="1.1" fill="currentColor"/>',
+  'mastering-assistants': '<path d="M4 3 V17 M10 3 V17 M16 3 V17" opacity=".5"/><rect x="2.5" y="11" width="3" height="2.4" rx=".6" fill="currentColor"/><rect x="8.5" y="5.5" width="3" height="2.4" rx=".6" fill="currentColor"/><rect x="14.5" y="9" width="3" height="2.4" rx=".6" fill="currentColor"/>',
+  'midi-tools': '<circle cx="10" cy="10" r="8"/><path d="M8.5 2.3 V4 H11.5 V2.3"/><circle cx="5.2" cy="10" r=".9" fill="currentColor"/><circle cx="14.8" cy="10" r=".9" fill="currentColor"/><circle cx="6.6" cy="13.4" r=".9" fill="currentColor"/><circle cx="13.4" cy="13.4" r=".9" fill="currentColor"/><circle cx="10" cy="14.8" r=".9" fill="currentColor"/>',
+  // Toys
+  'musical-toys': '<rect x="3" y="3" width="14" height="14" rx="3"/><circle cx="7" cy="7" r="1" fill="currentColor"/><circle cx="13" cy="7" r="1" fill="currentColor"/><circle cx="10" cy="10" r="1" fill="currentColor"/><circle cx="7" cy="13" r="1" fill="currentColor"/><circle cx="13" cy="13" r="1" fill="currentColor"/>',
+  'music-games': '<path d="M6 6 H14 A4.5 4.5 0 0 1 14 15 C12.5 15, 12 13, 10 13 S7.5 15, 6 15 A4.5 4.5 0 0 1 6 6 Z"/><path d="M6.5 8.5 V11.5 M5 10 H8"/><circle cx="13" cy="9" r=".8" fill="currentColor"/><circle cx="14.8" cy="11" r=".8" fill="currentColor"/>',
+  'vr-xr-worlds': '<path d="M3.5 6 H16.5 A1.5 1.5 0 0 1 18 7.5 V12.5 A1.5 1.5 0 0 1 16.5 14 H12.5 L11 11.8 H9 L7.5 14 H3.5 A1.5 1.5 0 0 1 2 12.5 V7.5 A1.5 1.5 0 0 1 3.5 6 Z"/><circle cx="6.5" cy="10" r="1.4"/><circle cx="13.5" cy="10" r="1.4"/>',
+  'generative-pieces': '<path d="M10 18 V11 M10 11 C10 8, 6 8, 5 5 M10 11 C10 8, 14 8, 15 5 M10 14 C8 14, 5 13, 3.5 11 M10 14 C12 14, 15 13, 16.5 11"/><circle cx="5" cy="4.2" r="1.1" fill="currentColor"/><circle cx="15" cy="4.2" r="1.1" fill="currentColor"/><circle cx="3" cy="10.5" r=".9" fill="currentColor"/><circle cx="17" cy="10.5" r=".9" fill="currentColor"/><circle cx="10" cy="3" r="1.1" fill="currentColor"/><path d="M10 11 V4.3"/>',
+  // Code
+  'live-coding': '<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M5 8 L8 10.5 L5 13 M10 13.5 H15"/>',
+  'audio-languages': '<path d="M7 3 C5 3, 5 4, 5 6 V8 C5 9.5, 3.5 10, 3 10 C3.5 10, 5 10.5, 5 12 V14 C5 16, 5 17, 7 17 M13 3 C15 3, 15 4, 15 6 V8 C15 9.5, 16.5 10, 17 10 C16.5 10, 15 10.5, 15 12 V14 C15 16, 15 17, 13 17"/><path d="M8 10 C8.7 8.5, 9.3 8.5, 10 10 S11.3 11.5, 12 10"/>',
+  'plugin-app-frameworks': '<path d="M10 2 L17 6 V14 L10 18 L3 14 V6 Z"/><path d="M3 6 L10 10 L17 6 M10 10 V18"/>',
+  'web-audio-libraries': '<circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10 H18 M3.2 6 H16.8 M3.2 14 H16.8"/>',
+  'ai-music-models': '<circle cx="4" cy="5" r="1.5"/><circle cx="4" cy="15" r="1.5"/><circle cx="10" cy="10" r="1.8" fill="currentColor"/><circle cx="16" cy="5" r="1.5"/><circle cx="16" cy="15" r="1.5"/><path d="M5.3 5.8 L8.4 9 M5.3 14.2 L8.4 11 M11.6 9 L14.7 5.8 M11.6 11 L14.7 14.2 M4 6.5 V13.5 M16 6.5 V13.5"/>',
+};
+const d = D[slug];
+---
+{d ? (
+  <svg width={size} height={size} viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style={`--a:${col}`} set:html={d} />
+) : <CategoryIcon k={k} size={size} />}
