@@ -45,7 +45,11 @@ links:
     url: https://huggingface.co/m-a-p/YuE2-3B
   - label: Weights licence
     url: https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE
-images: []
+images:
+  - src: /images/tools/yue/logo.webp
+    alt: "YuE logo"
+    source: "Image: YuE (Multimodal Art Projection)"
+    permission: "official repo, https://github.com/multimodal-art-projection/YuE (assets/logo.png), downloaded 2026-12-07"
 demos:
   - title: "YuE2 - Open Music Generation Model for Any Language Locally"
     youtube_id: "IXA2Q-zgBXo"
@@ -93,8 +97,9 @@ An open song-generation model from the M-A-P research community and HKUST. Give 
 - Listing covers YuE2 (current); slug kept version-free. Name could be "YuE" with YuE2 noted instead.
 - TechCrunch blocks automated fetches; mention from search result; it covers YuE v1.
 - Training data not stated by the developers (per TechCrunch for v1).
-- No official images.
+- Images: official logo (code-tool rule: no official interface screenshot found).
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "frontier music generation with symbolic planning, zero-shot covers, and agentic music editing".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
