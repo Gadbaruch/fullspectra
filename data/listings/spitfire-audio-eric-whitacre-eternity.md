@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eric Whitacre Eternity"
 slug: spitfire-audio-eric-whitacre-eternity
 developer: Spitfire Audio

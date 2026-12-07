@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Albion Colossus"
 slug: spitfire-audio-albion-colossus
 developer: Spitfire Audio
@@ -30,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/albion-colossus
@@ -113,4 +113,4 @@ Two full orchestras (chamber and symphonic) with heavy guitars, percussion, drum
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: Albion range of all-in-one orchestral libraries (shop range Albions, product description). Engine: dedicated plug-in (unlike the other Albions).
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (the Sample-based instrument shelves are going away)
+- 2026-12-07 v12 backfill: moved to instruments/hybrid; orchestra, guitars and synths in one

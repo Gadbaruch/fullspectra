@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Jupiter by Trevor Horn"
 slug: spitfire-audio-jupiter
 developer: Spitfire Audio

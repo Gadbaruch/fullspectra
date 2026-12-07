@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road Orchestra"
 slug: spitfire-audio-abbey-road-orchestra
 developer: Spitfire Audio
@@ -27,11 +27,13 @@ keywords:
     why: "Full string sections in Abbey Road Studio One."
   - k: warm
     why: "Single Simon Rhodes mix in the Core tier."
+  - k: ensemble
+    why: "The sound of a whole section rather than a solo player."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core
@@ -108,9 +110,6 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 
 ## Missing / to check
 - Several products: the listing points to 1st Violins Core; consider linking the range page instead.
-- Instrument (v12 field, pending): bowed-strings.
-- Real instruments: find the developer’s realism sentence before re-filing.
-- Pending keyword: ensemble (full-orchestra / ensemble library).
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -118,4 +117,4 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “emulating the natural way a violinist shifts from one note to another without breaks (1st Violins page)”

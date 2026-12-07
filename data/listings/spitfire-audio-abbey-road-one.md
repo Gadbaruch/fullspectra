@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Abbey Road One"
 slug: spitfire-audio-abbey-road-one
 developer: Spitfire Audio
@@ -27,11 +27,13 @@ keywords:
     why: "90-piece orchestra recorded with ten mic signals."
   - k: aggressive
     why: "Cinematic percussion and big ensemble hits."
+  - k: ensemble
+    why: "The sound of a whole section rather than a solo player."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/abbey-road-one-orchestral-foundations
@@ -111,9 +113,6 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Instrument (v12 field, pending): bowed-strings.
-- Real instruments: find the developer’s realism sentence before re-filing.
-- Pending keyword: ensemble (full-orchestra / ensemble library).
 - Demos: 3 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -121,4 +120,4 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for the Abbey Road One series (Orchestral Foundations + section volumes).
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “capturing the key set of orchestral sounds that composers use the most”

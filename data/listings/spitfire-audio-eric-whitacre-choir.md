@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Eric Whitacre Choir"
 slug: spitfire-audio-eric-whitacre-choir
 developer: Spitfire Audio
@@ -31,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/eric-whitacre-choir
@@ -108,8 +108,6 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 
 ## Missing / to check
 - No word-builder (reviews): a limitation for lyric-based writing, not a keyword.
-- Instrument (v12 field, pending): choir.
-- Real instruments: find the developer’s realism sentence before re-filing.
 - Demos: 3 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -117,4 +115,4 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/voices; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “a choir that captures the breathtaking range of our most personal musical instrument”

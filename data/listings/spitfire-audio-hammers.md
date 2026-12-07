@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Hammers"
 slug: spitfire-audio-hammers
 developer: Spitfire Audio

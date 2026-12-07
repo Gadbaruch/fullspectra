@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Château Piano"
 slug: spitfire-audio-chateau-piano
 developer: Spitfire Audio
@@ -30,7 +30,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/chateau-piano
@@ -94,7 +94,6 @@ The 1901 Steinway B from Château d’Hérouville (‘Strawberry Studios’) nea
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Instrument (v12 field, pending): piano.
 - Demos: 2 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -102,4 +101,4 @@ The 1901 Steinway B from Château d’Hérouville (‘Strawberry Studios’) nea
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: grand piano. release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/keys; developer wording: “This isn't just a piano; it's the iconic 1901 Steinway B”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “This isn't just a piano; it's the iconic 1901 Steinway B”

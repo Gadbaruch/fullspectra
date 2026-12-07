@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Tenebra by The Newton Brothers"
 slug: spitfire-audio-tenebra
 developer: Spitfire Audio

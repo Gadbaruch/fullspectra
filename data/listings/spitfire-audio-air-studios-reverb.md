@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "AIR Studios Reverb"
 slug: spitfire-audio-air-studios-reverb
 developer: Spitfire Audio

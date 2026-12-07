@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "BT Phobos"
 slug: spitfire-audio-bt-phobos
 developer: Spitfire Audio

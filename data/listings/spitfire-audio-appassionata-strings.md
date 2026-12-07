@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Spitfire Appassionata Strings"
 slug: spitfire-audio-appassionata-strings
 developer: Spitfire Audio
@@ -27,11 +27,13 @@ keywords:
     why: "Medium-sized band aimed at classic film melodies."
   - k: realistic
     why: "‘Impulse Legato’ recording of real rebowing."
+  - k: ensemble
+    why: "The sound of a whole section rather than a solo player."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: draft
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: []
 url: https://www.spitfireaudio.com/products/spitfire-appassionata-strings
@@ -104,8 +106,6 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 
 ## Missing / to check
 - Mentions: no review found on SOS / MusicRadar / MusicTech; Sound On Sound’s AIR Studios Reverb review discusses it briefly.
-- Instrument (v12 field, pending): bowed-strings.
-- Real instruments: find the developer’s realism sentence before re-filing.
 - Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -113,4 +113,4 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer realism sentence not recorded yet (Gad to confirm)
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “this medium-sized string band (8,6,6,6,4) delivers a highly sought-after style of performance, with stunningly-realistic rebowing”

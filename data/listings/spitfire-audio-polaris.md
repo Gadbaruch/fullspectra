@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Polaris"
 slug: spitfire-audio-polaris
 developer: Spitfire Audio

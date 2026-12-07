@@ -1,5 +1,5 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Spitfire Audio artist collaborations"
 slug: spitfire-audio-artist-collaborations
 developer: Spitfire Audio
