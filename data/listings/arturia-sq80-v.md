@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.arturia.com/products/software-instruments/sq80-v/overview
 stores: []
 links:
@@ -128,3 +129,4 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/wavetable from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")

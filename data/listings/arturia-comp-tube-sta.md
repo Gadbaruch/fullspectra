@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.arturia.com/products/software-effects/comp-tubesta/overview
 stores: []
 links:
@@ -117,3 +118,4 @@ A recreation of the 1950s Gates STA-Level tube compressor, used on bass and voca
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")

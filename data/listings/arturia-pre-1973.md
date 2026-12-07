@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.arturia.com/products/software-effects/1973-pre/overview
 stores: []
 links:
@@ -119,3 +120,4 @@ A recreation of the Neve 1073 preamp and EQ. Drive it for saturation or use it t
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")
