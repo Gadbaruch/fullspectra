@@ -435,6 +435,7 @@
         "gritty",
         "glitchy",
         "lo-fi",
+        "vintage",
         "experimental",
         "cheap-but-special"
       ],
@@ -700,7 +701,11 @@
         "automatic",
         "hands-on",
         "lightweight",
-        "detailed"
+        "detailed",
+        "playful",
+        "generative",
+        "evolving",
+        "experimental"
       ],
       "shelves": [
         {
