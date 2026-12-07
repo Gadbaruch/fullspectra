@@ -1,0 +1,112 @@
+---
+schema_version: 11
+name: OB-Xf
+slug: ob-xf
+developer: Surge Synth Team
+developer_note: "Continuation of 2DaT's open-source OB-Xd (later discoDSP), maintained by the Surge Synth Team"
+category: instruments/synths/analog-style
+platforms: [macOS, Windows, Linux]
+platforms_note: "macOS 10.14+ · Windows 10+ (x64 and ARM64 builds) · Linux PC or ARM · LV2 on Linux only"
+formats: [VST3, AU, CLAP, LV2]
+price_usd: 0
+price_model: open-source
+price_note: "Free and open source (GPL-3.0)"
+licence: "GPL-3.0"
+difficulty: intermediate
+difficulty_reason: "A classic polysynth panel; familiar if you know subtractive synthesis."
+first_release: "2026-03"
+first_release_confidence: high
+last_update: "2026-03"
+last_update_note: "v1.0.3 (GitHub, 27 Mar 2026); nightlies continue"
+added: 2026-12-07
+keywords:
+  - k: vintage
+    why: "Inspired by Oberheim's 1979 OB-X polysynth."
+  - k: warm
+    why: "Analog-style detune, filters and voice variation."
+  - k: lush
+    why: "Brassy, wide polyphonic pads are its home ground."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://surge-synth-team.org/ob-xf/
+stores: []
+links:
+  - label: Developer
+    url: https://surge-synth-team.org/ob-xf/
+  - label: Manual
+    url: https://surge-synth-team.org/ob-xf/manual/
+  - label: Source code (GitHub)
+    url: https://github.com/surge-synthesizer/OB-Xf
+images:
+  - src: /images/tools/ob-xf/ui.webp
+    alt: "OB-Xf panel with oscillators, mixer, filter, envelopes and voice variation"
+    source: "Image: Surge Synth Team"
+    permission: "official site, https://surge-synth-team.org/ob-xf/, downloaded 2026-12-07"
+demos:
+  - title: "OB-Xf by Surge Synth Team | FREE Synth Walkthrough & Presets Demo"
+    youtube_id: "d63vS7gjo60"
+    source: "Moby Pixel (YouTube)"
+    official: false
+  - title: "Free Synth OB-Xf - Presets Preview"
+    youtube_id: "tCyLuVC6ofc"
+    source: "Simon Le Grec (YouTube)"
+    official: false
+  - title: "この無料はゲットすべき！OB-Xfを触ってみた"
+    youtube_id: "LsZhO0dS7Ec"
+    source: "BARI Studio Music School (YouTube)"
+    official: false
+  - title: "¡AL FÍN LO PUSIERON GRATIS! Sintetizador OB-XF"
+    youtube_id: "AMhr8ha2BA4"
+    source: "EZ (YouTube)"
+    official: false
+mentions:
+  - outlet: "CDM"
+    title: "OB-Xf, free and open-source Oberheim-inspired synth, is now in beta"
+    url: https://cdm.link/ob-xf-free-beta/
+    date: "2026-01"
+    note: "Beta news ahead of 1.0."
+  - outlet: "Bedroom Producers Blog"
+    title: "Surge Synth Team OB-Xf: a continuation of the FREE and open-source OB-Xd synth project"
+    url: https://bedroomproducersblog.com/2025/09/23/surge-synth-team-ob-xf/
+    date: "2025-09"
+    note: "Early announcement."
+community:
+  places:
+    - type: Discord
+      status: official
+      url: https://discord.gg/aFQDdMV
+      note: "Surge Synth Team Discord (home page invite)"
+    - type: GitHub Issues
+      status: official
+      url: https://github.com/surge-synthesizer/OB-Xf/issues
+    - type: KVR forum thread
+      status: unofficial
+      url: https://www.kvraudio.com/forum/viewtopic.php?t=621434
+  channels:
+    - label: GitHub
+      url: https://github.com/surge-synthesizer
+  sentiment: "Welcomed as a free OB-style polysynth; some hardware owners find the filters less Oberheim-like than paid emulations."
+used_by: []
+---
+
+## Summary
+A free, open-source virtual analog polysynth inspired by Oberheim's OB-X, carrying on the well-known OB-Xd project. Two oscillators, a filter with 4-pole and Xpander-style modes, a second LFO, ring mod, and per-voice variation for analog-style drift, all on a classic hardware-style panel. For brassy pads, leads and 80s polysynth sounds. Old OB-Xd patches don't load.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Slug "ob-xf" (no maker prefix; the product name is distinctive). Rename to surge-ob-xf if Gad prefers.
+- Standalone: KVR's title lists a standalone app; the official page lists only plug-in hosts. Left out.
+- Feature list (Xpander filters, 2nd LFO, ring mod) from search summaries of CDM/BPB; the official page's feature section wasn't read in full.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Analog-style: official page "inspired by the venerable Oberheim OB-X" (virtual analog synthesizer on the panel).
