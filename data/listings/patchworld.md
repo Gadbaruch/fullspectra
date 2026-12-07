@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: Pico store shows an update on 2026-04-13; Steam Early Access launched late 2026, so likely updated again since.
 added: 2026-12-06
+tags: [funky-design]
 keywords:
   - k: modular
     why: Patch-based building from blocks; its roots are in modular music.

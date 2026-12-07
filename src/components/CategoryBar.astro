@@ -1,19 +1,25 @@
 ---
 import { categories, href, type Category } from '../lib/taxonomy';
 import CategoryIcon from './CategoryIcon.astro';
+import { getListings, under } from '../lib/listings';
 interface Props { current?: Category }
 const { current } = Astro.props;
+const all = await getListings();
 ---
 <nav aria-label="Categories" class="catbar">
   <div class="wrap catbar-inner">
     {categories.map((c) => {
       const on = current?.key === c.key;
+      const empty = under(all, c).length === 0;
       return (
-        <a href={href.category(c)} aria-current={on ? 'page' : undefined} class="catlink" style={on ? `--a:${c.accent};box-shadow:inset 0 -2px 0 ${c.accent}` : undefined}>
+        <a href={href.category(c)} aria-current={on ? 'page' : undefined} class:list={['catlink', { 'is-empty': empty }]} title={empty ? 'Coming soon' : undefined} style={on ? `--a:${c.accent};box-shadow:inset 0 -2px 0 ${c.accent}` : undefined}>
           <CategoryIcon k={c.key} />{c.name}
         </a>
       );
     })}
+    <a href="/feels/" class:list={['catlink', 'catlink--feels']} aria-current={Astro.url.pathname.startsWith('/feels/') ? 'page' : undefined}>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7 C5 4.5, 7 4.5, 8.5 7 S12 9.5, 13.5 7 S16 4.5, 17 6" /><path d="M3.5 13 C5 10.5, 7 10.5, 8.5 13 S12 15.5, 13.5 13 S16 10.5, 17 12" opacity=".55" /></svg>Feels
+    </a>
   </div>
 </nav>
 <style>
@@ -21,9 +27,14 @@ const { current } = Astro.props;
   .catbar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
   .catlink { padding: 13px 14px; display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 300; letter-spacing: .3px; color: var(--text-nav); text-decoration: none; white-space: nowrap; transition: color var(--ease); }
   .catlink:hover { color: var(--text-hi); }
+  .catlink.is-empty { color: var(--text-3); }
+  .catlink--feels { margin-left: auto; }
+  .catlink--feels[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 var(--text-2); }
+  .catlink.is-empty :global(svg) { opacity: .55; }
   @media (max-width: 720px) {
-    .catbar-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-left: 4px; padding-right: 4px; }
+    .catbar-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-left: 4px; padding-right: 24px; -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
     .catbar-inner::-webkit-scrollbar { display: none; }
     .catlink { padding: 12px 10px; font-size: 13px; }
+    .catlink--feels { margin-left: 0; }
   }
 </style>

@@ -1,0 +1,109 @@
+---
+schema_version: 11
+name: "Transient Master"
+slug: native-instruments-transient-master
+developer: Native Instruments
+developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · also VST2 · AU on macOS only · runs in any DAW and in Maschine"
+formats: [VST3, AU, AAX]
+price_usd: 49
+price_eur: 49
+price_model: paid
+price_note: "$49 / €49 list on native-instruments.com (7 Dec 2026; on sale for half that day)"
+difficulty: beginner
+difficulty_reason: "Three knobs: Attack, Sustain, Gain."
+first_release: "2012"
+first_release_confidence: low
+last_update: "2026"
+last_update_note: "v1.4.11 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
+added: 2026-12-07
+keywords:
+  - k: transparent
+    why: "Shapes attack and sustain without obvious colour."
+  - k: bright
+    why: "Pushes drum attacks forward in the mix."
+  - k: cheap-but-special
+    why: "A three-knob tool that producers keep naming."
+industry_use: used by notable artists
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.native-instruments.com/products/transient-master
+stores: []
+links:
+  - label: Developer
+    url: https://www.native-instruments.com/products/transient-master
+  - label: Support
+    url: https://support.native-instruments.com/
+images:
+  - src: /images/tools/native-instruments-transient-master/ui-1.webp
+    alt: "Transient Master with Attack, Sustain and Gain knobs"
+    source: "Image: Native Instruments"
+    permission: "official store page, https://www.native-instruments.com/products/transient-master, downloaded 2026-12-07"
+demos:
+  - title: "TRANSIENT MASTER | Native Instruments"
+    youtube_id: "Pa5b2V8Eabs"
+    source: "Native Instruments (YouTube)"
+    official: true
+  - title: "How To Use Native Instruments TRANSIENT MASTER Plugin"
+    youtube_id: "2HxiPPjyb9Q"
+    source: "Ian Bellue Music (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicRadar"
+    title: "12 of the best VST/AU transient shaper plugins"
+    url: https://www.musicradar.com/news/12-of-the-best-vstau-transient-shaper-plugins
+    note: "Roundup that includes Transient Master."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://community.native-instruments.com/
+      note: "NI online community, linked in the native-instruments.com footer"
+    - type: Support
+      status: official
+      url: https://support.native-instruments.com/
+    - type: Discord
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/NativeInstruments/featured
+    - label: Instagram
+      url: https://www.instagram.com/nativeinstruments
+    - label: Facebook
+      url: https://www.facebook.com/NativeInstruments
+used_by:
+  - who: "Objekt (TJ Hertz, producer)"
+    what: "Mostly uses Eventide Omnipressor or Transient Master for dynamics in Ableton. (MusicRadar interview, Aug 2022)."
+    source_url: https://www.musicradar.com/news/objekt-interview-1
+  - who: "Throttle (producer)"
+    what: "His latest plug-in purchase; uses it to add punch and shape drum release. (MusicTech 'Plug-ins I Actually Use', May 2022)."
+    source_url: https://musictech.com/features/interviews/plug-ins-i-actually-use-throttle/
+  - who: "Konstantin Kersting (producer, Tones And I 'Dance Monkey')"
+    what: "Uses it on an 'SPL Drums' parallel drum bus. (SOS Inside Track)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-tones-and-dance-monkey?page=2
+---
+
+## Summary
+A three-knob transient shaper based on a studio favourite: Attack and Sustain push drums forward or back and tame room sound, with a limiter on the output. Originally a Guitar Rig module.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Filed under Dynamics.
+- 'Based on a studio favorite' (NI): likely the SPL Transient Designer; not tagged emulation since NI doesn't name it.
+- First release 2012 (low): from NI's video date.
+- Reddit, Equipboard not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under effects/dynamics: NI description ("dynamics effect" that enhances attack)

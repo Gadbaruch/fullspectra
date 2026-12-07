@@ -3,20 +3,24 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import Card from '../components/Card.astro';
 import ShelfList from '../components/ShelfList.astro';
+import ComingSoon from '../components/ComingSoon.astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, under, topThree, countLabel } from '../lib/listings';
 const all = await getListings();
 const total = all.length;
+const full = categories.filter((c) => under(all, c).length > 0);
+const empty = categories.filter((c) => under(all, c).length === 0);
 const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
 <Base title="Library" description={intro} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
   <ShelfList items={all} mode="cards">
     <div class="grid-cards">
-      {categories.map((c) => {
+      {full.map((c) => {
         const items = under(all, c);
         return <Card url={href.category(c)} name={c.name} desc={c.card_description} count={countLabel(items.length)} tops={topThree(items)} icon={c.key} items={items} />;
       })}
     </div>
+    <ComingSoon items={empty.map((c) => ({ name: c.name, url: href.category(c) }))} />
   </ShelfList>
 </Base>

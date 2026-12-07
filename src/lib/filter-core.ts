@@ -8,13 +8,21 @@ export const RUNS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR']
 export const RUNS_LABEL: Record<string, string> = { Web: 'Web browser' };
 export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
 /** Cross-category tags: filter any level of the library (home, categories, shelves). */
-export const TAGS = ['ai', 'emulation', 'experimental', 'open-source'] as const;
-export const TAG_LABEL: Record<string, string> = { ai: 'AI', emulation: 'Emulation', experimental: 'Experimental', 'open-source': 'Open source' };
-export const TAG_COLOR: Record<string, string> = { ai: '#6FD3FF', emulation: '#FFB98F', experimental: '#8EEBCB', 'open-source': '#B79CFF' };
+export const TAGS = ['ai', 'emulation', 'experimental', 'open-source', 'staple', 'realistic', 'funky-design', 'minimal', 'generative'] as const;
+export const TAG_LABEL: Record<string, string> = {
+  ai: 'AI', emulation: 'Emulation', experimental: 'Experimental', 'open-source': 'Open source', staple: 'Industry standards',
+  realistic: 'Acoustic realism', 'funky-design': 'Funky design', minimal: 'Hyper minimal', generative: 'Generative',
+};
+export const TAG_COLOR: Record<string, string> = {
+  ai: '#6FD3FF', emulation: '#FFB98F', experimental: '#8EEBCB', 'open-source': '#B79CFF', staple: '#D7DDE8',
+  realistic: '#E3C9A3', 'funky-design': '#FF8FC0', minimal: '#9FB6FF', generative: '#7EE08A',
+};
+/** Tags that a listing also gets from a Feel keyword. On shelves where that Feel exists, the tag is shown as the Feel. */
+export const TAG_FEEL: Record<string, string> = { experimental: 'experimental', realistic: 'realistic', minimal: 'minimal', generative: 'generative' };
 /** URL-safe developer id: "Valhalla DSP" → "valhalla-dsp". */
 export const devSlug = (name: string) =>
   name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-export const SORTS = { known: 'most known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
+export const SORTS = { known: 'best known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
 /** Release year (from first_release). Stop 0 = no lower bound ("Older"); the last stop = this year,

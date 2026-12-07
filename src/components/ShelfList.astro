@@ -10,7 +10,7 @@ import ToolRow from './ToolRow.astro';
 import type { Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
-import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, devSlug, RELEASE_LABELS } from '../lib/filter-core';
+import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, TAG_FEEL, devSlug, RELEASE_LABELS } from '../lib/filter-core';
 
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
 const { items, category, mode = 'rows' } = Astro.props;
@@ -70,7 +70,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
         <div role="group" aria-label="Tags">
           <div class="sec">TAGS</div>
           <div class="chips">
-            {TAGS.map((t) => (
+            {TAGS.filter((t) => !(TAG_FEEL[t] && feels.includes(TAG_FEEL[t]))).map((t) => (
               <button type="button" class="chip" aria-pressed="false" data-tag={t} data-col={TAG_COLOR[t]} style="height:26px;padding:0 9px">{TAG_LABEL[t]}</button>
             ))}
           </div>
@@ -201,6 +201,13 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .empty { padding: 40px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 14px; }
   .empty a { color: var(--text); }
   .mobile-bar, .sheet-head, .sheet-foot { display: none; }
+  .fcount:empty { display: none; }
+  /* Card mode on desktop: filters folded behind the button until opened. */
+  .shelf-list[data-mode='cards'] .mobile-bar { display: flex; gap: 8px; margin: 0 0 16px; }
+  @media (min-width: 861px) {
+    .shelf-list[data-mode='cards']:not(.filters-open) .layout { grid-template-columns: minmax(0, 1fr); }
+    .shelf-list[data-mode='cards']:not(.filters-open) .filters { display: none; }
+  }
 
   @media (max-width: 860px) {
     .layout { grid-template-columns: 1fr; gap: 0; }

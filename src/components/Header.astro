@@ -92,7 +92,12 @@ const letter = (i: number) => `font-weight:${W[i]}` + (STROKE[i] ? `;-webkit-tex
   .iconbtn[aria-expanded='true'] .i-open { display: none; }
   @media (max-width: 720px) {
     .tagline { display: none; }
-    .head-inner { gap: 12px; }
+    .head-inner { gap: 8px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+    /* One row: smaller logo, 32px currency buttons, slimmer icon buttons. */
+    .logo-link :global(.logo) { font-size: 18px; letter-spacing: 2.5px; }
+    .cur-switch button { width: 32px; height: 32px; }
+    .head-actions .iconbtn { width: 36px; height: 36px; }
+    .head-actions { gap: 4px; }
     .search-form { order: 3; width: 100%; max-width: none; flex-basis: 100%; }
     .head-actions { flex-wrap: wrap; }
   }

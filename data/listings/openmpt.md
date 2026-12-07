@@ -1,0 +1,84 @@
+---
+schema_version: 11
+name: "OpenMPT"
+slug: openmpt
+developer: OpenMPT developers
+developer_note: "Open-source continuation of Olivier Lapicque's ModPlug Tracker"
+category: workstations/new-experimental
+platforms: [Windows]
+platforms_note: "Windows (runs under Wine elsewhere; not checked) · hosts VST plug-ins, ASIO output · libopenmpt playback library is cross-platform"
+formats: [Standalone]
+price_usd: 0
+price_model: open-source
+price_note: "Free and open source (BSD-3-Clause)"
+difficulty: advanced
+difficulty_reason: "Classic tracker workflow with hex effect commands; a native Windows UI helps, but trackers take practice."
+first_release: "2004"
+first_release_confidence: low
+last_update: "2026-10"
+last_update_note: "OpenMPT 1.32.12.00 (31 Oct 2026, openmpt.org)"
+added: 2026-12-07
+keywords:
+  - k: tracker
+    why: "Edits Impulse Tracker, FastTracker, Scream Tracker and ProTracker modules in a pattern grid."
+  - k: chiptune
+    why: "Writes and plays the classic MOD/XM/IT/S3M module formats of the demoscene."
+  - k: experimental
+    why: "Popular for breakcore and other sample-chopping styles."
+tags: [open-source]
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://openmpt.org/
+licence: "BSD-3-Clause"
+stores: []
+links:
+  - label: "Developer"
+    url: https://openmpt.org/
+  - label: "Source code"
+    url: https://github.com/OpenMPT/openmpt
+images:
+  - src: /images/tools/openmpt/ui-1.webp
+    alt: "OpenMPT windows with pattern editor and sample list"
+    source: "Image: OpenMPT developers"
+    permission: "official site, https://openmpt.org/ (img/shots/screenshots.jpg), downloaded 2026-12-07"
+demos:
+  - title: "OpenMPT: the basics, and how to use trackers"
+    youtube_id: "6IxSL1zrLDo"
+    source: "Miro (YouTube)"
+    official: false
+  - title: "Beginner's Guide to OpenMPT Tracker — OpenMPT In A Nutshell (Tutorial Series #2)"
+    youtube_id: "QofTXHmYlo8"
+    source: "martin81bayern (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      note: "Community page on openmpt.org; URL not recorded"
+  channels: []
+used_by: []
+---
+
+## Summary
+A free, open-source tracker for Windows, based on the original ModPlug Tracker. It edits classic module formats (Impulse Tracker, FastTracker, ProTracker) as well as its own, and adds VST plug-in hosting and ASIO audio. It's a common starting point for people learning trackers.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- tracker, chiptune: new; not in the Workstations feels set.
+
+## Missing / to check
+- first_release: ModPlug Tracker dates to the late 1990s; OpenMPT became open source around 2004. Not verified.
+- Image is small (300 px); larger screenshots are on openmpt.org.
+- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: openmpt.org calls it "a popular tracker software for Windows"
+- 2026-12-07 image from openmpt.org; demos oEmbed-checked

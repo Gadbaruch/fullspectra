@@ -85,7 +85,8 @@ const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent 
       const hs = hits.filter((h) => h.meta.category === c.key);
       if (!hs.length) return '';
       return `<section class="group"><h2 style="--a:${c.color}">${esc(c.name)} <span class="mono">${hs.length}</span></h2>${hs.map((h) => `
-        <a class="hit" href="${h.url}">
+        <a class="hit${h.meta.image ? ' hit--img' : ''}" href="${h.url}">
+          ${h.meta.image ? `<img class="hit-img" src="${esc(h.meta.image)}" alt="" loading="lazy" />` : ''}
           <span class="hit-name">${esc(h.meta.title ?? '')}</span>
           <span class="hit-meta mono">${esc(h.meta.developer ?? '')} · ${esc(h.meta.where ?? '')} · ${esc(h.meta.price ?? '')}</span>
           <span class="hit-ex">${h.excerpt}</span>
@@ -117,6 +118,10 @@ const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent 
   :global(.group) { margin-top: 28px; }
   :global(.group h2) { margin: 0 0 4px; font-size: 17px; font-weight: 300; display: flex; align-items: baseline; gap: 10px; }
   :global(.group h2 .mono) { font-size: 11px; color: var(--text-3b); }
+  :global(.hit--img) { display: grid !important; grid-template-columns: 120px minmax(0, 1fr); column-gap: 18px; }
+  :global(.hit--img > :not(.hit-img)) { grid-column: 2; }
+  :global(.hit-img) { grid-column: 1; grid-row: 1 / span 3; width: 120px; height: 76px; object-fit: contain; object-position: left top; }
+  @media (max-width: 560px) { :global(.hit--img) { grid-template-columns: 72px minmax(0, 1fr); column-gap: 12px; } :global(.hit-img) { width: 72px; height: 48px; } }
   :global(.hit) { display: block; padding: 16px 0; border-bottom: 1px solid var(--hair); text-decoration: none; color: var(--text); }
   :global(.hit:hover .hit-name) { color: var(--text-hi); }
   :global(.hit-name) { display: block; font-size: 19px; font-weight: 300; }

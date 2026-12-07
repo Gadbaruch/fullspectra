@@ -1,0 +1,96 @@
+---
+schema_version: 11
+name: "Renoise"
+slug: renoise
+developer: Renoise
+developer_note: "Small independent team; also makes the Redux sampler plug-in"
+category: workstations/new-experimental
+platforms: [Windows, macOS, Linux]
+platforms_note: "One licence covers Windows, macOS and Linux · hosts VST, VST3, AU and LADSPA/DSSI plug-ins · JACK on Linux"
+formats: [Standalone]
+price_usd: 88
+price_eur: 76
+price_model: paid
+price_note: "$88 / €76 plus VAT; the licence covers updates up to 4.5.x · free demo"
+difficulty: advanced
+difficulty_reason: "The vertical tracker grid and keyboard-driven editing are fast once learned, but very different from a piano roll."
+first_release: "2002"
+first_release_confidence: medium
+last_update: "2025-07"
+last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Jul 2025); later 3.5.x point releases not checked"
+added: 2026-12-07
+keywords:
+  - k: tracker
+    why: "Music is written in a vertical pattern grid of notes and effect commands, typed from the keyboard."
+  - k: experimental
+    why: "A favourite for breakcore, jungle and glitch, with deep sample slicing and per-note effect commands."
+  - k: modular
+    why: "Phrase scripting, Lua tools and a modular instrument and effect chain let you build your own workflow."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.renoise.com/
+stores: []
+links:
+  - label: "Developer"
+    url: https://www.renoise.com/
+  - label: "Product page"
+    url: https://www.renoise.com/products/renoise
+images:
+  - src: /images/tools/renoise/ui-1.webp
+    alt: "Renoise pattern editor and mixer"
+    source: "Image: Renoise"
+    permission: "official site, https://www.renoise.com/products/renoise (images/products/renoise.png), downloaded 2026-12-07"
+demos:
+  - title: "Renoise 3.5 - Feature Showcase"
+    youtube_id: "9c9Qq5LieBY"
+    source: "Renoise (YouTube)"
+    official: true
+  - title: "Why Use Renoise (vs other DAWs)"
+    youtube_id: "8dO57Lygflg"
+    source: "Groovin in G (YouTube)"
+    official: false
+  - title: "Renoise Breakcore In-Depth Tutorial For Beginners"
+    youtube_id: "oW1ujT-fynU"
+    source: "Status: Expunged (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.renoise.com/
+      note: "Renoise forum, linked from the site"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@renoise
+    - label: X
+      url: https://x.com/renoise
+    - label: Facebook
+      url: https://www.facebook.com/renoise.tracker
+used_by: []
+---
+
+## Summary
+A complete DAW built on the tracker idea: you write music in a vertical grid of notes and effect commands, mostly from the keyboard. It adds modern sampling, plug-in hosting, automation, Lua scripting and phrase sequencing, and runs on Windows, Mac and Linux with one licence. It has a devoted following in breakcore, jungle and other sample-heavy electronic music.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- tracker: new; not in the Workstations feels set (proposed for all trackers in this batch).
+- experimental: kept for its use in breakcore and glitch; check it isn't read as a quality word.
+
+## Missing / to check
+- first_release: Renoise grew out of NoiseTrekker around 2002; date not verified.
+- Current point release (3.5.x) not checked.
+- Images: one wide product-page image; more screenshots would help.
+- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: renoise.com calls it a "complete, multi-platform and expandable Digital Audio Workstation" with a tracker-based approach
+- 2026-12-07 images from renoise.com; demos oEmbed-checked

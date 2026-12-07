@@ -1,0 +1,77 @@
+---
+schema_version: 11
+name: "Signal"
+slug: signal-midi-sequencer
+developer: ryohey
+developer_note: "Independent developer (Japan); a weekend project"
+category: workstations/browser-daws
+platforms: [Web]
+platforms_note: "Chrome, Firefox and Safari on desktop · installable as a PWA · Web MIDI input and output"
+formats: [Standalone]
+price_usd: 0
+price_model: open-source
+price_note: "Free and open source (MIT) · sponsors welcome"
+difficulty: beginner
+difficulty_reason: "A clean multitrack piano roll in the browser with nothing to install."
+first_release: "2016"
+first_release_confidence: medium
+last_update: "2026-11"
+last_update_note: "GitHub repository last updated 23 Nov 2026"
+added: 2026-12-07
+keywords:
+  - k: minimal
+    why: "A lightweight MIDI editor focused on writing notes."
+  - k: linear
+    why: "Multitrack piano roll with tempo and time-signature changes along the song."
+  - k: playful
+    why: "Load a SoundFont and start composing in seconds, in the browser."
+tags: [open-source]
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://signal.vercel.app/
+licence: "MIT"
+stores: []
+links:
+  - label: "Developer"
+    url: https://signal.vercel.app/
+  - label: "Source code"
+    url: https://github.com/ryohey/signal
+images: []
+demos:
+  - title: "Signal Midi Editor and (Web based) Claude"
+    youtube_id: "qbCdSiP-b2g"
+    source: "Calvin Williamson (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: GitHub
+      status: official
+      url: https://github.com/ryohey/signal
+  channels: []
+used_by: []
+---
+
+## Summary
+A free, open-source MIDI editor that runs in the browser: a multitrack piano roll with velocity, pitch bend and expression, SoundFont playback, Web MIDI recording and fast WAV export. It handles odd time signatures and tempo changes and can be installed as an app. It's a light alternative to a full DAW for sketching and arranging MIDI.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- URL: the README links signalmidi.app while the live app was read at signal.vercel.app; confirm the canonical address.
+- Images: no official screenshot saved; the README may include one.
+- Only one demo found.
+- Mentions: none added in this pass; look for independent reviews.
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: its site calls it a "Fully Open-sourced Online MIDI Editor"
+- 2026-12-07 demo oEmbed-checked
