@@ -1008,7 +1008,7 @@
       "name": "Code",
       "accent": "#FFB98F",
       "card_description": "Live coding, audio languages, frameworks and AI models.",
-      "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web audio libraries and AI music models. Most are free or open source.",
+      "intro": "Music you make by writing code, and the code other tools are built from: live-coding environments, audio languages, plugin frameworks, web and audio-analysis libraries and AI music models. Most are free or open source.",
       "hint": "Most of these are free or open source.",
       "shelves": [
         {
@@ -1092,6 +1092,27 @@
             {
               "name": "Web Audio Modules",
               "dev": "WAM"
+            }
+          ]
+        },
+        {
+          "slug": "audio-analysis-libraries",
+          "name": "Audio & analysis libraries",
+          "description": "Code libraries for processing and analysing audio files and signals.",
+          "sub_shelves": [],
+          "sample_count": 3,
+          "sample_top_products": [
+            {
+              "name": "librosa",
+              "dev": "open source"
+            },
+            {
+              "name": "Pedalboard",
+              "dev": "Spotify"
+            },
+            {
+              "name": "Essentia",
+              "dev": "MTG (UPF)"
             }
           ]
         },

@@ -218,6 +218,12 @@ Listing status (v12):
 - Check existing listings (judgement): any image whose `alt` says artwork, logo, photo or portrait.
 - First application: 34 Spitfire listings moved from cover artwork to interface screenshots. Then Learning Synths (Ableton blog photo cropped to the app on a phone) and ChucK (miniAudicle editor screenshot). Left: Heirloom (no interface image on Spitfire's page), Labs (no image), Cmajor and Glicol (no official screenshot anywhere: site, docs or repos; logos stay under the code-tool exception).
 
+### Shelf addendum — 2026-12-07 — Code › Audio & analysis libraries (no version bump)
+- Decided by Gad: new Code shelf **Audio & analysis libraries** (`code/audio-analysis-libraries`) for libraries you call from code to process or analyse audio outside the browser (Python, C++…), e.g. librosa, Essentia, Pedalboard.
+- Browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks; models stay in AI music models.
+- Check existing listings (judgement): any Code listing that is mainly an audio-processing or analysis library → move here (Backfill to review if approved).
+- First application: Pedalboard, librosa and Essentia (drafts) moved from Plugin & app frameworks.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

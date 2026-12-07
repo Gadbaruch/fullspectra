@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-07 — New Code shelf: Audio & analysis libraries
+Gad: add an "Audio & analysis libraries" shelf and move Pedalboard, librosa and Essentia there (they had been filed under Plugin & app frameworks as the closest fit).
+- **Taxonomy:** `code/audio-analysis-libraries` ("Code libraries for processing and analysing audio files and signals."), between Web audio libraries and AI music models; new shelf icon; brief and `docs/listing-schema.md` (addendum, no version bump) updated; fixtures regenerated.
+- **Rule of thumb:** a library you call from code to process or analyse audio (Python, C++…) goes here; browser-first libraries stay in Web audio libraries; toolkits for building plugins or apps stay in Plugin & app frameworks.
+- *Undo:* revert this commit; the three listings go back to `code/plugin-app-frameworks`.
+
 ## 2026-12-07 — No single-host add-ons
 Gad: don't list packs, Max for Live devices or factory plugins that only work in one product (Max patches, Reaktor, Kontakt…); link the platform from the host's listing instead.
 - **Rule** in the brief (Taxonomy placement rules + Hard rules), the skill and `docs/listing-schema.md` (scope addendum, no version bump). Test: usable without one particular product? If not, it's an add-on.

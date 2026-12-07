@@ -4,7 +4,7 @@ name: Pedalboard
 slug: pedalboard
 developer: Spotify (Audio Intelligence Lab)
 developer_note: "Built by Spotify's Audio Intelligence Lab (main contributor Peter Sobot); on top of JUCE"
-category: code/plugin-app-frameworks
+category: code/audio-analysis-libraries
 platforms: [macOS, Windows, Linux]
 platforms_note: "Python library (pip install pedalboard) · loads third-party VST3 and Audio Unit plugins · Apple silicon supported"
 formats: [Library]
@@ -89,10 +89,10 @@ A Python library for processing audio with effects: load a file, run it through 
 - data-augmentation → suggest: none (use `automatic`)
 
 ## Missing / to check
-- **Shelf fit:** no Code shelf for general audio libraries (Python/C++ processing and analysis). Filed under Plugin & app frameworks as the closest fit (it hosts plugins and is built on JUCE). Pedalboard, librosa and Essentia would fit better on a new shelf such as "Audio & analysis libraries"; Gad's call.
 - Image is the logo (code-tool exception); no official screenshot (it has no interface).
 - Independent press mentions: none found in the review outlets (only the Spotify post and conference talks).
 - Conflict of interest: none found.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.
+- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
