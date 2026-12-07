@@ -32,10 +32,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/abbey-road-one-orchestral-foundations
 stores: []
 links:
@@ -121,3 +122,4 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for the Abbey Road One series (Orchestral Foundations + section volumes).
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “capturing the key set of orchestral sounds that composers use the most”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

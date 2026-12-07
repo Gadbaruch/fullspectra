@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/eric-whitacre-eternity
 stores: []
 links:
@@ -101,3 +102,4 @@ Eric Whitacre’s electronic side, made alongside his album Eternity in an Hour:
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: electronics, piano and choir in one instrument. Released Nov 2026 (official walkthrough 10 Nov 2026).
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

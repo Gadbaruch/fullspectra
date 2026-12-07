@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/eric-whitacre-choir
 stores: []
 links:
@@ -116,3 +117,4 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “a choir that captures the breathtaking range of our most personal musical instrument”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

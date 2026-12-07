@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/fractured-strings
 stores: []
 links:
@@ -111,3 +112,4 @@ A small string ensemble (eight players plus violin and cello soloists) made with
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: string texture library. release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/hybrid; Gad, 7 Dec 2026: evolving-texture tool, not a realism goal
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

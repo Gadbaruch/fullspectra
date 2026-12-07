@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/hainbach-landfill-totems
 stores: []
 links:
@@ -118,3 +119,4 @@ Small, low-cost libraries made with individual artists, $29–49 each in Spitfir
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: 16 small artist libraries grouped (Kontakt-only artist libraries left out under the single-host rule), like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

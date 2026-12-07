@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/aperture-cassette-symphony
 stores: []
 links:
@@ -101,3 +102,4 @@ The Aperture orchestra (solo players up to full symphony) resampled through 200 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: tape-processed orchestra. release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/hybrid; orchestra resampled through cassette players
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
