@@ -51,7 +51,23 @@ images:
     alt: "Augmented VOICES interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-voices/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "ARTURIA Augmented Voices | 6 Amazing Factory Presets | 4K"
+    youtube_id: "CAbKBCv9Yxc"
+    source: "Artur Sekura (YouTube)"
+    official: false
+  - title: "Arturia Augmented Voices tutorial, how does its synth engines work?"
+    youtube_id: "HDn4YdHt3R0"
+    source: "Nu-Trix The Synth Guy (YouTube)"
+    official: false
+  - title: "ARTURIA - Augmented VOICES Preset And Sound"
+    youtube_id: "sBiQ-FfAc1o"
+    source: "SoundSource (YouTube)"
+    official: false
+  - title: "Arturia | Augmented Voices | Presets Preview"
+    youtube_id: "wA3-N5FPwYE"
+    source: "Simon Le Grec (YouTube)"
+    official: false
 mentions:
   - outlet: "Attack Magazine"
     title: "Arturia's Flagship V9 Collection In Review"
@@ -98,7 +114,7 @@ Recorded choirs and vocal textures blended with synth engines, with over 500 pre
 - Also considered, left out because the category already says it: ethereal.
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -106,3 +122,4 @@ Recorded choirs and vocal textures blended with synth engines, with over 500 pre
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

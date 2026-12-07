@@ -51,7 +51,23 @@ images:
     alt: "Modular V interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/modular-v/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "MODULAR V by Arturia - The BIG Soundtest - VST Demo"
+    youtube_id: "i1pHyZb5rEE"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Arturia - Moog Modular V - Overview"
+    youtube_id: "yQPSsh8w0b8"
+    source: "JRR Shop (YouTube)"
+    official: false
+  - title: "Arturia V Collection 5 new MODULAR V review"
+    youtube_id: "ecP4troNt-8"
+    source: "Dayue “Oiesoudou” Ryan (YouTube)"
+    official: false
+  - title: "The Arturia Modular-V.  What a Synth!"
+    youtube_id: "fgYmjD2VQ-8"
+    source: "One Man And His Songs (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -86,7 +102,7 @@ A recreation of the 1960s Moog modular systems that started modular synthesis. A
 
 ## Missing / to check
 - First release: Modular V v2.0 was out by July 2004, so v1 is older; launch date not confirmed.
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -95,3 +111,4 @@ A recreation of the 1960s Moog modular systems that started modular synthesis. A
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

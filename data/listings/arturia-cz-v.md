@@ -56,6 +56,18 @@ demos:
     youtube_id: "CV2sfUheZ0o"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Casio Synth VST? Arturia CZ V Demo"
+    youtube_id: "aY5m9Qt2TIA"
+    source: "once upon a synth (YouTube)"
+    official: false
+  - title: "Arturia CZ-V vs the original Casio!! 1980's 🔥"
+    youtube_id: "aWVb4uV4GeE"
+    source: "Jef Gibbons (YouTube)"
+    official: false
+  - title: "Casio CZ-1 vs Arturia CZ-V - Preset Sound Demo - No Talking"
+    youtube_id: "7svnChczBGI"
+    source: "Runningonair (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 7"
@@ -104,7 +116,7 @@ A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortio
 - Also considered, left out because the category already says it: phase-distortion.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: phase distortion is FM-like but not FM; filed under fm-additive as the closest shelf.
@@ -113,3 +125,4 @@ A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortio
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

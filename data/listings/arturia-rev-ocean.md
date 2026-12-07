@@ -64,6 +64,18 @@ demos:
     youtube_id: "9cR8GG3JPfw"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Rev OCEAN Reverb on AstroLab 37 | Ambient Textures Exploration @ArturiaOfficial"
+    youtube_id: "r99AqKrzNHA"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "Arturia REV OCEAN | is it worth it?"
+    youtube_id: "FEDQ6_o2kyQ"
+    source: "NTCK (YouTube)"
+    official: false
+  - title: "YAMAHA DX7 ARTURIA REV OCEAN SHIMMER REVERB"
+    youtube_id: "XMTCW2RIPrI"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Rev Ocean"
@@ -102,7 +114,7 @@ A reverb built on a feedback delay network, aimed at smooth tails and vast, flui
 
 ## Missing / to check
 - Formats: the product page lists Standalone; confirm the effect really runs as a standalone app.
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -110,3 +122,4 @@ A reverb built on a feedback delay network, aimed at smooth tails and vast, flui
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

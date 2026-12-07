@@ -60,6 +60,18 @@ demos:
     youtube_id: "77Dh0EmGFaA"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Stage 73-V Review"
+    youtube_id: "e93ndDXGFZs"
+    source: "John Mike (YouTube)"
+    official: false
+  - title: "Arturia V Collection 5 #4 | Stage-73 V"
+    youtube_id: "BImKfxIge1k"
+    source: "soundrope (YouTube)"
+    official: false
+  - title: "Arturia V Collection X- Stage-73 V"
+    youtube_id: "X2J0mJ3Hls0"
+    source: "SoundSource (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 8"
@@ -109,7 +121,7 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 - Also considered, left out because the category already says it: electric-piano.
 
 ## Missing / to check
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Leads (not used): Victor Le Masne story on arturia.com; an Equipboard entry for Kostas Maskalides citing SoundCloud. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -118,3 +130,4 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

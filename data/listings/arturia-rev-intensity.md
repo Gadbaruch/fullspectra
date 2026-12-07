@@ -56,6 +56,18 @@ demos:
     youtube_id: "dkcFYbH-Xng"
     source: "Arturia (YouTube)"
     official: true
+  - title: "The results of this Reverb Plugin are NUTS [Arturia Rev INTENSITY]"
+    youtube_id: "H1j75jmMLjw"
+    source: "STRANJAH (YouTube)"
+    official: false
+  - title: "Arturia Rev Intensity Sound Demo, This Reverb Plugin Is Intense | SYNTH ANATOMY"
+    youtube_id: "qqpa-4Rqy7A"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia Rev SPRING-636 and Rev INTENSITY - 2 new reverbs for the Arturia FX Collection"
+    youtube_id: "_aztC7uOeco"
+    source: "ADSR Music Production Tutorials (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -94,7 +106,7 @@ An original Arturia algorithmic reverb where almost every parameter can be modul
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +114,4 @@ An original Arturia algorithmic reverb where almost every parameter can be modul
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

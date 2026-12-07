@@ -72,6 +72,18 @@ demos:
     youtube_id: "qc6rZvoTKWk"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Spark 2 and Spark LE in Depth Review"
+    youtube_id: "SmTD8th4cUQ"
+    source: "Molten Music Technology (YouTube)"
+    official: false
+  - title: "Arturia Spark 2 Review, Demo & Tutorial"
+    youtube_id: "7aoARCMkoAo"
+    source: "Consordini (YouTube)"
+    official: false
+  - title: "Arturia Spark 2 - Creative Drum Machine"
+    youtube_id: "CFvpam23I1c"
+    source: "tomesoTV (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -104,7 +116,7 @@ A drum instrument combining synthesised and sampled drums with a pattern sequenc
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 5 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -113,3 +125,4 @@ A drum instrument combining synthesised and sampled drums with a pattern sequenc
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under workstations/grooveboxes from the Arturia drums product page and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

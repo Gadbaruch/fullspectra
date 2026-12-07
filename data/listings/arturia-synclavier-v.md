@@ -68,6 +68,18 @@ demos:
     youtube_id: "6MbmBdn6p6c"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Synclavier V, The BIG Soundtest, Incredible Synth"
+    youtube_id: "1YL9lAWfSa0"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Arturia Synclavier V - Sound Demo"
+    youtube_id: "MJ3f9EHeFvg"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia Synclavier V Demo | No Talking |"
+    youtube_id: "MHmsiZoBeN0"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -101,7 +113,7 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 - Also considered, left out because the category already says it: additive.
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 4 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -110,3 +122,4 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

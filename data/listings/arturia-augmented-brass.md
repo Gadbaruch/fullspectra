@@ -51,7 +51,23 @@ images:
     alt: "Augmented BRASS interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-brass/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented BRASS -  My Favorite Patches [No Talking] @ArturiaOfficial"
+    youtube_id: "gIzv8wIjBXU"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "Arturia Augmented Brass| No Talking | @ArturiaOfficial"
+    youtube_id: "0YwSdVzuGg8"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "Arturia Has Done It Again! Exploring Augmented Brass | Acoustic Instruments Reimagined"
+    youtube_id: "GE3MOl6M4ww"
+    source: "PraiseTracks (Simeon Amburgey) (YouTube)"
+    official: false
+  - title: "Arturia AUGMENTED BRASS Demo & Review"
+    youtube_id: "sjYd0ypNd-I"
+    source: "musictrackjp (YouTube)"
+    official: false
 mentions:
   - outlet: "CDM"
     title: "Arturia Augmented BRASS makes it uncommonly easy to build up hybrid brass sounds"
@@ -94,7 +110,7 @@ Recorded brass blended with synth engines, with a control that morphs between th
 - Also considered, left out because the category already says it: cinematic.
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +118,4 @@ Recorded brass blended with synth engines, with a control that morphs between th
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -66,6 +66,18 @@ demos:
     youtube_id: "yrG5NMB9RjA"
     source: "Arturia (YouTube)"
     official: true
+  - title: "ARTURIA  Matrix-12 V Demo & Review [English Captions]"
+    youtube_id: "tfi-nZBDOsY"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "Arturia Matrix 12 V Sound Demo and Tour"
+    youtube_id: "tlhlHoIbnok"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Arturia Matrix 12 V: Demo & Tutorial"
+    youtube_id: "cxJh3Pk1RlU"
+    source: "CatSynth TV (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Matrix 12 V"
@@ -106,7 +118,7 @@ A software Oberheim Matrix-12, the 1980s programmable analog polysynth with modu
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed. The Soundfly page blocks automated reading; its wording was confirmed through search excerpts only, so open it once before approving.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -114,3 +126,4 @@ A software Oberheim Matrix-12, the 1980s programmable analog polysynth with modu
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

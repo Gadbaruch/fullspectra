@@ -56,6 +56,14 @@ demos:
     youtube_id: "XgN3F7AznrE"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia MINI V the definitive complete guide - Deep dive tutorial"
+    youtube_id: "d9sZXSVaADg"
+    source: "XNB (YouTube)"
+    official: false
+  - title: "Arturia's Mini V - The Worst - Or Best? - Minimoog Emulation? - I don't Care - Neither Should You"
+    youtube_id: "U3rJOp2bZWQ"
+    source: "Ian Waugh (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection X"
@@ -112,7 +120,7 @@ A recreation of the Minimoog Model D, the monosynth behind countless leads and b
 
 ## Missing / to check
 - First release: Minimoog V announced at NAMM, January 2004 (Arturia press release).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Leads (not used): John Nathaniel and Victor Le Masne stories on arturia.com; Men I Trust say they use Arturia's Minimoog sounds (Reverb interview, page blocks automated reading, not verified). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -121,3 +129,4 @@ A recreation of the Minimoog Model D, the monosynth behind countless leads and b
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

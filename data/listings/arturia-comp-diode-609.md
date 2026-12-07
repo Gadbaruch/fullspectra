@@ -56,6 +56,18 @@ demos:
     youtube_id: "9yREFmXfcTw"
     source: "Arturia (YouTube)"
     official: true
+  - title: "DON'T buy a $4000 Neve 33609N.. try the ARTURIA COMP DIODE-609 instead 😱"
+    youtube_id: "9eKyLiQHVWg"
+    source: "Paul Third (YouTube)"
+    official: false
+  - title: "Arturia - Comp DIODE-609 - Mixing With Mike Plugin of the Week"
+    youtube_id: "NynkAliIk1w"
+    source: "Mixing With Mike (YouTube)"
+    official: false
+  - title: "Arturia FX Collection 2, Comp DIODE-609 review"
+    youtube_id: "T4I7hBoihR8"
+    source: "Soundkandy Studio (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -89,7 +101,7 @@ A recreation of the Neve 33609 diode-bridge compressor and limiter. For smooth b
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -98,3 +110,4 @@ A recreation of the Neve 33609 diode-bridge compressor and limiter. For smooth b
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/dynamics from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

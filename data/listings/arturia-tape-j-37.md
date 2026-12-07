@@ -60,6 +60,18 @@ demos:
     youtube_id: "z4IMHNQYy_0"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Not Your Regular Tape Machine. Arturia Tape-J 37"
+    youtube_id: "fNutvm8BIqo"
+    source: "Alex Reid (YouTube)"
+    official: false
+  - title: "Arturia TAPE J-37 and it's immediately Warmth - Short Demo |No Talking| @ArturiaOfficial"
+    youtube_id: "-4rAR5pVVT0"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "✅ El MASTERING PERFECTO NO EXIS... 😱😨 (Arturia Tape J37) 🤯"
+    youtube_id: "Q3lW38fmTrA"
+    source: "Arez Producer (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -93,7 +105,7 @@ A recreation of the Studer J37 tape machine, with four tape colour modes and a d
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -102,3 +114,4 @@ A recreation of the Studer J37 tape machine, with four tape colour modes and a d
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

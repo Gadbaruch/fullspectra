@@ -62,6 +62,18 @@ demos:
     youtube_id: "q8jnwOreGKw"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia OB-Xa V Demo"
+    youtube_id: "mzIV7ojlC_U"
+    source: "once upon a synth (YouTube)"
+    official: false
+  - title: "Arturia OB XA V vs OB-6: Are they similar?"
+    youtube_id: "UFrOP5XFn6k"
+    source: "Starsky Carr (YouTube)"
+    official: false
+  - title: "Arturia OB-Xa V | No Talking |"
+    youtube_id: "pYQLm7Mq3vM"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia OB-Xa V"
@@ -114,7 +126,7 @@ A recreation of the Oberheim OB-Xa, the 1980s analog polysynth behind huge brass
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Blu2th story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -123,3 +135,4 @@ A recreation of the Oberheim OB-Xa, the 1980s analog polysynth behind huge brass
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

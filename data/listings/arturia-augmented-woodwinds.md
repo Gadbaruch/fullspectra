@@ -51,7 +51,15 @@ images:
     alt: "Augmented WOODWINDS interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-woodwinds/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented Woodwinds Amazing Presets!"
+    youtube_id: "bZryAJR8rdc"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
+  - title: "Augmented Woodwinds Arturia V Collection X"
+    youtube_id: "q3mAy5RLaPg"
+    source: "Walter Giroldi (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection X"
@@ -100,7 +108,7 @@ Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recor
 - Also considered, left out because the category already says it: cinematic.
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -108,3 +116,4 @@ Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recor
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -64,6 +64,18 @@ demos:
     youtube_id: "PiyG1tG23nk"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia EFX Ambient Sound Snacks - An Experimental Spectral FX For Textures | SYNTH ANATOMY"
+    youtube_id: "65gKu16HEdU"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia EFX Ambient & Pitch Shifter-910 - Part of the FX Collection 6 Pro - PC & Mac"
+    youtube_id: "8wezFajIbyU"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Stop Using Boring Reverbs! Use THIS Instead | Arturia Efx AMBIENT"
+    youtube_id: "3m4NZSoGJ6E"
+    source: "Tyler.l (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -97,7 +109,7 @@ A dual-engine ambient effect with drag-and-drop modulation and spatial tools, fo
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -106,3 +118,4 @@ A dual-engine ambient effect with drag-and-drop modulation and spatial tools, fo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/multi-fx from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

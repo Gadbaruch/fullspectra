@@ -56,6 +56,18 @@ demos:
     youtube_id: "FcSd1Dy5JB4"
     source: "Arturia (YouTube)"
     official: true
+  - title: "ARTURIA Rev SPRING-636 / BEST VST SPRING REVERB / GUITAR DEMO TEST"
+    youtube_id: "VvyJ5Zk9PNU"
+    source: "Stamatis Stabos (YouTube)"
+    official: false
+  - title: "Spring vs. Plate Reverbs | Arturia REV Plate-140 & REV Spring-636"
+    youtube_id: "CfI8fWNAh_M"
+    source: "Plugin Boutique (YouTube)"
+    official: false
+  - title: "Mike Dean 4:20 sound with Arturia Rev.SPRING-636"
+    youtube_id: "QkyzHfcw3CQ"
+    source: "amagrasmusic (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -94,7 +106,7 @@ A recreation of the Grampian 636 spring reverb with its saturated germanium prea
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +114,4 @@ A recreation of the Grampian 636 spring reverb with its saturated germanium prea
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

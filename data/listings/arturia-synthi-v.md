@@ -56,6 +56,18 @@ demos:
     youtube_id: "Y101KVboz-M"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Synthi V Demo"
+    youtube_id: "k2Bn-s3uMLU"
+    source: "once upon a synth (YouTube)"
+    official: false
+  - title: "ARTURIA SYNTHI V  SOUNDS"
+    youtube_id: "aT0G_mmZ3GY"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
+  - title: "Virtual vs Original: Arturia Synthi V and EMS Synthi AKS"
+    youtube_id: "UxrHsV0nHLg"
+    source: "Chris Mick Studentsmusic (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 7"
@@ -104,7 +116,7 @@ A recreation of the EMS Synthi, the briefcase modular with a pin matrix, used by
 - Also considered, left out because the category already says it: modular.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -112,3 +124,4 @@ A recreation of the EMS Synthi, the briefcase modular with a pin matrix, used by
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

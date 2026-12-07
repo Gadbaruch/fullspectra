@@ -52,6 +52,18 @@ demos:
     youtube_id: "VoIZqci0dSE"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Filter MINI - A Moog inspired Low Pass filter - Review and Demo"
+    youtube_id: "i8SHDstJ3bo"
+    source: "UDi Audio (YouTube)"
+    official: false
+  - title: "No Bulls#*t plugin review tutorial - Filter mini by Arturia"
+    youtube_id: "uehqQo_LE94"
+    source: "XNB (YouTube)"
+    official: false
+  - title: "ARTURIA: Moog Mini V MINI Filter"
+    youtube_id: "pC9xNcKX3iI"
+    source: "Noisegate (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -90,7 +102,7 @@ The Minimoog ladder filter as an effect, with modulation added. Smooth, warm fil
 
 ## Missing / to check
 - Formats: the product page lists Standalone; confirm the effect really runs as a standalone app.
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -98,3 +110,4 @@ The Minimoog ladder filter as an effect, with modulation added. Smooth, warm fil
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

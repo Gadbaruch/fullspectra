@@ -64,6 +64,18 @@ demos:
     youtube_id: "Mqm7eNQ7YL8"
     source: "Arturia (YouTube)"
     official: true
+  - title: "West coast synthesis explained on the Buchla Easel V by Arturia"
+    youtube_id: "N50XkzMkZp8"
+    source: "loopop (YouTube)"
+    official: false
+  - title: "Arturia Buchla Easel V Demo"
+    youtube_id: "qeIYmCsF2hU"
+    source: "once upon a synth (YouTube)"
+    official: false
+  - title: "Arturia Buchla Easel V Tutorial Ep#1 - Introduction"
+    youtube_id: "hyX4wi1geO8"
+    source: "One Man And His Songs (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia V Collection 6 review"
@@ -110,7 +122,7 @@ A recreation of Don Buchla's Music Easel, the early-1970s West Coast modular ins
 - Also considered, left out because the category already says it: west-coast.
 
 ## Missing / to check
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Molécule story and Todd Barton quote on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -119,3 +131,4 @@ A recreation of Don Buchla's Music Easel, the early-1970s West Coast modular ins
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

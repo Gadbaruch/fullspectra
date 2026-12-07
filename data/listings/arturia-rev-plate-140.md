@@ -56,6 +56,18 @@ demos:
     youtube_id: "omtEEzwTRKU"
     source: "Arturia (YouTube)"
     official: true
+  - title: "this SOUNDS pretty REAL! || Arturia Rev PLATE-140"
+    youtube_id: "42e9SI8Zy94"
+    source: "White Sea Studio (YouTube)"
+    official: false
+  - title: "Spring vs. Plate Reverbs | Arturia REV Plate-140 & REV Spring-636"
+    youtube_id: "CfI8fWNAh_M"
+    source: "Plugin Boutique (YouTube)"
+    official: false
+  - title: "Arturia - Rev PLATE-140 - Guitar Demo (Plate Reverb Plugin)"
+    youtube_id: "aRRVsRBNjd0"
+    source: "Ryan Lutton (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -94,7 +106,7 @@ A recreation of the EMT 140 plate reverb. Dense, bright plate reverb for vocals,
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Sean Tallman story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -103,3 +115,4 @@ A recreation of the EMT 140 plate reverb. Dense, bright plate reverb for vocals,
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

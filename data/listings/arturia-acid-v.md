@@ -72,6 +72,18 @@ demos:
     youtube_id: "yvtiGyix80I"
     source: "Arturia (YouTube)"
     official: true
+  - title: "NEW Arturia Acid V - Is this the BEST 303 emulation yet??"
+    youtube_id: "rVxzKcpYZpc"
+    source: "Emlyn In The Mix (YouTube)"
+    official: false
+  - title: "Arturia ACID V the definitive complete guide - Deep dive tutorial"
+    youtube_id: "k42dyf1VWgk"
+    source: "XNB (YouTube)"
+    official: false
+  - title: "Roland TB-303 Reimagined: Exploring Arturia's Acid V and it's Next-Level New Features"
+    youtube_id: "MmYT0tehDeQ"
+    source: "Alex Reid (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Acid V"
@@ -119,7 +131,7 @@ A recreation of the Roland TB-303 bass line synth, with three modulators, 17 eff
 - Also considered, left out because the category already says it: acid.
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 5 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): INVT story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -128,3 +140,4 @@ A recreation of the Roland TB-303 bass line synth, with three modulators, 17 eff
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

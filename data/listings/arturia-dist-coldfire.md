@@ -64,6 +64,18 @@ demos:
     youtube_id: "G9zQLVE3XH4"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Music Production Should Be This FUN - Arturia's FX Collection 3 & Dist COLDFIRE Review"
+    youtube_id: "PWLV6-XDkA4"
+    source: "Produce Like A Pro (YouTube)"
+    official: false
+  - title: "Arturia's Dist COLDFIRE VST Plugin is Disgusting!"
+    youtube_id: "wHPyxWIQWyM"
+    source: "Ave Mcree (YouTube)"
+    official: false
+  - title: "Arturia DIST COLDFIRE Sound Demo With Synthesizers and Drums"
+    youtube_id: "b2qvRh-LcX4"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Dist Coldfire"
@@ -102,7 +114,7 @@ A dual-engine distortion with an energetic interface and over 150 presets. Twist
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -110,3 +122,4 @@ A dual-engine distortion with an energetic interface and over 150 presets. Twist
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -56,6 +56,18 @@ demos:
     youtube_id: "7ebomGXZn40"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Vox Continental V"
+    youtube_id: "roVrzCOXA9U"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
+  - title: "ARTURIA  VOX Continental V Demo & Review [English Captions]"
+    youtube_id: "40GCNKqJ-EA"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "ARTURIA VOX CONTINENTAL V"
+    youtube_id: "n1WRCL_5kjk"
+    source: "AudioTechnology Magazine (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Vox Continental V"
@@ -95,7 +107,7 @@ A modelled Vox Continental 300 dual-manual transistor organ, heard with The Door
 
 ## Missing / to check
 - First release: Earliest build on Arturia's downloads page (v1.0, Sep 2013).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -103,3 +115,4 @@ A modelled Vox Continental 300 dual-manual transistor organ, heard with The Door
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -51,7 +51,23 @@ images:
     alt: "Augmented STRINGS interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-strings/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented Strings Intro - ALL Presets Demo"
+    youtube_id: "PCJrKgBHlLY"
+    source: "WaveBits (YouTube)"
+    official: false
+  - title: "Arturia Augmented Strings Intro | No Talking |"
+    youtube_id: "PFnmVp5G9u4"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "Arturia Augmented Strings PRESET DEMO Awesome Hybrid String Library"
+    youtube_id: "wvthuUILsGM"
+    source: "Ryan's Recording Corner (YouTube)"
+    official: false
+  - title: "Arturia Augmented STRINGS intro - first listen (and a scoop!)"
+    youtube_id: "Fn93J4x3tgw"
+    source: "Nu-Trix The Synth Guy (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia V Collection 9 review"
@@ -100,7 +116,7 @@ Sampled orchestral, chamber and solo strings combined with synthesis, with 500 p
 
 ## Missing / to check
 - First release: Earliest build on Arturia's downloads page is v1.1.0.2587 (2022-05); an earlier release may exist.
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -108,3 +124,4 @@ Sampled orchestral, chamber and solo strings combined with synthesis, with 500 p
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

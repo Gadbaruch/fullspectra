@@ -56,6 +56,18 @@ demos:
     youtube_id: "jnf7OvB_HZI"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia CP-70 V - a detailed demo and tutorial of a classic piano"
+    youtube_id: "oW6R5nZc3BQ"
+    source: "CatSynth TV (YouTube)"
+    official: false
+  - title: "Arturia CP70 V SOUNDS"
+    youtube_id: "-vSMpbTZv7k"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
+  - title: "CP-70 V Arturia V Collection X: No-Talk Demo & Patch Walkthrough"
+    youtube_id: "dDpUiIilxso"
+    source: "Walter Giroldi (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection X"
@@ -108,7 +120,7 @@ A recreation of Yamaha's CP-70 electric grand, the electro-acoustic piano of 197
 - Also considered, left out because the category already says it: electric-piano.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -116,3 +128,4 @@ A recreation of Yamaha's CP-70 electric grand, the electro-acoustic piano of 197
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

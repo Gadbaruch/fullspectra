@@ -58,6 +58,18 @@ demos:
     youtube_id: "kwH1HbDAj2c"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia SQ80 V - SonicLAB Review"
+    youtube_id: "3RkYjUQklA4"
+    source: "sonicstate (YouTube)"
+    official: false
+  - title: "Arturia SQ80 V | No Talking |"
+    youtube_id: "mERL0ly-cD4"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "ARTURIA SQ80 V // full review, demo and walkthrough"
+    youtube_id: "7LAdwyB0U-s"
+    source: "Starsky Carr (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicTech"
     title: "Arturia SQ80 V review: a fantastically weird hybrid synth respectfully resurrected"
@@ -105,7 +117,7 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): John Nathaniel story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -115,3 +127,4 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/wavetable from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

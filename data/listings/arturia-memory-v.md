@@ -66,6 +66,18 @@ demos:
     youtube_id: "oLtaFyTASs8"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia MEMORY V - The Memorymoog is BACK! Factory Presets Demo (No Talking)  @ArturiaOfficial"
+    youtube_id: "L6CnrI52r5M"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "A FANTASTIC New Synth - Arturia Memory V vs. Cherry Audio vs. Memorymoon vs. AIR"
+    youtube_id: "93hIxbESPN0"
+    source: "Alex Reid (YouTube)"
+    official: false
+  - title: "Arturia Memory V | No Talking |"
+    youtube_id: "Fkm7sYuYk6k"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Memory V"
@@ -112,7 +124,7 @@ A recreation of the 1982 Memorymoog, a six-voice analog polysynth with ladder fi
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 3 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -120,3 +132,4 @@ A recreation of the 1982 Memorymoog, a six-voice analog polysynth with ladder fi
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

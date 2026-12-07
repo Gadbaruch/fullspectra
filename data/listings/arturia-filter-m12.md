@@ -52,6 +52,18 @@ demos:
     youtube_id: "VoIZqci0dSE"
     source: "Arturia (YouTube)"
     official: true
+  - title: "ARTURIA: Multi-Mode Matrix 12 M12 Filter"
+    youtube_id: "OcPFVLbLpX0"
+    source: "Noisegate (YouTube)"
+    official: false
+  - title: "Arturia Filter M12 - Getting Creative with Filters"
+    youtube_id: "ckcyl1Q8VQs"
+    source: "UDi Audio (YouTube)"
+    official: false
+  - title: "No Bulls#*t plugin review tutorial - Filter M12 by Arturia"
+    youtube_id: "AjPH1cFIdBI"
+    source: "XNB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -90,7 +102,7 @@ The Oberheim Matrix-12 filter as an effect, with its many modes and modulation. 
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Chizzy story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -99,3 +111,4 @@ The Oberheim Matrix-12 filter as an effect, with its many modes and modulation. 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

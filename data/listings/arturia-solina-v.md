@@ -60,6 +60,18 @@ demos:
     youtube_id: "HWaOBBmmSEM"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Solina V The BIG Sound Test, Memory Lane Goodness"
+    youtube_id: "R_DnP8u2Cwc"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "ARTURIA  Solina V Demo & Review [English Captions]"
+    youtube_id: "l3Cp7o9F1hw"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "Arturia Solina V, una string machine que engancha"
+    youtube_id: "Xq7c6bZJm6I"
+    source: "Hispasonic (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Solina V"
@@ -98,7 +110,7 @@ A modelled Solina String Ensemble, the 1970s string machine heard in disco, funk
 - Also considered, left out because the category already says it: string-machine.
 
 ## Missing / to check
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -106,3 +118,4 @@ A modelled Solina String Ensemble, the 1970s string machine heard in disco, funk
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

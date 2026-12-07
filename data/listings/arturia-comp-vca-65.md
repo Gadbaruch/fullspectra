@@ -56,6 +56,18 @@ demos:
     youtube_id: "nNomtDmTcsk"
     source: "Arturia (YouTube)"
     official: true
+  - title: "dbx 165A (1970) vs Arturia Comp VCA-65"
+    youtube_id: "aL2cEogWUMU"
+    source: "shuyam【ゲーム作成講座】 (YouTube)"
+    official: false
+  - title: "Drum Compressor Arturia VCA-65"
+    youtube_id: "rdiTkCximyY"
+    source: "Home Recording Made Easy (YouTube)"
+    official: false
+  - title: "Adding Punch To Your DrumBus (VCA-65) By Arturia"
+    youtube_id: "o5DWHA2s03w"
+    source: "Simple Sound Life  (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -94,7 +106,7 @@ A recreation of the dbx 165 VCA compressor, known for snappy drum and bass compr
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +114,4 @@ A recreation of the dbx 165 VCA compressor, known for snappy drum and bass compr
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/dynamics from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

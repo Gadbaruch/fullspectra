@@ -52,6 +52,18 @@ demos:
     youtube_id: "sTGS0uzHZ4Q"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia 3 Preamps Test (1973-Pre, TridA-Pre, V76-Pre)"
+    youtube_id: "XNEIK2ft8Ss"
+    source: "Felix Wonka (YouTube)"
+    official: false
+  - title: "The Best UAD Alternative | Arturia Pre 1973"
+    youtube_id: "TA7Ppqs1tbE"
+    source: "Home Recording Made Easy (YouTube)"
+    official: false
+  - title: "Arturia Pre 1973 on stereo guitars"
+    youtube_id: "9VsQ3ChATJo"
+    source: "amagrasmusic (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia FX Collection"
@@ -90,7 +102,7 @@ A recreation of the Neve 1073 preamp and EQ. Drive it for saturation or use it t
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Richard Furth and Alicia Light quotes on the product page. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -100,3 +112,4 @@ A recreation of the Neve 1073 preamp and EQ. Drive it for saturation or use it t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

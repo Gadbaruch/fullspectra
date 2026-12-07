@@ -56,6 +56,18 @@ demos:
     youtube_id: "Jnunw_U9Tdk"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia EFX Motions Walkthrough | Sonic Kitchen | Andrea Cichecki | Thomann"
+    youtube_id: "fhBnlKXjkA0"
+    source: "Thomann Bedroom Producers (YouTube)"
+    official: false
+  - title: "Arturia EFX Motions - Rhythmic Multi-FX - SonicLAB Review"
+    youtube_id: "ldRkn5-S9B4"
+    source: "sonicstate (YouTube)"
+    official: false
+  - title: "Arturia Efx Motions Plugin Overview"
+    youtube_id: "TxiHyzNqZ_E"
+    source: "MATTHS (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Efx Motions"
@@ -94,7 +106,7 @@ A movement effect with five audio modules, a 16-step beat repeater and over 300 
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +114,4 @@ A movement effect with five audio modules, a 16-step beat repeater and over 300 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/modulation from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

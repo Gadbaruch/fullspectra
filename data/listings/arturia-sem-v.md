@@ -60,6 +60,18 @@ demos:
     youtube_id: "EG1MI73GUq8"
     source: "Arturia (YouTube)"
     official: true
+  - title: "arturia SEM V Demo&Review [English Captions]"
+    youtube_id: "N_n2ctb40B8"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "[1/5] : Arturia Oberheim SEM V TUTORIAL [ENG]"
+    youtube_id: "l92dLSSorHs"
+    source: "francolamuerte (YouTube)"
+    official: false
+  - title: "Arturia V collection SEM V synth, complete guide."
+    youtube_id: "im65J4mskWE"
+    source: "XNB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Oberheim SEM V"
@@ -108,7 +120,7 @@ A recreation of Oberheim's SEM, one of the first self-contained analog synth mod
 
 ## Missing / to check
 - First release: Oberheim SEM V v1.0 on Arturia's downloads page (Dec 2011).
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -116,3 +128,4 @@ A recreation of Oberheim's SEM, one of the first self-contained analog synth mod
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

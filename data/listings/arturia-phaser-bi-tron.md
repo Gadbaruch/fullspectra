@@ -51,7 +51,15 @@ images:
     alt: "Phaser BI-TRON interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-effects/phaser-bi-tron/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Phaser BI-TRON - Demo and Tutorial"
+    youtube_id: "xY4oDPCsfmE"
+    source: "CatSynth TV (YouTube)"
+    official: false
+  - title: "Arturia FX | Phaser BI-TRON | Presets Preview"
+    youtube_id: "gXDsELj3xio"
+    source: "Simon Le Grec (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -85,7 +93,7 @@ A recreation of the Mu-Tron Bi-Phase double phaser pedal, with two sweep generat
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -94,3 +102,4 @@ A recreation of the Mu-Tron Bi-Phase double phaser pedal, with two sweep generat
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/modulation from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

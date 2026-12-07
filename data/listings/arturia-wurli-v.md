@@ -56,6 +56,14 @@ demos:
     youtube_id: "zxbA4YxgxIU"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Wurli V - A detailed demo/tutorial of this updated classic"
+    youtube_id: "VQL3q0KP54U"
+    source: "CatSynth TV (YouTube)"
+    official: false
+  - title: "Arturia Wurli V | A Fully Customisable Wurlitzer Electric Piano | In Depth Review"
+    youtube_id: "hxp32PLm75k"
+    source: "Jimijaymes Productions (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Wurlitzer V"
@@ -109,7 +117,7 @@ A physically modelled Wurlitzer electric piano, the characterful, funky keys hea
 
 ## Missing / to check
 - First release: Wurlitzer V launch reported April 2012 (Synthtopia).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 2 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -117,3 +125,4 @@ A physically modelled Wurlitzer electric piano, the characterful, funky keys hea
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

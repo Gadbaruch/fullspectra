@@ -60,6 +60,18 @@ demos:
     youtube_id: "kwA7clyN9V0"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia B 3 V Organ, The BIG Soundtest"
+    youtube_id: "KyFVeX1pRN0"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Arturia B-3 V - Sound Demo"
+    youtube_id: "LgmA_kw66ug"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia B3-V Tutorial Ep.1 - Manuals & Drawbars"
+    youtube_id: "Yeh3uLI3epM"
+    source: "One Man And His Songs (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -93,7 +105,7 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 - Also considered, left out because the category already says it: organ.
 
 ## Missing / to check
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -102,3 +114,4 @@ A modelled tonewheel organ and rotary speaker, the sound behind rock, jazz, gosp
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

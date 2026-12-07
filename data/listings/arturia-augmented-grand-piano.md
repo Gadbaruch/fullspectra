@@ -53,7 +53,23 @@ images:
     alt: "Augmented GRAND PIANO interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-grand-piano/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented Grand Piano Sounds Demo | No Talking | @ArturiaOfficial"
+    youtube_id: "Er3XR2bCLvw"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "Arturia Augmented GRAND PIANO - Under the Hood Demo!"
+    youtube_id: "ldx-mOteaQ8"
+    source: "Creative Sauce (YouTube)"
+    official: false
+  - title: "Arturia Augmented GRAND PIANO Demo & Review"
+    youtube_id: "fj3PoW8d84w"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "Augmented Grand Piano - Arturia"
+    youtube_id: "3R-19WIDuOY"
+    source: "SoundSource (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Augmented Grand Piano"
@@ -101,7 +117,7 @@ A sampled grand piano fused with synthesis and effects, from a straight piano to
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -109,3 +125,4 @@ A sampled grand piano fused with synthesis and effects, from a straight piano to
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

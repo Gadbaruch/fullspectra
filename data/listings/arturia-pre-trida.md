@@ -52,6 +52,18 @@ demos:
     youtube_id: "sTGS0uzHZ4Q"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia 3 Preamps Test (1973-Pre, TridA-Pre, V76-Pre)"
+    youtube_id: "XNEIK2ft8Ss"
+    source: "Felix Wonka (YouTube)"
+    official: false
+  - title: "Arturia TridA-Pre Review"
+    youtube_id: "2q1P1hhOBYU"
+    source: "Home Recording Made Easy (YouTube)"
+    official: false
+  - title: "Arturia Pre TridA  -Revisión en Español-"
+    youtube_id: "7X-N6SS8y2E"
+    source: "Alonso Ararat (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -85,7 +97,7 @@ A recreation of the Trident A-Range channel strip, with its preamp and EQ. For t
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -95,3 +107,4 @@ A recreation of the Trident A-Range channel strip, with its preamp and EQ. For t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

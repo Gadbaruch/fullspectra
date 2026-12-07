@@ -56,6 +56,18 @@ demos:
     youtube_id: "T05i3ncP4DY"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Korg MS 20 V Synthesizer Sound Demo (V Collection 9)"
+    youtube_id: "oW1dGFgo40c"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia KORG MS-20 V Demo & Review"
+    youtube_id: "Wgc93NpkvEI"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "Arturia KORG MS-20 V - A detailed demo and tutorial"
+    youtube_id: "6Wsvw7qclIY"
+    source: "CatSynth TV (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 9"
@@ -103,7 +115,7 @@ A recreation of the KORG MS-20 semi-modular synth, with its aggressive filters a
 - Also considered, left out because the category already says it: semi-modular.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): DJ Swish story on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -112,3 +124,4 @@ A recreation of the KORG MS-20 semi-modular synth, with its aggressive filters a
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

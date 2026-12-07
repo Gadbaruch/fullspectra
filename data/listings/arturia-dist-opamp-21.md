@@ -60,6 +60,10 @@ demos:
     youtube_id: "u4tVT8sHP1c"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Dist OPAMP 21: a detailed demo and tutorial"
+    youtube_id: "5f3cokJz5ZI"
+    source: "CatSynth TV (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -93,7 +97,7 @@ An amp-style distortion and saturation effect based on a classic preamp pedal, w
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 1 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -102,3 +106,4 @@ An amp-style distortion and saturation effect based on a classic preamp pedal, w
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

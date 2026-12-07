@@ -51,7 +51,19 @@ images:
     alt: "ARP 2600 V interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/arp2600v/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia ARP 2600 v3 (Preset Playthrough)"
+    youtube_id: "esJg4qzi85Y"
+    source: "kerodean (YouTube)"
+    official: false
+  - title: "Arturia ARP2600 V Demo | No Talking |"
+    youtube_id: "RNkofQKGX6Q"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "Arturia ARP 2600 V: A Detailed Demo and Tutorial (Part 1)"
+    youtube_id: "04-9UUYC4ko"
+    source: "CatSynth TV (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -89,7 +101,7 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 
 ## Missing / to check
 - First release: ARP 2600 V first released October 2004 (Arturia press release).
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target.
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Discord and subreddit not checked.
@@ -98,3 +110,4 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/modular-synths from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

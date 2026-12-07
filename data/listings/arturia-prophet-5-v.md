@@ -56,6 +56,18 @@ demos:
     youtube_id: "aOQOajraVMM"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Prophet-5 V Demo & Review"
+    youtube_id: "oTzfyUy_nDo"
+    source: "musictrackjp (YouTube)"
+    official: false
+  - title: "Arturia PROPHET 5V the definitive complete guide - Deep dive tutorial"
+    youtube_id: "KtT1gcc136c"
+    source: "XNB (YouTube)"
+    official: false
+  - title: "Arturia Prophet 5-V | No Talking |"
+    youtube_id: "BVDmnKwXvwk"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia V Collection 9"
@@ -110,7 +122,7 @@ A recreation of the Sequential Prophet-5 (Rev 2), the classic analog polysynth, 
 - Also considered, left out because the category already says it: poly-mod.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
 - Leads (not used): Snow Patrol and Jenys stories on arturia.com. Rival Consoles' MusicRadar 'Prophet emulation' interview is about Repro-5, not Arturia. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -119,3 +131,4 @@ A recreation of the Sequential Prophet-5 (Rev 2), the classic analog polysynth, 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

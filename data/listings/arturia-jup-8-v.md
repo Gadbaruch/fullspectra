@@ -56,6 +56,18 @@ demos:
     youtube_id: "5eMNUal2JyE"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Jupiter 8V Software Synthesizer"
+    youtube_id: "uaaPTnlw0OE"
+    source: "Gear4music Guitars  (YouTube)"
+    official: false
+  - title: "Arturia Jupiter 8 V4 - Tutorial, Guide to Every Feature"
+    youtube_id: "tRRPh32RdA8"
+    source: "Digiphex Electronics (YouTube)"
+    official: false
+  - title: "Arturia Jup-8 V4 vs. Jup-8 V3 Jupiter-8 Vintage Synth VST Plugin Review | Arturia V Collection 8"
+    youtube_id: "ejPRPxdsUCU"
+    source: "Inflightmuzik (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Jupiter 8V"
@@ -95,7 +107,7 @@ A software Roland Jupiter-8, the early-1980s flagship polysynth, rebuilt with Ar
 
 ## Missing / to check
 - First release: Jupiter-8V v2.5 was out by 2012, so the first version is older; rebuilt as Jup-8 V later.
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Boy Harsher (Augustus Muller) and Snow Patrol stories on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -104,3 +116,4 @@ A software Roland Jupiter-8, the early-1980s flagship polysynth, rebuilt with Ar
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

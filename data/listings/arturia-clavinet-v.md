@@ -56,6 +56,18 @@ demos:
     youtube_id: "59IKvliQCwI"
     source: "Arturia (YouTube)"
     official: true
+  - title: "ARTURIA CLAVINET V"
+    youtube_id: "Oe4z_ViNC0U"
+    source: "Johnny Essi (YouTube)"
+    official: false
+  - title: "Arturia Clavinet V"
+    youtube_id: "BDSDunH9t0c"
+    source: "Hook Up, Inc. (YouTube)"
+    official: false
+  - title: "Arturia Clavinet V"
+    youtube_id: "JBsKw2ihllc"
+    source: "soundrope (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Clavinet V"
@@ -98,7 +110,7 @@ A physically modelled Hohner Clavinet, the funky, percussive keyboard of Superst
 - Also considered, left out because the category already says it: physical-modelling.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -106,3 +118,4 @@ A physically modelled Hohner Clavinet, the funky, percussive keyboard of Superst
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

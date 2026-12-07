@@ -59,6 +59,18 @@ demos:
     youtube_id: "ikCcFFbSCuQ"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Analog Lab Pro Presets"
+    youtube_id: "8gaoY7W13zY"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
+  - title: "Exploring Arturia Analog Lab Pro: Unlocking the World of Vintage Synthesis"
+    youtube_id: "HVoSUpSG_-k"
+    source: "UDi Audio (YouTube)"
+    official: false
+  - title: "Arturia Analog Lab: NO TALKING...just Sounds. | Gear4music Synths & Tech"
+    youtube_id: "BKN2Rf8Ss8o"
+    source: "Gear4music Synths & Tech (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicTech"
     title: "Arturia’s V Collection 11 Intro review"
@@ -106,7 +118,7 @@ A preset player for Arturia's instruments: over 28 synth and keyboard emulations
 
 ## Missing / to check
 - First release: Analog Lab V (5.0) released Dec 2020; earlier Analog Lab versions existed, first launch date not confirmed.
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Blu2th story on arturia.com and a B&H video; Malay says channel ORANGE used 'the Arturia stuff' (Splice, V Collection in general, not this product). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -116,3 +128,4 @@ A preset player for Arturia's instruments: over 28 synth and keyboard emulations
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

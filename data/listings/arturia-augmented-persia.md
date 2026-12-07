@@ -52,6 +52,18 @@ demos:
     youtube_id: "JrdHHJfXe6Q"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia AUGMENTED PERSIA - Audio Demo |No Talking|"
+    youtube_id: "GEtEKjVpLbQ"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "Arturia Augmented PERSIA Review | Presets + Creating My Own Sound"
+    youtube_id: "qKcxWUoZ3zc"
+    source: "A Joe-Blog Composer (YouTube)"
+    official: false
+  - title: "ARTURIA Augmented PERSIA  SOUND PRESET DEMO"
+    youtube_id: "aC1gg-_5nzk"
+    source: "muzykujkropkacom (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia release Augmented Persia"
@@ -101,7 +113,7 @@ Traditional Persian and Middle Eastern instruments (oud, tar, saz, ney, alto kam
 
 ## Missing / to check
 - First release: Earliest build on Arturia's downloads page is v2.0.0.6616 (2026-04); an earlier release may exist.
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -109,3 +121,4 @@ Traditional Persian and Middle Eastern instruments (oud, tar, saz, ney, alto kam
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

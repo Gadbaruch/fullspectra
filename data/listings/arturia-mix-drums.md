@@ -68,6 +68,18 @@ demos:
     youtube_id: "3PAUiLtOvVQ"
     source: "Arturia (YouTube)"
     official: true
+  - title: "The Easiest Way To Make Drums Sound HUGE | Mix DRUMS by Arturia"
+    youtube_id: "5giDebRv6jw"
+    source: "Produce Like A Pro (YouTube)"
+    official: false
+  - title: "Drummer Engineer reviews Arturia MIX DRUMS"
+    youtube_id: "Tame0VSRmAo"
+    source: "Audio Toolshed (YouTube)"
+    official: false
+  - title: "Did Arturia Just Make the Only Drum Plugin You Need? Arturia Mix Drums"
+    youtube_id: "I4Iynop87h4"
+    source: "AreDoubleYou (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -101,7 +113,7 @@ A drum bus processor with analog-style compression, dual-engine saturation and E
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 4 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -110,3 +122,4 @@ A drum bus processor with analog-style compression, dual-engine saturation and E
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/multi-fx from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

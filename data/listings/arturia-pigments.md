@@ -85,6 +85,18 @@ demos:
     youtube_id: "khdBdQAIhiA"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Pigments wants me to sell my Iridium (again)"
+    youtube_id: "EtLVWOgpyS8"
+    source: "Jameson Nathan Jones (YouTube)"
+    official: false
+  - title: "Arturia PIGMENTS 7 - Audio Demo |No Talking| @ArturiaOfficial"
+    youtube_id: "6azhlxYCwHg"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "The PIGMENTS by ARTURIA deep dive guide tutorial"
+    youtube_id: "agG8lLrpe3Y"
+    source: "XNB (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia Pigments review"
@@ -139,7 +151,7 @@ Arturia's own flagship synth: wavetable, virtual analog, granular, sampling, har
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 8 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Virtual Riot, ill.Gates, Dem Jointz, Chizzy, Jenys and Flosstradamus stories on arturia.com; Equipboard lists Disclosure and Plaid (sources not checked). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -149,3 +161,4 @@ Arturia's own flagship synth: wavetable, virtual analog, granular, sampling, har
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

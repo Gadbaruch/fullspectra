@@ -53,7 +53,19 @@ images:
     alt: "Augmented MALLETS interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-mallets/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented Mallets | No Talking |"
+    youtube_id: "YyvKmMYoeCY"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "AUGMENTED MALLETS PLAY - Christmas Gift- Preset Demo |No Talking|  @ArturiaOfficial"
+    youtube_id: "bDaiiOQYnNc"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "DON'T MISS THIS: Augmented Mallets by Arturia Is FREE Until Jan 2nd"
+    youtube_id: "PnomWfch_4c"
+    source: "A Joe-Blog Composer (YouTube)"
+    official: false
 mentions:
   - outlet: "CDM"
     title: "Freebies: Mallets get Arturia's Augmented treatment"
@@ -95,7 +107,7 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Below the 4–10 target. Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -103,3 +115,4 @@ Marimba, vibraphone, celeste and tubular bells, recorded and combined with synth
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

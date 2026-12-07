@@ -52,6 +52,18 @@ demos:
     youtube_id: "j5r2HhDeFgE"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Add Some Mellow LoFi Character | Arturia Tape Mello-Fi"
+    youtube_id: "7IkR_HI9roU"
+    source: "Audio Tech TV (YouTube)"
+    official: false
+  - title: "Arturia Tape MELLO-FI PresetTest | Saturation Plugin (No Taking)"
+    youtube_id: "mLdIOa-bMwk"
+    source: "櫻井徳右衛門ギターDTMチャンネル (YouTube)"
+    official: false
+  - title: "Arturia Tape MELLO-FI x Rhodes"
+    youtube_id: "gU2YqI2XSqg"
+    source: "Kuai Tape's DTM (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -85,7 +97,7 @@ Mellotron-style tape behaviour as an effect: wobble, saturation and filtering fo
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Nosaj Thing story on arturia.com. Arturia's own stories and quotes are marketing.
@@ -95,3 +107,4 @@ Mellotron-style tape behaviour as an effect: wobble, saturation and filtering fo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/lo-fi-degrade from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -68,6 +68,18 @@ demos:
     youtube_id: "-k3yoBrp2Q4"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia CMI V | Enjoying Fairlight sample library"
+    youtube_id: "wRa-dTnW9vk"
+    source: "Woody Piano Shack (YouTube)"
+    official: false
+  - title: "Arturia CMI V - First Look"
+    youtube_id: "t817JzdgCJg"
+    source: "ADSR Music Production Tutorials (YouTube)"
+    official: false
+  - title: "Arturia CMI V Demo"
+    youtube_id: "x7Xx7nkc18U"
+    source: "once upon a synth (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia V Collection 6 review"
@@ -114,7 +126,7 @@ A recreation of the Fairlight CMI Series IIx, the first commercially available d
 - Also considered, left out because the category already says it: 8-bit.
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 4 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (not used): Victor Le Masne and Steve Levine stories on arturia.com. Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -123,3 +135,4 @@ A recreation of the Fairlight CMI Series IIx, the first commercially available d
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/samplers from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -56,6 +56,18 @@ demos:
     youtube_id: "sp_YogZ1zhI"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Vocoder V: Demo and Tutorial"
+    youtube_id: "_0qLUDE2Fpk"
+    source: "CatSynth TV (YouTube)"
+    official: false
+  - title: "Shpongle-Style Vocal Manipulation with Arturia Vocoder V"
+    youtube_id: "vhz69PLe-zQ"
+    source: "Dash Glitch (YouTube)"
+    official: false
+  - title: "VOCODER V ARTURIA V Collection 8"
+    youtube_id: "1pfLv7XqFRs"
+    source: "Robert Dudzic (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia V Collection 8 review"
@@ -102,7 +114,7 @@ A 16-band vocoder with a synth, patch bay routing, 11 effects and a sample playe
 - Also considered, left out because the category already says it: vocoder.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: Arturia groups Vocoder V with its analog synths; no vocoder shelf exists. Could also fit effects/pitch-vocal.
@@ -111,3 +123,4 @@ A 16-band vocoder with a synth, patch bay routing, 11 effects and a sample playe
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

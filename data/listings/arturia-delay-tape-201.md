@@ -56,6 +56,18 @@ demos:
     youtube_id: "GxB67j18WWw"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia - Delay TAPE-201 - Guitar Demo (Tape Echo Plugin)"
+    youtube_id: "JThzF8tGrkc"
+    source: "Ryan Lutton (YouTube)"
+    official: false
+  - title: "Arturia Delay Tape-201 Review | In the Beat | Sensho | Thomann"
+    youtube_id: "QQd_FME-PIA"
+    source: "Thomann Bedroom Producers (YouTube)"
+    official: false
+  - title: "A guide to Arturia TAPE-201 delay - deep dive tutorial"
+    youtube_id: "XPGq7fHI9Vs"
+    source: "XNB (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -89,7 +101,7 @@ A recreation of the Roland RE-201 Space Echo tape delay with its spring reverb. 
 
 ## Missing / to check
 - Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -98,3 +110,4 @@ A recreation of the Roland RE-201 Space Echo tape delay with its spring reverb. 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/delay from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

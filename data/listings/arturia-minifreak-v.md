@@ -86,6 +86,18 @@ demos:
     youtube_id: "7KapzwOTk9s"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Minifreak V - Standalone Software Synth NOW AVAILABLE [demo and review]"
+    youtube_id: "fdarosXtWUI"
+    source: "Patrick Breen (YouTube)"
+    official: false
+  - title: "Arturia Minifreak V - V5 Firmware"
+    youtube_id: "I3LjKwpknI4"
+    source: "GEOSynths (YouTube)"
+    official: false
+  - title: "Arturia MiniFreak (Hardware) vs Arturia MiniFreak V (Software) [Synthesizer Demo]"
+    youtube_id: "afOOrw2nAnc"
+    source: "Mr. Card Synths (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia MiniFreak V"
@@ -136,7 +148,7 @@ The software twin of Arturia's MiniFreak hardware: two digital engines with many
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 8 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: multi-engine digital/analog-style hybrid synth; no multi-engine shelf exists, filed under hybrid.
@@ -145,3 +157,4 @@ The software twin of Arturia's MiniFreak hardware: two digital engines with many
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

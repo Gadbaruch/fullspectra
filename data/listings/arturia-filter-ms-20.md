@@ -56,6 +56,18 @@ demos:
     youtube_id: "-V9m3iPLGI0"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Filter MS-20 By Arturia is FREE for a Limited Time! Merry Christmas🎄"
+    youtube_id: "7xuWVF3pGlI"
+    source: "Bolo Da Producer (YouTube)"
+    official: false
+  - title: "The Arturia Filter MS-20 FX Plugin"
+    youtube_id: "Nm5B0t1oFUQ"
+    source: "One Man And His Songs (YouTube)"
+    official: false
+  - title: "FREE Arturia Filter MS-20 V (4 simple patches)"
+    youtube_id: "rivfre6fL2s"
+    source: "DATABROTH (YouTube)"
+    official: false
 mentions: []
 community:
   places:
@@ -89,7 +101,7 @@ The KORG MS-20 filters as an effect, with distortion and modulation. Make anythi
 
 ## Missing / to check
 - Formats: the product page lists Standalone; confirm the effect really runs as a standalone app.
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Mentions: none found yet (the web-search quota ran out during research); look for Sound On Sound, MusicRadar, MusicTech and Attack reviews.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
@@ -98,3 +110,4 @@ The KORG MS-20 filters as an effect, with distortion and modulation. Make anythi
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/eq-filter from the Arturia FX Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

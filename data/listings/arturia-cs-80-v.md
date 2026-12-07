@@ -56,6 +56,18 @@ demos:
     youtube_id: "3EBZb_qut6c"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia CS80 V The BIG Soundtest Classic and Iconic Synth"
+    youtube_id: "PGhoU2mMoBk"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "arturia cs-80v"
+    youtube_id: "brsCvVyBH4s"
+    source: "thommc (YouTube)"
+    official: false
+  - title: "Arturia CS-80 V: Preset Demos and Programming Basics"
+    youtube_id: "x_-fliYK4us"
+    source: "CatSynth TV (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia CS80V"
@@ -95,7 +107,7 @@ A software Yamaha CS-80, the expressive polysynth heard on the Blade Runner soun
 
 ## Missing / to check
 - First release: CS-80V v1.2 was available by October 2004; launch date not confirmed.
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Leads (Arturia-hosted or unverified, not used): Victor Le Masne story; Yonatan Watts and Toddla T stories; a Hans Zimmer quote on the product page; Spencer Zahn on Splice (Arturia-sponsored tips piece). Arturia's own stories and quotes are marketing.
 - Discord and subreddit not checked.
@@ -104,3 +116,4 @@ A software Yamaha CS-80, the expressive polysynth heard on the Blade Runner soun
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

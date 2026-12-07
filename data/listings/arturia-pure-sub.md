@@ -80,6 +80,18 @@ demos:
     youtube_id: "zqxGOKDNS9U"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Pure Sub is Crazy 🔥"
+    youtube_id: "SL_8LbbXDN8"
+    source: "Bolo Da Producer (YouTube)"
+    official: false
+  - title: "Exploring Arturia's Pure Sub... UWU"
+    youtube_id: "hwsHpME3kaw"
+    source: "Red Means Recording (YouTube)"
+    official: false
+  - title: "Arturia PURE SUB | Best Presets Demo (Pure Sound, No Talk) @ArturiaOfficial"
+    youtube_id: "jToZSfgwVlQ"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicTech"
     title: "Master the drop with Arturia's new Pure SUB soft bass synthesizer"
@@ -128,7 +140,7 @@ A dedicated bass synth. Shape the fundamental, harmonics and texture in separate
 - Also considered, left out because the category already says it: bass.
 
 ## Missing / to check
-- Demos: official Arturia videos only; independent demos not searched yet.
+- Demos: 7 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Category: a dedicated bass synth with no exact shelf; filed under analog-style as the closest subtractive home.
@@ -137,3 +149,4 @@ A dedicated bass synth. Shape the fundamental, harmonics and texture in separate
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

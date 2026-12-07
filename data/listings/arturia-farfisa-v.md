@@ -56,6 +56,18 @@ demos:
     youtube_id: "ro3b0D9MhCA"
     source: "Arturia (YouTube)"
     official: true
+  - title: "Arturia Farfisa V - Sound Demo"
+    youtube_id: "u5SuYQ7wZYk"
+    source: "SYNTH ANATOMY (YouTube)"
+    official: false
+  - title: "Arturia V Collection 6 | Farfisa V Presets"
+    youtube_id: "R8KpDYUcWOc"
+    source: "Simon Le Grec (YouTube)"
+    official: false
+  - title: "Arturia Farfisa-V Tutorial - Original Features"
+    youtube_id: "Ww9kX5FeDso"
+    source: "One Man And His Songs (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Farfisa V"
@@ -94,7 +106,7 @@ A modelled Farfisa combo organ, the reedy sound of 1960s garage and surf rock an
 - Also considered, left out because the category already says it: organ.
 
 ## Missing / to check
-- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -102,3 +114,4 @@ A modelled Farfisa combo organ, the reedy sound of 1960s garage and surf rock an
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/sample-based/pianos-keys from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

@@ -60,6 +60,18 @@ demos:
     youtube_id: "9uZQI_Fg-Ds"
     source: "Arturia (YouTube)"
     official: true
+  - title: "First look at the Synthx V | Arturia's NEW Synth!"
+    youtube_id: "ojup8miKCDo"
+    source: "Jon Audio (YouTube)"
+    official: false
+  - title: "Synthx V vs. Elka-X | What Makes Arturia's Synthx V Different?"
+    youtube_id: "E5KnTqHMe18"
+    source: "Alex Reid (YouTube)"
+    official: false
+  - title: "SYNTHX V (Elka Synthex) Sound Demo - No Talking @ArturiaOfficial"
+    youtube_id: "TivA-_PSfLc"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Arturia Synthx V"
@@ -108,7 +120,7 @@ A recreation of the Elka Synthex, a rare Italian analog polysynth of the early 1
 - Also considered, left out because the category already says it: bright.
 
 ## Missing / to check
-- Demos: only 2 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 2 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -116,3 +128,4 @@ A recreation of the Elka Synthex, a rare Italian analog polysynth of the early 1
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad

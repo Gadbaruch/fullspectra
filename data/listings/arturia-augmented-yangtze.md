@@ -51,7 +51,23 @@ images:
     alt: "Augmented YANGTZE interface, second view"
     source: "Image: Arturia"
     permission: "official product page, https://www.arturia.com/products/software-instruments/augmented-yangtze/overview, downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "Arturia Augmented Yangtze | No Talking |"
+    youtube_id: "AL48Os7pH0o"
+    source: "DKS SYNTH LAB (YouTube)"
+    official: false
+  - title: "Arturia Augmented YANGTZE | Walkthrough and Demo"
+    youtube_id: "VZLqrC15DbM"
+    source: "UDi Audio (YouTube)"
+    official: false
+  - title: "Augmented YANGTZE  - Traditional Chinese Instruments with Power! Sound Demo @ArturiaOfficial"
+    youtube_id: "_OxWz2icJVk"
+    source: "Davide Puxeddu (YouTube)"
+    official: false
+  - title: "NEW ARTURIA PLUGIN IS INSANE! Augmented Yangtze"
+    youtube_id: "4A4kCrOCOYM"
+    source: "AreDoubleYou (YouTube)"
+    official: false
 mentions:
   - outlet: "MusicRadar"
     title: "Arturia Augmented Yangtze review"
@@ -100,7 +116,7 @@ Traditional Chinese instruments (dizi, xiao, yangqin, erhu, pipa, guqin) sampled
 - Also considered, left out because the category already says it: world-instruments.
 
 ## Missing / to check
-- Demos: only 0 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). Some independent channels tag @ArturiaOfficial in titles; whether any video is sponsored was not checked.
 - Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
 - Discord and subreddit not checked.
 - Conflict of interest: none found.
@@ -108,3 +124,4 @@ Traditional Chinese instruments (dizi, xiao, yangqin, erhu, pipa, guqin) sampled
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/hybrid from the Arturia V Collection grouping and the product page
 - 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad
