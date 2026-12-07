@@ -43,7 +43,19 @@ links:
     url: https://www.plogue.com/downloads.html#bidule
   - label: "User manual"
     url: https://plogue.com/bidule/help/index.html
-images: []
+images:
+  - src: /images/tools/plogue-bidule/ui-1.webp
+    alt: "Bidule patch routing MIDI through an arpeggiator, a file looper and hosted plugins"
+    source: "Image: Plogue"
+    permission: "official site, https://www.plogue.com/products/bidule.html (bidule_screenshot_01.png), downloaded 2026-12-07"
+  - src: /images/tools/plogue-bidule/ui-2.webp
+    alt: "Bidule FFT patch with Bin Delay and Feedback curve editors"
+    source: "Image: Plogue"
+    permission: "official site, https://www.plogue.com/products/bidule.html (bidule_screenshot_02.png), downloaded 2026-12-07"
+  - src: /images/tools/plogue-bidule/ui-3.webp
+    alt: "Bidule with three audio file players feeding a multichannel panner and recorder"
+    source: "Image: Plogue"
+    permission: "official site, https://www.plogue.com/products/bidule.html (bidule_screenshot_04.png), downloaded 2026-12-07"
 demos:
   - title: "Bidule: basic connections and key shortcuts"
     youtube_id: "uH3pF3esMj0"
@@ -107,7 +119,7 @@ A modular environment and plugin host from Plogue: wire its own modules ("bidule
 (none)
 
 ## Missing / to check
-- **No image yet:** plogue.com has four official screenshots (bidule_screenshot_01–04.png on the product page), but the site refuses automated downloads. Save them by hand from https://www.plogue.com/products/bidule.html into public/images/tools/plogue-bidule/.
+- Images: three of the four official screenshots on the product page, saved through a browser (the site refuses plain downloads) and converted to WebP. Screenshot 03 is only 298×169 px and was left out. All four show an older Windows interface; ask Plogue for current macOS/Windows screenshots or a press kit.
 - Filed under Workstations › Modular & patching: the product page says "modular audio software"; Plogue's store calls it "A modular plug-in host". Alternative: Workstations › Plugin hosts.
 - Formats: plugin downloads are "AU" and "VST/VSTi/VST3" (VST2 also); the plugin needs the registered standalone.
 - Platforms note "one key covers all of an individual's computers" from the store's licence text ("One key… for any of your stations"); schools need one key per station.
