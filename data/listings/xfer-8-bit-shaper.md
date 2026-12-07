@@ -43,7 +43,11 @@ stores: []
 links:
   - label: Developer (freeware page)
     url: https://xferrecords.com/freeware
-images: []
+images:
+  - src: /images/tools/xfer-8-bit-shaper/interface.webp
+    alt: "8-Bit Shaper interface: pre-gain, pre-pan, post-gain and wet sliders around the shaper display"
+    source: "Image: Xfer Records"
+    permission: "composited 2026-12-07 at Gad's request from the interface graphics inside the official Mac installer from https://xferrecords.com/freeware (bmp00128.png faceplate, bmp00129.png slider track, bmp00130.png slider handle): sliders at mid, wet at full; the shaper curve and buttons are not shown; Xfer publishes no screenshot or manual; shown at 3x"
 demos:
   - title: "Free VST / AU - 8 Bit Shapper by XferRecords"
     youtube_id: "Dux6kXGbjK8"
@@ -79,10 +83,10 @@ A small free distortion that crushes the signal to 8 bits through a "bent" waves
 ## Missing / to check
 - Shelf: rekkerd calls it a waveshaper effect; filed under Saturation & distortion. Lo-fi & degrade is the alternative.
 - Age: 2010 release with no VST3 and Windows VST2 only. Reality confidence medium: it may not load in hosts that dropped VST2 (and Apple Silicon support not stated). Consider rejecting as legacy.
-- No images on Xfer's page.
-- Images: the official installer has no manual and its interface graphic is a blank faceplate (controls are separate graphics), so there is still no usable image (checked 2026-12-07).
+- Images: composited from the official installer's interface graphics (sliders only; the shaper curve is drawn by the plugin's code and is missing); replace with a real screenshot if one appears.
 
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Saturation & distortion: described as a waveshaper (rekkerd launch news; Xfer's page lists name only).
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-07 interface image composited from the official installer's graphics (Gad)
