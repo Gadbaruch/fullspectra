@@ -1,0 +1,100 @@
+---
+schema_version: 11
+name: Dimension Expander
+slug: xfer-dimension-expander
+developer: Xfer Records
+developer_note: "Steve Duda's company, makers of Serum"
+category: effects/modulation
+platforms: [macOS, Windows]
+platforms_note: "Also VST2 (macOS and Windows)"
+formats: [AU]
+price_usd: 0
+price_model: free
+price_note: "Free download (Xfer freeware page)"
+difficulty: beginner
+difficulty_reason: "A handful of controls; drop it on a mono part and it widens."
+first_release: "2008"
+first_release_confidence: low
+last_update: "2021-06"
+last_update_note: "v1.230 new GUI with delay-line display (BPB, Jun 2021); freeware page now offers v1.24, date not stated"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Chorus-style doubling makes parts wide and thick."
+  - k: vintage
+    why: "Emulates a late-80s chorus-style dimension effect."
+  - k: cheap-but-special
+    why: "Free, and a favourite quick widener for years."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [Gad]
+approved_on: 2026-12-07
+url: https://xferrecords.com/freeware
+stores: []
+links:
+  - label: Developer (freeware page)
+    url: https://xferrecords.com/freeware
+images: []
+demos:
+  - title: "Dimension Expander - FREE Stereo Widening VST Plugin"
+    youtube_id: "IWsnbfTlt8M"
+    source: "ZigZag Production Studio (YouTube)"
+    official: false
+  - title: "My Favourite Free Plugin: Dimension Expander"
+    youtube_id: "OVw-6VZ7nQM"
+    source: "Multiplier (YouTube)"
+    official: false
+  - title: "Free Dimension Expander From Xfer Records | Make Your Trance Production Elements Sound Big and Wide!"
+    youtube_id: "fQshlWtQI88"
+    source: "Rob Behrens (YouTube)"
+    official: false
+  - title: "Dimension Expander by Xfer Records"
+    youtube_id: "BqUn4xWF8AQ"
+    source: "UPROAR 24 (YouTube)"
+    official: false
+mentions:
+  - outlet: "Bedroom Producers Blog"
+    title: "Xfer Records Updates FREE Dimension Expander With A New GUI"
+    url: https://bedroomproducersblog.com/2021/06/30/xfer-dimension-expander/
+    date: "2021-06"
+    note: "v1.230 redesign; DSP unchanged."
+  - outlet: "rekkerd.org"
+    title: "Dimension Expander free spatial expander updated to v1.230"
+    url: https://rekkerd.org/dimension-expander-free-spatial-expander-updated-to-v1-230/
+    note: "Update news."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://xferrecords.com/forums
+    - type: Discord
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@XferRecords
+used_by: []
+---
+
+## Summary
+A free stereo widener built on a chorus-style "dimension" effect rather than mid/side tricks: short modulated delays spread a mono or narrow part across the field. Few controls, quick results. For pads, synths and anything that needs to sit wider in the mix.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: 'vintage' is already proposed for the Effects feels)
+
+## Missing / to check
+- Images: none on Xfer's freeware page.
+- First release: 2008 comes from a search summary of a KVR forum announcement thread (not read). Low confidence.
+- Shelf: Xfer's freeware page gives no description; filed under Modulation (chorus-based). Utilities is not an option (no stereo-imaging shelf). Taxonomy note in report.
+- Formats: VST2 + AU on macOS, VST on Windows; no VST3 listed. VST2 isn't a filter value.
+- Industry use: none found (no dedicated search beyond Xfer batch queries).
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: chorus-style spatial expander (BPB / rekkerd descriptions; Xfer's page lists name only).
+- 2026-12-07 approved by Gad ("approve all")
