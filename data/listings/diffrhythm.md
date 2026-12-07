@@ -47,9 +47,9 @@ links:
     url: https://arxiv.org/abs/2503.01183
 images:
   - src: /images/tools/diffrhythm/online-demo.webp
-    alt: "DiffRhythm's online demo: a lyrics box with timestamped lines, a text style prompt, music duration and quality/speed settings, and a Generate button"
+    alt: "DiffRhythm's online demo: a lyrics box with timestamped lines, the text style prompt \"Pop Emotional Piano\", music duration and quality/speed settings, and a Generate button"
     source: "Image: ASLP lab"
-    permission: "screenshot of the official Hugging Face Space, https://huggingface.co/spaces/ASLP-lab/DiffRhythm, captured 2026-12-07; the default sample lyrics (from a commercial song) were replaced with the demo's own format example before capture"
+    permission: "screenshot of the official Hugging Face Space, https://huggingface.co/spaces/ASLP-lab/DiffRhythm, captured 2026-12-07; the default sample lyrics (from a commercial song) were replaced with the demo's own format example, its Best Practices Guide collapsed and its own \"Pop Emotional Piano\" text example entered before capture; cropped to the lyrics, prompt and Generate area"
 demos:
   - title: "DiffRhythm - Full-Length Song Generation from Text or Audio - Install Locally"
     youtube_id: "87E7UyO7dY0"
@@ -96,7 +96,7 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 ## Missing / to check
 - Licence checked 2026-12-07: README says "DiffRhythm (code and DiT weights) is released under the Apache License 2.0"; the DiffRhythm-1_2-full card says apache-2.0. The separate DiffRhythm-vae card (huggingface.co/ASLP-lab/DiffRhythm-vae) has `license_name: stable-audio-community` and says the VAE "is fine-tuned from Stable Audio Open" so is subject to the Stability AI Community License Agreement (stability.ai/community-license-agreement, updated 5 Jul 2024): free for research, non-commercial and commercial use under US$1M annual revenue; commercial users must register; "Powered by Stability AI" attribution; outputs may not be used to train other foundation models. The repo's own LICENSE.md file was not read.
 - Training data not described in the README; the authors' disclaimer warns about stylistic similarity and asks users to disclose AI involvement.
-- Image: screenshot of the official online demo (Hugging Face Space by ASLP-lab), cropped below its logo header. Its default sample lyrics come from a commercial song, so they were swapped for the demo's own two-line format example before capture.
+- Image: screenshot of the official online demo (Hugging Face Space by ASLP-lab), cropped to the lyrics, prompt and Generate area (guide collapsed; text prompt is the demo's own "Pop Emotional Piano" example). Its default sample lyrics come from a commercial song, so they were swapped for the demo's own two-line format example before capture.
 - Press mentions: none found in the music outlets searched.
 - Platforms: Python/PyTorch, so assumed cross-platform; README install steps are Linux-first.
 
@@ -106,3 +106,4 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 - 2026-12-07 licence corrected at Gad's request: the VAE weights are under the Stability AI Community licence, not Apache-2.0 (VAE model card); licence, price note and Summary updated.
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-07 image replaced at Gad's request (code-tool rule: official interface screenshot over logo): official online demo.
+- 2026-12-07 image recropped at Gad's request to the lyrics, prompt and Generate area so it reads at card size.
