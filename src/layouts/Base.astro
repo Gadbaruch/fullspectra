@@ -55,5 +55,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <slot />
     </main>
     <Footer />
+    <script is:inline>
+      // Sale prices come from a nightly job; hide any whose reading is too old (the job stopped seeing it).
+      (function () {
+        var today = new Date().toISOString().slice(0, 10);
+        document.querySelectorAll('[data-sale-until]').forEach(function (el) {
+          if (el.getAttribute('data-sale-until') < today) el.hidden = true;
+        });
+      })();
+    </script>
   </body>
 </html>

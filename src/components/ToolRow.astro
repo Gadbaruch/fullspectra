@@ -6,6 +6,7 @@ import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, type Listing } from '../li
 import { priceIn } from '../lib/currency';
 import { devSlug } from '../lib/filter-core';
 import Price from './Price.astro';
+import Sale from './Sale.astro';
 import { href } from '../lib/taxonomy';
 import { keywordColor, tint } from '../lib/colors';
 interface Props { item: Listing; index?: number; feels?: string[] }
@@ -32,6 +33,7 @@ const img = d.images[0];
   </div>
   <div class="row-key">
     <div class="row-price"><Price d={d} /></div>
+    <Sale slug={d.slug} chip />
     <div class="row-level" style={`--a:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
     <div class="row-runs mono">{d.platforms.join(' · ')}</div>
   </div>

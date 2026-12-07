@@ -1,4 +1,7 @@
-# Builds the site and publishes it to GitHub Pages on every push to main.
+# Builds the site and publishes it to GitHub Pages on every push to main, and nightly.
+# Nightly (and manual) runs first refresh sale prices from official stores (`npm run prices`,
+# see PLAN.md "Sale prices") and commit data/prices/ when it changed. A push made with the
+# workflow's own token doesn't start another run, so there's no loop.
 # Setup: repo Settings → Pages → Source: "GitHub Actions"; custom domain fullspectra.org.
 # Form keys: Settings → Secrets and variables → Actions → Variables:
 #   PUBLIC_KIT_FORM_ID, PUBLIC_WEB3FORMS_KEY (both are public values, not secrets).
@@ -7,10 +10,12 @@ name: Deploy
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 3 * * *' # 03:17 UTC
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # only used to commit data/prices/ on nightly runs
   pages: write
   id-token: write
 
@@ -28,6 +33,23 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+
+      - name: Refresh sale prices
+        if: github.event_name != 'push'
+        continue-on-error: true # a failed store keeps its last reading, which then ages out
+        run: |
+          npx playwright install --with-deps chromium-headless-shell
+          npm run prices
+      - name: Commit prices
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          git add data/prices
+          if git diff --cached --quiet; then echo "Prices unchanged"; exit 0; fi
+          git -c user.name="fullspectra-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Nightly prices $(date -u +%F)"
+          git pull --rebase origin main && git push origin HEAD:main
+
       - run: npm run build:prod
         env:
           PUBLIC_KIT_FORM_ID: ${{ vars.PUBLIC_KIT_FORM_ID }}

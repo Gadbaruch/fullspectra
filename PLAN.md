@@ -241,3 +241,37 @@ Counts per category/shelf/sub-shelf · **Alternatives** = same shelf, most share
 - Optional later: email alert for new suggestions; per-tool OG images.
 
 **Checkpoint passed:** Gad said "make your own best decisions" → all §2 assumptions apply.
+
+---
+
+## Sale prices (automated) — proposal · 7 Dec 2026
+
+**Problem.** Developers price by region and run frequent sales (Baby Audio Tekno: list €115, Black Friday €49). Listings keep **list prices only** (`price_usd`, `price_eur`); keeping sales current by hand is impossible.
+
+**Recommendation.** A nightly job reads prices from the developer's own storefront or the official App Store, writes them to `data/prices/current.json` (never to listings), and rebuilds the site. A listing shows a sale line only when the store's current price is below its own regular price and the reading is fresh (≤ 3 days). No reading → no badge, so stale sales disappear on their own. Cost €0 (GitHub Actions minutes on a public repo; one page load per developer per night).
+
+### What we found, per source (probed 7 Dec 2026)
+
+| Source | Machine-readable? | Regular + sale? | Regions | Terms / politeness | Verdict |
+|---|---|---|---|---|---|
+| **App Store** — `itunes.apple.com/lookup?id=…&country=us\|it` | Yes, official free JSON API, no key | **Current only** (no "was" price) | Any storefront (`country=`) | Public Apple search API; ~20 calls/min soft limit | ✅ **Built.** "Regular" = highest price seen in the last 90 days (kept in `data/prices/appstore-history.json`). First drop after we start watching shows as "price drop". |
+| **Baby Audio** (babyaud.io) — FastSpring Store Builder embedded in a Webflow page | Yes, but only inside their page: the FastSpring endpoint refuses other origins (`403 invalid-origin`), and we won't fake an Origin header | **Yes**: `priceValue` (regular) and `unitPriceValue` (current) for all 55 products in one load | Any country via the page's own `fastspring.builder.country('US'/'IT')` | robots.txt allows everything; we load one public page per night in a headless browser, block ads/trackers, honest user-agent | ✅ **Built** (headless Chromium via Playwright). Paddle on the same page only prices the "Plugin Collection Plan" subscription, not single products. |
+| **Paddle** (`api.paddle.com/pricing-preview`) | Yes, with the merchant's public client-side token + price IDs | Only if the merchant passes a discount; most Paddle sellers bake sales into the page | Yes (`address.countryCode`) | Client tokens are meant for the merchant's own checkout; using them from our server is grey | ⚠️ Only with the developer's OK. Prefer the page-render approach. |
+| **Shopify** stores (`/products/<handle>.json`) | Yes, public | **Yes**: `price` + `compare_at_price` | Store's base currency only (Markets need geo) | Public endpoint, robots usually allows `/products` | ✅ Easy next adapter when a listed developer uses Shopify. |
+| **schema.org `Offer` JSON-LD** in product pages | Sometimes | Current price; sale only if `priceSpecification`/`strikethroughPrice` is used (rare) | Usually one | Public HTML, robots check | ⚠️ Generic fallback, low value. Valhalla DSP returned 403 to a plain fetch (bot protection) — don't push past it; Valhalla rarely discounts anyway. |
+| **Plugin Boutique / KVR Marketplace** feeds | Plugin Boutique: product feeds only for approved affiliates; KVR: no public feed | Yes (they're retailers) | Mostly USD/GBP | Requires joining their affiliate programmes and accepting their terms; feeds are licensed for promoting *their* store | ⏸️ Later, together with the affiliate-links decision. They're official resellers, not the developer: label clearly ("at Plugin Boutique"). Needs Gad to sign up and read the terms. |
+
+### How it works (built)
+- `src/lib/prices.ts` — pure logic: types, App Store / FastSpring parsing, 90-day regular-price history, robots.txt check, `saleFor()` (fresh + at least 5% below regular).
+- `scripts/prices/fetch.ts` (`npm run prices`) — App Store ids come from each listing's `stores` (`apps.apple.com/…/id123`); FastSpring products are mapped in `data/prices/sources.json` (listing slug → store product path). Each source fails on its own: a failure keeps the old reading, which then ages out. Prints **list-price drift** (store's regular ≠ our list price, e.g. I Heart NY $39 vs our $35) for Gad to review; it never edits listings.
+- Output: `data/prices/current.json` (+ App Store history). Committed by the bot, so every deploy has the last known readings.
+- `.github/workflows/deploy.yml` — adds a nightly schedule (03:17 UTC). On schedule/manual runs it fetches prices, commits `data/prices/` if changed, then builds and deploys as usual. Pushes from the bot don't retrigger the workflow (GitHub rule), so no loops.
+- Site: listing page shows "On sale at babyaud.io: $59 (was $129)" under the price, in the chosen currency, with "checked 7 Dec". Tool rows get a small SALE tag. A tiny script hides sale lines older than 3 days, so a page that isn't rebuilt can't show a dead sale for long.
+
+### Rules kept
+List prices are untouched · only the developer's own site, the App Store, or (later) permitted retailer feeds · robots.txt checked before every page fetch · no logins, no faked headers · one request per developer per night · sale lines name the store and link to it.
+
+### Open for Gad
+1. OK to run the headless-browser read of babyaud.io nightly? (Polite and public, but worth a courtesy email to Baby Audio; they might even give us a feed.)
+2. Show sales on cards/rows too, or only on listing pages? (Built: listing line + small row tag.)
+3. Plugin Boutique affiliate feed: decide with affiliate links (needs sign-up).

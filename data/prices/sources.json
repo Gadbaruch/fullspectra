@@ -1,0 +1,29 @@
+{
+  "_about": "Where `npm run prices` reads sale prices. App Store apps need no entry: their ids come from each listing's `stores` links. FastSpring: one public product page of the developer that loads their FastSpring Store Builder; `products` maps listing slug → FastSpring product path. `countries` picks the storefront read for each currency.",
+  "fastspring": [
+    {
+      "store": "babyaud.io",
+      "page": "https://babyaud.io/tekno",
+      "countries": { "USD": "US", "EUR": "IT" },
+      "products": {
+        "baby-audio-atoms": "atoms",
+        "baby-audio-ba-1": "BA-1",
+        "baby-audio-comeback-kid": "comeback-kid",
+        "baby-audio-crystalline": "crystalline",
+        "baby-audio-grainferno": "Grainferno",
+        "baby-audio-humanoid": "Humanoid",
+        "baby-audio-hyperwarp": "hyperwarp",
+        "baby-audio-i-heart-ny": "i-heart-ny",
+        "baby-audio-ihny-2": "ihny-2",
+        "baby-audio-parallel-aggressor": "parallel-aggressor",
+        "baby-audio-smooth-operator-pro": "smooth-operator-pro",
+        "baby-audio-spaced-out": "spaced-out",
+        "baby-audio-subculture": "subculture",
+        "baby-audio-super-vhs": "super-vhs",
+        "baby-audio-taip": "taip",
+        "baby-audio-tekno": "Tekno",
+        "baby-audio-transit-2": "transit-2"
+      }
+    }
+  ]
+}
