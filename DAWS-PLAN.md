@@ -58,14 +58,14 @@ Images: developer sites or official store pages only, converted to WebP, credite
 
 | Listing | Slug | Status |
 |---|---|---|
-| BandLab | bandlab | todo |
-| Soundtrap | soundtrap | todo |
-| Amped Studio | amped-studio | todo |
-| openDAW | opendaw | todo |
-| Audiotool | audiotool | todo |
-| Soundation | soundation | todo |
-| BeepBox | beepbox | todo |
-| Signal | signal-midi-sequencer | todo |
+| BandLab | bandlab | drafted |
+| Soundtrap | soundtrap | drafted |
+| Amped Studio | amped-studio | drafted |
+| openDAW | opendaw | drafted |
+| Audiotool | audiotool | drafted |
+| Soundation | soundation | drafted |
+| BeepBox | beepbox | drafted |
+| Signal | signal-midi-sequencer | drafted |
 
 ## Plugin hosts (`workstations/plugin-hosts`)
 
@@ -91,6 +91,6 @@ Images: developer sites or official store pages only, converted to WebP, credite
 ## Progress
 - [x] full-daws (23 drafts; NanoStudio 2 skipped)
 - [x] new-experimental (9 drafts)
-- [ ] browser-daws
+- [x] browser-daws (8 drafts)
 - [ ] plugin-hosts
 - [ ] build passes, report sent
