@@ -1,0 +1,114 @@
+---
+schema_version: 12
+name: "API 550"
+slug: waves-api-550
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/eq-filter
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 149
+price_model: paid
+price_note: "List price $149 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "Fixed-frequency, stepped controls like the hardware."
+first_release: "2008-01"
+first_release_confidence: medium
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: bright
+    why: "Punchy, forward API tone."
+  - k: vintage
+    why: "Models the 1960s 550A and 550B."
+  - k: warm
+    why: "Proportional-Q colour."
+tags: [emulation]
+industry_use: "used by notable artists"
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [Gad]
+approved_on: 2026-12-07
+url: https://www.waves.com/plugins/api-550
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/api-550
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-api-550/product-1.webp
+    alt: "API 550 interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/api-550.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "How to Use the Waves API 550A and 550B - The Complete Guide"
+    youtube_id: "f8Kqbt_JUCE"
+    source: "Patrick Istefanidis (YouTube)"
+    official: false
+  - title: "How To Use: Waves API 550A EQ Plugin @MattMontanez"
+    youtube_id: "MjOT5Bz84cY"
+    source: "Matt Montanez (mattMONTANEZ) (YouTube)"
+    official: false
+  - title: "Como usar el API 550A y el API 550B de WAVES"
+    youtube_id: "-sUPg2ruEaY"
+    source: "ELIAS MUSIC (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Waves API Collection"
+    url: https://www.soundonsound.com/reviews/waves-api-collection
+    date: "2008-01"
+    note: "Review of the API Collection (550A, 550B, 560, 2500): characterful EQs and a versatile bus compressor; expensive at the time."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by:
+  - who: "Bernard Löhr (engineer, 'Mamma Mia! Here We Go Again' soundtrack)"
+    what: "His usual vocal EQ; on Lily James' lead vocal (SOS Inside Track, Oct 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-abba-mamma-mia-here-we-go-again
+---
+
+## Summary
+Models of the API 550A (three-band) and 550B (four-band) equalisers from the late 1960s, with their proportional-Q curves. A punchy, musical EQ for drums, guitars and buses. For mixers who want classic American console EQ.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: available by 2008-01 (Sound On Sound review 'Waves API Collection'); launch news not found
+- Demos: no official Waves video matched; independent videos only.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: read 1 Sound On Sound Inside Track articles found by targeted search and kept 1 use(s) confirmed on the page; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Equalizers')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
