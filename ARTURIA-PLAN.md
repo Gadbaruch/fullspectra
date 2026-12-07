@@ -64,7 +64,7 @@ Images: medias.arturia.net only (Arturia's own CDN), converted to WebP, credited
 | Analog Lab | instruments/hybrid |
 | Spark 2 | workstations/grooveboxes |
 
-## Effects (41)
+## Effects (40)
 
 | Listing | Category |
 |---|---|
@@ -82,6 +82,6 @@ Images: medias.arturia.net only (Arturia's own CDN), converted to WebP, credited
 ## Progress
 - [x] Catalogue crawl, prices, versions, images, official videos
 - [x] Mentions for most instruments (search quota ran out before the effects)
-- [ ] Instruments drafted, build passes, committed
-- [ ] Effects drafted, build passes, committed
+- [x] Instruments drafted, build passes, committed
+- [x] Effects drafted, build passes, committed
 - [ ] Report to Gad

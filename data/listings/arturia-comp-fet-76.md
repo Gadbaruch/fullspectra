@@ -1,0 +1,104 @@
+---
+schema_version: 11
+name: "Comp FET-76"
+slug: arturia-comp-fet-76
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX]
+price_usd: 79
+price_eur: 79
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's FX Collection bundles"
+difficulty: beginner
+difficulty_reason: "Classic four-ratio FET compressor layout."
+first_release: "2019-04"
+first_release_confidence: high
+last_update: "2026-02"
+last_update_note: "v1.7.1 (2026-02-06, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: gritty
+    why: "Fast, aggressive FET compression when pushed."
+  - k: bright
+    why: "Brings vocals and drums forward."
+  - k: warm
+    why: "Analog colour."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-effects/comp-fet76/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-effects/comp-fet76/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/comp-fet76
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-comp-fet-76/ui-1.webp
+    alt: "Comp FET-76 interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-effects/comp-fet76/overview, downloaded 2026-12-07"
+  - src: /images/tools/arturia-comp-fet-76/ui-2.webp
+    alt: "Comp FET-76 interface, second view"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-effects/comp-fet76/overview, downloaded 2026-12-07"
+demos:
+  - title: "3 Compressors You'll Actually Use: Tutorials - FET-76"
+    youtube_id: "yo6UOLkptEg"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia FX Collection"
+    url: https://www.soundonsound.com/reviews/arturia-fx-collection
+    date: "2020-04"
+    note: "Covered in a review of the first FX Collection bundle, which includes it."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of the 1176 FET compressor, a fast studio standard for vocals, drums and bass. For tonal shaping and tight dynamic control.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/dynamics from the Arturia FX Collection grouping and the product page

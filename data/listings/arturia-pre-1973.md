@@ -1,0 +1,101 @@
+---
+schema_version: 11
+name: "Pre 1973"
+slug: arturia-pre-1973
+developer: Arturia
+developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
+category: effects/saturation-distortion
+platforms: [macOS, Windows]
+platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
+formats: [VST3, AU, AAX]
+price_usd: 49
+price_eur: 49
+price_model: paid
+price_note: "List price on arturia.com (7 Dec 2026); Arturia lists the same figure in € and $ · also sold in Arturia's FX Collection bundles"
+difficulty: beginner
+difficulty_reason: "Preamp gain plus a simple three-band EQ."
+first_release: "2018-03"
+first_release_confidence: high
+last_update: "2026-02"
+last_update_note: "v1.9.1 (2026-02-06, Arturia downloads page)"
+added: 2026-12-07
+keywords:
+  - k: warm
+    why: "Arturia pitches it for warming up digital signals."
+  - k: gritty
+    why: "Drive it for saturation."
+  - k: bright
+    why: "Console EQ highs add presence."
+industry_use: not yet checked
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.arturia.com/products/software-effects/1973-pre/overview
+stores: []
+links:
+  - label: Developer
+    url: https://www.arturia.com/products/software-effects/1973-pre/overview
+  - label: Downloads & manuals
+    url: https://www.arturia.com/support/downloads-manuals/product/1973-pre
+  - label: Support
+    url: https://www.arturia.com/support
+images:
+  - src: /images/tools/arturia-pre-1973/ui-1.webp
+    alt: "Pre 1973 interface"
+    source: "Image: Arturia"
+    permission: "official product page, https://www.arturia.com/products/software-effects/1973-pre/overview, downloaded 2026-12-07"
+demos:
+  - title: "3 Preamps You'll Actually Use: Tutorial"
+    youtube_id: "sTGS0uzHZ4Q"
+    source: "Arturia (YouTube)"
+    official: true
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Arturia FX Collection"
+    url: https://www.soundonsound.com/reviews/arturia-fx-collection
+    date: "2020-04"
+    note: "Covered in a review of the first FX Collection bundle, which includes it."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://www.arturia.com/support
+      note: "Arturia support, FAQ and manuals"
+    - type: Community
+      status: official
+      url: https://www.arturia.com/community
+      note: "Arturia community hub"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/Arturiaweb
+    - label: Instagram
+      url: https://www.instagram.com/arturia_official
+    - label: TikTok
+      url: https://www.tiktok.com/@arturia_official
+    - label: Facebook
+      url: https://www.facebook.com/arturia.instruments
+used_by: []
+---
+
+## Summary
+A recreation of the Neve 1073 preamp and EQ. Drive it for saturation or use it to add gentle colour to digital tracks. For mixing engineers and producers who want classic console warmth.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
+- Demos: only 1 official Arturia video(s) found; independent demos not searched yet (target 4–10).
+- Used by: not researched yet (SOS Inside Track, Equipboard, interviews). Arturia's own artist pages and testimonials are marketing, so they are leads only, never used-by sources.
+- Industry use set to "not yet checked" until the used-by search is done.
+- Discord and subreddit not checked.
+- Category: a preamp + EQ; no channel-strip shelf exists, filed under saturation-distortion.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/saturation-distortion from the Arturia FX Collection grouping and the product page
