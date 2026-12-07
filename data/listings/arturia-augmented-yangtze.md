@@ -1,10 +1,11 @@
 ---
-schema_version: 11
+schema_version: 12
 name: "Augmented YANGTZE"
 slug: arturia-augmented-yangtze
 developer: Arturia
 developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
 category: instruments/hybrid
+instrument: [bowed-strings, plucked-strings, woodwind]
 platforms: [macOS, Windows]
 platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
@@ -30,7 +31,7 @@ industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
-backfill_review: none
+backfill_review: pending
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
@@ -112,6 +113,10 @@ Traditional Chinese instruments (dizi, xiao, yangqin, erhu, pipa, guqin) sampled
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
+## Backfill to review
+- v12 stays in instruments/hybrid: Arturia describes a blend of recorded instruments and synthesis, not a realistic reproduction (arturia.com, fetched 7 Dec 2026).
+- v12 instrument: bowed-strings, plucked-strings, woodwind (from the instruments named in the product page).
+
 ## Pending keywords
 - cinematic: not in the instruments feels set; proposed because it names what the tool is known for.
 - Also considered, left out because the category already says it: world-instruments.
@@ -127,3 +132,4 @@ Traditional Chinese instruments (dizi, xiao, yangqin, erhu, pipa, guqin) sampled
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 v12: checked against the realism rule, stays in Hybrid; instrument bowed-strings, plucked-strings, woodwind; judgement → Backfill to review. Agent, requested by Gad
