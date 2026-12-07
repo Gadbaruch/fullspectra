@@ -566,6 +566,27 @@
           ]
         },
         {
+          "slug": "stereo-imaging",
+          "name": "Stereo & imaging",
+          "description": "Wideners, imagers and stereo placement.",
+          "sub_shelves": [],
+          "sample_count": 16,
+          "sample_top_products": [
+            {
+              "name": "MicroShift",
+              "dev": "Soundtoys"
+            },
+            {
+              "name": "Ozone Imager",
+              "dev": "iZotope"
+            },
+            {
+              "name": "Dimension Expander",
+              "dev": "Xfer Records"
+            }
+          ]
+        },
+        {
           "slug": "pitch-vocal",
           "name": "Pitch & vocal",
           "description": "Tuning, harmonising and voice processing.",

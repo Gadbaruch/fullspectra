@@ -4,7 +4,7 @@ name: MicroShift
 slug: soundtoys-microshift
 developer: Soundtoys
 developer_note: "Effects maker founded as Wave Mechanics by engineers who worked on the Eventide H3000"
-category: effects/modulation
+category: effects/stereo-imaging
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ (not ARM) · Also VST2 and AAX AudioSuite, 64-bit only · internet needed to activate; iLok optional, two computers"
 formats: [VST3, AU, AAX]
@@ -141,7 +141,7 @@ A stereo widener built on the classic studio trick of detuning and delaying each
 (none: all keywords are from the Effects feels set)
 
 ## Missing / to check
-- Taxonomy: there is no stereo/imaging shelf. Filed under Modulation (closest: a chorus-like doubler; Soundtoys describes a "stereo widening trick" using pitch shift and delay). See report for a proposed shelf.
+- Shelf: Stereo & imaging. Soundtoys describes it as a "classic stereo widening trick" (pitch shift plus delay). Modulation was the fallback before the shelf existed.
 - Stu White's use is of Little MicroShift (included).
 - Release date: KVR news "SoundToys releases MicroShift", 19 Feb 2014 (Little MicroShift came first, in 2013, per search summary).
 - No euro price: soundtoys.com lists dollars only.
@@ -153,3 +153,4 @@ A stereo widener built on the classic studio trick of detuning and delaying each
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Make It Wide: classic stereo widening trick")
 - 2026-12-07 approved by Gad
+- 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad)

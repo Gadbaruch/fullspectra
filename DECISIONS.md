@@ -53,6 +53,7 @@ Gad asked Claude to make the calls on all open questions in PLAN.md §2. Decided
 - **Currencies:** USD/EUR switch in the header, remembered in localStorage, default EUR for eurozone browser locales. Listings keep `price_usd` and may add official `price_eur`; missing euro prices show as a "≈€" estimate (fixed rate in `src/lib/currency.ts`). Filters and sorting use the chosen currency.
 - **List prices only.** Sale prices change too often to curate by hand; automating them is a later, separate piece of work.
 - **New & weird removed for now** (Gad): `/new/` page, its RSS feed, header link and sitemap entry are gone; the newsletter copy no longer uses the name. `new` stays a reserved slug so the page can come back (restore from git: `src/pages/new/`).
+- **New shelf: Effects › Stereo & imaging** (Gad): wideners, imagers and stereo placement, after Modulation. Proposed by the Soundtoys batch (MicroShift had no fitting shelf). Soundtoys MicroShift and Xfer Dimension Expander move there from Modulation. No schema bump: a new shelf with mechanical moves, like the Granular move.
 
 ## 2026-12-07 — UI trials (Gad)
 - **Tagline:** "All the music software, organised for humans." (header, page titles, footer, brief).

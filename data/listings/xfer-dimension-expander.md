@@ -4,7 +4,7 @@ name: Dimension Expander
 slug: xfer-dimension-expander
 developer: Xfer Records
 developer_note: "Steve Duda's company, makers of Serum"
-category: effects/modulation
+category: effects/stereo-imaging
 platforms: [macOS, Windows]
 platforms_note: "Also VST2 (macOS and Windows)"
 formats: [AU]
@@ -90,7 +90,7 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 ## Missing / to check
 - Images: none on Xfer's freeware page.
 - First release: 2008 comes from a search summary of a KVR forum announcement thread (not read). Low confidence.
-- Shelf: Xfer's freeware page gives no description; filed under Modulation (chorus-based). Utilities is not an option (no stereo-imaging shelf). Taxonomy note in report.
+- Shelf: Stereo & imaging (it is a stereo widener). Xfer's freeware page gives no description; Modulation (chorus-based) is the alternative.
 - Formats: VST2 + AU on macOS, VST on Windows; no VST3 listed. VST2 isn't a filter value.
 - Industry use: none found (no dedicated search beyond Xfer batch queries).
 - Conflict of interest: none found.
@@ -98,3 +98,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: chorus-style spatial expander (BPB / rekkerd descriptions; Xfer's page lists name only).
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad; its own notes had flagged the missing shelf)
