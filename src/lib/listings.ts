@@ -110,8 +110,8 @@ export function keywordIndex(list: Listing[]) {
 }
 
 export type Developer = CollectionEntry<'developers'>['data'] & { slug: string };
-export const DEV_KIND_LABEL = { indie: 'Indie', company: 'Company', startup: 'Startup', 'open-source': 'Open source' } as const;
-export const DEV_KIND_COLOR = { indie: '#8EEBCB', company: '#9FB6FF', startup: '#FFB98F', 'open-source': '#B79CFF' } as const;
+export const DEV_KIND_LABEL = { indie: 'Indie', company: 'Company', startup: 'Startup', 'open-source': 'Open source', research: 'Research' } as const;
+export const DEV_KIND_COLOR = { indie: '#8EEBCB', company: '#9FB6FF', startup: '#FFB98F', 'open-source': '#B79CFF', research: '#F2E28A' } as const;
 export const DEV_SIZE_LABEL = { solo: 'One person', small: 'Small team', medium: 'Mid-size', large: 'Large' } as const;
 
 /** Developer facts from data/developers.yaml, by slug. Warns (once) about listing developers with no entry. */
