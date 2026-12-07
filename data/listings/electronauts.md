@@ -1,0 +1,120 @@
+---
+schema_version: 12
+name: "Electronauts"
+slug: electronauts
+developer: Survios
+developer_note: "Los Angeles VR game studio (Raw Data, Creed: Rise to Glory)"
+category: toys/vr-xr-worlds
+platforms: [VR]
+platforms_note: "Meta Quest (Quest 2, 3, 3S, Pro), PC VR on Steam, PlayStation VR · VR only"
+formats: [Standalone]
+price_usd: 19.99
+price_model: paid
+price_note: "$19.99 on Steam and the Meta Quest store"
+difficulty: beginner
+difficulty_reason: "Everything stays on the beat and in key, so people with no musical training get good-sounding results quickly."
+first_release: "2018-08"
+first_release_confidence: high
+last_update: "2019-06"
+last_update_note: "Quest release with cross-buy (UploadVR/Survios); later updates not checked"
+added: 2026-12-07
+keywords:
+  - k: immersive
+    why: "You stand inside a stage of floating instruments and visuals in VR."
+  - k: playful
+    why: "Sampler orbs, drum pads and 'sonic grenades' you hit and throw with tracked controllers."
+  - k: loop-based
+    why: "You remix ready-made song stems by triggering, layering and recording loops."
+  - k: scale-locked
+    why: "The engine keeps everything in time and in key, whatever you play."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [Gad]
+approved_on: 2026-12-07
+url: https://survios.com/studio/game/electronauts/
+stores:
+  - label: "Steam"
+    url: https://store.steampowered.com/app/691160/Electronauts__VR_Music/
+  - label: "Meta Quest"
+    url: https://www.meta.com/experiences/electronauts/2022341094553436/
+links:
+  - label: "Developer"
+    url: https://survios.com/studio/game/electronauts/
+images:
+  - src: /images/tools/electronauts/ui-1.webp
+    alt: "Electronauts in VR: hands hitting glowing sampler towers on a neon stage"
+    source: "Image: Survios"
+    permission: "official store page, https://store.steampowered.com/app/691160/ (screenshot 2), downloaded 2026-12-07"
+  - src: /images/tools/electronauts/ui-2.webp
+    alt: "Electronauts DJ deck with instruments in front of a neon tunnel"
+    source: "Image: Survios"
+    permission: "official store page, https://store.steampowered.com/app/691160/ (screenshot 1), downloaded 2026-12-07"
+demos:
+  - title: "Electronauts - Gameplay Video [VR, HTC Vive, Oculus Rift, WMR, PSVR]"
+    youtube_id: "NkiBCPbrNXc"
+    source: "vrgamecritic (YouTube)"
+    official: false
+  - title: "Multiplayer VR Music Making - Electronauts!"
+    youtube_id: "0pcr80DHBOg"
+    source: "LIV (YouTube)"
+    official: false
+  - title: "Electronauts - VR Music"
+    youtube_id: "aiTCQJXUJok"
+    source: "Jesttara (YouTube)"
+    official: false
+mentions:
+  - outlet: Road to VR
+    title: "'Electronauts' VR Review"
+    url: https://roadtovr.com/electronauts-review-vr-express-your-inner-groove/
+    date: "2018"
+    note: "Review: auto-timing lets non-musicians make tracks that sound good; high comfort score."
+  - outlet: UploadVR
+    title: "Electronauts Made Me Feel Like Daft Punk In Less Than Five Minutes"
+    url: https://www.uploadvr.com/electronauts-made-me-feel-like-daft-punk-in-less-than-five-minutes/
+    date: "2018"
+    note: "Polished and intuitive mixing; lasting appeal depends on how much you like experimenting."
+  - outlet: Variety
+    title: "Electronauts From Survios: First Impressions of the VR Music Tool"
+    url: https://variety.com/2018/digital/news/electronauts-vr-first-look-1202662962/
+    date: "2018"
+    note: "First look comparing it to Tilt Brush for music; easy to get started."
+  - outlet: Road to VR
+    title: "VR Design Unpacked: Everyone Should Know These VR Interface Basics"
+    url: https://roadtovr.com/inside-vr-design-interface-of-electronauts/
+    note: "Design breakdown of how its VR interface is laid out."
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: unofficial
+      url: https://steamcommunity.com/app/691160/discussions/
+      note: "Steam community discussions"
+  channels: []
+used_by: []
+---
+
+## Summary
+A VR music game where you remix real tracks from a floating stage. Song stems become orbs, pads and drums you hit, throw and loop, while the engine keeps everything on beat and in key. It's made for fun and for people with no music training; you remix the included songs rather than write your own from scratch.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Toys test: you remix included songs; you can't realistically make an original track with it, so Toys › VR & XR worlds. Alternative: Toys › Music games.
+- last_update: only the June 2019 Quest release is known (UploadVR headline "Coming To Oculus Quest June 6"; year inferred from the Quest launch, check). Steam news not read.
+- Tracklist count differs between sources (40+ at launch, 80+ on the store now).
+- PSVR store link not captured; multiplayer is PC VR only per search summaries.
+- Official social channels not captured (electronautsvr.com didn't load). Steam community URL built from the app id; check.
+- Used by: the store copy mentions live shows by 12th Planet and Bijou at EDC Las Vegas; that's a developer marketing line, not added. Reddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: Steam/Meta copy calls it a VR-exclusive "interactive sonic environment" to DJ, remix and perform
+- 2026-12-07 images from the Steam store page; demos oEmbed-checked (one 403 dropped)
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
