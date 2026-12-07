@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Levels the bass without compressor coloration."
-  - k: automatic
-    why: "Rides the bass level automatically."
+  - k: dark
+    why: "Works on the low end, steadying bass level without adding top."
   - k: warm
     why: "Keeps the low end steady and full."
 industry_use: "none found"
@@ -101,7 +101,7 @@ An automatic level rider tuned for bass instruments: it evens out bass level ove
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2012-02 (Sound On Sound review 'Waves Bass Rider'); launch news not found

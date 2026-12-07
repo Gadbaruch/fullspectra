@@ -23,8 +23,8 @@ keywords:
     why: "Surgical dynamic EQ that only acts when needed."
   - k: bright
     why: "Dynamic boosts for presence."
-  - k: detailed
-    why: "Six fully adjustable dynamic bands with an analyser."
+  - k: cold
+    why: "Clean, surgical dynamic EQ for resonances rather than colour."
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
@@ -103,7 +103,7 @@ A six-band dynamic EQ: each floating parametric band has its own EQ plus compres
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves F6 is a surgical dynamic EQ for only $29'

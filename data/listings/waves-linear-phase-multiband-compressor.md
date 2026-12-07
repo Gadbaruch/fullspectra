@@ -23,8 +23,8 @@ keywords:
     why: "Linear-phase crossovers avoid phase colouration."
   - k: cold
     why: "Clean, precise mastering dynamics."
-  - k: detailed
-    why: "Five bands of precise control."
+  - k: bright
+    why: "Can lift or tame a master's top band without phase smear."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -96,7 +96,7 @@ A five-band multiband compressor/limiter with linear-phase crossovers, so it com
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year

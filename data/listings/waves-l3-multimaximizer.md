@@ -23,8 +23,8 @@ keywords:
     why: "Linear-phase crossovers for clean maximising."
   - k: bright
     why: "Multiband loudness."
-  - k: detailed
-    why: "Five bands of control."
+  - k: cold
+    why: "Clean, digital multiband limiting with no analogue colour."
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
@@ -100,7 +100,7 @@ A five-band peak limiter with linear-phase crossovers that automatically balance
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2005-08 (Sound On Sound review 'Waves L3'); launch news not found

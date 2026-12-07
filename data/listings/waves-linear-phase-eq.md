@@ -23,8 +23,8 @@ keywords:
     why: "Linear-phase filters avoid phase smear."
   - k: cold
     why: "Clean, clinical mastering EQ."
-  - k: detailed
-    why: "Precise control over the spectrum."
+  - k: bright
+    why: "Often used for clean top-end lifts on masters."
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
@@ -87,7 +87,7 @@ A linear-phase equaliser for masters and buses that changes tone without phase s
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by Dec 2001 (LinEQ user guide v1.1 dated 20 Dec 2001)

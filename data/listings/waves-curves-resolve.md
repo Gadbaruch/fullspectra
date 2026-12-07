@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Removes masking without heavy-handed EQ."
-  - k: automatic
-    why: "Resolves conflicts between tracks automatically."
+  - k: cold
+    why: "Clean, surgical carving only where tracks clash."
   - k: bright
     why: "Clears space for the important part."
 industry_use: "none found"
@@ -92,7 +92,7 @@ Solves masking between tracks: it processes one track while listening to another
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2026-01 (first web-archive capture of the current waves.com product page); launch news not found

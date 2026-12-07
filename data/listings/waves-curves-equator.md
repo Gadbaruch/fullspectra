@@ -23,8 +23,8 @@ keywords:
     why: "Resonance suppression that keeps the tone."
   - k: bright
     why: "Unmasks frequencies for clarity."
-  - k: automatic
-    why: "Learns content and proposes a suppression curve."
+  - k: warm
+    why: "Suppresses harshness for a smoother balance."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -109,7 +109,7 @@ A resonance suppressor and frequency unmasker that learns the audio and offers a
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2024-09 (first web-archive capture of the current waves.com product page); launch news not found

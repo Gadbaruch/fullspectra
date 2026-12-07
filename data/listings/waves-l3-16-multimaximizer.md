@@ -23,8 +23,8 @@ keywords:
     why: "Linear-phase multiband limiting."
   - k: bright
     why: "Loud, detailed masters."
-  - k: detailed
-    why: "16 bands controlled from six handles."
+  - k: cold
+    why: "Clean, digital 16-band limiting with no analogue colour."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -92,7 +92,7 @@ A 16-band multiband peak limiter, controlled through a simplified interface, for
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: placeholder year: no archive capture of the product page; the plugin is probably older. Check the release year

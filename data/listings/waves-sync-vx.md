@@ -23,8 +23,8 @@ keywords:
     why: "Aligns timing and pitch while keeping the layered voices natural."
   - k: lush
     why: "Tight, locked vocal stacks."
-  - k: detailed
-    why: "Precise control over how closely layers follow the lead."
+  - k: cold
+    why: "Locks layers tightly to the lead for a clean, edited sound."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -114,7 +114,7 @@ Aligns the timing and pitch of layered vocal tracks (doubles, harmonies, stacks)
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- detailed: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2025-01 (first web-archive capture of the current waves.com product page); launch news not found

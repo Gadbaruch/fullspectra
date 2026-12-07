@@ -23,8 +23,8 @@ keywords:
     why: "Corrective EQ curves generated from your audio."
   - k: bright
     why: "Balances tone toward clarity."
-  - k: automatic
-    why: "Learns the audio and proposes five EQ profiles."
+  - k: cold
+    why: "Clean, modern EQ curves with no analogue colour."
 tags: [ai]
 industry_use: "none found"
 risk_label: none
@@ -111,7 +111,7 @@ An 'autonomous' EQ: click Learn and it analyses the audio, creates five EQ profi
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: launch dated by Sound On Sound news: 'Waves launch Curves AQ'

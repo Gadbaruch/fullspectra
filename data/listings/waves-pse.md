@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: transparent
     why: "Lowers idle mics without gating artefacts."
-  - k: automatic
-    why: "Reduces bleed between phrases automatically."
+  - k: bright
+    why: "Cuts stage bleed so live vocals stay clear over the band."
   - k: cold
     why: "Utilitarian live processing."
 industry_use: "none found"
@@ -88,7 +88,7 @@ An expander for live sound that automatically lowers mic levels between phrases 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- automatic: not in the Effects feels set
+(none: all keywords are from the category feels set)
 
 ## Missing / to check
 - First release: available by 2016-12 (first web-archive capture of the current waves.com product page); launch news not found
