@@ -48,6 +48,14 @@ links:
     url: https://www.ableton.com/en/trial/
   - label: Manual
     url: https://www.ableton.com/en/manual/welcome-to-live/
+  - label: Built-in instruments & effects by edition
+    url: https://www.ableton.com/en/live/compare-editions/
+  - label: Max for Live
+    url: https://www.ableton.com/en/live/max-for-live/
+  - label: Packs (instruments, devices and sounds for Live)
+    url: https://www.ableton.com/en/packs/
+  - label: Extensions SDK (beta)
+    url: https://www.ableton.com/en/live/extensions/
 images:
   - src: /images/tools/ableton-live/ui-1.webp
     alt: "Ableton Live Session View with clip grid and mixer"
@@ -156,3 +164,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ableton.com presents Live as a complete production environment (audio/MIDI tracks, arrangement, mixing, Core Library) and the taxonomy names it as this shelf's sample product
 - 2026-12-07 images from ableton.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 links added to Max for Live, Packs, Extensions SDK and the built-in devices by edition, requested by Gad: Live's own devices, packs and Max for Live are not listed separately (single-host rule)

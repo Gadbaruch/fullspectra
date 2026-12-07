@@ -29,7 +29,7 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: approved
+status: rejected
 backfill_review: none
 curator: Gad
 approved_by: [Gad]
@@ -124,3 +124,4 @@ A Kontakt vocal instrument: session singers, band leaders and choirs recorded an
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/vocals-choirs: Output's description ('modern vocal engine', recorded singers and choirs)
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead
