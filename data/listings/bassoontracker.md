@@ -31,10 +31,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.stef.be/bassoontracker/
 licence: "MIT"
 stores: []
@@ -106,3 +107,4 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: GitHub: "Webbased old-school Amiga music tracker in plain old javascript."
 - 2026-12-07 images from the official GitHub repository; demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)

@@ -31,10 +31,11 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://sesh.fm/
 stores: []
 links:
@@ -104,3 +105,4 @@ A "multiplayer DAW" in the browser: a timeline, mixer, synths and recording, whe
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: sesh.fm: "The multiplayer DAW … A pro studio that just opens in your browser."
 - 2026-12-07 image from sesh.fm (cropped); demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)

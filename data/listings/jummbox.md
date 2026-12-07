@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://jummb.us/
 licence: "MIT"
 stores: []
@@ -101,3 +102,4 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs next to BeepBox: jummb.us: "an online tool for sketching and sharing chiptune melodies … a modification of the original BeepBox."
 - 2026-12-07 demos oEmbed-checked.
 - 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)

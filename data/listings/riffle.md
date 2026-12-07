@@ -29,10 +29,11 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.riffle.studio/
 stores: []
 links:
@@ -99,3 +100,4 @@ A multiplayer music studio built as an infinite canvas in the browser. You drop 
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: riffle.studio: "a multiplayer music studio on your browser … record ideas, layer sounds, collaborate live, and share tracks."
 - 2026-12-07 image from riffle.studio; demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
