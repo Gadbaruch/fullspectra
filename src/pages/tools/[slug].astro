@@ -153,6 +153,7 @@ const jsonLd = {
               {d.used_by.map((u) => <li><span style="color:var(--text)">{u.who}</span> — {u.what} <a href={u.source_url} {...ext} class="src">source ↗</a></li>)}
             </ul>
           ) : <p class="para" style="margin:0">{usedByEmpty}</p>}
+          {d.used_by.length > 0 && usedByNote && <p class="used-note">{usedByNote}</p>}
         </section>
       </div>
     </div>
@@ -287,6 +288,7 @@ const jsonLd = {
   .none { margin: 0; font-size: 14px; color: var(--text-3b); }
   .used { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.6; color: var(--text-2); }
   .used li { padding: 6px 0; }
+  .used-note { margin: 10px 0 0; font-size: 13px; line-height: 1.55; color: var(--text-2b); }
   .src { color: var(--text-3); font-size: 12px; text-decoration: none; }
   .report-link { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--text-3); }
   .report-link:hover { color: var(--text); }
