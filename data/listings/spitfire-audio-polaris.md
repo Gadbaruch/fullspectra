@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Polaris"
 slug: spitfire-audio-polaris
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2022-04"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A string orchestra playing like classic synths, resampled through the Fairlight and E-mu Emulator II."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Made with BT; 421 presets."
+    vs: *peers
 keywords:
   - k: lush
     why: "A string orchestra imitating synth pads."
@@ -109,3 +114,4 @@ A string orchestra playing like classic synths, from BT: new string techniques w
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: orchestra-as-synth. release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

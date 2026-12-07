@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BBC Radiophonic Workshop"
 slug: spitfire-audio-bbc-radiophonic-workshop
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-02"
 last_update_note: "no update found since release"
 added: 2026-12-07
+differentiators:
+  - text: "Vintage synths, tape loops and archive recordings from the BBC Radiophonic Workshop, the sound behind Doctor Who."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "New performances by former Workshop members, sampled at Maida Vale."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Sampled vintage synths, tape loops and archive recordings."
@@ -120,3 +125,4 @@ Vintage synths, tape loops, archive recordings and new performances by former Wo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: shop type Experimental/Hybrid; samples of electronic sources played through a synth-style engine. Engine: dedicated plug-in (Solar) per product page.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

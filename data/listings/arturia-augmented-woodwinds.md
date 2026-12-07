@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Augmented WOODWINDS"
 slug: arturia-augmented-woodwinds
 developer: Arturia
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v2.0.2 (2025-10-10, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, morphed with synth engines."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Over 300 presets."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Recorded solo and ensemble woodwinds."
@@ -129,3 +134,4 @@ Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, recor
 - 2026-12-07 more independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-07 v12: checked against the realism rule, stays in Hybrid; instrument woodwind; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

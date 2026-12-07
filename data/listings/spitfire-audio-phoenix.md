@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Phoenix"
 slug: spitfire-audio-phoenix
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Six engines from BT share one signal path, including spectral wavetables, FM and subharmonics."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Modulation built on BT's StutterEdit rhythms."
+    vs: *peers
 keywords:
   - k: evolving
     why: "Six engines that intermodulate inside one patch."
@@ -105,3 +110,4 @@ A hybrid synth from BT: six engines (spectral wavetables, FM, sampler, 2-operato
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: synth for scoring (could also sit under synths/wavetable). release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.

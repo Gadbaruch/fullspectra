@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Augmented PERSIA"
 slug: arturia-augmented-persia
 developer: Arturia
@@ -20,6 +20,11 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "v2.0.2 (2026-05-29, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Persian and Middle Eastern instruments (oud, tar, saz, ney, kamancheh, shah kaman) blended with synthesis."
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+  - text: "Over 200 presets, from plucked sounds to drones."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Deeply sampled traditional instruments."
@@ -129,3 +134,4 @@ Traditional Persian and Middle Eastern instruments (oud, tar, saz, ney, alto kam
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-07 v12: checked against the realism rule, stays in Hybrid; instrument plucked-strings, bowed-strings, woodwind; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
