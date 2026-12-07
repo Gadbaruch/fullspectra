@@ -98,7 +98,6 @@ A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendl
 
 ## Missing / to check
 - Shelf: filed under New & experimental, where the desktop trackers sit, because it's a desktop app first with a web beta. Alternative: Browser DAWs (like BeepBox). Gad to decide.
-- Licence: itch.io says MIT; GitHub's licence detector says "NOASSERTION". Check the LICENSE file.
 - The web build is labelled beta; Android is planned.
 - Used by: none found. Reddit not checked.
 
@@ -106,3 +105,4 @@ A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendl
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under New & experimental: itch.io: "a simple and beginner-friendly app for making music … Works in your browser too."
 - 2026-12-07 images from the itch.io page; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: LICENSE file in the GitHub repo is MIT ("Copyright (c) 2025 Yuri Sizov and contributors")

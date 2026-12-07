@@ -3,7 +3,7 @@ schema_version: 12
 name: "Virtuoso"
 slug: virtuoso
 developer: Really Interactive
-developer_note: "Swedish VR studio; published by Fast Travel Games"
+developer_note: "Stockholm VR studio; published by Fast Travel Games"
 category: toys/vr-xr-worlds
 platforms: [VR]
 platforms_note: "Meta Quest (2, 3, 3S, Pro), Rift (cross-buy) and SteamVR on Windows"
@@ -15,8 +15,8 @@ difficulty: beginner
 difficulty_reason: "Tempo sync, preset scales and an interactive tutorial keep newcomers in time and in key."
 first_release: "2022-03"
 first_release_confidence: high
-last_update: "2022-03"
-last_update_note: "Release date; the Quest store shows version 1.1.8, later update dates not checked"
+last_update: "2026-11"
+last_update_note: "Steam Frame release (Steam news, 16 Nov 2026); Holiday Update Dec 2024"
 added: 2026-12-07
 keywords:
   - k: immersive
@@ -117,12 +117,11 @@ A VR music sandbox with seven instruments invented for virtual reality: floating
 
 ## Missing / to check
 - Toys test: you can record and share loops, but reviewers describe it as a beginner/casual tool limited to its own instruments, so Toys › VR & XR worlds. Alternative: Workstations › Live & looping.
-- Developer: Steam says "Really Interactive"; UploadVR writes "Reality Interactive". Developer city (Sweden) inferred from the publisher (Fast Travel Games, Stockholm); check.
 - Steam price showed a $3.99 sale; list price $19.99 recorded.
-- last_update unknown beyond the launch; the Quest store lists version 1.1.8.
 - Used by: none found. Reddit not checked.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: the developer calls it "your own virtual music stage" and a "VR musical sandbox"
 - 2026-12-07 images from the Steam store page; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: developer confirmed as Really Interactive, Stockholm (launch press releases on Game Developer); last_update from Steam news (Steam Frame release, Nov 2026)

@@ -14,7 +14,7 @@ price_note: "Free, no account · source code for many experiments is open on Git
 difficulty: beginner
 difficulty_reason: "Open an experiment and start playing; it was made for classrooms."
 first_release: "2016-03"
-first_release_confidence: medium
+first_release_confidence: high
 last_update: "2018-02"
 last_update_note: "Song Maker added Feb 2018 (Experiments with Google); later changes not tracked"
 added: 2026-12-07
@@ -67,6 +67,16 @@ demos:
     source: "Norbert \"Bob\" Gostischa (YouTube)"
     official: false
 mentions:
+  - outlet: Engadget
+    title: "Chrome Music Lab puts sound experiments on your browser"
+    url: https://www.engadget.com/2016/03/09/chrome-music-lab-browser/
+    date: "2016-03"
+    note: "Launch news."
+  - outlet: CDM
+    title: "Google are giving away experiments to teach music and code"
+    url: https://cdm.link/2016/03/google-are-giving-away-experiments-to-teach-music-and-code/
+    date: "2016-03"
+    note: "Launch news on the open-source experiments for teaching music and code."
   - outlet: Experiments with Google
     title: "Chrome Music Lab: Song Maker"
     url: https://experiments.withgoogle.com/song-maker
@@ -92,8 +102,7 @@ A free set of browser experiments from Google that make music ideas easy to see 
 
 ## Missing / to check
 - Image: the share image is a composite of the experiments' icons/illustrations (each mirrors its interface, but they are stylised). No real interface screenshot found on Google's own pages; Gad to decide whether this passes the image rule, or take one from the GitHub repo if any experiment README has one.
-- first_release: March 2016 from memory plus the share image's 2016-03 timestamp; not confirmed by a dated page. Check Google's launch post.
-- Mentions: no independent coverage found in the outlet groups; only Google's own page. Search education outlets.
+- Mentions: Engadget and CDM launch news added (titles checked, articles not read in full); no education-outlet coverage searched.
 - The format field has no "web app" value; set to Standalone, as other web tools do.
 - Toys test: Song Maker can make short songs, but the site is built for learning and play, so Toys › Musical toys.
 
@@ -101,3 +110,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Musical toys: the site calls itself "a website that makes learning music more accessible through fun, hands-on experiments"
 - 2026-12-07 image from musiclab.chromeexperiments.com; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: first_release confirmed by Google's launch post "Introducing Chrome Music Lab" (Google Developers Blog, 11 Mar 2016) and Engadget (9 Mar 2016); Engadget and CDM launch news added as mentions

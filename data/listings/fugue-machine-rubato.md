@@ -16,7 +16,7 @@ difficulty_reason: "Starts as a piano roll with extra playheads; time curves and
 first_release: "2025-05"
 first_release_confidence: high
 last_update: "2025-06"
-last_update_note: "1.1.0 on the App Store (29 Jun 2025); CDM later covered added Drum Trigs and AUv3, so newer builds may exist"
+last_update_note: "1.1.0 on the App Store (29 Jun 2025), which added AUv3 on Mac; Drum Trigs are in the current build"
 added: 2026-12-07
 keywords:
   - k: generative
@@ -117,7 +117,6 @@ A MIDI sequencer built on one idea: a piano roll read by several playheads at on
 
 ## Missing / to check
 - Fugue Machine Classic (2015, $9.99, iOS only, still sold) is the older app; listed only as a link. Decide whether it deserves its own listing.
-- last_update: App Store says 1.1.0 (Jun 2025), but CDM covers Drum Trigs and AUv3 support, which may be later. Recheck the version history.
 - Shelf: the developer calls it a "MIDI sequencer"; filed in Utilities › MIDI tools (generators and sequencing helpers). Alternative: Workstations › New & experimental.
 - Used by: none found. Reddit not checked. Equipboard not checked.
 
@@ -125,3 +124,4 @@ A MIDI sequencer built on one idea: a piano roll read by several playheads at on
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under MIDI tools: alexandernaut.com calls it a "Time-bending MIDI Sequencer"
 - 2026-12-07 images from alexandernaut.com; demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: App Store lookup shows 1.1.0 (29 Jun 2025) is still the latest build; its notes add AUv3 on Mac, and CDM's Drum Trigs article dates from mid-2025

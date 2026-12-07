@@ -6,7 +6,7 @@ developer: Elf Audio
 developer_note: "Marek Bereza's studio (store entity: Mazbox Limited)"
 category: workstations/grooveboxes
 platforms: [iOS, Android, macOS]
-platforms_note: "iPhone, iPad and Android phones; a desktop Koala Sampler app is on the Mac App Store · a separate Koala plugin bundle for Mac and Windows is sold on the site"
+platforms_note: "iPhone, iPad and Android phones; the same app is on the Mac App Store as a free download (desktop edition, hosts AUv3, VST3 and CLAP plugins) · a separate Koala plugin bundle for Mac and Windows is sold on the site"
 formats: [Standalone]
 price_usd: 4.99
 price_model: paid
@@ -139,7 +139,7 @@ A pocket sampler for phones and tablets: record anything with the mic or load fi
 ## Missing / to check
 - Shelf: the developer calls it "the ultimate pocket-sized sampler" for making beats and tracks; filed in Grooveboxes (sampler plus sequencer plus effects, a complete track-maker, like an SP-404). Alternative: Instruments › Sample-based › Samplers.
 - Sound On Sound review date not recorded (page not read in full).
-- The Mac App Store "Koala Sampler" (released 2019-09, updated 2026-05) is listed as macOS; check whether it is the same app or a Catalyst port with different features. The separate Koala plugin bundle (Mac/Windows) is a different product and not covered here.
+- The separate Koala plugin bundle (Mac/Windows) is a different product and not covered here.
 - Shabaka Hutchings: the interview says he uses Koala; it does not explicitly say every track on Of The Earth was made with it, so the line avoids claiming that.
 - Reddit sentiment not checked directly. Equipboard not checked.
 
@@ -147,3 +147,4 @@ A pocket sampler for phones and tablets: record anything with the mic or load fi
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: App Store and site describe a sampler that records, sequences and exports whole tracks
 - 2026-12-07 images from the App Store page (cropped to the app); demos oEmbed-checked; Shabaka Hutchings interview read at musicradar.com
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved Missing items: the Mac App Store app (id1479881366) is the same Koala, described as "now available for Mac" (free download, 1.4162, May 2026)
