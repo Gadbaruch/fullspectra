@@ -20,7 +20,8 @@ ableton:
   based: Berlin, Germany
   size: large
   about: Makers of Live, plus the Push and Move controllers and the Note app.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Ableton
 
 ace-studio-and-stepfun:
   name: ACE Studio and StepFun
@@ -82,9 +83,9 @@ ampeg:
   kind: company
   founded: 1946
   based: USA
-  size: large
-  about: Bass amplifier maker; its plugins are sold through Plugin Alliance.
-  checked: false
+  about: Bass amplifier maker, owned by Yamaha; its plugins are sold through Plugin Alliance.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Ampeg
 
 andre-michelle-and-contributors:
   name: André Michelle and contributors
@@ -98,9 +99,11 @@ apogee:
   site: https://apogeedigital.com/
   kind: company
   founded: 1985
-  based: USA
-  about: Audio interface and plugin maker; its plugins moved to Plugin Alliance in 2026.
-  checked: false
+  based: Santa Monica, California, USA
+  size: medium
+  about: Audio interface and plugin maker, owned by Dirk Ulrich's Rockforce Tech Holding; its plugins moved to Plugin Alliance in 2026.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Apogee_Electronics
 
 apple:
   name: Apple
@@ -110,7 +113,8 @@ apple:
   based: Cupertino, USA
   size: large
   about: Logic Pro, MainStage and GarageBand. Logic began as Notator Logic by C-Lab/Emagic, bought by Apple in 2002.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Apple_Inc.
 
 ardour-community:
   name: Ardour community
@@ -127,7 +131,8 @@ arturia:
   based: Grenoble, France
   size: large
   about: Software and hardware instruments, best known for its V Collection of classic synth recreations.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Arturia
 
 auburn-sounds-and-dplug-contributors:
   name: Auburn Sounds and Dplug contributors
@@ -151,7 +156,8 @@ audiotool:
   kind: company
   based: Germany
   about: Browser-based music studio and community.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Audiotool
 
 avid:
   name: Avid
@@ -161,31 +167,34 @@ avid:
   based: Burlington, Massachusetts, USA
   size: large
   about: Pro Tools began at Digidesign, bought by Avid in 1995.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Avid_Technology
 
 baby-audio:
   name: Baby Audio
   site: https://babyaud.io/
   kind: indie
   founded: 2019
-  about: Independently owned maker of character effects and instruments for desktop and iOS.
-  checked: false
+  based: Malibu, California, USA
+  about: Founded by Caspar Bock Soerensen; character effects and instruments for desktop and iOS.
+  checked: true
+  source: https://babyaud.io/about
 
 bandlab-technologies:
   name: BandLab Technologies
   site: https://www.bandlab.com/
   kind: company
+  founded: 2015
   based: Singapore
-  size: large
   about: Makers of the BandLab social music platform; also owns Cakewalk.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/BandLab_Technologies
 
 bandlab-technologies-cakewalk:
   name: BandLab Technologies (Cakewalk)
   site: https://www.cakewalk.com/
   kind: company
   based: Singapore
-  size: large
   about: BandLab bought Cakewalk in 2018; makers of Sonar and Cakewalk Next.
   checked: false
 
@@ -193,9 +202,11 @@ bitwig:
   name: Bitwig
   site: https://www.bitwig.com/
   kind: company
+  founded: 2009
   based: Berlin, Germany
-  about: Bitwig GmbH, makers of Bitwig Studio.
-  checked: false
+  about: Bitwig GmbH, started by Claes Johanson, Pablo Sara, Nicholas Allen and Volker Schumacher; makers of Bitwig Studio.
+  checked: true
+  source: https://www.bitwig.com/about/
 
 black-box-analog-design:
   name: Black Box Analog Design
@@ -257,17 +268,18 @@ cockos:
   kind: indie
   founded: 2004
   based: Rosendale, New York, USA
-  size: small
   about: Cockos Incorporated, makers of REAPER.
-  checked: false
+  checked: true
+  source: https://www.cockos.com/
 
 csound-community:
   name: Csound community
   site: https://csound.com/
   kind: open-source
-  founded: 1985
+  founded: 1986
   about: Descends from Barry Vercoe's MUSIC-N work at MIT; now developed by an international team.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Csound
 
 ddmf:
   name: DDMF
@@ -319,9 +331,9 @@ fabfilter:
   kind: indie
   founded: 2002
   based: Amsterdam, Netherlands
-  size: small
   about: Founded by Frederik Slijkerman and Floris Klinkert; mixing and mastering plugins and synths.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/FabFilter
 
 falktx-kxstudio:
   name: falkTX (KXStudio)
@@ -338,7 +350,8 @@ fender:
   based: USA
   size: large
   about: Owns PreSonus since 2021; Studio One became Fender Studio Pro with version 8 in January 2026.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Fender_(company)
 
 google-magenta-team:
   name: Google (Magenta team)
@@ -360,9 +373,11 @@ harrison-audio:
   site: https://harrisonaudio.com/
   kind: company
   founded: 1975
-  based: USA
+  based: Nashville, Tennessee, USA
+  size: medium
   about: Console maker, now part of Solid State Logic; Mixbus is built on Ardour.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Harrison_Audio
 
 hundred-rabbits:
   name: Hundred Rabbits
@@ -380,15 +395,18 @@ image-line:
   founded: 1994
   based: Ghent, Belgium
   about: FL Studio began as FruityLoops in 1998.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Image-Line
 
 jambl-gmbh:
   name: Jambl GmbH
   site: https://www.jambl.app/
   kind: startup
   based: Berlin, Germany
+  size: small
   about: Makers of the Jambl music app; some App Store regions list Gismart Limited as publisher.
-  checked: false
+  checked: true
+  source: https://www.eu-startups.com/2019/12/berlin-based-jambl-announces-450k-investment-from-gismart/
 
 james-simpson-and-contributors:
   name: James Simpson and contributors
@@ -450,7 +468,8 @@ kymatica:
   based: Sweden
   size: solo
   about: Jonatan Liljedahl, Kymatica AB; makers of AUM.
-  checked: false
+  checked: true
+  source: https://kymatica.com/
 
 lettopro-sa:
   name: LettoPro SA
@@ -458,7 +477,8 @@ lettopro-sa:
   kind: company
   based: Switzerland
   about: Makers of the Amped Studio browser DAW.
-  checked: false
+  checked: true
+  source: https://ampedstudio.com/
 
 lindell-audio:
   name: Lindell Audio
@@ -486,17 +506,22 @@ maag-audio:
   name: Mäag Audio
   site: https://maag.audio/
   kind: company
-  based: USA
-  about: Studio EQ maker known for its Air Band.
-  checked: false
+  founded: 2009
+  based: Utah, USA
+  size: small
+  about: Family-run studio EQ maker founded by Cliff Maag Sr., known for its Air Band.
+  checked: true
+  source: https://kmraudio.com/blogs/interview/meet-the-maker-cliff-maag-maag-audio
 
 manley:
   name: Manley
   site: https://www.manley.com/
   kind: company
-  based: USA
-  about: Tube studio hardware maker; its plugins are sold through Plugin Alliance.
-  checked: false
+  founded: 1993
+  based: Chino, California, USA
+  about: Tube studio hardware maker (a separate company from VTL since 1993), now owned by Dirk Ulrich's Rockforce Tech Holding; plugins sold through Plugin Alliance.
+  checked: true
+  source: https://www.manley.com/about
 
 meta-fair:
   name: Meta (FAIR)
@@ -527,7 +552,8 @@ motu:
   founded: 1980
   based: Cambridge, Massachusetts, USA
   about: Mark of the Unicorn; makers of Digital Performer and audio interfaces.
-  checked: false
+  checked: true
+  source: https://trademarks.justia.com/735/76/mark-of-the-73576513.html
 
 mutools:
   name: MuTools
@@ -544,7 +570,8 @@ n-track-software:
   kind: indie
   based: Italy
   about: n-Track S.r.l., makers of n-Track Studio.
-  checked: false
+  checked: true
+  source: https://ntrack.com/
 
 native-instruments:
   name: Native Instruments
@@ -554,7 +581,8 @@ native-instruments:
   based: Berlin, Germany
   size: large
   about: Started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Native_Instruments
 
 neold:
   name: NEOLD
@@ -600,15 +628,19 @@ output:
   kind: company
   founded: 2013
   based: Los Angeles, USA
+  size: medium
   about: Founded by producer and composer Gregg Lehrman; sample subscriptions, plugins and Kontakt instruments.
-  checked: false
+  checked: true
+  source: https://builtin.com/company/output
 
 patchxr:
   name: PatchXR
   site: https://patchxr.com/
   kind: startup
-  about: Swiss-Danish studio building music-making worlds for VR headsets.
-  checked: false
+  based: Volketswil, Switzerland
+  about: PatchXR AG; Swiss-Danish studio building music-making worlds for VR headsets.
+  checked: true
+  source: https://patchxr.com/
 
 peter-rudenko:
   name: Peter Rudenko
@@ -648,8 +680,9 @@ reason-studios:
   kind: company
   founded: 1994
   based: Stockholm, Sweden
-  about: Formerly Propellerhead Software; makers of Reason.
-  checked: false
+  about: Formerly Propellerhead Software; makers of Reason. Owned by LANDR since 2025.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Reason_Studios
 
 renoise:
   name: Renoise
@@ -690,7 +723,8 @@ sam-aaron-and-contributors:
   founded: 2012
   based: Cambridge, UK
   about: Sonic Pi began at the Cambridge University Computer Lab with Raspberry Pi; now community funded.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Sonic_Pi
 
 sebastien-piquemal-sebpiq:
   name: Sébastien Piquemal (sebpiq)
@@ -720,11 +754,10 @@ soundtoys:
   name: Soundtoys
   site: https://www.soundtoys.com/
   kind: company
-  founded: 1997
   based: Burlington, Vermont, USA
-  size: small
-  about: Started as Wave Mechanics by engineers who had worked on the Eventide H3000; character effects.
-  checked: false
+  about: Started as Wave Mechanics in the mid-1990s by Ken Bogdanowicz and Bob Belcher, who had worked on the Eventide H3000; character effects.
+  checked: true
+  source: https://www.sevendaysvt.com/music/burlingtons-soundtoys-corners-the-creative-audio-market-9192004/
 
 soundtrap:
   name: Soundtrap
@@ -732,17 +765,19 @@ soundtrap:
   kind: company
   founded: 2012
   based: Stockholm, Sweden
-  about: Browser-based collaborative music studio.
-  checked: false
+  about: Browser-based collaborative music studio; bought by Spotify in 2017 and sold back to its founders in 2023.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Soundtrap
 
 spitfire-audio:
   name: Spitfire Audio
   site: https://www.spitfireaudio.com/
   kind: company
-  founded: 2008
+  founded: 2007
   based: London, UK
-  about: Orchestral and cinematic sample libraries; part of Splice since April 2025.
-  checked: false
+  about: Founded by Christian Henson and Paul Thomson; orchestral and cinematic sample libraries. Part of Splice since April 2025.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Spitfire_Audio
 
 spl:
   name: SPL
@@ -763,9 +798,12 @@ stability-ai:
   name: Stability AI
   site: https://stability.ai/
   kind: startup
+  founded: 2019
   based: London, UK
+  size: large
   about: Makers of the commercial Stable Audio service and the open-weights Stable Audio Open.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Stability_AI
 
 steinberg:
   name: Steinberg
@@ -773,9 +811,9 @@ steinberg:
   kind: company
   founded: 1984
   based: Hamburg, Germany
-  size: large
   about: Part of Yamaha since 2005; created the VST plugin format.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/Steinberg
 
 strudel-contributors:
   name: Strudel contributors
@@ -791,7 +829,8 @@ supercollider-community:
   kind: open-source
   founded: 1996
   about: Created by James McCartney; free software under the GPL since 2002.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/SuperCollider
 
 surge-synth-team:
   name: Surge Synth Team
@@ -836,27 +875,29 @@ u-he:
   kind: indie
   founded: 2001
   based: Berlin, Germany
-  size: small
   about: Heckmann Audio GmbH, founded by Urs Heckmann; synths, effects and Eurorack modules.
-  checked: false
+  checked: true
+  source: https://u-he.com/about/
 
 unfiltered-audio:
   name: Unfiltered Audio
   site: https://www.unfilteredaudio.com/
   kind: indie
-  based: USA
-  size: small
-  about: Experimental effects and instruments; sold through Plugin Alliance and its own site.
-  checked: false
+  based: Southern California, USA
+  about: Founded by Joshua Dickinson and Michael Hetrick; experimental effects and instruments, sold through Plugin Alliance and its own site.
+  checked: true
+  source: https://plugin-alliance.com/en/brand/unfiltered_audio.html
 
 universal-audio:
   name: Universal Audio
   site: https://www.uaudio.com/
   kind: company
+  founded: 1958
   based: Scotts Valley, California, USA
   size: large
   about: Apollo and Volt interfaces, UAD plugins and the LUNA DAW.
-  checked: false
+  checked: true
+  source: https://www.uaudio.com/blogs/press/0927_hq_relocation
 
 valhalla-dsp:
   name: Valhalla DSP
@@ -866,7 +907,8 @@ valhalla-dsp:
   based: Seattle, USA
   size: small
   about: Sean and Kristin Costello's reverb and delay company.
-  checked: false
+  checked: true
+  source: https://en.wikipedia.org/wiki/ValhallaDSP
 
 vertigo-sound:
   name: Vertigo Sound
@@ -879,10 +921,9 @@ vital-audio:
   name: Vital Audio
   site: https://vital.audio/
   kind: indie
-  founded: 2020
-  size: small
   about: Matt Tytel's company, makers of the Vital synth; he also made the open-source Helm.
-  checked: false
+  checked: true
+  source: https://bedroomproducersblog.com/2020/11/24/vital/
 
 waves:
   name: Waves
@@ -892,7 +933,8 @@ waves:
   based: Tel Aviv, Israel
   size: large
   about: Waves Audio Ltd; plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers.
-  checked: false
+  checked: true
+  source: https://www.waves.com/about
 
 web-audio-modules-community:
   name: Web Audio Modules community
@@ -906,10 +948,10 @@ xfer-records:
   name: Xfer Records
   site: https://xferrecords.com/
   kind: indie
-  based: Los Angeles, USA
-  size: small
-  about: Steve Duda's company, makers of Serum.
-  checked: false
+  founded: 2007
+  about: Started in 2007 by Steve Duda and deadmau5 as a record label, renamed Xfer, Inc. in 2017; makers of Serum.
+  checked: true
+  source: https://en.wikipedia.org/wiki/Steve_Duda
 
 yotam-mann-and-tone-js-contributors:
   name: Yotam Mann and Tone.js contributors
