@@ -40,7 +40,19 @@ links:
     url: https://gigperformer.com/gig-performer-vs-gig-performer-essentials
   - label: "Store"
     url: https://gigperformer.com/store
-images: []
+images:
+  - src: /images/tools/deskew-gig-performer/ui-1.webp
+    alt: "Gig Performer rackspace panel with amp-style knobs for a guitar sound"
+    source: "Image: Deskew Technologies"
+    permission: "official site, https://gigperformer.com/getting-started-with-gig-performer (Guitar-Rackspace-file.jpg), downloaded 2026-12-07"
+  - src: /images/tools/deskew-gig-performer/ui-2.webp
+    alt: "Gig Performer built-in rackspace templates for keyboards, guitar and vocals"
+    source: "Image: Deskew Technologies"
+    permission: "official site, https://gigperformer.com/getting-started-with-gig-performer (buil-in-templates-gig-performer.png), downloaded 2026-12-07"
+  - src: /images/tools/deskew-gig-performer/ui-3.webp
+    alt: "Gig Performer built-in tuner"
+    source: "Image: Deskew Technologies"
+    permission: "official site, https://gigperformer.com/features-full (thetuner.png), downloaded 2026-12-07"
 demos:
   - title: "Gig Performer 5 – Audio Plugin Host for Live Performance"
     youtube_id: "TTDY4II8sm8"
@@ -77,7 +89,7 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 
 ## Missing / to check
 - Prices: the buy section showed $169 and $199 without clear edition labels; confirm Pro vs Essentials prices.
-- Images: the homepage image saved was a logo and was removed; add a screenshot from gigperformer.com.
+- Images: three screenshots from gigperformer.com (getting-started guide and features page), saved through a browser. The templates screenshot dates from 2022; check it still matches GP5.
 - first_release: not verified.
 - Used by: gigperformer.com has an Artists page (not read); a Gig Performer video shows Wang Chung's Dave Schulz using it.
 - Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
@@ -86,3 +98,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: gigperformer.com calls it a "live audio plugin host"
 - 2026-12-07 demos oEmbed-checked
+- 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)

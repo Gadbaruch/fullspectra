@@ -41,7 +41,11 @@ links:
     url: https://signal.vercel.app/
   - label: "Source code"
     url: https://github.com/ryohey/signal
-images: []
+images:
+  - src: /images/tools/signal-midi-sequencer/ui-1.webp
+    alt: "Signal piano roll with track list, velocity lane and transport"
+    source: "Image: ryohey (Signal)"
+    permission: "official GitHub README, https://github.com/ryohey/signal, downloaded 2026-12-07"
 demos:
   - title: "Signal Midi Editor and (Web based) Claude"
     youtube_id: "qbCdSiP-b2g"
@@ -67,7 +71,7 @@ A free, open-source MIDI editor that runs in the browser: a multitrack piano rol
 
 ## Missing / to check
 - URL: the README links signalmidi.app while the live app was read at signal.vercel.app; confirm the canonical address.
-- Images: no official screenshot saved; the README may include one.
+- Images: the screenshot embedded in the GitHub README (2048×1536, resized).
 - Only one demo found.
 - Mentions: none added in this pass; look for independent reviews.
 - Used by: none found. Reddit not checked (blocked for the research tools).
@@ -75,3 +79,4 @@ A free, open-source MIDI editor that runs in the browser: a multitrack piano rol
 ## History
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: its site calls it a "Fully Open-sourced Online MIDI Editor"
 - 2026-12-07 demo oEmbed-checked
+- 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
