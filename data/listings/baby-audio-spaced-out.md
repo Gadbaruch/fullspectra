@@ -1,0 +1,135 @@
+---
+schema_version: 11
+name: Spaced Out
+slug: baby-audio-spaced-out
+developer: Baby Audio
+developer_note: "Independently owned; instruments and effects for desktop and iOS"
+category: effects/multi-fx
+platforms: [macOS, Windows]
+platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_model: paid
+price_note: "$99 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
+difficulty: intermediate
+difficulty_reason: "Dice button and presets are instant; the step-sequenced echoes, joystick and 50+ hidden parameters take exploring."
+first_release: "2020-11"
+first_release_confidence: medium
+last_update: "2021"
+last_update_note: "v1.0.2 improved CPU by 20–25% and added wet-lock (Rekkerd); exact date unknown"
+added: 2026-12-07
+keywords:
+  - k: spacey
+    why: "Space-echo-inspired delays into deep modulated reverbs."
+  - k: lush
+    why: "Modulation and reverb layered into wet-FX clouds."
+  - k: experimental
+    why: "Step-sequenced delays and a randomiser for unpredictable chains."
+  - k: warm
+    why: "Echo colour inspired by tape space echoes."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://babyaud.io/spaced-out-plugin
+stores: []
+links:
+  - label: Developer
+    url: https://babyaud.io/spaced-out-plugin
+  - label: Knowledge base
+    url: https://babyaud.io/knowledge-base
+images:
+  - src: /images/tools/baby-audio-spaced-out/ui.avif
+    alt: "Spaced Out interface"
+    source: "Image: Baby Audio"
+    permission: "official product page, https://babyaud.io/spaced-out-plugin, downloaded 2026-12-07"
+  - src: /images/tools/baby-audio-spaced-out/ui-dark.avif
+    alt: "Spaced Out dark colourway"
+    source: "Image: Baby Audio"
+    permission: "official product page, https://babyaud.io/spaced-out-plugin, downloaded 2026-12-07"
+demos:
+  - title: "Spaced Out - BABY Audio - Trailer"
+    youtube_id: "6ZCFrkS2NXI"
+    source: "Baby Audio (YouTube)"
+    official: true
+  - title: "A Modern Space Echo Plugin - Spaced Out by Baby Audio"
+    youtube_id: "wlzd9Ya9JX0"
+    source: "Baby Audio (YouTube)"
+    official: true
+  - title: "One-Stop Solution for Delay & Reverb? - BABY Audio Spaced Out"
+    youtube_id: "xRDVoCqgb1Q"
+    source: "Produce Like A Pro (YouTube)"
+    official: false
+  - title: "BABY Audio SPACED OUT - Reverb, Delay, Modulation, Plugin - REVIEWED"
+    youtube_id: "3tuqE2ps_f8"
+    source: "BenoniStudio (YouTube)"
+    official: false
+  - title: "Spaced Out from Baby Audio - the reverb that has lift off"
+    youtube_id: "jN0jyIhApw4"
+    source: "Czar (YouTube)"
+    official: false
+  - title: "Spaced Out VST Plugin By Baby Audio Review And Demo"
+    youtube_id: "NJmB_Wm4QVA"
+    source: "SumnSumnSumn HTK (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicRadar"
+    title: "Could Baby Audio’s Spaced Out plugin be a Space Echo for the DAW generation?"
+    url: https://www.musicradar.com/news/could-baby-audios-spaced-out-plugin-be-a-space-echo-for-the-daw-generation
+    date: "2020-11"
+    note: "Launch news."
+  - outlet: "Bedroom Producers Blog"
+    title: "Baby Audio Spaced Out Review"
+    url: https://bedroomproducersblog.com/2021/02/13/baby-audio-spaced-out-review/
+    date: "2021-02"
+    note: "Review."
+  - outlet: "Bedroom Producers Blog"
+    title: "REVERB WARS: Blackhole v Spaced Out v Supermassive v Frostbite"
+    url: https://bedroomproducersblog.com/2021/03/09/reverb-wars/
+    date: "2021-03"
+    note: "Comparison with three other big-space reverbs."
+  - outlet: "Rekkerd.org"
+    title: "Soak your sound in magic with Spaced Out by Baby Audio"
+    url: https://rekkerd.org/soak-your-sound-in-magic-with-spaced-out-by-baby-audio/
+    date: "2020-11"
+    note: "Launch news."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://babyaud.io/knowledge-base
+      note: "Baby Audio knowledge base and support"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@BABYAudio-official
+    - label: Instagram
+      url: https://www.instagram.com/babyaud.io/
+    - label: TikTok
+      url: https://www.tiktok.com/@babyaud.io
+used_by: []
+---
+
+## Summary
+A wet-FX plugin that unites delay, reverb and modulation: a 16-step echo sequencer, a joystick that morphs through modulated reverb spaces, texture panels and a central mixer, with over 50 parameters under a no-submenu interface. A dice button generates musical chains. Inspired by the space echo, it's for lush vocal throws and otherworldly instrument textures.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: Baby Audio's title is 'Reverb, Delay and Modulation Plugin', so filed under Multi-FX; KVR files it as Delay.
+- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
+- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
+- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad

@@ -1,0 +1,114 @@
+---
+schema_version: 11
+name: Transit 2
+slug: baby-audio-transit-2
+developer: Baby Audio
+developer_note: "Independently owned; instruments and effects for desktop and iOS; Made with Andrew Huang"
+category: effects/multi-fx
+platforms: [macOS, Windows, iOS]
+platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2025-11"
+formats: [VST3, AU, AAX, AUv3]
+price_usd: 129
+price_model: paid
+price_note: "$129 list · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $19.99"
+difficulty: intermediate
+difficulty_reason: "One macro knob gives instant sweeps; building chains from 28 modules with six motion modes takes longer."
+first_release: "2024-10"
+first_release_confidence: medium
+last_update: "2025-11"
+last_update_note: "iOS v2.1 (App Store, 17 Nov 2025)"
+added: 2026-12-07
+keywords:
+  - k: glitchy
+    why: "Rhythmic gating, stutters and tape-stop-style moves."
+  - k: experimental
+    why: "Chains of 28 modules set into motion six ways."
+  - k: lo-fi
+    why: "Degradation and vintage modules."
+  - k: spacey
+    why: "Reverb and delay sweeps for big transitions."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://babyaud.io/transit
+stores:
+  - label: App Store
+    url: https://apps.apple.com/app/id6753751150
+links:
+  - label: Developer
+    url: https://babyaud.io/transit
+  - label: Knowledge base
+    url: https://babyaud.io/knowledge-base
+images:
+  - src: /images/tools/baby-audio-transit-2/ui.avif
+    alt: "Transit 2 interface"
+    source: "Image: Baby Audio"
+    permission: "official product page, https://babyaud.io/transit, downloaded 2026-12-07"
+demos:
+  - title: "This legendary FX plugin just got even better! // Transit 2 by Baby Audio x Andrew Huang"
+    youtube_id: "hCvVf8xCzf0"
+    source: "Gourlie Records (YouTube)"
+    official: false
+  - title: "Baby Audio x Andrew Huang Transit 2 Now On iPad & iPhone // Review & Walkthrough"
+    youtube_id: "Mc0F3WGz3gw"
+    source: "Gavinski’s Tutorials (YouTube)"
+    official: false
+  - title: "Transit 2 by Baby Audio & Andrew Huang - Motion FX Playground - Tutorial & Demo for iOS"
+    youtube_id: "XFH2Lwd8-ms"
+    source: "The Sound Test Room (YouTube)"
+    official: false
+  - title: "Baby Audio Transit 2 is here!"
+    youtube_id: "qCpO3moSpDE"
+    source: "Alessandro Mastroianni (YouTube)"
+    official: false
+    kind: short
+mentions:
+  - outlet: "MusicTech"
+    title: "Baby Audio Transit 2 review: Haters beware, this plugin is actually awesome"
+    url: https://musictech.com/reviews/plug-ins/baby-audio-transit-2-review-andrew-huang/
+    note: "Positive review; notes some producers online dislike its presets and the Andrew Huang tie-in."
+  - outlet: "MusicRadar"
+    title: "Baby Audio Transit review"
+    url: https://www.musicradar.com/reviews/baby-audio-transit-review
+    note: "Review of version 1: more than the sum of its parts."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://babyaud.io/knowledge-base
+      note: "Baby Audio knowledge base and support"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/@BABYAudio-official
+    - label: Instagram
+      url: https://www.instagram.com/babyaud.io/
+    - label: TikTok
+      url: https://www.tiktok.com/@babyaud.io
+used_by: []
+---
+
+## Summary
+A motion-effects designer made with Andrew Huang: build a chain from 28 effect modules (filters, reverb, delay, degradation, vintage, even oscillators and noise) and set it moving with one macro knob, rhythmic patterns, the track's dynamics, a sidechain, a live trigger or DAW-synced launches. For risers, drops, transitions and constant movement in electronic and pop production.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Andrew Huang's channel says Transit 2 won Sound On Sound's Best Plugin of 2025; not confirmed on SOS.
+- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
+- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
+- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
