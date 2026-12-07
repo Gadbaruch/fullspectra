@@ -1375,9 +1375,9 @@ audio-damage:
   site: https://www.audiodamage.com/
   kind: indie
   founded: 2002
-  based: Boulder, Colorado, USA
+  based: Boulder, Colorado, USA (office in Bellows Falls, Vermont)
   about: Plugin and iPad instrument maker founded by Chris Randall and Adam Schabtach.
-  checked: false
+  checked: true
   source: https://www.audiodamage.com/pages/about
 
 chris-carlson:
@@ -1428,10 +1428,11 @@ so-far-so-good:
   name: So Far So Good
   site: https://www.sofarsogood.fr/
   kind: indie
+  founded: 2011
   based: Lyon, France
   about: French studio behind Incredibox, started by Allan Durand, Romain Delambily and Paul Malburet.
-  checked: false
-  source: https://en.wikipedia.org/wiki/Incredibox
+  checked: true
+  source: https://www.incredibox.com/info/press
 
 sonic-charge:
   name: Sonic Charge

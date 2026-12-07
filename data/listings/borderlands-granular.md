@@ -6,17 +6,17 @@ developer: Chris Carlson
 developer_note: "Grew out of Chris Carlson's master's research at Stanford's CCRMA"
 category: instruments/sample-based/granular
 platforms: [iOS]
-platforms_note: "iPad only (iPadOS 15+ per the US App Store) · works with Audiobus, Inter-App Audio, AudioShare and Ableton Link · no AUv3 found"
+platforms_note: "iPad only (iPadOS 15.0+ per the US App Store; the App Store also lists Apple Vision, visionOS 1.0+) · works with Audiobus, Inter-App Audio, AudioShare, the Files app and Ableton Link · no AUv3 found"
 formats: [Standalone]
 price_usd: 19.99
 price_model: paid
-price_note: "US App Store price, Dec 2026; launched at $3.99 in 2012 · no in-app purchases found"
+price_note: "US App Store price, Dec 2026; launched at $3.99 in 2012 · no in-app purchases listed on the App Store"
 difficulty: intermediate
 difficulty_reason: "You play by touching and throwing grain clouds, so sound comes quickly, but shaping it well needs a feel for granular parameters."
 first_release: "2012-10"
 first_release_confidence: high
 last_update: "2026-11"
-last_update_note: "2.1.4 on the App Store (25 Nov): maintenance fixes for iOS 27, no new features; the developer says a bigger version is planned for 2027. Last feature release was 2.1 (Feb 2020)"
+last_update_note: "2.1.4 on the App Store (25 Nov 2026): fixes WAV import on iOS 27 and an aspect-ratio issue in IAA hosts, no new features; the developer says the next big version is planned for 2027. Last feature release was 2.1 (2 Feb 2020)"
 added: 2026-12-07
 keywords:
   - k: visual
@@ -34,15 +34,15 @@ status: draft
 backfill_review: none
 curator: Gad
 approved_by: []
-url: http://www.borderlands-granular.com/app/
+url: https://www.borderlands-granular.com/app/
 stores:
   - label: "App Store"
     url: https://apps.apple.com/us/app/borderlands-granular/id561369733
 links:
   - label: "Developer"
-    url: http://www.borderlands-granular.com/app/
-  - label: "Changelog"
-    url: http://www.borderlands-granular.com/app/changelog.html
+    url: https://www.borderlands-granular.com/app/
+  - label: "2.1 changelog"
+    url: https://www.borderlands-granular.com/app/changelog.html
   - label: "Original research (Stanford CCRMA)"
     url: https://ccrma.stanford.edu/~carlsonc/256b/final
 images:
@@ -105,10 +105,18 @@ community:
     - type: Discord
       status: none-found
     - type: Forum
-      status: none-found
+      status: official
+      url: https://groups.google.com/forum/#!forum/borderlands-granular
+      note: "Google Group for questions and bug reports, linked from the developer site"
     - type: Subreddit
       status: none-found
-  channels: []
+  channels:
+    - label: "Instagram"
+      url: https://www.instagram.com/borderlands_granular/
+    - label: "X"
+      url: https://twitter.com/BorderlandsiPad
+    - label: "Facebook"
+      url: https://www.facebook.com/BorderlandsGranular
   sentiment: "Press and App Store reviewers like the visual, gestural approach; recurring complaints are about file management and audio import/export."
 used_by: []
 ---
@@ -123,12 +131,16 @@ A granular instrument for iPad where your samples become a landscape on screen a
 - ambient / soundscape → suggest: `spacey` or `meditative` (not added: no developer wording seen)
 
 ## Missing / to check
-- Network: WebFetch could not reach borderlands-granular.com (host not allowed in this session); facts come from search results (App Store, Synthtopia, CDM, Rekkerd, SOS). Recheck the developer site, including social links.
-- Last update: the 2.1.4 date (25 Nov) has no year in the result; 2026 inferred from its iOS 27 reference (medium confidence). Regional App Store pages still show 2.1.3.
-- Price: $19.99 on the US App Store; other regions and older articles show $3.99–$29.99. Recheck before approval.
+- Google Group activity not checked (blocked).
+- Rechecked 2026-12-07 against borderlands-granular.com (/app/ and the 2.1 changelog) and the US App Store page. ccrma.stanford.edu, Google Groups and the social sites were blocked in this session: the CCRMA research link, the Google Group and the Instagram/X/Facebook URLs (taken from the developer site and the App Store description) did not load here.
+- Last update: the App Store shows "2.1.4 Nov 25" without a year; 2026 taken from the iOS 27 reference and the App Store copyright line (2012-2026).
+- Price: $19.99 on the US App Store (rechecked); other regions and older articles show $3.99–$29.99.
+- Developer site's news block still announces 2.1 (2020) and its footer says ©2015; the App Store is the current source.
+- Facebook page: named only in the App Store description ("Facebook: BorderlandsGranular"); URL built from that name, not loaded.
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
 - SOS review date not seen.
-- Developer's bio (aaassembly.org) says the app has been used in film scores and live performance; no named, sourced user found. App Store mentions artist presets from several electronic musicians: names not seen.
+- Developer's bio (aaassembly.org) says the app has been used in film scores and live performance; no named, sourced user found. Developer site and App Store quote film composers Paul Hepker and Mark Kilian and musician Christian Fennesz praising it, but praise is not evidence of use, so not added to used_by. Artist scenes come from Electric Indigo, King Britt, Tom Hall, Cristian Vogel and Mikronesia (2.1 changelog), plus Arovane and Cristian Vogel (2.1.2); preset design is not "used by".
+- Awards on the developer site: 2013 Prix Ars Electronica Award of Distinction (Digital Music and Sound Art) and 2015 ZKM App Art Awards special prize for sound art. Curator to decide whether to mention.
 - A 2025 Sound Methods podcast interview with Carlson mentions iPhone compatibility; recheck platforms when it ships.
 - Reddit, Instagram, TikTok, Equipboard not checked.
 
@@ -136,3 +148,4 @@ A granular instrument for iPad where your samples become a landscape on screen a
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Sample-based › Granular: press and App Store describe it as a granular synthesizer that plays grains taken from loaded audio files
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 3 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against borderlands-granular.com (/app/, changelog) and the US App Store page: url and links → https; last_update_note dated (25 Nov 2026) and the 2.1.4 fixes named; Apple Vision and Files app added to platforms_note; official Google Group forum and Instagram, X and Facebook channels added; price, first release (1.0, 16 Oct 2012), seller and iPadOS 15.0+ confirmed

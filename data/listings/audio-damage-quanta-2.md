@@ -6,17 +6,17 @@ developer: Audio Damage
 developer_note: "Founded in 2002 by Chris Randall and Adam Schabtach; plugins, iPad apps and formerly Eurorack modules"
 category: instruments/sample-based/granular
 platforms: [macOS, Windows, Linux, iOS]
-platforms_note: "macOS 10.13+ (Intel and Apple Silicon): CLAP, VST3, AAX, AU · Windows 10+: CLAP, VST3, AAX · Ubuntu 20+: CLAP, VST3, LV2 · iPad: AUv3 and standalone app (iPadOS 16+), sold separately on the App Store · 64-bit only"
+platforms_note: "macOS 10.13+ (Intel and Apple Silicon): CLAP, VST3, AAX, AU · Windows 10+: CLAP, VST3, AAX · Ubuntu 20+: CLAP, VST3, LV2 · iPad: AUv3 (instrument and effect) and standalone app (iPadOS 16+), sold separately on the App Store · no desktop standalone · desktop builds 64-bit only"
 formats: [VST3, AU, AAX, CLAP, LV2, AUv3, Standalone]
 price_usd: 129
 price_model: paid
-price_note: "Desktop $129 from Audio Damage; $70 off for Quanta 1 owners at launch · iPad version a separate App Store purchase (about $14.99 US; no subscriptions or in-app purchases) · also in Audio Damage's Synthesizer Suite bundle"
+price_note: "Desktop $129 from Audio Damage (perpetual licence, no DRM, no subscription; free demo with a 20-minute session timer and saving disabled); $70 off for Quanta 1 owners at launch · iPad version a separate App Store purchase ($14.99 US; no subscriptions, accounts or in-app purchases) · also in Audio Damage's Synthesizer Suite bundle ($169)"
 difficulty: intermediate
 difficulty_reason: "Designed to make granular approachable, with root-note detection and right-click modulation, but grain and modulation settings still take some learning."
 first_release: "2022-08"
 first_release_confidence: high
-last_update: "2026-06"
-last_update_note: "Audio Damage blog (15 Jun 2026): update adds real-time recording and more filter modes; KVR lists v2.2.2"
+last_update: "2026-08"
+last_update_note: "2.2.2 on the App Store (28 Aug 2026): scrolling panel on iOS, waveform position indicator, faster preset browser; the product page lists 2.2.2 as the current version. 2.2.1 (12 Jun 2026) added audio input recording, sample trim and a 22-type filter menu, the update described on the Audio Damage blog (15 Jun 2026)"
 added: 2026-12-07
 keywords:
   - k: evolving
@@ -41,7 +41,7 @@ stores:
 links:
   - label: "Developer"
     url: https://www.audiodamage.com/products/ad055-quanta-2
-  - label: "2026 update notes"
+  - label: "2026 update news (blog)"
     url: https://www.audiodamage.com/blogs/news/audio-damage-updates-2026
   - label: "KVR product page"
     url: https://www.kvraudio.com/product/quanta-2-by-audio-damage
@@ -92,8 +92,14 @@ community:
       url: https://www.kvraudio.com/forum/viewtopic.php?t=585913
       note: "KVR Instruments forum thread 'AD Quanta 2'"
     - type: Discord
-      status: none-found
-  channels: []
+      status: official
+      url: https://discord.gg/audiodamage
+      note: "Audio Damage's server for support and user community; the support page calls it the fastest way to get help"
+  channels:
+    - label: "YouTube"
+      url: https://www.youtube.com/c/AudioDamageInc
+    - label: "Instagram"
+      url: https://www.instagram.com/audio.damage/
   sentiment: "Launch coverage and KVR users are positive; the original Quanta was praised for ease of use, and its fiddly modulation matrix (SOS's main complaint) was replaced in version 2."
 used_by: []
 ---
@@ -108,18 +114,19 @@ A granular synthesizer that breaks any loaded sample into up to 100 grains per v
 - textures / pads → suggest: `evolving` (already used)
 
 ## Missing / to check
-- Network: WebFetch could not reach audiodamage.com (host not allowed in this session); facts come from search results quoting the product page, the App Store, KVR, MusicRadar, MusicTech and Rekkerd. Recheck the product page.
-- iPad requirements differ between Audio Damage pages (iOS 11 / 12 / iPadOS 16) and App Store prices vary ($7.99–$17.99 snapshots); the iPad app's release date was not found.
-- Desktop standalone app: not confirmed; `Standalone` is from the iPad app.
-- Latest version number for the June 2026 update not confirmed (KVR shows 2.2.2).
+- Rechecked 2026-12-07 against the Audio Damage product page (and its Shopify .json), the 2026 update blog post, the about and support pages, the products list and the US App Store page. KVR, discord.gg and Instagram were blocked in this session: the KVR links and the Discord/Instagram URLs (taken from the Audio Damage site) did not load here.
+- Price: the cart price is $129 (Shopify variant, no compare-at price), but the product description text and its structured data say "$99 USD" with $129 struck through. Possibly a sale or a stale description; recheck before approval.
+- Instagram: the site footer links instagram.com/audio.damage, its structured data lists instagram.com/audiodamageinc; the listing uses the footer link.
+- iPad app release date: the App Store version history starts at 2.1.1 (3 Oct 2024), so the iPad version probably launched then (not stated anywhere).
+- Desktop release date of 2.2.2 not stated on the product page.
 - MusicTech and Rekkerd dates not seen (launch was late Aug 2022). No full review of Quanta 2 found; Sound On Sound and MusicRadar reviewed the original Quanta (2018).
 - Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- Image is from the iPad version (App Store); the Audio Damage product page was not checked for a desktop screenshot.
+- Image is from the iPad version (App Store). The Audio Damage product page has three official screenshots (Shopify CDN: Quanta_1.png, main_q2_02.png, main_q2_03.png) that could be used for a desktop image; not added in this recheck (images out of scope).
 - Famous use: none found. The original Quanta had presets by Chris Carter, Richard Devine, Marcus Fisher and Joseph Fraioli (per MusicRadar); preset design is not "used by", so not added.
-- Official channels and Discord: not checked on the developer site.
 - Reddit, Instagram, TikTok, Equipboard not checked.
 
 ## History
 - 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Sample-based › Granular: Audio Damage calls it a "Granular Synthesizer Plugin" that grains any audio file you load (alternative: Synths › Granular, which does not exist in the tree)
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
+- 2026-12-07 facts rechecked against audiodamage.com (product page and .json, 2026 blog post, about, support, products list) and the US App Store page: last_update 2026-06 → 2026-08 (2.2.2, 28 Aug 2026; the June update was 2.2.1); price_note adds perpetual licence, demo terms, exact iPad price $14.99 and the $169 Synthesizer Suite; platforms_note says no desktop standalone and the iPad AUv3 also loads as an effect; official Discord, YouTube and Instagram added; formats, requirements, $129 cart price and developer founding confirmed
