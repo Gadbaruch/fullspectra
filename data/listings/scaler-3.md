@@ -1,0 +1,107 @@
+---
+schema_version: 12
+name: "Scaler 3"
+slug: scaler-3
+developer: Scaler Music
+developer_note: "Originally published by Plugin Boutique; now sold under the Scaler Music name"
+category: utilities/midi-tools
+platforms: [macOS, Windows, iOS]
+platforms_note: "macOS 10.14+ (Apple Silicon native) · Windows 8+ · 64-bit only · also VST2 · iPad version (iPadOS 16.6+) is a separate App Store purchase"
+formats: [VST3, AU, AAX, AUv3, Standalone]
+price_usd: 99
+price_model: paid
+price_note: "$99 list (offered at $69 at the 3.4 launch, Nov 2026) · $29 upgrade from Scaler 1/2 · iPad version $19.99 (intro $14.99 until 31 Mar 2026)"
+difficulty: intermediate
+difficulty_reason: "Chord suggestions work at once, but reviewers say the feature set is deep and takes time to learn."
+first_release: "2025-03"
+first_release_confidence: high
+last_update: "2026-11"
+last_update_note: "3.4.0 released 11 Nov 2026 (redesigned Discover & Variations, Dynamic Sketch Lanes), per the Scaler forum"
+added: 2026-12-07
+keywords:
+  - k: scale-locked
+    why: "Detects key and scale and keeps chords, melodies and your keyboard (Keys Lock) inside them."
+  - k: educational
+    why: "Pitched as a music theory workstation; shows why chords fit and is used to learn harmony."
+  - k: automatic
+    why: "Suggests chords and progressions (Diatonic, Borrowed, Adventurous) and can generate bass and performance parts from them."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://scalermusic.com/products/scaler-3/
+stores:
+  - label: "Plugin Boutique"
+    url: https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3
+  - label: "App Store (iPad)"
+    url: https://apps.apple.com/app/scaler-3/id6749147552
+links:
+  - label: "Developer"
+    url: https://scalermusic.com/products/scaler-3/
+  - label: "What's new in Scaler 3 (Plugin Boutique help)"
+    url: https://help.pluginboutique.com/hc/en-us/articles/35864679857684-What-s-new-in-Scaler-3
+mentions:
+  - outlet: Sound On Sound
+    title: "Scaler Music Scaler 3"
+    url: https://www.soundonsound.com/reviews/scaler-music-scaler-3
+    note: "Review that likes the redesigned interface and new Arrange page, and warns it takes time to learn."
+  - outlet: MusicTech
+    title: "Scaler 3 review: packed with music theory power"
+    url: https://musictech.com/reviews/plug-ins/scaler-3-review/
+    note: "8/10 review; minuses are no audio recording or notation, and an extra step in the writing process."
+  - outlet: Bedroom Producers Blog
+    title: "Scaler 3 Review"
+    url: https://bedroomproducersblog.com/2025/08/01/scaler-3-review/
+    date: "2025-08"
+    note: "Calls it a big step up from Scaler 2; the timeline gets cramped on longer arrangements."
+  - outlet: Rekkerd
+    title: "Scaler 3 update brings VST/AU hosting, multitrack, standalone support and more"
+    url: https://rekkerd.org/scaler-3-update-brings-vst-au-hosting-multitrack-standalone-support-and-more/
+    note: "Launch news: plugin hosting and a multitrack timeline turn it into a standalone writing environment."
+  - outlet: Synthtopia
+    title: "Scaler 3 Music Theory Workstation Now Available For iPad"
+    url: https://www.synthtopia.com/content/2026/03/22/scaler-3-music-theory-workstation-now-available-for-ipad/
+    date: "2026-03"
+    note: "iPad launch as a standalone app and AUv3 plugin, sold separately from the desktop version."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.scalermusic.com/
+      note: "Developer's community forum (announcements and release notes posted there; seen in search results 2026-12-07)"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: "YouTube"
+      url: https://www.youtube.com/channel/UCalY1MVygB3kWz5O6EZr1xA
+  sentiment: "Press reviews are positive about its depth; KVR user reviews are split, with some reporting crashes in certain DAWs or preferring Scaler 2, and others saying each point update improves it."
+---
+
+## Summary
+A chord and composition assistant: it detects the key of your music, suggests chords and progressions, and turns them into melodies, basslines and performance patterns you can drag into your DAW or send out as MIDI. Version 3 adds plugin hosting and a multitrack arrangement page, so it can also run as a standalone sketchpad. It suits producers and songwriters who want harmony ideas or want to learn theory while they write.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- music theory → suggest: educational (used)
+- songwriting / composition → suggest: new
+
+## Missing / to check
+- Research limits: WebFetch could not reach any site from this session (scalerplugin.com, kvraudio.com, youtube.com all blocked), so every fact here comes from search-result text, not pages read. Recheck the product page and price before approval.
+- Developer URL: Gad sent https://www.scalerplugin.com/; search results point to scalermusic.com as the current site. Confirm which is canonical.
+- Classification: it now hosts instruments and has a multitrack arranger (standalone). Core function is still MIDI chord/melody generation, so filed in MIDI tools as requested; Workstations › composition-style shelf is the alternative.
+- Windows standalone not explicitly confirmed on the spec text seen (macOS spec lists standalone; retailer says it runs standalone).
+- Demos: none in frontmatter because oEmbed checks were impossible. Candidates seen in YouTube results, to verify: What's New in Scaler 3 (tb1vQGrYUxs), Scaler 3 iPad Launch Tutorial (etMGqGHqh5c), Scaler 3: What's New in 3.1 - Live Sync and More! (aFwAWbGhiX0), Scaler 3 - Suggest Mode Tutorial (JK-K3RIKLOQ, Davide Carbone), Scaler 3 - Keys Lock Tutorial (y2XTBR2wQ04), Scaler 3: Music Theory Made Easy for Beginners (83htO6cfTi0, independent). The official-looking ones are probably from the Scaler Music channel; confirm uploader.
+- Famous use: none read. Leads: Equipboard page https://equipboard.com/items/scaler-music-scaler-3 (Clarence Clarity listed, for Scaler 2); chord-set presets credited to Carl Cox, Josh Abrahams and MJ Cole (presets, not use).
+- Social channels beyond YouTube (Instagram, Facebook group, Discord) not found; check the site footer.
+- Mention dates for SOS, MusicTech and Rekkerd not seen.
+- Reddit not searchable from this session.
+- Images: not collected (see report).
+
+## History
+- 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under MIDI tools: developer calls Scaler 3 "a music theory workstation" with chord detection, suggestions and MIDI output (wording seen in search results; page not opened)

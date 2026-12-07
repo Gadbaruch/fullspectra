@@ -1348,3 +1348,94 @@ zrythm-contributors:
   kind: open-source
   about: Open-source DAW led by Alexandros Theodotou.
   checked: false
+
+anjok07:
+  name: Anjok07
+  site: https://github.com/Anjok07/ultimatevocalremovergui
+  kind: open-source
+  about: Lead developer, with aufr33, of Ultimate Vocal Remover, the free open-source desktop stem splitter.
+  checked: false
+  source: https://github.com/Anjok07/ultimatevocalremovergui
+
+applied-acoustics-systems:
+  name: Applied Acoustics Systems
+  site: https://www.applied-acoustics.com/
+  kind: company
+  founded: 1998
+  based: Montreal, Canada
+  about: Physical-modelling instruments and effects (Chromaphone, Tassman, Multiphonics CV-3).
+  checked: false
+  source: https://www.applied-acoustics.com/about/
+
+audio-damage:
+  name: Audio Damage
+  site: https://www.audiodamage.com/
+  kind: indie
+  founded: 2002
+  based: Boulder, Colorado, USA
+  about: Plugin and iPad instrument maker founded by Chris Randall and Adam Schabtach.
+  checked: false
+  source: https://www.audiodamage.com/pages/about
+
+chris-carlson:
+  name: Chris Carlson
+  site: http://www.borderlands-granular.com/app/
+  kind: indie
+  about: Developer of Borderlands Granular, which grew out of his research at Stanford's CCRMA.
+  checked: false
+  source: https://ccrma.stanford.edu/~carlsonc/256b/final
+
+lalal-ai:
+  name: LALAL.AI
+  site: https://www.lalal.ai/
+  kind: startup
+  founded: 2020
+  based: Zug, Switzerland
+  about: Self-funded Swiss company behind the LALAL.AI cloud stem splitter, its apps and its DAW plugin.
+  checked: false
+  source: https://lalal.ai/about
+
+moises-systems:
+  name: Moises Systems
+  site: https://moises.ai/
+  kind: startup
+  about: Makes Moises, an AI stem-separation and practice app for musicians, plus AI Studio.
+  checked: false
+  source: https://apps.apple.com/us/app/id1515796612
+
+rogue-amoeba:
+  name: Rogue Amoeba
+  site: https://rogueamoeba.com/
+  kind: company
+  founded: 2002
+  based: Boston, USA
+  about: Mac audio utilities company; makes Loopback, Audio Hijack and SoundSource.
+  checked: false
+  source: https://rogueamoeba.com/company/presskit/
+
+scaler-music:
+  name: Scaler Music
+  site: https://scalermusic.com/
+  kind: company
+  about: Makers of the Scaler composition plugins; Scaler was first published by Plugin Boutique.
+  checked: false
+  source: https://scalermusic.com/products/scaler-3/
+
+so-far-so-good:
+  name: So Far So Good
+  site: https://www.sofarsogood.fr/
+  kind: indie
+  based: Lyon, France
+  about: French studio behind Incredibox, started by Allan Durand, Romain Delambily and Paul Malburet.
+  checked: false
+  source: https://en.wikipedia.org/wiki/Incredibox
+
+sonic-charge:
+  name: Sonic Charge
+  site: https://soniccharge.com/
+  kind: indie
+  founded: 2003
+  size: small
+  about: Magnus and Fredrik Lidström's plugin studio; makes Microtonic, Synplant and Permut8.
+  checked: false
+  source: https://www.kvraudio.com/news/sonic_charge_microtonic_released_1381
