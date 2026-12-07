@@ -5,6 +5,7 @@ slug: spitfire-audio-eric-whitacre-eternity
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/hybrid
+instrument: [piano, choir]
 platforms: [macOS, Windows]
 platforms_note: "Runs in Splice INSTRUMENT (free plug-in and standalone app; free Splice account needed, no subscription) · macOS 12+, Windows 10+"
 formats: [VST3, AU, AAX, Standalone]
@@ -102,4 +103,5 @@ Eric Whitacre’s electronic side, made alongside his album Eternity in an Hour:
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: electronics, piano and choir in one instrument. Released Nov 2026 (official walkthrough 10 Nov 2026).
-- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-07 v12 backfill: moved to instruments/hybrid; electronics, felt piano and choir; already in Hybrid
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

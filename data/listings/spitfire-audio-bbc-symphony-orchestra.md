@@ -5,7 +5,7 @@ slug: spitfire-audio-bbc-symphony-orchestra
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/real-instruments/strings
-instrument: [bowed-strings]
+instrument: [bowed-strings, plucked-strings, woodwind, brass, percussion, other-keys]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -143,5 +143,5 @@ A complete symphony orchestra (strings, brass, woodwinds, percussion) recorded w
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: Spitfire shop type Orchestras and product description (full symphony orchestra). Engine: dedicated plug-in per product page. One listing for Discover, Core and Professional; BBC Symphony Orchestra Piano left out (batch 2).
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Spitfire Audio has captured what no other sample library has before: the musical synergy of a family of astoundingly accomplished players”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “a staggering 1,000,000+ samples at your fingertips, sounding exactly as they would if you had the orchestra in the room (Professional page)”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

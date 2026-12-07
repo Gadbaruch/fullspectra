@@ -5,7 +5,7 @@ slug: spitfire-audio-abbey-road-orchestra
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/real-instruments/strings
-instrument: [bowed-strings]
+instrument: [bowed-strings, woodwind, percussion]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -118,5 +118,5 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “emulating the natural way a violinist shifts from one note to another without breaks (1st Violins page)”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Meticulously recorded to allow for smooth and expressive transitions between notes, emulating the natural way a violinist shifts from one note to another without breaks. (1st Violins page; the range sells string, woodwind and percussion sections, no brass found on 7 Dec 2026)”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

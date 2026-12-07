@@ -183,6 +183,7 @@ What changed (decided by Gad):
 - **New optional field `instrument`** (closed list): `piano`, `electric-piano`, `organ`, `other-keys`, `bowed-strings`, `plucked-strings`, `guitar`, `bass`, `woodwind`, `brass`, `mallets`, `percussion`, `voice`, `choir`.
   - The real instrument a tool *is* or reproduces, never the sounds in its presets (Mellotron V is `other-keys`, not strings or choir).
   - `bass` is bass guitar and double bass, never synth bass.
+  - A library covering several instrument families lists all of them (a full orchestra: `bowed-strings`, `woodwind`, `brass`, `percussion`, plus `plucked-strings` for a harp and so on). Check the product page for the sections it really includes. Decided by Gad, 7 Dec 2026.
   - Only for Instruments listings. Required (at least one) in Real instruments; optional elsewhere in Instruments, e.g. Hybrid tools built around a real instrument.
   - Shown as an "Instrument" filter (any of the ticked values) on shelf pages where the tools are more than one instrument. Alternatives rank tools with the same instrument first.
   - A 4th tree level (e.g. Keys › Pianos / Organs) comes only when a type passes ~40 tools, and will be cut along these values.
@@ -201,6 +202,7 @@ Listing status (v12):
   - Augmented GRAND PIANO, STRINGS, BRASS, WOODWINDS, VOICES, MALLETS, YANGTZE, PERSIA: stay in Hybrid ("blend" wording) and get `instrument` values.
 - Merged before v12 landed (Native Instruments, Plugin Alliance, Ableton and others): bumped. Output Exhale, Analog Strings and Analog Brass & Winds were rejected the same day as Kontakt-only add-ons (scope addendum); Exhale's path moved mechanically from the removed `vocals-choirs` to `sample-based/samplers` so it still validates.
 - Branches still open at v11 (e.g. Spitfire): run the steps above when they merge.
+- Waves (234, merged after v12): bumped. Bass Fingers and Bass Slapper → Real instruments › Strings (`bass`); Clavinet, Electric 88, Electric 200, Electric Grand 80 and Grand Rhapsody → Real instruments › Keys, each with Waves' realism wording (judgement, `backfill_review: pending`).
 
 ### Scope addendum — 2026-12-07 — single-host add-ons (no version bump)
 - Decided by Gad: **never list anything that only works inside one specific product**: factory instruments and effects of a DAW or app (e.g. Live's Operator, Roar), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries, presets and sample packs. This tightens the old "patches/devices … out of scope" line, which drafts had read as allowing exceptions.

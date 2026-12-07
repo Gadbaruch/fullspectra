@@ -1,0 +1,121 @@
+---
+schema_version: 12
+name: "Magma StressBox"
+slug: waves-magma-stressbox
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 79
+price_model: paid
+price_note: "List price $79 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "One main knob."
+first_release: "2025-12"
+first_release_confidence: high
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: gritty
+    why: "Explosive, pushed dynamics at the top end of the knob."
+  - k: warm
+    why: "Magma's analogue character."
+  - k: lush
+    why: "Intimate, close sound at low settings."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [Gad]
+approved_on: 2026-12-07
+url: https://www.waves.com/plugins/magma-stressbox
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/magma-stressbox
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-magma-stressbox/product-1.webp
+    alt: "Magma StressBox interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/magma-stressbox.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Before & AFTER - Hear Magma StressBox in Action 🔥"
+    youtube_id: "boxull8WyzI"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Introducing Magma StressBox – Hear Your Sound Come Alive"
+    youtube_id: "HV6GAE6yX3Y"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Tony Hoffer (Air, M83) Uses Magma StressBox to Shape the Feel of a Mix 🎚️🔥"
+    youtube_id: "MDimqIAATqA"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Is Waves Magma StressBox any good?"
+    youtube_id: "JQyuIswCKJA"
+    source: "Audio Toolshed (YouTube)"
+    official: false
+  - title: "Is this just ANOTHER compressor plugin? | Waves Magma StressBox Review"
+    youtube_id: "XZSKUCNAvYA"
+    source: "Guy Britton (YouTube)"
+    official: false
+  - title: "Magma Stressbox - Compressor from Waves"
+    youtube_id: "JDVaFRZh1No"
+    source: "Joe Vegna (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Magma StressBox from Waves"
+    url: https://www.soundonsound.com/news/magma-stressbox-waves
+    date: "2025-12"
+    note: "Launch news."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A one-knob dynamics tool that shapes 'musical tension and feel' in real time, from intimate to explosive, combining compression and character processing from Waves' Magma line. For producers who want fast, characterful dynamics.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: launch dated by Sound On Sound news: 'Magma StressBox from Waves'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/dynamics from Waves' official description (Waves lists it under 'Compressors')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

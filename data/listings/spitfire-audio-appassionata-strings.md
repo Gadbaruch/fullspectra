@@ -114,5 +114,5 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “this medium-sized string band (8,6,6,6,4) delivers a highly sought-after style of performance, with stunningly-realistic rebowing”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Simply put, Appassionata lets the composer focus on the pure joy of creating beautifully passionate and realistic melodies.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

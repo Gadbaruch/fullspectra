@@ -109,6 +109,7 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 
 ## Missing / to check
 - No word-builder (reviews): a limitation for lyric-based writing, not a keyword.
+- Real instruments: no plain realism sentence on the product page (checked 7 Dec 2026); Gad to confirm the shelf.
 - Demos: 3 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
 - Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
 - Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
@@ -116,5 +117,5 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “a choir that captures the breathtaking range of our most personal musical instrument”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “a choir that captures the breathtaking range of our most personal musical instrument”. Flagged for Gad.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

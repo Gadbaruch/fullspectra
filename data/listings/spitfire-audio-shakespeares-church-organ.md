@@ -98,5 +98,5 @@ The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: pipe organ. release month from the official YouTube launch video's publish date.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “the magnificent and reverent sound of the pipe organ was captured”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “providing composers and producers with a comprehensive range of authentic and inspirational organ sounds”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

@@ -123,5 +123,5 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop types Orchestras/Strings and description. Core and Professional as one listing.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “these legatos represent a significant step forward in quality and realism”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Abbey Road Two: Iconic Strings captures the sounds of five of London’s top string players (V1, V2, Va, Cello, Bass) down to the tiniest detail.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
