@@ -31,10 +31,11 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://dub.live/
 stores: []
 links:
@@ -89,3 +90,4 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad by name; official site found at dub.live and confirmed: Explore/Studio app, onboarding ("Play instruments nobody's heard before … Solo, or live with friends anywhere, in time"), beta notice, terms, privacy and release notes (/version) read in the browser. Filed under Live & looping: "a place to make music together — sample sounds, build canvases, and record dubs" (terms).
 - 2026-12-07 images: two screenshots of public canvases in the app (v0.3.58), at Gad's request.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)

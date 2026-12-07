@@ -29,10 +29,11 @@ tags: [open-source]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://gridsound.com/
 licence: "AGPL-3.0"
 stores: []
@@ -106,3 +107,4 @@ A free browser DAW made by a two-person team in France, built directly on the We
 ## History
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: GitHub README: "a free, work-in-progress … digital audio workstation written with HTML5 … the WebAudio API."
 - 2026-12-07 team from the wiki's about page; version and dates from the changelog; image from gridsound.com; demos oEmbed-checked.
+- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
