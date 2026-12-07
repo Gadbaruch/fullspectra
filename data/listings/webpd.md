@@ -39,7 +39,11 @@ stores: []
 links:
   - label: Developer (GitHub)
     url: https://github.com/sebpiq/WebPd
-images: []
+images:
+  - src: /images/tools/webpd/logo.webp
+    alt: "WebPd logo"
+    source: "Image: WebPd"
+    permission: "official repo, https://github.com/sebpiq/WebPd (webpd.png), downloaded 2026-12-07"
 demos: []
 mentions: []
 community:
@@ -65,6 +69,7 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 - none
 
 ## Missing / to check
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Status: 1.0 still alpha; reality_confidence medium. No demos or press found.
 - First release: repo created Jan 2012 (an earlier WebPd generation); current compiler is a rewrite. Low confidence.
 - Out-of-scope check: the brief excludes Pd *patches*, not tools that run Pd; this is a compiler, so it should be in scope. Gad to confirm.
@@ -72,3 +77,4 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the README calls it "a compiler for the Pure Data audio programming language allowing to run .pd patches in web pages".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

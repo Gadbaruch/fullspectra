@@ -47,7 +47,11 @@ links:
     url: https://github.com/juce-framework/JUCE
   - label: Licence (JUCE 9 EULA)
     url: https://juce.com/legal/juce-9-licence/
-images: []
+images:
+  - src: /images/tools/juce/logo.webp
+    alt: "JUCE logo"
+    source: "Image: JUCE"
+    permission: "official repo README, https://github.com/juce-framework/JUCE (JUCE_banner_github.png), downloaded 2026-12-07"
 demos:
   - title: "FREE AUDIO PLUGIN DEVELOPMENT COURSE: Learn JUCE C++ Framework for Beginners"
     youtube_id: "5qRkCBUw89w"
@@ -132,8 +136,10 @@ The most widely used C++ framework for audio software. One codebase builds VST3,
 ## Missing / to check
 - industry_use "staple" is based on company adoption (official list), not artist credits; Gad to decide if that's the right reading for frameworks.
 - First release year: JUCE is usually dated to 2004; rekkerd's oldest news is v1.50 (2009). Low confidence.
-- juce.com blocks curl; pages read via the web-fetch agent. No screenshot URLs available (lazy-loaded); images empty.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
+- juce.com blocks curl; pages read via the web-fetch agent.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: juce.com calls it an "Open Source C++ Application Development Framework" for "applications and plug-ins".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

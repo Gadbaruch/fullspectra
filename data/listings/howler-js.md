@@ -41,7 +41,11 @@ links:
     url: https://howlerjs.com/
   - label: Source code (GitHub)
     url: https://github.com/goldfire/howler.js
-images: []
+images:
+  - src: /images/tools/howler-js/logo.webp
+    alt: "howler.js logo"
+    source: "Image: howler.js"
+    permission: "official repo README, https://github.com/goldfire/howler.js (howler-logo.png), downloaded 2026-12-07"
 demos:
   - title: "Sounds and Music in JavaScript games (Tutorial)"
     youtube_id: "hn7MhPt24L4"
@@ -80,9 +84,11 @@ A small JavaScript library that makes playing audio on the web reliable across b
 
 ## Missing / to check
 - Scope: playback library, not a music-making tool. Kept because it was named in the brief and is a common building block for web music players; Gad may prefer to drop it.
-- No press mentions found. No official images.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
+- No press mentions found.
 - Last release 2023; maintenance pace slow.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it an "audio library for the modern web".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

@@ -45,7 +45,11 @@ links:
     url: https://github.com/dktr0/Punctual
   - label: ICLC 2025 paper (Punctual 0.5)
     url: https://iclc.toplap.org/2025/catalogue/paper/punctual-0-5-combinatorial-variation-in-a-live-notation-for.html
-images: []
+images:
+  - src: /images/tools/punctual/ui-1.webp
+    alt: "Punctual web editor with an example audiovisual program"
+    source: "Image: screenshot of the app"
+    permission: "screenshot of the official web app at https://dktr0.github.io/Punctual/, taken 2026-12-07 at Gad's request; no official image exists"
 demos:
   - title: "dktr0 solo live coding with Punctual (11 April 2025)"
     youtube_id: "naeaG7ybCzY"
@@ -94,7 +98,7 @@ A browser language for live coding sound and visuals at once: the same short exp
 - none
 
 ## Missing / to check
-- No official image: the page is the app itself; no screenshot or logo in the README or repo (one event photo only). Left empty.
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
 - Official YouTube channel: videos are posted by "David Ogborn"; channel URL not captured.
 - Discord link is a bit.ly short link to the Estuary server; not followed.
 - The repository says outside code contributions aren't accepted (use and discussion are welcome).
@@ -103,3 +107,4 @@ A browser language for live coding sound and visuals at once: the same short exp
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)

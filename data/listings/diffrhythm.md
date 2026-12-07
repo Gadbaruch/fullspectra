@@ -45,7 +45,11 @@ links:
     url: https://huggingface.co/spaces/ASLP-lab/DiffRhythm
   - label: Paper (arXiv)
     url: https://arxiv.org/abs/2503.01183
-images: []
+images:
+  - src: /images/tools/diffrhythm/logo.webp
+    alt: "DiffRhythm logo"
+    source: "Image: ASLP lab"
+    permission: "official repo, https://github.com/ASLP-lab/DiffRhythm (src/DiffRhythm_logo.jpg), downloaded 2026-12-07"
 demos:
   - title: "DiffRhythm - Full-Length Song Generation from Text or Audio - Install Locally"
     youtube_id: "87E7UyO7dY0"
@@ -92,7 +96,7 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 ## Missing / to check
 - Licence checked 2026-12-07: README says "DiffRhythm (code and DiT weights) is released under the Apache License 2.0"; the DiffRhythm-1_2-full card says apache-2.0. The separate DiffRhythm-vae card (huggingface.co/ASLP-lab/DiffRhythm-vae) has `license_name: stable-audio-community` and says the VAE "is fine-tuned from Stable Audio Open" so is subject to the Stability AI Community License Agreement (stability.ai/community-license-agreement, updated 5 Jul 2024): free for research, non-commercial and commercial use under US$1M annual revenue; commercial users must register; "Powered by Stability AI" attribution; outputs may not be used to train other foundation models. The repo's own LICENSE.md file was not read.
 - Training data not described in the README; the authors' disclaimer warns about stylistic similarity and asks users to disclose AI involvement.
-- No official image (only a cartoon logo and an architecture diagram); left empty like other AI model listings.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Press mentions: none found in the music outlets searched.
 - Platforms: Python/PyTorch, so assumed cross-platform; README install steps are Linux-first.
 
@@ -100,3 +104,4 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (a raw generative model, not a finished app): GitHub "End-to-End Full-Length Song Generation with Latent Diffusion".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 licence corrected at Gad's request: the VAE weights are under the Stability AI Community licence, not Apache-2.0 (VAE model card); licence, price note and Summary updated.
+- 2026-12-07 official logo added (Gad: fix listings with no images)

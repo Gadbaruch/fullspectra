@@ -47,7 +47,11 @@ links:
     url: https://doc.sccode.org/
   - label: Source code (GitHub)
     url: https://github.com/supercollider/supercollider
-images: []
+images:
+  - src: /images/tools/supercollider/logo.webp
+    alt: "SuperCollider logo"
+    source: "Image: SuperCollider"
+    permission: "official site, https://supercollider.github.io/ (assets/img/logo.svg), downloaded 2026-12-07"
 demos:
   - title: "SuperCollider Tutorial: 1. Navigating the Environment"
     youtube_id: "ntL8QDOhhL8"
@@ -139,7 +143,7 @@ A free platform for sound synthesis and algorithmic composition: a real-time aud
 - none
 
 ## Missing / to check
-- No official screenshot of the IDE found on the site or README (only a logo SVG). Images empty.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Subreddit r/supercollider exists per common knowledge; URL not opened (Reddit not fetched). Verify or drop.
 - Sound On Sound article dates not shown in fetched HTML (both early 2000s; Vespertine 2001, Up 2002).
 - Overlap: also the sound engine for several live-coding tools; filed under Audio languages per the developer's "platform for audio synthesis" wording and the taxonomy sample.
@@ -147,3 +151,4 @@ A free platform for sound synthesis and algorithmic composition: a real-time aud
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer describes "an interpreted programming language" plus audio server for "audio synthesis and algorithmic composition".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

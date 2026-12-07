@@ -43,7 +43,11 @@ links:
     url: https://www.webaudiomodules.com/docs/intro
   - label: Source code (GitHub)
     url: https://github.com/webaudiomodules
-images: []
+images:
+  - src: /images/tools/web-audio-modules/logo.webp
+    alt: "Web Audio Modules (WAM) logo"
+    source: "Image: Web Audio Modules"
+    permission: "official GitHub organisation avatar, https://github.com/webaudiomodules, downloaded 2026-12-07"
 demos:
   - title: "WebAudio Modules 2.0: Audio Plugins for the Web Platform - Michel Buffa - ADC22"
     youtube_id: "w7a_Kbx7nA8"
@@ -83,6 +87,7 @@ A standard for audio plugins on the web, often described as "VSTs for the web". 
 - none
 
 ## Missing / to check
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 - Licence: SDK and API repos show no licence on GitHub; examples are MIT. Check before approving.
 - Activity slowing (SDK last push Jul 2024); site copyright 2024. reality_confidence medium.
 - It's a standard plus SDK rather than a single library; shelf fits loosely.
@@ -91,3 +96,4 @@ A standard for audio plugins on the web, often described as "VSTs for the web". 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site says "Audio plugins for the modern web"; listed in the taxonomy sample for this shelf.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)

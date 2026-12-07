@@ -41,7 +41,11 @@ links:
     url: https://github.com/ACE-Music/ACE-Step-1.5
   - label: Model weights (Hugging Face)
     url: https://huggingface.co/ACE-Music/Ace-Step1.5
-images: []
+images:
+  - src: /images/tools/ace-step/logo.webp
+    alt: "ACE Music logo"
+    source: "Image: ACE Music"
+    permission: "official repo, https://github.com/ACE-Music/ACE-Step-1.5 (assets/acemusic-logo.svg), downloaded 2026-12-07"
 demos:
   - title: "ACE-Step 1.5 Hands-On Testing - A TRUE Local Suno & Udio Competitor!"
     youtube_id: "IjCOM825wk0"
@@ -81,8 +85,9 @@ An open-source song-generation model you can run on your own computer. Give it a
 - Overlap: ACE Studio (the DAW) may deserve its own listing in Workstations; ACE Music hosted service is out of scope for Code.
 - No press found by search. The 1SihhqPR0S8 demo covers ACE-Step v1.
 - Formats: "Standalone" for the portable Gradio app; Gad may prefer Library only.
-- No official images.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the repo calls it "a highly efficient open-source music foundation model".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
