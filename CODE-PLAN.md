@@ -53,9 +53,9 @@ Tone.js · Elementary Audio · Howler.js · Meyda · Essentia.js · Tuna (+ Web 
 | YuE | Apache-2.0 |
 
 ## Progress
-- [ ] Live coding
-- [ ] Audio languages
-- [ ] Plugin & app frameworks
-- [ ] Web audio libraries
-- [ ] AI music models
-- [ ] Build passes, thumbs fetched, report
+- [x] Live coding (8)
+- [x] Audio languages (6)
+- [x] Plugin & app frameworks (7)
+- [x] Web audio libraries (7): dropped Essentia.js (stale since 2022) and Tuna (no licence); added wavesurfer.js and WebPd
+- [x] AI music models (8): MusicGen, Stable Audio Open, RAVE, Magenta RealTime 2, Demucs, Basic Pitch, ACE-Step 1.5, YuE2
+- [x] Build passes (no warnings from these listings), thumbs fetched, report
