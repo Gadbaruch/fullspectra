@@ -1444,3 +1444,89 @@ sonic-charge:
   about: Magnus and Fredrik Lidström's plugin studio; makes Microtonic, Synplant and Permut8.
   checked: false
   source: https://soniccharge.com/microtonic
+
+dreamtonics:
+  name: Dreamtonics
+  site: https://dreamtonics.com/
+  kind: company
+  based: Tokyo, Japan
+  about: Voice technology company behind Synthesizer V and Vocoflex; founder and CEO Kanru Hua.
+  checked: false
+  source: https://www.soundonsound.com/news/dreamtonics-upcoming-synthesizer-v-studio-2-pro
+
+existential-audio:
+  name: Existential Audio
+  site: https://existential.audio/
+  kind: company
+  about: Makes Mac audio tools (BlackHole, Dipper, Flash Metro) and the SwiftOSC framework.
+  checked: false
+  source: https://existential.audio/
+
+adsr:
+  name: ADSR
+  site: https://www.adsrsounds.com/
+  kind: company
+  about: ADSR Sounds sells samples, presets, plugins and courses, and makes its own plugins such as Sample Manager, Drum Machine and Orbit.
+  checked: false
+  source: https://www.adsrsounds.com/product/software/adsr-sample-manager/
+
+somerville-sounds:
+  name: Somerville Sounds
+  site: https://somervillesounds.com/
+  kind: indie
+  about: Composer Jon Meyer's sample-instrument label, with free pay-what-you-want Prototypes.
+  checked: false
+  source: https://somervillesounds.com/
+
+dropsnorz:
+  name: DropSnorz
+  site: https://owlplug.com/
+  kind: open-source
+  about: Maintainer of OwlPlug, an open-source (GPL-3.0) audio plugin manager, and its community plugin registry.
+  checked: false
+  source: https://owlplug.com/
+
+midifex:
+  name: Midifex
+  site: https://midifex.com/
+  kind: company
+  based: Christchurch, New Zealand
+  about: Makes the Lujin MIDI controller, the Midivex MIDI router, the Miditrax drum sequencer and the Plugoff plugin manager.
+  checked: false
+  source: https://midifex.com/about
+
+sonic-republic:
+  name: Sonic Republic
+  site: https://www.sonicrepublic.net/
+  kind: indie
+  about: Maker of Pluginize!, a macOS plugin manager with per-bundle control of Waves and UAD plugins.
+  checked: false
+  source: https://www.kvraudio.com/product/pluginize-by-sonic-republic
+
+xln-audio:
+  name: XLN Audio
+  site: https://www.xlnaudio.com/
+  kind: company
+  founded: 2005
+  based: Stockholm, Sweden
+  about: XLN Audio AB, founded with producer and songwriter Max Martin; makes Addictive Drums, XO, Life and RC-20.
+  checked: false
+  source: https://www.xlnaudio.com/about
+
+toontrack:
+  name: Toontrack
+  site: https://www.toontrack.com/
+  kind: company
+  founded: 1999
+  about: Makes drum, bass and keys software for songwriters (EZdrummer, Superior Drummer, EZbass, EZkeys).
+  checked: false
+  source: https://www.toontrack.com/our-story/
+
+manda-audio:
+  name: Manda Audio
+  site: https://www.powerdrumkit.com/
+  kind: indie
+  based: Karlsruhe, Germany
+  about: Daniel Mitschang-Manda's company; makes the free MT Power DrumKit 2.
+  checked: false
+  source: https://www.powerdrumkit.com/legal-notice.php
