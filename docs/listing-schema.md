@@ -183,6 +183,7 @@ What changed (decided by Gad):
 - **New optional field `instrument`** (closed list): `piano`, `electric-piano`, `organ`, `other-keys`, `bowed-strings`, `plucked-strings`, `guitar`, `bass`, `woodwind`, `brass`, `mallets`, `percussion`, `voice`, `choir`.
   - The real instrument a tool *is* or reproduces, never the sounds in its presets (Mellotron V is `other-keys`, not strings or choir).
   - `bass` is bass guitar and double bass, never synth bass.
+  - A library covering several instrument families lists all of them (a full orchestra: `bowed-strings`, `woodwind`, `brass`, `percussion`, plus `plucked-strings` for a harp and so on). Check the product page for the sections it really includes. Decided by Gad, 7 Dec 2026.
   - Only for Instruments listings. Required (at least one) in Real instruments; optional elsewhere in Instruments, e.g. Hybrid tools built around a real instrument.
   - Shown as an "Instrument" filter (any of the ticked values) on shelf pages where the tools are more than one instrument. Alternatives rank tools with the same instrument first.
   - A 4th tree level (e.g. Keys › Pianos / Organs) comes only when a type passes ~40 tools, and will be cut along these values.

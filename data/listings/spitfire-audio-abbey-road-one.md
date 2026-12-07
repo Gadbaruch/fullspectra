@@ -5,7 +5,7 @@ slug: spitfire-audio-abbey-road-one
 developer: Spitfire Audio
 developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/real-instruments/strings
-instrument: [bowed-strings]
+instrument: [bowed-strings, woodwind, brass, percussion]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
@@ -120,4 +120,4 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for the Abbey Road One series (Orchestral Foundations + section volumes).
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “capturing the key set of orchestral sounds that composers use the most”
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “we recorded a complete 90–piece symphonic orchestra the same way your favourite composer would: unmistakable acoustics, exceptional players, award-winning sound engineers and priceless microphones”

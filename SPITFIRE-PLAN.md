@@ -13,7 +13,7 @@ New single-host rule (product brief, on claude/listings-ableton-225004): never l
 - Suggestion for the Native Instruments Kontakt listing (not ours to edit): link to Spitfire's Kontakt libraries there.
 
 ## Taxonomy v12 applied (schema 12, 7 Dec 2026)
-All 36 listings bumped to v12; the 24 moved listings have `backfill_review: pending` and a History line with the developer wording.
+All 36 listings bumped to v12. Multi-section libraries list every instrument family they cover (BBC SO, Abbey Road One / Orchestra, Heirloom, Impressionism, Aperture Cassette Symphony, Albion Colossus, Eternity). Realism quotes strengthened 7 Dec 2026; Eric Whitacre Choir and Heirloom have no plain realism sentence on their pages (flagged). the 24 moved listings have `backfill_review: pending` and a History line with the developer wording.
 - real-instruments/strings: BBC Symphony Orchestra, Abbey Road One / Two / Orchestra, Appassionata, Heirloom (`ensemble` keyword added)
 - real-instruments/keys: BBC SO Piano, Château Piano, Shakespeare's Church Organ · real-instruments/voices: Eric Whitacre Choir, Mervyn Warren Choir
 - hybrid: Hans Zimmer Strings (its page says sampling should create "sounds that are impossible to recreate in reality", so no realism goal; flagged), Symphonic Motions, Fractured Strings, Fragile String Evolutions, Woodwind Evolutions, Contrast, Cells, Impressionism, Aperture Cassette Symphony, Albion Colossus
