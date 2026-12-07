@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/mervyn-warren-choir
 stores: []
 links:
@@ -111,3 +112,4 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

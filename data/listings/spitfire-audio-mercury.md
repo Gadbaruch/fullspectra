@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/mercury
 stores: []
 links:
@@ -101,3 +102,4 @@ Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith, wh
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental. release month from the official YouTube launch video's publish date.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/resonate
 stores: []
 links:
@@ -102,3 +103,4 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under drum-kits (orchestral percussion; see proposal). release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/experimental; resonance textures, not a realism goal
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

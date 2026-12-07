@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/polaris
 stores: []
 links:
@@ -108,3 +109,4 @@ A string orchestra playing like classic synths, from BT: new string techniques w
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: orchestra-as-synth. release month from the official YouTube launch video's publish date.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

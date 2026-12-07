@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/orbis
 stores: []
 links:
@@ -100,3 +101,4 @@ A ‘world synthesizer’ built from David Fanshawe’s archive of field recordi
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: field recordings as synth. release month from the official YouTube launch video's publish date.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/collections/originals
 stores: []
 links:
@@ -130,3 +131,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): shop range ‘Orig!nals’ spans Pianos & Keys, Orchestras, Choir, Drums. Engine: Splice INSTRUMENT per Felt Piano product page.
 - 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/air-studios-reverb
 stores: []
 links:
@@ -116,3 +117,4 @@ Spitfire’s first effect: a detailed convolution reverb of AIR Studios’ Lyndh
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under effects/reverb: shop type FX, description (convolution reverb). Engine: dedicated plug-in (AU, VST3, AAX) per tech specs.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

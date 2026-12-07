@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/phoenix
 stores: []
 links:
@@ -104,3 +105,4 @@ A hybrid synth from BT: six engines (spectral wavetables, FM, sampler, 2-operato
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: synth for scoring (could also sit under synths/wavetable). release month from the official YouTube launch video's publish date.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")

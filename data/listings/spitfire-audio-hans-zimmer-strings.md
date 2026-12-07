@@ -32,10 +32,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/hans-zimmer-strings
 stores: []
 links:
@@ -121,3 +122,4 @@ A string section of 344 players recorded in AIR Studios’ Lyndhurst Hall with H
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/hybrid; the product page says the opposite of a realism goal: “The true magic of sampling is creating sounds that are impossible to recreate in reality.”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

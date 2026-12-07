@@ -31,10 +31,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/heirloom
 stores: []
 links:
@@ -106,3 +107,4 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: chamber ensemble (also piano and guitars). release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “The natural sounds of the players and their instruments captured during a performance.”. Flagged for Gad.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

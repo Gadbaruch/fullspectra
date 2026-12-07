@@ -32,10 +32,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
-backfill_review: pending
+status: approved
+backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/abbey-road-orchestra-1st-violins-core
 stores: []
 links:
@@ -118,3 +119,4 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Meticulously recorded to allow for smooth and expressive transitions between notes, emulating the natural way a violinist shifts from one note to another without breaks. (1st Violins page; the range sells string, woodwind and percussion sections, no brass found on 7 Dec 2026)”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing

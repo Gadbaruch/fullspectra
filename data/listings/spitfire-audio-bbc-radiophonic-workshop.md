@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.spitfireaudio.com/products/bbc-radiophonic-workshop
 stores: []
 links:
@@ -119,3 +120,4 @@ Vintage synths, tape loops, archive recordings and new performances by former Wo
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under hybrid: shop type Experimental/Hybrid; samples of electronic sources played through a synth-style engine. Engine: dedicated plug-in (Solar) per product page.
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
