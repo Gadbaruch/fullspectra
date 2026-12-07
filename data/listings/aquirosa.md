@@ -35,10 +35,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: medium
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://aquirosa.com/
 stores: []
 links:
@@ -97,3 +98,4 @@ A spectral plug-in that bends a sound's frequencies along a curve you draw and p
 ## History
 - 2026-12-07 draft created by agent from link sent by Gad (inbox); filed under Spectral & granular on the developer's wording: "a spectral warping and tuning audio plug-in"
 - 2026-12-07 change by Gad: added keyword microtonal (Gad added it to the Feels list); still a draft, awaiting approval
+- 2026-12-07 approved by Gad ("approve 1")
