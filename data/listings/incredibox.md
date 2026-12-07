@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.incredibox.com/
 stores:
   - label: "App Store"
@@ -138,3 +139,4 @@ A music game where you build a track by dressing a row of animated beatboxers: e
 - 2026-12-07 demos added after YouTube oEmbed checks (2 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against incredibox.com (home, press, FAQ, mod page), the App Store and Mac App Store pages: free demo is 1 version, not 4 of 9; requirements updated (iOS 15.6+, Android 7.0+ for all versions); last_update_note corrected (Incredimods list came in 2.2.0, 2.2.3 added mod search; Mac app last updated Dec 2023); Mac App Store link → US; Microsoft Store link added; Incredimods link and official mod.io place added; Instagram, TikTok, Facebook and X channels added; Kotaku dated 2012-08
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

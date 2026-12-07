@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://audiomodeling.com/products/swam-saxophones
 stores:
   - label: "App Store (SWAM Saxophones Bundle)"
@@ -126,3 +127,4 @@ Physically modelled soprano, alto, tenor and baritone saxophones that you play r
 - 2026-12-07 demos added after YouTube oEmbed checks (2 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against audiomodeling.com/products/swam-saxophones, /ios, /support/release-notes, /about and the App Store pages for the four sax apps and the Saxophones bundle: price note (iOS $29.99 per app, $89.99 bundle; bundle names), last_update 2026-10 → 2026-12 (iOS 3.12.4), system requirements and VST2/NKS added to platforms_note, four App Store app links added, official YouTube/Instagram/Facebook/X channels added; product page wording "go beyond traditional sample libraries" now read directly
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

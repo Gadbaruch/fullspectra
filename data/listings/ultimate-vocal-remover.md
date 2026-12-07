@@ -30,10 +30,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://ultimatevocalremover.com/
 stores: []
 links:
@@ -132,3 +133,4 @@ A free, open-source desktop app that splits finished songs into vocals, instrume
 - 2026-12-07 demos added after YouTube oEmbed checks (7 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against ultimatevocalremover.com, the GitHub README (raw) and the repo git history: first_release confidence low → high (first commit and v2.2.0-GUI tag 2020-07-20); last_update_note dated (v5.6 Sep 2023, DirectML beta 15 Jan 2025, UVR6 announced for 11 Dec 2026); platforms_note adds 64-bit, GPU minimum, DirectML build, non-notarized Mac app; developer_note adds that Anjok07 is now sole main developer; Donate link added
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); risk_label kept at none (Gad accepted the default; Mac build not notarized, see Missing)

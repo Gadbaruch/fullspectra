@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.applied-acoustics.com/chromaphone-3/
 stores: []
 links:
@@ -142,3 +143,4 @@ A two-layer synth that builds sounds from simulated acoustic objects: a mallet a
 - 2026-12-07 demos added after YouTube oEmbed checks (8 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against applied-acoustics.com/chromaphone-3/, /chromaphone-3/resources/, /chromaphone-3/manual/, /chromaphone-3/videos/, /press/aas-chromaphone-3-press-release/, /about/, /support/, /social-links/: platforms_note macOS 10.11+ → 10.13+ with CPU minimums, standalone confirmed (product page lists STANDALONE), last_update 2024-01 → 2025-12 (v3.2.0, 17 Dec 2025), price note (current sale and +PACKS sale price, trial wording), resources/version-history link and official YouTube/Instagram/Facebook/X channels added; first_release 2020-10 confirmed (v3.0.0 and press release, 27 Oct 2020); "acoustic object synthesizer" and "no sampling" wording confirmed on the product page ("physically modeled acoustic resonators") and in the manual
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

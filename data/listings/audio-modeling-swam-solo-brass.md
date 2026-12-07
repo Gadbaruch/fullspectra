@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://audiomodeling.com/bundles/swam-solo-brass
 stores:
   - label: "App Store (SWAM Trumpets Bundle)"
@@ -157,3 +158,4 @@ Fifteen physically modelled solo brass instruments, from piccolo trumpet and flu
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against audiomodeling.com/bundles/swam-solo-brass, /products/swam-trumpets, /products/swam-trombones, /products/swam-horns-and-tubas, /ios, /support/release-notes, /about and the App Store pages for SWAM Trumpet, Tenor Trombone, Flugelhorn and the Trumpets, Trombones, Horns & Tubas and Big Band bundles: price note ($401.33 sale gone; €/$747 separate total; iOS prices), last_update 2026-05 → 2026-12 (iOS 3.12.4), system requirements, VST2/NKS and controller requirement added to platforms_note, three App Store bundle links and Trumpets/Trombones product links added, official YouTube/Instagram/Facebook/X channels added; Trumpets page wording (responds "in real time to breath, lip tension, and valve interaction") now read directly
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

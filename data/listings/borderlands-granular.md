@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.borderlands-granular.com/app/
 stores:
   - label: "App Store"
@@ -149,3 +150,4 @@ A granular instrument for iPad where your samples become a landscape on screen a
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 3 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against borderlands-granular.com (/app/, changelog) and the US App Store page: url and links → https; last_update_note dated (25 Nov 2026) and the 2.1.4 fixes named; Apple Vision and Files app added to platforms_note; official Google Group forum and Instagram, X and Facebook channels added; price, first release (1.0, 16 Oct 2012), seller and iPadOS 15.0+ confirmed
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); awards not mentioned (Gad accepted the default)

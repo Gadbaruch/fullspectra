@@ -30,10 +30,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://soniccharge.com/microtonic
 stores: []
 links:
@@ -152,3 +153,4 @@ An eight-channel drum synthesizer with its own pattern sequencer, where every hi
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against soniccharge.com/microtonic, /download, /forum and the Microtonic User Guide PDF: platforms_note adds the product page's Windows XP wording conflict; price_note "demo available" → "3-week free trial" + $279 bundle; last_update_note no longer claims 3.3.4 is in the 2024 installer; forum confirmed (Microtonic section); 5 official channels added from the site footer (YouTube, Instagram, Facebook, X, SoundCloud). Confirmed: name, developer, url, $99, macOS 10.13+, 64-bit, standalone Mac only, VST 2.4/VST3/AU, first release 1.0 on 9 Dec 2003, 3.3.4 on 7 Nov 2022, description wording.
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

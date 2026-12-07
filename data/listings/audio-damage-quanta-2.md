@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.audiodamage.com/products/ad055-quanta-2
 stores:
   - label: "Audio Damage"
@@ -130,3 +131,4 @@ A granular synthesizer that breaks any loaded sample into up to 100 grains per v
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against audiodamage.com (product page and .json, 2026 blog post, about, support, products list) and the US App Store page: last_update 2026-06 → 2026-08 (2.2.2, 28 Aug 2026; the June update was 2.2.1); price_note adds perpetual licence, demo terms, exact iPad price $14.99 and the $169 Synthesizer Suite; platforms_note says no desktop standalone and the iPad AUv3 also loads as an effect; official Discord, YouTube and Instagram added; formats, requirements, $129 cart price and developer founding confirmed
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); price_usd kept at 129 (Gad accepted the default)

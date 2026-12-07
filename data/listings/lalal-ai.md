@@ -29,10 +29,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.lalal.ai/
 stores:
   - label: "App Store"
@@ -150,3 +151,4 @@ An AI stem splitter that pulls vocals, drums, bass, guitars, piano, strings, win
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against lalal.ai (home, pricing, desktop-app, plugin, android-app, about, changelog, blog) and the App Store page: price_note from the official pricing (Starter preview-only, Lite $90/yr, Pro $180/yr or $19.99/mo); last_update 2026-07 → 2026-11 (iOS 2.21.0, new plugins Oct 2026; the July Lynx date was wrong, changelog has Lynx on 7 May 2026); platforms_note adds iOS 15+, Pro-only Lyra, plugin platforms; developer_note → OmniSale GmbH, Risch-Rotkreuz; App Store URL canonicalised; Google Play store, Pricing link, official subreddit and 5 social channels added; Android/Changelog links moved to www
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); price_model kept freemium (Gad accepted the default)

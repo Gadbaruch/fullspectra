@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://rogueamoeba.com/loopback/
 stores: []
 links:
@@ -135,3 +136,4 @@ A Mac utility for passing audio between apps and devices. You create virtual aud
 - 2026-12-07 demos added after YouTube oEmbed checks (4 verified)
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against rogueamoeba.com/loopback/, /loopback/buy.php, the Loopback release notes (loopback/releasenotes.php redirects there), the trial and legacy-download support articles, /company/ and /company/presskit/: platforms_note corrected (2.5.0 dropped the automatic macOS 11–14.4.1 variant; current build is for macOS 14.5 to 27); price_note adds trial limit (noise after 20 min) and $49 upgrade; first_release confirmed as 1.0.0 on 11 Jan 2016 (confidence medium → high); developer_note adds Boston; 7 official channels added (blog, Instagram, Facebook, Bluesky, Mastodon, Threads, Micro.blog). Confirmed: name, url, Mac only, $99, $134 Audio Hijack bundle, 2.5.1 on 26 Oct 2026, all link URLs load, "audio routing tool" wording (press kit).
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

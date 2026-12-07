@@ -2,6 +2,13 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-07 — Empty-shelves batch approved
+Gad approved 12 listings that fill empty or thin shelves (Stem separation, Winds, Music games, Physical modelling, Granular, Drum synths, MIDI tools, Routing), keeping Claude's defaults:
+- **Ultimate Vocal Remover** keeps `risk_label: none` although its Mac build isn't notarized (a known open-source project, not an unknown developer).
+- **LALAL.AI** stays `freemium` though its free tier only gives previews; **Quanta 2** stays at $129 (the store price) though its product text shows $99.
+- Company-linked artist quotes (Moises) don't count as "used by"; Borderlands' awards aren't mentioned.
+- Research ran in a personal cloud environment (`fullspectra`) that allows only the developer sites, YouTube and App Store hosts these listings needed. *Undo:* set the listings back to `status: draft`.
+
 ## 2026-12-07 — No single-host add-ons
 Gad: don't list packs, Max for Live devices or factory plugins that only work in one product (Max patches, Reaktor, Kontakt…); link the platform from the host's listing instead.
 - **Rule** in the brief (Taxonomy placement rules + Hard rules), the skill and `docs/listing-schema.md` (scope addendum, no version bump). Test: usable without one particular product? If not, it's an add-on.

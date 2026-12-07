@@ -28,10 +28,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://scalermusic.com/products/scaler-3/
 stores:
   - label: "Plugin Boutique"
@@ -144,3 +145,4 @@ A chord and composition assistant: it detects the key of your music, suggests ch
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against the App Store page (apps.apple.com/us/app/scaler-3/id6749147552) and the YouTube channel page; scalermusic.com refused automated requests (403), so desktop facts are unchanged and unverified: platforms_note iPadOS 16.6+ → 16.0+ (adds Apple Vision listing); price_note iPad "$19.99 (intro $14.99 until 31 Mar 2026)" → "$12.99 on 7 Dec 2026 in a 35%-off sale"; last_update_note adds iPad 3.4 on 23 Nov 2026; forum confirmed as the App Store Support link; developer URL confirmed as the App Store Website link. Confirmed: seller Scaler Music, AUv3 + standalone on iPad, MIDI output, "Music Theory Workstation" subtitle, Diatonic/Borrowed/Adventurous suggestions, YouTube channel is "Scaler Music".
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)

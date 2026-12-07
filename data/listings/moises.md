@@ -29,10 +29,11 @@ tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://moises.ai/
 stores:
   - label: "App Store"
@@ -152,3 +153,4 @@ A musician's practice and production app that splits songs into stems with AI, t
 - 2026-12-07 demos added after YouTube oEmbed checks (6 verified)
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against moises.ai (home, about, built-with-artists, desktop app, Stems VST plugin, features) and the App Store page: last_update 2026-06 → 2026-11 (iOS 2.158.0 on 30 Nov 2026); price_note now App Store prices (Premium $5.99/mo or $39.99/yr, Pro $29.99/mo) and free-plan contents; platforms_note adds iPadOS 17+, Mac (Apple silicon) via iPad app, plugin limits; developer_note adds 2019 founding, founders and funding; Desktop app link added, links given trailing slashes (final URLs); 5 official social channels added, no forum or Discord found
+- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); company-linked artist quotes stay out of used_by (Gad accepted the default)
