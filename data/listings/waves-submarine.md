@@ -28,10 +28,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/submarine
 stores: []
 links:
@@ -114,3 +115,4 @@ A subharmonic generator using Waves' Organic ReSynthesis: two generators add big
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion from Waves' official description (Waves lists it under 'Post Production')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

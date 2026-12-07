@@ -28,10 +28,11 @@ keywords:
 industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/l1-ultramaximizer
 stores: []
 links:
@@ -115,3 +116,4 @@ Waves' original look-ahead peak limiter and level maximiser (1994), with a high-
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/dynamics from Waves' official description (Waves lists it under 'Mastering & Limiters')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

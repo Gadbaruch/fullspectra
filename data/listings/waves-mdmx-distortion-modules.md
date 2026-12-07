@@ -29,10 +29,11 @@ tags: [emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/mdmx-distortion-modules
 stores: []
 links:
@@ -99,3 +100,4 @@ Three distortion plugins (Overdrive, Fuzz and Screamer) based on musicians' favo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/saturation-distortion from Waves' official description (Waves lists it under 'Saturation & Distortion Plugins')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

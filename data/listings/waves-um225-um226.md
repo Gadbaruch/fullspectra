@@ -28,10 +28,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/um225-um226
 stores: []
 links:
@@ -91,3 +92,4 @@ Stereo-to-surround upmixing to 5.0 (UM225) or 5.1 (UM226) for music and soundtra
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Surround')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

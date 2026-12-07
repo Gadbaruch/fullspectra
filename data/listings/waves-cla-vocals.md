@@ -28,10 +28,11 @@ keywords:
 industry_use: "staple"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/cla-vocals
 stores: []
 links:
@@ -115,3 +116,4 @@ A vocal multi-effect designed with mixer Chris Lord-Alge: faders for bass, trebl
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/multi-fx from Waves' official description (Waves lists it under 'Signature Series')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")

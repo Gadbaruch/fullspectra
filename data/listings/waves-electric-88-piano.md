@@ -28,10 +28,11 @@ keywords:
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://www.waves.com/plugins/electric-88-piano
 stores: []
 links:
@@ -110,3 +111,4 @@ A sampled 1970s-style 88-key electric piano with built-in effects, compressor an
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/sample-based/pianos-keys from Waves' official description (Waves lists it under 'Virtual Instruments')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
