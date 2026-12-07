@@ -29,10 +29,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://babyaud.io/i-heart-ny-parallel-compression-plugin
 stores: []
 links:
@@ -119,3 +120,4 @@ Baby Audio's first plugin, back in the catalogue: a two-knob parallel compressor
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
+- 2026-12-07 euro prices added; approved by Gad

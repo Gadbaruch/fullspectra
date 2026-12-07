@@ -29,10 +29,11 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://babyaud.io/ihny-2
 stores:
   - label: App Store
@@ -125,3 +126,4 @@ The modern follow-up to I Heart NY: a parallel compressor with the parallel rout
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
+- 2026-12-07 euro prices added; approved by Gad

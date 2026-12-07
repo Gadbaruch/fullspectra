@@ -31,10 +31,11 @@ keywords:
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
-status: draft
+status: approved
 backfill_review: none
 curator: Gad
-approved_by: []
+approved_by: [Gad]
+approved_on: 2026-12-07
 url: https://babyaud.io/taip-plugin
 stores:
   - label: App Store
@@ -138,3 +139,4 @@ A tape saturator that uses machine learning (trained on generic test signals suc
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
+- 2026-12-07 euro prices added; approved by Gad
