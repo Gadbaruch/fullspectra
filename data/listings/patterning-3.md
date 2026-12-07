@@ -119,10 +119,11 @@ A drum machine where each track is a ring on a circle instead of a row on a grid
 
 ## Missing / to check
 - Images come from the free app's store page (same interface as Patterning 3).
-- Used by: none found (only a general search run). Reddit not checked. Equipboard not checked.
+- Used by: none found (only a general search run). Reddit not checked (blocked for the research tools). Equipboard: page exists (Patterning 3) with no artists listed.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: the developer calls it a "circular drum machine" with song mode, sampler and effects
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: the site's "Buy now $29.99" goes (via patterning.app) to the paid Patterning 3 app (id1631913793, iPad and Mac, May 2024), so price set to $29.99 paid and first_release to 2024-05; the free id6778567476 app added as a second store; Ben Kamen confirmed on his Bandcamp bio (Olympia, WA; teaches at Evergreen); Discord invite added
+- 2026-12-07 resolved more Missing items: Equipboard checked (no artists)

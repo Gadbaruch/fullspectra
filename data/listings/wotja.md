@@ -10,7 +10,7 @@ platforms_note: "macOS, iOS/iPadOS (also tvOS and watchOS), Windows and Android 
 formats: [Standalone, AUv3, VST3]
 price_usd: 0
 price_model: freemium
-price_note: "Free forever in Lite mode (MIDI on channel 1 only, auto-timeouts) · Pro by in-app purchase: monthly, 30-day pass or yearly options"
+price_note: "Free forever in Lite mode (MIDI on channel 1 only, auto-timeouts) · Pro by in-app purchase on the App Store: subscription from $4.99, 30-day unlock $6.99, or one-time Pro 26 $69.99 (Pro 26 Mobile $39.99)"
 difficulty: advanced
 difficulty_reason: "Templates play straight away, but its music, audio and script engines expose hundreds of parameters; reviewers of its predecessors called the interface demanding."
 first_release: "2014"
@@ -41,6 +41,8 @@ stores:
     url: https://apps.apple.com/us/app/wotja-live-generative-music/id1344821101
   - label: "Google Play"
     url: https://play.google.com/store/apps/details?id=com.intermorphic.WotjaGP
+  - label: "Microsoft Store"
+    url: https://apps.microsoft.com/detail/9nh2tj3jgnvp
 links:
   - label: "Developer"
     url: https://wotja.com/
@@ -117,12 +119,13 @@ A generative music system that composes as it plays: pick a template or build yo
 - Shelf: the developer calls it a "Generative Music Creator, Lab & DAW" and you can make and release tracks with it (Pro licence), so it's in Workstations › New & experimental rather than Toys › Generative pieces. Alternative: Toys › Generative pieces.
 - The Koan lineage line is the developer's own claim (App Store copy: Koan "generated what became known as 'Generative Music'").
 - first_release: 2014 confirmed by the site's own history line ("Wotja ('14-'26)"); month unknown. The current App Store app dates from Feb 2018.
-- Pro prices not recorded (in-app; vary by platform).
-- Mentions are thin: no independent review of Wotja itself found (MusicRadar reviewed the predecessors Noatikl and Mixtikl).
-- Windows: no Microsoft Store listing found; wotja.com has no store link for Windows. Used by: none found. Reddit not checked.
+- Pro prices are the US App Store in-app list; the subscription period isn't shown there, and other stores may differ.
+- Mentions are thin: searched again 2026-12-07, still no independent review of Wotja itself (MusicRadar reviewed the predecessors Noatikl and Mixtikl; KVR has no user reviews).
+- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: page exists (Intermorphic Wotja) with no artists listed.
 
 ## History
 - 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under New & experimental: wotja.com calls it a "Generative Music Creator, Lab & DAW"
 - 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: first_release 2014 checked on wotja.com; no Microsoft Store listing found for Windows
+- 2026-12-07 resolved more Missing items: US App Store Pro prices recorded; Microsoft Store link added (Intermorphic Limited); Equipboard checked (no artists)
