@@ -94,4 +94,4 @@ Evolving woodwind phrases recorded dry at Air Edel, London, laid out on a grid f
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: woodwind evolutions. release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/winds; developer wording: “a unique palette of inspirational tools to create ultra-minimal, realistic textures”
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (Gad, 7 Dec 2026: evolving-texture tool, not a realism goal)

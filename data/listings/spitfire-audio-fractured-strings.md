@@ -110,4 +110,4 @@ A small string ensemble (eight players plus violin and cello soloists) made with
 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: string texture library. release month from the official YouTube launch video's publish date.
-- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/strings; developer wording: “delivering unparalleled depth and realism”
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/hybrid (Gad, 7 Dec 2026: evolving-texture tool, not a realism goal)
