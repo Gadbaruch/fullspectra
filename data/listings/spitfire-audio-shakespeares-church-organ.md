@@ -1,0 +1,100 @@
+---
+schema_version: 11
+name: "Shakespeare's Church Organ"
+slug: spitfire-audio-shakespeares-church-organ
+developer: Spitfire Audio
+developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
+category: instruments/sample-based/pianos-keys
+platforms: [macOS, Windows]
+platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+formats: [VST3, AU, AAX]
+price_usd: 129
+price_model: paid
+price_note: "$129 (US list price on spitfireaudio.com, 7 Dec 2026)"
+difficulty: intermediate
+difficulty_reason: "Preset-led instrument with a simple main page; deeper controls are optional."
+first_release: "2025-05"
+first_release_confidence: medium
+last_update: "2025-05"
+last_update_note: "no dated update found"
+added: 2026-12-07
+keywords:
+  - k: vintage
+    why: "A historic organ in a Grade I listed church."
+  - k: realistic
+    why: "Recorded in the church’s acoustic."
+  - k: lush
+    why: "Many tonal combinations."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.spitfireaudio.com/products/shakespeares-church-organ
+stores: []
+links:
+  - label: Developer
+    url: https://www.spitfireaudio.com/products/shakespeares-church-organ
+  - label: Support
+    url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-shakespeares-church-organ/hero.webp
+    alt: "Shakespeare's Church Organ product artwork"
+    source: "Image: Spitfire Audio"
+    permission: "official product page, https://www.spitfireaudio.com/products/shakespeares-church-organ, downloaded 2026-12-07"
+demos:
+  - title: "Shakespeare's Church Organ & The RSC: Trailer & Walkthrough"
+    youtube_id: "bpOcfm2sENU"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Behind the Scenes of the recording of Shakespeare's Church Organ"
+    youtube_id: "9DicESq5ngk"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Shakespeare's Church Organ by Spitfire Audio - A piece of history in your DAW."
+    youtube_id: "2KJX-oLibAQ"
+    source: "The Sampleist (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.spitfireaudio.com/
+      note: "Spitfire Audio help centre, FAQs and changelogs"
+    - type: Discord
+      status: none-found
+      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/spitfireaudiollp
+    - label: Instagram
+      url: https://www.instagram.com/spitfireaudio/
+    - label: TikTok
+      url: https://www.tiktok.com/@spitfireaudio
+    - label: Facebook
+      url: https://www.facebook.com/SpitfireAudio
+used_by: []
+used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
+---
+
+## Summary
+The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is buried, recorded with the Royal Shakespeare Company for its Twelfth Night production.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Instrument (v12 field, pending): organ.
+- Demos: 2 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: pipe organ. release month from the official YouTube launch video's publish date.
+- 2026-12-07 taxonomy v12 (Gad, 7 Dec 2026): re-file → instruments/real-instruments/keys; developer wording: “the magnificent and reverent sound of the pipe organ was captured”

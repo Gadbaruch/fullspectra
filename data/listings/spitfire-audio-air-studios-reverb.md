@@ -1,0 +1,118 @@
+---
+schema_version: 11
+name: "AIR Studios Reverb"
+slug: spitfire-audio-air-studios-reverb
+developer: Spitfire Audio
+developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
+category: effects/reverb
+platforms: [macOS, Windows]
+platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_eur: 99
+price_model: paid
+price_note: "Essentials $99 / €99; full version $349 / €349 (list, 7 Dec 2026); also via Splice Rent-to-Own"
+difficulty: intermediate
+difficulty_reason: "Presets by Spitfire engineers; positioning and hall controls add depth."
+first_release: "2024-05"
+first_release_confidence: medium
+last_update: "2024-05"
+last_update_note: "no dated update found"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Convolution of AIR’s Lyndhurst Hall, a big scoring room."
+  - k: transparent
+    why: "Realistic room placement rather than a coloured effect."
+  - k: warm
+    why: "Hall sound used on many film scores."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.spitfireaudio.com/products/air-studios-reverb
+stores: []
+links:
+  - label: Developer
+    url: https://www.spitfireaudio.com/products/air-studios-reverb
+  - label: "Essentials edition"
+    url: https://www.spitfireaudio.com/products/air-studios-reverb-essentials
+  - label: Support
+    url: https://support.spitfireaudio.com/
+images:
+  - src: /images/tools/spitfire-audio-air-studios-reverb/hero.webp
+    alt: "AIR Studios Reverb product artwork"
+    source: "Image: Spitfire Audio"
+    permission: "official product page, https://www.spitfireaudio.com/products/air-studios-reverb, downloaded 2026-12-07"
+demos:
+  - title: "Walkthrough: AIR Studios Reverb"
+    youtube_id: "52VZ2p4yEJ0"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Walkthrough: AIR Studios Reverb Essentials"
+    youtube_id: "0iPnKeDTBt8"
+    source: "Spitfire Audio (YouTube)"
+    official: true
+  - title: "Spitfire Air Studios Reverb - Review"
+    youtube_id: "CaFO6nnDOJg"
+    source: "SecondTierSound (YouTube)"
+    official: false
+  - title: "Spitfire Audio Air Studios Reverb Essentials Review"
+    youtube_id: "hdt18lkRMXU"
+    source: "In the DAW (YouTube)"
+    official: false
+  - title: "Testing CSS with Spitfire's NEW Air Studios Reverb (Demo)"
+    youtube_id: "5PnU3hHg8Tk"
+    source: "Rahul Gohil (YouTube)"
+    official: false
+  - title: "I Tested 3 Famous Orchestral Reverbs"
+    youtube_id: "hApNbBuFuRY"
+    source: "Leo Brennauer (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Spitfire Audio AIR Studios Reverb"
+    url: https://www.soundonsound.com/reviews/spitfire-audio-air-studios-reverb
+    note: "Review; gave dry libraries a fresh sound, with Spitfire and Zimmer orchestral layouts."
+community:
+  places:
+    - type: Support
+      status: official
+      url: https://support.spitfireaudio.com/
+      note: "Spitfire Audio help centre, FAQs and changelogs"
+    - type: Discord
+      status: none-found
+      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/user/spitfireaudiollp
+    - label: Instagram
+      url: https://www.instagram.com/spitfireaudio/
+    - label: TikTok
+      url: https://www.tiktok.com/@spitfireaudio
+    - label: Facebook
+      url: https://www.facebook.com/SpitfireAudio
+used_by: []
+used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
+---
+
+## Summary
+Spitfire’s first effect: a detailed convolution reverb of AIR Studios’ Lyndhurst Hall that lets you place a sound anywhere in the room, aim it, and blend up to eight true-stereo mic signals. 54 presets based on real mixing practice; an Essentials edition costs less.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Used by: the product page has demo tracks by Justin Hurwitz, Emily Wells and Ryan Lott; developer-commissioned demos, not counted as use. Gad to decide.
+- Demos: 2 official Spitfire Audio and 4 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under effects/reverb: shop type FX, description (convolution reverb). Engine: dedicated plug-in (AU, VST3, AAX) per tech specs.
