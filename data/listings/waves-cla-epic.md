@@ -1,0 +1,120 @@
+---
+schema_version: 11
+name: "CLA Epic"
+slug: waves-cla-epic
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/multi-fx
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 149
+price_model: paid
+price_note: "List price $149 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: intermediate
+difficulty_reason: "Four delays and four reverbs to blend and route."
+first_release: "2020"
+first_release_confidence: medium
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Big reverbs and delays."
+  - k: spacey
+    why: "Epic depth."
+  - k: warm
+    why: "Based on CLA's studio gear."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/cla-epic
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/cla-epic
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-cla-epic/product-1.webp
+    alt: "CLA Epic interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/cla-epic.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "CLA Epic Plugin Tutorial with Chris Lord-Alge – Mixing with Depth"
+    youtube_id: "tBNcPUBngSE"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "EPIC Male Vocals in Under 2 Min: CLA Epic"
+    youtube_id: "1e6RqEiIO6c"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Add Depth Track By Track – Mixing an Entire Song with CLA Epic"
+    youtube_id: "CoLPlQtOqj0"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Waves CLA EPIC Review & Demo"
+    youtube_id: "etDqxndjV70"
+    source: "Produce Like A Pro (YouTube)"
+    official: false
+  - title: "How to use the Waves CLA Epic - Tutorial and Walkthrough"
+    youtube_id: "eahaXUKbtdg"
+    source: "Audio Toolshed (YouTube)"
+    official: false
+  - title: "Using Reverb And Delays Just Got Easier | Waves CLA Epic"
+    youtube_id: "s14DgJOfXr0"
+    source: "Help Me Devvon (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Waves CLA Epic"
+    url: https://www.soundonsound.com/reviews/waves-cla-epic
+    date: "2021-05"
+    note: "Review: the reverbs are voiced to sit under the delays; easy to use, with many artist presets."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+Chris Lord-Alge's four go-to delays and four go-to reverbs, based on his studio gear, in one plugin where you can blend and route the effects. For mixers who want big space quickly.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: reverb + delay suite, filed under Multi-FX.
+- First release: available by 2020-11 (first web-archive capture of the current waves.com product page); launch news not found
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/multi-fx from Waves' official description (Waves lists it under 'Effects')

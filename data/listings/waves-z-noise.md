@@ -1,0 +1,105 @@
+---
+schema_version: 11
+name: "Z-Noise"
+slug: waves-z-noise
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/spectral-granular
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_model: paid
+price_note: "List price $99 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: intermediate
+difficulty_reason: "Real-time noise profiling with more control than X-Noise."
+first_release: "2006-01"
+first_release_confidence: high
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: transparent
+    why: "Transient-preserving noise reduction."
+  - k: cold
+    why: "Technical restoration."
+  - k: detailed
+    why: "Higher low-frequency resolution."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/z-noise
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/z-noise
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-z-noise/product-1.webp
+    alt: "Z-Noise interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/z-noise.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Waves Z-Noise: How To Use Noise Reduction | WinkSound"
+    youtube_id: "vFelDluLQFk"
+    source: "WinkSound (YouTube)"
+    official: false
+  - title: "How To Remove The Noise From An Overly Noisy Track With Waves Z-Noise"
+    youtube_id: "wKH-BHUdLyw"
+    source: "Antoine Michaud (YouTube)"
+    official: false
+  - title: "When Even \"Shhh\" Is Too Loud: Waves Z-Noise"
+    youtube_id: "10GPlf2lt7o"
+    source: "gearwire (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+Noise reduction for music with real-time noise profiling, transient preservation and higher low-frequency resolution. For restoration engineers.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- detailed: not in the Effects feels set
+
+## Missing / to check
+- Shelf: restoration; filed under Spectral & granular.
+- First release: launch dated by GearJunkies news: 'Waves announce Z-Noise plug-in (Jan 2006)'
+- Demos: no official Waves video matched; independent videos only.
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/spectral-granular from Waves' official description (Waves lists it under 'Post Production')

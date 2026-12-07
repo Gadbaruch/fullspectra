@@ -1,0 +1,129 @@
+---
+schema_version: 11
+name: "Waves Harmony"
+slug: waves-harmony
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/pitch-vocal
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 199
+price_model: paid
+price_note: "List price $199 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: intermediate
+difficulty_reason: "Presets get harmonies quickly; shaping eight voices by key, chords, formant and panning takes some setup."
+first_release: "2022-08"
+first_release_confidence: high
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Up to eight harmony voices from one vocal."
+  - k: experimental
+    why: "Formant, filter and modulation per voice for unusual stacks."
+  - k: playful
+    why: "Instant harmonies to try ideas quickly."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/waves-harmony
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/waves-harmony
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-harmony/product-1.webp
+    alt: "Waves Harmony interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/waves-harmony.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Create Your DREAM Vocal Production: Getting Started with Waves Harmony"
+    youtube_id: "FQxRUjgAHGs"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "NEW 🔥 Waves Harmony 👥 | Real-time Vocal Harmony Playground"
+    youtube_id: "wG59mueE5wg"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Live Vocal Harmonies: YOUNGR Performs with Waves Harmony"
+    youtube_id: "xdRSIJimvuo"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Create Vocal Harmonies Easily in Real-Time | Waves Harmony"
+    youtube_id: "diSeBsUGY-k"
+    source: "Sean Divine (YouTube)"
+    official: false
+  - title: "Real-Time Vocal Harmonies With Ease - Waves Harmony Review"
+    youtube_id: "L_fEbcAdEU4"
+    source: "Produce Like A Pro (YouTube)"
+    official: false
+  - title: "Vocal Harmonies Made Easy | Waves Harmony Deep Dive"
+    youtube_id: "jAL-zoVSRgQ"
+    source: "UDi Audio (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Waves Harmony"
+    url: https://www.soundonsound.com/reviews/waves-harmony
+    date: "2023-01"
+    note: "Review: natural-sounding harmonies out of the box, with deep editing for advanced users."
+  - outlet: "Sound On Sound"
+    title: "Waves Harmony is now available"
+    url: https://www.soundonsound.com/news/waves-harmony-now-available
+    date: "2022-08"
+    note: "Launch news."
+  - outlet: "MusicTech"
+    title: "Waves Harmony is a “real-time vocal harmony playground” that can generate up to eight voices"
+    url: https://musictech.com/news/gear/waves-harmony-plug-in-real-time-vocal-harmony-playground/
+    date: "2022-08"
+    note: "Launch news."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A vocal harmoniser that generates up to eight harmony voices from a single vocal, following key and scale or MIDI, with per-voice pitch, formant, panning, delay, filtering and modulation. For producers building vocal stacks without recording every part.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- playful: not in the Effects feels set
+
+## Missing / to check
+- First release: launch dated by Sound On Sound news: 'Waves Harmony is now available'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/pitch-vocal from Waves' official description (Waves lists it under 'Vocals')

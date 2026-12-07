@@ -1,0 +1,122 @@
+---
+schema_version: 11
+name: "C4 Multiband Compressor"
+slug: waves-c4-multiband-compressor
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 99
+price_model: paid
+price_note: "List price $99 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: advanced
+difficulty_reason: "Four bands each with compression, expansion and EQ; powerful but easy to overdo."
+first_release: "2013"
+first_release_confidence: low
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: transparent
+    why: "Controls frequency-specific dynamics cleanly."
+  - k: bright
+    why: "Dynamic EQ to lift or tame specific bands."
+  - k: detailed
+    why: "Four fully adjustable bands."
+industry_use: "staple"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/c4-multiband-compressor
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/c4-multiband-compressor
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-c4-multiband-compressor/product-1.webp
+    alt: "C4 Multiband Compressor interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/c4-multiband-compressor.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "C4 Multiband Compressor Overview with FOH Engineer Horace Ward"
+    youtube_id: "2fW-l82MYSc"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "C4 from Waves || Tuesday Review Day"
+    youtube_id: "mdK3Yp7hY34"
+    source: "Topmop Productions (YouTube)"
+    official: false
+  - title: "Mixing A Lead Vocal Using Waves C4 Multiband Compressor Plug-in"
+    youtube_id: "3IeVWVhDBUw"
+    source: "Production Expert (YouTube)"
+    official: false
+  - title: "COMPRESSORE MULTIBANDA: Come, Quando e Perché Usarlo (Waves C4)"
+    youtube_id: "S9AeyvdVMPs"
+    source: "Trappo Lone (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by:
+  - who: "Jason 'Cheese' Goldberg (engineer/mixer, YoungBoy Never Broke Again 'Loner Life')"
+    what: "On the lead vocal bus (SOS Inside Track, Oct 2022)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-youngboy-loner-life
+  - who: "Todd Hurtt (mixer, Polo G 'Rapstar')"
+    what: "On the vocal template inserts and the vocal sub (SOS Inside Track, Sep 2021)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-polo-g-rapstar?page=2
+  - who: "Stu White (engineer, Beyoncé & Jay-Z 'Apeshit')"
+    what: "On Jay-Z's lead vocal (SOS Inside Track, Sep 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-beyonce-and-jay-z-apeshit
+  - who: "Sky Adams (producer/mixer, Kylie Minogue 'Golden')"
+    what: "Adding top end in Kylie Minogue's vocal chain (SOS Inside Track, Jul 2018)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-kylie-minogue-dancing
+  - who: "Ken Andrews (mixer, Paramore, self-titled album)"
+    what: "In Hayley Williams' vocal chain (SOS Inside Track, Jul 2013)."
+    source_url: https://www.soundonsound.com/techniques/inside-track-paramore
+---
+
+## Summary
+A four-band multiband dynamics processor with up and down expansion, limiting and compression per band plus dynamic and static EQ. Used for mastering and taming problem frequencies on mixes and instruments. For engineers comfortable with multiband dynamics.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- detailed: not in the Effects feels set
+
+## Missing / to check
+- First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: read 4 Sound On Sound Inside Track articles found by targeted search and kept 6 use(s) confirmed on the page; showing the 5 most recent of 6 distinct people; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/dynamics from Waves' official description (Waves lists it under 'Compressors')

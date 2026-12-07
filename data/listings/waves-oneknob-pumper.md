@@ -1,0 +1,107 @@
+---
+schema_version: 11
+name: "OneKnob Pumper"
+slug: waves-oneknob-pumper
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/dynamics
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 79
+price_model: paid
+price_note: "List price $79 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "One knob plus tempo sync."
+first_release: "2014"
+first_release_confidence: medium
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: lush
+    why: "Breathing, pumping movement."
+  - k: bright
+    why: "Clears space for kicks."
+  - k: playful
+    why: "Instant EDM-style pumping."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/oneknob-pumper
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/oneknob-pumper
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-oneknob-pumper/product-1.webp
+    alt: "OneKnob Pumper interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/oneknob-pumper.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Waves OneKnob Pumper Plugin Demo"
+    youtube_id: "N45V45Sl7bA"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Introducing Waves OneKnob Pumper – Overview"
+    youtube_id: "rehQh7nunFc"
+    source: "imamusicmogul (YouTube)"
+    official: false
+  - title: "Waves OneKnob PUMPER explained (how to use)"
+    youtube_id: "Hs4bB0sDg78"
+    source: "amagrasmusic (YouTube)"
+    official: false
+  - title: "Waves OneKnob Pumper Plug-in - How Good Is It? Our Test"
+    youtube_id: "3YuMUf2eRIs"
+    source: "Production Expert (YouTube)"
+    official: false
+mentions: []
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A one-knob ducking effect that simulates sidechain compression in time with the track, with no sidechain routing needed. For producers who want instant pumping on pads, bass and buses.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- playful: not in the Effects feels set
+
+## Missing / to check
+- First release: available by 2014-11 (first web-archive capture of the current waves.com product page); launch news not found
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/dynamics from Waves' official description (Waves lists it under 'OneKnob')

@@ -1,0 +1,123 @@
+---
+schema_version: 11
+name: "Vocal Bender"
+slug: waves-vocal-bender
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: effects/pitch-vocal
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 149
+price_model: paid
+price_note: "List price $149 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "Two main controls (pitch and formant) and zero latency."
+first_release: "2021-02"
+first_release_confidence: high
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: experimental
+    why: "Extreme pitch and formant shifts for character voices."
+  - k: playful
+    why: "Real-time vocal mangling you can perform."
+  - k: dark
+    why: "Lowered pitch and formant for deep vocal effects."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/vocal-bender
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/vocal-bender
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-vocal-bender/product-1.webp
+    alt: "Vocal Bender interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/vocal-bender.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Real-Time Vocal Manipulation: Getting Started with Vocal Bender"
+    youtube_id: "X5jGKon0sOg"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "10 Hip Hop Vocal FX in REAL TIME | Vocal Bender"
+    youtube_id: "8t-YSdKF5Vc"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Meet Vocal Bender – Real-Time Voice Manipulation Plugin"
+    youtube_id: "lel5rEMyE8E"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Waves Vocal Bender - Review and Tutorial - Creative and useful Vocal pitching !!"
+    youtube_id: "GPMnvpCvjQ8"
+    source: "Audio Toolshed (YouTube)"
+    official: false
+  - title: "How To Use Vocal Bender by Waves (Plugin Review)"
+    youtube_id: "eTzbFMdAPo0"
+    source: "Ian Bellue Music (YouTube)"
+    official: false
+  - title: "Creative Real-Time Vocal FX | Waves Vocal Bender"
+    youtube_id: "w9pRTtO0CBQ"
+    source: "Sean Divine (YouTube)"
+    official: false
+mentions:
+  - outlet: "MusicTech"
+    title: "Waves Vocal Bender review"
+    url: https://musictech.com/reviews/plug-ins/waves-vocal-bender-review/
+    note: "Review (9/10): surprisingly powerful for such a simple interface."
+  - outlet: "Gearnews"
+    title: "Waves Audio Vocal Bender: A new real-time voice manipulation plug-in"
+    url: https://www.gearnews.com/waves-audio-vocal-bender-real-time-voice-manipulation/
+    date: "2021-02"
+    note: "Launch news."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A real-time vocal pitch and formant shifter with zero latency, built around two main controls for the pitched-up or pitched-down vocal effects common in hip-hop, pop, R&B and electronic music. For producers and performers who want quick vocal character changes while tracking or mixing.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+- playful: not in the Effects feels set
+
+## Missing / to check
+- First release: launch dated by Gearnews: 'Waves Audio Vocal Bender: A new real-time voice manipulation plug-in'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/pitch-vocal from Waves' official description (Waves lists it under 'Vocals')

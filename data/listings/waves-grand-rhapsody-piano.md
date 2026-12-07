@@ -1,0 +1,115 @@
+---
+schema_version: 11
+name: "Grand Rhapsody Piano"
+slug: waves-grand-rhapsody-piano
+developer: Waves
+developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
+category: instruments/sample-based/pianos-keys
+platforms: [macOS, Windows]
+platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
+formats: [VST3, AU, AAX]
+price_usd: 79
+price_model: paid
+price_note: "List price $79 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+difficulty: beginner
+difficulty_reason: "Load and play; controls for mic positions, tone and room are simple."
+first_release: "2017-01"
+first_release_confidence: high
+last_update: "2026-06"
+last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
+added: 2026-12-07
+keywords:
+  - k: realistic
+    why: "Multi-miked samples of a real Fazioli F228 concert grand."
+  - k: warm
+    why: "Rich, rounded concert-grand tone."
+  - k: lush
+    why: "Room and mic blend for a wide, full sound."
+industry_use: "none found"
+risk_label: none
+reality_confidence: high
+status: draft
+backfill_review: none
+curator: Gad
+approved_by: []
+url: https://www.waves.com/plugins/grand-rhapsody-piano
+stores: []
+links:
+  - label: Developer
+    url: https://www.waves.com/plugins/grand-rhapsody-piano
+  - label: Waves forum
+    url: https://forum.waves.com
+images:
+  - src: /images/tools/waves-grand-rhapsody-piano/product-1.webp
+    alt: "Grand Rhapsody Piano interface"
+    source: "Image: Waves"
+    permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/grand-rhapsody-piano.png), downloaded 2026-12-07; transparent margins trimmed"
+demos:
+  - title: "Introducing the Waves Grand Rhapsody Piano Plugin"
+    youtube_id: "uGLG5IxjNzg"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Sampling the Waves Grand Rhapsody Piano"
+    youtube_id: "gWXJfBGrzcM"
+    source: "Waves Audio (YouTube)"
+    official: true
+  - title: "Waves Grand Rhapsody Piano - THE DEFINITIVE GUIDE"
+    youtube_id: "Viljd8YY4T0"
+    source: "BenoniStudio (YouTube)"
+    official: false
+  - title: "Review The Grand Rhapsody Piano Virtual Instrument By Waves"
+    youtube_id: "8hgBw7mOcTw"
+    source: "Production Expert (YouTube)"
+    official: false
+  - title: "Waves Grand Rhapsody Grand Piano Demo and Impression"
+    youtube_id: "S4HiYExqQz0"
+    source: "Unders - Warrior Sound (YouTube)"
+    official: false
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Waves sample Freddie Mercury's favourite grand piano"
+    url: https://www.soundonsound.com/news/waves-sample-freddie-mercurys-favourite-grand-piano
+    date: "2017-01"
+    note: "Launch news."
+community:
+  places:
+    - type: Forum
+      status: official
+      url: https://forum.waves.com
+      note: "Waves' own forum, linked from waves.com"
+    - type: Discord
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels:
+    - label: YouTube
+      url: https://www.youtube.com/waves
+    - label: Instagram
+      url: https://www.instagram.com/wavesaudio
+    - label: Facebook
+      url: https://www.facebook.com/waves
+    - label: X
+      url: https://www.twitter.com/WavesAudioLtd
+    - label: TikTok
+      url: https://www.tiktok.com/@waves.audio
+used_by: []
+---
+
+## Summary
+A sampled Fazioli F228 concert grand recorded at Metropolis Studios in London, the piano Waves says was used on Adele's 'Hello'. Several microphone positions can be blended, with controls for tone, dynamics and room. For songwriters and producers who want a straightforward acoustic grand rather than a huge library.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: launch dated by Sound On Sound news: 'Waves sample Freddie Mercury's favourite grand piano'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+- Conflict of interest: none found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under instruments/sample-based/pianos-keys from Waves' official description (Waves lists it under 'Virtual Instruments')
