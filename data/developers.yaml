@@ -177,6 +177,14 @@ audiotool:
   checked: true
   source: https://en.wikipedia.org/wiki/Audiotool
 
+audulus:
+  name: Audulus
+  site: https://audulus.com/
+  kind: indie
+  about: Audulus LLC, created by Taylor Holliday; makes the Audulus modular app for Mac, iPad and iPhone.
+  checked: false
+  source: https://www.synthtopia.com/content/2015/12/30/taylor-holliday-on-audulus-3-music-apps-on-the-ipad-pro-more/
+
 avid:
   name: Avid
   site: https://www.avid.com/
@@ -216,6 +224,14 @@ bandlab-technologies-cakewalk:
   about: BandLab bought Cakewalk in 2018; makers of Sonar and Cakewalk Next.
   checked: false
 
+beepstreet:
+  name: BeepStreet
+  site: https://www.beepstreet.com/
+  kind: indie
+  about: Makes iOS and Mac music apps, including Drambo, Sunrizer, Zeeon and Dagger.
+  checked: false
+  source: https://www.beepstreet.com/
+
 bitwig:
   name: Bitwig
   site: https://www.bitwig.com/
@@ -242,6 +258,15 @@ blue-cat-audio:
   about: Plugin developer; makers of PatchWork and other hosting and analysis tools.
   checked: false
 
+brainmodular:
+  name: BrainModular
+  site: https://www.brainmodular.com/
+  kind: company
+  size: small
+  about: Formerly Sensomusic; develops Usine Hollyhock and builds audio, video and light installations around it.
+  checked: false
+  source: https://www.brainmodular.com/
+
 brainworx:
   name: Brainworx
   site: https://brainworx.audio/
@@ -256,6 +281,14 @@ charlie-roberts-and-contributors:
   kind: open-source
   about: Gibber, created by creative-coding researcher Charlie Roberts.
   checked: false
+
+cherry-audio:
+  name: Cherry Audio
+  site: https://cherryaudio.com/
+  kind: company
+  about: Makers of the Voltage Modular platform and many vintage-synth emulations.
+  checked: false
+  source: https://cherryaudio.com/
 
 christoph-hart:
   name: Christoph Hart
@@ -307,6 +340,15 @@ david-ogborn:
   about: Live coder and academic; makes the Punctual language and leads the Estuary collaborative live-coding platform.
   checked: false
   source: https://iclc.toplap.org/2025/catalogue/paper/punctual-0-5-combinatorial-variation-in-a-live-notation-for.html
+
+cycling-74:
+  name: Cycling '74
+  site: https://cycling74.com/
+  kind: company
+  founded: 1997
+  about: Makers of Max (with Jitter and Gen), RNBO and, with Ableton, Max for Live; founded by David Zicarelli.
+  checked: false
+  source: https://cycling74.com/about
 
 ddmf:
   name: DDMF
@@ -638,12 +680,28 @@ meyda-core-team:
   about: Hugh Rawlinson, Nevo Segal, Jakub Fiala and Sam Wray.
   checked: false
 
+mifki:
+  name: mifki
+  site: https://mirack.app/
+  kind: indie
+  about: mifki Pty Ltd, Vitaly Pronkin's company behind miRack.
+  checked: false
+  source: https://www.synthtopia.com/content/2019/09/20/mirack-vcv-rack-for-ipad-now-available/
+
 milkytracker-team:
   name: MilkyTracker team
   site: https://milkytracker.org/
   kind: open-source
   about: Open-source tracker in the style of FastTracker II.
   checked: false
+
+miller-puckette:
+  name: Miller Puckette
+  site: http://msp.ucsd.edu/
+  kind: open-source
+  about: Computer music researcher at UC San Diego; created Max at IRCAM and Pure Data, which he still develops with the community.
+  checked: false
+  source: http://msp.ucsd.edu/software.html
 
 motu:
   name: MOTU
@@ -768,6 +826,24 @@ peter-rudenko:
   about: Independent open-source developer of Helio.
   checked: false
 
+plogue:
+  name: Plogue
+  site: https://www.plogue.com/
+  kind: indie
+  founded: 2000
+  based: Montreal, Canada
+  about: Plogue Art et Technologie; makes Bidule, the chipsynth line, chipspeech and the free sforzando player.
+  checked: false
+  source: https://www.plogue.com/company/company.html
+
+plugdata:
+  name: plugdata
+  site: https://plugdata.org/
+  kind: open-source
+  about: Open-source project (led by Timothy Schoen) that wraps Pure Data in a modern app and plugin.
+  checked: false
+  source: https://github.com/plugdata-team/plugdata
+
 pluginguru:
   name: PlugInGuru
   site: https://www.pluginguru.com/
@@ -833,6 +909,14 @@ rory-walsh-and-contributors:
   about: Cabbage, led by Rory Walsh, a lecturer and Csound developer.
   checked: false
 
+ryan-challinor:
+  name: Ryan Challinor
+  site: https://www.bespokesynth.com/
+  kind: open-source
+  about: Started Bespoke Synth in 2011; now developed with community contributors on GitHub.
+  checked: false
+  source: https://www.bespokesynth.com/
+
 ryohey:
   name: ryohey
   site: https://signal.vercel.app/
@@ -876,6 +960,14 @@ shadow-hills-industries:
   based: USA
   about: Boutique studio hardware maker; plugin modelled by Brainworx.
   checked: false
+
+softube:
+  name: Softube
+  site: https://www.softube.com/
+  kind: company
+  about: Plugin and hardware maker known for component-modelled emulations and the Modular platform.
+  checked: false
+  source: https://www.softube.com/modular
 
 soundation:
   name: Soundation
@@ -1081,6 +1173,14 @@ valhalla-dsp:
   about: Sean and Kristin Costello's reverb and delay company.
   checked: true
   source: https://en.wikipedia.org/wiki/ValhallaDSP
+
+vcv:
+  name: VCV
+  site: https://vcvrack.com/
+  kind: indie
+  about: Andrew Belt's company behind VCV Rack, the virtual Eurorack platform, and its module library.
+  checked: false
+  source: https://vcvrack.com/Rack
 
 vertigo-sound:
   name: Vertigo Sound
