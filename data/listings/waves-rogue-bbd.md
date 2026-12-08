@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Rogue BBD"
 slug: waves-rogue-bbd
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "Unstable, modulated repeats."
   - k: vintage
     why: "Inspired by the 4096 bucket-brigade circuit."
+differentiators:
+  - text: "Inspired by the 4096 BBD circuit: each repeat darker and more unstable."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-supertap]
+  - text: "Part of Waves' Rogue series."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -119,3 +124,4 @@ An analogue bucket-brigade delay inspired by the classic 4096 BBD circuit: every
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/delay from Waves' official description (Waves lists it under 'Delay')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Nuendo"
 slug: steinberg-nuendo
 developer: Steinberg
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Nuendo 15 released 25 Mar 2026; latest build 15.0.30 listed on Steinberg's download page as updated 3 Jun 2026 (per search result, not opened)"
 added: 2026-12-07
+differentiators:
+  - text: "Built for post-production: ADR, dialogue editing and game-audio middleware links."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, tracktion-waveform, universal-audio-luna]
+  - text: "An Analyzer Track measures dialogue intelligibility."
+    vs: *peers
 keywords:
   - k: linear
     why: "A timeline DAW built for editing to picture."
@@ -118,3 +123,4 @@ Steinberg's post-production DAW: everything in Cubase plus tools for film, TV an
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it an "Advanced Audio Post-Production Solution"; it's a complete DAW, so not a utility
 - 2026-12-07 images from steinberg.net; demos oEmbed-checked; used-by from Mix (page read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

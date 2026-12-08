@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_delay 2500"
 slug: brainworx-bx-delay-2500
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Modulated, wide stereo echoes."
   - k: glitchy
     why: "Glitch-free time changes invite automated pitch sweeps and odd rhythms."
+differentiators:
+  - text: "Mid/side processing and a Mono Maker for the low end."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Delay-time changes can be automated without clicks."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -119,3 +124,4 @@ A delay with mid/side processing and a Mono Maker for the low end, plus modulati
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/delay: plugin-alliance.com lists it as a delay
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

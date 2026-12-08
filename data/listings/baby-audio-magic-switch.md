@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Magic Switch
 slug: baby-audio-magic-switch
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2023-11"
 last_update_note: "iOS v1.2 (App Store, 15 Nov 2023)"
 added: 2026-12-07
+differentiators:
+  - text: "One of three free plugins here: a one-button chorus from Super VHS."
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+  - text: "Darker and more detuned than the Juno chorus that inspired it; also runs as AUv3 on iOS."
+    vs: *peers
 tags: [minimal]
 keywords:
   - k: lush
@@ -119,3 +124,4 @@ A free one-button chorus taken from Super VHS's 'Magic' control: inspired by the
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

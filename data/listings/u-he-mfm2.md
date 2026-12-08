@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: MFM2
 slug: u-he-mfm2
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-10"
 last_update_note: "v2.5.1 (rev. 16742, 15 Oct 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "Four delay lines in two groups with resonators, a transient designer and granular effects."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Runs on Linux and as CLAP."
+    vs: *peers
 keywords:
   - k: spacey
     why: "From textured echoes to huge reverb-like spaces."
@@ -126,3 +131,4 @@ used_by: []
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under effects/delay from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

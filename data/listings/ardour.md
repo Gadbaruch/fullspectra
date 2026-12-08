@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Ardour"
 slug: ardour
 developer: Ardour community
@@ -25,6 +25,11 @@ keywords:
     why: "Since Ardour 7 it has a cue grid for launching clips, alongside the timeline."
   - k: modular
     why: "Any-to-any routing between tracks, busses, plug-ins and hardware, plus Lua scripting."
+differentiators:
+  - text: "Free and open source, and the main full DAW on Linux."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Routes anything to anything; build it yourself or pay a little for installers."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -121,3 +126,4 @@ A free, open-source DAW for recording, editing and mixing audio and MIDI, with a
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ardour.org describes it as a complete record, edit and mix application
 - 2026-12-07 images from ardour.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

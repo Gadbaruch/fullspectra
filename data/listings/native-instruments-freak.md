@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Freak"
 slug: native-instruments-freak
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "A ring modulator and frequency shifter with a tunable oscillator."
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+  - text: "A Radio mode mimics tuning through broadcasts."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Ring modulation, frequency shifting and a radio-broadcast mode."
@@ -107,3 +112,4 @@ A ring modulator and frequency shifter with an oscillator you can tune, sweep or
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/modulation: NI description ("dynamic ring-modulation", sci-fi sounds)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

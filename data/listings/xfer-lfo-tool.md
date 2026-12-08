@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: LFO Tool
 slug: xfer-lfo-tool
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2011"
 last_update_note: "Unknown: Xfer publishes no changelog. Screenshot file names suggest v1.5. Placeholder year = first release."
 added: 2026-12-07
+differentiators:
+  - text: "Draw an LFO curve for volume, filter or pan, best known for sidechain pumping without a kick."
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension]
+  - text: "Switch between 12 graphs by MIDI note, or send the curve out as MIDI CC."
+    vs: *peers
 keywords:
   - k: visual
     why: "You draw the volume, filter and pan curves and see them move."
@@ -109,3 +114,4 @@ A drawable LFO that shapes volume, filter cutoff, resonance and pan in time with
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: Xfer's description "Powerful LFO Shaping" of volume, filter and pan.
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Cubase"
 slug: steinberg-cubase
 developer: Steinberg
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Cubase 16 released 4 Nov 2026 (Sound On Sound, MusicTech)"
 added: 2026-12-07
+differentiators:
+  - text: "Detailed MIDI editing with score and expression maps."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Instrument Stacks for layering instruments."
+    vs: *peers
 keywords:
   - k: linear
     why: "A classic timeline sequencer with deep MIDI editing, score and expression maps."
@@ -139,3 +144,4 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it "the complete music production software"
 - 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

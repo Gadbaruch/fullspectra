@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Mixbus"
 slug: harrison-mixbus
 developer: Harrison Audio
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Mixbus 12.1 (Harrison 'What's New in Mixbus 12.1' video, about Nov 2026); Mixbus 12 launched July 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Laid out like a Harrison analog console, with EQ, compression and sends on every channel."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Built on Ardour and runs on Linux."
+    vs: *peers
 keywords:
   - k: hardware-like
     why: "Laid out like a Harrison analog console, with an EQ, compressor and knobs on every channel strip."
@@ -104,3 +109,4 @@ A DAW laid out like a Harrison analog mixing console: every channel has its own 
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Harrison sells it as "The Analog Console Inspired DAW"
 - 2026-12-07 images from the Harrison store page; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

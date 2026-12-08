@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Reason"
 slug: reason-studios-reason
 developer: Reason Studios
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-05"
 last_update_note: "Reason 14 released 11 May 2026 (Reason Studios press); later 14.x point releases not checked"
 added: 2026-12-07
+differentiators:
+  - text: "A virtual rack of instruments you patch with on-screen cables."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "The Rack also runs as a plugin inside other DAWs."
+    vs: *peers
 keywords:
   - k: hardware-like
     why: "Instruments and effects look and patch like rack hardware, cables included."
@@ -125,3 +130,4 @@ A DAW built around a virtual rack of synths, samplers, drum machines and effects
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: reasonstudios.com says Reason gives "all the tools you need to make music"
 - 2026-12-07 images from reasonstudios.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

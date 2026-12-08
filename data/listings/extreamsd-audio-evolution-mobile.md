@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Audio Evolution Mobile Studio"
 slug: extreamsd-audio-evolution-mobile
 developer: eXtream Software Development
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "iOS 7.3.5 (4 Nov 2026, App Store)"
 added: 2026-12-07
+differentiators:
+  - text: "A desktop-style multitrack studio for Android as well as iPhone and iPad."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "A one-off purchase on iOS."
+    vs: *peers
 keywords:
   - k: linear
     why: "A desktop-style multitrack timeline and mixer for audio and MIDI."
@@ -81,3 +86,4 @@ A multitrack audio and MIDI studio for Android phones and tablets, iPhone and iP
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: extreamsd.com calls it "a multitrack audio/MIDI recording studio for Android and iOS"
 - 2026-12-07 images from the App Store listing; demo oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

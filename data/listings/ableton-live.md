@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Ableton Live"
 slug: ableton-live
 developer: Ableton
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Live 12.4.16 (30 Oct 2026, ableton.com release notes); Live 13 is in public beta and on pre-order, release announced for early 2027"
 added: 2026-12-07
+differentiators:
+  - text: "A Session grid for launching clips live next to the Arrangement timeline."
+    vs: &peers [acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Max for Live in Suite lets you build your own devices."
+    vs: *peers
+  - text: "Pairs closely with Ableton's Push and Move hardware."
+    vs: *peers
 keywords:
   - k: loop-based
     why: "Session View lets you launch and combine clips in a grid, separate from the timeline."
@@ -166,3 +173,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-07 images from ableton.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 links added to Max for Live, Packs, Extensions SDK and the built-in devices by edition, requested by Gad: Live's own devices, packs and Max for Live are not listed separately (single-host rule)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
