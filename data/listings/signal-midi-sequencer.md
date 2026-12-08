@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Signal"
 slug: signal-midi-sequencer
 developer: ryohey
@@ -25,6 +25,11 @@ keywords:
     why: "Multitrack piano roll with tempo and time-signature changes along the song."
   - k: playful
     why: "Load a SoundFont and start composing in seconds, in the browser."
+differentiators:
+  - text: "A MIDI editor rather than a full DAW: piano roll, SoundFont playback and Web MIDI."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, soundation, soundtrap, ultrabox]
+  - text: "Installable as an app."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -82,3 +87,4 @@ A free, open-source MIDI editor that runs in the browser: a multitrack piano rol
 - 2026-12-07 demo oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

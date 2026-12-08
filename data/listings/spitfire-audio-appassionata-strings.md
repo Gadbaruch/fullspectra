@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Spitfire Appassionata Strings"
 slug: spitfire-audio-appassionata-strings
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: medium
 last_update: "2022-01"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Recorded for soaring legato melodies with Spitfire's 'Impulse Legato'."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "A medium 8-6-6-6-4 band for melodic film scoring."
+    vs: *peers
 keywords:
   - k: lush
     why: "Flowing, vibrato-rich melodic legatos."
@@ -121,3 +126,4 @@ A medium string band (8-6-6-6-4) recorded for one job: expressive, soaring legat
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Strings and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Simply put, Appassionata lets the composer focus on the pure joy of creating beautifully passionate and realistic melodies.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

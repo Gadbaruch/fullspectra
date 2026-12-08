@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_pulsar"
 slug: brainworx-bx-pulsar
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "An 8-step sequencer changes the delay pattern."
   - k: lo-fi
     why: "Cassette, Dusty and BBD pedal-style modes for worn repeats."
+differentiators:
+  - text: "Five delay modes, including granular and reverse."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "An 8-step sequencer, freeze and groove controls."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -129,3 +134,4 @@ Brainworx's flagship creative delay: five delay modes (Air, Magnetic tape, Circu
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/delay: plugin-alliance.com lists it as a delay
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Efx FRAGMENTS"
 slug: arturia-efx-fragments
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.3.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Rhythmic grain capture with 3D panning."
+    vs: &peers [baby-audio-hyperwarp, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+  - text: "Built-in effects for rhythmic fragments or cinematic textures."
+    vs: *peers
 keywords:
   - k: glitchy
     why: "Rhythmic grain capture."
@@ -128,3 +133,4 @@ A granular effect with rhythmic grain capture, 3D panning and built-in effects. 
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.

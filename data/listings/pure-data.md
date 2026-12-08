@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Pure Data"
 slug: pure-data
 developer: Miller Puckette
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Pd 0.57-0 is the current stable release on Miller Puckette's page (7 Dec 2026); packaged by Arch Linux in Oct 2026. Test build 0.57-1test1 also out."
 added: 2026-12-07
+differentiators:
+  - text: "The open-source visual language started by Miller Puckette in 1996."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, usine-hollyhock, vcv-rack]
+  - text: "Vanilla Pd is small and runs almost anywhere."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Patch sound and control from basic objects: oscillators, delays, math, messages."
@@ -146,3 +151,4 @@ The open-source visual programming language for sound and media, started by Mill
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Pure Data
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

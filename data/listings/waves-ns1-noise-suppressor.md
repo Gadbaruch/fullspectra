@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "NS1 Noise Suppressor"
 slug: waves-ns1-noise-suppressor
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "One fader for noise reduction on speech."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "Reduces noise between and under words in real time."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Suppresses background noise around speech."
@@ -118,3 +123,4 @@ A one-fader noise suppressor for voice that analyses the signal in real time and
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal from Waves' official description (Waves lists it under 'Post Production')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

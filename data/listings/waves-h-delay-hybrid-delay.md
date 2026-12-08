@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "H-Delay Hybrid Delay"
 slug: waves-h-delay-hybrid-delay
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "PCM42-style effects alongside slapback, ping-pong and synced delays."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Analogue modelling and modulation."
+    vs: *peers
 keywords:
   - k: warm
     why: "Analogue-modelled character."
@@ -125,3 +130,4 @@ A hybrid delay covering old-school PCM42-style effects (filtering, flanging, pha
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/delay from Waves' official description (Waves lists it under 'Delay')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Csound
 slug: csound
 developer: Csound community
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Csound 7.0.0 (GitHub release, 21 Oct 2026): new syntax, structs and APIs"
 added: 2026-12-07
+differentiators:
+  - text: "One of the oldest sound languages still in use, with 1,500+ building blocks."
+    vs: &peers [chuck, cmajor, faust, mimium, supercollider]
+  - text: "Runs on phones and embedded boards as well as desktops."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Instruments are written opcode by opcode, down to individual samples if needed."
@@ -140,3 +145,4 @@ One of the oldest sound and music languages still in active use, with more than 
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: csound.com calls it "the free, open-source audio programming language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

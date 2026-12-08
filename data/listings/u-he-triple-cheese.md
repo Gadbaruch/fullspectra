@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Triple Cheese
 slug: u-he-triple-cheese
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
+differentiators:
+  - text: "The only free instrument here: three comb filters generate the sound, with no oscillators."
+    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra]
+  - text: "Won the 2006 KVR Developer Challenge."
+    vs: *peers
 tags: [funky-design]
 keywords:
   - k: experimental
@@ -118,3 +123,4 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under instruments/experimental from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

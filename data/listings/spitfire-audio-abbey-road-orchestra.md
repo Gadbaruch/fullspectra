@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Abbey Road Orchestra"
 slug: spitfire-audio-abbey-road-orchestra
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "sections released over time; no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Sold one section at a time, from first violins to flutes."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "Built for writing each part individually with detailed legatos."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Section-by-section sampling with deep legatos."
@@ -125,3 +130,4 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for all Abbey Road Orchestra section libraries.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Meticulously recorded to allow for smooth and expressive transitions between notes, emulating the natural way a violinist shifts from one note to another without breaks. (1st Violins page; the range sells string, woodwind and percussion sections, no brass found on 7 Dec 2026)”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BandLab"
 slug: bandlab
 developer: BandLab Technologies
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
+differentiators:
+  - text: "Runs in the browser and as iPhone and Android apps, with projects in the cloud."
+    vs: &peers [amped-studio, audiotool, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "Up to 50 collaborators, inside a social platform for sharing and remixing."
+    vs: *peers
 keywords:
   - k: collaborative
     why: "Up to 50 collaborators per project, with projects shared through the cloud."
@@ -91,3 +96,4 @@ A free music-making studio that runs in the browser and on iPhone and Android, w
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: bandlab.com calls Studio a "fully functional DAW in your pocket or via the browser"
 - 2026-12-07 image from bandlab.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

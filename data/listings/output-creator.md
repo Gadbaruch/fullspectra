@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Creator"
 slug: output-creator
 developer: Output
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-03"
 last_update_note: "Public launch with Yamaha Creator Pass (Output blog, 10 Mar 2026); no public release notes"
 added: 2026-12-07
+differentiators:
+  - text: "A sound palette that adapts to what you've recorded."
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, sound-particles, wotja, zrythm]
+  - text: "Uses human-made samples rather than prompt-based generation."
+    vs: *peers
 keywords:
   - k: playful
     why: "Output frames it around sound exploration and play."
@@ -104,3 +109,4 @@ A standalone desktop app for sketching songs: record a vocal, guitar or piano, t
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under workstations/new-experimental: Output calls it a 'music creation desktop app' with recording, arranging and stem export
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Key Detector"
 slug: waves-key-detector
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "One job, one readout."
   - k: lightweight
     why: "A small helper that sits on a track or the mix."
+differentiators:
+  - text: "The only tool here that reports a musical key, using AI detection."
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+  - text: "Sends the key to Waves' tuning and harmony plugins."
+    vs: *peers
 tags: [ai]
 industry_use: "none found"
 risk_label: none
@@ -111,3 +116,4 @@ Analyses a sample, track or full mix and reports its musical key, using Waves' A
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under utilities/metering-analysis from Waves' official description (Waves lists it under 'Vocals')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

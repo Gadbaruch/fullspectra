@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Cabbage
 slug: cabbage
 developer: Rory Walsh and contributors
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Cabbage 3.0.81-beta (4 Dec 2026, cabbageaudio.com)"
 added: 2026-12-07
+differentiators:
+  - text: "Turns Csound code into plugins, with interfaces built in HTML, CSS and JavaScript."
+    vs: &peers [ableton-link, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+  - text: "Exports from inside VS Code."
+    vs: *peers
 keywords:
   - k: high-level
     why: "Write a Csound instrument, add a web UI, export a plugin, all without C++."
@@ -104,3 +109,4 @@ A framework for turning Csound code into DAW plugins. You write the sound in Cso
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: cabbageaudio.com calls it "a framework for audio software development".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Tracktion Engine
 slug: tracktion-engine
 developer: Tracktion
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Repository pushed 5 Dec 2026; latest tagged release v3.2.0 (May 2025)"
 added: 2026-12-07
+differentiators:
+  - text: "A full DAW engine as a JUCE module: tracks, clips, time-stretching and recording."
+    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, vst3-sdk]
+  - text: "Behind Tracktion's Waveform and hardware like the LMN-3."
+    vs: *peers
 keywords:
   - k: high-level
     why: "A full timeline engine: tracks, clips, tempo and key curves, plugin hosting, recording and comping."
@@ -114,3 +119,4 @@ The audio engine behind Tracktion's Waveform DAW, open-sourced as a JUCE module 
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: README describes a JUCE module for building sequencer-based audio applications.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

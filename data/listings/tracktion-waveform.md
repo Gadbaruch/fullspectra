@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Waveform"
 slug: tracktion-waveform
 developer: Tracktion
@@ -25,6 +25,11 @@ keywords:
     why: "Racks let you patch plug-ins and instruments into your own custom chains."
   - k: ai-assisted
     why: "Waveform 14 adds an assistant that edits the project from chat, and 14.1 can generate plug-ins."
+differentiators:
+  - text: "Everything in one window, with Racks for patching your own chains."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, universal-audio-luna]
+  - text: "An AI assistant that edits the project from a chat box, using your own API key."
+    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -104,3 +109,4 @@ A DAW that keeps everything in one window: tracks, plug-ins and mixing sit on th
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Tracktion sells Waveform Pro as a complete DAW for recording, editing and mixing
 - 2026-12-07 images from tracktion.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

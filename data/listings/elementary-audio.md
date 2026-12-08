@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Elementary Audio
 slug: elementary-audio
 developer: Nick Thompson
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-12"
 last_update_note: "@elemaudio/core 4.0.0 (8 Dec 2024); last commit on main Dec 2024 (GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Describe sound as a function of app state, declaratively, and the graph updates itself."
+    vs: &peers [howler-js, meyda, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+  - text: "The same code runs in the browser or natively, including in plugins."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Build DSP from primitives (oscillators, filters, delays) sample by sample."
@@ -110,3 +115,4 @@ A JavaScript library for audio signal processing with a functional, declarative 
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a JavaScript library for digital audio signal processing".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

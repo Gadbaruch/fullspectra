@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SEM V"
 slug: arturia-sem-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-10"
 last_update_note: "v3.0.1 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models Oberheim's SEM with its 12dB state-variable filter."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Arturia rewrote the engine and added modern modulation."
+    vs: *peers
 keywords:
   - k: warm
     why: "Analog-modelled oscillators."
@@ -130,3 +135,4 @@ A recreation of Oberheim's SEM, one of the first self-contained analog synth mod
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

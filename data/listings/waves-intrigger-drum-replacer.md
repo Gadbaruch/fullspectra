@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "InTrigger Drum Replacer"
 slug: waves-intrigger-drum-replacer
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Replaces or layers recorded drum hits, handling ghost notes and bleed."
+    vs: &peers [native-instruments-battery, xfer-nerve]
+  - text: "For fixing recorded drums rather than programming beats."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Handles ghost notes, bleed and dynamics."
@@ -116,3 +121,4 @@ Intelligent drum replacement: click Learn, pick a sample and it replaces or laye
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/drums-percussion/drum-samplers from Waves' official description (Waves lists it under 'Effects')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

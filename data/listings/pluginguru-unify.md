@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Unify"
 slug: pluginguru-unify
 developer: PlugInGuru
@@ -17,6 +17,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Unify 2 has had several free updates in 2026 (PlugInGuru video, about May 2026); exact latest build date not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Layers instruments and MIDI and audio effects into single playable patches."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol]
+  - text: "A large preset library and its own synths since version 2."
+    vs: *peers
 keywords:
   - k: modular
     why: "Layers instruments, MIDI effects and audio effects from many plugins into one patch."
@@ -78,3 +83,4 @@ A host that layers instruments, MIDI effects and audio effects from any of your 
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: pluginguru.com sells Unify as a plugin host for layering instruments and effects
 - 2026-12-07 image from pluginguru.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

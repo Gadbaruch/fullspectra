@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bloom"
 slug: bloom
 developer: Brian Eno and Peter Chilvers
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "Bloom 3.2 on the App Store (19 Sep 2023); Bloom: 10 Worlds last updated Feb 2019"
 added: 2026-12-07
+differentiators:
+  - text: "Composes on its own once you stop touching the screen."
+    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, electronauts, virtuoso]
+  - text: "By Brian Eno and Peter Chilvers."
+    vs: *peers
 keywords:
   - k: generative
     why: "When left idle it keeps making new music and visuals, never the same twice."
@@ -128,3 +133,4 @@ An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap th
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: Google Play link for Bloom: 10 Worlds (from generativemusic.com) and the generativemusicapps YouTube channel added
 - 2026-12-07 resolved more Missing items: 10 Worlds confirmed still on sale on both stores; images confirmed as the current store page; Equipboard checked (no page)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of toys (5 listings).

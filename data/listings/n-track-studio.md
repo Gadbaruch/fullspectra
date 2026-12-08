@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "n-Track Studio"
 slug: n-track-studio
 developer: n-Track Software
@@ -26,6 +26,11 @@ keywords:
     why: "Songtree lets users publish songs online and add their own parts to others' tracks."
   - k: ai-assisted
     why: "Version 11 adds an AI agent sidebar that edits the current song from chat."
+differentiators:
+  - text: "The only DAW on this shelf that runs on Windows, Mac, Linux, iOS and Android with one project format."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Songtree, an online space for building songs with other users."
+    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -105,3 +110,4 @@ A long-running multitrack DAW from Italy that runs on Windows, Mac, Linux, iPhon
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ntrack.com describes "multitrack recording, editing & mixing software"
 - 2026-12-07 images from ntrack.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

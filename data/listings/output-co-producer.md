@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Co-Producer"
 slug: output-co-producer
 developer: Output
@@ -25,6 +25,11 @@ keywords:
     why: "One panel: capture, browse suggestions, drag into the DAW."
   - k: lightweight
     why: "About 200 MB to install; samples are fetched as you pick them."
+differentiators:
+  - text: "Listens to your session and suggests samples that fit its key and rhythm."
+    vs: &peers [sononym]
+  - text: "Re-imagine generates variations of a sample."
+    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -146,3 +151,4 @@ A plugin for the master bus that listens to your session, works out its key, rhy
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under utilities/sample-management: Output's description ('finds samples that fit your track') — a sample finder, not an instrument or effect
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

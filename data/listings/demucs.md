@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Demucs
 slug: demucs
 developer: Alexandre Défossez
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-07"
 last_update_note: "4.1.0 on PyPI (11 Jul 2026); repository pushed Oct 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Splits a mix into four or six stems with a hybrid Transformer model."
+    vs: &peers [ace-step, basic-pitch, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+  - text: "Powers several free stem-splitting apps."
+    vs: *peers
 keywords:
   - k: high-level
     why: "One command splits a mixed track into drums, bass, vocals and other."
@@ -41,7 +46,11 @@ links:
     url: https://github.com/adefossez/demucs
   - label: Original repository (Meta, archived)
     url: https://github.com/facebookresearch/demucs
-images: []
+images:
+  - src: /images/tools/demucs/logo.webp
+    alt: "Meta logo (Demucs comes from Meta AI research)"
+    source: "Image: Meta"
+    permission: "official Meta Research GitHub organisation avatar, https://github.com/facebookresearch, downloaded 2026-12-08; the developer's logo, used at Gad's request because Demucs has no logo or interface image of its own"
 demos:
   - title: "FREE Stem Splitting Software that's as good as Spectralayers and RipX! Demucs GUI"
     youtube_id: "0JAzlHIZkhY"
@@ -86,8 +95,10 @@ An open-source model for splitting a finished mix into stems: drums, bass, vocal
 - Weights licence: no separate licence for the pretrained models found in the README; the repo is MIT (copyright Meta). Ask or check the model download terms before approving (hard rule: show AI model licences).
 - First release: original Meta repo from 2019 (paper and v1); medium confidence.
 - MusicRadar article date not captured.
-- No official images.
+- Images: the developer's logo (Meta), at Gad's request; Demucs has no logo or interface image of its own.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transforms audio rather than generating it); the README calls itself "the officially maintained Demucs".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 developer logo added at Gad's request (no product image exists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Sound Particles"
 slug: sound-particles
 developer: Sound Particles
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 2026); exact build date not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, wotja, zrythm]
+  - text: "From film post, with output up to 7.1.4."
+    vs: *peers
 tags: [ai]
 keywords:
   - k: immersive
@@ -135,3 +140,4 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-07 resolved Missing items: SOS news title checked against the page; first_release moved to 2014 (Compasslist, Mix); official Facebook group and social channels added from the site footer; Linux not offered
 - 2026-12-07 first_release corrected to 2015 (Mix: V1.0 released 2015, company founded 2016); the earlier 2014 came from a search summary
 - 2026-12-07 resolved more Missing items: used_by added (David Acord, Tim Farrell) from interviews on the developer's blog, so industry_use set to used by notable artists; Equipboard checked (no page for the app)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

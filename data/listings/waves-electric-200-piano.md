@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Electric 200 Piano"
 slug: waves-electric-200-piano
 developer: Waves
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "A sampled '200-model' reed electric piano."
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+  - text: "Effects, compressor and amp built in."
+    vs: *peers
 keywords:
   - k: vintage
     why: "A sampled classic 1970s electric piano."
@@ -116,3 +121,4 @@ A sampled classic '200-model' electric piano (the Wurlitzer-style reed piano hea
 - 2026-12-07 filed under instruments/sample-based/pianos-keys from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in Waves' description), instrument electric-piano; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.

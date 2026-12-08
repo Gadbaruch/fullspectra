@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Super VHS
 slug: baby-audio-super-vhs
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2023-07"
 last_update_note: "iOS v1.0 (App Store, 27 Jul 2023); desktop changelog not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Six one-knob 80s effects, from VHS static to a 'bad hall' reverb."
+    vs: &peers [arturia-tape-mello-fi, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Also runs on iPhone and iPad as an AUv3."
+    vs: *peers
 tags: [funky-design]
 keywords:
   - k: lo-fi
@@ -119,3 +124,4 @@ An 80s nostalgia channel strip of six one-knob effects: VHS static noise, consum
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

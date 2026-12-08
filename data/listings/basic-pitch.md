@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Basic Pitch
 slug: basic-pitch
 developer: Spotify (Audio Intelligence Lab)
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2024-08"
 last_update_note: "v0.4.0 (GitHub release, Aug 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "Converts audio to MIDI, including chords and pitch bends."
+    vs: &peers [ace-step, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+  - text: "Try it in the browser, or use the Python library."
+    vs: *peers
 keywords:
   - k: minimal
     why: "A tiny model (under 17K parameters) that runs fast on an ordinary computer."
@@ -95,3 +100,4 @@ Spotify's free, open-source audio-to-MIDI converter. It listens to a recording o
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transcription model); Spotify calls it an "open source audio-to-MIDI converter".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

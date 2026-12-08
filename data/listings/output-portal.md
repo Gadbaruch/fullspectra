@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Portal"
 slug: output-portal
 developer: Output
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "v1.2.1 (R282) per Output Help Center (current versions list, Aug 2026). v1.2 added native Apple Silicon for 'M1, M2 and beyond' (product page), so it dates from mid-2022 or later; exact date not published"
 added: 2026-12-07
+differentiators:
+  - text: "Rebuilds any track as grain clouds, stutters or pitched grain delays from a circular XY pad."
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+  - text: "Granular textures without loading samples into a synth."
+    vs: *peers
 keywords:
   - k: spacey
     why: "Turns any input into clouds, shimmer and grain delays."
@@ -151,3 +156,4 @@ A granular effect plugin: put it on any track and it breaks the audio into grain
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/spectral-granular: Output calls it a 'Granular FX Plugin' (product page and shop section 'Output FX Plugins')
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.

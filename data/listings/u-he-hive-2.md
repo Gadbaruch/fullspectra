@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Hive 2
 slug: u-he-hive-2
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2024-08"
 last_update_note: "v2.1.2 (rev. 16520, 27 Aug 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "Three synth engines and 2D wavetables, built for quick patch-making."
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+  - text: "CPU-friendly, with XY pads and a step sequencer."
+    vs: *peers
 keywords:
   - k: lush
     why: "Two oscillators with up to 16× unison."
@@ -138,3 +143,4 @@ A CPU-friendly synth with standard waveforms or 2D wavetables, three synth engin
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

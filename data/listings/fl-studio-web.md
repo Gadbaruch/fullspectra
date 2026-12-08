@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "FL Studio Web"
 slug: fl-studio-web
 developer: Image-Line
@@ -24,6 +24,11 @@ keywords:
     why: "Built around the Channel Rack step sequencer and over two million FL Cloud samples and loops."
   - k: lightweight
     why: "A slimmed-down FL Studio for quick sketches in the browser, with nothing to install."
+differentiators:
+  - text: "Image-Line's browser FL Studio with interactive lessons built in."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "Projects open later in desktop FL Studio."
+    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -119,3 +124,4 @@ Image-Line's browser version of FL Studio: the Channel Rack step sequencer, a pl
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: image-line.com/fl-studio-web: "FL Studio Web is a new browser-based music studio from Image-Line" (FAQ).
 - 2026-12-07 image from image-line.com/fl-studio-web; demos oEmbed-checked; mention dates read from the articles.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

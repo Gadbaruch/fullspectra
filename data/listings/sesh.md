@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Sesh"
 slug: sesh
 developer: Sesh
@@ -27,6 +27,11 @@ keywords:
     why: "Chat sits inside the DAW and sessions are shared by link."
   - k: linear
     why: "A timeline with tracks, a mixer and devices, like a desktop DAW."
+differentiators:
+  - text: "Everyone works live in the same session, with cursors on screen and chat."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "No files to save or send."
+    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -106,3 +111,4 @@ A "multiplayer DAW" in the browser: a timeline, mixer, synths and recording, whe
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: sesh.fm: "The multiplayer DAW … A pro studio that just opens in your browser."
 - 2026-12-07 image from sesh.fm (cropped); demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

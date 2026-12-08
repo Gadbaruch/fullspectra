@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Shakespeare's Church Organ"
 slug: spitfire-audio-shakespeares-church-organ
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-05"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "The only pipe organ on this shelf: Holy Trinity Church, Stratford-upon-Avon."
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+  - text: "Recorded with the Royal Shakespeare Company."
+    vs: *peers
 keywords:
   - k: vintage
     why: "A historic organ in a Grade I listed church."
@@ -104,3 +109,4 @@ The pipe organ of Holy Trinity Church, Stratford-upon-Avon, where Shakespeare is
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: pipe organ. release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “providing composers and producers with a comprehensive range of authentic and inspirational organ sounds”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.

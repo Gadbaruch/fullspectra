@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Mervyn Warren Choir"
 slug: spitfire-audio-mervyn-warren-choir
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "no update found since release"
 added: 2026-12-07
+differentiators:
+  - text: "A 20-voice choir celebrating the Black choral tradition, produced by Mervyn Warren."
+    vs: &peers [spitfire-audio-eric-whitacre-choir]
+  - text: "Body-percussion kits for film, pop, jazz and R&B."
+    vs: *peers
 keywords:
   - k: warm
     why: "Rich Black choral tone, gospel-rooted."
@@ -117,3 +122,4 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

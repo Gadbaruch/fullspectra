@@ -10,7 +10,8 @@
     "check": "astro check",
     "test": "vitest run",
     "thumbs": "node scripts/fetch-demo-thumbs.mjs",
-    "prices": "node scripts/prices/fetch.ts"
+    "prices": "node scripts/prices/fetch.ts",
+    "discover": "node scripts/discover/crawl.ts"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",

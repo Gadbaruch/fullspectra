@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Flow Motion FM Synth"
 slug: waves-flow-motion-fm-synth
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Four oscillators routed visually, made to take the menu-diving out of FM."
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion]
+  - text: "A 16-step snapshot sequencer morphs between whole patches."
+    vs: *peers
 keywords:
   - k: glassy
     why: "FM's bright, metallic and bell-like overtones."
@@ -119,3 +124,4 @@ A hybrid FM synth with four oscillators you route visually, analogue-modelled fi
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/synths/fm-additive from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

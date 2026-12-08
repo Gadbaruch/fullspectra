@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Spleeter
 slug: spleeter
 developer: Deezer Research
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-04"
 last_update_note: "2.4.2 on PyPI (3 Apr 2025); repository pushed Oct 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Deezer's stem splitter from 2019: two, four or five stems."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, stable-audio-open, yue]
+  - text: "Lightweight and still behind various apps."
+    vs: *peers
 keywords:
   - k: high-level
     why: "One command splits a mix into vocals/accompaniment, four or five stems."
@@ -115,3 +120,4 @@ Deezer's open-source stem splitter: give it a finished song and it separates voc
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under AI music models (transforms audio, like Demucs): GitHub "Deezer source separation library including pretrained models".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

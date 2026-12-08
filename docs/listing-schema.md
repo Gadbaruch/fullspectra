@@ -260,7 +260,7 @@ Backfill steps for v12 → v13:
 
 Listing status (v13):
 - `jambl`, `patchworld`: applied early (first examples). They stay on `schema_version: 1` until their v2 steps are done.
-- Everyone else: pending.
+- Everyone else: backfilled 7–8 Dec 2026, all 696 live listings, shelf by shelf (busiest first), from each listing's own summary and fields compared with every other live listing on its shelf. Six single-tool shelves were compared with the rest of their parent category, noted in History. Listings already on v12 moved to `schema_version: 13`; older ones keep their version until their earlier steps are done.
 
 ## Template for new entries
 ```

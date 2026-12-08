@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Cantabile"
 slug: cantabile
 developer: Topten Software
@@ -17,6 +17,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Cantabile 4 is current; the download page gives no build date (not verified)"
 added: 2026-12-07
+differentiators:
+  - text: "A Windows-only live host with set lists, fast song switching and shared racks."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "A free Lite version."
+    vs: *peers
 keywords:
   - k: live-performance
     why: "Song and set-list management with fast song switching for the stage."
@@ -87,3 +92,4 @@ A Windows plugin host for live musicians, from a free Lite version to Performer 
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: cantabilesoftware.com: "Software for Performing Musicians"
 - 2026-12-07 image from cantabilesoftware.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

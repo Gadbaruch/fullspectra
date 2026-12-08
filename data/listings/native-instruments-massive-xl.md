@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Massive XL"
 slug: native-instruments-massive-xl
 developer: Native Instruments
@@ -26,6 +26,11 @@ keywords:
     why: "Built for heavy basses and leads, like its namesake."
   - k: experimental
     why: "Generates an editable patch from a short audio clip and mutates presets."
+differentiators:
+  - text: "An AI model builds an editable patch from a short audio clip."
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+  - text: "A free Player version plays presets with macros."
+    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -133,3 +138,4 @@ NI's flagship wavetable synth and the successor to Massive X. It adds an in-hous
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable synth, successor to Massive X)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

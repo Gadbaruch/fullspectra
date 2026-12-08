@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Kabelsalat
 slug: kabelsalat
 developer: Felix Roos
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Codeberg commit 30 Nov 2026; @kabelsalat/web 0.4.1 on npm"
 added: 2026-12-07
+differentiators:
+  - text: "A live-codable modular synth: JavaScript chains become a signal graph."
+    vs: &peers [extempore, gibber, glicol, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Synthesis from scratch rather than samples."
+    vs: *peers
 keywords:
   - k: modular
     why: "You patch oscillators, filters and envelopes like cables on a modular synth, written as code."
@@ -100,3 +105,4 @@ A live-codable modular synthesizer in the browser: you write short JavaScript ch
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "an experimental live-codable modular synthesizer", repo description "live coding audio graphs".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

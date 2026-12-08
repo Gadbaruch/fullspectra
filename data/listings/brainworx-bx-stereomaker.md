@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_stereomaker"
 slug: brainworx-bx-stereomaker
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Stays mono-compatible: summing to mono gives back the original."
   - k: lush
     why: "Widened pads and vocals sound fuller."
+differentiators:
+  - text: "Builds a synthetic side signal with filters, so mono-to-stereo folds back to mono cleanly."
+    vs: &peers [soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+  - text: "Adds width without reverb or chorus."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -113,3 +118,4 @@ Turns a mono track into stereo by building a synthetic side signal with filters,
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/stereo-imaging: plugin-alliance.com describes it as an M/S upmixer; filed under stereo-imaging
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

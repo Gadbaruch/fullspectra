@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Drambo"
 slug: drambo
 developer: BeepStreet
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v2.60, 4 Dec 2026 (App Store): Dispersion and Phase Distortion modules, Wave Terrain oscillator"
 added: 2026-12-07
+differentiators:
+  - text: "Each track is a rack of modules that snap together without cables."
+    vs: &peers [ableton-note, arturia-spark-2, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+  - text: "Runs as an AUv3 instrument, effect or MIDI effect."
+    vs: *peers
 keywords:
   - k: modular
     why: "Tracks are modular racks of 150+ modules, connected automatically without cables."
@@ -140,3 +145,4 @@ A modular groovebox for iPad, iPhone and Apple-silicon Macs: each track is a rac
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/grooveboxes: "Drambo is an innovative modular groovebox and audio-processing environment" with "a powerful sequencer" (beepstreet.com/ios/drambo)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Virtuoso"
 slug: virtuoso
 developer: Really Interactive
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Steam Frame release (Steam news, 16 Nov 2026); Holiday Update Dec 2024"
 added: 2026-12-07
+differentiators:
+  - text: "Seven instruments invented for VR, such as a three-dimensional organ."
+    vs: &peers [electronauts]
+  - text: "A looper for layering and sharing what you play."
+    vs: *peers
 keywords:
   - k: immersive
     why: "Seven instruments designed for VR that you play with your hands around you."
@@ -126,3 +131,4 @@ A VR music sandbox with seven instruments invented for virtual reality: floating
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: developer confirmed as Really Interactive, Stockholm (launch press releases on Game Developer); last_update from Steam news (Steam Frame release, Nov 2026)
 - 2026-12-07 resolved more Missing items: Equipboard checked (no page)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

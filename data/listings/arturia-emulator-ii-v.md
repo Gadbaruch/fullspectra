@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Emulator II V"
 slug: arturia-emulator-ii-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.6.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models E-mu's Emulator II, with 8-bit sound and analog filters."
+    vs: &peers [arturia-cmi-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+  - text: "Load its classic library or your own samples."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Arturia calls it a dusty lo-fi sampling toolkit."
@@ -127,3 +132,4 @@ A recreation of E-mu's Emulator II, the 1980s 8-bit sampler with analog filters 
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

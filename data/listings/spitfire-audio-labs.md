@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "LABS"
 slug: spitfire-audio-labs
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "the separate LABS plug-in and LABS+ ended 31 Oct 2026 (Production Expert); content continues in Splice INSTRUMENT"
 added: 2026-12-07
+differentiators:
+  - text: "Free instruments, now inside Splice INSTRUMENT."
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-originals, waves-cr8-creative-sampler]
+  - text: "Dozens of soft pianos, strings, choirs and textures."
+    vs: *peers
 keywords:
   - k: lush
     why: "Soft strings, pads and textures."
@@ -148,3 +153,4 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 - 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-07 interface image added from Splice's official LABS page
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

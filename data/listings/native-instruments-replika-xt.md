@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Replika XT"
 slug: native-instruments-replika-xt
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Five delay modes and a dual delay for two lines."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Seven modulation effects and ducking."
+    vs: *peers
 keywords:
   - k: warm
     why: "Analog and Tape modes with modulated, darker repeats."
@@ -110,3 +115,4 @@ The expanded version of Replika: five delay modes (Modern, Vintage Digital, Anal
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/delay: NI description ("creative multi-mode delay")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

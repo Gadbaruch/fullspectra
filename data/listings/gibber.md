@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Gibber
 slug: gibber
 developer: Charlie Roberts and contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-09"
 last_update_note: "Last commit 17 Sep 2024 (GitHub); the site's news ends April 2022"
 added: 2026-12-07
+differentiators:
+  - text: "Live codes music and 3D ray-marched visuals together in JavaScript."
+    vs: &peers [extempore, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Code annotations animate as patterns play."
+    vs: *peers
 keywords:
   - k: live
     why: "Built for audiovisual live performance, including networked ensembles."
@@ -106,3 +111,4 @@ A browser playground for live coding music and visuals together in JavaScript. I
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a live coding environment for audiovisual performance".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

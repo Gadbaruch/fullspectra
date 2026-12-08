@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "CR8 Creative Sampler"
 slug: waves-cr8-creative-sampler
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Up to eight sample layers with five time-stretching algorithms."
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals]
+  - text: "Built for turning found sounds into instruments quickly."
+    vs: *peers
 keywords:
   - k: playful
     why: "Fast drag-and-drop sampling designed around fun."
@@ -120,3 +125,4 @@ A sampler built around a quick workflow: drop in any sound and play it, with up 
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/sample-based/samplers from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Spitfire Audio artist collaborations"
 slug: spitfire-audio-artist-collaborations
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2020-11"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Small, low-cost libraries each made with one artist, such as Hainbach and Lea Bertucci."
+    vs: &peers [spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+  - text: "$29–49 each."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Each library is an artist’s own sound world."
@@ -119,3 +124,4 @@ Small, low-cost libraries made with individual artists, $29–49 each in Spitfir
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: 16 small artist libraries grouped (Kontakt-only artist libraries left out under the single-host rule), like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

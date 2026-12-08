@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "UltraBox"
 slug: ultrabox
 developer: UltraBox contributors
@@ -25,6 +25,11 @@ keywords:
     why: "Combines instruments, effects and options from most other BeepBox mods in one editor."
   - k: chiptune
     why: "Built for retro and game-style tunes."
+differentiators:
+  - text: "Combines the features of most BeepBox mods in one editor."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap]
+  - text: "Community-made, with releases every few weeks."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -96,3 +101,4 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 - 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

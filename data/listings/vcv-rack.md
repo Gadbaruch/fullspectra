@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "VCV Rack 2"
 slug: vcv-rack
 developer: VCV
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2025-11"
 last_update_note: "v2.6.6, 4 Nov 2025 (official changelog on GitHub); Rack 2 launched 30 Nov 2021"
 added: 2026-12-07
+differentiators:
+  - text: "A library of more than 2,000 Eurorack modules, many official ports of real hardware."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock]
+  - text: "Rack Pro adds a plugin version for your DAW."
+    vs: *peers
 keywords:
   - k: modular
     why: "A virtual Eurorack: modules in a rack, wired with patch cables."
@@ -179,3 +184,4 @@ A free virtual Eurorack studio: you pick modules from a library of more than 2,0
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "the virtual modular platform based on Eurorack synthesizers" (vcvrack.com/Rack); brief names VCV Rack as a visual patcher for this shelf
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Tone.js
 slug: tone-js
 developer: Yotam Mann and Tone.js contributors
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "15.1.22 (GitHub release, 12 Jul 2026); newer 15.5.x builds appear on the docs version list"
 added: 2026-12-07
+differentiators:
+  - text: "Musical building blocks over Web Audio: synths, a tempo-aware transport and sequences."
+    vs: &peers [elementary-audio, howler-js, meyda, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+  - text: "Behind Chrome Music Lab and many web music toys."
+    vs: *peers
 keywords:
   - k: high-level
     why: "Synths, samplers, effects and a musical transport instead of raw audio nodes."
@@ -114,3 +119,4 @@ A JavaScript framework for making interactive music in the browser. It wraps the
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it "a Web Audio framework for creating interactive music in the browser".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

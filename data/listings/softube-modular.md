@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Softube Modular"
 slug: softube-modular
 developer: Softube
@@ -26,6 +26,11 @@ keywords:
     why: "Component-modelled, officially licensed Doepfer, Buchla and Mutable modules."
   - k: experimental
     why: "Softube pitches it as open-world experimentation, for sounds and effects alike."
+differentiators:
+  - text: "Component-modelled Doepfer modules, with optional Buchla, Intellijel, 4ms and Mutable modules."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "Works as an effect as well as an instrument."
+    vs: *peers
 tags: [emulation]
 industry_use: staple
 risk_label: none
@@ -145,3 +150,4 @@ A Eurorack-style modular synth plugin made with Doepfer: seven component-modelle
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths: "Modular is a modular synthesizer plug-in, developed in partnership with Doepfer" (softube.com/modular), same shelf as Arturia Modular V
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

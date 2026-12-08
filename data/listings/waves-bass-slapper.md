@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bass Slapper"
 slug: waves-bass-slapper
 developer: Waves
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "The only slap bass instrument on this shelf."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers]
+  - text: "Thumb slaps, pops and ghost notes mapped for keyboard playing."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Sampled slap and pop articulations of a real bass."
@@ -120,3 +125,4 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 - 2026-12-07 filed under instruments/sample-based/guitars-bass from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-07 v12: moved to instruments/real-instruments/strings (realism goal in Waves' description), instrument bass; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

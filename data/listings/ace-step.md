@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: ACE-Step 1.5
 slug: ace-step
 developer: ACE Studio and StepFun
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v0.1.8 (GitHub release, May 2026); XL models Apr 2026; repository pushed Nov 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Renders a full song with vocals in seconds on modest GPUs or Apple Silicon."
+    vs: &peers [basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+  - text: "Train a small LoRA on your own songs; MIT licensed."
+    vs: *peers
 keywords:
   - k: generative
     why: "Full songs with vocals from a style prompt and lyrics."
@@ -91,3 +96,4 @@ An open-source song-generation model you can run on your own computer. Give it a
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the repo calls it "a highly efficient open-source music foundation model".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

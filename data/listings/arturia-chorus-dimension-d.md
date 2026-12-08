@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Chorus DIMENSION-D"
 slug: arturia-chorus-dimension-d
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.5.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models Roland's Dimension D, a subtle studio widener."
+    vs: &peers [arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+  - text: "Mode buttons instead of rate and depth knobs."
+    vs: *peers
 keywords:
   - k: lush
     why: "Smooth, wide stereo chorus."
@@ -127,3 +132,4 @@ A recreation of Roland's Dimension D chorus, a subtle studio widener. Pick a mod
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

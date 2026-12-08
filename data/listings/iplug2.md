@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: iPlug2
 slug: iplug2
 developer: Oli Larkin and iPlug2 contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Commits on 6 Dec 2026 (GitHub); no tagged releases"
 added: 2026-12-07
+differentiators:
+  - text: "Also compiles to WebAssembly, so a plugin can run in a web page."
+    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, juce, nih-plug, tracktion-engine, vst3-sdk]
+  - text: "Targets AUv3 and Web Audio Modules alongside desktop formats."
+    vs: *peers
 keywords:
   - k: minimal
     why: "Pitched as minimalistic code that targets many plugin APIs at once."
@@ -106,3 +111,4 @@ A lightweight C++ framework for audio plugins and apps. One codebase targets CLA
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the site calls it "a simple-to-use C++ framework for developing cross-platform audio plug-ins/apps".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

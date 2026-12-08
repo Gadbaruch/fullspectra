@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Pitch Drift
 slug: baby-audio-pitch-drift
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2023-11"
 last_update_note: "iOS v1.1 (App Store, 14 Nov 2023)"
 added: 2026-12-07
+differentiators:
+  - text: "One of three free plugins here: Super VHS's pitch-wobble algorithm."
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+  - text: "From natural instrument drift to warped tape; also runs as AUv3 on iOS."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Heavy settings make tracks audibly out of tune, VHS-style."
@@ -122,3 +127,4 @@ A free pitch-wobble effect using the Drift algorithm from Super VHS. Use it gent
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

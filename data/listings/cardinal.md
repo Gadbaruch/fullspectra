@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Cardinal"
 slug: cardinal
 developer: DISTRHO
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Release 26.02, 28 Feb 2026 (GitHub releases); first tagged release 22.02, 14 Feb 2022"
 added: 2026-12-07
+differentiators:
+  - text: "VCV Rack's engine as a conventional free plugin, including a browser version."
+    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "1,382 modules built in and no external ones, so a project opens the same everywhere."
+    vs: *peers
 keywords:
   - k: modular
     why: "A full Eurorack-style rack, built from VCV Rack, running as a plugin."
@@ -133,3 +138,4 @@ VCV Rack's open-source engine repackaged as a conventional free plugin: AU, CLAP
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: VCV Rack-based patching environment ("A fully free and self-contained modular synthesizer based on the popular VCV Rack", cardinal.kx.studio)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

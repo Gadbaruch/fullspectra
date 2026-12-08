@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Stable Audio Open
 slug: stable-audio-open
 developer: Stability AI
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Stable Audio Open Small model card updated Nov 2026; stable-audio-tools last pushed Nov 2026 (Hugging Face, GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, yue]
+  - text: "Trained on Creative Commons audio; a small version runs without a GPU."
+    vs: *peers
 keywords:
   - k: generative
     why: "Text-to-audio for drum loops, textures, foley and sound effects up to 47 seconds."
@@ -45,7 +50,11 @@ links:
     url: https://github.com/Stability-AI/stable-audio-tools
   - label: Licence
     url: https://stability.ai/license
-images: []
+images:
+  - src: /images/tools/stable-audio-open/logo.webp
+    alt: "Stability AI logo"
+    source: "Image: Stability AI"
+    permission: "official Stability AI GitHub organisation avatar, https://github.com/Stability-AI, downloaded 2026-12-08; the developer's logo, used at Gad's request because Stable Audio Open has no logo or interface image of its own"
 demos:
   - title: "Stable Audio Open 1.0 | Open Source* Generative Audio and Fine Tuning*"
     youtube_id: "wDKIt3eQDHM"
@@ -103,8 +112,10 @@ Stability AI's open-weights text-to-audio model, aimed at sounds rather than son
 - Licence: Hugging Face cards list "stable-audio-community" (1.0) and "stability-ai-community" (Small) as licence names; the US$1M threshold is from stability.ai/license (read 7 Dec 2026). Model cards are gated so the full card text wasn't read. Launch coverage (2024) said the 1.0 terms were non-commercial; check whether the 1.0 card now uses the Community License.
 - Stable Audio 3.0 (May 2026, per TechCrunch) adds newer open-weight models; consider updating this listing or adding a separate one.
 - TechCrunch blocks automated fetches; titles and dates from search results.
-- No official images.
+- Images: the developer's logo (Stability AI), at Gad's request; Stable Audio Open has no logo or interface image of its own.
 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 developer logo added at Gad's request (no product image exists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

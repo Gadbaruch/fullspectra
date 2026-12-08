@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "B360 Ambisonics Encoder"
 slug: waves-b360-ambisonics-encoder
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "The only plugin here that encodes into Ambisonics B-format for 360° audio."
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+  - text: "For YouTube 360, Facebook 360 and VR projects."
+    vs: *peers
 keywords:
   - k: spacey
     why: "360° Ambisonics mixes."
@@ -99,3 +104,4 @@ Converts and mixes mono, stereo and surround tracks into Ambisonics B-format for
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Surround')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

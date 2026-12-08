@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Abbey Road One"
 slug: spitfire-audio-abbey-road-one
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2020-10"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A 90-piece orchestra in Abbey Road's Studio One, grouped into ready-to-play ensembles."
+    vs: &peers [spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "Later volumes add sections recorded in the same room."
+    vs: *peers
 keywords:
   - k: lush
     why: "Full ensembles in Abbey Road Studio One."
@@ -128,3 +133,4 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop type Orchestras and description. One listing for the Abbey Road One series (Orchestral Foundations + section volumes).
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “we recorded a complete 90–piece symphonic orchestra the same way your favourite composer would: unmistakable acoustics, exceptional players, award-winning sound engineers and priceless microphones”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "plugdata"
 slug: plugdata
 developer: plugdata
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "v0.9.3-2, 6 Mar 2026 (GitHub); v0.9.4-test1 pre-release 25 Nov 2026; iOS app v0.9.3 (Feb 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Pure Data with a modern interface, as a plugin and an iOS app."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Exports patches as C/C++ for hardware like the Daisy."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Pd objects down to single oscillators and math, plus ELSE and cyclone libraries."
@@ -118,3 +123,4 @@ Pure Data with a modern interface, as a standalone app, an iOS app and a VST3, A
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "a free, open-source patching environment based on Pure Data" (plugdata.org)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

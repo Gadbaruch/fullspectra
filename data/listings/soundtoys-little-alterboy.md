@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Little AlterBoy
 slug: soundtoys-little-alterboy
 developer: Soundtoys
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+differentiators:
+  - text: "Pitch, formant, hard-tune and a robot mode that locks to one pitch."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "A Decapitator tube drive built in."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Robot mode and MIDI-controlled pitch for vocoder-like effects."
@@ -147,3 +152,4 @@ A monophonic voice manipulator: real-time pitch and formant shifting (change ran
 - 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal: soundtoys.com product page subtitle and description ("Monophonic Voice Manipulator")
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

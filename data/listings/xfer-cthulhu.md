@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Cthulhu
 slug: xfer-cthulhu
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2013"
 last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = first release."
 added: 2026-12-07
+differentiators:
+  - text: "A chord memoriser plus an eight-lane pattern arpeggiator."
+    vs: &peers [fugue-machine-rubato, stochas]
+  - text: "Feed it one note for a progression, or a chord for a riff."
+    vs: *peers
 keywords:
   - k: playful
     why: "Turns single notes into chords and riffs; good for stumbling on ideas."
@@ -108,3 +113,4 @@ A MIDI plug-in with two halves: a chord memoriser that plays full chords from si
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under MIDI tools: Xfer calls it "The Chord and Arp Monster. VST MIDI-FX Plug-In".
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

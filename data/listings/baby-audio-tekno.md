@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Tekno
 slug: baby-audio-tekno
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "iOS v1.2 (App Store, 21 May 2026); desktop v1.1 added the sequencer"
 added: 2026-12-07
+differentiators:
+  - text: "18 analog-modelled drum engines and no samples at all."
+    vs: &peers [unfiltered-audio-battalion]
+  - text: "A generative sequencer, and drag hits straight into your DAW."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "Built for hard, deep synthesized kicks and drums."
@@ -132,3 +137,4 @@ A drum synthesizer with 18 analog-modelled engines (kicks, snares, claps, hats, 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

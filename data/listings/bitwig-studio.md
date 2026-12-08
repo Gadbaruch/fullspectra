@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bitwig Studio"
 slug: bitwig-studio
 developer: Bitwig
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Bitwig Studio 6.1.10 is the current download (bitwig.com, 7 Dec 2026); release date of that build not read. Version 6 launched 11 Mar 2026, 6.1 added the new Sampler"
 added: 2026-12-07
+differentiators:
+  - text: "Built around modulation: modulators can drive almost any parameter."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "The Grid lets you patch your own instruments and effects."
+    vs: *peers
+  - text: "Runs on Linux and supports CLAP."
+    vs: *peers
 keywords:
   - k: modular
     why: "The Grid is a built-in modular environment, and modulators can be added to almost any parameter."
@@ -146,3 +153,4 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: taxonomy names it as a sample product of this shelf; bitwig.com presents it as a full production DAW
 - 2026-12-07 images from bitwig.com; demos oEmbed-checked; used-by from Bitwig artist pages (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

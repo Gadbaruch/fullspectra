@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Mercury
 slug: mercury
 developer: Timo Hoogland
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Mercury repository commit 24 Nov 2026; Playground updated Oct 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Small, readable syntax designed for beginners and audiences."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Runs in a browser Playground or a Max-based version with visuals."
+    vs: *peers
 keywords:
   - k: live
     why: "A language for live-coded electronic music performances."
@@ -125,3 +130,4 @@ A small, readable live-coding language for algorithmic electronic music: lines l
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "a ... beginner-friendly, minimal and readable language for the live coding of algorithmic electronic music performances".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

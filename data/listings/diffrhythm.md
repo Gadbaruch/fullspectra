@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: DiffRhythm
 slug: diffrhythm
 developer: ASLP-lab (Northwestern Polytechnical University)
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "v1.2 models (May 2025); repository last pushed Nov 2025"
 added: 2026-12-07
+differentiators:
+  - text: "Writes a full song in one quick pass with latent diffusion."
+    vs: &peers [ace-step, basic-pitch, demucs, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+  - text: "Style from words or a reference clip; weights Apache-2.0, VAE under Stability's licence."
+    vs: *peers
 keywords:
   - k: generative
     why: "Generates whole songs, vocals and accompaniment, from lyrics plus a text or audio style prompt."
@@ -107,3 +112,4 @@ An open model that writes a complete song, vocals and backing, from a lyrics fil
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-07 image replaced at Gad's request (code-tool rule: official interface screenshot over logo): official online demo.
 - 2026-12-07 image recropped at Gad's request to the lyrics, prompt and Generate area so it reads at card size.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

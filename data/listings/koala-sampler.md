@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Koala Sampler"
 slug: koala-sampler
 developer: Elf Audio
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "2.0.33 on the App Store (5 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "A pocket sampler that also runs on Android."
+    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, native-instruments-maschine, patterning-3]
+  - text: "64 pads on three pages, and cheap to try."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Inspired by small hardware samplers like the SP-303 and Dr Sample; built-in bitcrush, vinyl and tape-style effects."
@@ -149,3 +154,4 @@ A pocket sampler for phones and tablets: record anything with the mic or load fi
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: the Mac App Store app (id1479881366) is the same Koala, described as "now available for Mac" (free download, 1.4162, May 2026)
 - 2026-12-07 resolved more Missing items: SOS review dated Oct 2022 issue (by John Walden); Equipboard checked (no artists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

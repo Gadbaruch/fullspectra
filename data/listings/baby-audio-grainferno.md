@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Grainferno
 slug: baby-audio-grainferno
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "v1.2 (new light theme shown on the product page); exact date not found"
 added: 2026-12-07
+differentiators:
+  - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+  - text: "Load two sources and morph between them."
+    vs: *peers
 keywords:
   - k: evolving
     why: "Grain clouds and modulation keep sounds moving."
@@ -138,3 +143,4 @@ A granular instrument that breaks your samples into tiny grains and rebuilds the
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/sample-based (7 listings).

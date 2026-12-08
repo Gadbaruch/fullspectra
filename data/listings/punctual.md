@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Punctual
 slug: punctual
 developer: David Ogborn
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Release 0.5.2.3 (May 2026); repository pushed Nov 2026"
 added: 2026-12-07
+differentiators:
+  - text: "The same expression drives an audio signal and a shader."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Runs on its own page or inside the Estuary collaborative platform."
+    vs: *peers
 keywords:
   - k: audiovisual
     why: "One line of code can produce both sound and moving image."
@@ -108,3 +113,4 @@ A browser language for live coding sound and visuals at once: the same short exp
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

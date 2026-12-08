@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "CS-80 V"
 slug: arturia-cs-80-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2025-10"
 last_update_note: "v4.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The only Yamaha CS-80 model here, keeping its ribbon controller and polyphonic aftertouch."
+    vs: &peers [arturia-acid-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Brassy, cinematic polysynth sounds, with added modulation and effects."
+    vs: *peers
 keywords:
   - k: lush
     why: "Big, cinematic polysynth pads and brass."
@@ -118,3 +123,4 @@ A software Yamaha CS-80, the expressive polysynth heard on the Blade Runner soun
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

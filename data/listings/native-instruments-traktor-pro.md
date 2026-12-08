@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Traktor Pro 4"
 slug: native-instruments-traktor-pro
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v4.5.1 listed in NI's macOS 27 compatibility table (read 7 Dec 2026); Traktor Pro 4 launched July 2024"
 added: 2026-12-07
+differentiators:
+  - text: "Four-deck DJ software with per-deck stem separation."
+    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play]
+  - text: "Timecode vinyl/CD control and Remix decks."
+    vs: *peers
 keywords:
   - k: loop-based
     why: "Tight loops, beatjumps, hot cues and Remix decks for re-editing tracks live."
@@ -145,3 +150,4 @@ NI's four-deck DJ software. Version 4 adds stem separation (iZotope RX tech) so 
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/live-looping: NI store section "DJ software"; no DJ shelf yet (taxonomy proposal)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Fender Studio Pro"
 slug: fender-studio-pro
 developer: Fender
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "Fender Studio Pro 8.2 (Sound On Sound news, 28 Oct 2026): trim automation, Dim Solo, multiple marker tracks, MIDI 2.0"
 added: 2026-12-07
+differentiators:
+  - text: "Formerly PreSonus Studio One: a single-window DAW with a linked mastering page and a Show page for live sets."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Built-in Fender guitar and bass amp modelling."
+    vs: *peers
 keywords:
   - k: linear
     why: "A song timeline with a mastering Project page that links back to the songs."
@@ -122,3 +127,4 @@ The DAW formerly called PreSonus Studio One, renamed by Fender in 2026: a single
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Fender's newsroom calls it its "award-winning DAW"
 - 2026-12-07 images from fender.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Helio"
 slug: helio
 developer: Peter Rudenko
@@ -25,6 +25,11 @@ keywords:
     why: "Supports exotic scales and microtonal temperaments."
   - k: experimental
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."
+differentiators:
+  - text: "A minimal piano-roll sequencer with microtonal tuning support."
+    vs: &peers [bosca-ceoil-blue, ossia-score, output-creator, sound-particles, wotja, zrythm]
+  - text: "Runs on mobile as well as desktop."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -84,3 +89,4 @@ A free, open-source MIDI sequencer for desktop and mobile that rethinks the pian
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: helio.fm describes "an attempt to rethink a music sequencer"
 - 2026-12-07 image from helio.fm; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

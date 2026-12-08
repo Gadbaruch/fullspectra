@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Delay TAPE-201"
 slug: arturia-delay-tape-201
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.7.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the Roland RE-201 Space Echo, including its spring reverb."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Wobbly, saturated repeats for dub."
+    vs: *peers
 keywords:
   - k: warm
     why: "Tape-saturated repeats."
@@ -123,3 +128,4 @@ A recreation of the Roland RE-201 Space Echo tape delay with its spring reverb. 
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

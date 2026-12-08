@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Atoms
 slug: baby-audio-atoms
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2024-11"
 last_update_note: "iOS v1.0.2 (App Store, 21 Nov 2024); desktop changelog not checked"
 added: 2026-12-07
+differentiators:
+  - text: "A simulation of masses and springs set vibrating by a virtual bow."
+    vs: &peers [arturia-acid-v, arturia-arp-2600-v, arturia-buchla-easel-v, arturia-cs-80-v, arturia-cz-v, arturia-dx7-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-korg-ms-20-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-modular-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-prophet-vs-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-sq80-v, arturia-synclavier-v, arturia-synthi-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-absynth, native-instruments-fm8, native-instruments-massive, native-instruments-massive-xl, native-instruments-superstarsaw, ob-xf, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-diva, u-he-hive-2, u-he-podolski, u-he-repro, u-he-tyrelln6, u-he-zebra-3, u-he-zebra-legacy, u-he-zebracm, u-he-zebralette-3, unfiltered-audio-lion, vital, waves-codex-wavetable-synth, waves-element-2, waves-flow-motion-fm-synth]
+  - text: "Six main controls and a randomiser, MPE-ready; also runs as AUv3 on iOS."
+    vs: *peers
 tags: [funky-design]
 keywords:
   - k: evolving
@@ -132,3 +137,4 @@ A physical-modelling synth built on a simulation of masses and springs, set vibr
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 54 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/synths (54 listings).

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Gig Performer"
 slug: deskew-gig-performer
 developer: Deskew Technologies
@@ -17,6 +17,11 @@ first_release_confidence: low
 last_update: "2026-04"
 last_update_note: "Gig Performer 5.4.2 (community announcement, around April 2026); Gig Performer 5.0 released August 2024"
 added: 2026-12-07
+differentiators:
+  - text: "Wire instruments, effects and hardware with virtual cables, then switch songs without gaps."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "Pro and Essentials editions for bigger and simpler rigs."
+    vs: *peers
 keywords:
   - k: modular
     why: "Plugins and hardware are connected with virtual wires instead of fixed channel strips."
@@ -101,3 +106,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 - 2026-12-07 demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

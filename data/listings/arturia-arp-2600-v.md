@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "ARP 2600 V"
 slug: arturia-arp-2600-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-10"
 last_update_note: "v3.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The only ARP 2600 here, a pre-wired semi-modular that plays without cables."
+    vs: &peers [arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "Arturia adds extra modules."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Models a 1971 semi-modular synth."
@@ -131,3 +136,4 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 more independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

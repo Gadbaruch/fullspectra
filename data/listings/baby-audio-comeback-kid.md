@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Comeback Kid
 slug: baby-audio-comeback-kid
 developer: Baby Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-11"
 last_update_note: "iOS v1.0 (App Store, 24 Nov 2024); desktop changelog not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Every basic control on one screen, with a ducker built in."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "14 tone effects for the repeats; also runs as AUv3 on iOS."
+    vs: *peers
 keywords:
   - k: warm
     why: "Analog-flavoured, tape-style delays."
@@ -116,3 +121,4 @@ A go-to delay with an analog flavour: every basic control on one screen, an onbo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

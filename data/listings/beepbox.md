@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BeepBox"
 slug: beepbox
 developer: John Nesky
@@ -25,6 +25,11 @@ keywords:
     why: "Made for quick sketching and sharing of tunes, with instant playback."
   - k: chiptune
     why: "Its simple synth voices and drums suit retro, game-style music."
+differentiators:
+  - text: "The whole song is saved in the page address, so sharing is copying a link."
+    vs: &peers [amped-studio, audiotool, bandlab, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "The original that JummBox and UltraBox build on."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -87,3 +92,4 @@ A tiny online tool for sketching and sharing instrumental tunes: click notes int
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

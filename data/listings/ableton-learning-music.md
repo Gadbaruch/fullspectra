@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Learning Music"
 slug: ableton-learning-music
 developer: Ableton
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2017-05"
 last_update_note: "No dated update found after launch"
 added: 2026-12-07
+differentiators:
+  - text: "A free browser course in beats, melodies, chords and song structure."
+    vs: &peers [ableton-learning-synths, chrome-music-lab]
+  - text: "Uses famous songs as worked examples."
+    vs: *peers
 keywords:
   - k: educational
     why: "Lessons on beats, melody, chords, bass and song structure."
@@ -122,3 +127,4 @@ Ableton's free browser course in music making: interactive lessons on beats, mel
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser lessons with playable grids, made for learning
 - 2026-12-07 approved by Gad ("Approve all 4")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

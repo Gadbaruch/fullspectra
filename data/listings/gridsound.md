@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "GridSound"
 slug: gridsound
 developer: GridSound
@@ -25,6 +25,11 @@ keywords:
     why: "Built on the Web Audio API with almost no dependencies; opens straight in the browser."
   - k: detailed
     why: "The synth exposes wavetable editing, envelopes and LFOs with fine control."
+differentiators:
+  - text: "Built directly on the Web Audio API by a two-person team, developed in the open since 2016."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "A wavetable synth, slicer and automation on a pattern timeline."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -108,3 +113,4 @@ A free browser DAW made by a two-person team in France, built directly on the We
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: GitHub README: "a free, work-in-progress … digital audio workstation written with HTML5 … the WebAudio API."
 - 2026-12-07 team from the wiki's about page; version and dates from the changelog; image from gridsound.com; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

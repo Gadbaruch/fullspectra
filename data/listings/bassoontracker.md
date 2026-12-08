@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BassoonTracker"
 slug: bassoontracker
 developer: Steffest
@@ -25,6 +25,11 @@ keywords:
     why: "Recreates the Amiga tracker look and workflow, quirks included."
   - k: lo-fi
     why: "8-bit samples and the MOD format give a gritty, retro sound."
+differentiators:
+  - text: "The only tracker here that runs in the browser."
+    vs: &peers [furnace, milkytracker, openmpt, radium, renoise, sunvox]
+  - text: "Browse thousands of songs from the Mod Archive."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -107,3 +112,4 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 moved to the new Trackers shelf (was workstations/browser-daws, Gad); `tracker` is the shelf now, not a keyword.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

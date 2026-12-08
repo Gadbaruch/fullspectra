@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Movement"
 slug: output-movement
 developer: Output
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "v1.2.1 (R268) per Output Help Center (current versions list, Aug 2026). v1.2 added native Apple Silicon for 'M1, M2 and beyond' (product page), so it dates from mid-2022 or later; exact date not published"
 added: 2026-12-07
+differentiators:
+  - text: "Four tempo-synced rhythm engines drive filters, delay, distortion, compression and reverb."
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+  - text: "An XY pad controls up to 152 parameters live."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Turns static parts into rhythmic, morphing patterns."
@@ -136,3 +141,4 @@ A rhythmic multi-effect: four tempo-synced rhythm engines (LFO, step sequencer, 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/modulation: Output's description ('add extreme effects… rhythm engines', modulation of any parameter); Multi-FX noted as alternative
 - 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

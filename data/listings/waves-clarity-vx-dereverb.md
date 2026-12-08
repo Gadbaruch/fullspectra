@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Clarity Vx DeReverb"
 slug: waves-clarity-vx-dereverb
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "Dry, clinical results when pushed."
   - k: bright
     why: "Brings the voice forward by removing the room."
+differentiators:
+  - text: "Removes the room from voice recordings with a neural network."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "Made for recordings in untreated spaces."
+    vs: *peers
 tags: [ai]
 industry_use: "none found"
 risk_label: none
@@ -108,3 +113,4 @@ AI room and reverb removal for voice: a neural network takes the room out of voc
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal from Waves' official description (Waves lists it under 'Reverb Removal')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

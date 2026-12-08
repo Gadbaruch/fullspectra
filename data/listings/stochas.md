@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Stochas
 slug: stochas
 developer: Surge Synth Team
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v1.4.0 (GitHub, 19 Nov 2026): chain dialog, mono-mode weights, MIDI clock in standalone"
 added: 2026-12-07
+differentiators:
+  - text: "Every note has a probability for whether, when and how it plays."
+    vs: &peers [fugue-machine-rubato, xfer-cthulhu]
+  - text: "Free and open source, with four layers for polyrhythms."
+    vs: *peers
 keywords:
   - k: generative
     why: "Per-step probability for trigger, timing, velocity and length; patterns never repeat exactly."
@@ -115,3 +120,4 @@ A free, open-source step sequencer where every note can have a probability: whet
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

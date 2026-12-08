@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BBC Symphony Orchestra"
 slug: spitfire-audio-bbc-symphony-orchestra
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2019-08"
 last_update_note: "Core page lists a later update (muted brass, extended legatos) without a date; changelog linked under Links"
 added: 2026-12-07
+differentiators:
+  - text: "A full symphony orchestra with a free Discover edition."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "Projects move between free, Core and Professional editions."
+    vs: *peers
 keywords:
   - k: realistic
     why: "A full symphony orchestra recorded at Maida Vale Studios."
@@ -150,3 +155,4 @@ A complete symphony orchestra (strings, brass, woodwinds, percussion) recorded w
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: Spitfire shop type Orchestras and product description (full symphony orchestra). Engine: dedicated plug-in per product page. One listing for Discover, Core and Professional; BBC Symphony Orchestra Piano left out (batch 2).
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “a staggering 1,000,000+ samples at your fingertips, sounding exactly as they would if you had the orchestra in the room (Professional page)”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

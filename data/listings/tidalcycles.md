@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: TidalCycles
 slug: tidalcycles
 developer: Alex McLean and TidalCycles contributors
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-07"
 last_update_note: "v1.10.3 (Codeberg release, 2 Jul 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "The Haskell pattern language much of the algorave scene grew up on."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel]
+  - text: "The model Strudel and other 'Uzu' languages copy."
+    vs: *peers
 keywords:
   - k: live
     why: "Patterns are rewritten mid-performance; a staple of algorave sets."
@@ -141,3 +146,4 @@ A pattern language for live coding music, written in Haskell. You describe rhyth
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free/open source live coding environment for algorithmic patterns".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

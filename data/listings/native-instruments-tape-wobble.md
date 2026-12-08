@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Tape Wobble"
 slug: native-instruments-tape-wobble
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2023"
 last_update_note: "No dated update found; first part of Guitar Rig 7 Pro, later sold on its own"
 added: 2026-12-07
+differentiators:
+  - text: "Pulled out of Guitar Rig 7 Pro: wow, flutter, saturation and noise."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "A small, single-purpose tape effect."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Wow, flutter, hiss and rolled-off highs of worn tape."
@@ -99,3 +104,4 @@ A lo-fi tape effect pulled out of Guitar Rig 7 Pro: wow and flutter, saturation,
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: NI description ("lo-fi" tape emulation)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Max 9"
 slug: cycling-74-max
 developer: "Cycling '74"
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "Max 9.2 (Oct 2026, 80+ new features) and 9.2.1 bug-fix release; Max 9 launched Oct 2024"
 added: 2026-12-07
+differentiators:
+  - text: "Jitter for video and Gen for low-level DSP alongside audio and MIDI."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Max for Live runs the same patches inside Ableton Live."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Objects for oscillators, signal math and data, plus Gen for sample-level code."
@@ -178,3 +183,4 @@ A visual programming environment for building your own music software: connect o
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Max
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bite"
 slug: native-instruments-bite
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the bit and sample-rate reduction of 1980s samplers."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Jitter, saturation, dither and filters around the crusher."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Sample-rate and bit reduction in the style of 1980s samplers."
@@ -109,3 +114,4 @@ A bitcrusher modelled on the sample-rate and bit reduction of 1980s samplers, fr
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: NI description (bit-crushing, early samplers)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

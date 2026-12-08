@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Twin 3"
 slug: fabfilter-twin
 developer: FabFilter
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "v3.10 (installer dated Oct 2026); Twin 3 launched 7 Feb 2023"
 added: 2026-12-07
+differentiators:
+  - text: "Four oscillators and filters taken from FabFilter's filter plugins."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Drag any modulation source onto any control; supports MPE and runs as AUv3 on iPad."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Analog-modelled oscillators with drift; FabFilter pitches it on vintage sound."
@@ -152,3 +157,4 @@ A virtual-analog subtractive synth with four analog-modelled oscillators, filter
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Synths › Analog-style: fabfilter.com calls it a synthesizer with "analog-modeled oscillators" and "vintage sound"
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

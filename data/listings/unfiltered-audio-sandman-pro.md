@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Sandman Pro"
 slug: unfiltered-audio-sandman-pro
 developer: "Unfiltered Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "Re-pitch, reverse and degrade the frozen sound."
   - k: lo-fi
     why: "Down-sampling and noise on the repeats."
+differentiators:
+  - text: "Freezes its buffer and turns it into loops and grains."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Delay times up to 16 minutes."
+    vs: *peers
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -128,3 +133,4 @@ A delay that can freeze its buffer (Sleep mode) and turn the frozen audio into l
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/delay: plugin-alliance.com lists it as a delay
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

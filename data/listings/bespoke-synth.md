@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bespoke Synth"
 slug: bespoke-synth
 developer: Ryan Challinor
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2024-12"
 last_update_note: "v1.3.0, 22 Dec 2024 (GitHub releases); commits continue (Dec 2026). Pre-release builds on GitHub from Jan 2020."
 added: 2026-12-07
+differentiators:
+  - text: "Its creator calls it a DAW with less focus on a global timeline: patch sequencers, synths and hosted VSTs on a canvas."
+    vs: &peers [audulus, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Python live coding built in."
+    vs: *peers
 keywords:
   - k: modular
     why: "Everything is a module on a canvas: sequencers, synths, samplers, effects, plugins."
@@ -140,3 +145,4 @@ A free, open-source modular environment that its creator describes as a DAW with
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Bespoke is a software modular synthesizer… like a DAW in some ways" (bespokesynth.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

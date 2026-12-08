@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Usine Hollyhock"
 slug: usine-hollyhock
 developer: BrainModular
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "HH7 7.1 build 261203 (Dec 2026) is offered as a beta with a public key; the stable release on the download page is HH6 6.0 build 251117 (Nov 2025)"
 added: 2026-12-07
+differentiators:
+  - text: "Patches video, DMX lighting, lasers and sensors alongside audio and MIDI."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, vcv-rack]
+  - text: "Design your own control surfaces for live shows."
+    vs: *peers
 keywords:
   - k: modular
     why: "Patches, racks and a modular layer with 60+ ready-to-play modular racks."
@@ -136,3 +141,4 @@ A modular environment for live performance and interactive installations: patch 
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Modular software for MAC & PC. Build your own digital environment for live performances or interactive installations" (brainmodular.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: howler.js
 slug: howler-js
 developer: James Simpson and contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2023-09"
 last_update_note: "v2.2.4 (GitHub release, 19 Sep 2023); repository commits until Nov 2025. The site still shows v2.2.3"
 added: 2026-12-07
+differentiators:
+  - text: "Makes audio playback reliable across browsers, with sprites and spatial panning."
+    vs: &peers [elementary-audio, meyda, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+  - text: "Built for web apps and games rather than synthesis."
+    vs: *peers
 keywords:
   - k: high-level
     why: "One consistent API for playback, sprites, fades and spatial audio."
@@ -92,3 +97,4 @@ A small JavaScript library that makes playing audio on the web reliable across b
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it an "audio library for the modern web".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

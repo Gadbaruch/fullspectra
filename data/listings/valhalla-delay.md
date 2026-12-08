@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Valhalla Delay
 slug: valhalla-delay
 developer: Valhalla DSP
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "v3.0.5 (KVR, 27 May 2025); v3.0 added Chrome Tape and Analog modes"
 added: 2026-12-06
+differentiators:
+  - text: "Tape, BBD, digital, pitch and reverse modes, plus originals like Ghost."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "A diffusion section smears echoes into reverb."
+    vs: *peers
 keywords:
   - k: warm
     why: "Tape, BBD and 1980s digital models with wow, flutter and noise."
@@ -161,3 +166,4 @@ A delay covering tape echo (modelled on RE-201/301 behaviour), bucket brigade, e
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

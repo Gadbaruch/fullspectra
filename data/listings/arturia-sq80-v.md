@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SQ80 V"
 slug: arturia-sq80-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the Ensoniq SQ-80: sampled waves through analog filters."
+    vs: &peers [arturia-prophet-vs-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+  - text: "15 modern effects added."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Models the late-1980s Ensoniq."
@@ -129,3 +134,4 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

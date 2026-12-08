@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Learning Synths"
 slug: ableton-learning-synths
 developer: Ableton
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2022-04"
 last_update_note: "Export to Live, recording and new oscillators/filters (Ableton blog and MusicRadar, Apr 2022); no later dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Teaches synthesis with a playable synth in every lesson."
+    vs: &peers [ableton-learning-music, chrome-music-lab]
+  - text: "Sends patches to Live."
+    vs: *peers
 keywords:
   - k: educational
     why: "Step-by-step lessons on oscillators, filters, envelopes and LFOs."
@@ -117,3 +122,4 @@ A free website from Ableton that teaches synthesis by doing: short interactive l
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser synth made for learning and play, not production
 - 2026-12-07 approved by Gad ("Approve all 4")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

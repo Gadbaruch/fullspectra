@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: ACE
 slug: u-he-ace
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2024-08"
 last_update_note: "v1.4.3 (rev. 16518, 27 Aug 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "A compact, pre-wired semi-modular with a carefully chosen set of modules."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "A first step into modular synthesis; runs on Linux."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Classic semi-modular design (reviewers compare its default routing to an ARP 2600)."
@@ -123,3 +128,4 @@ used_by:
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

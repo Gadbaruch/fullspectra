@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Orca
 slug: orca
 developer: Hundred Rabbits
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "itch.io page shows 'Updated 10 days ago' on 7 Dec 2026; GitHub repo last pushed Nov 2025"
 added: 2026-12-07
+differentiators:
+  - text: "Every letter on a grid is an operator, forming sequencers you rewire while they run."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Makes no sound itself: it sends MIDI, OSC or UDP; runs even on Android and norns."
+    vs: *peers
 keywords:
   - k: experimental
     why: "An esoteric programming language: sequencers are built from letters on a grid."
@@ -121,3 +126,4 @@ A tiny programming language where every letter on a grid is an operator: some co
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a flexible livecoding environment" and "not a synthesiser".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

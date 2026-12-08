@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Valhalla Freq Echo
 slug: valhalla-freq-echo
 developer: Valhalla DSP
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2025"
 last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
+differentiators:
+  - text: "One of two free delays on this shelf: a frequency shifter with an analog echo."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Barberpole phasing and endless rising or falling echoes."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Bode-style frequency shifter in an echo loop for runaway glissandos."
@@ -126,3 +131,4 @@ Valhalla's first plugin and still free: a Bode-style frequency shifter combined 
 - 2026-12-06 community links (KVR developer forum, support, Gearspace/KVR threads) and more demos added
 - 2026-12-06 schema v9: official UI screenshots from the product page added
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

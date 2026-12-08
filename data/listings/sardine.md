@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Sardine
 slug: sardine
 developer: Raphaël Forment and contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-05"
 last_update_note: "Last release v0.4.0 (18 Jul 2023); last commits May 2025 (GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Turns the Python interpreter into a live-coding instrument."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sonic-pi, strudel, tidalcycles]
+  - text: "Choose between several built-in pattern languages."
+    vs: *peers
 keywords:
   - k: live
     why: "Turns the Python interpreter into an instrument for improvisation and algorave sets."
@@ -107,3 +112,4 @@ A Python library that turns the interpreter into a live-coding instrument. You w
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live Coding Library for Python".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

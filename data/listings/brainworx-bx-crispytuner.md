@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_crispytuner"
 slug: brainworx-bx-crispytuner
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Hard settings give the stepped robotic tuning effect."
   - k: cold
     why: "Extreme settings give a clean, mechanical, quantised pitch."
+differentiators:
+  - text: "Three ways to tune: a two-step Simple mode, an Advanced mode and a Graphical mode for drawing notes."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "A zero-latency Live mode and automatic scale detection."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -125,3 +130,4 @@ A vocal tuner with three ways in: a two-step Simple mode, an Advanced mode with 
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal: plugin-alliance.com lists it under pitch and vocal
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

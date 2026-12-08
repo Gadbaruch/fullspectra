@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_oberhausen"
 slug: brainworx-bx-oberhausen
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Based on a classic analog synth expander module."
   - k: lush
     why: "A unison mode with mid/side stereo spreads stacked voices."
+differentiators:
+  - text: "Brainworx's first instrument: a polysynth modelled on a classic analog expander module."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Adds a unison mode and Brainworx mid/side stereo processing."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -130,3 +135,4 @@ Brainworx's first virtual instrument: a polyphonic subtractive synth modelled on
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under instruments/synths/analog-style: subtractive synth modelled on classic hardware (PA: 'recreation of a legend')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

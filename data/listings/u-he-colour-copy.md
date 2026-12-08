@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Colour Copy
 slug: u-he-colour-copy
 developer: u-he
@@ -28,6 +28,11 @@ keywords:
     why: "The Dusk colour and BBD roll-off darken each repeat."
   - k: gritty
     why: "Fuzz colour and saturation control."
+differentiators:
+  - text: "A BBD delay whose Colour control morphs between five tones."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "A panic button for runaway feedback; runs on Linux."
+    vs: *peers
 tags: [emulation]
 industry_use: none found
 risk_label: none
@@ -132,3 +137,4 @@ A virtual analogue delay modelled on classic bucket-brigade (BBD) units, with a 
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under effects/delay from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.

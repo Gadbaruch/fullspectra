@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "openDAW"
 slug: opendaw
 developer: André Michelle and contributors
@@ -25,6 +25,11 @@ keywords:
     why: "Scriptable devices and WebCLAP plug-ins extend the built-in instruments and effects."
   - k: linear
     why: "A desktop-style timeline, mixer and automation in the browser."
+differentiators:
+  - text: "No install, account or tracking, and it can be self-hosted."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "Built with schools in mind; runs on iPad."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -92,3 +97,4 @@ A free, open-source DAW that runs in any modern browser, including on iPad, with
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: opendaw.org: "A complete music studio in your browser"
 - 2026-12-07 images from opendaw.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Dplug
 slug: dplug
 developer: Auburn Sounds and Dplug contributors
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-09"
 last_update_note: "v16.5.6 tag (11 Sep 2026, GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "The only framework here for the D programming language."
+    vs: &peers [ableton-link, cabbage, dpf, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+  - text: "Exports VST3, AU, AAX, CLAP, LV2 and FL Studio's native format."
+    vs: *peers
 keywords:
   - k: minimal
     why: "Pitched as lightweight, easy to set up and low maintenance."
@@ -81,3 +86,4 @@ A lightweight, open-source framework for building audio plugins in the D program
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: dplug.org calls it an "opensource lightweight audio framework" to make plug-ins.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

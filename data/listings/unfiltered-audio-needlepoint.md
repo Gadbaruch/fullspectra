@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Needlepoint"
 slug: unfiltered-audio-needlepoint
 developer: "Unfiltered Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "Subtle settings add a soft record colour."
   - k: experimental
     why: "Can be pushed far past realistic vinyl."
+differentiators:
+  - text: "Physically models the record, stylus and turntable instead of looping noise samples."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Also runs as AUv3 on iOS."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -130,3 +135,4 @@ A vinyl simulator built on physical modelling of the record, stylus and turntabl
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

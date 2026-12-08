@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Abbey Road Two: Iconic Strings"
 slug: spitfire-audio-abbey-road-two-iconic-strings
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2021-12"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A five-player string group from Abbey Road's Studio Two, recorded by Sam Okell."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "Modern and vintage mixes for pop and band records."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Recorded through Abbey Road Studio Two’s historic signal path, with a vintage mix."
@@ -130,3 +135,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: shop types Orchestras/Strings and description. Core and Professional as one listing.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Abbey Road Two: Iconic Strings captures the sounds of five of London’s top string players (V1, V2, Va, Cello, Bass) down to the tiniest detail.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

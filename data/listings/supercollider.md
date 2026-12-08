@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: SuperCollider
 slug: supercollider
 developer: SuperCollider community
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "3.14.1 (GitHub release, 24 Nov 2025); development continues on GitHub (commits Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "A real-time audio server plus its own language and editor."
+    vs: &peers [chuck, cmajor, csound, faust, mimium]
+  - text: "Its server sits under TidalCycles, Sonic Pi and others."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Build synths from unit generators and control the audio server directly."
@@ -152,3 +157,4 @@ A free platform for sound synthesis and algorithmic composition: a real-time aud
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer describes "an interpreted programming language" plus audio server for "audio synthesis and algorithmic composition".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

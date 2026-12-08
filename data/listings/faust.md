@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Faust
 slug: faust
 developer: GRAME-CNCM
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "2.95.5 (GitHub release, 28 Nov 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "A functional language that compiles signal flow into C++, WebAssembly, Rust and more."
+    vs: &peers [chuck, cmajor, csound, mimium, supercollider]
+  - text: "A browser IDE where you hear code as you type."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Describes DSP sample by sample, compiled to efficient C++ or WebAssembly."
@@ -127,3 +132,4 @@ A functional language for writing synths and effects: you describe the signal fl
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: faust.grame.fr calls it "a functional programming language for sound synthesis and audio processing".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

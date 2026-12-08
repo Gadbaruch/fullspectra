@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Chrome Music Lab"
 slug: chrome-music-lab
 developer: Google Creative Lab
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2018-02"
 last_update_note: "Song Maker added Feb 2018 (Experiments with Google); later changes not tracked"
 added: 2026-12-07
+differentiators:
+  - text: "Browser experiments that make music ideas visible, from spectrograms to Song Maker."
+    vs: &peers [ableton-learning-music, ableton-learning-synths]
+  - text: "For kids and classrooms."
+    vs: *peers
 keywords:
   - k: educational
     why: "Made to teach music through hands-on experiments; widely used by teachers."
@@ -117,3 +122,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: first_release confirmed by Google's launch post "Introducing Chrome Music Lab" (Google Developers Blog, 11 Mar 2016) and Engadget (9 Mar 2016); Engadget and CDM launch news added as mentions
 - 2026-12-07 resolved more Missing items: MusicRadar launch news added; education outlets searched
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

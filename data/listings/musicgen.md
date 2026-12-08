@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: MusicGen (AudioCraft)
 slug: musicgen
 developer: Meta (FAIR)
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "AudioCraft repo last pushed Mar 2026 (GitHub); MusicGen weights on Hugging Face last updated Nov 2023"
 added: 2026-12-07
+differentiators:
+  - text: "Generates short instrumental clips from text, and can follow a melody you give it."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, rave, spleeter, stable-audio-open, yue]
+  - text: "Model weights are non-commercial only."
+    vs: *peers
 keywords:
   - k: generative
     why: "Generates music from a text prompt, optionally steered by a hummed or played melody."
@@ -110,3 +115,4 @@ Meta's open text-to-music model, part of the AudioCraft research library. Type a
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official demo Space added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

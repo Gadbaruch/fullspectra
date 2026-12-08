@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Cmajor
 slug: cmajor
 developer: Cmajor Software
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "1.0.3209 (GitHub release, 24 Sep 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "A C-style language only for DSP, from the creator of JUCE."
+    vs: &peers [chuck, csound, faust, mimium, supercollider]
+  - text: "Hear changes instantly in VS Code or your DAW, then export to C++ or WebAssembly."
+    vs: *peers
 keywords:
   - k: low-level
     why: "A C-family language for sample-level DSP, compiled with LLVM."
@@ -120,3 +125,4 @@ A C-style language made only for audio DSP, from the creator of JUCE. You write 
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: described as a C-family programming language for audio DSP on cmajor.dev and its GitHub.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

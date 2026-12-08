@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "bx_mastering studio"
 slug: brainworx-bx-mastering-studio
 developer: "Brainworx"
@@ -25,6 +25,11 @@ keywords:
     why: "Dynamics and tone tabs let you adjust the result."
   - k: minimal
     why: "A desktop app with a short path from file to master."
+differentiators:
+  - text: "A standalone mastering app with no DAW needed."
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, fugue-machine-rubato, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-immersive-wrapper, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+  - text: "Uses the machine-guided process from Brainworx's mastering.studio service."
+    vs: *peers
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -123,3 +128,4 @@ A standalone desktop mastering app (no DAW needed) that uses the machine-guided 
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
 - 2026-12-07 filed under utilities/mastering-assistants: guided or automatic mastering (PA: 'machine-guided mastering')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 18 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of utilities (18 listings).

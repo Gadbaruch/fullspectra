@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "GarageBand"
 slug: apple-garageband
 developer: Apple
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Mac 10.4.15 (18 Nov 2026) and iOS 2.3.20 (22 Oct 2026), per App Store version history; both releases list stability fixes"
 added: 2026-12-07
+differentiators:
+  - text: "Free on Mac, iPhone and iPad, with Smart Instruments and Drummer."
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+  - text: "Projects open directly in Logic Pro."
+    vs: *peers
 keywords:
   - k: playful
     why: "Smart Instruments and touch instruments on iOS make it feel like playing, not engineering."
@@ -124,3 +129,4 @@ Apple's free music app for Mac, iPhone and iPad: record voice and instruments, p
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: apple.com calls it "a fully equipped music creation studio"; Mac and iOS covered in one listing
 - 2026-12-07 versions from App Store version histories; images are official App Store screenshots; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.

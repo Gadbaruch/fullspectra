@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Hammers"
 slug: spitfire-audio-hammers
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2021-07"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Over 1,000 cinematic drum sounds made with Charlie Clouser."
+    vs: &peers [baby-audio-tekno, native-instruments-battery, unfiltered-audio-battalion, waves-intrigger-drum-replacer, xfer-nerve]
+  - text: "Recorded in a Brutalist concrete space for sharp attack and controlled reverb."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "Explosive drums for action and horror."
@@ -106,3 +111,4 @@ Over 1,000 cinematic drum sounds across 50+ drums with Charlie Clouser (Saw, Nin
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under drum-kits (cinematic drums). release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/drums-percussion (5 listings).

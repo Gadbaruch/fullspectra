@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Fault"
 slug: unfiltered-audio-fault
 developer: "Unfiltered Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "Extreme settings break sounds apart."
   - k: spacey
     why: "Feedback through the shifter builds rising, swirling textures."
+differentiators:
+  - text: "Stereo pitch shifters with frequency modulation and LFOs, from ADT doubling to mangling."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "Presets from Richard Devine and The Crystal Method's Scott Kirkland."
+    vs: *peers
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -115,3 +120,4 @@ A pitch and time manipulator with stereo pitch shifters, frequency modulation an
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/pitch-vocal: plugin-alliance.com lists it under pitch
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

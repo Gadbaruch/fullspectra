@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Mercury"
 slug: spitfire-audio-mercury
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2022-08"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith."
+    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+  - text: "600+ textures and pads."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Hand-built acoustic sculptures."
@@ -102,3 +107,4 @@ Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith, wh
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental. release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

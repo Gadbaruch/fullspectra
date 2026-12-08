@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "riffle"
 slug: riffle
 developer: Riffle
@@ -25,6 +25,11 @@ keywords:
     why: "An infinite canvas where audio, lyrics, images, notes and embeds sit side by side."
   - k: loop-based
     why: "Tracks are built by stacking licensed samples and takes, layer by layer."
+differentiators:
+  - text: "An infinite canvas instead of a timeline: drop audio, lyrics, images and notes on a board."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "An assistant called sous chef offers ideas you can keep or discard."
+    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -101,3 +106,4 @@ A multiplayer music studio built as an infinite canvas in the browser. You drop 
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: riffle.studio: "a multiplayer music studio on your browser … record ideas, layer sounds, collaborate live, and share tracks."
 - 2026-12-07 image from riffle.studio; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

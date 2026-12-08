@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Clavinet V"
 slug: arturia-clavinet-v
 developer: Arturia
@@ -20,6 +20,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "A physically modelled Clavinet, rather than sampled."
+    vs: &peers [arturia-b-3-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+  - text: "The original's pickup and filter switches, plus amps and pedal effects."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Models the classic 1970s Clavinet."
@@ -126,3 +131,4 @@ A physically modelled Hohner Clavinet, the funky, percussive keyboard of Superst
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in the product page wording), instrument other-keys; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.

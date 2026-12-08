@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Timeless 3"
 slug: fabfilter-timeless
 developer: FabFilter
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v3.10 (installer dated April 2026); Timeless 3 launched 10 May 2021"
 added: 2026-12-07
+differentiators:
+  - text: "Behaves like real tape when you change time, or time-stretches smoothly."
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+  - text: "Up to six filters and effects inside the feedback loop; also AUv3 on iPad."
+    vs: *peers
 keywords:
   - k: warm
     why: "Vintage-sounding tape delay with analog-style filters in the feedback path."
@@ -150,3 +155,4 @@ A tape-style stereo delay that can behave like real tape (pitching when you chan
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Delay: fabfilter.com lists it as "Timeless 3 delay" under Creative
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
