@@ -162,8 +162,9 @@
     "https://www.gearnews.com/izotope-music-production-suite-5-with-neutron-4-3d-reverbs-brainworx/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "izotope-neutron-5"
   },
   {
    "name": "Noisy 2",
@@ -176,8 +177,9 @@
     "https://bedroomproducersblog.com/2026/07/24/expressive-e-noisy-2-6/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "expressive-e-noisy-2"
   },
   {
    "name": "TB-303",
@@ -190,8 +192,9 @@
     "https://bedroomproducersblog.com/2025/03/03/roland-tb-303-free/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "roland-tb-303"
   },
   {
    "name": "Moog Mariana",
@@ -204,8 +207,9 @@
     "https://bedroomproducersblog.com/2025/06/11/moog-mariana-synth-2/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "moog-mariana"
   },
   {
    "name": "Nectar 5",
@@ -218,8 +222,9 @@
     "https://www.gearnews.com/izotope-nectar-3-plus-vocal-mixing-tool-by-izotope-on-sale-for-usd-59/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "izotope-nectar-5"
   },
   {
    "name": "Falcon 2027",
