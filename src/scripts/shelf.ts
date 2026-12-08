@@ -220,12 +220,22 @@ export function initShelf(root: HTMLElement) {
     for (const r of rows) {
       const ok = matches(r.data, s);
       r.el.hidden = !ok;
-      // With Runs on set, a tool priced per platform names the price that applies there.
+      // With Runs on set, a tool priced per platform shows the price that applies there
+      // (e.g. Windows: "$199 · Desktop" instead of "From $29.99 · iPad").
       const hint = r.el.querySelector<HTMLElement>('[data-opt-hint]');
-      if (hint && r.data.opts) {
+      const priceEl = r.el.querySelector<HTMLElement>('[data-row-price]');
+      if (hint && priceEl && r.data.opts) {
+        priceEl.dataset.orig ??= priceEl.innerHTML;
         const p = priceFor(r.data, s);
-        const o = p !== r.data.price ? r.optsRaw.find((x, k) => r.data.opts![k].price === p && x.r.some((y) => s.runs.includes(y))) : undefined;
-        hint.textContent = o ? `${o.l} ${sym()}${p % 1 ? p.toFixed(2) : p}` : hint.dataset.default ?? '';
+        const k = p !== r.data.price ? r.optsRaw.findIndex((x, j) => r.data.opts![j].price === p && x.r.some((y) => s.runs.includes(y))) : -1;
+        if (k >= 0) {
+          const same = r.optsRaw.filter((x) => x.r.some((y) => s.runs.includes(y))).length > 1;
+          priceEl.textContent = `${same ? 'From ' : ''}${sym()}${p % 1 ? p.toFixed(2) : p}`;
+          hint.textContent = r.optsRaw[k].l;
+        } else {
+          priceEl.innerHTML = priceEl.dataset.orig;
+          hint.textContent = hint.dataset.default ?? '';
+        }
       }
       if (ok) shown++;
     }
