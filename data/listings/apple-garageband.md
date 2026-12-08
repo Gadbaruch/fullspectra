@@ -21,7 +21,7 @@ last_update_note: "Mac 10.4.15 (18 Nov 2026) and iOS 2.3.20 (22 Oct 2026), per A
 added: 2026-12-07
 differentiators:
   - text: "Free on Mac, iPhone and iPad, with Smart Instruments and Drummer."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
   - text: "Projects open directly in Logic Pro."
     vs: *peers
 keywords:
@@ -131,3 +131,4 @@ Apple's free music app for Mac, iPhone and iPad: record voice and instruments, p
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).

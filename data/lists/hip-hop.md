@@ -16,6 +16,8 @@ sections:
         why: "A model of E-mu's 1980s 8-bit sampler with analog filters. Load your own samples to get its dusty, lo-fi grain."
       - tool: native-instruments-battery
         why: "A drum sampler with seven sample modes, including classic sampler and groovebox emulations, plus tape saturation and Transient Master on every cell."
+      - tool: serato-studio
+        why: "Beat-making DAW from the Serato DJ makers: pull a track from your crates, split it into stems and chop it."
   - heading: Vinyl and old-sampler colour
     picks:
       - tool: unfiltered-audio-needlepoint

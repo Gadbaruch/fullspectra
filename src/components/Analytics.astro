@@ -1,0 +1,42 @@
+---
+// Visitor analytics (PostHog, cookieless; see src/config.ts). Rendered only when PUBLIC_POSTHOG_KEY is set.
+// fsTrack() queues events at once; PostHog itself loads from our own bundle once the page is idle,
+// so it never competes with the page for the first paint.
+---
+<script is:inline>
+  window.fsTrack = function (name, props) { (window.fsQ = window.fsQ || []).push([name, props]); };
+  // Clicks out to developers, stores and demos: the closest thing we have to "this page helped".
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-out]');
+    if (!a) return;
+    var host = ''; try { host = new URL(a.href).host.replace(/^www\./, ''); } catch (x) {}
+    fsTrack('Outbound', { kind: a.dataset.out, slug: a.dataset.slug || '', host: host });
+  }, true);
+</script>
+<script>
+  import { POSTHOG_KEY, POSTHOG_HOST } from '../config';
+  type Ev = [string, Record<string, unknown> | undefined];
+  const w = window as unknown as { fsQ?: Ev[]; fsTrack: (n: string, p?: Record<string, unknown>) => void };
+  const start = async () => {
+    const { default: posthog } = await import('posthog-js');
+    posthog.init(POSTHOG_KEY!, {
+      api_host: POSTHOG_HOST,
+      cookieless_mode: 'always', // nothing in cookies or local/session storage
+      persistence: 'memory',     // belt and braces: if the mode is off, still nothing stored
+      person_profiles: 'identified_only', // we never identify anyone
+      autocapture: false,        // only our own few events: stays well inside the free tier
+      capture_pageview: true,
+      capture_pageleave: false,
+      request_batching: false,   // send each event at once: pages are separate loads, a batch would be lost on navigation
+      disable_session_recording: true,
+      disable_surveys: true,
+      advanced_disable_feature_flags: true,
+    });
+    const send = (n: string, p?: Record<string, unknown>) => { try { posthog.capture(n, p); } catch {} };
+    for (const [n, p] of w.fsQ ?? []) send(n, p);
+    w.fsQ = [];
+    w.fsTrack = send;
+  };
+  const idle = (window as any).requestIdleCallback ?? ((f: () => void) => setTimeout(f, 1500));
+  if (document.readyState === 'complete') idle(start); else addEventListener('load', () => idle(start), { once: true });
+</script>

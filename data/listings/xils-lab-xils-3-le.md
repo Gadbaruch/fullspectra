@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the EMS VCS3 (Synthi) with its pin-matrix patching and the EMS 256 analogue sequencer."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-4, roland-system-100, synthvr]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-4]
   - text: "Input modules (gate, envelope follower, pitch tracker) let it run as an effect on audio as well as an instrument."
     vs: *peers
   - text: "The light edition of XILS 3: one synth, one filter and 140 presets, sold at a low price."
@@ -106,3 +106,5 @@ A low-priced recreation of the EMS VCS3 (Synthi) and its 256 analogue sequencer:
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a matrix-patched VCS3 recreation.
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).

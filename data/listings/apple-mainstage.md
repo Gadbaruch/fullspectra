@@ -19,7 +19,7 @@ last_update_note: "MainStage 5.0 (18 Nov 2026, Mac App Store)"
 added: 2026-12-07
 differentiators:
   - text: "Plays Logic's instruments and effects live, organised as concerts of patches."
-    vs: &peers [audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+    vs: &peers [audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
   - text: "Mac only and low-priced, with backing tracks."
     vs: *peers
 keywords:
@@ -87,3 +87,4 @@ Apple's app for playing Logic's instruments and effects live on a Mac. You build
 - 2026-12-07 images from the Mac App Store listing; demo oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).

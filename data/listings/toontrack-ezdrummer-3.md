@@ -1,33 +1,36 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "EZdrummer 3"
 slug: toontrack-ezdrummer-3
 developer: Toontrack
-developer_note: "Swedish maker of drum, bass and keys software (EZ line, Superior Drummer); says it has worked by the same philosophy since 1999 (toontrack.com/our-story)"
+developer_note: "Swedish maker of drum software (EZdrummer, Superior Drummer) and the EZkeys, EZbass and EZmix lines"
 category: instruments/drums-percussion/drum-kits
-instrument: [percussion]
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.13 or later, Intel or Apple silicon · 64-bit Windows 10 or newer · 4 GB RAM (8 GB recommended) · 18 GB disk space plus 18 GB for the download"
+platforms_note: "macOS 10.13+ (Intel and Apple silicon), Windows 10+ 64-bit · 4 GB RAM (8 GB recommended) · 18 GB disk space · standalone included"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 179
+price_eur: 179
 price_model: paid
-price_note: "$179 regular, $99 upgrade from any earlier EZdrummer (toontrack.com, 7 Dec 2026; on sale that day at $134 and $74). 10-day free trial. Prices shown in US dollars; no official euro price seen."
+price_note: "€179 list price on toontrack.com (8 Dec 2026, shown on sale at €134) · upgrade from any earlier EZdrummer €99 · free 10-day fully functional trial · USD list $179 inferred: the page's structured data gives the same USD and EUR sale price ($134 / €134), so the regular USD price matches the euro one"
 difficulty: beginner
-difficulty_reason: "Made for songwriters: Bandmate and Tap2Find suggest grooves and Song Creator builds a full drum track; the Grid Editor is there for detailed editing."
+difficulty_reason: "Made for songwriters: pick a kit, drag in grooves or let Bandmate suggest them; mixing presets are ready to use."
 first_release: "2022-05"
 first_release_confidence: high
-last_update: "2025-11"
-last_update_note: "v3.1.2, 11 Nov 2025 (Toontrack release notes). Launched 3 May 2022 (MusicRadar launch news)."
-added: 2026-12-07
+last_update: "2022-05"
+last_update_note: "current version 3.1.2 per KVR Audio; its release date not found"
+added: 2026-12-08
+differentiators:
+  - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5]
+  - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
+    vs: *peers
 keywords:
   - k: realistic
-    why: "Seven acoustic kits recorded in three rooms at Hansa Studios, Berlin, by engineer Michael Ilbert."
+    why: "Multi-sampled acoustic kits recorded at Hansa Studios."
   - k: loop-based
-    why: "Built around a library of 2,500+ grooves and fills played by drummers, arranged into song parts."
+    why: "Built around a library of drum grooves and fills."
   - k: automatic
-    why: "Bandmate suggests grooves from your audio or MIDI riff, and Song Creator turns a groove into a full song track."
-  - k: live
-    why: "E-drum presets, velocity response and hi-hat settings to play it from an electronic kit."
+    why: "Bandmate and Song Creator write drum parts for you."
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -35,119 +38,113 @@ status: approved
 backfill_review: none
 curator: Gad
 approved_by: [claude]
-approved_on: 2026-12-07
+approved_on: 2026-12-08
 url: https://www.toontrack.com/product/ezdrummer-3/
 stores: []
 links:
-  - label: "Developer"
+  - label: Developer
     url: https://www.toontrack.com/product/ezdrummer-3/
-  - label: "Release notes"
-    url: https://www.toontrack.com/release-notes/ezdrummer-3/
+  - label: Forum
+    url: https://www.toontrack.com/forums/
 images:
-  - src: /images/tools/toontrack-ezdrummer-3/ui-1.webp
-    alt: "EZdrummer 3 with the Main Room kit, the drums and mixer preset menu open, and the Song Creator track of groove blocks below"
+  - src: /images/tools/toontrack-ezdrummer-3/drums.webp
+    alt: "EZdrummer 3 Drums view: the Main Room kit with the Song Track of verse and chorus grooves below"
     source: "Image: Toontrack"
-    permission: "official site, https://www.toontrack.com/product/ezdrummer-3/ (preset menu image), downloaded 2026-12-07"
-  - src: /images/tools/toontrack-ezdrummer-3/ui-2.webp
-    alt: "EZdrummer 3 with the Bright Room kit and the Toontrack preset submenu (hard and heavy, big and solid, subtle and acoustic)"
+    permission: "official product page, https://www.toontrack.com/product/ezdrummer-3/ (2EZdrummer3_MainRoom_looks.jpg), downloaded 2026-12-08"
+  - src: /images/tools/toontrack-ezdrummer-3/grooves.webp
+    alt: "EZdrummer 3 Grooves browser with genre and play-style filters, Tap2Find and the MIDI drop zone"
     source: "Image: Toontrack"
-    permission: "official site, https://www.toontrack.com/product/ezdrummer-3/ (preset menu image), downloaded 2026-12-07"
+    permission: "official product page, https://www.toontrack.com/product/ezdrummer-3/ (4EZdrummer3_Grooves_looks.jpg), downloaded 2026-12-08"
+  - src: /images/tools/toontrack-ezdrummer-3/grid-editor.webp
+    alt: "EZdrummer 3 Grid Editor with drum rows, humanize, swing and velocity lanes"
+    source: "Image: Toontrack"
+    permission: "official product page, https://www.toontrack.com/product/ezdrummer-3/ (5EZdrummer3_GridEditor_looks.jpg), downloaded 2026-12-08"
 demos:
-  - title: "EZdrummer 3 – Drum Software for Songwriters"
-    youtube_id: "yhD6Eu5XDyY"
+  - title: "EZdrummer 3: Bandmate"
+    youtube_id: "11WubIRUSbI"
     source: "Toontrack (YouTube)"
     official: true
-  - title: "EZdrummer 3 – The Core Sound Library"
-    youtube_id: "MHpoflr3OVo"
+  - title: "EZdrummer 3: E-drums"
+    youtube_id: "G3tdAYqRaX8"
     source: "Toontrack (YouTube)"
     official: true
-  - title: "EZdrummer 3 – Create Grooves for Your Songs"
-    youtube_id: "ZmB2W3FLyJI"
-    source: "Toontrack (YouTube)"
-    official: true
-  - title: "Toontrack EZDrummer 3 Review ✔"
-    youtube_id: "dR2QoQveYjM"
-    source: "Audio Tech TV (YouTube)"
-    official: false
-  - title: "EZdrummer 3 Review-  Part 1"
-    youtube_id: "S80IZW2uuNc"
-    source: "Todd Dow (YouTube)"
-    official: false
   - title: "The EZ Guide to EZdrummer 3"
     youtube_id: "ua4XUujoRT4"
     source: "Shootie School (YouTube)"
     official: false
-  - title: "All About EZdrummer 3 including Song Creator and the New Bandmate and Grid Editor Features!"
-    youtube_id: "3ZYqc4Hn3ZU"
-    source: "Producer Dan (YouTube)"
+  - title: "EZ Drummer 3 Bandmate A-Z in 10 Minutes"
+    youtube_id: "4dyg8cSs1aA"
+    source: "Shootie School (YouTube)"
     official: false
+  - title: "Toontrack EZDrummer 3 Review"
+    youtube_id: "dR2QoQveYjM"
+    source: "Audio Tech TV (YouTube)"
+    official: false
+  - title: "Toontrack EZdrummer 3 - The Perfect Part"
+    youtube_id: "Er2E1kRJ_xQ"
+    source: "Production Expert (YouTube)"
+    official: false
+    kind: short
 mentions:
   - outlet: "Sound On Sound"
     title: "Toontrack EZdrummer 3"
     url: https://www.soundonsound.com/reviews/toontrack-ezdrummer-3
     date: "2022-06"
-    note: "Review by John Walden: Hansa kits fit for commercial work, Bandmate for non-drummers, and Superior Drummer's Grid Editor brought in."
+    note: "Review (John Walden)."
   - outlet: "MusicRadar"
     title: "Toontrack EZdrummer 3 review"
     url: https://www.musicradar.com/reviews/toontrack-ezdrummer-3
     date: "2022-06"
-    note: "Computer Music review: realistic kits that sound distinct across the three rooms; the update 'seals the deal'."
-  - outlet: "Sound On Sound"
-    title: "2022 Gear Of The Year!"
-    url: https://www.soundonsound.com/reviews/2022-gear-year
-    date: "2022-11"
-    note: "John Walden's pick: the Song Track, Song Creator and Grid Editor let you build a whole drum part inside EZdrummer."
-  - outlet: "MusicRadar"
-    title: "Toontrack EZdrummer 3 launched"
-    url: https://www.musicradar.com/news/toontrack-ezdrummer-3-launched
-    date: "2022-04"
-    note: "Announcement: release on 3 May 2022 for PC and Mac, with upgrade pricing for EZdrummer 2 owners."
+    note: "Review (Computer Music)."
+  - outlet: "gearnews"
+    title: "EZdrummer 3: Toontrack launches major update"
+    url: https://www.gearnews.com/ezdrummer-3-toontrack-delivers-an-update-from-the-ground-up/
+    date: "2022-05"
+    note: "Launch news."
 community:
   places:
     - type: Forum
       status: official
       url: https://www.toontrack.com/forums/
-      note: "Toontrack forum, linked in the site menu"
-    - type: Support
-      status: official
-      url: https://www.toontrack.com/release-notes/ezdrummer-3/
-      note: "release notes; FAQ / contact support is linked from the same menu"
+      note: "Toontrack forums, with an EZdrummer Line board"
     - type: Discord
       status: none-found
-      note: "no Discord link on toontrack.com (7 Dec 2026)"
+      note: "no Discord link on toontrack.com (8 Dec 2026)"
+    - type: Subreddit
+      status: none-found
   channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@toontrack
-    - label: "Instagram"
+    - label: YouTube
+      url: https://youtube.com/toontrack
+    - label: Instagram
       url: https://instagram.com/toontrack
-    - label: "TikTok"
+    - label: TikTok
       url: https://www.tiktok.com/@toontrackmusic
-    - label: "Facebook"
+    - label: Facebook
       url: https://www.facebook.com/toontrack
-    - label: "X"
+    - label: X
       url: https://x.com/toontrack
 used_by: []
-used_by_note: "No sourced use of EZdrummer 3 found (searched 7 Dec 2026: Sound On Sound, MusicRadar, MusicTech, Mix via search). Michael Ilbert recorded the core library; that makes him its maker, not a user."
+used_by_note: "No sourced use of EZdrummer 3 found (searched 8 Dec 2026). Sound On Sound pieces mention earlier EZdrummer versions only; Michael Ilbert recorded the library and isn't counted as a user."
 ---
 
 ## Summary
-A drum instrument for songwriters: seven acoustic kits recorded at Hansa Studios in Berlin, a large library of played grooves, and tools that find and arrange drum parts for you. Drop in a riff and Bandmate suggests matching grooves; tap a rhythm and Tap2Find searches for it; Song Creator turns one groove into a full song track you can refine in the Grid Editor. It suits writers and producers who aren't drummers but want believable acoustic drums quickly, and e-kit players.
+Toontrack's drum instrument for songwriters: seven acoustic kits recorded at Hansa Studios in Berlin, a library of 2,500+ MIDI grooves and fills, and tools that build the drum part for you. Bandmate suggests grooves from audio or MIDI you drop in, Tap2Find searches by a rhythm you tap, and Song Creator and the Song Track turn a groove into a full arrangement you can edit in the built-in Grid Editor. Runs as a plug-in or standalone and works with e-drum kits.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- songwriting → not on the Feels list (Toontrack's own positioning: "Virtual drum software for songwriters")
-- versatile → not on the Feels list (kits "from mellow and acoustic to bright, loud hard and heavy")
+(none)
 
 ## Missing / to check
-- Images: two partial interface crops (kit view plus preset menu) from Toontrack's product page. The page's full-interface image is a photo with a person and a laptop, so it wasn't used; a full-window screenshot from Toontrack's press area would be better.
-- Used by, version unclear (not counted): Andy Sneap programmed demo drums for Judas Priest's Invincible Shield in "Toontrack's EZdrummer and Superior Drummer" (Sound On Sound Inside Track); Dave Lockwood used "EZdrummer" in SOS "Man vs Drum Machine". Neither names version 3.
-- Mentions: MusicTech's launch guide and buyer's guide seen only as search results (musictech.com not reachable). Gearnews launch news not tried.
-- Reddit: not searchable from this session; sentiment not recorded.
-- Equipboard: not checked.
-- Toontrack's head office city isn't stated on the Our Story page; not recorded.
-- Filed in Drum kits (sampled acoustic kits). `instrument: [percussion]` set as a judgement call.
-- Conflict of interest: none found.
+- USD list price: toontrack.com showed only EUR from here. Press at launch gave $179 (Sound On Sound, MusicTech search result); confirm on the US store.
+- Last update: KVR lists version 3.1.2 with no date; Toontrack release notes not read.
+- Mentions: MusicTech's AD2 vs EZD3 vs SD3 guide returned 403 to fetch; not used.
+- Used by: searched Sound On Sound, MusicRadar, MusicTech, Mix (8 Dec 2026). Only pre-v3 EZdrummer mentions found. Equipboard not checked.
+- Subreddit: none dedicated found; not searched in depth.
+- Differentiators: Bandmate and Song Creator also may exist in Superior Drummer 3 updates; worded as plain traits, not "only". Re-check against the parallel SD3 listing.
+- Song Creator wording ("intro, verse and chorus parts") from the official screenshots and Sound On Sound review; confirm.
 
 ## History
-- 2026-12-07 created and published by agent, requested by Gad (batch 3, thin shelves). Filed under Drum kits: Toontrack calls it an "award-winning drum VST with 7 kits, mix-ready presets, MIDI grooves and powerful songwriting tools". Facts from toontrack.com (product page incl. system requirements and FAQ, release notes, Our Story), MusicRadar and Sound On Sound pages read directly, and YouTube oEmbed for every demo.
+- 2026-12-08 run lead: merged the Bandmate and Song Creator differentiators into one that names Superior Drummer 3 as sharing both (toontrack.com's SD3 page lists them).
+- 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under drum-kits: Toontrack calls it a virtual drum plugin with seven kits and MIDI grooves.
+- 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).

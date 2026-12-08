@@ -21,7 +21,7 @@ last_update_note: "v3.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only ARP 2600 here, a pre-wired semi-modular that plays without cables."
-    vs: &peers [arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "Arturia adds extra modules."
     vs: *peers
 keywords:
@@ -141,3 +141,5 @@ A software ARP 2600, the 1970s semi-modular synth behind R2-D2's voice and a lot
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).

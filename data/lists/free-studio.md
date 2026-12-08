@@ -20,6 +20,8 @@ sections:
         why: "A free, classic-sounding virtual analogue synth from u-he: two oscillators, a twin filter related to an early Diva and loopable envelopes on one panel."
       - tool: dexed
         why: "Free and open source: a close model of the Yamaha DX7 that loads original DX7 patches, for FM electric pianos, bells and basses."
+      - tool: cherry-audio-synthesizer-expander-module
+        why: "Free model of Oberheim's 1974 SEM, with its low-pass-to-high-pass multimode filter."
   - heading: Sounds
     picks:
       - tool: spitfire-audio-labs

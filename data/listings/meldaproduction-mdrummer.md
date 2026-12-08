@@ -27,7 +27,7 @@ keywords:
     why: "MIDI commands tell it to play intro, groove or fills, so it can follow and jam with a player."
 differentiators:
   - text: "Each drum stacks layers from several engines (MultiSampler, Sampler, Scratcher, SubSampleSynth, Synthesizer4NN), so kits can mix samples and synthesis."
-    vs: &peers [bfd-drums-bfd3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
+    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
   - text: "A rhythm generator builds a full rhythm with fills from one loop, and its rhythms span styles from salsa and rumba to metal in 11/4."
     vs: *peers
   - text: "Included in MeldaProduction's subscription with the company's other 120-odd plug-ins, as well as sold outright."

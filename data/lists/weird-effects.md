@@ -30,10 +30,14 @@ sections:
         why: "Works on thousands of frequency bands at once: freeze, shift and smear different parts of a sound separately."
       - tool: unfiltered-audio-fault
         why: "Stereo pitch shifters with FM and LFOs. Subtle doubling at one end, unrecognisable at the other."
+      - tool: zynaptiq-wormhole
+        why: "Chains spectral warping, pitch and frequency shifting and two reverbs, then can morph the result with the dry sound: alien voices and sci-fi drones."
   - heading: Distortion
     picks:
       - tool: izotope-trash
         why: "Blends two of 60 distortion curves, then runs them through 600+ impulse responses. Distortion that also changes the space and body of a sound."
+      - tool: newfangled-audio-obliterate
+        why: "Free, born from a filter bug: extreme distortions, noise and a tuned reverb between two filters."
   - heading: Build your own
     picks:
       - tool: unfiltered-audio-byome

@@ -10,6 +10,8 @@ sections:
     picks:
       - tool: ableton-learning-synths
         why: "Short browser lessons on oscillators, filters, envelopes and LFOs, each with a synth to play. Free, no account, works on a phone."
+      - tool: psorvia-fm
+        why: "A free six-operator FM synth with a learning mode and short lessons that explain each step."
   - heading: One page, nothing hidden
     picks:
       - tool: u-he-podolski
@@ -18,6 +20,8 @@ sections:
         why: "One oscillator, one self-oscillating filter, one envelope and an LFO, all on one page. FabFilter's first plugin, suited to learning how subtractive synthesis works."
       - tool: u-he-tyrelln6
         why: "Free: two oscillators, noise, a ring modulator, a twin filter and loopable envelopes on one panel. The next step after a single oscillator."
+      - tool: cherry-audio-synthesizer-expander-module
+        why: "Free model of Oberheim's SEM: two oscillators, one filter and two envelopes on one small panel."
   - heading: Follow the signal
     picks:
       - tool: korg-arp-2600

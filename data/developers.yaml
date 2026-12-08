@@ -65,6 +65,14 @@ adptr-audio:
   about: Plugin developer; sold through Plugin Alliance and its own site.
   checked: false
 
+air-music-technology:
+  name: AIR Music Technology
+  site: https://www.airmusictech.com/
+  kind: company
+  about: inMusic's plug-in maker, behind Hybrid, Vacuum, Loom and the instruments bundled with Pro Tools.
+  checked: false
+  source: https://www.airmusictech.com/
+
 alex-mclean-and-tidalcycles-contributors:
   name: Alex McLean and TidalCycles contributors
   site: https://tidalcycles.org/
@@ -2023,8 +2031,8 @@ steven-slate-drums:
   checked: false
   source: https://stevenslatedrums.com/ssd5
 
-bfd-drums:
-  name: BFD Drums
+bfd:
+  name: BFD
   site: https://www.bfddrums.com/
   kind: company
   about: "Drum software brand started by FXpansion, acquired by inMusic in 2020; makes BFD3 and the free BFD Player."
@@ -2295,14 +2303,6 @@ ujam:
   about: "Style-based virtual players (drummers, bassists) and Beatmaker drum plug-ins."
   checked: false
   source: https://www.ujam.com/drummer/deep/
-
-air-music-technology:
-  name: AIR Music Technology
-  site: https://www.airmusictech.com/
-  kind: company
-  about: "Instrument and effect plug-ins that began as Avid Pro Tools' Creative Collection."
-  checked: false
-  source: https://www.airmusictech.com/virtual-instruments/loom-ii/
 
 u-i-software:
   name: U&I Software
@@ -2803,3 +2803,195 @@ expert-sleepers:
   about: "Maker of Eurorack modules (disting, ES-9) and plug-ins such as Augustus Loop."
   checked: false
   source: https://www.expert-sleepers.co.uk/augustusloop.html
+
+minimal-audio:
+  name: Minimal Audio
+  site: https://www.minimal.audio/
+  kind: company
+  about: US plugin maker behind Current, Rift, Cluster Delay, Lucid and Evoke.
+  checked: false
+  source: https://www.minimal.audio/products/lucid
+
+zplane:
+  name: zplane
+  site: https://products.zplane.de/
+  kind: company
+  about: Berlin audio technology company behind élastique time-stretching and the PEEL and RETUNE plugins.
+  checked: false
+  source: https://products.zplane.de/products/peel-stems/
+
+relab-development:
+  name: Relab Development
+  site: https://relabdevelopment.com/
+  kind: company
+  about: Danish plugin maker of hardware-accurate reverbs (LX480, REV6000, Q82) and dynamics.
+  checked: false
+  source: https://relabdevelopment.com/product/relab-176/
+
+future-audio-workshop:
+  name: Future Audio Workshop
+  site: https://www.futureaudioworkshop.com/
+  kind: company
+  about: Plugin maker behind SubLab, SubLab XL and Circle².
+  checked: false
+  source: https://www.futureaudioworkshop.com/sublab
+
+dj-studio:
+  name: DJ.Studio
+  site: https://dj.studio/
+  kind: company
+  about: Company behind DJ.Studio, a timeline-based workstation for DJ mixes, mashups and radio shows.
+  checked: false
+  source: https://dj.studio/
+
+physical-audio:
+  name: Physical Audio
+  site: https://www.physicalaudio.co.uk/
+  kind: company
+  about: UK maker of physical modelling instruments and reverbs (Preparation, Modus, Tetrad) from Edinburgh University research.
+  checked: false
+  source: https://www.physicalaudio.co.uk/preparation
+
+audiothing:
+  name: AudioThing
+  site: https://www.audiothing.net/
+  kind: company
+  about: Italian plugin maker of characterful effects and instruments, several made with Hainbach.
+  checked: false
+  source: https://www.audiothing.net/instruments/noises/
+
+bleass:
+  name: BLEASS
+  site: https://www.bleass.com/
+  kind: company
+  about: French developer of synths and effects for desktop and iOS.
+  checked: false
+  source: https://www.bleass.com/dragonfly/
+
+serato:
+  name: Serato
+  site: https://serato.com/
+  kind: company
+  about: New Zealand maker of Serato DJ and the Serato Studio beat-making DAW.
+  checked: false
+  source: https://serato.com/studio
+
+the-usual-suspects:
+  name: The Usual Suspects
+  site: https://theusualsuspects.io/
+  kind: open-source
+  about: Open-source group emulating classic synths at chip level (Osirus, OsTIrus, Jade).
+  checked: false
+  source: https://theusualsuspects.io/downloads/jade
+
+arctone-systems:
+  name: Arctone Systems
+  site: https://arctone.studio/
+  kind: company
+  about: Software company behind arctone.studio, a layering plugin host for Mac and Windows.
+  checked: false
+  source: https://arctone.studio/
+
+newfangled-audio:
+  name: Newfangled Audio
+  site: https://www.newfangledaudio.com/
+  kind: company
+  about: Plugin brand of DSP designer Dan Gillespie (EQuivocate, Elevate, Saturate, Obliterate), sold with Eventide.
+  checked: false
+  source: https://www.newfangledaudio.com/
+
+rastislav-durica:
+  name: Rastislav Durica
+  site: https://paintiano.app/
+  kind: indie
+  about: Independent developer of Paintiano, a music-to-painting app.
+  checked: false
+  source: https://www.synthtopia.com/content/2026/12/07/paintiano-turns-music-into-paintings-and-photos-into-music/
+
+dystopian-waves:
+  name: Dystopian Waves
+  site: https://dystopianwaves.gumroad.com/
+  kind: indie
+  about: Independent developer of MIDI and rhythm plugins, including the KRUSIS drum generator.
+  checked: false
+  source: https://dystopianwaves.gumroad.com/l/pkrusis
+
+octav0asis:
+  name: Octav0asis
+  site: https://firstcircuit.octavoasis.com/
+  kind: indie
+  about: One-person label of Hungarian developer Péter Kamocsai, maker of the First Circuit groovebox plugin.
+  checked: false
+  source: https://firstcircuit.octavoasis.com/
+
+petit-souris:
+  name: Petit Souris
+  site: https://psorvia.io/
+  kind: indie
+  about: Developer of the PSOrvia audio framework and its free plugins, including PSOrvia FM.
+  checked: false
+  source: https://psorvia.io/plugins/psorvia-fm
+
+warsaw-wave:
+  name: Warsaw Wave
+  site: https://warsaw-wave.com/
+  kind: indie
+  about: Small Polish team behind the Revolt Patchable Synth for Mac, Windows and Linux.
+  checked: false
+  source: https://warsaw-wave.com/
+
+the-crow-hill-company:
+  name: The Crow Hill Company
+  site: https://thecrowhillcompany.com/
+  kind: company
+  about: UK sample library company of composer Christian Henson, known for free and low-cost libraries and the GUM General MIDI project.
+  checked: false
+  source: https://thecrowhillcompany.com/gum/
+
+smokestack-sounds:
+  name: Smokestack Sounds
+  site: https://smokestacksounds.com/
+  kind: indie
+  about: Small sample instrument maker behind Cloud Guitar and Snapshot Piano.
+  checked: false
+  source: https://smokestacksounds.com/products/snapshot-piano
+
+ebbandflow:
+  name: ebbandflow
+  site: https://ebbandflow.audio/
+  kind: company
+  about: Sample instrument maker behind LANES, deFORM, deCADE and Hallowed Bells.
+  checked: false
+  source: https://ebbandflow.audio/products/lanes
+
+gothic-instruments:
+  name: Gothic Instruments
+  site: https://gothicinstruments.com/
+  kind: company
+  about: Instrument line of trailer-music label Gothic Storm, maker of DRONAR.
+  checked: false
+  source: https://gothicinstruments.com/prelaunch/dronar/
+
+luma-audio:
+  name: Luma Audio
+  site: https://luma.audio/
+  kind: startup
+  about: Plugin maker behind the luma texture instrument and the luma fx effect.
+  checked: false
+  source: https://luma.audio/plugins/luma-fx
+
+eventide:
+  name: Eventide
+  site: https://www.eventideaudio.com/
+  kind: company
+  about: New Jersey effects company founded in 1971, maker of the H910 and H3000 Harmonizers and the H9 and plugin effects.
+  checked: false
+  source: https://www.eventideaudio.com/
+
+sugar-bytes:
+  name: Sugar Bytes
+  site: https://www.sugar-bytes.de/
+  kind: company
+  about: Berlin plugin maker of creative effects and instruments such as Effectrix, Turnado and DrumComputer.
+  checked: false
+  source: https://www.sugar-bytes.de/drumcomputer

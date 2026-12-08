@@ -14,6 +14,8 @@ sections:
         why: "A drum machine mixing synthesized and sampled voices, with per-voice modulation. The developer aims it at trap."
       - tool: image-line-fl-studio
         why: "Pattern-based beatmaking in the Channel Rack and piano roll. Metro Boomin uses it as his main program when not on the MPC, per his engineer (SOS Inside Track)."
+      - tool: dystopian-waves-krusis
+        why: "Generates trap and drill drum patterns with fills and stutters, then drags them into your DAW."
   - heading: The 808
     picks:
       - tool: soundtoys-decapitator
@@ -22,6 +24,8 @@ sections:
         why: "A hybrid compressor with a punch control and tempo-synced release. Brockhampton's mix team put it on the 808 on 'Weight' (SOS Inside Track)."
       - tool: waves-maxxbass
         why: "Adds harmonics so the low end is heard even on small speakers. David Pensado used it on the bass and 808 kick of Pussycat Dolls' 'Beep' (SOS)."
+      - tool: future-audio-workshop-sublab
+        why: "Built only for 808 subs: synth, sampler and a psychoacoustic sub oscillator layered, with distortion and compression built in."
   - heading: Vocals
     picks:
       - tool: waves-tune-real-time

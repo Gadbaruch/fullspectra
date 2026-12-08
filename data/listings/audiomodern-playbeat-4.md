@@ -22,7 +22,7 @@ last_update_note: "4.2.2 on the App Store (8 Jun 2026) and on KVR for desktop; 4
 added: 2026-12-08
 differentiators:
   - text: "Generates whole drum patterns and kits from up to three chosen genres; Infinity mode writes a new pattern on every loop."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "The only one here with a standalone app on both Windows and iPad: VST3, AU, AAX and standalone on desktop, AUv3 and standalone on iPad, with packs moving between them."
     vs: *peers
   - text: "Doubles as a MIDI generator: its eight sequencers can drive other plugins or hardware, with a MIDI FX version for Logic and AUv3 MIDI FX on iPad."
@@ -165,3 +165,4 @@ A drum pattern generator and sample player. Press the big button and it builds a
 - 2026-12-08 free edition checked: Playbeat Lite was a 2022 Plugin Boutique / magazine giveaway of a cut-down Playbeat 3, not a current edition; desktop has an unlimited trial with saving, import and MIDI out disabled; iPad is a free download unlocked by a $29.99 in-app purchase. Priced as paid with a desktop / iPad `prices` list
 - 2026-12-08 demos oEmbed-checked; images from the App Store page (cropped to the iPad screen)
 - 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; d2 reworded: KORG Gadget 3 also runs on Windows and iPad, but on Windows only as plug-ins, so the claim now names the standalone app (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Unknown: Xfer publishes no changelog. Screenshot file names s
 added: 2026-12-07
 differentiators:
   - text: "Draw an LFO curve for volume, filter or pan, mostly used for sidechain pumping without a kick."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, minimal-audio-ripple-phaser, roland-juno-60-chorus, bleass-dragonfly]
   - text: "Switch between 12 graphs by MIDI note, or send the curve out as MIDI CC."
     vs: *peers
 keywords:
@@ -116,3 +116,5 @@ A drawable LFO that shapes volume, filter cutoff, resonance and pan in time with
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).

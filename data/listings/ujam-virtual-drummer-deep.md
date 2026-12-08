@@ -21,9 +21,9 @@ last_update_note: "No version history read; the requirements list macOS 26 Tahoe
 added: 2026-12-08
 differentiators:
   - text: Plays soul and funk drumming in the style of the 1960s and 70s, from 30 styles and 690 patterns triggered by holding keys.
-    vs: [bfd-drums-bfd3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
+    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
   - text: Its styles share names with UJAM's Virtual Bassist DANDY, so picking the same style in both gives matching bass and drum parts.
-    vs: [bfd-drums-bfd3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
+    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
 keywords:
   - k: funky
     why: "Built on soul and funk drumming, with styles for groovy genres as well as pop and rock."

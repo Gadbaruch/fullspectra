@@ -14,7 +14,7 @@ desktop app's **Scheduled** tasks. Five tasks (plus "Fix Fullspectra flags"), on
 **How it improves itself.** Every night the audit's *critic* re-reviews 8 random listings with
 fresh eyes and logs each error and the rule that should have caught it (`state/critic.jsonl`).
 `npm run scorecard` measures coverage, depth and trust from the content (`reports/scorecard/`).
-`npm run usage` reads visitor analytics (Plausible; off until set up) into `~/.fullspectra/usage/`,
+`npm run usage` reads visitor analytics (PostHog, cookieless, free tier; off until set up) into `~/.fullspectra/usage/`,
 outside the public repo. Retro turns those into rule changes, each recorded in
 `state/rule-ledger.json` with a metric and a review date, so changes that don't help get reverted.
 Retro may change playbooks, the listing skill's steps and code checks; changes to CLAUDE.md, the

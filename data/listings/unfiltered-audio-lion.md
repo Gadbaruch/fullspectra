@@ -27,7 +27,7 @@ keywords:
     why: "Deep modulation for moving sounds."
 differentiators:
   - text: "Two oscillators that each switch between 26 modes, from FM to microsound."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, rob-papen-blade-2, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, psorvia-fm, rob-papen-blade-2, waves-flow-motion-fm-synth]
   - text: "BYOME's 40-plus effects built in."
     vs: *peers
 tags: [experimental]
@@ -124,3 +124,6 @@ A synth with two oscillators that each switch between 26 modes (FM, subtractive 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).

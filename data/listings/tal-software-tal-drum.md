@@ -20,11 +20,11 @@ last_update_note: "4.2.0 on 4 Dec 2026 (changelog on the product page); public b
 added: 2026-12-08
 differentiators:
   - text: Unlike the others on this shelf, it runs on Linux as well as macOS and Windows, and comes as a CLAP plug-in.
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: A lo-fi resampler lowers its internal sample rate and bit depth, next to a 'Vintage AK4I Cycle' time-stretch mode for drum loops.
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: Loads Battery 4 kits and REX (rx2) loop files, and slices loops onto pads with BPM detection.
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
 keywords:
   - k: lo-fi
     why: "Built-in lo-fi effects change the internal sample rate and bit depth, and TAL pitches it as a 'lo-fi resampler'."

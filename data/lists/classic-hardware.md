@@ -22,12 +22,18 @@ sections:
         why: "The 1974 Oberheim SEM, recreated by GForce with Tom Oberheim and Marcus Ryle: two oscillators, the multimode filter, and a rear patch panel."
       - tool: arturia-mellotron-v
         why: "The 1960s tape-replay keyboard, with 65 banks recorded from the original tapes: flutes, strings and choirs."
+      - tool: gforce-oberheim-tvs-pro
+        why: "The 1975 Oberheim Two Voice: two SEMs played duophonically, plus a step sequencer. Made in collaboration with Oberheim."
+      - tool: korg-trinity
+        why: "KORG's own recreation of its 1995 TRINITY workstation, supervised by the original developers, with all four expansion libraries."
   - heading: Drum machine
     picks:
       - tool: roland-tr-808
         why: "Roland's own circuit-level model of its 1980 TR-808, programmed with 16 step keys like the original."
       - tool: roland-tr-909
         why: "Roland's own model of its 1983 drum machine, with the analogue drums and sampled cymbals of the original."
+      - tool: roland-tr-606
+        why: "Roland's own TR-606 Drumatix, the 1981 companion to the TB-303, with added tuning, flams and pattern variations."
   - heading: The studio rack
     picks:
       - tool: waves-cla-76
@@ -36,6 +42,8 @@ sections:
         why: "The Pultec EQP-1A and MEQ-5, modelled from Jack Joseph Puig's own units, with the low-end boost-and-cut trick."
       - tool: waves-ssl-g-master-buss-compressor
         why: "Licensed from Solid State Logic: the master bus compressor of the SSL 4000 G console, for gluing mix and drum buses."
+      - tool: relab-176
+        why: "A circuit-level model of a 176-style tube limiting amplifier, with four ratios and the original's program-dependent timing."
   - heading: Echoes and plates
     picks:
       - tool: arturia-delay-tape-201

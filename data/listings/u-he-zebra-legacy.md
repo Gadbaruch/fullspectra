@@ -21,7 +21,7 @@ last_update_note: "v2.9.4 (rev. 16765, 11 Nov 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A 'wireless' modular: drag modules into a grid with no cables."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "Includes ZebraHZ, Hans Zimmer's custom version from The Dark Knight."
     vs: *peers
 keywords:
@@ -155,3 +155,5 @@ Zebra2, u-he's long-running 'wireless modular' synth, sold since 2022 as Zebra L
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).

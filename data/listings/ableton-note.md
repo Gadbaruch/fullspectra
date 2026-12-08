@@ -21,7 +21,7 @@ last_update_note: "v2.1.2 (App Store, 22 Oct 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Ableton's iPhone sketchpad, with Capture turning what you played into loops."
-    vs: &peers [akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Ideas move to Live through Ableton Cloud."
     vs: *peers
 keywords:
@@ -155,3 +155,4 @@ Ableton's iOS sketchpad: finger-drum on 16 pads, play melodies on a 25-pad grid,
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).

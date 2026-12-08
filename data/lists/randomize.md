@@ -32,6 +32,8 @@ sections:
         why: "Blends sampled instruments inside a 3D cube; its preset generator rolls the sounds, the motion and the effects at once. The free CUBE Mini is a way in."
       - tool: unfiltered-audio-lion
         why: "A deep synth with 26 oscillator modes and 40+ effects. The randomiser is the quickest way through all of that."
+      - tool: warsaw-wave-revolt
+        why: "Choose which parameters may change and how far, then roll new patches."
   - heading: Effect chains
     picks:
       - tool: baby-audio-spaced-out

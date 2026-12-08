@@ -22,7 +22,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Small, low-cost libraries each made with one artist, such as Hainbach and Lea Bertucci."
-    vs: &peers [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "$29–49 each."
     vs: *peers
 keywords:
@@ -130,3 +130,4 @@ Small, low-cost libraries made with individual artists, $29–49 each in Spitfir
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
 - 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises); still hold, `vs` updated (Claude).

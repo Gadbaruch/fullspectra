@@ -22,6 +22,8 @@ sections:
         why: "AI captures of real amps, pedals and cabs, played back as Tone Models, with more shared by players on ToneNET. The CS edition is free."
       - tool: two-notes-genome
         why: "Amps, pedals and Two notes' DynIR cabinets with thousands of mic positions, for guitar and bass. The GENOME Intro edition is free."
+      - tool: roland-jc-120
+        why: "Roland's own model of its JC-120 Jazz Chorus: the clean amp and stereo chorus, with speaker, mic and room options."
   - heading: Single pedals
     picks:
       - tool: native-instruments-kolor

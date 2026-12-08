@@ -32,8 +32,14 @@ sections:
         why: "Sidechain-style pumping in time with the track from one knob, with no sidechain routing to set up."
       - tool: brainworx-bx-refinement
         why: "Listens for spiky upper mids and treble and turns them down as they happen, from a single amount control."
+      - tool: scaler-music-liquify
+        why: "Five mixing stages in one window, including one that boosts in-key frequencies and tames out-of-key ones."
   - heading: Master
     picks:
       - tool: brainworx-bx-masterdesk
         why: "A complete mastering chain on one screen: EQ, compression, limiting, de-essing, saturation and stereo tools."
+      - tool: mastering-the-mix-faster-master
+        why: "Analyses the loudest part of your track and offers ten matched mastering presets to flip through, with any module lockable while you try the rest."
+      - tool: ik-multimedia-master-match
+        why: "Sets EQ, compression and limiting from your own reference tracks or built-in genre references, then leaves every setting for you to adjust."
 ---

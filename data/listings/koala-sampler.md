@@ -20,7 +20,7 @@ last_update_note: "2.0.33 on the App Store (5 Dec 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A pocket sampler that also runs on Android."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "64 pads on three pages, and cheap to try."
     vs: *peers
 keywords:
@@ -157,3 +157,4 @@ A pocket sampler for phones and tablets: record anything with the mic or load fi
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).

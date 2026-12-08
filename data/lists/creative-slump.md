@@ -24,6 +24,8 @@ sections:
         why: "Loops and playable kits that lock to your key and tempo. Diplo names it as the software he uses most, for idea generation (Tape Notes interview, via MusicRadar)."
       - tool: native-instruments-massive-xl
         why: "Give it a short audio clip and an AI model builds an editable patch from it. A start when you know the sound you want but not how to make it."
+      - tool: toontrack-ezdrummer-3
+        why: "Drop in audio or MIDI from your song and Bandmate suggests drum grooves that fit; Song Creator turns one into a whole song's drum part."
   - heading: Away from the DAW
     picks:
       - tool: ableton-note

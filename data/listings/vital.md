@@ -21,7 +21,7 @@ last_update_note: "1.6.0 early access for Pro owners (Vital forum, 16 Apr 2026);
 added: 2026-12-07
 differentiators:
   - text: "Spectral warping bends a sound's harmonics directly."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
   - text: "The full synth is free; turn samples or typed text into wavetables."
     vs: *peers
 keywords:
@@ -155,3 +155,5 @@ A spectral-warping wavetable synth: besides the usual wavetable morphing, it ben
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).

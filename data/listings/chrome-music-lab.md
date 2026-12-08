@@ -20,7 +20,7 @@ last_update_note: "Song Maker added Feb 2018 (Experiments with Google); later ch
 added: 2026-12-07
 differentiators:
   - text: "Browser experiments that make music ideas visible, from spectrograms to Song Maker."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal]
   - text: "For kids and classrooms."
     vs: *peers
 keywords:
@@ -123,3 +123,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 - 2026-12-07 resolved Missing items: first_release confirmed by Google's launch post "Introducing Chrome Music Lab" (Google Developers Blog, 11 Mar 2016) and Engadget (9 Mar 2016); Engadget and CDM launch news added as mentions
 - 2026-12-07 resolved more Missing items: MusicRadar launch news added; education outlets searched
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).

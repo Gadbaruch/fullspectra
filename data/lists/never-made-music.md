@@ -14,6 +14,8 @@ sections:
         why: "Tap the screen and every touch becomes a note that echoes and fades. It can't sound wrong, which is the point."
       - tool: jambl
         why: "Tap and swipe to build beats from ready-made sound packs in many styles. Feels like a game, sounds like a track."
+      - tool: crow-hill-gum
+        why: "A free plugin rebuilding the General MIDI instruments, one bank at a time."
   - heading: Learn the basics
     picks:
       - tool: ableton-learning-music
@@ -38,4 +40,6 @@ sections:
         why: "Click notes into a grid and the whole song lives in the page link. A common first step into game-style music."
       - tool: sonic-pi
         why: "Make music by writing a few lines of code and changing them while they play. Comes with a full tutorial; it started in schools."
+      - tool: paintiano
+        why: "Play a song and watch it paint, or turn a photo into music, free in the browser."
 ---

@@ -22,6 +22,8 @@ sections:
         why: "A Windows host for live musicians with set lists, fast song switching and shared racks. There's a free Lite version."
       - tool: audio-modeling-camelot
         why: "Plugin host, set-list manager, score reader, backing-track player and MIDI router in one app, on Mac, Windows and iPad."
+      - tool: arctone-studio
+        why: "Layers the plugins you own into patches, with set lists and gapless patch changes for the stage."
   - heading: Decks and live edits
     picks:
       - tool: native-instruments-traktor-pro

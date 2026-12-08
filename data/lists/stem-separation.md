@@ -3,7 +3,7 @@ title: "Stem separation: pull tracks apart"
 status: approved
 group: fix
 premise: "Split a finished song into vocals, drums, bass and the rest, then sample, remix or DJ with the parts."
-how_picked: "Tools that separate a mixed track into stems: free open-source models, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus one that turns the parts into MIDI."
+how_picked: "Tools that separate a mixed track into stems: free open-source models, dedicated separator apps and plugins, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus one that turns the parts into MIDI."
 updated: 2026-12-08
 sections:
   - heading: Free, open-source separators
@@ -12,6 +12,14 @@ sections:
         why: "Splits a mix into four stems, or six with guitar and piano, from the command line or Python. It powers several free stem-splitting apps. Code is MIT."
       - tool: spleeter
         why: "Deezer's 2019 splitter: vocals and accompaniment, or four or five stems. Lightweight; newer models such as Demucs usually give cleaner results."
+  - heading: Dedicated separators
+    picks:
+      - tool: izotope-photon
+        why: "Thirteen AI models for music stems (now with guitar and piano), drum kit pieces, film audio and speakers, all run locally on your GPU. Standalone or ARA2 in a DAW."
+      - tool: zplane-peel-stems
+        why: "Separates drums, bass, vocals and other in real time on a DAW track, with each stem routable to its own track."
+      - tool: steinberg-spectralayers-pro
+        why: "A spectral editor whose AI unmixes songs into stems and stems into parts, then lets you fix what's left by hand on the spectrogram."
   - heading: Built into your DAW
     picks:
       - tool: image-line-fl-studio
@@ -22,6 +30,8 @@ sections:
         why: "The 2026.11 update adds AI stem separation to the DAW long used in commercial studios and post."
       - tool: universal-audio-luna
         why: "Version 3.0 adds stem separation, audio-to-MIDI and lyric and chord tools powered by Moises."
+      - tool: serato-studio
+        why: "A beat-making DAW that splits any track into vocals, melody, bass and drums in real time."
   - heading: Sample it, play it
     picks:
       - tool: native-instruments-maschine

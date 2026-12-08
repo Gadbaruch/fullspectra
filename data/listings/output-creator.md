@@ -20,7 +20,7 @@ last_update_note: "Public launch with Yamaha Creator Pass (Output blog, 10 Mar 2
 added: 2026-12-07
 differentiators:
   - text: "A sound palette that adapts to what you've recorded."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, sound-particles, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, ossia-score, sound-particles, suno-studio, wotja, zrythm]
   - text: "Uses human-made samples rather than prompt-based generation."
     vs: *peers
 keywords:
@@ -111,3 +111,4 @@ A standalone desktop app for sketching songs: record a vocal, guitar or piano, t
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).

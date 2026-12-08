@@ -42,4 +42,6 @@ sections:
         why: "Made with BT: it listens for note changes and drops clashing material from the decay, so long tails stay consonant with the chords."
       - tool: polyverse-comet
         why: "Long, smooth tails that don't model a room, with five preset slots you can glide between so the space changes as the track plays."
+      - tool: eventide-mangledverb
+        why: "The reverb runs into a drive stage, from soft clipping to overdrive, with Wobble to detune the tail: rooms that come out dirty."
 ---

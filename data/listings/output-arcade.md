@@ -20,7 +20,7 @@ last_update_note: "Arcade 2.16.1 (4 Aug 2026, Output Help Center release notes)"
 added: 2026-12-07
 differentiators:
   - text: "A subscription cloud library of loops and instruments, updated daily."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Kits lock to your key and tempo; black keys add modifiers."
     vs: *peers
 keywords:
@@ -158,3 +158,4 @@ A subscription sampler plugin with a cloud library of royalty-free loops, one-sh
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's product page ('playable sampler and instruments plugin') and own-sample kits
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).

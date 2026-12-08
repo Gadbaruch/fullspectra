@@ -30,10 +30,16 @@ sections:
         why: "Granular and spectral engines for slow, shifting pads from any sample you load."
       - tool: spitfire-audio-eric-whitacre-eternity
         why: "Eric Whitacre's electronic rig: a Soma Lyra-8, analogue synths, a felt piano and granular choir, with pads and drones that morph."
+      - tool: korg-wavestation
+        why: "Wave sequences step through chains of PCM waves and cross-fade between them, so one held chord keeps changing."
+      - tool: gothic-instruments-dronar
+        why: "Hold one chord and eight evolving layers build an atmosphere around it."
   - heading: Very big spaces
     picks:
       - tool: valhalla-supermassive
         why: "Free reverbs and endless feedback echoes. Emma-Jean Thackray fed a whole mix through it for a feedback wash (MusicRadar)."
       - tool: valhalla-shimmer
         why: "Pitch shifting in the reverb's feedback for the rising shimmer effect. On Man feeds guitars through it to make pads across his album (MusicTech)."
+      - tool: eventide-blackhole
+        why: "Reverb far bigger than any real room, with a Gravity control that can invert the tail."
 ---

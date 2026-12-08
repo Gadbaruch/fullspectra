@@ -34,6 +34,8 @@ sections:
         why: "A gate and expander for cleaning bleed off drum close mics and noise off live tracks, with side-chain filtering you can audition."
       - tool: waves-inphase
         why: "Lines up multi-miked recordings (kick in and out, snare top and bottom, DI and amp) with delay, polarity and phase-shift filters and a waveform display."
+      - tool: steinberg-spectralayers-pro
+        why: "Select and remove a cough, a phone ring or bleed by hand on the spectrogram, or let its AI unmix the take into layers first."
   - heading: The free option
     picks:
       - tool: audacity

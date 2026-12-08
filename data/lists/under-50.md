@@ -32,6 +32,8 @@ sections:
         why: "Digital distortion that makes no attempt to sound analog: sample-rate reduction feeding up to three stages of ten clipping algorithms."
       - tool: native-instruments-tape-wobble
         why: "Wow, flutter, saturation, noise and high-end roll-off, so a sound feels like it came off an old tape machine."
+      - tool: izotope-fxeq
+        why: "Five effects (saturation, lo-fi, reverb, delay, modulation) painted onto EQ bands, so each acts only where you draw it."
   - heading: Instruments
     picks:
       - tool: waldorf-streichfett
@@ -44,4 +46,6 @@ sections:
         why: "Play full chords from single keys, then run them through an eight-lane pattern arpeggiator. One note in, a progression out."
       - tool: xfer-lfo-tool
         why: "Draw a curve and it shapes volume, filter or pan in time with the track. Best known for sidechain-style pumping without routing a kick."
+      - tool: minimal-audio-ripple-phaser
+        why: "A phaser with seven modes and up to 24 notches you drag on a spectrum display, moved by a morphing LFO with stereo offset."
 ---

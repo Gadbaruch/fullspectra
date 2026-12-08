@@ -28,7 +28,7 @@ keywords:
     why: "Generates an editable patch from a short audio clip and mutates presets."
 differentiators:
   - text: "An AI model builds an editable patch from a short audio clip."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
   - text: "A free Player version plays presets with macros."
     vs: *peers
 tags: [ai]
@@ -141,3 +141,5 @@ NI's flagship wavetable synth and the successor to Massive X. It adds an in-hous
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page mentions the Player only in its FAQ; Player page: "The free version of our flagship synth". Main link moved to the free edition's page; the paid page kept as its own link.
 - 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).

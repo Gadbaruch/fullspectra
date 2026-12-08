@@ -27,7 +27,7 @@ keywords:
     why: "Up to 8 channels and a simple step sequencer; nothing to install or configure."
 differentiators:
   - text: "A beginner-friendly music box with over 300 instruments, rebuilt in Godot."
-    vs: &peers [cognitone-synfire, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm]
+    vs: &peers [cognitone-synfire, dj-studio, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm]
   - text: "Exports to WAV, MIDI or XM for game soundtracks."
     vs: *peers
 tags: [open-source]
@@ -114,3 +114,4 @@ A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendl
 - 2026-12-07 resolved more Missing items: Equipboard checked (original Bosca Ceoil page only, no artists)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).

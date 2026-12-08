@@ -20,6 +20,8 @@ sections:
         why: "Free soft pianos, strings, choirs and textures, now inside Splice INSTRUMENT. Soft keys and textures without spending anything."
       - tool: baby-audio-ba-1
         why: "A simple retro synth that keeps the hardware's quirks: drain the battery, circuit-bend it, play it through a tiny speaker."
+      - tool: smokestack-sounds-snapshot-piano
+        why: "A felt piano also recorded through an old Polaroid camera's microphone."
   - heading: Wobble and hiss
     picks:
       - tool: baby-audio-super-vhs

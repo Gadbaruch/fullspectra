@@ -29,7 +29,7 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic]
+    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer]
   - text: "A graphic sequencer and modulation per voice."
     vs: *peers
 tags: [experimental]
@@ -142,3 +142,6 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).

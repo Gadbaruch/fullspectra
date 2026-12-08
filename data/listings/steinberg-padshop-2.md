@@ -20,7 +20,7 @@ last_update_note: "Released Nov 2019 (Synthtopia, Gearnews); later version dates
 added: 2026-12-08
 differentiators:
   - text: "Two engines per layer: a granular oscillator and a spectral oscillator that resynthesises samples from their partials."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-x-stream, tardigrain, tracktion-novum]
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-x-stream, tardigrain, tracktion-novum]
   - text: "Import your own samples into either engine, or use 570 included samples."
     vs: *peers
   - text: "Arpeggiator, polyphonic LFOs and new filters added in version 2, with 570+ presets."
@@ -103,3 +103,4 @@ Steinberg's granular and spectral synthesizer for sample-based sound design. Eac
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Granular: it rebuilds samples from grains and spectral partials.
 - 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes); still hold, `vs` updated (Claude).

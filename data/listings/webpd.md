@@ -85,3 +85,4 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 flag (broken-link, issue #1, +1, detail asked to check all links and demos): checked every link on the live page (GitHub repo, GitHub Issues) and the image, all 200; repo not archived (last push Jul 2026), npm latest still 1.0.0-alpha.14; no demos listed. Nothing broken, nothing changed.

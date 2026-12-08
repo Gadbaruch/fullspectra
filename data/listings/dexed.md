@@ -22,7 +22,7 @@ last_update_note: "v1.1.1, 27 Nov 2026 (GitHub Releases); v1.1.0 (Oct 2026) rewr
 added: 2026-12-08
 differentiators:
   - text: "The only free, open-source synth on this shelf, and the only one that runs on Linux."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, air-music-technology-loom-ii, korg-opsix-native]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
     vs: *peers
   - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
@@ -156,3 +156,6 @@ A free, open-source FM synth closely modelled on the Yamaha DX7, with six operat
 - 2026-12-08 image added under the new image rule (Claude): no official screenshot exists, so MusicRadar's interface screenshot is used, credited.
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii, korg-opsix-native) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).

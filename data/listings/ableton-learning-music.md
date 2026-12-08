@@ -20,7 +20,7 @@ last_update_note: "No dated update found after launch"
 added: 2026-12-07
 differentiators:
   - text: "A free browser course in beats, melodies, chords and song structure."
-    vs: &peers [ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal]
   - text: "Uses famous songs as worked examples."
     vs: *peers
 keywords:
@@ -128,3 +128,4 @@ Ableton's free browser course in music making: interactive lessons on beats, mel
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser lessons with playable grids, made for learning
 - 2026-12-07 approved by Gad ("Approve all 4")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).

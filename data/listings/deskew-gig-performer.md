@@ -22,7 +22,7 @@ last_update_note: "Gig Performer 5.4.2 (community announcement, around April 202
 added: 2026-12-07
 differentiators:
   - text: "Wire instruments, effects and hardware with virtual cables, then switch songs without gaps."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
   - text: "Pro and Essentials editions for bigger and simpler rigs."
     vs: *peers
 keywords:
@@ -111,3 +111,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. Essentials $59 read on gigperformer.com/gig-performer-essentials 8 Dec 2026.
+- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).

@@ -10,6 +10,8 @@ sections:
     picks:
       - tool: demucs
         why: "Free and open source: splits a finished mix into drums, bass, vocals and the rest (six stems in one version), so you can sample just the part you want."
+      - tool: zplane-peel
+        why: "Draw a box around a sound on a map of frequency against stereo position to solo, mute or route it: one part lifted from a sample without AI separation."
   - heading: Chop it
     picks:
       - tool: koala-sampler
@@ -18,6 +20,8 @@ sections:
         why: "The MPC's 16-pad sampling and sequencing on Mac and Windows, as its own app or as a plugin inside your DAW."
       - tool: native-instruments-maschine
         why: "Pads, groups, patterns and scenes, with stem separation for sampling since version 3. Carl Craig calls it the next step on from his MPC (MusicRadar)."
+      - tool: serato-sample
+        why: "Finds the best parts of a song for you, syncs them to your tempo and key, and puts them on 32 pads."
   - heading: Stretch and repitch
     picks:
       - tool: waves-cr8-creative-sampler

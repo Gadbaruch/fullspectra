@@ -14,6 +14,8 @@ sections:
         why: "A compressor toolkit rather than a copy of one unit: switch between feedback and feedforward detection and hear the difference. Simpler views hide what you don't need yet."
       - tool: baby-audio-parallel-aggressor
         why: "Parallel compression and parallel saturation in one plugin, with no bus routing: blend a crushed copy and a saturated copy under the dry sound."
+      - tool: softube-vca-compressor
+        why: "A model of a punchy 1970s VCA compressor, with a mix knob for parallel compression."
   - heading: Dynamics on one frequency range
     picks:
       - tool: fabfilter-pro-mb

@@ -29,7 +29,7 @@ keywords:
     why: "Steinberg pitches it for 'cinematic hits, rises and swooshes' as well as drums."
 differentiators:
   - text: "Builds one drum sound at a time from up to eight layers and exports it as audio, rather than playing a full kit or sequencing beats."
-    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: &peers [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "Decompose splits a sample into tonal and noise layers, and Resynth turns it into a spectral version you can speed up 800 times, slow down or freeze."
     vs: *peers
   - text: "DrumGAN, a neural network from Sony CSL, generates new kicks, snares and cymbals or variations of a loaded sample."

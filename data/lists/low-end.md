@@ -3,7 +3,7 @@ title: "Low end is mud? Sub, kick and bass tools"
 status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
-how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, three dedicated bass synths and a kick designer."
+how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, four dedicated bass synths and a kick designer."
 updated: 2026-12-08
 sections:
   - heading: Make room
@@ -42,4 +42,6 @@ sections:
         why: "Shapes the fundamental, harmonics and texture separately, then its Sub Processor keeps the low end clean after heavy processing."
       - tool: gforce-novation-bass-station
         why: "A software Novation Bass Station made with Novation: the 1993 analogue bass synth, extended with a sub oscillator and more voices."
+      - tool: future-audio-workshop-sublab
+        why: "A sub-bass instrument for 808s that layers a synth, a sampler and X-Sub, a sub oscillator meant to stay audible on any speaker."
 ---

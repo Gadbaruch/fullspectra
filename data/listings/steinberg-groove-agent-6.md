@@ -28,11 +28,11 @@ keywords:
     why: "Kicks, snares and toms can be layered or swapped from 47 extra kit pieces, and drums tuned to the song's key."
 differentiators:
   - text: "Five sampled acoustic kits played by session drummers, with kicks, snares and toms that can be layered or replaced from 47 extra pieces."
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "A Style Player and more than 1,000 MIDI grooves and patterns; Punch Kit presets add drummer-played intros, outros and groove variations."
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "Separate Acoustic, Beat and Percussion Agents, plus hardware mapping for playing it from an e-drum kit."
-    vs: [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
 tags: []
 industry_use: none found
 risk_label: none

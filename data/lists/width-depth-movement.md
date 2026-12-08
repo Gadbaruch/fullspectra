@@ -18,6 +18,8 @@ sections:
         why: "Builds a synthetic side signal from a mono track, so it gets wider without reverb or chorus and still folds back to mono cleanly."
       - tool: waves-doubler
         why: "Two or four detuned, delayed voices that thicken and widen a vocal or instrument when you didn't record doubles."
+      - tool: roland-juno-60-chorus
+        why: "Roland's model of the JUNO-60's stereo chorus: three buttons that spread anything wide."
   - heading: Depth
     picks:
       - tool: waves-trueverb
@@ -36,4 +38,6 @@ sections:
         why: "Eventide's 1975 Instant Flanger, with the sweep driven by an oscillator or by an envelope follower that tracks your playing."
       - tool: waves-brauer-motion
         why: "A circular auto-panner designed with mixer Michael Brauer for 3D-like, spherical motion, with two panners you can sync and modulate."
+      - tool: bleass-dragonfly
+        why: "A tremolo whose rate can follow MIDI, the input or a sidechain, so the movement reacts to the track."
 ---

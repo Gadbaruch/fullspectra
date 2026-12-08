@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:31:25.623Z",
+  "updated": "2026-12-08T18:18:43.211Z",
   "listings": {
     "ableton-note": [
       {
@@ -794,6 +794,25 @@
         }
       }
     ],
+    "eventide-mangledverb": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1463787067",
+        "platform": "iOS",
+        "checked": "2026-12-08",
+        "prices": {
+          "USD": {
+            "regular": 7.99,
+            "current": 7.99
+          },
+          "EUR": {
+            "regular": 8.99,
+            "current": 8.99
+          }
+        }
+      }
+    ],
     "extreamsd-audio-evolution-mobile": [
       {
         "source": "appstore",
@@ -1113,6 +1132,25 @@
           "EUR": {
             "regular": 5.99,
             "current": 5.99
+          }
+        }
+      }
+    ],
+    "korg-wavestation": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1118072618",
+        "platform": "iOS",
+        "checked": "2026-12-08",
+        "prices": {
+          "USD": {
+            "regular": 14.99,
+            "current": 14.99
+          },
+          "EUR": {
+            "regular": 17.99,
+            "current": 17.99
           }
         }
       }
