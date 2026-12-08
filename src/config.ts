@@ -20,3 +20,10 @@ export const MCP_URL = import.meta.env.PUBLIC_MCP_URL as string | undefined;
 //   files each flag as a GitHub issue in a private repo) → PUBLIC_FLAG_ENDPOINT, e.g.
 //   https://fullspectra-flags.<account>.workers.dev. Without it, flags fall back to Web3Forms email.
 export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | undefined;
+
+// Analytics: Plausible (cookieless, EU-hosted; no consent banner needed). In Plausible, add the site
+//   fullspectra.org, then copy the script URL from its install snippet (https://plausible.io/js/pa-….js)
+//   → PUBLIC_PLAUSIBLE_SCRIPT. Without it, no analytics code is loaded at all.
+//   Events sent (see Base.astro): Search {q, results}, Outbound {slug, kind, host}. The agent loop
+//   reads them weekly with scripts/agent/usage.ts (needs PLAUSIBLE_API_KEY, never in the repo).
+export const PLAUSIBLE_SCRIPT = import.meta.env.PUBLIC_PLAUSIBLE_SCRIPT as string | undefined;

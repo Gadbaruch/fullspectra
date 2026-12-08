@@ -73,6 +73,7 @@ const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.sou
       f.allowFullscreen = true;
       stage.classList.toggle('is-short', d.short);
       stage.replaceChildren(f);
+      (window as any).fsTrack?.('Demo', { slug: location.pathname.split('/')[2] ?? '' });
       dlg.querySelector('[data-title]')!.textContent = d.title;
       dlg.querySelector('[data-src]')!.textContent = d.source;
       dlg.querySelector('[data-count]')!.textContent = `${cur + 1} / ${list.length}`;

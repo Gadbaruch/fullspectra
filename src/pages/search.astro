@@ -69,6 +69,7 @@ const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent 
   }
 
   let seq = 0;
+  let trackT: ReturnType<typeof setTimeout> | undefined;
   async function run(q: string) {
     const my = ++seq;
     renderShortcuts(q);
@@ -81,6 +82,13 @@ const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent 
     const hits: Hit[] = await Promise.all(res.results.slice(0, 60).map((r: any) => r.data()));
     if (my !== seq) return;
     status.textContent = `${res.results.length} ${res.results.length === 1 ? 'tool' : 'tools'} for “${q}”`;
+    // Report the settled query (not every keystroke): what people look for, and whether we had it.
+    clearTimeout(trackT);
+    const n = res.results.length;
+    trackT = setTimeout(() => (window as any).fsTrack?.('Search', {
+      q: q.trim().toLowerCase().replace(/\s+/g, ' ').slice(0, 60),
+      results: n === 0 ? '0' : n < 3 ? '1-2' : n < 10 ? '3-9' : '10+',
+    }), 1500);
     out.innerHTML = data.cats.map((c) => {
       const hs = hits.filter((h) => h.meta.category === c.key);
       if (!hs.length) return '';

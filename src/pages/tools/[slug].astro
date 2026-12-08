@@ -208,8 +208,8 @@ const jsonLd = {
         <div class="kws">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
         <div class="actions" data-pagefind-ignore>
           <span class="act-price"><Price d={d} /></span>
-          <a class="rainbow" href={d.url} {...ext} style="text-decoration:none;height:40px;padding:0 20px;font-size:14px">Visit developer ↗</a>
-          {d.stores.map((s) => <a class="btn2" href={s.url} {...ext} style="text-decoration:none;height:40px">{s.label} ↗</a>)}
+          <a class="rainbow" href={d.url} {...ext} data-out="developer" data-slug={d.slug} style="text-decoration:none;height:40px;padding:0 20px;font-size:14px">Visit developer ↗</a>
+          {d.stores.map((s) => <a class="btn2" href={s.url} {...ext} data-out="store" data-slug={d.slug} style="text-decoration:none;height:40px">{s.label} ↗</a>)}
         </div>
         <p class="go-note mono" data-pagefind-ignore>We never host downloads · links go straight to the developer and official stores</p>
       </div>
