@@ -20,11 +20,11 @@ last_update_note: Pico store shows an update on 2026-04-13; Steam Early Access l
 added: 2026-12-06
 differentiators:
   - text: The only patching environment on this shelf you play in VR, building with your hands in 3D space instead of on a screen.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
   - text: Built for multiplayer, so several people can patch and jam in the same world at the same time.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
   - text: A patch can be a whole world, with physics, games and reactive visuals alongside the sound.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
 tags: [funky-design]
 keywords:
   - k: modular

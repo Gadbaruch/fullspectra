@@ -20,7 +20,7 @@ last_update_note: "1.1.0 on the App Store (29 Jun 2025), which added AUv3 on Mac
 added: 2026-12-07
 differentiators:
   - text: "Several playheads read one piano roll at their own speed and direction, like a canon."
-    vs: &peers [audiomodern-riffer, mixed-in-key-captain-plugins, scaler-3, stochas, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
   - text: "Playheads that bend time, swing or freeze."
     vs: *peers
 keywords:

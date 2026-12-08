@@ -20,7 +20,7 @@ last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = firs
 added: 2026-12-07
 differentiators:
   - text: "A chord memoriser plus an eight-lane pattern arpeggiator."
-    vs: &peers [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, scaler-3, stochas]
+    vs: &peers [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, trackbout-ripchord]
   - text: "Feed it one note for a progression, or a chord for a riff."
     vs: *peers
 keywords:

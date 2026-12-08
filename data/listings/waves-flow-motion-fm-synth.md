@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators routed visually, made to take the menu-diving out of FM."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion]
   - text: "A 16-step snapshot sequencer morphs between whole patches."
     vs: *peers
 keywords:

@@ -20,7 +20,7 @@ last_update_note: "Max 9.2 (Oct 2026, 80+ new features) and 9.2.1 bug-fix releas
 added: 2026-12-07
 differentiators:
   - text: "Jitter for video and Gen for low-level DSP alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Max for Live runs the same patches inside Ableton Live."
     vs: *peers
 keywords:

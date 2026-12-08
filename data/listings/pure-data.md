@@ -20,7 +20,7 @@ last_update_note: "Pd 0.57-0 is the current stable release on Miller Puckette's 
 added: 2026-12-07
 differentiators:
   - text: "The open-source visual language started by Miller Puckette in 1996."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Vanilla Pd is small and runs almost anywhere."
     vs: *peers
 keywords:

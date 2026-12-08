@@ -2014,3 +2014,85 @@ splice:
   about: "Sample subscription and music-creation platform founded by Steve Martocci and Matt Aimonetti."
   checked: false
   source: https://splice.com/innovation/timeline
+
+steven-slate-drums:
+  name: Steven Slate Drums
+  site: https://stevenslatedrums.com/
+  kind: company
+  about: "Steven Slate's drum sample brand; makes Steven Slate Drums 5.5 and the Trigger 2 drum replacement plugin."
+  checked: false
+  source: https://stevenslatedrums.com/ssd5
+
+bfd-drums:
+  name: BFD Drums
+  site: https://www.bfddrums.com/
+  kind: company
+  about: "Drum software brand started by FXpansion, acquired by inMusic in 2020; makes BFD3 and the free BFD Player."
+  checked: false
+  source: https://www.bfddrums.com/bfd3/
+
+digital-suburban:
+  name: Digital Suburban
+  site: https://asb2m10.github.io/dexed/
+  kind: open-source
+  about: "Name under which GitHub user asb2m10 releases Dexed, the open-source DX7-style FM synth."
+  checked: false
+  source: https://asb2m10.github.io/dexed/
+
+korg:
+  name: KORG
+  site: https://www.korg.com/
+  kind: company
+  about: "Japanese instrument maker; its native plugins share engines with its hardware synths, such as opsix."
+  checked: false
+  source: https://www.korg.com/us/products/software/opsix_native/index.php
+
+roger-dannenberg:
+  name: Roger Dannenberg
+  site: https://www.cs.cmu.edu/~music/nyquist/
+  kind: research
+  about: "Carnegie Mellon University computer music researcher who wrote the Nyquist language."
+  checked: false
+  source: https://www.cs.cmu.edu/~music/nyquist/
+
+symbolic-sound:
+  name: Symbolic Sound
+  site: https://kyma.symbolicsound.com/
+  kind: company
+  founded: 1990
+  about: "Makes Kyma, a sound design environment that runs on its own audio processing hardware, now the Pacamara Ristretto."
+  checked: false
+  source: https://kyma.symbolicsound.com/about-symbolic-sound/
+
+trackbout:
+  name: Trackbout
+  site: https://trackbout.com/
+  kind: indie
+  about: "Makes Ripchord, a free open-source MIDI chord plugin."
+  checked: false
+  source: https://trackbout.com/
+
+omg-instruments:
+  name: OMG Instruments
+  site: https://omg-instruments.com/wp/
+  kind: indie
+  size: solo
+  about: "Oleg Mikheev's project behind the free BlueARP plugin and the BlueARP DM hardware."
+  checked: false
+  source: https://omg-instruments.com/wp/?page_id=12
+
+nyu-musedlab:
+  name: NYU MusEDLab
+  site: https://musedlab.org/
+  kind: research
+  about: "NYU's Music Experience Design Lab, building beginner-friendly tools for music learning such as the Groove Pizza."
+  checked: false
+  source: https://wp.nyu.edu/musedlab/
+
+yatatoy:
+  name: YATATOY
+  site: https://www.yatatoy.com/
+  kind: company
+  about: "Studio making playful apps for kids, including LOOPIMAL, BANDIMAL and MIXIMAL; the App Store seller is YATATOY Oy."
+  checked: false
+  source: https://www.yatatoy.com/

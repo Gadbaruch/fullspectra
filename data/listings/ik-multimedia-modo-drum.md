@@ -19,11 +19,11 @@ last_update_note: "Version 1.5 (February 2022) is the latest found; no later upd
 added: 2026-12-08
 differentiators:
   - text: Synthesises drum shells and heads with physical modelling, so you set a drum's size, tension, shell profile and stick tip instead of picking samples.
-    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers]
+    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, bfd-drums-bfd3, steven-slate-drums-5-5]
   - text: Every hit is computed, so repeated notes never repeat exactly (infinite round-robin).
-    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers]
+    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, bfd-drums-bfd3, steven-slate-drums-5-5]
   - text: No update since version 1.5 in February 2022.
-    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers]
+    vs: [toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, bfd-drums-bfd3, steven-slate-drums-5-5]
 instrument: [percussion]
 keywords:
   - k: realistic

@@ -21,7 +21,7 @@ last_update_note: "v6.5.0 (Apple Silicon, VST3), reported by KVR 18 Apr 2023; st
 added: 2026-12-07
 differentiators:
   - text: "Many NI instruments are Reaktor ensembles sold on their own."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "A large free User Library of community ensembles."
     vs: *peers
 keywords:

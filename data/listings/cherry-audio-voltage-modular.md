@@ -19,7 +19,7 @@ last_update_note: "v2.9.5, 13 Jan 2025 (Cherry Audio version history); Voltage M
 added: 2026-12-07
 differentiators:
   - text: "A built-in store for modules from Cherry Audio and third-party designers."
-    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Variations switch or morph between whole-patch states."
     vs: *peers
 keywords:

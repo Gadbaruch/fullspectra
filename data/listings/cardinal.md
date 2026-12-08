@@ -20,7 +20,7 @@ last_update_note: "Release 26.02, 28 Feb 2026 (GitHub releases); first tagged re
 added: 2026-12-07
 differentiators:
   - text: "VCV Rack's engine as a conventional free plugin, including a browser version."
-    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "1,382 modules built in and no external ones, so a project opens the same everywhere."
     vs: *peers
 keywords:

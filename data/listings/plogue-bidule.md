@@ -20,7 +20,7 @@ last_update_note: "v0.9793, 26 Oct 2026 (plogue.com downloads); first public bet
 added: 2026-12-07
 differentiators:
   - text: "Wires its own modules together with your VST, AU and CLAP plugins in one patch."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Handles multichannel files up to 64 channels."
     vs: *peers
 keywords:

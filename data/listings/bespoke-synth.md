@@ -20,7 +20,7 @@ last_update_note: "v1.3.0, 22 Dec 2024 (GitHub releases); commits continue (Dec 
 added: 2026-12-07
 differentiators:
   - text: "Its creator calls it a DAW with less focus on a global timeline: patch sequencers, synths and hosted VSTs on a canvas."
-    vs: &peers [audulus, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Python live coding built in."
     vs: *peers
 keywords:

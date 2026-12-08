@@ -21,7 +21,7 @@ last_update_note: "v2.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Synclavier, combining additive synthesis, FM and sampling."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Triples the original's sound generation."
     vs: *peers
 keywords:

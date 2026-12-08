@@ -20,7 +20,7 @@ last_update_note: "v4.8.1, 1 Dec 2026 (App Store); Audulus 4 released Dec 2022; 
 added: 2026-12-07
 differentiators:
   - text: "Build modules from nodes and the Lyte DSP language, on Mac, iPad and iPhone."
-    vs: &peers [bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Runs as an AUv3 plugin and syncs patches over iCloud."
     vs: *peers
 keywords:

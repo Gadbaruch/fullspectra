@@ -20,7 +20,7 @@ last_update_note: "v0.9.3-2, 6 Mar 2026 (GitHub); v0.9.4-test1 pre-release 25 No
 added: 2026-12-07
 differentiators:
   - text: "Pure Data with a modern interface, as a plugin and an iOS app."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Exports patches as C/C++ for hardware like the Daisy."
     vs: *peers
 keywords:

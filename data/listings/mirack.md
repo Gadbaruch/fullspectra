@@ -20,7 +20,7 @@ last_update_note: "v4.56, 4 Dec 2026 (App Store); Mac version added May 2020"
 added: 2026-12-07
 differentiators:
   - text: "A Eurorack-style rack tuned to run big patches on iPad and iPhone."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Runs as an AUv3, with 700+ modules included."
     vs: *peers
 keywords:

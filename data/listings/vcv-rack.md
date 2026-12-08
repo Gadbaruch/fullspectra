@@ -20,7 +20,7 @@ last_update_note: "v2.6.6, 4 Nov 2025 (official changelog on GitHub); Rack 2 lau
 added: 2026-12-07
 differentiators:
   - text: "A library of more than 2,000 Eurorack modules, many official ports of real hardware."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock]
   - text: "Rack Pro adds a plugin version for your DAW."
     vs: *peers
 keywords:

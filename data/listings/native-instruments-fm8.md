@@ -21,7 +21,7 @@ last_update_note: "v1.4.6 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Six operators plus noise and filter operators in a free-routing matrix."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Loads Yamaha DX patches; an Easy Edit page hides the maths."
     vs: *peers
 keywords:

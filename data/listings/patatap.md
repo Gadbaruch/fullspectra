@@ -27,11 +27,11 @@ keywords:
     why: "Each key or touch plays and animates instantly, so you can jam rhythms live."
 differentiators:
   - text: "Each letter key or tap fires one sound with its own animated shape, and you can switch colour palettes, each with a matching sound set, on the fly."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, typatone]
-  - text: "Unlike the others on this shelf, which run only in the browser, it is also sold as an offline iPhone, iPad and Mac app."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, typatone]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, typatone, yatatoy-loopimal]
+  - text: "The only toy on this shelf that runs both in the browser and as an offline iPhone, iPad and Mac app."
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, typatone, yatatoy-loopimal]
   - text: "The app can be played from a MIDI controller or a DAW, such as an OP-Z or Ableton Live, according to its release notes."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, typatone]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, typatone, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -146,3 +146,4 @@ A browser toy that turns your keyboard into an animated sound kit. Every letter 
 
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Musical toys: the developers call it "a portable animation and sound kit" and Lullatone "an interactive instrument"; it's built for play, not for producing tracks. Facts from patatap.com, lullatone.com (Patatap post, 26 Mar 2014), the App Store page, YouTube oEmbed and search results.
+- 2026-12-08 differentiator 2 reworded by agent after LOOPIMAL (an iOS-only app) joined the shelf: "Unlike the others, which run only in the browser" was no longer true; groove-pizza and yatatoy-loopimal added to vs

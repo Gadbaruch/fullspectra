@@ -21,7 +21,7 @@ last_update_note: "HH7 7.1 build 261203 (Dec 2026) is offered as a beta with a p
 added: 2026-12-07
 differentiators:
   - text: "Patches video, DMX lighting, lasers and sensors alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, vcv-rack]
   - text: "Design your own control surfaces for live shows."
     vs: *peers
 keywords:
