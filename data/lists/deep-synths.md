@@ -14,6 +14,8 @@ sections:
         why: "Sampling and synthesis in one patch: 28 oscillator types, 120+ effects, event processors and scripting to build whole instruments."
       - tool: kv331-audio-synthmaster-3
         why: "Up to 16 layers per patch, each wired from oscillator, filter and shaper modules and up to 32 modulation sources in a routing view."
+      - tool: kilohearts-phase-plant
+        why: "Starts empty: add as many generators (wavetable, analogue, sample, granular), modulators and effects as a patch needs, with audio-rate FM between them."
       - tool: surge-xt
         why: "Free and open source: two layers of three oscillators from 12 types, 12 LFOs with MSEGs, MPE and microtuning, and 2,800+ patches to take apart."
   - heading: Modular-style

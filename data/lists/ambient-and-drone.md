@@ -26,6 +26,8 @@ sections:
     picks:
       - tool: native-instruments-absynth
         why: "A semi-modular synth for evolving pads and strange textures, shaped by long multi-point envelopes and a granular Aetherizer."
+      - tool: steinberg-padshop-2
+        why: "Granular and spectral engines for slow, shifting pads from any sample you load."
       - tool: spitfire-audio-eric-whitacre-eternity
         why: "Eric Whitacre's electronic rig: a Soma Lyra-8, analogue synths, a felt piano and granular choir, with pads and drones that morph."
   - heading: Very big spaces

@@ -805,10 +805,9 @@
     "https://www.synthtopia.com/content/2019/11/13/steinberg-releases-padshop-2-granular-synthesizer/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "steinberg-padshop-2"
   },
   {
    "name": "FORM",
@@ -821,10 +820,9 @@
     "https://cdm.link/reason-10-is-a-return-to-form-all-about-the-instruments/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "native-instruments-form"
   },
   {
    "name": "TONEX",
@@ -837,10 +835,8 @@
     "https://www.soundonsound.com/news/ik-multimedia-tonex-2-player-now-available"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "Blofeld",
@@ -853,10 +849,8 @@
     "https://www.gearnews.com/waldorf-blofeld-synth/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "Filterverse",
@@ -869,10 +863,8 @@
     "https://bedroomproducersblog.com/2025/07/10/polyverse-filterverse-update/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "GENOME",
@@ -885,10 +877,8 @@
     "https://www.soundonsound.com/news/two-notes-unveil-genome-20"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "Anukari",
@@ -901,10 +891,8 @@
     "https://www.gearnews.com/anukari-synthesizer/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "Oberheim OB-X",
@@ -947,10 +935,8 @@
     "https://cdm.link/korg-multi-poly-native-review/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "Lounge Lizard EP-5",
@@ -963,10 +949,8 @@
     "https://bedroomproducersblog.com/2025/07/03/lounge-lizard-ep-5/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "MAP",
@@ -1719,10 +1703,9 @@
     "https://www.attackmagazine.com/reviews/gear-software/kilohearts-phase-plant/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "kilohearts-phase-plant"
   },
   {
    "name": "Imagine",
@@ -1735,10 +1718,9 @@
     "https://www.musicradar.com/reviews/expressive-e-imagine-review"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "expressive-e-imagine"
   },
   {
    "name": "Comet",
@@ -1751,10 +1733,9 @@
     "https://www.musicradar.com/reviews/polyverse-music-comet"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "polyverse-comet"
   },
   {
    "name": "W495",
@@ -1767,10 +1748,8 @@
     "https://cdm.link/pulsar-w495-eq/"
    ],
    "score": 5,
-   "status": "claimed",
-   "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "status": "queued",
+   "added": "2026-12-08"
   },
   {
    "name": "WaveLab Pro 13",

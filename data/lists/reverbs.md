@@ -40,4 +40,6 @@ sections:
         why: "Pitch shifting in the feedback path makes the tail rise in pitch: the 'shimmer' sound for pads, ambient and guitar textures."
       - tool: unfiltered-audio-tails
         why: "Made with BT: it listens for note changes and drops clashing material from the decay, so long tails stay consonant with the chords."
+      - tool: polyverse-comet
+        why: "Long, smooth tails that don't model a room, with five preset slots you can glide between so the space changes as the track plays."
 ---

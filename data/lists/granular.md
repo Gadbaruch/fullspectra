@@ -26,6 +26,8 @@ sections:
     picks:
       - tool: baby-audio-grainferno
         why: "Turns your samples into grain clouds or, with grains fast enough to become oscillators, a playable synth voice tuned to your song. Morph between two sources."
+      - tool: steinberg-padshop-2
+        why: "A granular oscillator next to a spectral one that rebuilds samples from their partials. Load your own samples and turn them into pads."
       - tool: arturia-pigments
         why: "A granular engine next to wavetable, analog, sampling, harmonic and modal ones in the same synth, all under one visual modulation system."
 ---

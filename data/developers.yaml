@@ -1606,3 +1606,19 @@ rob-papen:
   about: Sound designer's plugin company making synths such as Predator, Blue and BLADE, and effects.
   checked: false
   source: https://www.robpapen.com/BLADE-2.html
+
+kilohearts:
+  name: Kilohearts
+  site: https://kilohearts.com/
+  kind: company
+  about: Swedish plugin maker of the Phase Plant synth, Snapin effects and the free Kilohearts Essentials.
+  checked: false
+  source: https://kilohearts.com/products/phase_plant
+
+polyverse:
+  name: Polyverse
+  site: https://polyversemusic.com/
+  kind: company
+  about: Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse.
+  checked: false
+  source: https://polyversemusic.com/products/comet/
