@@ -1707,3 +1707,54 @@ decomposer:
   about: Makes the Sitala drum sampler; the site is run by Directed Edge, Inc.
   checked: false
   source: https://decomposer.de/sitala/
+
+paul-brossier:
+  name: Paul Brossier
+  site: https://aubio.org/
+  kind: open-source
+  about: Created aubio, a C library for labelling music and sounds, out of his PhD at Queen Mary University of London's Centre for Digital Music.
+  checked: false
+  source: https://aubio.org/manual/latest/about.html
+
+department-of-computational-perception-jku-linz:
+  name: Department of Computational Perception, JKU Linz
+  site: https://github.com/CPJKU
+  kind: research
+  based: Linz, Austria
+  about: Music information retrieval research group at Johannes Kepler University Linz; develops madmom with OFAI Vienna.
+  checked: false
+  source: https://raw.githubusercontent.com/CPJKU/madmom/main/README.rst
+
+jono-brandel-and-lullatone:
+  name: Jono Brandel and Lullatone
+  site: https://patatap.com/
+  kind: indie
+  size: small
+  about: Designer-developer Jono Brandel with the Japanese duo Lullatone (Shawn James Seymour and Yoshimi Tomida); made Patatap and Typatone.
+  checked: false
+  source: https://www.lullatone.com/?p=2090
+
+fun-and-awe:
+  name: Fun and Awe
+  site: https://apps.apple.com/us/app/operator-xr-music-creation/id6747340770
+  kind: indie
+  about: Studio of artists, engineers, writers and designers; made OPERATOR for Apple Vision Pro.
+  checked: false
+  source: https://apps.apple.com/us/app/operator-xr-music-creation/id6747340770
+
+double-jack:
+  name: Double Jack
+  site: https://maestro-game.com/
+  kind: indie
+  based: Paris, France
+  about: "Paris game studio; Maestro, its first game, grew from the free demo Maestro: The Masterclass."
+  checked: false
+  source: https://store.steampowered.com/app/2701700/Maestro/
+
+phosfiend-systems:
+  name: Phosfiend Systems
+  site: http://fractgame.com/
+  kind: indie
+  about: Richard Flanagan's studio, with Quynh Nguyen and Henk Boom; made FRACT OSC.
+  checked: false
+  source: https://store.steampowered.com/app/224760/FRACT_OSC/
