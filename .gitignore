@@ -8,3 +8,4 @@ dist/
 !.env.example
 .gstack/
 .cache/
+reports/loop/feed-new.json

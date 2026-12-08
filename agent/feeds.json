@@ -35,6 +35,11 @@
       "name": "Sound on Sound",
       "url": "https://www.soundonsound.com/rss.xml",
       "kind": "outlet"
+    },
+    {
+      "name": "Valhalla DSP blog",
+      "url": "https://valhalladsp.com/feed/",
+      "kind": "developer"
     }
   ]
 }
