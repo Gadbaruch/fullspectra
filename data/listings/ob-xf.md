@@ -28,7 +28,7 @@ keywords:
     why: "Brassy, wide polyphonic pads are its home ground."
 differentiators:
   - text: "One of three free synths on this shelf, and open source."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana]
   - text: "Carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift."
     vs: *peers
   - text: "Runs on Linux, as CLAP and LV2."
@@ -122,3 +122,4 @@ A free, open-source virtual analog polysynth inspired by Oberheim's OB-X, carryi
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).

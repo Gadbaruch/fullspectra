@@ -1526,3 +1526,19 @@ audacity-team:
   about: Open-source project behind the Audacity audio editor, developed by Muse Group since 2021.
   checked: false
   source: https://www.audacityteam.org/
+
+expressive-e:
+  name: Expressive E
+  site: https://www.expressivee.com/
+  kind: company
+  about: Maker of the Osmose and Touché expressive controllers and MPE synth plugins.
+  checked: false
+  source: https://www.expressivee.com/88-noisy-two
+
+moog-music:
+  name: Moog Music
+  site: https://www.moogmusic.com/
+  kind: company
+  about: Synth maker; also makes iOS and desktop software versions of its instruments.
+  checked: false
+  source: https://software.moogmusic.com/store/mariana
