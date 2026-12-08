@@ -45,6 +45,21 @@ cd "$WT"
   `listings: +5 (Reverb, Granular…)`.
 - Rules or taxonomy changes also get a dated line in `DECISIONS.md` ("by the agent loop").
 
+## 3b. QA live (Gad's rule, CLAUDE.md: after every push, without asking)
+- Wait for the deploy: `gh run list --workflow Deploy --branch main --limit 3`, then
+  `gh run watch <id> --exit-status` on the newest run. Runs cancel each other, so make sure the
+  newest *successful* run's commit includes yours (`git merge-base --is-ancestor <yours> <its sha>`).
+  If the deploy fails, fix it first: that outranks everything else in the run.
+- Then check on https://fullspectra.org, desktop and mobile (375 px wide), with the browser tools
+  this session has (the gstack `/browse` skill is preferred): every page the push changed (new or
+  edited `/tools/<slug>/` pages, their shelf page with its filters, any changed category, keyword
+  or redirect), plus the buttons and links on them (Visit developer, stores, demos, alternatives).
+  Look for console errors, broken images or layout, and sideways scrolling.
+- Data-only pushes that change no page (queue, `agent/state/`, run logs, playbooks) need only the
+  deploy check.
+- Fix anything broken and push again (then QA that push). Log what you checked in the run report:
+  `QA: <pages>, desktop + 375 px — ok` or what was fixed.
+
 ## 4. Report
 Append to `reports/loop/<YYYY-MM-DD>.md` (create with a `# Agent loop — <date>` heading if new),
 in the same push as the work:
