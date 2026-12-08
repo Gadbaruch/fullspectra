@@ -165,7 +165,7 @@ export function priceLabel(d: Listing['data'], cur: Currency = 'USD') {
   const { value, estimated } = priceIn(d, cur);
   const n = `${estimated ? '≈' : ''}${SYMBOL[cur]}${value % 1 ? value.toFixed(2) : value}`;
   if (d.price_model === 'freemium' || d.price_model === 'subscription') return d.price_usd === 0 ? (d.price_model === 'freemium' ? 'Freemium' : 'Free + subscription') : `From ${n}`;
-  return n;
+  return d.price_from ? `From ${n}` : n;
 }
 
 /** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */

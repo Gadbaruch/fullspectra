@@ -107,6 +107,7 @@ Set the **risk label** to `use at your own risk` for unsigned or unknown-develop
 - **Platforms:** macOS, Windows, Linux, iOS/iPadOS, Android, Web, VR.
 - **Formats:** VST3, VST2, AU, AUv3, AAX, CLAP, LV2, standalone, web app. Leave empty if not applicable.
 - **Price model:** free, paid (with price), freemium, subscription, open source.
+  - **Several paid editions** (Intro / Standard / Suite…): the price is the cheapest edition's list price with `price_from: true`, so the site shows "From $99"; name every edition with its $ and € price in `price_note`.
 - **Difficulty** (see below).
 - **Industry-use status** (see below).
 
@@ -132,6 +133,7 @@ This is a status, not a keyword. It never counts as a quality word, and it never
 3. **Normalize** to the master list in `claude/keywords.md` (read it with the Projects tool if it exists). Map synonyms and spellings to the canonical keyword (lofi / lo fi → lo-fi).
 4. Words not on the master list go under **Pending keywords**, with a suggested mapping, never straight into the listing.
 5. For multi-mode tools, rank by what's central to the product, not every adjective on the page. Consider `versatile`.
+   - A Feel says what the tool *is*, not a feature it has: a DAW with some MIDI generators isn't `generative`, Racks don't make it `modular`. Ask whether someone looking for that Feel would want this tool for it.
 6. Keep **3–6 keywords**, ranked, each with a one-phrase reason.
 
 ## Step 6 — Write the listing

@@ -45,6 +45,7 @@ const listings = defineCollection({
       price_eur: z.number().min(0).optional(), // official euro price, when the developer publishes one
       price_model: z.enum(PRICE_MODELS),
       price_note: z.string().optional(),
+      price_from: z.boolean().optional(), // paid with several editions: show "From $X" (X = cheapest edition)
       difficulty: z.enum(LEVELS),
       difficulty_reason: z.string().min(1),
       first_release: yearMonth,

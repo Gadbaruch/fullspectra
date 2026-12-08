@@ -269,6 +269,12 @@ Decided by Gad after a report on BBC Symphony Orchestra ("we say it's freemium b
 - `price_note` says where the free edition is and what it needs (account sign-in, free plan).
 - Backfill: done on 8 Dec 2026 for all 137 live free, freemium and open-source listings (mechanical). Fixed: BBC Symphony Orchestra, Guitar Rig, Massive XL, Reaktor, Waveform, Voltage Modular. No version bump, so no listing needs re-backfilling.
 
+### v13 addendum — 2026-12-08 — `price_from`; Feels name what's central (no version bump)
+Decided by Gad after a report on Ableton Live (price "$99" read as the price of Live; "it's not generative even though it has some features like that"):
+- New optional field `price_from: true` for paid tools sold in several editions. `price_usd` / `price_eur` stay the cheapest edition's list price; the site shows "From $99". `price_note` names every edition with its price.
+- Feels describe what the tool is, not features it has. A side feature (a DAW's MIDI generators, Racks) doesn't earn `generative` or `modular`.
+- Backfill: none required; apply when a listing is next touched. Ableton Live updated the same day.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

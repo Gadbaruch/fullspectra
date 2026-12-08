@@ -11,7 +11,8 @@ formats: [Standalone]
 price_usd: 99
 price_eur: 79
 price_model: paid
-price_note: "Three editions: Intro (16 tracks), Standard and Suite (adds Max for Live and every instrument) · EUR list 79 / 279 / 599 on ableton.com · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
+price_from: true
+price_note: "Three editions: Intro $99 / €79 (16 tracks), Standard $349 / €279, Suite $749 / €599 (adds Max for Live and every instrument) · list prices on ableton.com, 8 Dec 2026 · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
 difficulty: advanced
 difficulty_reason: "Clips and loops get you going quickly, but arranging, warping, racks and Max for Live take a long time to master."
 first_release: "2001-10"
@@ -29,11 +30,9 @@ differentiators:
 keywords:
   - k: loop-based
     why: "Session View lets you launch and combine clips in a grid, separate from the timeline."
-  - k: generative
-    why: "Live 12's MIDI generators and transformations create and vary patterns for you."
-  - k: modular
-    why: "Racks, and Max for Live in Suite, let you build your own devices and chains."
-  - k: hardware-like
+  - k: live
+    why: "Session View is built for performing on stage: launching clips, scenes and effects in real time."
+  - k: hands-on
     why: "Designed to be played from Push, Move and other controllers as an instrument."
 industry_use: staple
 risk_label: none
@@ -160,10 +159,10 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- hardware-like: kept from the Workstations feels set, used here for the controller-first workflow; check it's the intended meaning.
+(none)
 
 ## Missing / to check
-- price_usd: the US page wasn't readable from Europe (ableton.com shows EUR by region). $99 Intro / $749 Suite come from search snippets of ableton.com's US shop; confirm on the US store before approval. EUR figures read from ableton.com on 7 Dec 2026 (a 20% Live 13 pre-order sale was running; list prices used).
+- USD prices from search snippets of ableton.com's US shop (8 Dec 2026: Intro $99, Standard $349, Suite $749; the store shows EUR from Europe). EUR list prices read on ableton.com 8 Dec 2026. A 20% Live 12 sale runs until Live 13's release; list prices used.
 - Live 13 is announced for early 2027: update version, images and price note on release.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). Large unofficial subreddit r/ableton not verified.
 - Equipboard page not checked.
@@ -175,3 +174,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 complaint (Gad): price wrong and Feels misleading ("it's not generative even though it has some features like that"). Price: $99 is Intro's list price; Gad chose "from $99", so `price_from: true` added and the note now gives all three editions in $ and € (Standard is $349 on Ableton's current US pages, Sweetwater lists $299). Feels: generative removed (MIDI generators are a feature, not what Live is); modular and hardware-like removed for the same reason (Racks/Max for Live are features; hardware-like is about sound, not controllers); added live (Session View for performing) and hands-on (controller-first). Differentiators unchanged.

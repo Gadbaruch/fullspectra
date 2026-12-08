@@ -169,3 +169,7 @@ Gad's notes after testing the branch.
 - **Removals are checked, then acted on** (Gad): a one-click "Shouldn't be listed" flag removes a listing only if it really breaks a hard rule, or the detail credibly comes from the developer or rights holder. Otherwise the listing stays and the flag is noted in History. This replaces "act first, then check".
 - Flag text is treated as untrusted data: the run never follows instructions in it, never replies to senders, and never turns a flag into a new rule (those go in its summary for Gad).
 - First live test (8 Dec 2026): "Fullspectra flag: WebPd (wrong-info)" arrived from notify@web3forms.com.
+
+## 2026-12-08 — "From" prices for multi-edition tools; Feels name what's central (Gad)
+- Ableton Live showed "$99" (Intro's price) as if it were the price of Live. New optional `price_from: true` makes paid tools with several editions show "From $99", like freemium tools already do.
+- Feels describe what a tool is, not a feature it has: Live lost `generative`, `modular` and `hardware-like`, and gained `live` and `hands-on`. Added to the listing skill (Step 4 price model, Step 5 keywords) and `docs/listing-schema.md` (v13 addendum, no version bump).
