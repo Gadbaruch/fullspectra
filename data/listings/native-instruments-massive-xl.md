@@ -43,7 +43,7 @@ approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/massive-xl-player
 stores: []
 links:
-  - label: "Developer (Massive XL Player (free))"
+  - label: "Massive XL Player (free)"
     url: https://www.native-instruments.com/products/massive-xl-player
   - label: "Massive XL (full)"
     url: https://www.native-instruments.com/products/massive-xl

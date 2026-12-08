@@ -42,7 +42,7 @@ approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/reaktor-player
 stores: []
 links:
-  - label: "Developer (Reaktor Player (free))"
+  - label: "Reaktor Player (free)"
     url: https://www.native-instruments.com/products/reaktor-player
   - label: "Reaktor 6 (full)"
     url: https://www.native-instruments.com/products/reaktor

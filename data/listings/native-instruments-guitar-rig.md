@@ -45,7 +45,7 @@ approved_on: 2026-12-07
 url: https://www.native-instruments.com/products/guitar-rig-player
 stores: []
 links:
-  - label: "Developer (Guitar Rig 7 Player (free))"
+  - label: "Guitar Rig 7 Player (free)"
     url: https://www.native-instruments.com/products/guitar-rig-player
   - label: "Guitar Rig 7 Pro"
     url: https://www.native-instruments.com/products/guitar-rig-pro

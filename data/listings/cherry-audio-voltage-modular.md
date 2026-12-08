@@ -40,7 +40,7 @@ approved_on: 2026-12-07
 url: https://store.cherryaudio.com/bundles/voltage-modular-nucleus
 stores: []
 links:
-  - label: "Developer (Nucleus (free))"
+  - label: "Nucleus (free)"
     url: https://store.cherryaudio.com/bundles/voltage-modular-nucleus
   - label: "Full Voltage Modular"
     url: https://cherryaudio.com/products/voltage-modular

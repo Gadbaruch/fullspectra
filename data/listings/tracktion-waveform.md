@@ -42,7 +42,7 @@ approved_on: 2026-12-07
 url: https://www.tracktion.com/products/waveform-free
 stores: []
 links:
-  - label: "Developer (Waveform Free)"
+  - label: "Waveform Free"
     url: https://www.tracktion.com/products/waveform-free
   - label: "Waveform Pro"
     url: https://www.tracktion.com/products/waveform-pro
