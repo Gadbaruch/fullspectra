@@ -30,6 +30,10 @@ sections:
     picks:
       - tool: waves-bass-fingers
         why: "A fingerstyle electric bass with keyswitched slides, ghost notes and mutes, so a keyboard part plays like a bassist."
+  - heading: Drums
+    picks:
+      - tool: klevgrand-oneshot
+        why: "Multi-sampled kits with velocity layers, round robins and humanize controls, plus a Motion engine for cymbal swells and brushes."
   - heading: Voices
     picks:
       - tool: spitfire-audio-mervyn-warren-choir

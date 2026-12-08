@@ -21,7 +21,7 @@ last_update_note: "Launch version"
 added: 2026-12-07
 differentiators:
   - text: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine follows."
-    vs: &peers [arturia-efx-fragments, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+    vs: &peers [arturia-efx-fragments, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, minimal-audio-lucid]
   - text: "Made for tape stops, half-time drops and glitch edits."
     vs: *peers
 keywords:
@@ -132,3 +132,4 @@ A time-bending granular multi-effect: draw speed shifts, stutter steps and direc
 - 2026-12-07 euro prices added; approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).

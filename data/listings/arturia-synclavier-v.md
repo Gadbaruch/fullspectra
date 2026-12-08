@@ -21,7 +21,7 @@ last_update_note: "v2.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Synclavier, combining additive synthesis, FM and sampling."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, gforce-halogen-fm]
   - text: "Triples the original's sound generation."
     vs: *peers
 keywords:
@@ -156,3 +156,4 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).

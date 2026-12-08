@@ -21,7 +21,7 @@ last_update_note: "v1.0.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free synth on this shelf: a compact Bazille on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4, roland-system-100]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4, roland-system-100, gforce-map]
   - text: "A 16-step sequencer with morphable snapshots."
     vs: *peers
 keywords:
@@ -122,3 +122,4 @@ A compact, free version of Bazille, first made for Computer Music magazine reade
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).

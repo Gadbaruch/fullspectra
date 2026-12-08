@@ -32,6 +32,8 @@ sections:
         why: "Digital distortion that makes no attempt to sound analog: sample-rate reduction feeding up to three stages of ten clipping algorithms."
       - tool: native-instruments-tape-wobble
         why: "Wow, flutter, saturation, noise and high-end roll-off, so a sound feels like it came off an old tape machine."
+      - tool: izotope-fxeq
+        why: "Five effects (saturation, lo-fi, reverb, delay, modulation) painted onto EQ bands, so each acts only where you draw it."
   - heading: Instruments
     picks:
       - tool: waldorf-streichfett

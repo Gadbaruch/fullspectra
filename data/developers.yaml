@@ -1646,3 +1646,43 @@ waldorf:
   about: German synthesizer maker (founded 1989) of hardware and software wavetable instruments.
   checked: false
   source: https://waldorfmusic.com/blofeld-plugin/
+
+minimal-audio:
+  name: Minimal Audio
+  site: https://www.minimal.audio/
+  kind: company
+  about: US plugin maker behind Current, Rift, Cluster Delay, Lucid and Evoke.
+  checked: false
+  source: https://www.minimal.audio/products/lucid
+
+zplane:
+  name: zplane
+  site: https://products.zplane.de/
+  kind: company
+  about: Berlin audio technology company behind élastique time-stretching and the PEEL and RETUNE plugins.
+  checked: false
+  source: https://products.zplane.de/products/peel-stems/
+
+relab-development:
+  name: Relab Development
+  site: https://relabdevelopment.com/
+  kind: company
+  about: Danish plugin maker of hardware-accurate reverbs (LX480, REV6000, Q82) and dynamics.
+  checked: false
+  source: https://relabdevelopment.com/product/relab-176/
+
+klevgrand:
+  name: Klevgrand
+  site: https://klevgrand.com/
+  kind: company
+  about: Swedish maker of plugins and iOS apps, including OneShot, DAW Cassette and Brusfri.
+  checked: false
+  source: https://klevgrand.com/products/oneshot
+
+future-audio-workshop:
+  name: Future Audio Workshop
+  site: https://www.futureaudioworkshop.com/
+  kind: company
+  about: Plugin maker behind SubLab, SubLab XL and Circle².
+  checked: false
+  source: https://www.futureaudioworkshop.com/sublab

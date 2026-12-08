@@ -27,7 +27,7 @@ keywords:
     why: "Brings voice forward from noise."
 differentiators:
   - text: "AI noise removal for voice with one main control."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke]
   - text: "For music, podcasts and video."
     vs: *peers
 tags: [ai]
@@ -116,3 +116,4 @@ AI-powered noise removal for vocals and spoken voice: a neural network separates
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = firs
 added: 2026-12-07
 differentiators:
   - text: "Slices loops with groove extraction, and resynthesises sounds offline with no CPU cost."
-    vs: &peers [native-instruments-battery, waves-intrigger-drum-replacer]
+    vs: &peers [native-instruments-battery, waves-intrigger-drum-replacer, gforce-icondrum, klevgrand-oneshot]
   - text: "Per-pad pattern lengths for polyrhythms."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A drum machine plug-in for building beats from your own samples or its 2 GB fact
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).

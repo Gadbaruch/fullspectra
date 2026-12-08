@@ -14,6 +14,8 @@ sections:
         why: "Captures grains in rhythm and pans them in 3D, turning any input into rhythmic fragments or cinematic textures."
       - tool: baby-audio-hyperwarp
         why: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine chops the audio into snapshots and replays them to match."
+      - tool: minimal-audio-lucid
+        why: "Rebuilds any sound grain by grain while retuning every grain to your scale and keeping it locked to the DAW grid, so the textures stay in key and in time."
   - heading: In delays and reverbs
     picks:
       - tool: unfiltered-audio-silo

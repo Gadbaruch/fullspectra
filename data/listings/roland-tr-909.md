@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1983 TR-909, analogue drums plus sampled cymbals."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, unfiltered-audio-battalion]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, unfiltered-audio-battalion, roland-tr-606]
   - text: "TR-REC sequencer with a lane per drum, flams, sub-steps, soft hits, and per-lane last step and shuffle."
     vs: *peers
   - text: "Per-instrument gain overdrives the modelled circuits; patterns drag into the DAW as audio or MIDI."
@@ -107,3 +107,4 @@ Roland's plugin recreation of the TR-909, its 1983 drum machine that mixed analo
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum synths: a model of Roland's analogue/digital drum machine, next to the TR-808.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).

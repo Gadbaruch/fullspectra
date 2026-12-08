@@ -22,7 +22,7 @@ last_update_note: "v3.10 (installer dated Oct 2026); Twin 3 launched 7 Feb 2023"
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators and filters taken from FabFilter's filter plugins."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, gforce-axxess, roland-system-8, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra, korg-multi-poly-native]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, gforce-axxess, roland-system-8, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra, korg-multi-poly-native, gforce-oberheim-tvs-pro, korg-polysix]
   - text: "Drag any modulation source onto any control; supports MPE and runs as AUv3 on iPad."
     vs: *peers
 keywords:
@@ -172,3 +172,4 @@ A virtual-analog subtractive synth with four analog-modelled oscillators, filter
 - 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
 - 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-multi-poly-native); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-tvs-pro, korg-polysix); still hold, `vs` updated (Claude).

@@ -14,6 +14,8 @@ sections:
         why: "A vocal tuner that goes from subtle correction to the hard-tuned effect, with formant control and a zero-latency Live mode."
       - tool: izotope-vocalsynth-2
         why: "Vocoder, talkbox and bitcrushed Compuvox robot voices in one plugin, played from MIDI or following the voice, with a tempo-synced stutter effect after them."
+      - tool: minimal-audio-evoke
+        why: "Resynthesizes the voice into new characters, from choirs to glassy synthetic leads, with four scale-aware harmonies and hard-tune."
   - heading: Stutters and skips
     picks:
       - tool: izotope-stutter-edit-2

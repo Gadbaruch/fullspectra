@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Real-time noise profiling with transient preservation."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, minimal-audio-lucid]
   - text: "Higher low-frequency resolution for music."
     vs: *peers
 keywords:
@@ -111,3 +111,4 @@ Noise reduction for music with real-time noise profiling, transient preservation
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
