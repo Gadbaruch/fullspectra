@@ -21,7 +21,7 @@ last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only West Coast instrument on this shelf: Buchla's Music Easel with low-pass gates."
-    vs: &peers [arturia-arp-2600-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600]
+    vs: &peers [arturia-arp-2600-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "Complex oscillators, AM and FM for evolving music."
     vs: *peers
 keywords:
@@ -141,3 +141,4 @@ A recreation of Don Buchla's Music Easel, the early-1970s West Coast modular ins
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).

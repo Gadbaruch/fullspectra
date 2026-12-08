@@ -267,10 +267,9 @@
     "https://cdm.link/free-spectral-synth-from-steinberg-x-stream/"
    ],
    "score": 7,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "steinberg-x-stream"
   },
   {
    "name": "XILS 3",
@@ -283,10 +282,9 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "xils-lab-xils-3-le"
   },
   {
    "name": "XILS 505",
@@ -299,10 +297,9 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "xils-lab-xils-505"
   },
   {
    "name": "ARC X",
@@ -315,10 +312,9 @@
     "https://www.gearnews.com/arc-on-ear-ik-multimedia-studio/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "note": "2026-12-08: skipped, ikmultimedia.com disallows ClaudeBot, first release date not found in any source, no official image reachable."
   },
   {
    "name": "Kaoss Pad",
@@ -727,10 +723,9 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "xils-lab-xils-4"
   },
   {
    "name": "SynthMaster 2",

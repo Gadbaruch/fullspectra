@@ -21,7 +21,7 @@ last_update_note: "v2.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Oberheim Matrix-12, with 15 filter modes, five envelopes and a large modulation matrix."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana, korg-arp-odyssey, gforce-oberheim-sem]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana, korg-arp-odyssey, gforce-oberheim-sem, xils-lab-xils-505]
   - text: "The deepest analog programming among Arturia's models here."
     vs: *peers
 keywords:
@@ -138,3 +138,4 @@ A software Oberheim Matrix-12, the 1980s programmable analog polysynth with modu
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).

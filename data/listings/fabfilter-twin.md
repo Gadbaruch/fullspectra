@@ -21,7 +21,7 @@ last_update_note: "v3.10 (installer dated Oct 2026); Twin 3 launched 7 Feb 2023"
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators and filters taken from FabFilter's filter plugins."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana, korg-arp-odyssey, gforce-oberheim-sem]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana, korg-arp-odyssey, gforce-oberheim-sem, xils-lab-xils-505]
   - text: "Drag any modulation source onto any control; supports MPE and runs as AUv3 on iPad."
     vs: *peers
 keywords:
@@ -162,3 +162,4 @@ A virtual-analog subtractive synth with four analog-modelled oscillators, filter
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).

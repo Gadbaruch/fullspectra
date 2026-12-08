@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1981 TB-303 bass synth."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, korg-arp-odyssey, gforce-oberheim-sem]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, korg-arp-odyssey, gforce-oberheim-sem, xils-lab-xils-505]
   - text: "Built-in pattern sequencer with accent and slide, plus a randomiser that generates new lines."
     vs: *peers
   - text: "Extended panel adds drive and delay; an edit view sets pitch, gate, accent and slide per step."
@@ -116,3 +116,4 @@ Roland's plugin recreation of the TB-303, its 1981 bass synth, modelled at circu
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Analog-style: Roland's "Software Bass Line" recreating the analogue TB-303.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "v1.1.3 (rev. 16518, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A polyphonic modular with digital oscillators: phase distortion, FM and fractal resonance."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "A morphing sequencer and a spring reverb."
     vs: *peers
 keywords:
@@ -137,3 +137,4 @@ A large polyphonic modular synth with patch cables, digital oscillators (phase d
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "KORG's circuit-modelled ARP 2600 (CMT); KORG says all 100 patches in the original Patch Book sound right."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "Adds a second SEM-inspired filter, drive, a sequencer, arpeggiator and up to 16-voice polyphony."
     vs: *peers
   - text: "Colour-coded panel option, signal-flow arrows on cables and on-screen help for every control."
@@ -91,3 +91,4 @@ KORG's software ARP 2600, the 1971 semi-modular synth, modelled with KORG's CMT 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: KORG calls it a "semi-modular synthesizer".
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).

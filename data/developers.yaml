@@ -1558,3 +1558,11 @@ gforce-software:
   about: Plugin maker known for officially licensed Oberheim recreations and other vintage synths.
   checked: false
   source: https://www.gforcesoftware.com/products/oberheim-sem/
+
+xils-lab:
+  name: XILS-lab
+  site: https://www.xils-lab.com/
+  kind: company
+  about: French plugin maker of vintage synth, vocoder and effect recreations, such as the XILS 3 and XILS 4 matrix synths.
+  checked: false
+  source: https://www.xils-lab.com/store/xils4/

@@ -21,7 +21,7 @@ last_update_note: "v1.2 (new light theme shown on the product page); exact date 
 added: 2026-12-07
 differentiators:
   - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, steinberg-x-stream]
   - text: "Load two sources and morph between them."
     vs: *peers
 keywords:
@@ -144,3 +144,4 @@ A granular instrument that breaks your samples into tiny grains and rebuilds the
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/sample-based (7 listings).
+- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-x-stream); still hold, `vs` updated (Claude).
