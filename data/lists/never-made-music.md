@@ -1,7 +1,7 @@
 ---
 title: "Never made music? Start here"
 status: approved
-premise: "No theory, no gear, no money needed. Make something tonight."
+premise: "No theory and no gear needed, and most of it is free. Make something tonight."
 how_picked: "Everything here works for someone who has never touched a music app. Most are free, most run in a browser or on the phone you already have, and the order goes from playing around, to learning the basics, to finishing a whole track."
 updated: 2026-12-08
 sections:
