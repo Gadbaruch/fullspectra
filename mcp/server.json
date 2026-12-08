@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.fullspectra/fullspectra",
+  "title": "Fullspectra",
+  "description": "Curated guide to music software: plugins, DAWs, web tools, live coding, AI. Find, compare, sales.",
+  "websiteUrl": "https://fullspectra.org",
+  "repository": {
+    "url": "https://github.com/Gadbaruch/fullspectra",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fullspectra-mcp.jamscreen.workers.dev/mcp"
+    }
+  ]
+}
