@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Strudel
 slug: strudel
 developer: Strudel contributors
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-09"
 last_update_note: "@strudel/core 1.2.4 (Codeberg release, 10 Sep 2025); the repository and live site are updated continuously (commits on 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "TidalCycles' pattern language in JavaScript, running in a web page."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, tidalcycles]
+  - text: "Built-in samples and synths with nothing to install."
+    vs: *peers
 keywords:
   - k: live
     why: "A browser REPL built for performing: edit a pattern and it changes on the next cycle."
@@ -136,3 +141,4 @@ TidalCycles' pattern language, rewritten in JavaScript so it runs in a web page.
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a web-based live coding environment that implements the Tidal Cycles algorithmic pattern language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

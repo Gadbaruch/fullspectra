@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: MicroShift
 slug: soundtoys-microshift
 developer: Soundtoys
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range updates together"
 added: 2026-12-07
+differentiators:
+  - text: "Three widening styles modelled on the Eventide H3000 and AMS DMX 15-80S."
+    vs: &peers [brainworx-bx-stereomaker, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+  - text: "A Focus knob keeps lows and mids in the centre."
+    vs: *peers
 keywords:
   - k: lush
     why: "Micro pitch shift plus time-varying delay for thick, wide doubles."
@@ -153,3 +158,4 @@ A stereo widener built on the classic studio trick of detuning and delaying each
 - 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Make It Wide: classic stereo widening trick")
 - 2026-12-07 approved by Gad
 - 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

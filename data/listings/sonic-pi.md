@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Sonic Pi
 slug: sonic-pi
 developer: Sam Aaron and contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-08"
 last_update_note: "App v5.0.0 (GitHub release, 7 Aug 2026); the web version shows v5.1 on sonic-pi.net (7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "The only tool here that also runs as a plugin inside a DAW."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, strudel, tidalcycles]
+  - text: "Ships a full tutorial from its origins as a school project."
+    vs: *peers
 keywords:
   - k: live
     why: "Made to be played on stage: live loops change while the music runs."
@@ -147,3 +152,4 @@ A free code-based instrument: you write short Ruby-style programs and change the
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free instrument that you play by writing code" and a "live coding music studio".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

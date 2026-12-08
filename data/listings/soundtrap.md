@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Soundtrap"
 slug: soundtrap
 developer: Soundtrap
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
+differentiators:
+  - text: "Beat-making and podcasting in one browser studio."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, ultrabox]
+  - text: "Widely used in schools for its online collaboration."
+    vs: *peers
 keywords:
   - k: collaborative
     why: "Make music online with others, on any device, in the same project."
@@ -94,3 +99,4 @@ A browser-based studio for recording, beat-making and podcasting, with loops, vi
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: soundtrap.com describes an online studio to "create & record easily"
 - 2026-12-07 image from soundtrap.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

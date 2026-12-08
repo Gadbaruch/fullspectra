@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Extempore
 slug: extempore
 developer: Andrew Sorensen and Ben Swift
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v0.13.0 (GitHub release, 27 Nov 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Live-code the synths and effects themselves, down to the signal."
+    vs: &peers [gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "Pairs Scheme with xtlang, which compiles to native code for real-time DSP."
+    vs: *peers
 keywords:
   - k: live
     why: "Built for live coding: you redefine running code, down to the DSP, during a performance."
@@ -119,3 +124,4 @@ A live-coding environment where you can change not only the music but the synths
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "A cyber-physical programming environment", docs centre on live coding.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

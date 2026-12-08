@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Soundation"
 slug: soundation
 developer: Soundation
@@ -25,6 +25,11 @@ keywords:
     why: "12,000 to 25,000+ loops and samples depending on plan."
   - k: ai-assisted
     why: "Gennie generates audio samples from text prompts."
+differentiators:
+  - text: "Gennie generates samples from text prompts."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundtrap, ultrabox]
+  - text: "A simple sampler turns audio into playable instruments."
+    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -85,3 +90,4 @@ A browser-based studio for making music alone or with others in real time, with 
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: soundation.com: "Make music in an online studio"
 - 2026-12-07 images from soundation.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

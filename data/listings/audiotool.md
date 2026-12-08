@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Audiotool"
 slug: audiotool
 developer: Audiotool
@@ -17,6 +17,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Web app, updated continuously; no dated changelog checked (new Studio introduced in 2026, per an official video)"
 added: 2026-12-07
+differentiators:
+  - text: "Patch virtual synths, drum machines and effects with cables in the browser."
+    vs: &peers [amped-studio, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "Free and ad-free, and you can build your own devices."
+    vs: *peers
 keywords:
   - k: collaborative
     why: "A multiplayer studio: remix, collaborate and publish with the community."
@@ -80,3 +85,4 @@ A free, ad-free music studio in the browser where you patch virtual synths, drum
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: audiotool.com: "Make Music. Together. Free. No ads. A full studio in your browser."
 - 2026-12-07 image from audiotool.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Overtone
 slug: overtone
 developer: Overtone contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-10"
 last_update_note: "Last commit Oct 2025; latest tagged release v0.16.3331 (Nov 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "A Clojure library driving SuperCollider from a REPL."
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+  - text: "The project Sam Aaron worked on before Sonic Pi."
+    vs: *peers
 keywords:
   - k: live
     why: "Made for live coding: you redefine synths and patterns from the REPL while they play."
@@ -105,3 +110,4 @@ A Clojure library for making music with code: it talks to the SuperCollider soun
 ## History
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

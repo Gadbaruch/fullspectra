@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "CLA Nx"
 slug: waves-cla-nx
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Chris Lord-Alge's Mix LA control room over any headphones."
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+  - text: "For monitoring mixes anywhere."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Reliable room reference."
@@ -115,3 +120,4 @@ Brings Chris Lord-Alge's Mix LA control room to any headphones, so you can monit
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Stereo Imaging')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

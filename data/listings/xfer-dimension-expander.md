@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Dimension Expander
 slug: xfer-dimension-expander
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2021-06"
 last_update_note: "v1.230 new GUI with delay-line display (BPB, Jun 2021); freeware page now offers v1.24, date not stated"
 added: 2026-12-07
+differentiators:
+  - text: "The only free plugin here."
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226]
+  - text: "A chorus-style 'dimension' effect rather than mid/side tricks."
+    vs: *peers
 keywords:
   - k: lush
     why: "Chorus-style doubling makes parts wide and thick."
@@ -103,3 +108,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad; its own notes had flagged the missing shelf)
 - 2026-12-07 interface image added from the official installer's interface graphics
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

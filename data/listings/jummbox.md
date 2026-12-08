@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "JummBox"
 slug: jummbox
 developer: Jummbus
@@ -25,6 +25,11 @@ keywords:
     why: "A compact pattern editor where the whole song lives in a shareable link."
   - k: chiptune
     why: "Its synth voices and drums suit retro, game-style music, like BeepBox."
+differentiators:
+  - text: "A BeepBox mod with more instruments, effects and modulation channels."
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+  - text: "Keeps the song-in-the-link sharing."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -104,3 +109,4 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 - 2026-12-07 image: screenshot of the editor with a few notes added by the agent, at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
