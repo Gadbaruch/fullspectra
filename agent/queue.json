@@ -2816,6 +2816,754 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-08"
+  },
+  {
+   "name": "LOCUS WAVE",
+   "developer": "Tonecraft Tokyo",
+   "url": "https://www.tonecraft.blue-x.tokyo/en/plugins/locus-wave",
+   "why": "first release covered by Synthtopia 2026-12-08; free spatial wavetable synth (Pro $15)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "TACTA Percussion",
+   "developer": "Trambustissimo",
+   "url": "https://apps.apple.com/us/app/tacta-percussion/id6818252016",
+   "why": "first release covered by Synthtopia 2026-12-08; iOS drum synth (app + AUv3)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/tacta-percussion-a-nord-drum-inspired-drum-synth-for-iphone-ipad/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "9A9",
+   "developer": "Altered Labs",
+   "url": "https://alteredlabs.net/products",
+   "why": "first release covered by Synthtopia 2026-12-08; TR-909-inspired drum machine for iOS, Mac, Windows, Linux (VCV module too)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "8A8",
+   "developer": "Altered Labs",
+   "url": "https://alteredlabs.net/products",
+   "why": "first release covered by Synthtopia 2026-12-08; TR-808-inspired drum machine for iOS, Mac, Windows, Linux (VCV module too)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "6A6",
+   "developer": "Altered Labs",
+   "url": "https://alteredlabs.net/products",
+   "why": "first release covered by Synthtopia 2026-12-08; TR-606-inspired drum machine for iOS, Mac, Windows, Linux (VCV module too)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "CA-78",
+   "developer": "Altered Labs",
+   "url": "https://alteredlabs.net/products",
+   "why": "first release covered by Synthtopia 2026-12-08; CR-78-inspired drum machine for iOS, Mac, Windows, Linux (VCV module too)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "n/vision Editor",
+   "developer": "Momo Müller",
+   "url": "https://roland-n-vision.jimdofree.com/",
+   "why": "new software editor (standalone/VST/AU) for Roland's n/vision synth, Gearnews 2026-12-08; check it fits (hardware editor)",
+   "sources": [
+    "https://www.gearnews.com/roland-n-vision-review-synth/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Vocal Reverb",
+   "developer": "Antares",
+   "url": "https://www.antarestech.com/",
+   "why": "free for a limited time (Bedroom Producers Blog 2026-12-08); not yet listed",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/08/antares-vocal-reverb/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Ozone 12",
+   "developer": "iZotope",
+   "url": "",
+   "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/mastering-assistants"
+  },
+  {
+   "name": "Master Match",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/mastering-assistants"
+  },
+  {
+   "name": "LANDR Mastering Plugin PRO",
+   "developer": "LANDR",
+   "url": "",
+   "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/mastering-assistants"
+  },
+  {
+   "name": "FASTER MASTER",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/mastering-assistants"
+  },
+  {
+   "name": "Superior Drummer 3",
+   "developer": "Toontrack",
+   "url": "",
+   "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/drums-percussion/drum-kits"
+  },
+  {
+   "name": "EZdrummer 3",
+   "developer": "Toontrack",
+   "url": "",
+   "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/drums-percussion/drum-kits"
+  },
+  {
+   "name": "Addictive Drums 2",
+   "developer": "XLN Audio",
+   "url": "",
+   "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/drums-percussion/drum-kits"
+  },
+  {
+   "name": "BFD 3.5",
+   "developer": "BFD",
+   "url": "",
+   "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/drums-percussion/drum-kits"
+  },
+  {
+   "name": "Chromaphone 3",
+   "developer": "Applied Acoustics Systems",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "Latin Percussion",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "Ample Percussion Cloudrum",
+   "developer": "Ample Sound",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "Ample China Traditional Percussion",
+   "developer": "Ample Sound",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "Hollywood Fantasy Percussion",
+   "developer": "EastWest Sounds",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "Bloom Drum Percussion",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/percussion"
+  },
+  {
+   "name": "SWAM Saxophones",
+   "developer": "Audio Modeling",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "PowerWoodwinds",
+   "developer": "MeldaProduction",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "PowerBrass",
+   "developer": "MeldaProduction",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "BEAUTYFLUTE Pro",
+   "developer": "UJAM",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "Hollywood Pop Brass",
+   "developer": "EastWest Sounds",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "Varazuvi Indian Flute",
+   "developer": "Varazuvi",
+   "url": "",
+   "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "instruments/real-instruments/winds"
+  },
+  {
+   "name": "Loopback",
+   "developer": "Rogue Amoeba",
+   "url": "",
+   "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/routing"
+  },
+  {
+   "name": "Voicemeeter",
+   "developer": "VB-Audio",
+   "url": "",
+   "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/routing"
+  },
+  {
+   "name": "JACK Audio Connection Kit",
+   "developer": "JACK project",
+   "url": "",
+   "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/routing"
+  },
+  {
+   "name": "Native Access",
+   "developer": "Native Instruments",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "Waves Central",
+   "developer": "Waves",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "Arturia Software Center",
+   "developer": "Arturia",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "iZotope Product Portal",
+   "developer": "iZotope",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "StudioRack",
+   "developer": "StudioRack (open source)",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "Audio Plugin Deactivator",
+   "developer": "(check)",
+   "url": "",
+   "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "utilities/plugin-managers"
+  },
+  {
+   "name": "Incredibox",
+   "developer": "So Far So Good",
+   "url": "",
+   "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/music-games"
+  },
+  {
+   "name": "Rhythm Doctor",
+   "developer": "7th Beat Games",
+   "url": "",
+   "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/music-games"
+  },
+  {
+   "name": "Beat Saber",
+   "developer": "Beat Games",
+   "url": "",
+   "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/music-games"
+  },
+  {
+   "name": "Audiosurf 2",
+   "developer": "Dylan Fitterer",
+   "url": "",
+   "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/music-games"
+  },
+  {
+   "name": "Thumper",
+   "developer": "Drool",
+   "url": "",
+   "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/music-games"
+  },
+  {
+   "name": "EXA: The Infinite Instrument",
+   "developer": "Aesthetic Interactive",
+   "url": "",
+   "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/vr-xr-worlds"
+  },
+  {
+   "name": "Paradiddle",
+   "developer": "Paradiddle",
+   "url": "",
+   "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/vr-xr-worlds"
+  },
+  {
+   "name": "LyraVR",
+   "developer": "Lyra",
+   "url": "",
+   "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/vr-xr-worlds"
+  },
+  {
+   "name": "Endel",
+   "developer": "Endel",
+   "url": "",
+   "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/generative-pieces"
+  },
+  {
+   "name": "Reflection",
+   "developer": "Brian Eno / Peter Chilvers",
+   "url": "",
+   "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/generative-pieces"
+  },
+  {
+   "name": "Trope",
+   "developer": "Brian Eno / Peter Chilvers",
+   "url": "",
+   "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
+   "sources": [],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-08",
+   "shelf": "toys/generative-pieces"
+  },
+  {
+   "name": "M1",
+   "developer": "KORG",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 7 outlet(s): CDM, Synthtopia, Bedroom Producers Blog, Gearnews, Attack Magazine, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/artists/i-did-have-a-couple-of-people-saying-youre-being-so-obsessive-but-it-had-lost-the-magic-and-so-he-said-do-you-know-what-to-do-and-i-said-i-do-how-going-back-to-her-korg-m1-demo-helped-donna-lewis-to-create-one-of-the-biggest-us-hits-of-1996",
+    "https://www.gearnews.com/korg-m1-synth/",
+    "https://bedroomproducersblog.com/2025/09/26/korg-m1-deal/"
+   ],
+   "score": 7,
+   "status": "duplicate",
+   "added": "2026-12-08",
+   "slug": "korg-m1"
+  },
+  {
+   "name": "MS-20",
+   "developer": "KORG",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 7 outlet(s): CDM, Synthtopia, Bedroom Producers Blog, Gearnews, Attack Magazine, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/behringer-clones-vintage-70s-synth-dude-oh-and-the-korg-ms-20/",
+    "https://www.synthtopia.com/content/2024/02/01/how-the-korg-ms-20-synthesizer-sq-10-sequencer-shaped-the-sound-of-german-electronic-music/",
+    "https://www.synthtopia.com/content/2024/01/27/free-korg-modwave-sound-library-inspired-by-the-classic-ms-20-synthesizer/"
+   ],
+   "score": 7,
+   "status": "duplicate",
+   "added": "2026-12-08",
+   "slug": "korg-ms-20"
+  },
+  {
+   "name": "Serato Sample",
+   "developer": "Serato",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 5 outlet(s): CDM, Synthtopia, Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/serato-sample-plugin-synth/",
+    "https://www.musicradar.com/reviews/serato-sample-2-review",
+    "https://www.soundonsound.com/news/serato-sample-20-now-available"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Space Replicator",
+   "developer": "LEWITT",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Referencing Tools); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/09/03/lewitt-space-replicator-free/",
+    "https://www.soundonsound.com/news/lewitt-introduce-space-replicator-free",
+    "https://www.gearnews.com/lewitt-space-replicator-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Usynth 2080",
+   "developer": "UJAM",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/ujam-introduce-beatmaker-usynth-suave",
+    "https://www.soundonsound.com/news/ujam-release-beatmaker-usynth-bounce",
+    "https://bedroomproducersblog.com/2025/10/24/ujam-usynth-stranger/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Attack 3",
+   "developer": "Waldorf",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/11/29/waldorf-attack-3-percussion-synthesizer-ipad/",
+    "https://www.synthtopia.com/content/2026/02/19/new-cinematic-sound-library-for-waldorf-iridium-quantum-synths-mars-attack/",
+    "https://www.synthtopia.com/content/2026/02/13/waldorf-attack-percussion-synthesizer-gets-major-update/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "REFERENCE 3",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Referencing Tools); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/04/07/mastering-the-mix-reference-3/",
+    "https://www.gearnews.com/mastering-the-mix-reference-3-studio/",
+    "https://www.synthtopia.com/content/2025/07/29/sifu-audio-intros-mix-dojo-reference-mixing-tool/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "SH-MAX",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/cherry-audio-sh-max-synths/",
+    "https://www.musicradar.com/music-tech/cherry-audios-sh-max-takes-on-a-trio-of-classic-roland-monosynths-called-upon-by-everyone-from-kraftwerk-to-tame-impala",
+    "https://www.musicradar.com/music-tech/soft-synths/cherry-audio-sh-max-review"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Yellowjacket",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/music-tech/plugins/cherry-audio-yellowjacket-review",
+    "https://www.gearnews.com/cherry-audio-yellowjacket-synths/",
+    "https://www.synthtopia.com/content/2025/04/22/cherry-audio-yellowjacket/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Parrot",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-parrot",
+    "https://www.soundonsound.com/news/klevgrand-release-parrot",
+    "https://www.synthtopia.com/content/2025/12/15/klevgrand-intros-parrot-audio-repeater-effect/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Altitude",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Vocal Processing); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/klevgrand-release-altitude-harmony",
+    "https://www.synthtopia.com/content/2026/10/22/focusrite-and-klevgrand-launch-first-joint-vst-plug-in-altitude-harmony/",
+    "https://www.soundonsound.com/news/klevgrand-introduce-altitude"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Reel-To-Reel",
+   "developer": "Antelope Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Tape Emulation); named by 3 outlet(s): CDM, Synthtopia, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/artists/a-master-quality-listening-experience-that-captures-the-full-dynamics-of-the-recording-forget-vinyl-and-cds-joni-mitchells-court-and-spark-has-just-been-reissued-on-reel-to-reel-tape",
+    "https://cdm.link/open-reel-ensemble-and-reel-to-reel-performance/",
+    "https://www.musicradar.com/artists/they-perform-incredibly-well-over-many-decades-just-like-i-have-and-of-course-theyre-incredibly-good-looking-just-like-me-alice-cooper-launches-his-own-limited-edition-reel-to-reel-tape-recorder"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "MixBox",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/11/18/ik-multimedia-mixbox-pib/",
+    "https://www.gearnews.com/get-ik-multimedia-mixbox-with-over-70-effects-at-75-off/",
+    "https://www.gearnews.com/get-ik-multimedia-mixbox-with-over-70-effects-at-75-off/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Paragon",
+   "developer": "NUGEN Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/nugen-audio-paragon",
+    "https://www.soundonsound.com/news/nugen-audios-paragon-reverb-goes-musical",
+    "https://www.gearnews.com/review-nugen-audio-paragon-st-a-remarkable-surround-reverb-goes-stereo/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Perfect Room 2",
+   "developer": "Denise Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Bedroom Producers Blog, Attack Magazine, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/denise-audio-perfect-room-2",
+    "https://www.soundonsound.com/news/denise-audio-release-perfect-room-2",
+    "https://bedroomproducersblog.com/2024/12/19/denise-audio-perfect-room-2/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-08"
   }
  ]
 }

@@ -10,7 +10,7 @@ platforms_note: "Desktop app for Mac and Windows; also runs as a plugin in other
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 199
 price_model: paid
-price_note: "$199 MSRP · free with eligible Akai hardware · free update for MPC 2 owners · a free MPC 3 Beats tier exists"
+price_note: "$199 MSRP · free with eligible Akai hardware · free update for MPC 2 owners · a free MPC 3 Beats tier exists (16 tracks since Dec 2026, free inMusic account)"
 difficulty: advanced
 difficulty_reason: "Pads and sequences are quick to start, but it's a full 128-track production environment with its own workflow to learn."
 first_release: "2024-07"
@@ -91,6 +91,11 @@ mentions:
     url: https://www.gearnews.com/akai-mpc-3-synth/
     date: "2026-10"
     note: "Covers 3.10.1, which takes MPC 3 Desktop out of beta and adds AAX."
+  - outlet: "Bedroom Producers Blog"
+    title: "MPC 3 Beats upgrades Akai's FREE beat-making DAW to 16 tracks"
+    url: https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/
+    date: "2026-12"
+    note: "The free Beats tier moves to the MPC 3 app and now allows 16 audio and MIDI tracks."
 community:
   places:
     - type: Support
@@ -125,3 +130,4 @@ Akai's MPC software for Mac and Windows: a 128-track production environment buil
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Grooveboxes next to NI Maschine (pad-based beat production software paired with hardware).
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 agent loop (scout): price_note notes the free MPC 3 Beats tier now has 16 tracks and needs a free inMusic account (Bedroom Producers Blog, 8 Dec 2026); mention added.

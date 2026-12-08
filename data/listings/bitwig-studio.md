@@ -19,7 +19,7 @@ difficulty_reason: "Familiar clip-and-timeline basics, but the modulation system
 first_release: "2014-03"
 first_release_confidence: high
 last_update: "2026"
-last_update_note: "Bitwig Studio 6.1.10 is the current download (bitwig.com, 7 Dec 2026); release date of that build not read. Version 6 launched 11 Mar 2026, 6.1 added the new Sampler"
+last_update_note: "Bitwig Studio 6.1.10 is the current download (bitwig.com, 7 Dec 2026); release date of that build not read. Version 6 launched 11 Mar 2026, 6.1 added the new Sampler. 6.2 entered public beta on 8 Dec 2026 (Event Modulators, built-in stem separation, ARA 2); final release planned for early 2027"
 added: 2026-12-07
 differentiators:
   - text: "Built around modulation: modulators can drive almost any parameter."
@@ -103,6 +103,11 @@ mentions:
     title: "Bitwig Studio 6.1 Is Now In Public Beta"
     url: https://sonicstate.com/amped/2026/06/19/bitwig-studio-61-is-now-in-public-beta/
     note: "News on the 6.1 beta with the redesigned Sampler."
+  - outlet: "MusicRadar"
+    title: "Bitwig Studio 6.2 is here with new modulation tools, stem separation and ARA 2 support"
+    url: https://www.musicradar.com/music-tech/anything-can-modulate-everything-bitwig-studio-6-2-is-here-with-new-modulation-tools-stem-separation-and-ara-2-support
+    date: "2026-12"
+    note: "News on the 6.2 public beta: notes and audio events become modulators, stems split inside the DAW, and ARA 2 arrives."
 community:
   places:
     - type: Discord
@@ -159,3 +164,4 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 agent loop (scout): 6.2 public beta noted in last_update_note (bitwig.com banner, MusicRadar and Gearnews, 8 Dec 2026); MusicRadar 6.2 mention added. Release version unchanged (6.2 is beta).
