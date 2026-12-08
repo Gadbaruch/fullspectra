@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Modular V"
 slug: arturia-modular-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2025-10"
 last_update_note: "v3.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The 1960s Moog modular systems that started modular synthesis."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "A large set of modules to patch freely."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Models the 1960s Moog modular."
@@ -119,3 +124,4 @@ A recreation of the 1960s Moog modular systems that started modular synthesis. A
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

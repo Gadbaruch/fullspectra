@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Komplete Kontrol"
 slug: native-instruments-komplete-kontrol
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "v3.5.5 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Free, and gathers NI and 750+ third-party NKS plugins into one tagged library."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, pluginguru-unify]
+  - text: "Pre-maps sounds to controller knobs, with Smart Play scales and chords."
+    vs: *peers
 keywords:
   - k: hardware-like
     why: "Maps every NKS instrument and effect to knobs and screens on a controller."
@@ -115,3 +120,4 @@ A free host and browser that gathers NI instruments, effects, loops and samples,
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/plugin-hosts: NI description ("free plug-in that organizes all your sounds", hosts KOMPLETE and 750+ NKS plug-ins)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

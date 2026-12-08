@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "MainStage"
 slug: apple-mainstage
 developer: Apple
@@ -17,6 +17,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "MainStage 5.0 (18 Nov 2026, Mac App Store)"
 added: 2026-12-07
+differentiators:
+  - text: "Plays Logic's instruments and effects live, organised as concerts of patches."
+    vs: &peers [audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "Mac only and low-priced, with backing tracks."
+    vs: *peers
 keywords:
   - k: live-performance
     why: "Turns a Mac into a live rig of instruments and effects, with set lists and patches."
@@ -81,3 +86,4 @@ Apple's app for playing Logic's instruments and effects live on a Mac. You build
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: a live performance host for Audio Units
 - 2026-12-07 images from the Mac App Store listing; demo oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

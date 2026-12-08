@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Camelot"
 slug: audio-modeling-camelot
 developer: Audio Modeling
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "V 2.5.4 (release notes page modified 1 Oct 2026); 2.5.3 on 31 Jul 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Combines a host with a set-list manager, score reader, backing-track player and MIDI router."
+    vs: &peers [apple-mainstage, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "Runs on iPad as well as Mac and Windows."
+    vs: *peers
 keywords:
   - k: live-performance
     why: "Set lists, scenes and score display for running a whole show."
@@ -96,3 +101,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-07 name changed to Camelot and price set to $149 / €149 from the official product page; App Store added as the iPad store
 - 2026-12-07 slug renamed from audio-modeling-camelot-pro to audio-modeling-camelot
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

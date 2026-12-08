@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "LO-FI-AF"
 slug: unfiltered-audio-lo-fi-af
 developer: "Unfiltered Audio"
@@ -25,6 +25,11 @@ keywords:
     why: "CD skipping and digital dropouts."
   - k: gritty
     why: "Bit crushing and tape saturation."
+differentiators:
+  - text: "Four reorderable degradation modules, from broken-mic convolution to MP3 artefacts and CD skips."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Also runs as AUv3 on iOS."
+    vs: *peers
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -130,3 +135,4 @@ A degradation multi-effect with four reorderable modules: convolution with broke
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

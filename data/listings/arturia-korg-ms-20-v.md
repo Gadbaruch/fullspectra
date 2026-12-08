@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "KORG MS-20 V"
 slug: arturia-korg-ms-20-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The KORG MS-20 with its aggressive filters and patch bay."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "Arturia adds 6-voice polyphony and a 3-channel sequencer."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "Arturia pitches it as primal, raw energy."
@@ -126,3 +131,4 @@ A recreation of the KORG MS-20 semi-modular synth, with its aggressive filters a
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

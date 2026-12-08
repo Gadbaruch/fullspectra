@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "PatchWork"
 slug: blue-cat-patchwork
 developer: Blue Cat Audio
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-05"
 last_update_note: "PatchWork 2.78 (KVR news, 21 May 2026: plugin management and AUv3 support); site assets reference 2.79"
 added: 2026-12-07
+differentiators:
+  - text: "Builds serial and parallel plugin chains with macros, standalone or inside a DAW."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "Loads VST or AU plugins in hosts that don't support them, such as Pro Tools."
+    vs: *peers
 keywords:
   - k: modular
     why: "Up to 16 parallel chains of plugins with pre and post slots."
@@ -79,3 +84,4 @@ A plugin chainer and host that runs on its own or inside your DAW: you build ser
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: bluecataudio.com lists "Plug-ins host" and "effects chainer" among typical uses
 - 2026-12-07 image from bluecataudio.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

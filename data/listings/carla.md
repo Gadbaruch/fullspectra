@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Carla"
 slug: carla
 developer: falkTX (KXStudio)
@@ -25,6 +25,11 @@ keywords:
     why: "A no-frills rack and patchbay without a timeline."
   - k: experimental
     why: "Plugin bridges load formats and types not native to the current platform."
+differentiators:
+  - text: "Free and open source, a key tool in Linux audio."
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+  - text: "Loads almost every plugin format, with a patchbay; also loads as an LV2 plugin."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -89,3 +94,4 @@ A free, open-source plugin host that loads almost every plugin format, with a ra
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: kx.studio presents Carla as a fully featured audio plugin host
 - 2026-12-07 images from kx.studio; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

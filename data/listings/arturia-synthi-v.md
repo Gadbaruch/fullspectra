@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Synthi V"
 slug: arturia-synthi-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.9.4 (2025-10-10, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The EMS Synthi, patched with a pin matrix instead of cables."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "Modern modulation added."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Pin-matrix patching for strange sounds."
@@ -126,3 +131,4 @@ A recreation of the EMS Synthi, the briefcase modular with a pin matrix, used by
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

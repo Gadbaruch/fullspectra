@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Delta Modulator
 slug: xfer-delta-modulator
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2020"
 last_update_note: "macOS v1.06 adds Big Sur support (so late 2020 or later); exact date not stated"
 added: 2026-12-07
+differentiators:
+  - text: "The only free plugin on this shelf."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone]
+  - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Modelled on the NES console's sample channel."
@@ -92,3 +97,4 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-07 interface image composited from the official installer's graphics (Gad)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

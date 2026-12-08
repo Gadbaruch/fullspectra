@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "WARBLE"
 slug: neold-warble
 developer: "NEOLD"
@@ -25,6 +25,11 @@ keywords:
     why: "Tape-style harmonics and filtering."
   - k: lush
     why: "Wow modulation adds slow, wide movement."
+differentiators:
+  - text: "Three sections: wow and flutter, tape aging with crinkle, and a resonant filter."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Modelled on NEOLD's own approach to tape modulation."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -127,3 +132,4 @@ A tape modulation and lo-fi effect with three sections: a modulation block for w
 - 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, NEOLD, partner brands), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi and modulation
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

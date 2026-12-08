@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Bazille
 slug: u-he-bazille
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2024-08"
 last_update_note: "v1.1.3 (rev. 16518, 27 Aug 2024)"
 added: 2026-12-07
+differentiators:
+  - text: "A polyphonic modular with digital oscillators: phase distortion, FM and fractal resonance."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "A morphing sequencer and a spring reverb."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Phase distortion, FM and fractal resonance in a patch-anything modular."
@@ -129,3 +134,4 @@ A large polyphonic modular synth with patch cables, digital oscillators (phase d
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

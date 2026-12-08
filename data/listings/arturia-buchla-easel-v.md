@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Buchla Easel V"
 slug: arturia-buchla-easel-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "The only West Coast instrument on this shelf: Buchla's Music Easel with low-pass gates."
+    vs: &peers [arturia-arp-2600-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "Complex oscillators, AM and FM for evolving music."
+    vs: *peers
 keywords:
   - k: experimental
     why: "West Coast synthesis aimed at avant-garde music."
@@ -133,3 +138,4 @@ A recreation of Don Buchla's Music Easel, the early-1970s West Coast modular ins
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

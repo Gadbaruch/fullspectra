@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Absynth 6"
 slug: native-instruments-absynth
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "v6.1.0 listed in NI's macOS 27 compatibility table (read 7 Dec 2026); Absynth 6 launched 2025 after Absynth 5 (2010)"
 added: 2026-12-07
+differentiators:
+  - text: "Long multi-point envelopes shape three hybrid oscillator channels."
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+  - text: "The Aetherizer granular effect and a Mutator for presets."
+    vs: *peers
 keywords:
   - k: evolving
     why: "Multi-point envelopes and LFOs built for pads that keep changing."
@@ -132,3 +137,4 @@ A semi-modular synth for evolving pads and strange textures. Three oscillator ch
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/modular-synths: NI description ("semi-modular synthesizer")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

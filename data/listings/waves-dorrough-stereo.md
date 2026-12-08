@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Dorrough Stereo"
 slug: waves-dorrough-stereo
 developer: Waves
@@ -25,6 +25,11 @@ keywords:
     why: "Precise level measurement."
   - k: hands-on
     why: "Readable for mixing decisions."
+differentiators:
+  - text: "Models Dorrough meters, showing peak and average level in one display."
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+  - text: "For stereo; a separate surround version exists."
+    vs: *peers
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -96,3 +101,4 @@ Models of Dorrough's level meters, showing peak and average level together in on
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under utilities/metering-analysis from Waves' official description (Waves lists it under 'Meters Plugins')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

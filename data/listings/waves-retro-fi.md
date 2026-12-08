@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Retro Fi"
 slug: waves-retro-fi
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Cassette, vinyl and vintage sampler textures in one chain."
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-rogue-samptone, xfer-delta-modulator]
+  - text: "Aimed at lofi beat producers."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Cassette, vinyl and sampler textures."
@@ -123,3 +128,4 @@ A lofi effects chain with cassette tones, vinyl grooves and vintage sampler text
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/lo-fi-degrade from Waves' official description (Waves lists it under 'Effects')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
