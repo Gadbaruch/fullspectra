@@ -27,7 +27,7 @@ keywords:
     why: "Any-to-any routing between tracks, busses, plug-ins and hardware, plus Lua scripting."
 differentiators:
   - text: "Free and open source, and the main full DAW on Linux."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity, serato-studio, steinberg-wavelab-pro]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
   - text: "Routes anything to anything; build it yourself or pay a little for installers."
     vs: *peers
 tags: [open-source]

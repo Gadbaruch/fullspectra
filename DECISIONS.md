@@ -208,3 +208,7 @@ Gad's notes after testing the branch.
 - Gad doesn't want to pay if possible. Plausible's API needs its ~$19/month Business plan; **PostHog's free tier** (1M events/month) includes SQL queries over the events, which suits the agent better anyway.
 - Kept private the same way: EU cloud, `cookieless_mode: 'always'` plus memory persistence (nothing stored in the visitor's browser, so no consent banner), no autocapture, no session replay, surveys or feature flags. Only $pageview, Search, Outbound and Demo are sent, which stays far inside the free tier.
 - PostHog is bundled from our own site and loads only once the page is idle, so it doesn't slow the first paint. Off until `PUBLIC_POSTHOG_KEY` is set. Set a $0 billing limit in PostHog so it can never charge.
+
+## 2026-12-08 — New shelf: Utilities › Audio editors (Gad)
+- The agent loop found no home for SpectraLayers-style editors; Gad approved a shelf for waveform and spectral editors (cutting, cleaning, restoring, mastering single recordings).
+- Moved in: Audacity and WaveLab Pro (were in Full DAWs), SpectraLayers Pro (was in Stem separation). Differentiators rewritten against each other; the moved slugs dropped from their old peers' `vs` lists. Listing URLs don't change, so no redirects. iZotope RX and similar editors go here when listed.

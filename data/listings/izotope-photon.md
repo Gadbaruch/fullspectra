@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "13 AI models for music stems (up to six, now with guitar and piano), drum kit pieces, film stems and up to six speakers."
-    vs: &peers [steinberg-spectralayers-pro, zplane-peel-stems]
+    vs: &peers [zplane-peel-stems]
   - text: "All processing runs locally on the GPU, with no uploads; results play back from any point in seconds."
     vs: *peers
   - text: "Works standalone or as an ARA2 plugin inside a DAW, and handles video files as well as audio."

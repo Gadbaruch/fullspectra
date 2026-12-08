@@ -86,7 +86,7 @@ Full data with descriptions in `data/taxonomy.json`. **Rule: shelves answer "wha
    - **Hybrid** (samples + synthesis)
    - **Experimental:** sound generation outside conventional synthesis (neural/AI instruments, stranger methods). Defined by method, not mood.
 3. **Effects:** Reverb · Delay · Saturation & distortion · Dynamics · EQ & filter · Modulation · Stereo & imaging · Pitch & vocal · Spectral & granular · Multi-FX · Lo-fi & degrade. (Third level likely later for Saturation, Dynamics, Reverb.)
-4. **Utilities:** Metering & analysis · Routing · Sample management · Plugin managers · Stem separation · Mastering assistants · MIDI tools.
+4. **Utilities:** Metering & analysis · Routing · Sample management · Plugin managers · Stem separation · Audio editors · Mastering assistants · MIDI tools.
 5. **Toys:** Musical toys · Music games · VR & XR worlds · Generative pieces. Test: if you could realistically make a track with it, it's a tool instead.
 6. **Code:** Live coding · Audio languages · Plugin & app frameworks · Web audio libraries · Audio & analysis libraries · AI music models.
 

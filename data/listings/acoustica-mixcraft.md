@@ -23,7 +23,7 @@ last_update_note: "Mixcraft 10.6 is current; it was out by early 2025 (Home Stud
 added: 2026-12-07
 differentiators:
   - text: "A Windows-only DAW aimed at a full feature set without a steep learning curve."
-    vs: &peers [ableton-live, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity, serato-studio, steinberg-wavelab-pro]
+    vs: &peers [ableton-live, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
   - text: "Can be bought rent-to-own."
     vs: *peers
 keywords:

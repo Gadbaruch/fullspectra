@@ -4,7 +4,7 @@ name: "SpectraLayers Pro"
 slug: steinberg-spectralayers-pro
 developer: Steinberg
 developer_note: "German maker of Cubase, Nuendo, WaveLab and Dorico, part of Yamaha"
-category: utilities/stem-separation
+category: utilities/audio-editors
 platforms: [macOS, Windows]
 platforms_note: "Standalone editor plus ARA2 plugin (VST3, AAX) · macOS 12+ · Windows 10+ 64-bit · 8 GB RAM (16 GB recommended) · deepest integration with Cubase and Nuendo"
 formats: [Standalone, VST3, AAX]
@@ -19,11 +19,11 @@ last_update: "2026-08"
 last_update_note: "Version 13 reviewed by Sound On Sound in Aug 2026; yearly major versions since Steinberg took it over"
 added: 2026-12-08
 differentiators:
-  - text: "Shows sound as a picture you can select, cut and move by hand, down to single harmonics or noises."
-    vs: &peers [izotope-photon, zplane-peel-stems]
+  - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
+    vs: &peers [audacity, steinberg-wavelab-pro]
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
     vs: *peers
-  - text: "Works as a standalone editor or inside a DAW through ARA2, with the closest integration in Cubase and Nuendo."
+  - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."
     vs: *peers
 keywords:
   - k: detailed
@@ -101,3 +101,4 @@ Steinberg's spectral audio editor: sound is shown as a spectrogram you can selec
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI unmixing plus spectral editing.
+- 2026-12-08 moved from utilities/stem-separation to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).

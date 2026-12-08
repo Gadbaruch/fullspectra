@@ -21,7 +21,7 @@ last_update_note: "Cubasis 3.8.6 (4 Sep 2026, App Store version history and Stei
 added: 2026-12-07
 differentiators:
   - text: "A mobile DAW for iPhone, iPad, Android and Chromebook, with AUv3 hosting on iOS."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity, serato-studio, steinberg-wavelab-pro]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
   - text: "Projects move to Cubase on the desktop."
     vs: *peers
 keywords:

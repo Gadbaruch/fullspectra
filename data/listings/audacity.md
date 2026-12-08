@@ -4,7 +4,7 @@ name: "Audacity"
 slug: audacity
 developer: Audacity Team
 developer_note: "Open-source project started in 2000; developed by Muse Group since 2021"
-category: workstations/full-daws
+category: utilities/audio-editors
 platforms: [macOS, Windows, Linux]
 platforms_note: "Windows, macOS and Linux · hosts VST3, Nyquist and other plugin types"
 formats: [Standalone]
@@ -20,11 +20,11 @@ last_update_note: "Audacity 4 released Sep 2026 (Synthtopia, MusicRadar); the si
 added: 2026-12-08
 tags: [open-source, staple]
 differentiators:
-  - text: "Built mainly to record and edit audio, with spectrogram editing and Vamp analysis tools, rather than around MIDI and instruments."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio, steinberg-wavelab-pro]
-  - text: "Free and open source since 2000, with ready-made installers at no cost on Windows, macOS and Linux."
+  - text: "Free and open source since 2000, with ready-made installers at no cost."
+    vs: &peers [steinberg-spectralayers-pro, steinberg-wavelab-pro]
+  - text: "The only editor here that runs on Linux as well as Windows and macOS."
     vs: *peers
-  - text: "Version 4's workspaces switch the toolbar and ruler between time-based editing and bars and beats for music."
+  - text: "Runs Nyquist plugins, effects written in a small scripting language that you can also write yourself."
     vs: *peers
 keywords:
   - k: linear
@@ -130,3 +130,4 @@ A free, open-source audio editor and recorder for Windows, macOS and Linux. You 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Full DAWs: a multitrack recorder and editor; no audio-editor shelf exists.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-08 moved from workstations/full-daws to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).

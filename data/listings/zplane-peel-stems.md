@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Separates drums, bass, vocals and other in real time inside the DAW, with no rendering or uploads (about 245 ms latency)."
-    vs: &peers [izotope-photon, steinberg-spectralayers-pro]
+    vs: &peers [izotope-photon]
   - text: "Each stem can go to its own DAW track for separate effects, from a single plugin instance."
     vs: *peers
   - text: "Soundfield display and a Focus EQ to isolate a frequency range and stereo position on top of the stems."

@@ -744,8 +744,8 @@
       "slug": "utilities",
       "name": "Utilities",
       "accent": "#8EEBCB",
-      "card_description": "Meters, routing, MIDI tools, sample tools and stem splitters.",
-      "intro": "The helpers around the music: meters, routing, MIDI generators and chord helpers, sample managers, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
+      "card_description": "Meters, routing, MIDI tools, audio editors and stem splitters.",
+      "intro": "The helpers around the music: meters, routing, MIDI generators and chord helpers, sample managers, audio editors, stem splitters and mastering assistants. Most of them don’t change your sound, they make the work faster or more accurate.",
       "hint": "Most of these don’t change your sound, they save time.",
       "shelves": [
         {
@@ -850,6 +850,27 @@
             {
               "name": "Ultimate Vocal Remover",
               "dev": "open source"
+            }
+          ]
+        },
+        {
+          "slug": "audio-editors",
+          "name": "Audio editors",
+          "description": "Waveform and spectral editors for cutting, cleaning and finishing recordings.",
+          "sub_shelves": [],
+          "sample_count": 3,
+          "sample_top_products": [
+            {
+              "name": "Audacity",
+              "dev": "Audacity Team"
+            },
+            {
+              "name": "WaveLab Pro",
+              "dev": "Steinberg"
+            },
+            {
+              "name": "SpectraLayers Pro",
+              "dev": "Steinberg"
             }
           ]
         },

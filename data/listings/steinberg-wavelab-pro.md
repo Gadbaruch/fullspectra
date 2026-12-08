@@ -4,7 +4,7 @@ name: "WaveLab Pro 13"
 slug: steinberg-wavelab-pro
 developer: Steinberg
 developer_note: "German maker of Cubase, Nuendo and the VST plugin standard"
-category: workstations/full-daws
+category: utilities/audio-editors
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows · Steinberg Activation Manager · hosts VST3 plugins"
 formats: [Standalone]
@@ -20,10 +20,10 @@ last_update_note: "Version 13 adds Dolby Atmos mastering; 13.0.20 maintenance up
 added: 2026-12-08
 differentiators:
   - text: "Built for mastering: an Audio Montage for albums, a batch processor and DDP and loudness tools."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, audacity, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
-  - text: "Includes a full spectral editor for repair and forensic work alongside the waveform editor."
-    vs: *peers
+    vs: &peers [audacity, steinberg-spectralayers-pro]
   - text: "Version 13 adds a Dolby Atmos mastering environment."
+    vs: *peers
+  - text: "Also sold as a cheaper Elements edition (€99.99) with a smaller feature set."
     vs: *peers
 keywords:
   - k: detailed
@@ -88,3 +88,4 @@ Steinberg's mastering and audio editing suite. An audio editor refines single fi
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Full DAWs: an audio editor and mastering suite (Audacity is filed here too).
+- 2026-12-08 moved from workstations/full-daws to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
