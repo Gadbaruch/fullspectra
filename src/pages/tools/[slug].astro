@@ -9,6 +9,8 @@ import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
 import { devSlug } from '../../lib/filter-core';
 import Scene from '../../components/Scene.astro';
+import { priceIn } from '../../lib/currency';
+import { salesOf, saleUntil } from '../../lib/sales';
 import {
   sceneOf, sceneWhy,
   getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
@@ -55,20 +57,51 @@ const places = d.community.places.filter((c) => c.status !== 'none-found');
 const levelCol = LEVEL_COLOR[d.difficulty];
 const ext = { rel: 'nofollow noopener', target: '_blank' };
 const OS: Record<string, string> = { Web: 'Web browser' };
+const free = d.price_model === 'free' || d.price_model === 'open-source';
+const eurPrice = priceIn(d, 'EUR');
+const sales = salesOf(d.slug);
+const pageUrl = new URL(href.tool(d.slug), Astro.site).toString();
+const crumbs = [
+  { name: ctx.category.name, url: href.category(ctx.category) },
+  ...(ctx.shelf ? [{ name: ctx.shelf.name, url: href.shelf(ctx.category, ctx.shelf) }] : []),
+  ...(ctx.sub ? [{ name: ctx.sub.name, url: href.sub(ctx.category, ctx.shelf!, ctx.sub) }] : []),
+  { name: d.name, url: href.tool(d.slug) },
+];
+const offer = (cur: 'USD' | 'EUR', price: number) => {
+  const s = sales[cur];
+  return { '@type': 'Offer', price: s ? s.current : price, priceCurrency: cur, url: s ? s.url : (d.stores[0]?.url ?? d.url), ...(s && { priceValidUntil: saleUntil(s.checked) }) };
+};
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: d.name,
-  description: summary,
-  applicationCategory: 'MultimediaApplication',
-  applicationSubCategory: [ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › '),
-  operatingSystem: d.platforms.map((p) => OS[p] ?? p).join(', '),
-  author: { '@type': 'Organization', name: d.developer },
-  url: d.url,
-  keywords: d.keywords.map((k) => k.k).join(', '),
-  ...(d.images[0] && { image: new URL(d.images[0].src, Astro.site).toString() }),
-  offers: { '@type': 'Offer', price: d.price_usd, priceCurrency: 'USD' },
+  '@graph': [
+    {
+      '@type': 'SoftwareApplication',
+      '@id': `${pageUrl}#app`,
+      name: d.name,
+      description: summary,
+      applicationCategory: 'MultimediaApplication',
+      applicationSubCategory: [ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › '),
+      operatingSystem: d.platforms.map((p) => OS[p] ?? p).join(', '),
+      author: { '@type': 'Organization', name: d.developer },
+      url: d.url,
+      mainEntityOfPage: pageUrl,
+      keywords: d.keywords.map((k) => k.k).join(', '),
+      ...(d.differentiators.length && { featureList: d.differentiators.map((x) => x.text) }),
+      ...(d.images[0] && { image: new URL(d.images[0].src, Astro.site).toString(), screenshot: new URL(d.images[0].src, Astro.site).toString() }),
+      ...(d.licence && { license: d.licence }),
+      isAccessibleForFree: free || d.price_usd === 0,
+      datePublished: d.first_release,
+      dateModified: d.last_update,
+      sameAs: [d.url, ...d.stores.map((s) => s.url)].filter((u, i, a) => a.indexOf(u) === i),
+      offers: [offer('USD', d.price_usd), ...(eurPrice.estimated ? [] : [offer('EUR', eurPrice.value)])],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.url, Astro.site).toString() })),
+    },
+  ],
 };
+---
 ---
 <Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
   <a class="back" href={backUrl} data-back>← Back to {backLabel}</a>

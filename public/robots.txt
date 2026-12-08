@@ -1,3 +1,5 @@
+# Search engines and AI assistants are welcome.
+# For AI assistants: https://fullspectra.org/llms.txt (index) and https://fullspectra.org/api/listings.json (all listings).
 User-agent: *
 Disallow: /search/
 
