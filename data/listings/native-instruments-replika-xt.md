@@ -21,7 +21,7 @@ last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Five delay modes and a dual delay for two lines."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, psp-audioware-psp-285]
   - text: "Seven modulation effects and ducking."
     vs: *peers
 keywords:
@@ -116,3 +116,4 @@ The expanded version of Replika: five delay modes (Modern, Vintage Digital, Anal
 - 2026-12-07 filed under effects/delay: NI description ("creative multi-mode delay")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).

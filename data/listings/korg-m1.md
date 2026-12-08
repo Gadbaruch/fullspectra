@@ -3,7 +3,7 @@ schema_version: 13
 name: "M1 V2"
 slug: korg-m1
 developer: KORG
-developer_note: "Japanese instrument maker; the software is part of the KORG Collection"
+developer_note: "Synth maker; the software is part of the KORG Collection"
 category: instruments/hybrid
 platforms: [macOS, Windows]
 platforms_note: "macOS 12+ (Apple Silicon native) · Windows 11 · AU on Mac only · internet connection needed"

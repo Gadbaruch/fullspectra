@@ -3,7 +3,7 @@ schema_version: 13
 name: "Pulsar 8200"
 slug: pulsar-audio-8200
 developer: Pulsar Audio
-developer_note: "French plugin maker (vintage compressors, EQs, Echorec and Primavera)"
+developer_note: "Plugin maker (vintage compressors, EQs, Echorec and Primavera)"
 category: effects/eq-filter
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows plugin; also VST2"

@@ -20,7 +20,7 @@ last_update_note: "1.1.0 on the App Store (29 Jun 2025), which added AUv3 on Mac
 added: 2026-12-07
 differentiators:
   - text: "Several playheads read one piano roll at their own speed and direction, like a canon."
-    vs: &peers [stochas, xfer-cthulhu]
+    vs: &peers [stochas, xfer-cthulhu, scaler-music-scaler-3]
   - text: "Playheads that bend time, swing or freeze."
     vs: *peers
 keywords:
@@ -132,3 +132,4 @@ A MIDI sequencer built on one idea: a piano roll read by several playheads at on
 - 2026-12-07 resolved Missing items: App Store lookup shows 1.1.0 (29 Jun 2025) is still the latest build; its notes add AUv3 on Mac, and CDM's Drum Trigs article dates from mid-2025
 - 2026-12-07 resolved more Missing items: Equipboard checked (no page)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).

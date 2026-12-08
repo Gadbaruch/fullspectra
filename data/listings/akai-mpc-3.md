@@ -48,6 +48,11 @@ links:
     url: https://www.akaipro.com/mpc-release-notes/
   - label: MPC Store (expansions and plugins)
     url: https://www.thempcstore.com/
+images:
+  - src: /images/tools/akai-mpc-3/ui.webp
+    alt: "MPC 3 desktop: sequence grid, Q-Link controls and the 16 pads"
+    source: "Image: Akai Professional"
+    permission: "official support site, https://support.akaipro.com/en/support/solutions/articles/69000869156-akai-pro-mpc-3-desktop-public-beta-faq, downloaded 2026-12-08; screenshot of an MPC 3 beta build, cropped to remove support annotations"
 demos:
   - title: "MPC 3.0 EP-01 - Introduction"
     youtube_id: "TWbZE2osnRw"
@@ -112,7 +117,7 @@ Akai's MPC software for Mac and Windows: a 128-track production environment buil
 
 ## Missing / to check
 - Akai's product pages render with JavaScript; facts come from the page description ("full-featured 128-track music production suite and digital audio workstation") and search results quoting the page ($199 MSRP, free with eligible hardware; Buy Now at $49.99 also shown, unclear which tier). Check the price on akaipro.com.
-- Images: Akai's only image found is a studio photo (not allowed); no interface screenshot readable without JavaScript. Add one.
+- Images: the interface screenshot is from Akai's MPC 3 Desktop FAQ and shows a beta build; replace with a current release screenshot when Akai publishes one (the product page's own image is a studio photo, not allowed).
 - Shelf: filed with Maschine under Grooveboxes. Akai calls it a "digital audio workstation"; alternative: Full DAWs.
 - First release: MPC 3 launched July 2024 (beta on desktop); out of beta with 3.10.1.
 - Community: Akai forum, subreddit (r/mpcusers?) and official channels not checked. Reddit not checked.

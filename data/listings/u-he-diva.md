@@ -30,7 +30,7 @@ keywords:
     why: "Feedback and drive push it into nasty bass territory."
 differentiators:
   - text: "Circuit-simulation modelling that uses a lot of CPU for a convincingly analogue sound."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101]
   - text: "Mix and match oscillators, filters and envelopes from different classic synths."
     vs: *peers
 tags: [emulation]
@@ -165,3 +165,4 @@ A virtual analogue synth whose oscillators, filters and envelopes are modelled o
 - 2026-12-07 filed under instruments/synths/analog-style from u-he's product description and shop section
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).

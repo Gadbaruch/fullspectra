@@ -1459,7 +1459,7 @@ pulsar-audio:
   name: Pulsar Audio
   site: https://pulsar.audio/
   kind: company
-  about: French plugin maker known for models of vintage compressors and EQs.
+  about: Plugin maker known for models of vintage compressors and EQs.
   checked: false
   source: https://pulsar.audio/comp-1178/
 
@@ -1467,6 +1467,46 @@ korg:
   name: KORG
   site: https://www.korg.com/
   kind: company
-  about: Japanese instrument maker; its KORG Collection recreates its own classic synths in software.
+  about: Instrument maker; its KORG Collection recreates its own classic synths in software.
   checked: false
   source: https://www.korg.com/us/products/software/korg_collection/
+
+izotope:
+  name: iZotope
+  site: https://www.izotope.com/
+  kind: company
+  about: Audio software maker (Ozone, Neutron, Nectar, Trash); part of Native Instruments.
+  checked: false
+  source: https://www.izotope.com/
+
+pspaudioware:
+  name: PSPaudioware
+  site: https://www.pspaudioware.com/
+  kind: company
+  about: Plugin maker known for its delays, EQs and compressors.
+  checked: false
+  source: https://www.pspaudioware.com/
+
+scaler-music:
+  name: Scaler Music
+  site: https://scalermusic.com/
+  kind: company
+  about: Maker of Scaler and other composition and mixing tools.
+  checked: false
+  source: https://scalermusic.com/products/scaler-3/
+
+dreamtonics:
+  name: Dreamtonics
+  site: https://dreamtonics.com/
+  kind: company
+  about: Maker of the Synthesizer V singing-voice software and voice databases.
+  checked: false
+  source: https://dreamtonics.com/synthesizerv/
+
+roland:
+  name: Roland
+  site: https://www.roland.com/
+  kind: company
+  about: Instrument maker; Roland Cloud sells software versions of its classic synths and drum machines.
+  checked: false
+  source: https://www.roland.com/global/products/rc_sh-101/

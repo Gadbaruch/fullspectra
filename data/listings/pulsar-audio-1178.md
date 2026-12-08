@@ -3,7 +3,7 @@ schema_version: 13
 name: "Pulsar 1178"
 slug: pulsar-audio-1178
 developer: Pulsar Audio
-developer_note: "French plugin maker (vintage compressors, EQs, Echorec and Primavera)"
+developer_note: "Plugin maker (vintage compressors, EQs, Echorec and Primavera)"
 category: effects/dynamics
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows plugin; also VST2. iLok account needed for activation"

@@ -3,7 +3,7 @@ schema_version: 13
 name: "MS-20 V2"
 slug: korg-ms-20
 developer: KORG
-developer_note: "Japanese instrument maker; the software is part of the KORG Collection"
+developer_note: "Synth maker; the software is part of the KORG Collection"
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows]
 platforms_note: "macOS 12+ (Apple Silicon native) · Windows 11 · AU on Mac only · internet connection needed"
