@@ -20,6 +20,7 @@ If anything here conflicts with the brief, follow the brief and tell me.
 - Keep a `PLAN.md` (decisions, open questions, progress) and a `DECISIONS.md` log.
 - Prefer boring, cheap, low-maintenance choices. Running costs ~€0–50/month.
 - Small commits with clear messages.
+- **QA live after every push, without asking.** Once the deploy finishes, check the change on https://fullspectra.org on desktop and on mobile (375 px). Click around: open the pages it touches, use the links, buttons, filters and sliders involved, and look for errors, broken layout or sideways scrolling. Fix anything broken, then report what you checked. Don't ask Gad whether to check live or on mobile; just do it.
 
 ### Phase 0 — Plan (no app code)
 1. Summarise the product in 10 lines.
