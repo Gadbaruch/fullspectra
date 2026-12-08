@@ -15,3 +15,8 @@ export const WEB3FORMS_KEY = import.meta.env.PUBLIC_WEB3FORMS_KEY as string | un
 //   its public endpoint, like https://fullspectra-mcp.<account>.workers.dev/mcp → PUBLIC_MCP_URL.
 //   When set, llms.txt tells assistants about it.
 export const MCP_URL = import.meta.env.PUBLIC_MCP_URL as string | undefined;
+
+// Flags (⚑ Flag a problem and /report/): the flag relay in workers/flags/ (a Cloudflare Worker that
+//   files each flag as a GitHub issue in a private repo) → PUBLIC_FLAG_ENDPOINT, e.g.
+//   https://fullspectra-flags.<account>.workers.dev. Without it, flags fall back to Web3Forms email.
+export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | undefined;

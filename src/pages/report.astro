@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import { WEB3FORMS_KEY } from '../config';
+import { WEB3FORMS_KEY, FLAG_ENDPOINT } from '../config';
+const action = FLAG_ENDPOINT || (WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined);
 const intro = 'Something wrong on Fullspectra? A fact, a dead link, an image or quote you own, or a listing that shouldn’t be here. Tell us and we’ll fix it. Removal requests from developers and rights holders are handled first.';
 const kinds = [
   ['wrong-info', 'Wrong or outdated info'],
@@ -13,8 +14,9 @@ const kinds = [
 ---
 <Base title="Report a problem" description={intro}>
   <PageHead title="Report a problem" intro={intro} />
-  <form class="report" action={WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined} method="post" data-report>
-    {WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}
+  <form class="report" action={action} method="post" data-report>
+    {!FLAG_ENDPOINT && WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}
+    <input type="hidden" name="slug" data-slug value="" />
     <input type="hidden" name="subject" value="Fullspectra: problem report" />
     <input type="hidden" name="from_name" value="Fullspectra report form" />
     <label>
@@ -25,7 +27,7 @@ const kinds = [
       <legend class="sec">WHAT’S WRONG</legend>
       <div class="kinds">
         {kinds.map(([v, l], i) => (
-          <label class="kind"><input type="radio" name="kind" value={v} required checked={i === 0} /><span>{l}</span></label>
+          <label class="kind"><input type="radio" name="reason" value={v} required checked={i === 0} /><span>{l}</span></label>
         ))}
       </div>
     </fieldset>
@@ -51,6 +53,7 @@ const kinds = [
   const q = new URLSearchParams(location.search);
   const page = form.querySelector<HTMLInputElement>('[data-page]')!;
   const slug = q.get('tool');
+  if (slug && /^[a-z0-9-]+$/.test(slug)) form.querySelector<HTMLInputElement>('[data-slug]')!.defaultValue = slug;
   if (slug && /^[a-z0-9-]+$/.test(slug)) page.defaultValue = `${q.get('name') ?? slug} — ${location.origin}/tools/${slug}/`;
   postForm(form, {
     ok: 'Thanks! We got it and will look at it soon.',

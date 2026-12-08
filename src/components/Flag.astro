@@ -1,8 +1,8 @@
 ---
-// One-click problem report for a listing. Picking a reason sends it straight away (Web3Forms,
-// same key as Suggest); an optional detail can follow as a second message. Without a key the
-// control says reports open soon instead of failing.
-import { WEB3FORMS_KEY } from '../config';
+// One-click problem report for a listing. Picking a reason sends it straight away to the flag
+// relay (workers/flags/, files a GitHub issue), or by Web3Forms email when no relay is set; an
+// optional detail can follow as a second message. With neither, it says reports open soon.
+import { WEB3FORMS_KEY, FLAG_ENDPOINT } from '../config';
 interface Props { slug: string; name: string }
 const { slug, name } = Astro.props;
 const reasons = [
@@ -12,7 +12,7 @@ const reasons = [
   ['remove', 'Shouldn’t be listed'],
 ];
 ---
-<details class="flag" data-flag data-slug={slug} data-name={name} data-key={WEB3FORMS_KEY ?? ''} data-pagefind-ignore>
+<details class="flag" data-flag data-slug={slug} data-name={name} data-key={FLAG_ENDPOINT || WEB3FORMS_KEY ? 'on' : ''} data-endpoint={FLAG_ENDPOINT ?? ''} data-w3f={WEB3FORMS_KEY ?? ''} data-pagefind-ignore>
   <summary>⚑ Flag a problem</summary>
   <div class="flag-body">
     <div class="flag-reasons" data-step="pick">
@@ -27,17 +27,21 @@ const reasons = [
 </details>
 <script>
   type Fields = Record<string, string>;
-  async function send(key: string, fields: Fields) {
-    const r = await fetch('https://api.web3forms.com/submit', {
+  async function post(url: string, body: Fields) {
+    const r = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ access_key: key, from_name: 'Fullspectra flag', ...fields }),
+      body: JSON.stringify(body),
     });
     const j = await r.json().catch(() => ({}));
     return r.ok && (j.success ?? true);
   }
   document.querySelectorAll<HTMLDetailsElement>('[data-flag]').forEach((el) => {
     const { slug = '', name = '' } = el.dataset;
+    // Relay when set (GitHub issue), else Web3Forms email.
+    const send = (_k: string, f: Fields) => el.dataset.endpoint
+      ? post(el.dataset.endpoint, { slug, name, reason: f.reason, details: f.details ?? '' })
+      : post('https://api.web3forms.com/submit', { access_key: el.dataset.w3f ?? '', from_name: 'Fullspectra flag', ...f });
     const key = () => el.dataset.key ?? '';
     const page = `${location.origin}/tools/${slug}/`;
     const pick = el.querySelector<HTMLElement>('[data-step="pick"]')!;

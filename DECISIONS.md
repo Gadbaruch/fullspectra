@@ -178,3 +178,9 @@ Gad's notes after testing the branch.
 - Dexed went live with an empty image box: its developer publishes no screenshot, and the rule only allowed the developer's site or official stores.
 - New rule: check official origins first (press kit or permission → developer site, docs, GitHub, videos, socials → official stores). If none shows the current product, take one from any public page (retailers, KVR, reviews, video frames, image search), credited to whoever published it, `permission: third-party, no official image found`.
 - Still required: shows the product itself, current version, stored on our site, credited, source recorded, removed on request. Updated in CLAUDE.md, the brief, the listing skill and `docs/listing-schema.md` (v13 addendum, no version bump).
+
+## 2026-12-08 — Flags become GitHub issues in a private repo (Gad)
+- Web3Forms accepted every flag but emailed only the first; later flags and details were lost. Flags now go through a small **Cloudflare Worker relay** (`workers/flags/`, free plan) that files each one as an issue in **`Gadbaruch/fullspectra-flags`** (private, because fullspectra is public and visitors can type anything). One open issue per listing and reason; repeats and details become comments. Labels `flag` and `reason:<reason>`.
+- The relay checks the origin (fullspectra.org, localhost), slug, reason and lengths, has a honeypot and a per-IP rate limit (10 per 10 minutes), quotes visitor text so it can't ping anyone or render links, and stores no IPs. Its GitHub token is fine-grained: Issues read/write on the flags repo only.
+- The site uses the relay when the `PUBLIC_FLAG_ENDPOINT` Actions variable is set, else falls back to Web3Forms email. `/report/` uses the same relay (`site: <reason>` issues).
+- The daily run reads open `flag` issues with `gh`, fixes, comments what it did and closes them. Gmail is no longer involved.
