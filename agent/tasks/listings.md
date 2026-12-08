@@ -5,6 +5,8 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
 
 ## Steps
 1. Take the highest-`score` `queued` items from `agent/queue.json` (oldest `added` breaks ties).
+   Skip items with `status: claimed` (another session is researching them) unless `claimed_at` is
+   more than 6 hours old; then treat them as `queued` again.
    Take 6; take fewer when they're big (DAWs, environments) and stop at the time budget.
 2. For each, run the full flow in the repo's `skills/music-tool-listing.md`: read that file, not
    any music-tool-listing skill loaded in the session, which may be an older version (duplicate check, facts from the
