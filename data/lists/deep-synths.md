@@ -12,6 +12,8 @@ sections:
         why: "Six engine types (wavetable, virtual analog, granular, sampling, harmonic and modal) with a visual modulation system. The free Pigments Play edition is a way in."
       - tool: uvi-falcon
         why: "Sampling and synthesis in one patch: 28 oscillator types, 120+ effects, event processors and scripting to build whole instruments."
+      - tool: kv331-audio-synthmaster-3
+        why: "Up to 16 layers per patch, each wired from oscillator, filter and shaper modules and up to 32 modulation sources in a routing view."
       - tool: surge-xt
         why: "Free and open source: two layers of three oscillators from 12 types, 12 LFOs with MSEGs, MPE and microtuning, and 2,800+ patches to take apart."
   - heading: Modular-style

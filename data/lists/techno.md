@@ -14,6 +14,8 @@ sections:
         why: "Each drum track is a ring with its own length, so patterns drift against each other into polymeters. Hypnotic loops that never quite repeat."
       - tool: rave
         why: "A free neural model that learns a timbre from your recordings and turns any sound into it, live. Arthur Hnatek trained one on his own drums for his techno tracks (MusicRadar)."
+      - tool: roland-tr-909
+        why: "Roland's own TR-909 modelled at circuit level, analogue drums with sampled cymbals. Per-instrument gain drives the circuits harder."
   - heading: Acid and bass
     picks:
       - tool: arturia-acid-v

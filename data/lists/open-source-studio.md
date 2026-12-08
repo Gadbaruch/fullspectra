@@ -32,6 +32,8 @@ sections:
         why: "Surge XT's effects as their own plugin, one per instance on any audio track: delays, reverbs, distortion, EQs, modulation and a tape model."
       - tool: paulxstretch
         why: "Extreme time-stretching: a few seconds of sound become hours of slow drift, then a chain of spectral stages reshapes it. For drones, pads and long textures."
+      - tool: chow-tape-model
+        why: "A physical model of reel-to-reel tape: drive, bias, speed, wow and flutter, and worn-tape degradation."
   - heading: Patch and host
     picks:
       - tool: cardinal

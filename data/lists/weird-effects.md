@@ -3,7 +3,7 @@ title: Weird effects to break your sound
 status: approved
 group: ideas
 premise: "For when the usual EQ, compressor and reverb chain makes everything sound like everything else."
-how_picked: "Each one changes what a sound is, not just how polished it is. No two do the same job, two are free, and they run from one button to a deep rabbit hole."
+how_picked: "Each one changes what a sound is, not just how polished it is. No two do the same job, three are free, and they run from one button to a deep rabbit hole."
 updated: 2026-12-08
 sections:
   - heading: Start free
@@ -12,6 +12,8 @@ sections:
         why: "One button. Each click rolls a new chain of delay, reverb and modulation. For when you don't want to decide anything."
       - tool: paulxstretch
         why: "Stretches a few seconds of audio into minutes or hours of slowly shifting sound, then reshapes it spectrally. Turns a vocal into an ambient bed."
+      - tool: sinevibes-skew-v2
+        why: "A free reverse delay: plays incoming audio back in tempo-locked reversed chunks while bending the playback speed along one of 12 curves."
   - heading: Time and grains
     picks:
       - tool: unfiltered-audio-sandman-pro

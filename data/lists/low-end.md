@@ -3,7 +3,7 @@ title: "Low end is mud? Sub, kick and bass tools"
 status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
-how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, and two dedicated bass synths."
+how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, three dedicated bass synths and a kick designer."
 updated: 2026-12-08
 sections:
   - heading: Make room
@@ -30,10 +30,16 @@ sections:
         why: "Follows the pitch of a bass or 808 and adds tuned subharmonics, so the new low end stays in key instead of droning. Saturation, compression and mono-bass in the same strip."
       - tool: unfiltered-audio-bass-mint
         why: "Splits off the low end at a frequency you set and treats only that band: saturate, resonate, add an octave, synthesize or overfold."
+  - heading: Build the kick
+    picks:
+      - tool: d16-group-punchbox-2
+        why: "A kick designer: sample layers plus a generator that switches between synthesis models inspired by classic drum machines, then four effects."
   - heading: Start with a better bass
     picks:
       - tool: moog-mariana
         why: "Moog's own software bass synth: two layers, each with two oscillators and a sub-oscillator that has a filter of its own. Also on iPad."
       - tool: arturia-pure-sub
         why: "Shapes the fundamental, harmonics and texture separately, then its Sub Processor keeps the low end clean after heavy processing."
+      - tool: gforce-novation-bass-station
+        why: "A software Novation Bass Station made with Novation: the 1993 analogue bass synth, extended with a sub oscillator and more voices."
 ---

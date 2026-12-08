@@ -32,6 +32,8 @@ sections:
         why: "Four tempo-synced rhythm engines drive filters, delay, distortion and more, so pads and vocals pulse and morph without drawing automation."
       - tool: soundtoys-panman
         why: "A rhythmic auto-panner with tempo-synced LFO, step and random modes. A threshold lets the music's own dynamics move the pan."
+      - tool: eventide-instant-flanger-mk-ii
+        why: "Eventide's 1975 Instant Flanger, with the sweep driven by an oscillator or by an envelope follower that tracks your playing."
       - tool: waves-brauer-motion
         why: "A circular auto-panner designed with mixer Michael Brauer for 3D-like, spherical motion, with two panners you can sync and modulate."
 ---

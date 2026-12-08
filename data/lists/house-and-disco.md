@@ -12,6 +12,8 @@ sections:
         why: "Pads, patterns and scenes for building grooves by hand. Carl Craig calls it the next step on from his MPC for morphing beats and basslines (MusicRadar)."
       - tool: roland-tb-303
         why: "Roland's own model of the bass synth behind acid house, with the original accent-and-slide sequencer and a randomiser for new lines."
+      - tool: roland-tr-909
+        why: "Roland's own model of the 1983 drum machine, with its analogue drums, sampled cymbals and an expanded step sequencer."
   - heading: Keys and strings
     picks:
       - tool: korg-m1
@@ -22,6 +24,8 @@ sections:
         why: "A physically modelled Rhodes with an amp and pedal rig: the Motown and 1970s funk electric piano, for soulful chords."
       - tool: arturia-solina-v
         why: "A modelled Solina String Ensemble, the 1970s string machine heard in disco. Warm, swirling string pads."
+      - tool: roland-juno-60
+        why: "Roland's model of the 1982 JUNO-60: one oscillator, a resonant filter and the JUNO chorus."
       - tool: u-he-diva
         why: "Circuit-modelled analogue synth. Disclosure used it a lot on the album Caracal for its Juno-like warmth (MusicRadar)."
   - heading: Filters

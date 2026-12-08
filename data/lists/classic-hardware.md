@@ -18,12 +18,16 @@ sections:
         why: "KORG's own component-modelled MS-20, with the patch panel and the external signal processor, so you can run audio through those filters."
       - tool: korg-m1
         why: "KORG's own software M1, the 1988 workstation, with all 3,300 programs from the ROM and expansion cards."
+      - tool: gforce-oberheim-sem
+        why: "The 1974 Oberheim SEM, recreated by GForce with Tom Oberheim and Marcus Ryle: two oscillators, the multimode filter, and a rear patch panel."
       - tool: arturia-mellotron-v
         why: "The 1960s tape-replay keyboard, with 65 banks recorded from the original tapes: flutes, strings and choirs."
   - heading: Drum machine
     picks:
       - tool: roland-tr-808
         why: "Roland's own circuit-level model of its 1980 TR-808, programmed with 16 step keys like the original."
+      - tool: roland-tr-909
+        why: "Roland's own model of its 1983 drum machine, with the analogue drums and sampled cymbals of the original."
   - heading: The studio rack
     picks:
       - tool: waves-cla-76

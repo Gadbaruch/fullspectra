@@ -3,7 +3,7 @@ title: "Tape, vinyl and broken machines"
 status: approved
 group: character
 premise: "Hiss, wobble, crackle and crunch: effects that make a clean sound feel like it came off old tape, a record or a failing machine."
-how_picked: "Plugins that model tape, vinyl or old digital gear, or deliberately break a sound. Two are free, and several also run on iPhone and iPad."
+how_picked: "Plugins that model tape, vinyl or old digital gear, or deliberately break a sound. Three are free, and several also run on iPhone and iPad."
 updated: 2026-12-08
 sections:
   - heading: Tape machines
@@ -14,6 +14,8 @@ sections:
         why: "Machine-learning model of a 1970s tape machine, split into separate controls, from subtle glue to worn lo-fi warble. Also runs on iPhone and iPad."
       - tool: waves-kramer-master-tape
         why: "A rare 1/4-inch reel-to-reel machine, developed with Eddie Kramer: speed, bias, flux, noise, wow and flutter, and tape slap delay."
+      - tool: chow-tape-model
+        why: "Free and open source: a physical model of a reel-to-reel machine with drive, bias, tape speed, wow, flutter and worn-tape degradation."
   - heading: Wobble and warble
     picks:
       - tool: baby-audio-pitch-drift

@@ -24,6 +24,8 @@ sections:
     picks:
       - tool: spl-transient-designer-plus
         why: "Attack and Sustain boost or cut the start and tail of each sound regardless of its level, so drums get more or less punch without a compressor."
+      - tool: eventide-spliteq-2
+        why: "Splits a sound into its attack and its sustained tone, so you can EQ, compress or pan each one separately."
       - tool: baby-audio-taip
         why: "Tape saturation split into separate controls, so you hear what each part of the tape sound does. From subtle warmth to worn lo-fi warble."
       - tool: fabfilter-saturn

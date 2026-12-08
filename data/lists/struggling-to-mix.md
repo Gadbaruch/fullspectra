@@ -10,6 +10,8 @@ sections:
     picks:
       - tool: adptr-metric-ab
         why: "Load reference tracks, loudness-match them to your mix and switch back and forth, with spectrum, stereo image and LUFS side by side. Used for referencing on the KPop Demon Hunters soundtrack (Sound On Sound)."
+      - tool: izotope-tonal-balance-control-3
+        why: "Shows how your track's tonal balance compares with target curves for a genre or a reference; the standalone app captures targets from any audio playing on the computer."
   - heading: See it
     picks:
       - tool: waves-paz-analyzer

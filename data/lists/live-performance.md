@@ -28,6 +28,8 @@ sections:
         why: "Four-deck DJ software with per-deck stem separation, so you can mute or effect drums, bass or vocals live. Carl Cox walked DJ TechTools through his Traktor rig."
       - tool: izotope-stutter-edit-2
         why: "Each MIDI key triggers a timed gesture of stutters, buffer repeats, filters and tape stops, in sync with the song. Edits you can play."
+      - tool: korg-kaoss-pad
+        why: "KORG's KAOSS PAD as a plugin: drag across the XY pad to play filters, delays, grain shifting, vinyl breaks and loopers, from a mouse or a MIDI controller."
   - heading: Play together
     picks:
       - tool: ableton-link

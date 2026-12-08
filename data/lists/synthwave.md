@@ -14,6 +14,8 @@ sections:
         why: "The Oberheim Matrix-12 with deep modulation. Com Truise played the main pads and chords on 'Existence Schematic' with it (Soundfly)."
       - tool: arturia-cs-80-v
         why: "The Yamaha CS-80 heard on the Blade Runner soundtrack, with its ribbon controller and polyphonic aftertouch. Brassy, cinematic leads."
+      - tool: roland-juno-60
+        why: "Roland's own model of its 1982 polysynth, with the JUNO chorus and polyphony raised to eight voices."
       - tool: ob-xf
         why: "A free, open-source polysynth inspired by Oberheim's OB-X, for brassy pads, leads and 80s polysynth sounds."
   - heading: FM and mono lines

@@ -22,6 +22,8 @@ sections:
         why: "Twelve plate reverb algorithms, from the classic dense plate on vocals and drums to ones no physical plate could make. Low on CPU."
       - tool: native-instruments-psyche-delay
         why: "A small stereo delay from Guitar Rig 7 Pro, built for ambient echoes and reversed, 1960s-style backwards-tape repeats."
+      - tool: minimal-audio-cluster-delay
+        why: "A multi-tap delay with up to eight taps you shape with Ramp, Spacing and Scatter, plus six effects such as diffusion and a frequency shifter."
   - heading: Colour
     picks:
       - tool: native-instruments-kolor
@@ -30,6 +32,12 @@ sections:
         why: "Digital distortion that makes no attempt to sound analog: sample-rate reduction feeding up to three stages of ten clipping algorithms."
       - tool: native-instruments-tape-wobble
         why: "Wow, flutter, saturation, noise and high-end roll-off, so a sound feels like it came off an old tape machine."
+  - heading: Instruments
+    picks:
+      - tool: waldorf-streichfett
+        why: "Waldorf's string synthesizer: a polyphonic string section that morphs between violin, viola, cello, brass, organ and choir. Also on iPhone and iPad."
+      - tool: kv331-audio-synthmaster-2
+        why: "A two-layer semi-modular synth with virtual analogue, additive, wavetable and FM, which also works as an effect plugin."
   - heading: Writing and movement
     picks:
       - tool: xfer-cthulhu

@@ -36,4 +36,6 @@ sections:
         why: "A delay with clean, gritty vintage-digital and smeared diffusion modes, plus a resonant filter and phaser on the repeats."
       - tool: xfer-dimension-expander
         why: "A stereo widener that uses short modulated delays rather than mid/side tricks. Few controls, for pads and synths that need to sit wider."
+      - tool: chow-tape-model
+        why: "Open-source tape: a physical model of a reel-to-reel machine for drive, wow and flutter, and worn-out tape."
 ---

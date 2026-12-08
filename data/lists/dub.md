@@ -16,6 +16,8 @@ sections:
         why: "30 echo styles from tape, oil cans and BBD pedals. Groove and Feel push the repeats ahead of or behind the beat, which suits the offbeat skank."
       - tool: valhalla-freq-echo
         why: "Free: a frequency shifter with an analog echo. Push it and you get endless rising or falling glissandos and runaway dub echoes."
+      - tool: psp-audioware-psp-285
+        why: "Delay lines that change sample rate for tape-like pitch and tone, with cross-feedback for echoes that bounce between channels."
       - tool: u-he-colour-copy
         why: "A warm BBD delay with a Colour control and a panic button for when the feedback runs away."
       - tool: brainworx-bx-delay-2500
