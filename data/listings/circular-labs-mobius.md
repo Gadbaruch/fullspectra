@@ -30,11 +30,11 @@ keywords:
     why: "Loops are recorded and reshaped while you play, in sync with the host or each other."
 differentiators:
   - text: "Free, and loads as a VST3 plug-in inside a DAW on both Windows and macOS."
-    vs: [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Runs eight synchronised stereo loop tracks in one instance, each with Echoplex-style functions."
-    vs: [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Its current version, 3.0, is a public beta with an unfinished manual."
-    vs: [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -116,3 +116,4 @@ A free multitrack looper for Windows and macOS from Circular Labs, now in a publ
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Live looping: a multitrack software looper modelled on the Echoplex Digital Pro (search results). Flagged beta as briefed. Facts from search results (Circular Labs forum and download pages, KVR, Cantabile forum) and YouTube oEmbed; developer site not readable from this session.
 - 2026-12-08 differentiator 1 reworded (batch 9): Enso (audio-damage-enso) also loads as a VST3 plug-in on Windows and macOS, so "the only looper on this shelf" was dropped.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).

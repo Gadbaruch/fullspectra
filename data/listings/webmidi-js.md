@@ -21,7 +21,7 @@ last_update_note: "v3.3.1 (GitHub release and npm, 15 Sep 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Readable functions for sending and receiving MIDI in the browser."
-    vs: &peers [elementary-audio, howler-js, meyda, tone-js, wavesurfer-js, web-audio-modules, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webpd]
   - text: "Also works in Node.js."
     vs: *peers
 keywords:
@@ -106,3 +106,4 @@ A JavaScript library that makes MIDI in the browser easy: list connected devices
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Web audio libraries: GitHub "Tame the Web MIDI API"; a browser library for sound and music.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).

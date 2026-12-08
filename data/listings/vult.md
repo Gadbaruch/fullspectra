@@ -28,7 +28,7 @@ keywords:
     why: "Each function with memory acts like a box in a patcher, and every call is a separate instance."
 differentiators:
   - text: "Generates plain C/C++, JavaScript or LuaJIT, including fixed-point C++ for microcontrollers such as AVR Arduinos, Teensy 3.2 and the Raspberry Pi Pico."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, supercollider]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, sapf, supercollider]
   - text: "Functions keep their own state in mem variables, so each call of a filter or oscillator is an independent instance."
     vs: *peers
   - text: "Turns equations into lookup tables and short WAV files into wavetables at compile time."
@@ -112,3 +112,4 @@ A small programming language for audio DSP that compiles to other languages. You
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Audio languages: the README calls it "a simple and powerful language to program high-performance algorithms", "specially useful when programming Digital Signal Processing (DSP) algorithms". Facts from vult-dsp.github.io/vult (home, overview, blog, demo), the README and LICENSE (via raw.githubusercontent.com) and the npm registry; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).

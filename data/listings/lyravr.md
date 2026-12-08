@@ -29,7 +29,7 @@ keywords:
     why: "Virtual drum pads, a keyboard and an auto-player invite you to jam rather than program."
 differentiators:
   - text: "Sequences are built by placing instrument nodes in 3D space and linking them, so the composition is a structure you walk around."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, operator-xr-music-creation, pianovision, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, operator-xr-music-creation, paradiddle, pianovision, tribe-xr, virtuoso]
   - text: "Includes five controller instruments, among them the DK9 drum kit, KB88 keyboard and Autoplayer 3000 for chords and arpeggios, recorded as loops."
     vs: *peers
   - text: "Imports, records and exports WAV audio, and ships with royalty-free Loopmasters samples."
@@ -143,3 +143,4 @@ A VR music app for SteamVR headsets where you compose in 3D: you place instrumen
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under VR/XR worlds: Steam describes it as "a music creation app" to "make music in 3D and interact with music sequences ... in virtual reality". Facts from the Steam store page and Steam's app details; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).

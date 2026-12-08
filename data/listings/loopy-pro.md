@@ -20,7 +20,7 @@ last_update_note: "2.0.5 on the App Store (26 Nov 2025); 2.0 added MIDI clips in
 added: 2026-12-07
 differentiators:
   - text: "Design your own canvas of loops, one-shots, buttons and faders."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Hosts AUv3 instruments and effects, played by touch, MIDI or foot pedal."
     vs: *peers
 keywords:
@@ -145,3 +145,4 @@ A live looper for iPhone and iPad that grows into a whole performance studio. Yo
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved more Missing items: Equipboard checked (no page); review search repeated, none found
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).

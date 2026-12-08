@@ -20,13 +20,13 @@ last_update_note: "Version 1.0 left Early Access on 6 Dec 2025 (Steam release da
 added: 2026-12-08
 differentiators:
   - text: "Played with one button: you hit space on the seventh beat of each bar while the game throws swing, polyrhythms and odd meters at you."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
-  - text: "The only game on this shelf with a Linux version (via Steam)."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
+  - text: "Has a Linux version (via Steam), which most games on this shelf don't."
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos]
 keywords:
   - k: playful
     why: "A story game about curing patients by keeping their heartbeat in rhythm."
@@ -142,3 +142,4 @@ A rhythm game in which you cure hospital patients by pressing one button on the 
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Music games: the developer calls it a "one-button rhythm game inspired by games like Rhythm Heaven". Facts from rhythmdr.com and the Steam store page; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer Audiosurf 2 (batch 11), slug added to vs (Claude). Differentiator 4 reworded: Audiosurf 2 also runs on Linux via Steam, so "The only game on this shelf with a Linux version (via Steam)." → "Has a Linux version (via Steam), which most games on this shelf don't."

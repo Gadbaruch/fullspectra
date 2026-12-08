@@ -27,7 +27,7 @@ keywords:
     why: "A young open-source DAW; version 2 is in public alpha."
 differentiators:
   - text: "Chord tools that suggest progressions from a scale."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, sound-particles, wotja]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja]
   - text: "Free and open source, with LFO and envelope automation."
     vs: *peers
 tags: [open-source]
@@ -96,3 +96,4 @@ A free, open-source DAW with a conventional timeline, flexible automation (inclu
 - 2026-12-07 image from zrythm.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Heatwave Update with 35+ new songs (Steam news, 15 Aug 2019);
 added: 2026-12-07
 differentiators:
   - text: "Remix real tracks from a floating stage, with stems as orbs and pads."
-    vs: &peers [drops-rhythm-garden, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, pianovision, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, tribe-xr, virtuoso]
   - text: "You remix the included songs rather than write your own."
     vs: *peers
 keywords:
@@ -128,3 +128,4 @@ A VR music game where you remix real tracks from a floating stage. Song stems be
 - 2026-12-07 resolved more Missing items: PlayStation Store link added (PS VR, $19.99); searched for official game channels, none found; Equipboard checked (no page)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).

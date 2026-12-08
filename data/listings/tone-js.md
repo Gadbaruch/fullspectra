@@ -21,7 +21,7 @@ last_update_note: "15.1.22 (GitHub release, 12 Jul 2026); newer 15.5.x builds ap
 added: 2026-12-07
 differentiators:
   - text: "Musical building blocks over Web Audio: synths, a tempo-aware transport and sequences."
-    vs: &peers [elementary-audio, howler-js, meyda, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Behind Chrome Music Lab and many web music toys."
     vs: *peers
 keywords:
@@ -120,3 +120,4 @@ A JavaScript framework for making interactive music in the browser. It wraps the
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).

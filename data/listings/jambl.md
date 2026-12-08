@@ -20,11 +20,11 @@ last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Turns each session into a music video, auto-edited to your beat.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: The only app on this shelf made for Android phones as well as iPhone.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 tags: [funky-design]
 keywords:
   - k: playful
@@ -122,3 +122,4 @@ A mobile beat-making app where you tap and swipe to build loops from sound "jam-
 - 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
 - 2026-12-07 image added from the App Store (cropped to the app screen)
 - 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every live-looping listing (Dublive, Loopy Pro, Traktor Play, Traktor Pro); comparison sentences moved out of the Summary. Ableton Link and session remixing left out: Loopy Pro and Traktor also sync over Link, and Dublive lets you remix others' canvases. schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).

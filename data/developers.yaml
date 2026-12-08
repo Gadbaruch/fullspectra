@@ -2733,3 +2733,73 @@ pytorch:
   about: "Open-source machine-learning framework project; maintains torchaudio as its audio library."
   checked: false
   source: https://docs.pytorch.org/audio/stable/index.html
+mubert-inc:
+  name: Mubert Inc.
+  site: https://mubert.com/
+  kind: startup
+  based: Delaware, USA
+  about: "AI music company: Mubert Render, the Mubert API and the Mubert streaming app."
+  checked: false
+  source: https://mubert.com/
+suno:
+  name: Suno
+  site: https://suno.com/
+  kind: startup
+  about: "AI music company behind the Suno song generator and Suno Studio, its browser DAW."
+  checked: false
+  source: https://suno.com/release-notes
+james-mccartney:
+  name: James McCartney
+  site: https://github.com/lfnoise
+  kind: indie
+  size: solo
+  about: "Creator of SuperCollider; published sapf (Sound As Pure Form) in 2025."
+  checked: false
+  source: https://github.com/lfnoise/sapf
+paul-rosen:
+  name: Paul Rosen
+  site: https://abcjs.net/
+  kind: open-source
+  size: small
+  about: "Leads abcjs with Gregory Dyke and other contributors (copyright 2009–2026)."
+  checked: false
+  source: https://www.npmjs.com/package/abcjs
+chris-needham:
+  name: Chris Needham
+  site: https://codeberg.org/chrisn
+  kind: open-source
+  size: small
+  about: "Maintains Peaks.js, which began at BBC R&D and moved to Codeberg in 2025."
+  checked: false
+  source: https://codeberg.org/chrisn/peaks.js
+dylan-fitterer:
+  name: Dylan Fitterer
+  site: https://store.steampowered.com/app/235800/Audiosurf_2/
+  kind: indie
+  size: solo
+  about: "Self-published developer of Audiosurf, Audiosurf 2 and the VR game Audioshield."
+  checked: false
+  source: https://store.steampowered.com/app/235800/Audiosurf_2/
+emre-tanirgan:
+  name: Emre Tanirgan
+  site: https://paradiddleapp.com/
+  kind: indie
+  size: small
+  about: "Lead developer of Paradiddle (Paradiddle Tanirgan Studios LLC); previously at Magic Leap and Disney Imagineering."
+  checked: false
+  source: https://paradiddleapp.com/press-kit/
+johan-kotlinski:
+  name: Johan Kotlinski
+  site: https://www.littlesounddj.com/lsd/index.php
+  kind: indie
+  size: solo
+  about: "Created LSDj around 2000; has also written software for Teenage Engineering's OP-1 and KO-II."
+  checked: false
+  source: https://www.musicradar.com/music-tech/its-rumoured-to-have-been-used-by-everyone-from-bjork-to-aphex-twin-the-history-of-making-music-with-video-games-consoles
+expert-sleepers:
+  name: Expert Sleepers
+  site: https://www.expert-sleepers.co.uk/
+  kind: company
+  about: "Maker of Eurorack modules (disting, ES-9) and plug-ins such as Augustus Loop."
+  checked: false
+  source: https://www.expert-sleepers.co.uk/augustusloop.html

@@ -21,7 +21,7 @@ last_update_note: "v5.6.3 (GitHub release, 21 Apr 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Extracts audio features like loudness, spectral centroid and MFCCs."
-    vs: &peers [elementary-audio, howler-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "For audio-reactive visuals and installations."
     vs: *peers
 keywords:
@@ -86,3 +86,4 @@ A JavaScript library for audio feature extraction: it reads sound live through t
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).

@@ -31,9 +31,9 @@ keywords:
     why: "Abstract shapes and colour fields move with the music on screen."
 differentiators:
   - text: "You trace abstract shapes with a finger and the tone changes along the path, rather than tapping single notes."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, scape]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, scape]
   - text: "Has a Listen mode that composes on its own and a Create mode where your traced shapes steer the piece, with a choice of moods."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, scape]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, scape]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -124,3 +124,4 @@ A generative music app for iPhone and iPad by Brian Eno and Peter Chilvers. In L
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Generative pieces: the developer describes "endlessly evolving soundscapes" and it has a Listen mode that plays by itself, like Bloom on the same shelf. Facts from generativemusic.com and the App Store page; demos checked with YouTube oEmbed (the official one is embedded on the developer page).
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).

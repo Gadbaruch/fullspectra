@@ -23,7 +23,7 @@ last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 202
 added: 2026-12-07
 differentiators:
   - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, suno-studio, wotja, zrythm]
   - text: "From film post, with output up to 7.1.4."
     vs: *peers
 tags: [ai]
@@ -145,3 +145,4 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).

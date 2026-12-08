@@ -27,7 +27,7 @@ keywords:
     why: "Popular for breakcore and other sample-chopping styles."
 differentiators:
   - text: "A Windows tracker based on ModPlug, with VST hosting and ASIO."
-    vs: &peers [bassoontracker, furnace, klystrack, milkytracker, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, furnace, klystrack, lsdj, milkytracker, radium, renoise, schism-tracker, sunvox]
   - text: "Edits Impulse, FastTracker and ProTracker formats."
     vs: *peers
 tags: [open-source]
@@ -93,3 +93,4 @@ A free, open-source tracker for Windows, based on the original ModPlug Tracker. 
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).

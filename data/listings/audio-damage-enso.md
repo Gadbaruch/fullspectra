@@ -20,13 +20,13 @@ last_update_note: "iOS 1.4.1 on 1 Sep 2026 after 1.4.0 (11 Aug), a de-clicking a
 added: 2026-12-08
 differentiators:
   - text: Its record and play heads are separate, each with its own through-zero speed from −4x to +4x, so you can overdub forwards while playing backwards.
-    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Tape-style saturation and hiss, filters and chorus can sit in the feedback path, so a loop wears down with every pass.
-    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Sold as a desktop plug-in for Mac, Windows and Linux and as a separate iPhone and iPad AUv3, with one preset format that can carry the audio buffer.
-    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: MIDI Slice mode cuts the loop into 4 to 16 equal pieces to play from a MIDI controller.
-    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 keywords:
   - k: live
     why: "One-button record and overdub with a MIDI CC page laid out for foot control."
@@ -123,3 +123,4 @@ A looper plug-in modelled on pedal loopers and reel-to-reel tape loops: press on
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Workstations › Live looping: the App Store text says "Enso is a looper. Not a phrase sampler, not a beat slicer: a real looper". Facts from the US App Store page (description, version history, screenshots), search results (desktop launch, price, reviews) and YouTube oEmbed. Existing differentiators on circular-labs-mobius and sooperlooper reworded because Enso also loads as a VST3 on Windows and macOS and runs on Linux.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).

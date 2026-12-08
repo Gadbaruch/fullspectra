@@ -20,8 +20,8 @@ last_update: "2026-11"
 last_update_note: "8.1.1 (GitHub release, 24 Nov 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "Interactive, zoomable waveforms in the browser."
-    vs: &peers [elementary-audio, howler-js, meyda, tone-js, web-audio-modules, webmidi-js, webpd]
+  - text: "A ready-made waveform player for the browser: it plays the audio itself and draws an interactive, zoomable waveform."
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, web-audio-modules, webmidi-js, webpd]
   - text: "Plugins for regions, spectrograms and recording."
     vs: *peers
 keywords:
@@ -98,3 +98,4 @@ An open-source library for interactive audio waveforms in the browser. Drop in a
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers abcjs and Peaks.js (batch 11), slugs added to vs (Claude). Differentiator 1 reworded because Peaks.js also draws zoomable waveforms: "Interactive, zoomable waveforms in the browser." → "A ready-made waveform player for the browser: it plays the audio itself and draws an interactive, zoomable waveform."

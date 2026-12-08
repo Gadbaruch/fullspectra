@@ -21,7 +21,7 @@ last_update_note: "npm 1.0.0-alpha.14 (19 Oct 2025); repo commits until Jul 2026
 added: 2026-12-07
 differentiators:
   - text: "Compiles Pure Data patches into JavaScript or WebAssembly."
-    vs: &peers [elementary-audio, howler-js, meyda, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
   - text: "Publish Pd pieces online without Pd installed."
     vs: *peers
 keywords:
@@ -84,3 +84,4 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).

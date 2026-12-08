@@ -20,13 +20,13 @@ last_update_note: "iOS 2.11.0 (28 Oct); new songs are announced on Steam most we
 added: 2026-12-08
 differentiators:
   - text: "Played on a real guitar or bass as well as a piano or MIDI keyboard, heard through a cable, an interface or the phone's microphone."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
   - text: "Its song library is thousands of licensed master recordings by artists such as Metallica, Coldplay and Billie Eilish, with new songs added each month."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
   - text: "Changes a song's difficulty while you play, removing notes when you struggle and adding them as you improve."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
   - text: "Free to start with lessons and 20 songs; a monthly, three-month or yearly subscription unlocks the full catalogue."
-    vs: [fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rytmos]
 keywords:
   - k: educational
     why: "A music-learning service with video lessons, a skills profile and practice tools such as Riff Repeater."
@@ -156,3 +156,4 @@ A game-like music learning service from Ubisoft. You plug in or play next to a r
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Music games: Steam presents it as the Rocksmith method "delivered as a modern, evolving music learning service" with real-time feedback on songs, in the game format of Rocksmith 2014. Facts from the Steam store page and app details, the App Store page and Steam news; demos checked with YouTube oEmbed.
 - 2026-12-08 `melodics` differentiator "The only subscription on this shelf" reworded to "unlike most games on this shelf", since Rocksmith+ is also a subscription.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).

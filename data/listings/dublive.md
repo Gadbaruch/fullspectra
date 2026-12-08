@@ -29,7 +29,7 @@ keywords:
     why: "Instruments are built from cells, morphs and effects on an open canvas, and you can read and rewrite their DSP."
 differentiators:
   - text: "A shared canvas in the browser for jamming live with friends."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Every instrument is open: tweak anyone's public canvas or rewrite its DSP."
     vs: *peers
 tags: []
@@ -96,3 +96,4 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 - 2026-12-07 images: two screenshots of public canvases in the app (v0.3.58), at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
