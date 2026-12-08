@@ -19,7 +19,8 @@ fix (`audit: links (…)`, `audit: facts (…)`, `audit: taxonomy (…)`).
    record the date.
 4. **Missing images:** give up to 10 listings that have no image one, per the image rule in
    LOOP.md (official sources first, third-party only when none shows the current product).
-5. **Reports from the public:** none reach the agent yet (they arrive in Gad's email). Skip.
+5. **Visitor flags:** handled by the separate "Fix Fullspectra flags" scheduled task (daily ~09:00,
+   skill Step 8). Don't process flag emails here.
 
 ## Sundays: categorisation
 6. Look at the tree with the content: shelves/sub-shelves with > 40 tools (split?), < 3 tools
