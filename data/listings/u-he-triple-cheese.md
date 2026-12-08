@@ -20,8 +20,8 @@ last_update: "2021-08"
 last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
-  - text: "The only free instrument here: three comb filters generate the sound, with no oscillators."
-    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth]
+  - text: "A free instrument in which three comb filters generate the sound, with no oscillators."
+    vs: &peers [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth]
   - text: "Won the 2006 KVR Developer Challenge."
     vs: *peers
 tags: [funky-design]
@@ -124,3 +124,4 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - 2026-12-07 filed under instruments/experimental from u-he's product description and shop section
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `magenta-ddsp-vst` (batch 10b): "The only free instrument here" reworded to "A free instrument in which…", since DDSP-VST is also free (open source); the other still holds; `magenta-ddsp-vst` added to `vs`.

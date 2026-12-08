@@ -30,11 +30,11 @@ keywords:
     why: "Hits, rolls, rim taps, mallet and hand variations with round robins across 15 instrument sets."
 differentiators:
   - text: "Its folk and ritual percussion includes bodhráns, a 600 lb nagado-daiko, ceng ceng, krakeb and goatnail shakers, rather than a standard orchestral section."
-    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii]
   - text: "Soft, Classic and Epic mood buttons switch mic mix, reverb and dynamic emphasis for the whole instrument at once."
-    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii]
   - text: "Can be rented with the rest of EastWest's catalogue (Stormdrum 3 included) through the ComposerCloud+ subscription instead of bought outright."
-    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii]
 industry_use: none found
 risk_label: none
 reality_confidence: high

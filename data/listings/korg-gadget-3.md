@@ -20,11 +20,11 @@ last_update_note: "iOS 6.3.7 on 16 Nov 2026 (App Store version history); Gadget 
 added: 2026-12-08
 differentiators:
   - text: Its 45 gadgets (synths, drum machines, samplers and audio and MIDI tools) also load as plug-ins in other DAWs, and many as AUv3 on iOS.
-    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
   - text: Projects move between iPad and Mac through iCloud and can be exported as Ableton Live projects; separate editions run on Nintendo Switch and VR headsets.
-    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
   - text: Genre Select starts a song from a 5×5 grid of ready-made phrases played by the gadgets.
-    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
 keywords:
   - k: hardware-like
     why: "Each gadget is a small synth or drum machine with its own hardware-style panel."

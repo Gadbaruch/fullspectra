@@ -22,7 +22,7 @@ last_update_note: "no update found since release"
 added: 2026-12-07
 differentiators:
   - text: "A 20-voice choir celebrating the Black choral tradition, produced by Mervyn Warren."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, voisona, yamaha-vocaloid7]
   - text: "Body-percussion kits for film, pop, jazz and R&B."
     vs: *peers
 keywords:

@@ -27,7 +27,7 @@ keywords:
     why: "Every step, volume, pitch and pan is set right on the grid, with a keyboard mode for fast editing."
 differentiators:
   - text: "The only browser groovebox here: free, with a 16-step grid."
-    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Share patterns in the drumbit Club."
     vs: *peers
 tags: []

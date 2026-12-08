@@ -2432,3 +2432,46 @@ leonardo-laguna-ruiz:
   about: "Developer (modlfö) of the Vult DSP language and Vult-DSP's VCV Rack and Eurorack modules."
   checked: false
   source: https://raw.githubusercontent.com/vult-dsp/vult/master/README.md
+
+wave-alchemy:
+  name: Wave Alchemy
+  site: https://www.wavealchemy.co.uk/
+  kind: company
+  based: United Kingdom
+  about: "UK sound-design company making sample libraries, drum instruments and effects."
+  checked: false
+  source: https://www.wavealchemy.co.uk/
+
+techno-speech:
+  name: Techno-Speech
+  site: https://www.techno-speech.com/
+  kind: company
+  based: Japan
+  about: "Techno-Speech, Inc., Japanese voice-synthesis company behind VoiSona."
+  checked: false
+  source: https://voisona.com/
+
+rhizomatic-software-synthesis:
+  name: Rhizomatic Software Synthesis
+  site: https://rhizomatic.fr/
+  kind: indie
+  about: "Brian Clevinger's software-synth company, maker of Plasmonic and the Synestia effect; he also created Absynth."
+  checked: false
+  source: https://rhizomatic.fr/
+
+normalware:
+  name: Normalware
+  site: https://apps.apple.com/us/app/id300309944
+  kind: indie
+  about: "iOS developer of the Bebot robot synth."
+  checked: false
+  source: https://apps.apple.com/us/app/id300309944
+
+jimaudio:
+  name: JimAudio
+  site: https://apps.apple.com/us/app/id6480135731
+  kind: indie
+  size: solo
+  about: "Dmitrij Pavlov's iOS music apps, including Groove Rider GR-16, Groove Rider 2, Poison-202 and Pure Acid."
+  checked: false
+  source: https://apps.apple.com/us/app/id6480135731

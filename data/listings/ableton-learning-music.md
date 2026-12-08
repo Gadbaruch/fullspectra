@@ -20,7 +20,7 @@ last_update_note: "No dated update found after launch"
 added: 2026-12-07
 differentiators:
   - text: "A free browser course in beats, melodies, chords and song structure."
-    vs: &peers [ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
   - text: "Uses famous songs as worked examples."
     vs: *peers
 keywords:

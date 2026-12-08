@@ -20,11 +20,11 @@ last_update_note: "CTX 2.0 versions released in summer 2026 with minor updates i
 added: 2026-12-08
 differentiators:
   - text: A standalone app with no plug-in version that turns images into sound and sounds into editable images.
-    vs: [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
   - text: Seven rooms in one app, including an image sequencer, a sample editor and a 24-track Montage room for arranging and mixing.
-    vs: [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
   - text: Runs on macOS only; the Windows version was still in testing in November 2026.
-    vs: [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
 keywords:
   - k: visual
     why: "You paint and transform images that become sound in the Image Synth and Image Filter."

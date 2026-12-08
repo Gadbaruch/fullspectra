@@ -21,7 +21,7 @@ last_update_note: "v3.7.1 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Built to be played from NI's Maschine controllers."
-    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, koala-sampler, korg-gadget-3, patterning-3]
+    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, patterning-3]
   - text: "Includes Massive, Monark and Reaktor Prism, with stem separation for sampling."
     vs: *peers
 keywords:

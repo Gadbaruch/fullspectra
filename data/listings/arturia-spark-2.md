@@ -21,7 +21,7 @@ last_update_note: "v1.23.1 (2026-10-30, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Synthesised and sampled drums with a pattern sequencer."
-    vs: &peers [ableton-note, beatmaker-3, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Loads samples and REX loops."
     vs: *peers
 keywords:

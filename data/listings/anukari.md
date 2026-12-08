@@ -29,13 +29,13 @@ keywords:
     why: "Grab any mass with the mouse, pull and let go; a modulation sphere sweeps through the structure."
 differentiators:
   - text: "You build the instrument yourself in a 3D editor from masses, springs, resonators, exciters and virtual microphones."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
   - text: "Every held note runs its own complete physics simulation, and on Windows and Linux it needs a GPU with Vulkan 1.2."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
   - text: "Records an MP4 of its 3D visuals with the audio in one click, with audio-reactive shaders."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
   - text: "Officially supported on Linux, as LV2, VST3 and a standalone app."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
 tags: []
 industry_use: none found
 risk_label: none

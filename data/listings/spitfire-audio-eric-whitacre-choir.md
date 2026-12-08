@@ -22,7 +22,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Crafted and conducted by Eric Whitacre at AIR Studios to blend with Spitfire's orchestras."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Intimate, gritty and suspenseful techniques beyond sacred clichés."
     vs: *peers
 keywords:

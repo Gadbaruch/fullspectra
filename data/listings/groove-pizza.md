@@ -29,7 +29,7 @@ keywords:
     why: "One circle is one bar that loops while you add and remove hits."
 differentiators:
   - text: "Draws a one-bar drum loop as a circle of slices with one ring per drum, so a rhythm becomes a shape you can see."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
   - text: "Change the number of slices to play in time signatures other than 4/4, and swing is drawn on the grid."
     vs: *peers
   - text: "Grooves can be exported as MIDI, or carried on into the Soundtrap browser DAW."

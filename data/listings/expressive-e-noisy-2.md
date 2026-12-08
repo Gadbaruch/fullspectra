@@ -21,11 +21,11 @@ last_update_note: "Noisy 2.6 released 23 Jul 2026 (Sonic State, Synth Anatomy, f
 added: 2026-12-08
 differentiators:
   - text: Every sound starts from one of 26 noise sources that excites up to three resonators, which since 2.6 include FM, harmonic and wavetable types as well as acoustic ones.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
   - text: Ships separate MPE and non-MPE preset sets (650 and 850 main presets), and pushing, releasing or shaking a held note can trigger new sound events.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
   - text: Its full interface and preset library run on Expressive E's Ctrl-e, and it has dedicated mappings for Osmose and Touché.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
 keywords:
   - k: evolving
     why: "Expressive E describes 'rich, evolving sound' and 'living textures' from its noise-through-resonance engine."

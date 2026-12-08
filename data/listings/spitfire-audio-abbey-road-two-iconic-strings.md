@@ -22,7 +22,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "A five-player string group from Abbey Road's Studio Two, recorded by Sam Okell."
-    vs: &peers [aas-strum-gs-2, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Modern and vintage mixes for pop and band records."
     vs: *peers
 keywords:

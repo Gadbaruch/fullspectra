@@ -21,7 +21,7 @@ last_update_note: "v2.1.2 (App Store, 22 Oct 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Ableton's iPhone sketchpad, with Capture turning what you played into loops."
-    vs: &peers [arturia-spark-2, beatmaker-3, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [arturia-spark-2, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Ideas move to Live through Ableton Cloud."
     vs: *peers
 keywords:

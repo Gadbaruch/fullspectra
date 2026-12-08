@@ -29,7 +29,7 @@ keywords:
     why: "Sold in the Education category as a first step into sequencing for young kids."
 differentiators:
   - text: "Each tile sets both a sound and a dance move, so every loop is also an animation of the animal playing it."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, typatone]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone]
   - text: "A paid iPhone and iPad app with no browser version, made for young children (App Store age rating 4+)."
     vs: *peers
   - text: "Several animals can loop together, building a small multitrack piece from tiles."

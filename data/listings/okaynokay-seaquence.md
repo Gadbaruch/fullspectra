@@ -20,11 +20,11 @@ last_update_note: "1.4.0 about 2 Dec 2026 ('6d ago' on the App Store on 8 Dec): 
 added: 2026-12-08
 differentiators:
   - text: Each synth voice is a swimming creature whose shape and swim pattern come from its own sound and sequence; only the eight nearest the view are heard.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
   - text: Runs as an AUv3 instrument in other music apps, following the host's tempo and transport.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
   - text: Shared sessions keep their remix history, so you can trace who changed a piece and where it came from.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
 keywords:
   - k: playful
     why: "You compose by dropping and editing colourful creatures that swim around a dish."

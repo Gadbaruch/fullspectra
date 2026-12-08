@@ -23,9 +23,9 @@ last_update_note: "Version 9.1.20.0 on 25 Mar 2026 (adds support for the voice F
 added: 2026-12-08
 differentiators:
   - text: Runs on Windows 11 only; every other tool on this shelf also runs on macOS.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
+    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: Has a separate Talk Editor and talk voices for speech, alongside the Song Editor for singing.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
+    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
 keywords:
   - k: realistic
     why: "Its deep-learning voices are built to sound like the human singers and speakers they are modelled on."

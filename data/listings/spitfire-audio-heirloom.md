@@ -21,7 +21,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "An emotional chamber ensemble from Keaton Henson, with strings, woodwinds, piano and guitars."
-    vs: &peers [aas-strum-gs-2, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, waves-bass-fingers, waves-bass-slapper]
   - text: "Recorded at London's Church Studios."
     vs: *peers
 keywords:

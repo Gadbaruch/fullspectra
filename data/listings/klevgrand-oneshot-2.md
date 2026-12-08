@@ -27,9 +27,9 @@ keywords:
     why: "780+ sounds from 20,000+ samples, with multiple velocity layers and round robins per slot."
 differentiators:
   - text: "Motion slots play continuous sounds such as cymbal swells and shaker figures, whose intensity follows an envelope, MIDI CC or poly aftertouch."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "A free iPhone app turns the phone's accelerometer into a controller for the Motion sounds (macOS only)."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
 tags: []
 industry_use: none found
 risk_label: none
