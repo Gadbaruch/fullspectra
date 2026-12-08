@@ -19,7 +19,7 @@ last_update: "2011"
 last_update_note: "Unknown: Xfer publishes no changelog. Screenshot file names suggest v1.5. Placeholder year = first release."
 added: 2026-12-07
 differentiators:
-  - text: "Draw an LFO curve for volume, filter or pan, best known for sidechain pumping without a kick."
+  - text: "Draw an LFO curve for volume, filter or pan, mostly used for sidechain pumping without a kick."
     vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension]
   - text: "Switch between 12 graphs by MIDI note, or send the curve out as MIDI CC."
     vs: *peers
