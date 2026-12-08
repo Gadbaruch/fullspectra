@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { devSlug, parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive } from '../src/lib/filter-core';
+import { devSlug, parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive, mergeQuery, rememberState } from '../src/lib/filter-core';
 
 const row = { price: 49, level: 'intermediate', runs: ['macOS', 'Windows'], fmt: ['VST3', 'AU'], feels: ['warm', 'gritty', 'lush'] };
 const st = (q: string) => parseState(new URLSearchParams(q), ['warm', 'gritty', 'lush', 'cold']);
@@ -105,5 +105,34 @@ describe('slider helpers', () => {
   it('interpolates gradient colours', () => {
     expect(colorAt(['#000000', '#ffffff'], 0.5)).toBe('#808080');
     expect(colorAt(['#7EE08A', '#F2E28A', '#FF7F7F'], 1)).toBe('#ff7f7f');
+  });
+});
+
+describe('fringe ↔ mainstream', () => {
+  it('round-trips and filters by scene', () => {
+    expect(serializeState(st('scene=0-1'))).toBe('scene=0-1');
+    expect(matches({ ...row, scene: 0 }, st('scene=0-1'))).toBe(true);
+    expect(matches({ ...row, scene: 3 }, st('scene=0-1'))).toBe(false);
+    expect(rangeText('scene', [0, 0])).toBe('Fringe');
+    expect(rangeText('scene', [2, 3])).toBe('Established–Mainstream');
+    expect(rangeText('scene', [0, 3])).toBe(null);
+  });
+});
+
+describe('filters persist across pages', () => {
+  it("keeps remembered filters, and the page URL's own keys win", () => {
+    const q = mergeQuery('price=0-0&feel=warm', new URLSearchParams('feel=cold&tag=ai'));
+    expect(q.get('price')).toBe('0-0');
+    expect(q.get('feel')).toBe('cold');
+    expect(q.get('tag')).toBe('ai');
+  });
+  it("carries filters a page can't show, until cleared", () => {
+    const carried = st('feel=warm,lush&dev=xfer-records');
+    const here = { feels: (v: string) => v === 'warm', dev: () => false, inst: () => false };
+    const s = { ...emptyState(), price: [0, 0] as [number, number] }; // warm toggled off here, Free on
+    const r = rememberState(s, carried, here);
+    expect(r.feels).toEqual(['lush']);
+    expect(r.dev).toEqual(['xfer-records']);
+    expect(r.price).toEqual([0, 0]);
   });
 });

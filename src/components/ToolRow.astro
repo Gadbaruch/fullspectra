@@ -2,9 +2,10 @@
 // One tool in a list. Kept light: image · name, developer, one-line summary, feels · price and level.
 // The whole row opens the listing (stretched link); the developer name, and feel tags on shelf
 // pages, are their own controls on top of it.
-import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, type Listing } from '../lib/listings';
+import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, sceneOf, type Listing } from '../lib/listings';
 import { priceIn } from '../lib/currency';
 import { devSlug } from '../lib/filter-core';
+import Scene from './Scene.astro';
 import Price from './Price.astro';
 import Sale from './Sale.astro';
 import { href } from '../lib/taxonomy';
@@ -13,9 +14,10 @@ interface Props { item: Listing; index?: number; feels?: string[] }
 const { item, index, feels = [] } = Astro.props;
 const d = item.data;
 const img = d.images[0];
+const scene = sceneOf(d);
 ---
 <div class="row"
-  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)}>
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={scene}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
     <div class="row-head">
@@ -40,6 +42,7 @@ const img = d.images[0];
     <div class="row-price"><Price d={d} /></div>
     <Sale slug={d.slug} chip />
     <div class="row-level" style={`--a:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
+    <Scene n={scene} />
     <div class="row-runs mono">{d.platforms.join(' · ')}</div>
   </div>
 </div>

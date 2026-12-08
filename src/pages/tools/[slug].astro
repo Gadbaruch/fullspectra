@@ -8,7 +8,9 @@ import { resolvePath, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
 import { devSlug } from '../../lib/filter-core';
+import Scene from '../../components/Scene.astro';
 import {
+  sceneOf, sceneWhy,
   getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
@@ -17,6 +19,7 @@ export async function getStaticPaths() {
 }
 const { item } = Astro.props as { item: Listing };
 const d = item.data;
+const scene = sceneOf(d);
 // "Used by" empty state: the default line plus the listing's note, without saying "none found" twice.
 const usedByNote = (d.used_by_note ?? '').trim();
 const usedByEmpty = /^none found\.?$/i.test(usedByNote)
@@ -184,6 +187,7 @@ const jsonLd = {
           <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
           <dt>LEVEL</dt><dd><span style={`--a:${levelCol}`}>{LEVEL_LABEL[d.difficulty]}</span><span class="note">{d.difficulty_reason}</span></dd>
           <dt>AROUND SINCE</dt><dd>{fmtYearMonth(d.first_release)} · last update {fmtYearMonth(d.last_update)}</dd>
+          <dt>FRINGE TO MAINSTREAM</dt><dd><Scene n={scene} big /><span class="note">{sceneWhy(d)}</span></dd>
           <dt>INDUSTRY USE</dt><dd style="text-transform:capitalize">{d.industry_use}</dd>
           {d.licence && <Fragment><dt>LICENCE</dt><dd>{d.licence}</dd></Fragment>}
         </dl>
