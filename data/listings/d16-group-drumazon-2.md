@@ -31,11 +31,11 @@ keywords:
     why: "Per-channel dynamics, two effect buses and a master compressor and limiter push the drums harder than the dry original."
 differentiators:
   - text: "Emulates all 11 sounds of the Roland TR-909 by synthesis, including the machine's audible trigger-out pulse used in electro."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
   - text: "Every instrument has its own channel strip with filters, two-band EQ and dynamics, plus two effect buses and a master compressor and limiter."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
   - text: "Its sequencer offers up to 64 steps with flam and substep articulations, tap recording, a randomiser and drag-and-drop MIDI export."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -147,3 +147,4 @@ A plugin emulation of the Roland TR-909 drum machine. All eleven 909 sounds are 
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Drum synths with an emulation tag: D16 says it "emulates all the sounds of the original 909" by synthesis. Facts from d16.pl (product page, changelist, press kit) and Plugin Boutique; demos checked with YouTube oEmbed (two shorts from D16's own channel).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).

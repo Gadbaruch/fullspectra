@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Roland's circuit-level model of the 1975 SYSTEM-100: the Model 101 synth and Model 102 expander in one."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
   - text: "A 14x15 routing matrix shows every connection as a patch cable; patching can be toggled on or off."
     vs: *peers
   - text: "Two VCOs, two LFOs, sample and hold, ring mod and noise, shared across both units without patching."
@@ -97,3 +97,4 @@ Roland's circuit-level recreation of its 1975 SYSTEM-100 semi-modular monosynth,
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular: Roland's model of a semi-modular synth with a patch matrix.
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).

@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Resynthesises any dropped-in sample as a spectrum, then stretches its playback to extreme lengths."
-    vs: &peers [baby-audio-grainferno, steinberg-padshop-2]
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, tardigrain, tracktion-novum]
   - text: "Blur smears the spectrum over time; Stack layers pitched copies at set intervals for chord-like sounds from a monophonic engine."
     vs: *peers
   - text: "Free, and runs inside Steinberg's free HALion Sonic player in any VST3, AU or AAX host."
@@ -109,3 +109,4 @@ A free spectral synthesizer from Steinberg: drop in a sample, loop or whole trac
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Granular: it rebuilds recorded audio as a stretched spectrum.
 - 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold (Claude).

@@ -21,11 +21,11 @@ last_update_note: "v2.6.0 announced 16 Dec 2025 (KVR, from search results); the 
 added: 2026-12-08
 differentiators:
   - text: Sequencer steps hold numbers that pick a note or inversion of whatever chord is playing, so one pattern follows any progression.
-    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
+    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
   - text: Imports a MIDI file and converts its rhythm and playing style into a pattern you can apply to other chords.
-    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
+    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
   - text: Its presets also feed the separate ChordConverter plug-in, which renders hundreds of MIDI files from an imported progression in one go.
-    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
+    vs: [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
 keywords:
   - k: automatic
     why: "Turns plain chords into riffs, basslines and piano parts as soon as you press play."
@@ -123,3 +123,4 @@ A MIDI plug-in that turns the chords you send it into riffs, arpeggios, bassline
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Utilities › MIDI tools: FeelYourSound calls it "a MIDI plug-in that turns any chord progression into new riffs and melodies in real-time". Facts from feelyoursound.com (product page and manual), search results (release history, reviews) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).

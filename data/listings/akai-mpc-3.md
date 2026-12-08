@@ -20,7 +20,7 @@ last_update_note: "MPC 3.10.1 (Gearnews, Oct 2026), the release that brought MPC
 added: 2026-12-08
 differentiators:
   - text: "The same MPC 3 software that runs on Akai's standalone MPC hardware, on Mac and Windows."
-    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, audiomodern-playbeat-4]
+    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, audiomodern-playbeat-4, beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3]
   - text: "Runs as its own app or as a VST3, AU or AAX plugin inside another DAW."
     vs: *peers
   - text: "Up to 128 tracks with an arrange view alongside pad-based sequencing."
@@ -125,3 +125,4 @@ Akai's MPC software for Mac and Windows: a 128-track production environment buil
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Grooveboxes next to NI Maschine (pad-based beat production software paired with hardware).
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; still hold (Claude).

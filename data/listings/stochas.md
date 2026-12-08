@@ -21,7 +21,7 @@ last_update_note: "v1.4.0 (GitHub, 19 Nov 2026): chain dialog, mono-mode weights
 added: 2026-12-07
 differentiators:
   - text: "Every note has a probability for whether, when and how it plays."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, scaler-music-scaler-3, trackbout-ripchord, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, trackbout-ripchord, xfer-cthulhu]
   - text: "Free and open source, with four layers for polyrhythms."
     vs: *peers
 keywords:

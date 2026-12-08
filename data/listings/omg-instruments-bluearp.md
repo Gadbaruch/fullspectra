@@ -29,7 +29,7 @@ keywords:
     why: "Recognises the chord you hold and can force output to a scale derived from it."
 differentiators:
   - text: "Four modes in one plugin: arpeggiator, fixed arp, drum sequencer and guitar strum with picking patterns."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
   - text: "Chains link patterns into longer ones, and chain variations switch them by chord, velocity and other conditions."
     vs: *peers
   - text: "Free with no paid tier, and also sold as a hand-made hardware unit, BlueARP DM, with the same engine."
@@ -124,3 +124,4 @@ A free pattern arpeggiator and step sequencer plugin that outputs MIDI to any sy
 
 ## History
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under MIDI tools: "a programmable pattern arpeggiator with a step-sequencer approach" that generates MIDI (developer overview)
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).

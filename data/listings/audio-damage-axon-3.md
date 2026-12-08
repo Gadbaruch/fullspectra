@@ -27,13 +27,13 @@ keywords:
     why: "Trigger likelihood, ratchets and the randomiser keep the patterns shifting over time."
 differentiators:
   - text: "Seven neurons with firing thresholds trigger each other to create rhythms, in place of a step sequencer."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
   - text: "Each neuron can also send MIDI notes, so the network can drive other instruments as well as its own voices."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
   - text: "Runs on Linux (CLAP, VST3, LV2) and as an iPad AUv3 as well as on Mac and Windows, with no copy protection."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
   - text: "Its seven voices can modulate each other through shared FM and AM busses."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -131,3 +131,4 @@ A drum synth plugin whose rhythms come from a small network of seven "neurons" i
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Drum synths: Audio Damage calls it "a drum synthesizer plugin" whose seven voices are synthesised, not sampled. Facts from audiodamage.com (product page and FAQ) and the App Store page; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).

@@ -19,11 +19,11 @@ last_update_note: "8.0.0.10287 on 12 Feb 2026 (Mixed In Key release notes)."
 added: 2026-12-08
 differentiators:
   - text: Five linked plug-ins (Chords, Melody, Deep for bass, Play and Beat) share one chord progression and stay in sync.
-    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion]
+    vs: [xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3]
   - text: Includes 250 sounds, sampled and Phase Plant patches, so parts play without loading a separate instrument.
-    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion]
+    vs: [xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3]
   - text: Magic Buttons generate variations of a chord, melody or bass part, which export as MIDI or audio.
-    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion]
+    vs: [xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3]
 keywords:
   - k: scale-locked
     why: "Everything is written in the key and scale you set."
@@ -117,3 +117,4 @@ none
 
 ## History
 - 2026-12-08 created and published by agent (batch 5); 5 demos checked with YouTube oEmbed; 1 official image
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).

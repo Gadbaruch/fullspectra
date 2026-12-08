@@ -21,11 +21,11 @@ last_update_note: "No dated update found, so this is the plug-in release date. R
 added: 2026-12-08
 differentiators:
   - text: Stacks up to six kick pads, or spreads them over the keyboard, plays them in sequence or tunes the stack to the notes you play.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
+    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
   - text: Each pad has its own distortion (20 models) and three-band graphic EQ, feeding four FX units with over 30 effect types.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
+    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
   - text: Costs $49, less than any other desktop drum synth on this shelf.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
+    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion]
 keywords:
   - k: gritty
     why: "Every pad has its own distortion module with 20 models."
@@ -116,3 +116,4 @@ A bass drum synthesizer and sample player built from the kick module of Rob Pape
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Drums & percussion › Drum synths next to PunchBox 2 and Kick 3: Rob Papen calls it a "virtual Bassdrum synthesizer" and "a bass drum synthesizer and sample player". Facts from robpapen.com (main, features, compatibility, reviews and screenshots pages), search results (release) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).

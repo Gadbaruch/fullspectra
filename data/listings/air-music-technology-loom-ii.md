@@ -20,11 +20,11 @@ last_update_note: "2024 Mac and PC updates (installer 2.1.1) added VST3 and Appl
 added: 2026-12-08
 differentiators:
   - text: Builds sounds from up to 512 partials, shaped by a chain of up to ten modules chosen from 34.
-    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: A Spectral Noise section can replace or enrich the additive spectrum with a noise spectrum.
-    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: Ships 850+ patches by sound designers Richard Devine and Mark Ovenden.
-    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
 keywords:
   - k: evolving
     why: "The Morph Pad moves a patch between four variations along a path you draw."
@@ -116,3 +116,4 @@ A modular additive synthesizer: each sound is built from up to 512 sine partials
 
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Synths › FM & additive: product page calls it "an award-winning modular additive synthesizer". Facts from airmusictech.com (product page data), MusicRadar (1 Feb 2018), search results for RA and KVR, and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2) after merging main; still hold (Claude).
