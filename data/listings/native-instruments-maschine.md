@@ -21,7 +21,7 @@ last_update_note: "v3.7.1 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Built to be played from NI's Maschine controllers."
-    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, patterning-3]
+    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, patterning-3, akai-mpc-3]
   - text: "Includes Massive, Monark and Reaktor Prism, with stem separation for sampling."
     vs: *peers
 keywords:
@@ -155,3 +155,4 @@ Beat-making and production software built around pads, groups, patterns and scen
 - 2026-12-07 filed under workstations/grooveboxes: NI description ("beat making", pads, patterns, scenes)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).

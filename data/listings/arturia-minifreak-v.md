@@ -21,7 +21,7 @@ last_update_note: "v5.1.2 (2026-11-23, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The software twin of Arturia's MiniFreak hardware synth."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2]
+    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2, korg-m1]
   - text: "Two digital engines with wavetable, granular and physical-model modes through analog-style filters, plus a 64-step sequencer."
     vs: *peers
 keywords:
@@ -165,3 +165,4 @@ The software twin of Arturia's MiniFreak hardware: two digital engines with many
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-m1); still hold, `vs` updated (Claude).

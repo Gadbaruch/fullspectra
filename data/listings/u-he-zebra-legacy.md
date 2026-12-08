@@ -21,7 +21,7 @@ last_update_note: "v2.9.4 (rev. 16765, 11 Nov 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A 'wireless' modular: drag modules into a grid with no cables."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, korg-ms-20]
   - text: "Includes ZebraHZ, Hans Zimmer's custom version from The Dark Knight."
     vs: *peers
 keywords:
@@ -151,3 +151,4 @@ Zebra2, u-he's long-running 'wireless modular' synth, sold since 2022 as Zebra L
 - 2026-12-07 filed under instruments/synths/modular-synths from u-he's product description and shop section
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).

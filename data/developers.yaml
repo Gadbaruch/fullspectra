@@ -1446,3 +1446,27 @@ zrythm-contributors:
   size: solo
   about: Open-source DAW led by Alexandros Theodotou.
   checked: false
+
+akai-professional:
+  name: Akai Professional
+  site: https://www.akaipro.com/
+  kind: company
+  about: Maker of the MPC beat-production line, hardware and software; part of inMusic.
+  checked: false
+  source: https://www.akaipro.com/mpc-software-3/
+
+pulsar-audio:
+  name: Pulsar Audio
+  site: https://pulsar.audio/
+  kind: company
+  about: French plugin maker known for models of vintage compressors and EQs.
+  checked: false
+  source: https://pulsar.audio/comp-1178/
+
+korg:
+  name: KORG
+  site: https://www.korg.com/
+  kind: company
+  about: Japanese instrument maker; its KORG Collection recreates its own classic synths in software.
+  checked: false
+  source: https://www.korg.com/us/products/software/korg_collection/
