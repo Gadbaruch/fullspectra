@@ -22,7 +22,11 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
    still holds, rewrite the claim where it no longer does, and add a History line to each peer
    touched. The build warns "not checked against new shelf peers: <slug>" until that's done;
    clear all such warnings for this run's listings before pushing, in the same commit.
-5. Update the queue (`status: listed`, `slug`), `npm run build`, then publish all of this run's
+5. **Curated lists** (skill Step 6b): check every list in `data/lists/*.md` and add each new tool
+   where it genuinely fits the list's premise and `how_picked` (one-line `why` from the listing's
+   facts, no prices except "free", 8–14 picks per list, update stated counts such as "Four are
+   free", set `updated`). Never create new lists. Same commit as the listings.
+6. Update the queue (`status: listed`, `slug`), `npm run build`, then publish all of this run's
    listings in **one** commit: `listings: +N (<names>)`.
 
 ## Quality bar (a fast listing is still a careful listing)
@@ -38,5 +42,5 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
 - If the build warns about the new listing, fix the warning before pushing.
 
 ## Report
-`## <time> listings — +N published` and one line per listing: `Name — Category › Shelf — /tools/<slug>/`,
+`## <time> listings — +N published` and one line per listing: `Name — Category › Shelf — /tools/<slug>/ · added to: <list titles>`,
 then skipped items with reasons.
