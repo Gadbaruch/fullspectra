@@ -613,10 +613,9 @@
     "https://www.soundonsound.com/news/lunacy-audios-latest-cube-expansion"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "lunacy-cube"
   },
   {
    "name": "Oberheim OB-1",
@@ -629,10 +628,9 @@
     "https://cdm.link/oberheim-ob-1-review/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "gforce-oberheim-ob-1"
   },
   {
    "name": "Instant Flanger Mk II",
@@ -919,10 +917,9 @@
     "https://www.gearnews.com/oberheim-ob-x-emulation-synth/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "gforce-oberheim-ob-x"
   },
   {
    "name": "Oberheim Matrix-12",
@@ -935,10 +932,9 @@
     "https://www.gearnews.com/gforce-software-oberheim-matrix-12-synths/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "gforce-oberheim-matrix-12"
   },
   {
    "name": "multi/poly native",
@@ -1678,10 +1674,9 @@
     "https://cdm.link/roland-now-has-4-ways-to-play-their-1991-jd-800-polysynth-heres-a-breakdown/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "roland-jd-800"
   },
   {
    "name": "Blade 2",
@@ -1694,10 +1689,9 @@
     "https://www.gearnews.com/rob-papen-blade-2-morph-harmolators-with-additive-synthesis-and-roll-your-own-waveforms/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "rob-papen-blade-2"
   },
   {
    "name": "SYSTEM-100",
@@ -1710,10 +1704,9 @@
     "https://www.synthtopia.com/content/2023/04/22/roland-system-100-vintage-synth-demo/"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T12:25:04Z"
+   "slug": "roland-system-100"
   },
   {
    "name": "Phase Plant",

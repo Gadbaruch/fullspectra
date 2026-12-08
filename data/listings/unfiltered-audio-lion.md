@@ -27,7 +27,7 @@ keywords:
     why: "Deep modulation for moving sounds."
 differentiators:
   - text: "Two oscillators that each switch between 26 modes, from FM to microsound."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, waves-flow-motion-fm-synth]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, waves-flow-motion-fm-synth, rob-papen-blade-2]
   - text: "BYOME's 40-plus effects built in."
     vs: *peers
 tags: [experimental]
@@ -123,3 +123,4 @@ A synth with two oscillators that each switch between 26 modes (FM, subtractive 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).

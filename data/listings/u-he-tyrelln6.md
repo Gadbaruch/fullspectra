@@ -21,7 +21,7 @@ last_update_note: "v3.0.0 beta (rev. 16976, 18 Mar 2025): Apple Silicon, CLAP"
 added: 2026-12-07
 differentiators:
   - text: "One of three free synths on this shelf, from an Amazona hardware concept that was never built."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12]
   - text: "Loopable envelopes and a twin filter related to an early Diva."
     vs: *peers
 keywords:
@@ -135,3 +135,4 @@ A free virtual analogue synth born from a hardware concept by the German magazin
 - 2026-12-08 differentiators re-checked against new shelf peers (waldorf-streichfett, cherry-audio-crumar-spirit); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).

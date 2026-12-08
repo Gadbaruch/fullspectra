@@ -21,7 +21,7 @@ last_update_note: "v1.9.4 (2025-10-10, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The EMS Synthi, patched with a pin matrix instead of cables."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4, roland-system-100]
   - text: "Modern modulation added."
     vs: *peers
 keywords:
@@ -135,3 +135,4 @@ A recreation of the EMS Synthi, the briefcase modular with a pin matrix, used by
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).

@@ -3,7 +3,7 @@ title: "Modular on a laptop: virtual racks and patchers"
 status: approved
 group: sound-design
 premise: "The patch-cable way of making sound, on the computer you already have."
-how_picked: "From free racks with thousands of modules to a classic system recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Half of them start free."
+how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Five of them start free."
 updated: 2026-12-08
 sections:
   - heading: Racks of modules
@@ -24,10 +24,12 @@ sections:
         why: "Pre-wired so it makes sound straight away, with cables to reroute anything. A carefully chosen set of modules keeps it clear."
       - tool: xils-lab-xils-3-le
         why: "The EMS VCS3 (Synthi) with its pin matrix, where anything connects to anything. Input modules let it process audio as an effect too."
-  - heading: The classic system
+  - heading: Classic systems
     picks:
       - tool: arturia-modular-v
         why: "A recreation of the 1960s Moog modular systems that started modular synthesis, with a large set of modules to patch freely."
+      - tool: roland-system-100
+        why: "Roland's own model of its 1975 semi-modular, with a patch matrix drawn as cables. It plays without patching, then opens up."
   - heading: Build your own modules
     picks:
       - tool: native-instruments-reaktor

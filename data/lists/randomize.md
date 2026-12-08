@@ -28,6 +28,8 @@ sections:
     picks:
       - tool: baby-audio-atoms
         why: "A physical-modelling synth with six main controls and a randomiser that hands you new patches on demand. Few controls means each result is easy to tweak."
+      - tool: lunacy-cube
+        why: "Blends sampled instruments inside a 3D cube; its preset generator rolls the sounds, the motion and the effects at once. The free CUBE Mini is a way in."
       - tool: unfiltered-audio-lion
         why: "A deep synth with 26 oscillator modes and 40+ effects. The randomiser is the quickest way through all of that."
   - heading: Effect chains

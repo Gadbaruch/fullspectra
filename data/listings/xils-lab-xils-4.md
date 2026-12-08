@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the EMS VCS4, a never-released prototype: two linked VCS3 (Synthi) cores in one instrument."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, roland-system-100]
   - text: "Patched with two pin matrices instead of cables, over 1,100 possible connections per patch."
     vs: *peers
   - text: "Includes a model of the EMS 256 analogue polyphonic sequencer, usable as a modulation source."
@@ -114,3 +114,4 @@ A software recreation of the EMS VCS4, a prototype that paired two VCS3 (Synthi)
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a matrix-patched recreation of a twin-VCS3 modular.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).

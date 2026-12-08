@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "A model of ARP's 1975 Axxe, a single-oscillator monosynth, with a sub oscillator added under its one VCO."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-matrix-12-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-prophet-5-v, arturia-memory-v, arturia-pure-sub, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, arturia-solina-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, gforce-novation-bass-station, korg-ps-3300, korg-microkorg, korg-arp-odyssey, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-tb-303, roland-sh-101, u-he-diva, u-he-repro, u-he-tyrelln6, u-he-podolski, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-system-8]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-matrix-12-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-prophet-5-v, arturia-memory-v, arturia-pure-sub, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, arturia-solina-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, gforce-novation-bass-station, korg-ps-3300, korg-microkorg, korg-arp-odyssey, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-tb-303, roland-sh-101, u-he-diva, u-he-repro, u-he-tyrelln6, u-he-podolski, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-system-8, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12]
   - text: "Turns the mono original into a six-voice polysynth, with Mono, Mono Legato and Unison modes plus detune and stereo spread."
     vs: *peers
   - text: "Keeps the Axxe's colour-capped slider panel; a 16-step sequencer that records what you play sits beside an arpeggiator."
@@ -130,3 +130,4 @@ GForce's recreation of the ARP Axxe, a 1975 single-oscillator monosynth. One VCO
 
 ## History
 - 2026-12-08 created and published by Claude from the agent queue (scout); filed under Analog-style: GForce's product page describes it as a recreation of the 1975 Axxe analogue synth (Gearnews and SOS: emulation of the ARP Axxe).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).

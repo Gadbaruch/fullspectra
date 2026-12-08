@@ -21,7 +21,7 @@ last_update_note: "v1.4.6 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Six operators plus noise and filter operators in a free-routing matrix."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2]
   - text: "Loads Yamaha DX patches; an Easy Edit page hides the maths."
     vs: *peers
 keywords:
@@ -129,3 +129,4 @@ A six-operator FM synth (plus noise and filter operators) in a free-routing matr
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).

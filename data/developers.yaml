@@ -1590,3 +1590,19 @@ d16-group:
   about: Polish maker of drum-machine and synth emulations and effects.
   checked: false
   source: https://d16.pl/punchbox
+
+lunacy:
+  name: Lunacy
+  site: https://lunacy.audio/
+  kind: company
+  about: Plugin maker (formerly Lunacy Audio) behind CUBE, BEAM and the NOVA instrument platform.
+  checked: false
+  source: https://lunacy.audio/products/cube/
+
+rob-papen:
+  name: Rob Papen
+  site: https://www.robpapen.com/
+  kind: company
+  about: Sound designer's plugin company making synths such as Predator, Blue and BLADE, and effects.
+  checked: false
+  source: https://www.robpapen.com/BLADE-2.html
