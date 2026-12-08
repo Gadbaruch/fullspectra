@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { categories, href, FEELS } from '../lib/taxonomy';
 import { publicListings } from '../lib/public-feed';
+import { MCP_URL } from '../config';
 
 const SITE = 'https://fullspectra.org';
 const abs = (p: string) => new URL(p, SITE).toString();
@@ -33,7 +34,7 @@ Rules worth knowing when you quote us:
 - [All listings as JSON](${SITE}/api/listings.json): every field above, one object per tool, rebuilt nightly.
 - [All listings as Markdown](${SITE}/llms-full.txt): the same, readable.
 - [Sitemap](${SITE}/sitemap.xml)
-
+${MCP_URL ? `- [MCP server](${MCP_URL}): Streamable HTTP, read-only, no sign-in. Tools: search_tools, get_tool, find_alternatives, compare_tools, current_sales, list_categories, list_feels.\n` : ''}
 ## Ways in
 - [Feels](${SITE}/feels/): ${FEELS.join(', ')}. Each has a page, e.g. ${SITE}/feels/${FEELS[0]}/
 - [Developers](${SITE}/developers/)

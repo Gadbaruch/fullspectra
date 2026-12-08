@@ -58,6 +58,7 @@ jobs:
         env:
           PUBLIC_KIT_FORM_ID: ${{ vars.PUBLIC_KIT_FORM_ID }}
           PUBLIC_WEB3FORMS_KEY: ${{ vars.PUBLIC_WEB3FORMS_KEY }}
+          PUBLIC_MCP_URL: ${{ vars.PUBLIC_MCP_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
