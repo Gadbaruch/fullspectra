@@ -1815,3 +1815,62 @@ audiomodern:
   about: "Makes generative MIDI and sound tools such as Riffer."
   checked: false
   source: https://rekkerd.org/audiomodern-releases-riffer-4-midi-sequencer-for-ipad/
+
+eastwest:
+  name: EastWest
+  site: https://www.soundsonline.com/
+  kind: company
+  about: "Sample-library company behind the Opus player and the Hollywood orchestral series."
+  checked: false
+  source: https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra
+
+emastered:
+  name: eMastered
+  site: https://emastered.com/
+  kind: startup
+  about: "Online AI mastering service; says it was made by Grammy-winning engineers."
+  checked: false
+  source: https://emastered.com/
+
+masterchannel:
+  name: Masterchannel
+  site: https://masterchannel.ai/
+  kind: startup
+  founded: 2022
+  about: "Oslo AI mastering company led by Christian Ringstad Schultz (CEO) and Simon Hestermann (CTO); also licenses its engine to distributors."
+  checked: false
+  source: https://www.soundonsound.com/news/masterchannel-launch-wez-clarke-ai
+
+semilla-ai-studio:
+  name: SEMILLA.AI Studio
+  site: https://www.semilla.ai/
+  kind: indie
+  about: "Berlin studio of artist and researcher Moisés Horta Valenzuela (hexorcismos), making neural audio instruments."
+  checked: false
+  source: https://www.semilla.ai/software/semilla
+
+jesse-chappell:
+  name: Jesse Chappell
+  site: https://sonosaurus.com/sooperlooper/
+  kind: open-source
+  size: solo
+  about: "Developer of the GPL live looper SooperLooper."
+  checked: false
+  source: https://sonosaurus.com/sooperlooper/
+
+circular-labs:
+  name: Circular Labs
+  site: http://www.circularlabs.com/
+  kind: indie
+  size: solo
+  about: "Jeff Larson's studio, maker of the free Mobius looper."
+  checked: false
+  source: http://www.circularlabs.com/
+
+modartt:
+  name: Modartt
+  site: https://www.modartt.com/
+  kind: company
+  about: "French maker (MODARTT S.A.S) of the physically modelled Pianoteq and Organteq."
+  checked: false
+  source: https://www.modartt.com/pianoteq
