@@ -53,7 +53,11 @@ links:
     url: https://github.com/asb2m10/dexed/wiki
   - label: "Source code (GitHub)"
     url: https://github.com/asb2m10/dexed
-images: []
+images:
+  - src: /images/tools/dexed/ui-1.webp
+    alt: "Dexed: the six operator panels above the global section with algorithm, LFO and pitch envelope, and the on-screen keyboard"
+    source: "Image: MusicRadar"
+    permission: "third-party, no official image found: MusicRadar, 'Fantastic (free) synths and how to use them: Dexed', https://www.musicradar.com/news/fantastic-free-synths-dexed, downloaded 2026-12-08; layout matches the current release's UI assets on GitHub"
 demos:
   - title: "DEXED - Open source DX7 librarian / emulator VSTi demo"
     youtube_id: "wSs1-020nNY"
@@ -141,7 +145,7 @@ A free, open-source FM synth closely modelled on the Yamaha DX7, with six operat
 (none: all keywords are from the Feels list)
 
 ## Missing / to check
-- Images: none. The developer page and GitHub repo have no full interface screenshot (only UI sprite assets); no official store page. Add one if the developer publishes a screenshot.
+- Image is third-party (MusicRadar, 2022). Official origins checked first: developer page, GitHub README, repo files (only UI sprite assets), wiki, gh-pages site; no press kit or store page. Swap it for an official screenshot if the developer publishes one.
 - LV2: the developer page still says "VST, AU, LV2", but the current Linux release ships VST3, CLAP and standalone only, so LV2 is left out. AU is per KVR and the macOS build; the macOS DMG contents weren't inspected.
 - First release: repo created Dec 2013; v0.5 announced June 2014. Earlier public builds may exist.
 - Used by: Four Tet and Barely Alive appear on Equipboard; their cited sources weren't read. MusicRadar's Aphex Twin feature only notes Dexed has the same DX7 preset; not a use claim.
@@ -149,3 +153,4 @@ A free, open-source FM synth closely modelled on the Yamaha DX7, with six operat
 
 ## History
 - 2026-12-08 created and published by agent (Claude), requested by Gad; filed under instruments/synths/fm-additive: the developer describes "an FM plugin synth closely modeled on the Yamaha DX7". Differentiators checked against all 6 other live listings on the shelf. Free edition check: the developer page (url) shows the free download.
+- 2026-12-08 image added under the new image rule (Claude): no official screenshot exists, so MusicRadar's interface screenshot is used, credited.

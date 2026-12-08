@@ -67,7 +67,7 @@ Claude makes listings and publishes them straight to the live site (`status: app
 - "Used by" only with a cited source.
 - Show disclosure lines wherever the listing has one.
 - Third-party content: headline, link, very short excerpt, our own summary.
-- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (the plugin or app interface, or the hardware), never cover artwork, logos, studio photos or portraits. Show AI model licences.
+- Product images: check official origins first (press kit or explicit permission, then the developer's own site, docs, GitHub, videos or socials, then official store pages). Only if none shows the current product, take one from anywhere public (retailers, KVR, reviews, articles, video frames, image search), credited to whoever published it. Always stored on our site, credited, with the source recorded, and removed on request. Images always show the product itself (the plugin or app interface, or the hardware), never cover artwork, logos, studio photos or portraits. Show AI model licences.
 
 ## Start now
 Phase 0. Create only `PLAN.md` with your summary, questions, stack proposal, folder structure and content model, then stop.

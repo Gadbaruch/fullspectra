@@ -275,6 +275,14 @@ Decided by Gad after a report on Ableton Live (price "$99" read as the price of 
 - Feels describe what the tool is, not features it has. A side feature (a DAW's MIDI generators, Racks) doesn't earn `generative` or `modular`.
 - Backfill: none required; apply when a listing is next touched. Ableton Live updated the same day.
 
+### v13 addendum — 2026-12-08 — images from anywhere when no official one exists (no version bump)
+What changed (Gad, after Dexed went live with no image because the developer publishes no screenshot):
+- **Check official origins first**, in order: press kit or explicit permission; the developer's own site, docs, GitHub, official videos and socials; official store pages.
+- **Only if none shows the current product**, take an image from anywhere public (retailers, KVR, reviews, articles, video frames, image search). Credit whoever published it in `source` ("Image: KVR Audio"); set `permission` to `third-party, no official image found` plus page URL and date; list the official places checked in *Missing / to check*.
+- Everything else stands: the image shows the product itself (interface or hardware), current version, stored on our site, removed on request. Swap a third-party image for an official one when one appears.
+
+Backfill: none required. Listings with no images may get one under this rule (mechanical: factual), noted in History.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

@@ -173,3 +173,8 @@ Gad's notes after testing the branch.
 ## 2026-12-08 — "From" prices for multi-edition tools; Feels name what's central (Gad)
 - Ableton Live showed "$99" (Intro's price) as if it were the price of Live. New optional `price_from: true` makes paid tools with several editions show "From $99", like freemium tools already do.
 - Feels describe what a tool is, not a feature it has: Live lost `generative`, `modular` and `hardware-like`, and gained `live` and `hands-on`. Added to the listing skill (Step 4 price model, Step 5 keywords) and `docs/listing-schema.md` (v13 addendum, no version bump).
+
+## 2026-12-08 — Images from anywhere when there's no official one (Gad)
+- Dexed went live with an empty image box: its developer publishes no screenshot, and the rule only allowed the developer's site or official stores.
+- New rule: check official origins first (press kit or permission → developer site, docs, GitHub, videos, socials → official stores). If none shows the current product, take one from any public page (retailers, KVR, reviews, video frames, image search), credited to whoever published it, `permission: third-party, no official image found`.
+- Still required: shows the product itself, current version, stored on our site, credited, source recorded, removed on request. Updated in CLAUDE.md, the brief, the listing skill and `docs/listing-schema.md` (v13 addendum, no version bump).
