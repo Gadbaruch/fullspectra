@@ -26,6 +26,8 @@ sections:
         why: "A drum machine of rings instead of rows. Give each ring its own length and the patterns drift into polymeters. Runs standalone or as AUv3."
       - tool: audiomodern-playbeat-4
         why: "Generates and sequences drum grooves on iPad as standalone, AUv3 or AUv3 MIDI FX, with packs that move between iPad and desktop."
+      - tool: trambustissimo-tacta-percussion
+        why: "A six-voice drum synth and sequencer for iPhone and iPad with parameter locks, song mode and AUv3."
   - heading: Hosts, synths and mixing
     picks:
       - tool: kymatica-aum

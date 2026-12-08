@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1983 TR-909, analogue drums plus sampled cymbals."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, unfiltered-audio-battalion, roland-tr-606, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, unfiltered-audio-battalion, roland-tr-606, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78]
   - text: "TR-REC sequencer with a lane per drum, flams, sub-steps, soft hits, and per-lane last step and shuffle."
     vs: *peers
   - text: "Per-instrument gain overdrives the modelled circuits; patterns drag into the DAW as audio or MIDI."
@@ -110,3 +110,4 @@ Roland's plugin recreation of the TR-909, its 1983 drum machine that mixed analo
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).

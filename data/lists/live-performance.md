@@ -12,6 +12,8 @@ sections:
         why: "A live looper for iPhone and iPad where you design your own canvas of loops, buttons and faders, host AUv3s and play by touch, MIDI or foot pedal. Dub FX tours with it, per the developer."
       - tool: ableton-live
         why: "Its Session grid lets you launch and combine clips live, next to a classic timeline. Pairs closely with Ableton's Push and Move hardware."
+      - tool: audio-damage-enso
+        why: "A looper plugin built like pedal and tape loopers, with record and play heads at independent speeds and tape ageing on every pass."
   - heading: Host your sounds
     picks:
       - tool: deskew-gig-performer

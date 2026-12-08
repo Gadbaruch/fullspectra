@@ -16,6 +16,8 @@ sections:
         why: "Tap and swipe to build beats from ready-made sound packs in many styles. Feels like a game, sounds like a track."
       - tool: crow-hill-gum
         why: "A free plugin rebuilding the General MIDI instruments, one bank at a time."
+      - tool: klevgrand-speldosa
+        why: "A music box you play from any keyboard; a few notes already sound like a melody."
   - heading: Learn the basics
     picks:
       - tool: ableton-learning-music

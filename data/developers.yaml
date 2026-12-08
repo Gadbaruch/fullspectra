@@ -1923,3 +1923,48 @@ nektar-technology:
   about: MIDI keyboard and controller maker (Panorama, Impact, LX) whose first software synth was Bolt.
   checked: false
   source: https://nektartech.com/bolt-harmonics-synthesizer-vst-au-2/
+
+auburn-sounds:
+  name: Auburn Sounds
+  site: https://www.auburnsounds.com/
+  kind: indie
+  based: France
+  size: small
+  about: Small French plugin maker behind Graillon, Lens, Couture and Panagement, with free editions of most tools.
+  checked: false
+  source: https://www.auburnsounds.com/
+
+heavyocity:
+  name: Heavyocity
+  site: https://heavyocity.com/
+  kind: company
+  based: New York, USA
+  about: Sound design company known for cinematic Kontakt instruments and the PUNISH effect.
+  checked: false
+  source: https://heavyocity.com/products/punish
+
+tonecraft-tokyo:
+  name: Tonecraft Tokyo
+  site: https://www.tonecraft.blue-x.tokyo/en/
+  kind: indie
+  based: Japan
+  about: Japanese maker of free plugins and apps, including the LOCUS WAVE synth.
+  checked: false
+  source: https://www.tonecraft.blue-x.tokyo/en/plugins/locus-wave
+
+trambustissimo:
+  name: Trambustissimo
+  site: https://apps.apple.com/us/app/tacta-percussion/id6818252016
+  kind: indie
+  size: solo
+  about: iOS music app studio of Alessandro Guardascione, maker of TACTA Percussion.
+  checked: false
+  source: https://apps.apple.com/us/app/tacta-percussion/id6818252016
+
+altered-labs:
+  name: Altered Labs
+  site: https://alteredlabs.net/
+  kind: indie
+  about: Maker of drum machine plugins and apps (9A9, 8A8, 6A6, CA-78) and VCV Rack modules.
+  checked: false
+  source: https://alteredlabs.net/products

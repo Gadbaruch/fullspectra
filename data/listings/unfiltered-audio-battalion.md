@@ -29,7 +29,7 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [baby-audio-tekno, roland-tr-808, roland-tr-909, d16-group-punchbox-2, roland-tr-606, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer]
+    vs: &peers [baby-audio-tekno, roland-tr-808, roland-tr-909, d16-group-punchbox-2, roland-tr-606, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78]
   - text: "A graphic sequencer and modulation per voice."
     vs: *peers
 tags: [experimental]
@@ -145,3 +145,4 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "v2.1.2 (rev. 16520, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Three synth engines and 2D wavetables, built for quick patch-making."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto, tonecraft-tokyo-locus-wave]
   - text: "CPU-friendly, with XY pads and a step sequencer."
     vs: *peers
 keywords:
@@ -148,3 +148,4 @@ A CPU-friendly synth with standard waveforms or 2D wavetables, three synth engin
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).

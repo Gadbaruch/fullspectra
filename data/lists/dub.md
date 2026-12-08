@@ -36,4 +36,6 @@ sections:
         why: "Resonant analog-style filters with LFO, envelope follower and a rhythm editor, and saturation so they break up like hardware. For sweeps across the whole mix."
       - tool: arturia-korg-ms-20-v
         why: "The MS-20 with its aggressive filters and patch bay: route an LFO to pitch and you have a siren to play into the echoes."
+      - tool: eventide-undulator
+        why: "The H3000 modulated tremolo with feedback and detuned echoes, for pulsing, swaying throws."
 ---

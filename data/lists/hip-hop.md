@@ -30,6 +30,8 @@ sections:
         why: "Analog saturation with a Punish button. Matt Schaeffer used it for grit on bass and kicks on Kendrick Lamar and SZA's 'All The Stars' (SOS)."
       - tool: waves-nls-non-linear-summer
         why: "Console summing for analogue colour. Used on the beat sub-mix of 'All The Stars' and on every beat track of Lil Tecca's 'Ransom' (SOS Inside Track)."
+      - tool: altered-labs-8a8
+        why: "An 808-inspired drum machine for €9: a kick that stretches into a long boom, drive on every voice."
   - heading: Where it comes together
     picks:
       - tool: image-line-fl-studio
