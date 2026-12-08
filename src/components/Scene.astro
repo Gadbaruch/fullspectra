@@ -1,0 +1,18 @@
+---
+// Fringe ↔ mainstream meter: four bars, filled up to this tool's place on the scale (see sceneOf).
+import { SCENE_LABELS, SCENE_DESC, GRAD } from '../lib/filter-core';
+interface Props { n: number; big?: boolean }
+const { n, big = false } = Astro.props;
+const col = GRAD.scene[n];
+---
+<span class:list={['scene', { 'scene--big': big }]} style={`--a:${col}`} title={`${SCENE_LABELS[n]}: ${SCENE_DESC[n]}`}>
+  <span class="bars" aria-hidden="true">{SCENE_LABELS.map((_, i) => <i class:list={{ on: i <= n }} style={`height:${4 + i * 2}px`}></i>)}</span>
+  <span class="lab">{SCENE_LABELS[n]}</span>
+</span>
+<style>
+  .scene { display: inline-flex; align-items: flex-end; gap: 7px; margin-top: 6px; font-size: 12px; color: var(--text-2b); }
+  .scene--big { margin: 0; font-size: inherit; color: inherit; }
+  .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 10px; padding-bottom: 2px; }
+  .bars i { width: 3px; border-radius: 1px; background: var(--hover); }
+  .bars i.on { background: var(--a); }
+</style>

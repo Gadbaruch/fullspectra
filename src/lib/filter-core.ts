@@ -38,8 +38,17 @@ export type SortKey = keyof typeof SORTS;
 export const THIS_YEAR = new Date().getFullYear();
 export const RELEASE_STOPS = [0, 2005, 2010, 2015, 2020, 2023, THIS_YEAR] as const;
 export const RELEASE_LABELS = ['Older', '2005', '2010', '2015', '2020', '2023', 'Now'];
-export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'] } as const;
-export type SliderKey = 'price' | 'level' | 'released';
+/** Fringe ↔ mainstream: who makes a tool and how widely it's used (see sceneOf in lib/listings.ts). */
+export const SCENES = ['fringe', 'indie', 'established', 'mainstream'] as const;
+export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Mainstream'];
+export const SCENE_DESC = [
+  'One person or a research lab, not yet widely used',
+  'A small team or an open-source community',
+  'A mid-size company',
+  'A big company, or an industry standard',
+];
+export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'], scene: ['#FF8FC0', '#B79CFF', '#9FB6FF', '#D7DDE8'] } as const;
+export type SliderKey = 'price' | 'level' | 'released' | 'scene';
 
 export interface FilterState {
   feels: string[];
@@ -51,6 +60,7 @@ export interface FilterState {
   price: [number, number]; // stop indices
   level: [number, number];
   released: [number, number];
+  scene: [number, number];
   sort: SortKey;
 }
 
@@ -61,15 +71,16 @@ export interface RowData {
   price: number;
   level: string;
   year?: number; // first release year
+  scene?: number; // index into SCENES
   runs: string[];
   fmt: string[];
   feels: string[];
 }
 
-export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number] };
+export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number], scene: [0, SCENES.length - 1] as [number, number] };
 
 export function emptyState(): FilterState {
-  return { feels: [], tags: [], dev: [], inst: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], released: [...FULL.released], sort: 'known' };
+  return { feels: [], tags: [], dev: [], inst: [], runs: [], fmt: [], price: [...FULL.price], level: [...FULL.level], released: [...FULL.released], scene: [...FULL.scene], sort: 'known' };
 }
 
 const list = (v: string | null, allowed?: readonly string[]) =>
@@ -95,6 +106,7 @@ export function parseState(q: URLSearchParams, feelsAllowed?: readonly string[])
     price: range(q.get('price'), FULL.price),
     level: range(q.get('level'), FULL.level),
     released: range(q.get('released'), FULL.released),
+    scene: range(q.get('scene'), FULL.scene),
     sort: sort && sort in SORTS ? (sort as SortKey) : 'known',
   };
 }
@@ -113,6 +125,7 @@ export function serializeState(s: FilterState): string {
   if (!isFull(s.price, FULL.price)) q.set('price', s.price.join('-'));
   if (!isFull(s.level, FULL.level)) q.set('level', s.level.join('-'));
   if (!isFull(s.released, FULL.released)) q.set('released', s.released.join('-'));
+  if (!isFull(s.scene, FULL.scene)) q.set('scene', s.scene.join('-'));
   if (s.sort !== 'known') q.set('sort', s.sort);
   return q.toString().replace(/%2C/g, ',');
 }
@@ -142,11 +155,34 @@ export function matches(r: RowData, s: FilterState): boolean {
     const hi = b === last ? Infinity : b === 0 ? RELEASE_STOPS[1] - 1 : RELEASE_STOPS[b];
     if (r.year < lo || r.year > hi) return false;
   }
+  if (r.scene !== undefined && (r.scene < s.scene[0] || r.scene > s.scene[1])) return false;
   return true;
 }
 
 export function anyActive(s: FilterState) {
-  return s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level) || !isFull(s.released, FULL.released);
+  return s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length > 0 || !isFull(s.price, FULL.price) || !isFull(s.level, FULL.level) || !isFull(s.released, FULL.released) || !isFull(s.scene, FULL.scene);
+}
+
+/** Query keys that hold filter state (and sort). */
+export const STATE_KEYS = ['feel', 'tag', 'inst', 'runs', 'fmt', 'dev', 'price', 'level', 'released', 'scene', 'sort'] as const;
+
+/**
+ * Filters persist while browsing: the remembered query, with any filter key the page's own URL
+ * sets taking its place (a link to `?feel=warm` changes the feel, and keeps "Free only").
+ */
+export function mergeQuery(stored: string, url: URLSearchParams): URLSearchParams {
+  const q = new URLSearchParams(stored);
+  for (const k of STATE_KEYS) if (url.has(k)) q.set(k, url.get(k)!);
+  return q;
+}
+
+/**
+ * What to remember: the page's state, plus remembered feels, developers and instruments that
+ * this page can't show (so they're still there on the next page that can). Clearing drops them.
+ */
+export function rememberState(s: FilterState, carried: FilterState, here: { feels: (v: string) => boolean; dev: (v: string) => boolean; inst: (v: string) => boolean }): FilterState {
+  const keep = (mine: string[], old: string[], ok: (v: string) => boolean) => [...mine, ...old.filter((v) => !ok(v) && !mine.includes(v))];
+  return { ...s, feels: keep(s.feels, carried.feels, here.feels), dev: keep(s.dev, carried.dev, here.dev), inst: keep(s.inst, carried.inst, here.inst) };
 }
 
 /** Text for a slider's current range, or null when it covers everything (mockup `rangeText`). */
@@ -159,7 +195,7 @@ export function rangeText(k: SliderKey, r: [number, number], sym = '$'): string 
     if (b === last) return `Since ${L[a]}`;
     return `${L[a]}–${L[b]}`;
   }
-  const labels = k === 'price' ? PRICE_LABELS.map((l) => l.replace('$', sym)) : LEVEL_LABELS;
+  const labels = k === 'price' ? PRICE_LABELS.map((l) => l.replace('$', sym)) : k === 'scene' ? SCENE_LABELS : LEVEL_LABELS;
   const n = labels.length;
   const [a, b] = r;
   if (a === 0 && b === n - 1) return null;

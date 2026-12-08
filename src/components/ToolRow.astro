@@ -2,9 +2,10 @@
 // One tool in a list. Kept light: image · name, developer, one-line summary, feels · price and level.
 // The whole row opens the listing (stretched link); the developer name, and feel tags on shelf
 // pages, are their own controls on top of it.
-import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, type Listing } from '../lib/listings';
+import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, sceneOf, type Listing } from '../lib/listings';
 import { priceIn } from '../lib/currency';
 import { devSlug } from '../lib/filter-core';
+import Scene from './Scene.astro';
 import Price from './Price.astro';
 import Sale from './Sale.astro';
 import { href } from '../lib/taxonomy';
@@ -13,9 +14,10 @@ interface Props { item: Listing; index?: number; feels?: string[] }
 const { item, index, feels = [] } = Astro.props;
 const d = item.data;
 const img = d.images[0];
+const scene = sceneOf(d);
 ---
 <div class="row"
-  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)}>
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={scene}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
     <div class="row-head">
@@ -24,7 +26,12 @@ const img = d.images[0];
       {d.fixture && <span class="fixture-flag">FIXTURE</span>}
       {d.status === 'draft' && <span class="fixture-flag">DRAFT</span>}
     </div>
-    <p class="row-summary">{summaryOf(item)}</p>
+    <p class={`row-summary${d.differentiators.length ? ' row-summary--short' : ''}`}>{summaryOf(item)}</p>
+    {d.differentiators.length > 0 && (
+      <ul class="row-diffs" aria-label="What sets it apart">
+        {d.differentiators.slice(0, 3).map((x) => <li>{x.text}</li>)}
+      </ul>
+    )}
     <div class="row-tags">
       {d.keywords.map((k) => feels.includes(k.k)
         ? <button type="button" class="kw row-tag" data-row-feel={k.k} aria-pressed="false" aria-label={`Filter by ${k.k}`} style={tint(keywordColor(k.k))}>{k.k}</button>
@@ -35,6 +42,7 @@ const img = d.images[0];
     <div class="row-price"><Price d={d} /></div>
     <Sale slug={d.slug} chip />
     <div class="row-level" style={`--a:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
+    <Scene n={scene} />
     <div class="row-runs mono">{d.platforms.join(' · ')}</div>
   </div>
 </div>
@@ -51,6 +59,10 @@ const img = d.images[0];
   .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: var(--text-3b); text-decoration: none; }
   .row-dev:hover { color: var(--text-hi); }
   .row-summary { margin: 8px 0 0; max-width: 620px; font-size: 14px; line-height: 1.55; color: var(--text-2b); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .row-summary--short { -webkit-line-clamp: 1; } /* the differentiators below carry the detail */
+  .row-diffs { margin: 8px 0 0; padding: 0; list-style: none; max-width: 620px; }
+  .row-diffs li { position: relative; padding: 2px 0 2px 16px; font-size: 13px; line-height: 1.5; color: var(--text-2); }
+  .row-diffs li::before { content: ''; position: absolute; left: 2px; top: 11px; width: 7px; height: 1px; background: var(--text-3); }
   .row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   button.row-tag { border: 0; cursor: pointer; font-family: inherit; }
   .row-tag { text-decoration: none; transition: filter var(--ease); }
@@ -63,6 +75,9 @@ const img = d.images[0];
   @media (max-width: 860px) {
     .row-img--photo { max-height: 64px; }
     .row-summary { -webkit-line-clamp: 2 !important; font-size: 13px !important; }
+    .row-summary--short { -webkit-line-clamp: 1 !important; }
+    .row-diffs li { font-size: 12.5px; }
+    .row-diffs li:nth-child(n + 2) { display: none; } /* phones: the first one only */
     .row-key { text-align: left; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
     .row-key > * { margin: 0; }
   }

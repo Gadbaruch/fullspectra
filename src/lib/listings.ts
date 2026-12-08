@@ -7,6 +7,7 @@ import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShel
 export type Listing = CollectionEntry<'listings'>;
 
 let cache: Listing[] | null = null;
+let devCache = new Map<string, Developer>();
 let warned = false;
 
 /** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then name). Logs build warnings once. */
@@ -39,6 +40,7 @@ export async function getListings(): Promise<Listing[]> {
   }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
+  devCache = new Map((await getCollection('developers')).map((e) => [e.id, { ...e.data, slug: e.id }]));
   cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);
   return cache;
 }
@@ -74,11 +76,38 @@ export function tagsOf(d: Listing['data']): string[] {
   return [...t];
 }
 
+/**
+ * Fringe ↔ mainstream (index into SCENES), from who makes the tool and how widely it's used:
+ * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → mainstream),
+ * or, with no size on record, its kind (research → fringe; indie, startup, open-source → indie; company → established).
+ * An industry standard is mainstream whoever makes it; a tool used by notable artists is at least indie.
+ * Needs getListings() to have run (it loads the developers).
+ */
+export function sceneOf(d: Listing['data']): number {
+  const dev = devCache.get(devSlug(d.developer));
+  const bySize = { solo: 0, small: 1, medium: 2, large: 3 } as const;
+  const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
+  let n: number = dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
+  const use = d.industry_use.toLowerCase();
+  if (use === 'staple') n = 3;
+  else if (use.startsWith('used by')) n = Math.max(n, 1);
+  return n;
+}
+
+/** One line on why a tool sits where it does on the fringe ↔ mainstream scale. */
+export function sceneWhy(d: Listing['data']): string {
+  const dev = devCache.get(devSlug(d.developer));
+  const who = dev?.size ? `${d.developer}: ${DEV_SIZE_WHO[dev.size]}` : dev ? `${d.developer}: ${DEV_KIND_LABEL[dev.kind].toLowerCase()}` : d.developer;
+  const use = d.industry_use.toLowerCase();
+  return use === 'staple' ? `${who}; an industry standard.` : use.startsWith('used by') ? `${who}; used by notable artists.` : `${who}.`;
+}
+const DEV_SIZE_WHO = { solo: 'one person', small: 'a small team', medium: 'a mid-size company', large: 'a large company' } as const;
+
 /** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, feels: [] as string[] };
+  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
 }
 
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;

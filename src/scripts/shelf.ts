@@ -1,6 +1,6 @@
 import {
   parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
-  emptyState, FULL, GRAD, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_FEEL, TAG_COLOR, type FilterState, type RowData,
+  emptyState, FULL, GRAD, mergeQuery, rememberState, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_FEEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
 const GROUP = { inst: '#FFB98F', runs: '#6FD3FF', fmt: '#B79CFF', dev: '#8EEBCB' };
@@ -23,6 +23,7 @@ export function initShelf(root: HTMLElement) {
       price: Number(el.dataset.price),
       level: el.dataset.level ?? '',
       year: el.dataset.year ? Number(el.dataset.year) : undefined,
+      scene: el.dataset.scene ? Number(el.dataset.scene) : undefined,
       runs: (el.dataset.runs ?? '').split(','),
       fmt: (el.dataset.fmt ?? '').split(','),
       dev: el.dataset.dev ?? '',
@@ -52,27 +53,58 @@ export function initShelf(root: HTMLElement) {
   const filtersEl = $<HTMLElement>('[data-filters]');
   const openBtn = $<HTMLButtonElement>('[data-open-filters]');
 
-  let s: FilterState = parseState(new URLSearchParams(location.search), feelsAllowed);
-  // Where a tag's Feel (Experimental, Generative…) exists on this shelf, it is the same filter: show it as the Feel.
-  const asFeel = s.tags.filter((t) => TAG_FEEL[t] && feelsAllowed.includes(TAG_FEEL[t]));
-  if (asFeel.length) {
+  // Filters persist while browsing (this tab): remembered in sessionStorage, with any filter the
+  // page's own URL sets taking precedence. Back/forward and reload use the remembered state, so a
+  // filter turned off elsewhere doesn't come back from an old URL.
+  const KEY = 'fs-filters';
+  const recall = () => { try { return sessionStorage.getItem(KEY) ?? ''; } catch { return ''; } };
+  const nav = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type;
+  const fromUrl = new URLSearchParams(location.search);
+  // A developer link carried over from another page only applies if that developer has tools here;
+  // instrument values only where the Instrument group is shown (Instruments shelves that mix instruments).
+  const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
+  const here = {
+    feels: (v: string) => feelsAllowed.includes(v),
+    dev: (v: string) => knownDevs.has(v),
+    inst: (v: string) => !!root.querySelector(`button.opt[data-inst="${CSS.escape(v)}"]`),
+  };
+  let carried = emptyState();
+  let s = emptyState();
+  let asFeel: string[] = [];
+  const load = (q: URLSearchParams) => {
+    carried = parseState(q);
+    s = parseState(q, feelsAllowed);
+    s.dev = s.dev.filter(here.dev);
+    s.inst = s.inst.filter(here.inst);
+    // Where a tag's Feel (Experimental, Generative…) exists on this shelf, it is the same filter: show it as the Feel.
+    asFeel = s.tags.filter((t) => TAG_FEEL[t] && feelsAllowed.includes(TAG_FEEL[t]));
     s.tags = s.tags.filter((t) => !asFeel.includes(t));
     for (const t of asFeel) if (!s.feels.includes(TAG_FEEL[t])) s.feels = [...s.feels, TAG_FEEL[t]];
+  };
+  const save = () => {
     const q = serializeState(s);
     history.replaceState(history.state, '', location.pathname + (q ? `?${q}` : '') + location.hash);
-  }
-  // A developer link carried over from another page only applies if that developer has tools here.
-  const knownDevs = new Set([...rows.map((r) => r.data.dev), ...cards.flatMap((c) => c.items.map((it) => it.dev))]);
-  s.dev = s.dev.filter((d) => knownDevs.has(d));
-  // Instrument values only apply where the Instrument group is shown (Instruments shelves that mix instruments).
-  s.inst = s.inst.filter((v) => root.querySelector(`button.opt[data-inst="${CSS.escape(v)}"]`));
-
-  const set = (next: Partial<FilterState>) => {
+    carried = rememberState(s, carried, here);
+    // A tag shown here as its Feel is still a tag on pages without that Feel.
+    for (const t of asFeel) if (s.feels.includes(TAG_FEEL[t]) && !carried.tags.includes(t)) carried.tags = [...carried.tags, t];
+    try { sessionStorage.setItem(KEY, serializeState(carried)); } catch {}
+    dispatchEvent(new Event('fs:filters'));
+  };
+  const set = (next: Partial<FilterState>, forget = false) => {
     s = { ...s, ...next };
-    const q = serializeState(s);
-    history.replaceState(history.state, '', location.pathname + (q ? `?${q}` : '') + location.hash);
+    if (forget) { carried = emptyState(); asFeel = []; }
+    save();
     render();
   };
+  load(nav === 'back_forward' || nav === 'reload' ? new URLSearchParams(recall()) : mergeQuery(recall(), fromUrl));
+  save();
+  // A page restored from the back/forward cache picks up filters changed on later pages.
+  addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    load(new URLSearchParams(recall()));
+    save();
+    render();
+  });
   const toggle = (arr: string[], v: string) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
   // Developers group: first few shown, "Show all" expands, the search box filters by name.
@@ -125,6 +157,8 @@ export function initShelf(root: HTMLElement) {
       }
     }
     showDevs();
+    const free = s.price[0] === 0 && s.price[1] === 0;
+    for (const b of $$<HTMLButtonElement>('[data-free]')) b.setAttribute('aria-pressed', String(free));
     // Sliders
     for (const g of $$<HTMLElement>('[data-slider]')) {
       const k = g.dataset.slider as SliderKey;
@@ -152,7 +186,7 @@ export function initShelf(root: HTMLElement) {
     const labels: string[] = [];
     const labelOf = (k: 'inst' | 'runs' | 'fmt' | 'dev', v: string) => (k === 'dev' ? devName(v) : k === 'inst' ? INSTRUMENT_LABEL[v] ?? v : RUNS_LABEL[v] ?? v);
     for (const k of ['inst', 'runs', 'fmt', 'dev'] as const) for (const v of s[k]) labels.push(`<button type="button" class="tag" data-rm="${k}:${esc(v)}" aria-label="Remove filter ${esc(labelOf(k, v))}" style="${tint(GROUP[k])}">${esc(labelOf(k, v))}${X}</button>`);
-    for (const k of ['price', 'level', 'released'] as const) {
+    for (const k of ['price', 'level', 'released', 'scene'] as const) {
       const t = rangeText(k, s[k], sym());
       const n = FULL[k][1];
       if (t) labels.push(`<button type="button" class="tag" data-rm="${k}" aria-label="Remove filter ${esc(t)}" style="${tint(colorAt(GRAD[k], (s[k][0] + s[k][1]) / 2 / n))}">${esc(t)}${X}</button>`);
@@ -202,7 +236,7 @@ export function initShelf(root: HTMLElement) {
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
     $<HTMLElement>('[data-empty]').hidden = !((rows.length || cards.length) && shown === 0);
-    const n = s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0) + (rangeText('released', s.released) ? 1 : 0);
+    const n = s.feels.length + s.tags.length + s.dev.length + s.inst.length + s.runs.length + s.fmt.length + (rangeText('price', s.price) ? 1 : 0) + (rangeText('level', s.level) ? 1 : 0) + (rangeText('released', s.released) ? 1 : 0) + (rangeText('scene', s.scene) ? 1 : 0);
     $<HTMLElement>('[data-filter-count]').textContent = n ? String(n) : '';
     const sortEl = $<HTMLSelectElement>('[data-sort]');
     if (sortEl) sortEl.value = s.sort;
@@ -227,12 +261,13 @@ export function initShelf(root: HTMLElement) {
     }
     if (t.dataset.rm) {
       const [k, v] = t.dataset.rm.split(/:(.*)/s);
-      if (k === 'price' || k === 'level' || k === 'released') return set({ [k]: [...FULL[k]] });
+      if (k === 'price' || k === 'level' || k === 'released' || k === 'scene') return set({ [k]: [...FULL[k]] });
       if (k === 'feel') return set({ feels: s.feels.filter((x) => x !== v) });
       if (k === 'tag') return set({ tags: s.tags.filter((x) => x !== v) });
       if (k === 'inst' || k === 'runs' || k === 'fmt' || k === 'dev') return set({ [k]: s[k].filter((x) => x !== v) });
     }
-    if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort });
+    if (t.hasAttribute('data-clear')) return set({ ...emptyState(), sort: s.sort }, true);
+    if (t.hasAttribute('data-free')) return set({ price: s.price[0] === 0 && s.price[1] === 0 ? [...FULL.price] : [0, 0] });
     if (t.hasAttribute('data-open-filters')) return cardsMode && desktop.matches ? inline(!root.classList.contains('filters-open')) : sheet(true);
     if (t.hasAttribute('data-close-filters')) return sheet(false);
   });
