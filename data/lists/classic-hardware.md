@@ -1,6 +1,7 @@
 ---
 title: "Classic hardware, in software"
 status: approved
+group: character
 premise: "Software emulations of famous synths, drum machines and studio gear, from the Minimoog to the SSL bus compressor."
 how_picked: "Each pick models a specific, well-known piece of hardware, and the listing names it. Where the original's maker built or licensed the emulation, we say so."
 updated: 2026-12-08

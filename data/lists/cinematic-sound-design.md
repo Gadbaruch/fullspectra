@@ -1,6 +1,7 @@
 ---
 title: "Field recordings, foley and cinematic sound design"
 status: approved
+group: sound-design
 premise: "Sounds for picture: textures, impacts, ambiences and movement, from real recordings or built from scratch."
 how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. One is free."
 updated: 2026-12-08

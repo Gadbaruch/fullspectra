@@ -4,6 +4,19 @@ import { getListings, type Listing } from './listings';
 export type List = CollectionEntry<'lists'>;
 export type ResolvedList = { slug: string; data: List['data']; sections: { heading: string; picks: { item: Listing; why: string }[] }[]; items: Listing[] };
 
+export const LIST_GROUP_LABEL = {
+  start: 'Where you are',
+  fix: 'Fix a problem',
+  ideas: 'Ideas and workflow',
+  'sound-design': 'Sound design',
+  genres: 'Genres',
+  tech: 'Tech and formats',
+  character: 'Sound and character',
+} as const;
+
+/** One list per theme on the home page, in this order. */
+export const HOME_LISTS = ['never-made-music', 'struggling-to-mix', 'creative-slump', 'learn-sound-design', 'drum-and-bass', 'ai-in-the-studio', 'classic-hardware'];
+
 export const listHref = (slug: string) => `/lists/${slug}/`;
 
 /** Approved lists (plus drafts in `astro dev`), each pick resolved to its listing. A pick whose

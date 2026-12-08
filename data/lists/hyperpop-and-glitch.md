@@ -1,6 +1,7 @@
 ---
 title: "Hyperpop and glitch"
 status: approved
+group: genres
 premise: "Hard-tuned voices, stutters, skips and everything pushed a little too loud."
 how_picked: "Tools that do the obvious-on-purpose moves: robotic and pitched vocals, stutter edits and broken-playback artefacts, blown-out distortion and loudness, and a couple of ways to write it all. Two are free."
 updated: 2026-12-08

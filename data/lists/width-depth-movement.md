@@ -1,6 +1,7 @@
 ---
 title: "Your track sounds flat: width, depth and movement"
 status: approved
+group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
 how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
 updated: 2026-12-08

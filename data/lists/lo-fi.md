@@ -1,6 +1,7 @@
 ---
 title: "Lo-fi and bedroom pop"
 status: approved
+group: genres
 premise: "A laptop or a phone, soft keys, a wobble in the pitch and a bit of hiss."
 how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Three are free."
 updated: 2026-12-08

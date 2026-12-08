@@ -1,6 +1,7 @@
 ---
 title: "Film, game and orchestral scoring"
 status: approved
+group: genres
 premise: "A full orchestra, big cinematic drums and the sound design around them."
 how_picked: "A DAW built for writing to picture, orchestral libraries from a free sketchpad up, trailer-scale percussion and choir, synths and sound design with film credits, and a post DAW for games. Two have free editions."
 updated: 2026-12-08

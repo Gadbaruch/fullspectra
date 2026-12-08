@@ -1,6 +1,7 @@
 ---
 title: "An open-source studio"
 status: approved
+group: start
 premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
 how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
 updated: 2026-12-08

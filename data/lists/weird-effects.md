@@ -1,6 +1,7 @@
 ---
 title: Weird effects to break your sound
 status: approved
+group: ideas
 premise: "For when the usual EQ, compressor and reverb chain makes everything sound like everything else."
 how_picked: "Each one changes what a sound is, not just how polished it is. No two do the same job, two are free, and they run from one button to a deep rabbit hole."
 updated: 2026-12-08

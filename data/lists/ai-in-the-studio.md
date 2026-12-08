@@ -1,6 +1,7 @@
 ---
 title: "AI in the studio: the useful kind"
 status: approved
+group: tech
 premise: "AI that does a job in your session: builds a mix chain, cleans a vocal, finds a sample, sings a demo."
 how_picked: "Each tool here uses AI or machine learning for a specific task inside a normal production workflow, and leaves the result for you to edit. Tools that generate whole songs are in our open AI models list."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "After the stock plugins: what to learn next"
 status: approved
+group: start
 premise: "Your DAW's own EQ, compressor and reverb cover the basics. Each tool here teaches one technique beyond them."
 how_picked: "Each pick stands for one technique: compressor character, parallel processing, dynamics on one frequency range, transient shaping, saturation, and delay as a sound-design tool."
 updated: 2026-12-08

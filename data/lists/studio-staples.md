@@ -1,6 +1,7 @@
 ---
 title: "Studio staples"
 status: approved
+group: start
 premise: "The DAWs and plugins that keep turning up in professional mix sessions, with the sessions to prove it."
 how_picked: "Only tools our listings mark as studio staples, each with named engineers or producers using them in a cited source, mostly Sound On Sound's Inside Track mix breakdowns. No popularity guesses."
 updated: 2026-12-08

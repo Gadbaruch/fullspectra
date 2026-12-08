@@ -1,6 +1,7 @@
 ---
 title: "Sample flipping: chop, stretch, resample"
 status: approved
+group: ideas
 premise: "Take a record, a loop or a sound from your phone and turn it into something new."
 how_picked: "Tools for each step of a flip: pulling parts out of a mix, chopping them onto pads, bending time and pitch, and giving the result old-sampler grit. Two are free."
 updated: 2026-12-08

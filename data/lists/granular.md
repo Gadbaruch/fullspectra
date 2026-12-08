@@ -1,6 +1,7 @@
 ---
 title: "Granular everything"
 status: approved
+group: sound-design
 premise: "Cut sound into tiny grains and rebuild it as clouds, stutters, pads or a new instrument."
 how_picked: "Granular as an effect on any track, inside delays and reverbs, and as an instrument you play. Only tools where the grain engine is a main feature, not a footnote."
 updated: 2026-12-08

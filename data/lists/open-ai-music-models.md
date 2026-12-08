@@ -1,6 +1,7 @@
 ---
 title: "Open AI music models you can run yourself"
 status: approved
+group: tech
 premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
 how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
 updated: 2026-12-08

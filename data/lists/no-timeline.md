@@ -1,6 +1,7 @@
 ---
 title: "Make music without a timeline"
 status: approved
+group: ideas
 premise: "No left-to-right arrangement. Type it, patch it or loop it, and change it while it plays."
 how_picked: "Each one replaces the timeline with something else: a pattern you write as code, a canvas you patch, or a grid that loops. Most are free and open source, and some run in a browser tab."
 updated: 2026-12-08

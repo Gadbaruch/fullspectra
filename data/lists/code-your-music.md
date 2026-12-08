@@ -1,6 +1,7 @@
 ---
 title: "Code your music: live coding and audio languages"
 status: approved
+group: tech
 premise: "Write a few lines, hear them, change them while they play. All free and open source."
 how_picked: "Languages and environments where code is the instrument, from browser tabs you can try now to the sound engines underneath them. Every pick is free and open source."
 updated: 2026-12-08

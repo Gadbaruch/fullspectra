@@ -1,6 +1,7 @@
 ---
 title: "Techno: drums, drive and long-form tension"
 status: approved
+group: genres
 premise: "Machine drums, acid lines and patterns that shift slowly enough to carry a ten-minute track."
 how_picked: "Tools for the jobs a techno track leans on: designing your own drums, acid and bass lines, slow movement and drive, and patching your own machines. Three are free."
 updated: 2026-12-08

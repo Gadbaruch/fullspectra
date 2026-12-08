@@ -1,6 +1,7 @@
 ---
 title: "Stem separation: pull tracks apart"
 status: approved
+group: fix
 premise: "Split a finished song into vocals, drums, bass and the rest, then sample, remix or DJ with the parts."
 how_picked: "Tools that separate a mixed track into stems: free open-source models, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus one that turns the parts into MIDI."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Creative slump? Tools that hand you ideas"
 status: approved
+group: ideas
 premise: "For when you open a project and nothing comes. Start from a suggestion instead of a blank page."
 how_picked: "Each one gives you something to react to: a chord progression, a riff, a sample that fits, a patch built from a sound you like. You still choose what stays. Two are free."
 updated: 2026-12-08

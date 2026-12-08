@@ -1,6 +1,7 @@
 ---
 title: "Studio on an iPad or phone"
 status: approved
+group: tech
 premise: "Record, sample, sequence and mix on the device in your pocket, with real DAWs, hosts and plugins."
 how_picked: "Tools that run natively on iPad or phone and go beyond toys: multitrack recording, plugin hosting, sampling and mixing. Four of them also run on Android."
 updated: 2026-12-08

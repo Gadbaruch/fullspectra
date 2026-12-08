@@ -1,6 +1,7 @@
 ---
 title: "Roll the dice: tools that randomise for you"
 status: approved
+group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
 updated: 2026-12-08

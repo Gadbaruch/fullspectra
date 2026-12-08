@@ -1,6 +1,7 @@
 ---
 title: "Synthwave and the 80s"
 status: approved
+group: genres
 premise: "Big polysynths, FM bells, wide chorus and the reverbs of early digital gear."
 how_picked: "Models of the early-1980s synths and effects the style borrows from, plus a few free alternatives. Three are free."
 updated: 2026-12-08

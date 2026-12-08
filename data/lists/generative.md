@@ -1,6 +1,7 @@
 ---
 title: "Music that writes itself: generative tools"
 status: approved
+group: ideas
 premise: "Set the rules, press play and let it keep composing."
 how_picked: "Each one keeps producing music from rules, patterns or a model, not from a finished timeline. They run from tap-and-listen apps to systems you build yourself."
 updated: 2026-12-08

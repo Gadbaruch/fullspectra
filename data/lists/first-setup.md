@@ -1,6 +1,7 @@
 ---
 title: "Your first real setup"
 status: approved
+group: start
 premise: "One DAW, one synth, one sampler and a handful of effects. Enough to finish real tracks without drowning in plugins."
 how_picked: "One tool for each job, so you learn one thing well instead of ten things badly. Pick one of the two DAWs; the synth is free."
 updated: 2026-12-08

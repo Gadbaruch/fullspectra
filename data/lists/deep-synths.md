@@ -1,6 +1,7 @@
 ---
 title: "One synth, many lives: deep instruments worth learning"
 status: approved
+group: sound-design
 premise: "Instead of collecting synths, learn one properly. Each of these has enough engines, routing and modulation to grow with you."
 how_picked: "Hybrids with several engines, modular-style synths, and two classics with famously deep programming. One is free and open source, and Pigments has a free edition to start on."
 updated: 2026-12-08

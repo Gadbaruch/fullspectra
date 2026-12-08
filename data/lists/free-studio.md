@@ -1,6 +1,7 @@
 ---
 title: "A complete studio for €0"
 status: approved
+group: start
 premise: "A DAW, synths, sounds and effects that cost nothing: free versions you keep, not time-limited trials."
 how_picked: "Only tools that are free or have a real free version. A few need a free account: the NI picks all come in NI's free Komplete Start bundle, and LABS needs a free Splice account."
 updated: 2026-12-08

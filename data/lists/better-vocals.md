@@ -1,6 +1,7 @@
 ---
 title: "Vocals sound amateur? Tuning, cleanup, de-essing, space"
 status: approved
+group: fix
 premise: "A vocal chain in order: clean it, tune it, tame the esses, even out the level, then give it a space."
 how_picked: "One or two tools for each stage of the chain, most of them built for voice. The last section is one plugin that builds the whole chain for you."
 updated: 2026-12-08

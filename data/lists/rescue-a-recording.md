@@ -1,6 +1,7 @@
 ---
 title: "Rescue a bad recording: noise, hum, clicks and room"
 status: approved
+group: fix
 premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
 how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity is the free way in."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Loud without breaking it: limiting, clipping and metering"
 status: approved
+group: fix
 premise: "For getting a master up to level while keeping the punch, the low end and the peaks under control."
 how_picked: "Meters first, so you know where you stand; then clipping and saturation that add level before the limiter; then limiters, including multiband and mid/side ones that treat parts of the mix separately."
 updated: 2026-12-08

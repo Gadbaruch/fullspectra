@@ -1,6 +1,7 @@
 ---
 title: "Struggling to mix? Tools that show you what's wrong"
 status: approved
+group: fix
 premise: "When a mix sounds off and you can't say why, these make the problem visible or audible."
 how_picked: "Each one points at a specific problem: level, balance against reference tracks, clashing frequencies, harshness, phase, or a room you can't trust. Some also fix what they find."
 updated: 2026-12-08

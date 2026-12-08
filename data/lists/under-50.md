@@ -1,6 +1,7 @@
 ---
 title: "$50 or less: cheap upgrades"
 status: approved
+group: start
 premise: "Small, focused upgrades for mixing, space, colour and writing, each at $50 or less."
 how_picked: "Every pick has a list price above zero and no higher than $50 in our listings. Most do a single job; one is a whole DAW."
 updated: 2026-12-08

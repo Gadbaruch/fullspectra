@@ -6,7 +6,7 @@ import ShelfList from '../components/ShelfList.astro';
 import ComingSoon from '../components/ComingSoon.astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, under, topThree, countLabel } from '../lib/listings';
-import { getLists, listHref } from '../lib/lists';
+import { getLists, listHref, HOME_LISTS } from '../lib/lists';
 const all = await getListings();
 const lists = await getLists();
 const total = all.length;
@@ -27,8 +27,8 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
   </ShelfList>
   {lists.length > 0 && (
     <section class="home-lists" aria-labelledby="home-lists-h">
-      <div class="home-lists-top"><h2 class="sec" id="home-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL LISTS →</a></div>
-      <ul>{lists.slice(0, 6).map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a><span class="mono">{l.items.length} TOOLS</span></li>)}</ul>
+      <div class="home-lists-top"><h2 class="sec" id="home-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>
+      <ul>{HOME_LISTS.map((s) => lists.find((l) => l.slug === s)).filter((l) => l !== undefined).map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a><span class="mono">{l.items.length} TOOLS</span></li>)}</ul>
     </section>
   )}
 </Base>

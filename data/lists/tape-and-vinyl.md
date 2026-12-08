@@ -1,6 +1,7 @@
 ---
 title: "Tape, vinyl and broken machines"
 status: approved
+group: character
 premise: "Hiss, wobble, crackle and crunch: effects that make a clean sound feel like it came off old tape, a record or a failing machine."
 how_picked: "Plugins that model tape, vinyl or old digital gear, or deliberately break a sound. Two are free, and several also run on iPhone and iPad."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Spectral tricks: freeze, smear and re-pitch"
 status: approved
+group: sound-design
 premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
 how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
 updated: 2026-12-08

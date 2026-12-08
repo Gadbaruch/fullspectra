@@ -1,6 +1,7 @@
 ---
 title: "House and disco: groove, filters and classic keys"
 status: approved
+group: genres
 premise: "Four on the floor, a bassline that moves, warm keys and a filter you can ride."
 how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
 updated: 2026-12-08

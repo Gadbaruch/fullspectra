@@ -1,6 +1,7 @@
 ---
 title: "Live performance: loop, host and play on stage"
 status: approved
+group: tech
 premise: "Software built for the stage: loopers, plugin hosts that switch songs without gaps, decks, and the tech that keeps everyone in time."
 how_picked: "Each tool is designed to be played in front of people, not just to record: fast switching, set lists, controller and pedal control, or live sync between players."
 updated: 2026-12-08

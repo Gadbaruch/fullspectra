@@ -1,6 +1,7 @@
 ---
 title: "Big spaces: reverbs that make the room"
 status: approved
+group: character
 premise: "Real halls you can't book, rooms built from algorithms, plates, springs, and spaces that couldn't exist."
 how_picked: "Reverbs chosen for the kind of space they make, from convolution recordings of real rooms to the classic digital halls and impossible tails. One is free."
 updated: 2026-12-08

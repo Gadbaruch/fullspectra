@@ -1,6 +1,7 @@
 ---
 title: "Dub: delays, springs and sirens"
 status: approved
+group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
 how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
 updated: 2026-12-08

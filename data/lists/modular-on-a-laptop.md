@@ -1,6 +1,7 @@
 ---
 title: "Modular on a laptop: virtual racks and patchers"
 status: approved
+group: sound-design
 premise: "The patch-cable way of making sound, on the computer you already have."
 how_picked: "From free racks with thousands of modules to a classic system recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Half of them start free."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Hip-hop and boom bap: samplers, vinyl colour and dusty drums"
 status: approved
+group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
 updated: 2026-12-08

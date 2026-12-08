@@ -1,6 +1,7 @@
 ---
 title: "Sounds like real players: acoustic instruments in software"
 status: approved
+group: character
 premise: "For parts that need to sound played and recorded, not programmed."
 how_picked: "Real players recorded in real rooms, or models of real instruments, with the articulations that make a part believable (legato, slides, ghost notes, breaths). Plus the sampler most of them run in, and a real room to put them in."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Learn sound design from scratch: synths that teach you"
 status: approved
+group: sound-design
 premise: "Start with one oscillator and one filter, understand every knob, then add more."
 how_picked: "Ordered from first lesson to first big synth: a free course, simple one-page synths where nothing is hidden, a semi-modular to learn signal flow, then synths that show you what they're doing. Most are free."
 updated: 2026-12-08

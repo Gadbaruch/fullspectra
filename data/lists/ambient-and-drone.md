@@ -1,6 +1,7 @@
 ---
 title: "Ambient and drone"
 status: approved
+group: genres
 premise: "Stretch a sound until it becomes a place, then let it play on its own."
 how_picked: "Tools for stretching and smearing sound into drones, for music that composes itself, for slow-moving pads, and for very big spaces. Three are free."
 updated: 2026-12-08

@@ -1,6 +1,7 @@
 ---
 title: "Low end is mud? Sub, kick and bass tools"
 status: approved
+group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
 how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, and two dedicated bass synths."
 updated: 2026-12-08

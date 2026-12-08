@@ -1,6 +1,7 @@
 ---
 title: "Build your own plugin: frameworks and SDKs"
 status: approved
+group: tech
 premise: "From C++ to Rust, D, JavaScript and DSP languages: the toolkits people use to make their own instruments and effects."
 how_picked: "Open-source frameworks, SDKs and languages that export real plugin formats (VST3, AU, CLAP and more) or web plugins. We note the licence where it decides what you can ship."
 updated: 2026-12-08

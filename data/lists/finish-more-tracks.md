@@ -1,6 +1,7 @@
 ---
 title: "Finish more tracks: tools that cut the fiddling"
 status: approved
+group: ideas
 premise: "Fewer knobs, fewer decisions, more finished songs."
 how_picked: "Each one replaces a long chain or a fiddly setup with one knob, a few faders or an assistant that gives you a starting point. Two are free."
 updated: 2026-12-08

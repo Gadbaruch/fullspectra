@@ -1,6 +1,7 @@
 ---
 title: "Trap and drill: 808s, hats and vocal FX"
 status: approved
+group: genres
 premise: "Booming 808s, rolling hats and tuned vocals."
 how_picked: "One or two tools for each layer: the drum machine itself, making the 808 heavy and audible on phones, tuning and bending vocals, and finishing the beat. Several have sourced use on rap records."
 updated: 2026-12-08

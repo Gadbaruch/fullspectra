@@ -1,6 +1,7 @@
 ---
 title: "Music in the browser: nothing to install"
 status: approved
+group: tech
 premise: "Open a tab and make music: full DAWs, shared sessions, trackers and drum machines."
 how_picked: "Everything here runs in a web browser with no download. We went past the beginner apps in our Start here list to the ones you can do real work in, and all are free or have a free plan."
 updated: 2026-12-08

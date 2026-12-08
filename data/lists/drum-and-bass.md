@@ -1,6 +1,7 @@
 ---
 title: "Drum and bass: the full kit"
 status: approved
+group: genres
 premise: "Chopped breaks, heavy basses and a clean sub, at 170 BPM."
 how_picked: "One or two tools for each job a drum and bass track needs: slicing breaks, designing basses, distorting them without losing the sub, and making it all hit. Four are free."
 updated: 2026-12-08

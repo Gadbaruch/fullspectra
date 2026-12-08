@@ -1,6 +1,7 @@
 ---
 title: "Cheap and cheerful: 8-bit and chiptune"
 status: approved
+group: genres
 premise: "Square waves, tiny samples and old sound chips. Nearly all of it free."
 how_picked: "Browser tools and trackers for writing within old-hardware limits, an easy way into game soundtracks, and two free crushers to make anything sound 8-bit. Everything here is free, except SunVox on phones."
 updated: 2026-12-08
