@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: YuE2
 slug: yue
 developer: M-A-P and HKUST, with partners
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "yue2-v0.1.6 (GitHub release, Sep 2026); YuE2 weights on Hugging Face Sep 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Writes an editable melody-and-chord plan first, then renders the song."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
+  - text: "Free for individual creators, including selling results."
+    vs: *peers
 keywords:
   - k: generative
     why: "Full songs with vocals and accompaniment from lyrics and a style prompt."
@@ -103,3 +108,4 @@ An open song-generation model from the M-A-P research community and HKUST. Give 
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "frontier music generation with symbolic planning, zero-shot covers, and agentic music editing".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

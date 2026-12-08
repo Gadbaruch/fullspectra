@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Codex Wavetable Synth"
 slug: waves-codex-wavetable-synth
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "A granular wavetable engine that can generate tables from your own audio."
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital]
+  - text: "Virtual Voltage modelling on the filters."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "Built for big basses and screaming leads in EDM and dubstep."
@@ -128,3 +133,4 @@ A polyphonic wavetable synth from Waves built on a granular wavetable engine: tw
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable from Waves' official description (Waves lists it under 'Synths & EMP')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

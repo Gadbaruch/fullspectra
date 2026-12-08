@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "dublive"
 slug: dublive
 developer: Dublive
@@ -27,6 +27,11 @@ keywords:
     why: "Its pitch is playing instruments nobody's heard before; anything you hear can be opened and tweaked."
   - k: experimental
     why: "Instruments are built from cells, morphs and effects on an open canvas, and you can read and rewrite their DSP."
+differentiators:
+  - text: "A shared canvas in the browser for jamming live with friends."
+    vs: &peers [jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+  - text: "Every instrument is open: tweak anyone's public canvas or rewrite its DSP."
+    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -90,3 +95,4 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad by name; official site found at dub.live and confirmed: Explore/Studio app, onboarding ("Play instruments nobody's heard before … Solo, or live with friends anywhere, in time"), beta notice, terms, privacy and release notes (/version) read in the browser. Filed under Live & looping: "a place to make music together — sample sounds, build canvases, and record dubs" (terms).
 - 2026-12-07 images: two screenshots of public canvases in the app (v0.3.58), at Gad's request.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

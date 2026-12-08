@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Audulus 4"
 slug: audulus
 developer: Audulus
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v4.8.1, 1 Dec 2026 (App Store); Audulus 4 released Dec 2022; Audulus first appeared on the Mac in 2012 (Synthtopia, May 2012)"
 added: 2026-12-07
+differentiators:
+  - text: "Build modules from nodes and the Lyte DSP language, on Mac, iPad and iPhone."
+    vs: &peers [bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Runs as an AUv3 plugin and syncs patches over iCloud."
+    vs: *peers
 keywords:
   - k: modular
     why: "Patch ready-made modules, or build your own from nodes."
@@ -138,3 +143,4 @@ A node-based modular environment for Mac, iPad and iPhone: connect ready-made mo
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "a modular audio environment for creating and exploring sound" (audulus.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

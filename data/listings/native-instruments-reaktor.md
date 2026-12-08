@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Reaktor 6"
 slug: native-instruments-reaktor
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2023-04"
 last_update_note: "v6.5.0 (Apple Silicon, VST3), reported by KVR 18 Apr 2023; still the version in NI's macOS 27 table (read 7 Dec 2026). The Reaktor line goes back to Generator (1996)."
 added: 2026-12-07
+differentiators:
+  - text: "Many NI instruments are Reaktor ensembles sold on their own."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "A large free User Library of community ensembles."
+    vs: *peers
 keywords:
   - k: modular
     why: "Build instruments from modules and wires, or patch rack-style Blocks."
@@ -151,3 +156,4 @@ A modular DSP lab for building synths, samplers, effects and sequencers, either 
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: NI calls it a "modular DSP lab" for building instruments; brief places visual patchers there
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

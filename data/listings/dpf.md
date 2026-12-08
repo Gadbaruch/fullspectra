@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: DPF (DISTRHO Plugin Framework)
 slug: dpf
 developer: DISTRHO
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-10"
 last_update_note: "Last commit 23 Oct 2025 (GitHub); no tagged releases"
 added: 2026-12-07
+differentiators:
+  - text: "A small C++ framework popular in Linux audio."
+    vs: &peers [ableton-link, cabbage, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+  - text: "Exports LV2, VST, CLAP, LADSPA and DSSI, with a standalone JACK test mode."
+    vs: *peers
 keywords:
   - k: minimal
     why: "A small C++ API; the README says it aims to make plugin development easy."
@@ -84,3 +89,4 @@ A small C++ framework for building audio plugins with custom interfaces, popular
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README says it lets developers "create plugins with custom UIs using a simple C++ API".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

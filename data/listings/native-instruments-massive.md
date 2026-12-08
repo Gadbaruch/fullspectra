@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Massive"
 slug: native-instruments-massive
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "v1.7.0 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "The 2007 synth that became dubstep's default bass machine."
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+  - text: "Stepped Performers for rhythmic modulation."
+    vs: *peers
 keywords:
   - k: aggressive
     why: "The wobble-bass and growl synth of 2000s dubstep and EDM."
@@ -126,3 +131,4 @@ The 2007 soft synth that became the default bass machine of dubstep and EDM. Thr
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable oscillators, 'the synth that defined bass music')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

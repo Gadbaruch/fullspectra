@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: NIH-plug
 slug: nih-plug
 developer: Robbert van der Helm and contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Last commit Sep 2026 (GitHub). README says the framework is in maintenance mode and points to a community fork."
 added: 2026-12-07
+differentiators:
+  - text: "The only Rust framework here, building VST3 and CLAP."
+    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, iplug2, juce, tracktion-engine, vst3-sdk]
+  - text: "In maintenance mode, with a community fork continuing."
+    vs: *peers
 keywords:
   - k: minimal
     why: "Aims to remove 'unnecessary ceremony' with a simple, stateful plugin API."
@@ -93,3 +98,4 @@ An audio plugin framework for Rust that builds VST3 and CLAP plugins from one co
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README calls it "an API-agnostic audio plugin framework written in Rust".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

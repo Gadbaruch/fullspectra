@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Voltage Modular"
 slug: cherry-audio-voltage-modular
 developer: Cherry Audio
@@ -17,6 +17,11 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "v2.9.5, 13 Jan 2025 (Cherry Audio version history); Voltage Modular 2 launched May 2020"
 added: 2026-12-07
+differentiators:
+  - text: "A built-in store for modules from Cherry Audio and third-party designers."
+    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Variations switch or morph between whole-patch states."
+    vs: *peers
 keywords:
   - k: modular
     why: "A virtual modular platform: modules in cabinets, wired with cables, busses and variations."
@@ -137,3 +142,4 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "the most feature-rich, sonically flexible software modular platform" with an in-app module store (cherryaudio.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

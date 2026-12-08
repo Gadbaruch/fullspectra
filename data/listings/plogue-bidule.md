@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Bidule"
 slug: plogue-bidule
 developer: Plogue
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "v0.9793, 26 Oct 2026 (plogue.com downloads); first public beta v0.4500 for Windows, Apr 2002 (KVR); an alpha existed in 2001"
 added: 2026-12-07
+differentiators:
+  - text: "Wires its own modules together with your VST, AU and CLAP plugins in one patch."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Handles multichannel files up to 64 channels."
+    vs: *peers
 keywords:
   - k: modular
     why: "Connect 'bidules' (modules) and plugins with cables; one output can feed many inputs."
@@ -131,3 +136,4 @@ A modular environment and plugin host from Plogue: wire its own modules ("bidule
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Bidule: The new standard in modular audio software" (plogue.com product page)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

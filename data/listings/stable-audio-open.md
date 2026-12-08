@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Stable Audio Open
 slug: stable-audio-open
 developer: Stability AI
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Stable Audio Open Small model card updated Nov 2026; stable-audio-tools last pushed Nov 2026 (Hugging Face, GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, yue]
+  - text: "Trained on Creative Commons audio; a small version runs without a GPU."
+    vs: *peers
 keywords:
   - k: generative
     why: "Text-to-audio for drum loops, textures, foley and sound effects up to 47 seconds."
@@ -113,3 +118,4 @@ Stability AI's open-weights text-to-audio model, aimed at sounds rather than son
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 developer logo added at Gad's request (no product image exists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

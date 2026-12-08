@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "miRack"
 slug: mirack
 developer: mifki
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v4.56, 4 Dec 2026 (App Store); Mac version added May 2020"
 added: 2026-12-07
+differentiators:
+  - text: "A Eurorack-style rack tuned to run big patches on iPad and iPhone."
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+  - text: "Runs as an AUv3, with 700+ modules included."
+    vs: *peers
 keywords:
   - k: modular
     why: "A Eurorack-style rack with 700+ included modules."
@@ -127,3 +132,4 @@ A Eurorack-style modular for iPad, iPhone and Mac, grown from VCV Rack's code, w
 - 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
 - 2026-12-07 filed under workstations/modular-patching: "Eurorack-style modular synthesizer, fx, and playground for iOS and macOS" (mirack.app), a VCV Rack fork
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

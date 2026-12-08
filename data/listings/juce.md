@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: JUCE
 slug: juce
 developer: JUCE (Raw Material Software / PACE)
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "9.0.6 (GitHub release, 19 Nov 2026); JUCE 9 launched July 2026"
 added: 2026-12-07
+differentiators:
+  - text: "The most widely used C++ audio framework, for plugins and apps on desktop and mobile."
+    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, iplug2, nih-plug, tracktion-engine, vst3-sdk]
+  - text: "Free under AGPLv3 or for small developers."
+    vs: *peers
 keywords:
   - k: low-level
     why: "C++ all the way down: audio callbacks, DSP and graphics."
@@ -143,3 +148,4 @@ The most widely used C++ framework for audio software. One codebase builds VST3,
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: juce.com calls it an "Open Source C++ Application Development Framework" for "applications and plug-ins".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: RAVE
 slug: rave
 developer: ACIDS team, IRCAM
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Repository pushed 5 Dec 2026; README refers to v2.4. Last tagged release v2.3.1 (Dec 2023, GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Learns a timbre from your recordings and turns any incoming sound into it, live."
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
+  - text: "Runs in Max, Pure Data, DAWs and small embedded boards."
+    vs: *peers
 keywords:
   - k: real-time
     why: "Variational autoencoder built to stream audio live, fast enough for performance."
@@ -111,3 +116,4 @@ A real-time neural audio model from IRCAM's ACIDS team. You train it on a set of
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "Realtime Audio Variational autoEncoder".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
