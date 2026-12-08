@@ -27,7 +27,7 @@ keywords:
     why: "LUNA Play is a stripped-down recorder that sets levels and presets for you."
 differentiators:
   - text: "Console and tape emulations built in, integrated with UA's Apollo and Volt interfaces."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, audacity]
   - text: "LUNA Play sets levels and presets for you."
     vs: *peers
 tags: [ai]
@@ -122,3 +122,4 @@ Universal Audio's DAW, built for recording songs and bands, with built-in consol
 - 2026-12-07 images from uaudio.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

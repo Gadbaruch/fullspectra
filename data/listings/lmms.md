@@ -27,7 +27,7 @@ keywords:
     why: "Ships with Game Boy and NES-style synths among its built-in instruments."
 differentiators:
   - text: "Free and open source, with a pattern workflow often compared to FL Studio."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "The stable version can't record audio."
     vs: *peers
 tags: [open-source]
@@ -115,3 +115,4 @@ A free, open-source music maker for Windows, Mac and Linux with a pattern editor
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

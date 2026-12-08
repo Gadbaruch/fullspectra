@@ -1510,3 +1510,19 @@ roland:
   about: Instrument maker; Roland Cloud sells software versions of its classic synths and drum machines.
   checked: false
   source: https://www.roland.com/global/products/rc_sh-101/
+
+ik-multimedia:
+  name: IK Multimedia
+  site: https://www.ikmultimedia.com/
+  kind: company
+  about: Maker of AmpliTube, TONEX, T-RackS and iRig audio interfaces.
+  checked: false
+  source: https://www.ikmultimedia.com/products/amplitube5/
+
+audacity-team:
+  name: Audacity Team
+  site: https://www.audacityteam.org/
+  kind: open-source
+  about: Open-source project behind the Audacity audio editor, developed by Muse Group since 2021.
+  checked: false
+  source: https://www.audacityteam.org/

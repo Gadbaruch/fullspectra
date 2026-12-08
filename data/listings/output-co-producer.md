@@ -27,7 +27,7 @@ keywords:
     why: "About 200 MB to install; samples are fetched as you pick them."
 differentiators:
   - text: "Listens to your session and suggests samples that fit its key and rhythm."
-    vs: &peers [sononym]
+    vs: &peers [sononym, reason-studios-recycle]
   - text: "Re-imagine generates variations of a sample."
     vs: *peers
 tags: [ai]
@@ -152,3 +152,4 @@ A plugin for the master bus that listens to your session, works out its key, rhy
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under utilities/sample-management: Output's description ('finds samples that fit your track') — a sample finder, not an instrument or effect
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle); still hold, `vs` updated (Claude).

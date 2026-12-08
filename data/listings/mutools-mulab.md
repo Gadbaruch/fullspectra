@@ -21,7 +21,7 @@ last_update_note: "MuLab 10.3 (20 Nov 2026, mutools.com)"
 added: 2026-12-07
 differentiators:
   - text: "A built-in modular engine for patching your own synths and effects."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Also runs as a plug-in inside other DAWs."
     vs: *peers
 keywords:
@@ -98,3 +98,4 @@ A compact DAW with a built-in modular engine: you can patch your own synths, sam
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

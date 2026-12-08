@@ -21,7 +21,7 @@ last_update_note: "Cubase 16 released 4 Nov 2026 (Sound On Sound, MusicTech)"
 added: 2026-12-07
 differentiators:
   - text: "Detailed MIDI editing with score and expression maps."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Instrument Stacks for layering instruments."
     vs: *peers
 keywords:
@@ -145,3 +145,4 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

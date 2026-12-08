@@ -21,7 +21,7 @@ last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
 differentiators:
   - text: "Searches your own library by sound: pick a sample, hum or tap, and it finds matches."
-    vs: &peers [output-co-producer]
+    vs: &peers [output-co-producer, reason-studios-recycle]
   - text: "Runs on Linux and spots duplicates."
     vs: *peers
 keywords:
@@ -137,3 +137,4 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 - 2026-12-07 resolved Missing items: first_release confirmed: KVR release news 17 Aug 2018 and Product Hunt launch 26 Aug 2018; no earlier public beta found
 - 2026-12-07 resolved more Missing items: developer from the Impressum: Sononym UG, Berlin, represented by Bjørn Næsby Nielsen; Equipboard checked (no page)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle); still hold, `vs` updated (Claude).

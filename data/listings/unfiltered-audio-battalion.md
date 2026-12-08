@@ -27,7 +27,7 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [baby-audio-tekno]
+    vs: &peers [baby-audio-tekno, roland-tr-808]
   - text: "A graphic sequencer and modulation per voice."
     vs: *peers
 tags: [experimental]
@@ -137,3 +137,4 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - 2026-12-07 filed under instruments/drums-percussion/drum-synths: drums generated from synthesis (plus samples)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
