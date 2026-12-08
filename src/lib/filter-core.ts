@@ -39,15 +39,16 @@ export const THIS_YEAR = new Date().getFullYear();
 export const RELEASE_STOPS = [0, 2005, 2010, 2015, 2020, 2023, THIS_YEAR] as const;
 export const RELEASE_LABELS = ['Older', '2005', '2010', '2015', '2020', '2023', 'Now'];
 /** Fringe ↔ mainstream: who makes a tool and how widely it's used (see sceneOf in lib/listings.ts). */
-export const SCENES = ['fringe', 'indie', 'established', 'mainstream'] as const;
-export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Mainstream'];
+export const SCENES = ['fringe', 'indie', 'established', 'big', 'mainstream'] as const;
+export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Big company', 'Mainstream'];
 export const SCENE_DESC = [
   'One person, a research lab, a young project or a volunteer open-source one, not yet widely used',
   'A small team or an open-source community',
   'A mid-size company',
-  'A big company, or an industry standard',
+  'A big company (100+ people)',
+  'An industry standard, or a big company’s tool used by notable artists',
 ];
-export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'], scene: ['#FF8FC0', '#B79CFF', '#9FB6FF', '#D7DDE8'] } as const;
+export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'], scene: ['#FF8FC0', '#B79CFF', '#9FB6FF', '#BFD0EC', '#E6EAF2'] } as const;
 export type SliderKey = 'price' | 'level' | 'released' | 'scene';
 
 export interface FilterState {

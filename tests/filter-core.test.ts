@@ -112,10 +112,10 @@ describe('fringe ↔ mainstream', () => {
   it('round-trips and filters by scene', () => {
     expect(serializeState(st('scene=0-1'))).toBe('scene=0-1');
     expect(matches({ ...row, scene: 0 }, st('scene=0-1'))).toBe(true);
-    expect(matches({ ...row, scene: 3 }, st('scene=0-1'))).toBe(false);
+    expect(matches({ ...row, scene: 4 }, st('scene=0-1'))).toBe(false);
     expect(rangeText('scene', [0, 0])).toBe('Fringe');
-    expect(rangeText('scene', [2, 3])).toBe('Established–Mainstream');
-    expect(rangeText('scene', [0, 3])).toBe(null);
+    expect(rangeText('scene', [3, 4])).toBe('Big company–Mainstream');
+    expect(rangeText('scene', [0, 4])).toBe(null);
   });
 });
 

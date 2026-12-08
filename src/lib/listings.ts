@@ -92,11 +92,12 @@ function devSince(slug: string): number | undefined {
 
 /**
  * Fringe ↔ mainstream (index into SCENES), from who makes the tool and how widely it's used:
- * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → mainstream),
+ * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → big company),
  * or, with no size on record, its kind (research → fringe; indie, startup, open-source → indie; company → established).
  * With no notable use, a small team or one person that started in the last YOUNG_YEARS, or a small
  * open-source project, is fringe.
- * An industry standard is mainstream whoever makes it; a tool used by notable artists is at least indie.
+ * Mainstream: an industry standard whoever makes it, or a big company's tool used by notable artists.
+ * Otherwise a tool used by notable artists is at least indie.
  * Needs getListings() to have run (it loads the developers).
  */
 export function sceneOf(d: Listing['data']): number {
@@ -106,8 +107,8 @@ export function sceneOf(d: Listing['data']): number {
   const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
   let n: number = dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
   const use = d.industry_use.toLowerCase();
-  if (use === 'staple') return 3;
-  if (use.startsWith('used by')) return Math.max(n, 1);
+  if (use === 'staple') return 4;
+  if (use.startsWith('used by')) return n === 3 ? 4 : Math.max(n, 1);
   if (n <= 1 && (isYoung(slug) || dev?.kind === 'open-source')) n = 0;
   return n;
 }
