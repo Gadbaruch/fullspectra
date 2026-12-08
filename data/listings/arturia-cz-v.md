@@ -21,7 +21,7 @@ last_update_note: "v1.9.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only phase-distortion synth here, from Casio's CZ-1 and CZ-101."
-    vs: &peers [arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Arturia reverse-engineered the original code."
     vs: *peers
 keywords:
@@ -133,3 +133,4 @@ A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortio
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.

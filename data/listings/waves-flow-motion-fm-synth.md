@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators routed visually, made to take the menu-diving out of FM."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion]
   - text: "A 16-step snapshot sequencer morphs between whole patches."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A hybrid FM synth with four oscillators you route visually, analogue-modelled fi
 - 2026-12-07 filed under instruments/synths/fm-additive from Waves' official description (Waves lists it under 'Virtual Instruments')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
