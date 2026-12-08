@@ -27,9 +27,9 @@ keywords:
     why: "780+ sounds from 20,000+ samples, with multiple velocity layers and round robins per slot."
 differentiators:
   - text: "Motion slots play continuous sounds such as cymbal swells and shaker figures, whose intensity follows an envelope, MIDI CC or poly aftertouch."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "A free iPhone app turns the phone's accelerometer into a controller for the Motion sounds (macOS only)."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
 tags: []
 industry_use: none found
 risk_label: none
@@ -121,3 +121,4 @@ A drum sampler built for nuance: multi-sampled acoustic and electronic sounds wi
 
 ## History
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Drums & percussion › Drum samplers because Klevgrand calls it a "Drum Sampler" whose engine is "designed for single hits" and which loads your own samples ("Bring your own beat"). Facts come from klevgrand.com (product page), Sound On Sound, MusicRadar, Sonicstate and Rekkerd (search results), and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.

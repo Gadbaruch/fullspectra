@@ -27,7 +27,7 @@ keywords:
     why: "A groove editor lets you paint your own parts from drum rudiments, not just pick loops."
 differentiators:
   - text: "Models tom resonance, kit bleed and cymbal swells on top of the samples, and applies them to older BFD libraries too."
-    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
+    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
   - text: "Ships with 48 mixer effects, 13 of them from AIR Music Tech, and can export every channel as multichannel audio to disk."
     vs: *peers
   - text: "A groove editor builds parts from drum rudiments, alongside 82 groove palettes."
@@ -134,3 +134,4 @@ A sampled acoustic drum studio that runs in its own plugin. You browse kit prese
 
 ## History
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Drum kits: the developer calls it a "software acoustic drum studio" with core kits, played in its own plugin (not a Kontakt library)
+- 2026-12-08 differentiators re-checked against new shelf peer `meldaproduction-mdrummer` (batch 11b): still true, peer added to `vs`.

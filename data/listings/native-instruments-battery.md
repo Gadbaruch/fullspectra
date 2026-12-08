@@ -21,7 +21,7 @@ last_update_note: "Battery 4 launched 2013 (MusicRadar, Attack reviews); no newe
 added: 2026-12-07
 differentiators:
   - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
-    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
     vs: *peers
 keywords:
@@ -128,3 +128,4 @@ A drum sampler built around a grid of colour-coded cells: drop in samples or loa
 - 2026-12-07 filed under instruments/drums-percussion/drum-samplers: NI description ("drum sampler")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.

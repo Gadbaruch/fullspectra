@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Replaces or layers recorded drum hits, handling ghost notes and bleed."
-    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xfer-nerve, xln-audio-xo]
+    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xfer-nerve, xln-audio-xo]
   - text: "For fixing recorded drums rather than programming beats."
     vs: *peers
 keywords:
@@ -122,3 +122,4 @@ Intelligent drum replacement: click Learn, pick a sample and it replaces or laye
 - 2026-12-07 filed under instruments/drums-percussion/drum-samplers from Waves' official description (Waves lists it under 'Effects')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.

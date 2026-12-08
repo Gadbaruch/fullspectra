@@ -22,11 +22,11 @@ last_update_note: "Announced and released 20 Jun 2024 (Orchestral Tools press re
 added: 2026-12-08
 differentiators:
   - text: Recorded at AIR Studios' Lyndhurst Hall in London with British players, aiming at the raspy, accented attack of classic adventure-film brass.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
   - text: Has dedicated maestoso, 'adventure' and repeated-note articulations, recorded inside musical phrases for writing fanfares.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
   - text: Offers ten microphone positions, three recorded dynamic layers and modelled dynamics between them.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
 keywords:
   - k: cinematic
     why: "Built for heroic movie themes, fanfares and reveilles."
@@ -115,3 +115,4 @@ A brass library for film-style themes and fanfares, recorded in Lyndhurst Hall a
 
 ## History
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Real instruments › Winds (brass go here, as with Berlin Brass): product page calls it a "solo and small ensemble brass sample library". Facts from orchestraltools.com (product page, SINE specs, €499 price), search results (launch date and offer) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `orchestral-tools-berlin-woodwind-ensembles` (batch 11b): still true, peer added to `vs`.

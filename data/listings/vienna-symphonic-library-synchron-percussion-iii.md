@@ -22,11 +22,11 @@ last_update_note: "Launched with an introductory offer that ran until 2 Nov 2021
 added: 2026-12-08
 differentiators:
   - text: Adds Latin percussion such as congas, bongos and cencerros, with MIDI loops you preview in the player and drag into your DAW.
-    vs: [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
   - text: A Big Timpani patch plays an odaiko, two timpani tuned in octaves and a large bass drum recorded together as one instrument.
-    vs: [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
   - text: Its Adams marimba is also played with a superball, a bow and a rasping stick, next to hard and soft mallets.
-    vs: [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
 keywords:
   - k: realistic
     why: "Every instrument recorded on Synchron Stage A with many velocity layers, round robins, and static and dynamic rolls."
@@ -120,3 +120,4 @@ The third and last of VSL's Synchron percussion collections, recorded on Synchro
 
 ## History
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; replaces the UVI World Suite 3 seed (UVI's site not reachable, and World Suite spans every instrument family rather than percussion). Filed under Real instruments › Percussion next to Percussion I and II: VSL calls it "the third and final instalment in our Percussion Trilogy". Facts from VSL's page API for /products/synchron/percussion-3 (text, screenshots), search results (prices, launch offer, sizes) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `orchestral-tools-tom-holkenborgs-percussion` (batch 11b): still true, peers added to `vs`.

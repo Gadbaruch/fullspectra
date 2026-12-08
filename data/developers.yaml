@@ -2673,3 +2673,63 @@ waldorf:
   about: German synthesizer maker (founded 1989) of hardware and software wavetable instruments.
   checked: false
   source: https://waldorfmusic.com/blofeld-plugin/
+
+ample-sound:
+  name: Ample Sound
+  site: https://www.amplesound.net/
+  kind: company
+  founded: 2011
+  based: "Beijing, China"
+  about: "Beijing maker of sampled guitar, bass and Chinese-instrument plug-ins, founded by Kane Kang, Shaoduo Xie and Jie Chen; a US company followed in 2019."
+  checked: false
+  source: https://www.amplesound.net/en/about.asp
+
+meldaproduction:
+  name: MeldaProduction
+  site: https://www.meldaproduction.com/
+  kind: company
+  about: "Makes 120+ effect and instrument plug-ins that share one engine and version number, sold singly, in bundles or by subscription."
+  checked: false
+  source: https://www.meldaproduction.com/MDrummer/pricing
+
+neutone:
+  name: Neutone
+  site: https://neutone.jp/
+  kind: startup
+  about: "AI audio company that grew out of the Tokyo AI lab Qosmo in 2022; makes Neutone Morpho and the free Neutone FX host."
+  checked: false
+  source: https://qosmo.jp/en/news/neutone-inc-en
+
+w-a-production:
+  name: W. A. Production
+  site: https://www.waproduction.com/
+  kind: company
+  about: "Producer-run plug-in and sample-pack company behind Sausage Fattener, InstaChord and InstaComposer."
+  checked: false
+  source: https://www.waproduction.com/plugins/view/instachord-2
+
+musik-hack:
+  name: Musik Hack
+  site: https://www.musikhack.com/
+  kind: indie
+  size: small
+  about: "Small team founded by composer Sam Fischmann and producer-engineer Stan Greene; makes Master Plan, FUEL, SweetEQ and the HyFi online mastering service."
+  checked: false
+  source: https://www.musikhack.com/about
+
+audinate:
+  name: Audinate
+  site: https://www.getdante.com/
+  kind: company
+  based: "Sydney, Australia"
+  about: "Makes Dante, the audio-over-IP networking platform built into products from hundreds of manufacturers."
+  checked: false
+  source: https://dev.audinate.com/GA/dvs/userguide/pdf/latest/AUD-MAN-DanteVirtualSoundcard_4.5.x-v1.0.pdf
+
+pytorch:
+  name: PyTorch
+  site: https://pytorch.org/
+  kind: open-source
+  about: "Open-source machine-learning framework project; maintains torchaudio as its audio library."
+  checked: false
+  source: https://docs.pytorch.org/audio/stable/index.html

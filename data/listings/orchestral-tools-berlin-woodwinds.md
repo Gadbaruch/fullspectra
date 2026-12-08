@@ -31,11 +31,11 @@ keywords:
     why: "Several players per section let you build divisi lines, unisons and woodwind chorales."
 differentiators:
   - text: "Gives each section several individual players (three flutes, two each of oboes, clarinets, bassoons), so unisons and divisi use different performers."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass, orchestral-tools-berlin-woodwind-ensembles]
   - text: "Includes recorded fast-transition 'playable runs' patches for scales and arpeggios."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass, orchestral-tools-berlin-woodwind-ensembles]
   - text: "Recorded with the players in their orchestral seats at Teldex, matching the other Berlin Series libraries so they blend without extra placement."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, orchestral-tools-beaufort, vienna-symphonic-library-synchron-woodwinds, dreamtonics-instrument-x, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass, orchestral-tools-berlin-woodwind-ensembles]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -110,3 +110,4 @@ The woodwind section of Orchestral Tools' Berlin Series: flutes, piccolo, alto f
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Real instruments › Winds: product page calls it "detailed and true-to-life woodwinds" and "flagship woodwind instruments", recorded in situ at Teldex. Facts from orchestraltools.com (product page incl. SINE specs and €399 price), Sound On Sound review (March 2013) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `orchestral-tools-berlin-woodwind-ensembles` (batch 11b): still true, peer added to `vs`.

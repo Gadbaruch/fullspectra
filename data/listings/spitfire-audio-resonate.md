@@ -21,7 +21,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Percussion focused on what happens after the hit: resonances and scrapes."
-    vs: &peers [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "Made with Dame Evelyn Glennie."
     vs: *peers
 keywords:
@@ -114,3 +114,4 @@ Orchestral percussion focused on what happens after the hit: resonances, scrapes
 - 2026-12-07 v12 backfill: moved to instruments/experimental; resonance textures, not a realism goal
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.

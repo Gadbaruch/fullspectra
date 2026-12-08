@@ -31,11 +31,11 @@ keywords:
     why: "The main screen is a plant whose branches you drag around to hear new sounds."
 differentiators:
   - text: "Genopatch builds a synth patch from an imported audio clip, using AI to search for settings that match it."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
+    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth, neutone-morpho]
   - text: "Patches are made by growing and mutating seeds on a plant-like interface rather than with knobs or presets alone."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
+    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth, neutone-morpho]
   - text: "A synthesizer engine rather than a sample library, so every patch can be reopened and edited in the DNA Editor."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
+    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth, neutone-morpho]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -153,3 +153,4 @@ A software synth where you grow sounds instead of programming them. Each patch i
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Experimental: Sonic Charge says Synplant "takes a genetic twist on sound design by moving beyond traditional knob-twisting", and Genopatch "crafts synth patches from audio recordings, using AI". Tagged ai (Genopatch). Facts from soniccharge.com (product and download pages), Sound On Sound (Sept 2024), MusicRadar (review 8 Dec 2023; MPH interview 23 Nov 2025) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.

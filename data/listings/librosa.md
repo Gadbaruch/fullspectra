@@ -21,7 +21,7 @@ last_update_note: "1.0.1 (GitHub release, 12 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "The Python library widely taught in music information retrieval."
-    vs: &peers [aubio, crepe, essentia, madmom, music21, opensmile, pedalboard, tonal]
+    vs: &peers [aubio, crepe, essentia, madmom, music21, opensmile, pedalboard, tonal, torchaudio]
   - text: "Tempo, beats, chroma and ML features from a track."
     vs: *peers
 keywords:
@@ -104,3 +104,4 @@ The go-to Python library for analysing music and audio: load a track and get its
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

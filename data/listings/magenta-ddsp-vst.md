@@ -22,7 +22,7 @@ last_update_note: "Released 8 Jun 2022 (Magenta blog); KVR lists version 1.1.0 (
 added: 2026-12-08
 differentiators:
   - text: Small neural models turn the pitch and loudness of MIDI notes or incoming audio into an instrument's timbre, as a synth and as an effect.
-    vs: &ex [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &ex [neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: Free and open source under the Apache 2.0 licence, from Google's Magenta research team; the code was archived in October 2024.
     vs: *ex
   - text: You can train your own model from a few minutes of audio with a free web trainer and load it in the plug-in.
@@ -117,3 +117,4 @@ A free neural synthesizer and audio effect from Google's Magenta team, built on 
 
 ## History
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Instruments › Experimental (a playable AI instrument, not a raw model): page says "Neural Synthesis in your DAW". Tagged [ai, open-source]. Facts from magenta.tensorflow.org (product page and launch blog), the repository README and LICENSE (raw.githubusercontent.com), search results (archive date, version) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.

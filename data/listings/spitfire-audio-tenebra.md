@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Horror and suspense sounds from The Newton Brothers."
-    vs: &peers [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "182 sounds from modular synths, orchestras and field recordings."
     vs: *peers
 keywords:
@@ -103,3 +103,4 @@ Horror and suspense sounds from The Newton Brothers (Doctor Sleep, The Haunting 
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental (horror sound design). release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.

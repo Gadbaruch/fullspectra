@@ -21,13 +21,13 @@ last_update_note: "10.5.2 on PyPI (28 Oct 2026); version 11 is in beta on GitHub
 added: 2026-12-08
 differentiators:
   - text: "Works on scores rather than audio: it reads notation files such as MusicXML and MIDI and analyses notes, chords, keys and Roman numerals."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
   - text: "Ships a built-in corpus of works, such as Bach chorales, that you can search and analyse without finding files first."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
   - text: "Made for musicology research and teaching, with a long User's Guide and tools for post-tonal and lyric analysis."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
   - text: "Can draw its results as notation or as graphs, such as pitch histograms and pitch-by-duration plots."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
 keywords:
   - k: high-level
     why: "Notes, chords, streams and keys are ready-made objects, so analysis questions take a few lines."
@@ -123,3 +123,4 @@ A Python toolkit for analysing and writing music as notation. You load a score f
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Audio & analysis libraries: the docs call it "a Python-based toolkit for computer-aided musicology", and the shelf note puts score/theory libraries here. Facts from the GitHub README, LICENSE and _version.py (raw.githubusercontent.com), music21.org docs (index, "What is music21?", User's Guide chapter 22) and the PyPI JSON; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

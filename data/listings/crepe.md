@@ -22,11 +22,11 @@ last_update_note: "0.0.16 on PyPI (19 Aug 2024)"
 added: 2026-12-08
 differentiators:
   - text: "Does one job: estimates the pitch of a single voice or instrument with a neural network that reads the raw waveform."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal, torchaudio]
   - text: "Offers five model sizes, from tiny to full, so you can trade accuracy for speed."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal, torchaudio]
   - text: "Gives a confidence value for every 10 ms frame alongside the frequency, and can save the network's activation matrix as data or a plot."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal, torchaudio]
 keywords:
   - k: automatic
     why: "Point it at a WAV file or folder and it writes a pitch curve with no settings needed."
@@ -105,3 +105,4 @@ A pitch tracker for monophonic audio, from NYU's Music and Audio Research Lab. A
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Audio & analysis libraries: the README calls it "a monophonic pitch tracker" used from Python or the command line. Facts from the README (raw.githubusercontent.com) and the PyPI JSON; demo checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

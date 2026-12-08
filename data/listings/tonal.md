@@ -21,7 +21,7 @@ last_update_note: "tonal 6.19.1 on npm (1 Dec 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Music theory rather than audio: chord, scale, interval and voicing helpers for building apps."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pedalboard]
+    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pedalboard, torchaudio]
   - text: "JavaScript and TypeScript."
     vs: *peers
 keywords:
@@ -100,3 +100,4 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiator 1 reworded after music21 (also theory, not audio) joined the shelf: now says the helpers are for building apps; checked against crepe and music21.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

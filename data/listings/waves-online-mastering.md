@@ -20,11 +20,11 @@ last_update_note: "Next-generation engine with reworked Precise style and lower 
 added: 2026-12-08
 differentiators:
   - text: "Paid per finished master with credits (packs of 1, 5 or 15) or yearly plans of 36 or unlimited masters."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2]
   - text: "Its controls are three styles (Precise, Organic, Elevating) and two tone options, Presence and Depth, with no loudness target setting."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2]
   - text: "Masters stay in your library for up to 180 days and can be re-previewed with new settings before you spend a credit."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2]
 tags: [ai]
 keywords:
   - k: automatic
@@ -136,3 +136,4 @@ Waves' browser-based AI mastering service. You upload a finished stereo mix, the
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Mastering assistants: Waves sells it as "AI Mastering Online" that "turns any mix into a polished, release-ready master". Facts from waves.com/online-mastering, its pricing and FAQ pages; demos checked with YouTube oEmbed (official videos taken from the product page's video list).
 - 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.

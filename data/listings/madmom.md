@@ -29,11 +29,11 @@ keywords:
     why: "Several bundled programs have an online mode that works on live audio input."
 differentiators:
   - text: "Its beat, downbeat, tempo, onset, chord, key and piano-transcription tools run on pretrained neural networks, whose model files carry a non-commercial licence."
-    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal, torchaudio]
   - text: "Each algorithm also ships as a ready-to-run program, such as DBNBeatTracker, with single-file, batch and live-input modes."
-    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal, torchaudio]
   - text: "Includes evaluation code that scores beat, onset, chord, key, tempo and note results against reference annotations."
-    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal]
+    vs: [aubio, crepe, essentia, librosa, music21, opensmile, pedalboard, tonal, torchaudio]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -115,3 +115,4 @@ A Python library for music information retrieval from the Department of Computat
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Audio & analysis libraries: the README calls it "an audio signal processing library written in Python with a strong focus on music information retrieval (MIR) tasks". Facts from the README and CHANGES on raw.githubusercontent.com, madmom.readthedocs.io (index, installation, introduction, usage), PyPI and search results.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

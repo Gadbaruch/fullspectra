@@ -28,7 +28,7 @@ keywords:
     why: "A small free MIDI plugin with low CPU use, according to KVR user reviews."
 differentiators:
   - text: "Imports any MIDI file, or an MPC chord progression file, and turns the chords it finds into a playable preset."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, w-a-production-instachord-2, xfer-cthulhu]
   - text: "Presets are key-to-chord maps you can edit, tag and share, with free community presets and third-party expansion packs to load."
     vs: *peers
   - text: "Free and open source (GPL v3); a built-in recorder captures what you play as MIDI to drag into your DAW."
@@ -144,3 +144,4 @@ A free MIDI plugin that turns single notes into chords. Each key on the input ke
 ## History
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under MIDI tools: "a free MIDI plugin for creating and remixing chord progressions" (trackbout.com)
 - 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
