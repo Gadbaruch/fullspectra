@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 299
 price_eur: 239
 price_model: paid
+price_from: true
 price_note: "Reason 14 perpetual license from $299 / €239 · or Reason+ subscription ($169/year, includes Reason, Rack, sounds and services) · prices cut in January 2026 (KVR, Reason Studios news)"
 difficulty: intermediate
 difficulty_reason: "The rack of virtual devices is easy to understand; cabling and combinator patches take time."
@@ -132,3 +133,4 @@ A DAW built around a virtual rack of synths, samplers, drum machines and effects
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

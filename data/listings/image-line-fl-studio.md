@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 99
 price_eur: 99
 price_model: paid
+price_from: true
 price_note: "Four editions from $99 (Fruity) through Producer and Signature Bundle to All Plugins Edition; every license includes Lifetime Free Updates · free trial with every plugin (saving projects that use a plugin needs a license) · optional FL Cloud subscription for sounds and backup"
 difficulty: intermediate
 difficulty_reason: "The step sequencer and piano roll make beats quick to start; mixing, routing and audio recording take longer to learn."
@@ -152,3 +153,4 @@ A pattern-based DAW: you program drums and melodies in the Channel Rack and pian
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

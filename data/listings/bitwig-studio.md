@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 99
 price_eur: 99
 price_model: paid
+price_from: true
 price_note: "Three editions: Essentials, Producer and Bitwig Studio, EUR list 99 / 199 / 399 on bitwig.com (US launch prices $99 / $199 / $399) · licenses include 12 months of updates, then optional upgrade plan · free demo"
 difficulty: advanced
 difficulty_reason: "Familiar clip-and-timeline basics, but the modulation system and The Grid reward deep study."
@@ -155,3 +156,4 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

@@ -12,6 +12,7 @@ formats: [VST3, AU, AAX]
 price_usd: 299
 price_eur: 299
 price_model: paid
+price_from: true
 price_note: "$299 / €299 (list, 7 Dec 2026); Professional edition with more mics and techniques sold separately"
 difficulty: intermediate
 difficulty_reason: "A small string band with ready mixes; the Professional edition adds signal mixing."
@@ -136,3 +137,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “Abbey Road Two: Iconic Strings captures the sounds of five of London’s top string players (V1, V2, Va, Cello, Bass) down to the tiniest detail.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

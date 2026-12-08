@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 69
 price_eur: 69
 price_model: paid
+price_from: true
 price_note: "Desktop editions: Standard €69, Extended €139, Suite €229 (adds 400+ sample instruments and loops) · Suite+ subscription covers all platforms from €14.95/month · mobile apps are free to download with in-app upgrades · free trial"
 difficulty: intermediate
 difficulty_reason: "A conventional recording DAW with a friendly layout; the many editions and add-ons take some sorting out."
@@ -112,3 +113,4 @@ A long-running multitrack DAW from Italy that runs on Windows, Mac, Linux, iPhon
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

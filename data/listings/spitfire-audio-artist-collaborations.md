@@ -10,6 +10,7 @@ platforms_note: "Spitfire Audio plug-in; Estática runs in Splice INSTRUMENT. In
 formats: [VST3, AU, AAX]
 price_usd: 29
 price_model: paid
+price_from: true
 price_note: "Most $29; BlankFor.ms Tape Synths and Fink Signatures $49 (spitfireaudio.com, 7 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Small preset-based instruments with a few macro controls."
@@ -125,3 +126,4 @@ Small, low-cost libraries made with individual artists, $29–49 each in Spitfir
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental: 16 small artist libraries grouped (Kontakt-only artist libraries left out under the single-host rule), like Originals. The name is ours (Spitfire’s product pages give no range name). First release from the earliest launch video checked (Darkstar, Nov 2020), low confidence; some are older.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

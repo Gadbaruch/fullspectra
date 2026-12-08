@@ -10,6 +10,7 @@ platforms_note: "Standalone and plugin on Mac and Windows (AU on Mac only) · se
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 199.99
 price_model: paid
+price_from: true
 price_note: "$199.99 regular (often on sale, e.g. $29.99 in Nov 2026) · free AmpliTube 5 CS edition with a smaller gear set · MAX v2 edition $299.99 regular"
 difficulty: beginner
 difficulty_reason: "Presets and drag-and-drop gear chains are quick to use; mic placement, routing and the full gear list go deep."
@@ -116,3 +117,4 @@ A guitar and bass amp simulator that runs standalone or as a plugin: you build a
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Multi-FX with Guitar Rig: an amp and effects chain.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-neutron-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-stutter-edit-2); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

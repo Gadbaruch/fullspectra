@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 199
 price_eur: 199
 price_model: paid
+price_from: true
 price_note: "Artist $199 perpetual or $9.95/month · Professional $499 · Enterprise $1,990 · 30-day trial · academic licences"
 difficulty: advanced
 difficulty_reason: "A full 3D audio workstation with particles, virtual microphones and immersive formats; built for sound designers."
@@ -141,3 +142,4 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-07 first_release corrected to 2015 (Mix: V1.0 released 2015, company founded 2016); the earlier 2014 came from a search summary
 - 2026-12-07 resolved more Missing items: used_by added (David Acord, Tim Farrell) from interviews on the developer's blog, so industry_use set to used by notable artists; Equipboard checked (no page for the app)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

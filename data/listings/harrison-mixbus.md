@@ -10,6 +10,7 @@ platforms_note: "macOS (Apple Silicon and Intel), Windows and Linux downloads li
 formats: [Standalone]
 price_usd: 29.99
 price_model: paid
+price_from: true
 price_note: "Two editions: Mixbus 12 ($29.99) and Mixbus 12 Pro ($99.99, adds SSL 9000 J channel strip and Dolby Atmos tools), as shown on store.harrisonaudio.com on 7 Dec 2026"
 difficulty: intermediate
 difficulty_reason: "The console-style mixer is quick to read if you know analog desks; the Ardour-based editing side takes longer."
@@ -111,3 +112,4 @@ A DAW laid out like a Harrison analog mixing console: every channel has its own 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

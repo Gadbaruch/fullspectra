@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 99.99
 price_eur: 99.99
 price_model: paid
+price_from: true
 price_note: "Three editions: Elements, Artist and Pro · EUR list 99.99 / 299 / 599 on steinberg.net (US $99.99 / $299.99 / $599.99) · free 30-day trial · Cubase AI and LE come free with Steinberg and Yamaha hardware"
 difficulty: advanced
 difficulty_reason: "Deep MIDI, scoring and mixing tools; Elements is approachable but Pro has a lot to learn."
@@ -146,3 +147,4 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

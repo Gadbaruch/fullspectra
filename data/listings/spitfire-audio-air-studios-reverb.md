@@ -11,6 +11,7 @@ formats: [VST3, AU, AAX]
 price_usd: 99
 price_eur: 99
 price_model: paid
+price_from: true
 price_note: "Essentials $99 / €99; full version $349 / €349 (list, 7 Dec 2026); also via Splice Rent-to-Own"
 difficulty: intermediate
 difficulty_reason: "Presets by Spitfire engineers; positioning and hall controls add depth."
@@ -123,3 +124,4 @@ Spitfire’s first effect: a detailed convolution reverb of AIR Studios’ Lyndh
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under effects/reverb: shop type FX, description (convolution reverb). Engine: dedicated plug-in (AU, VST3, AAX) per tech specs.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
