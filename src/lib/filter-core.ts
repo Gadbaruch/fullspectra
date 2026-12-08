@@ -42,7 +42,7 @@ export const RELEASE_LABELS = ['Older', '2005', '2010', '2015', '2020', '2023', 
 export const SCENES = ['fringe', 'indie', 'established', 'mainstream'] as const;
 export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Mainstream'];
 export const SCENE_DESC = [
-  'One person or a research lab, not yet widely used',
+  'One person, a research lab, a young project or a volunteer open-source one, not yet widely used',
   'A small team or an open-source community',
   'A mid-size company',
   'A big company, or an industry standard',

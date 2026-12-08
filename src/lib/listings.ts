@@ -1,13 +1,14 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
-import { devSlug, TAG_FEEL } from './filter-core';
+import { devSlug, TAG_FEEL, THIS_YEAR } from './filter-core';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
 
 let cache: Listing[] | null = null;
 let devCache = new Map<string, Developer>();
+let devFirst = new Map<string, number>();
 let warned = false;
 
 /** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then name). Logs build warnings once. */
@@ -40,6 +41,11 @@ export async function getListings(): Promise<Listing[]> {
   }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
+  devFirst = new Map();
+  for (const e of all) {
+    const k = devSlug(e.data.developer), y = Number(e.data.first_release.slice(0, 4));
+    if (y && !(devFirst.get(k)! <= y)) devFirst.set(k, y);
+  }
   devCache = new Map((await getCollection('developers')).map((e) => [e.id, { ...e.data, slug: e.id }]));
   cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);
   return cache;
@@ -76,28 +82,45 @@ export function tagsOf(d: Listing['data']): string[] {
   return [...t];
 }
 
+/** Years a developer can be "young": started this recently or later, it counts as a new project. */
+export const YOUNG_YEARS = 6;
+
+/** When a developer started: `founded`, else the earliest first release among its listings. */
+function devSince(slug: string): number | undefined {
+  return devCache.get(slug)?.founded ?? devFirst.get(slug);
+}
+
 /**
  * Fringe ↔ mainstream (index into SCENES), from who makes the tool and how widely it's used:
  * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → mainstream),
  * or, with no size on record, its kind (research → fringe; indie, startup, open-source → indie; company → established).
+ * With no notable use, a small team or one person that started in the last YOUNG_YEARS, or a small
+ * open-source project, is fringe.
  * An industry standard is mainstream whoever makes it; a tool used by notable artists is at least indie.
  * Needs getListings() to have run (it loads the developers).
  */
 export function sceneOf(d: Listing['data']): number {
-  const dev = devCache.get(devSlug(d.developer));
+  const slug = devSlug(d.developer);
+  const dev = devCache.get(slug);
   const bySize = { solo: 0, small: 1, medium: 2, large: 3 } as const;
   const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
   let n: number = dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
   const use = d.industry_use.toLowerCase();
-  if (use === 'staple') n = 3;
-  else if (use.startsWith('used by')) n = Math.max(n, 1);
+  if (use === 'staple') return 3;
+  if (use.startsWith('used by')) return Math.max(n, 1);
+  if (n <= 1 && (isYoung(slug) || dev?.kind === 'open-source')) n = 0;
   return n;
 }
+const isYoung = (slug: string) => (devSince(slug) ?? 0) >= THIS_YEAR - YOUNG_YEARS;
 
 /** One line on why a tool sits where it does on the fringe ↔ mainstream scale. */
 export function sceneWhy(d: Listing['data']): string {
-  const dev = devCache.get(devSlug(d.developer));
-  const who = dev?.size ? `${d.developer}: ${DEV_SIZE_WHO[dev.size]}` : dev ? `${d.developer}: ${DEV_KIND_LABEL[dev.kind].toLowerCase()}` : d.developer;
+  const slug = devSlug(d.developer);
+  const dev = devCache.get(slug);
+  let who = dev?.size ? `${d.developer}: ${DEV_SIZE_WHO[dev.size]}` : dev ? `${d.developer}: ${DEV_KIND_LABEL[dev.kind].toLowerCase()}` : d.developer;
+  const since = devSince(slug);
+  if (since && isYoung(slug)) who += `, started in ${since}`;
+  if (dev?.kind === 'open-source' && (!dev.size || dev.size === 'small')) who += ' (volunteer-run)';
   const use = d.industry_use.toLowerCase();
   return use === 'staple' ? `${who}; an industry standard.` : use.startsWith('used by') ? `${who}; used by notable artists.` : `${who}.`;
 }
