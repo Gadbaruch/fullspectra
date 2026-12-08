@@ -20,7 +20,7 @@ last_update_note: "Released Oct 2025 (CDM, Gearnews); later version dates not fo
 added: 2026-12-08
 differentiators:
   - text: "West Coast-style synth after Buchla and Serge: complex oscillators with waveshaping and FM, plus a nine-type noise source."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4, warsaw-wave-revolt]
   - text: "Modular-style modulation with no cables: every source is pre-wired to every destination, set from one Modulation window."
     vs: *peers
   - text: "Three built-in effects (Colour, Time, Space) treated as part of the instrument, plus a generative polyphonic arpeggiator and MPE."
@@ -108,3 +108,4 @@ A software synth from GForce inspired by Buchla, Serge and 1970s West Coast modu
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a West Coast modular-style synth.
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).

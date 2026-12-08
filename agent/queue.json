@@ -2175,10 +2175,9 @@
     "https://www.musicradar.com/artists/shows-festivals/all-my-friends-dave-grohl-david-byrne-and-norah-jones-all-appear-at-lcd-soundsystems-100th-new-york-residency-show"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
   },
   {
    "name": "Feedback Emulator",
@@ -2189,10 +2188,9 @@
     "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "No official Veles Audio page found; only KVR listings (8 Dec 2026)"
   },
   {
    "name": "BOROZ",
@@ -2203,10 +2201,9 @@
     "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
   },
   {
    "name": "Revolt Patchable Synth",
@@ -2217,10 +2214,9 @@
     "https://bedroomproducersblog.com/2026/12/03/warsaw-wave-revolt/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "warsaw-wave-revolt"
   },
   {
    "name": "NEMABREAK",
@@ -2231,10 +2227,9 @@
     "https://bedroomproducersblog.com/2026/12/03/nemabreak-free/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
   },
   {
    "name": "Loft Piano",
@@ -2245,10 +2240,9 @@
     "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
   },
   {
    "name": "GUM",
@@ -2259,10 +2253,9 @@
     "https://www.musicradar.com/music-tech/with-128-instruments-in-one-free-plugin-gum-is-bringing-general-midi-back-from-the-dead"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "crow-hill-gum"
   },
   {
    "name": "Snapshot Piano",
@@ -2273,10 +2266,9 @@
     "https://www.soundonsound.com/news/smokestack-sounds-launch-snapshot-piano"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "smokestack-sounds-snapshot-piano"
   },
   {
    "name": "Lanes",
@@ -2287,10 +2279,9 @@
     "https://www.soundonsound.com/news/lanes-ebbandflow"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "ebbandflow-lanes"
   },
   {
    "name": "Dronar",
@@ -2301,10 +2292,9 @@
     "https://www.soundonsound.com/news/dronar-15-gothic-instruments"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "gothic-instruments-dronar"
   },
   {
    "name": "Luma FX",
@@ -2315,10 +2305,9 @@
     "https://www.soundonsound.com/news/luma-audio-introduce-luma-fx"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "luma-audio-luma-fx"
   },
   {
    "name": "SYSTEM-1",
@@ -2331,10 +2320,9 @@
     "https://www.synthtopia.com/content/2016/09/04/switched-on-overture-for-roland-system-1-moog-minimoog-voyager-synthesizers/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "roland-system-1"
   },
   {
    "name": "Blackhole",
@@ -2347,10 +2335,9 @@
     "https://www.musicradar.com/news/eventide-releases-blackhole-and-micropitch-immersive"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "eventide-blackhole"
   },
   {
    "name": "MicroPitch",
@@ -2363,10 +2350,9 @@
     "https://www.musicradar.com/news/eventide-releases-blackhole-and-micropitch-immersive"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "eventide-micropitch"
   },
   {
    "name": "M-Tron Pro IV",
@@ -2379,10 +2365,9 @@
     "https://www.musicradar.com/reviews/gforce-software-m-tron-pro-iv-review"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "gforce-m-tron-pro-iv"
   },
   {
    "name": "MonoPoly",
@@ -2427,10 +2412,9 @@
     "https://www.gearnews.com/roland-releases-tr-707-and-tr-727-onto-rolandcloud/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "roland-tr-707"
   },
   {
    "name": "Tomofon",
@@ -2443,10 +2427,9 @@
     "https://www.soundonsound.com/news/klevgrand-update-tomofon-soft-synth"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "klevgrand-tomofon"
   },
   {
    "name": "Phosphor 3",
@@ -2507,10 +2490,9 @@
     "https://www.musicradar.com/reviews/sugar-bytes-drumcomputer"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "sugar-bytes-drumcomputer"
   },
   {
    "name": "Morph EQ",

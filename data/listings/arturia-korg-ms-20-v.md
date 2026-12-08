@@ -21,7 +21,7 @@ last_update_note: "v1.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The KORG MS-20 with its aggressive filters and patch bay."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4, roland-system-100, gforce-map]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, korg-ms-20, korg-arp-2600, xils-lab-xils-3-le, xils-lab-xils-4, roland-system-100, gforce-map, warsaw-wave-revolt]
   - text: "Arturia adds 6-voice polyphony and a 3-channel sequencer."
     vs: *peers
 keywords:
@@ -137,3 +137,4 @@ A recreation of the KORG MS-20 semi-modular synth, with its aggressive filters a
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).

@@ -28,6 +28,8 @@ sections:
         why: "Over 1,000 cinematic drum sounds made with Charlie Clouser (Saw, Nine Inch Nails), recorded in a Brutalist concrete space."
       - tool: spitfire-audio-eric-whitacre-choir
         why: "A choir conducted by Eric Whitacre at AIR Studios to blend with Spitfire's orchestras, with intimate, gritty and suspenseful techniques."
+      - tool: gothic-instruments-dronar
+        why: "Trailer-label atmospheres, 2,107 presets played with one hand and six controls."
   - heading: Synths and sound design
     picks:
       - tool: u-he-zebra-legacy

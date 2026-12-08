@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1980 TR-808 drum machine."
-    vs: &peers [baby-audio-tekno, unfiltered-audio-battalion, roland-tr-909, d16-group-punchbox-2, roland-tr-606, rob-papen-punch-2]
+    vs: &peers [baby-audio-tekno, unfiltered-audio-battalion, roland-tr-909, d16-group-punchbox-2, roland-tr-606, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer]
   - text: "Programmed like the original with 16 step keys; an edit view adds a per-drum grid with flams, sub-steps and variations A–H."
     vs: *peers
   - text: "Works with Roland's TR-8S and TR-08 hardware drum machines."
@@ -115,3 +115,4 @@ Roland's plugin recreation of the TR-808, its 1980 analogue drum machine, modell
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).

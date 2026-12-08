@@ -27,7 +27,7 @@ keywords:
     why: "Strips noise and room to leave a dry, clear, forward voice."
 differentiators:
   - text: "Handles several noise-removal tasks in one pass, with automatable AI controls."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch]
   - text: "Aimed at dialogue editing at scale."
     vs: *peers
 tags: [ai]
@@ -117,3 +117,4 @@ The advanced version of Clarity Vx: real-time, automatable AI noise reduction fo
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).

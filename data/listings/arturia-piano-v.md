@@ -22,7 +22,7 @@ last_update_note: "v3.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Twelve physically modelled pianos, including metal- and glass-framed designs."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, aas-lounge-lizard-ep-5, gforce-m-tron-mkii]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, aas-lounge-lizard-ep-5, gforce-m-tron-mkii, crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv]
   - text: "No sample libraries to load."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ Twelve physically modelled pianos, from concert grands to unusual metal- and gla
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).

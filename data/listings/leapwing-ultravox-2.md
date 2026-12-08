@@ -21,7 +21,7 @@ last_update_note: "UltraVox 2 (v2.0.0) released Nov 2025 with de-esser and rever
 added: 2026-12-08
 differentiators:
   - text: "Six vocal processors (compression, gate, de-esser, harmonics, air, reverb), each set with a single control; attack, release and knee are automatic."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, izotope-nectar-5, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, izotope-nectar-5, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch]
   - text: "A circular radar display in the middle of the window shows what the compressor, gate and de-esser are doing to the vocal."
     vs: *peers
   - text: "Built-in impulse-response reverb that blends hall, plate and chamber character, controlled by one amount value."
@@ -139,3 +139,4 @@ A vocal processor that puts a whole vocal chain on one screen: compression, gate
 ## History
 - 2026-12-08 created and published by Claude from the agent queue (scout); filed under Pitch & vocal: developer describes it as a vocal processor ("Vocal Plugin") for recording, production and mixing.
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).

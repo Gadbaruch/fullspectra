@@ -32,4 +32,6 @@ sections:
         why: "A granular oscillator next to a spectral one that rebuilds samples from their partials. Load your own samples and turn them into pads."
       - tool: arturia-pigments
         why: "A granular engine next to wavetable, analog, sampling, harmonic and modal ones in the same synth, all under one visual modulation system."
+      - tool: ebbandflow-lanes
+        why: "Eight sampler lanes with granular engines and recordable movement."
 ---

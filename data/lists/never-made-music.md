@@ -14,6 +14,8 @@ sections:
         why: "Tap the screen and every touch becomes a note that echoes and fades. It can't sound wrong, which is the point."
       - tool: jambl
         why: "Tap and swipe to build beats from ready-made sound packs in many styles. Feels like a game, sounds like a track."
+      - tool: crow-hill-gum
+        why: "A free plugin rebuilding the General MIDI instruments, one bank at a time."
   - heading: Learn the basics
     picks:
       - tool: ableton-learning-music

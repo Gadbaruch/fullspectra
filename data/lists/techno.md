@@ -18,6 +18,8 @@ sections:
         why: "Roland's own TR-909 modelled at circuit level, analogue drums with sampled cymbals. Per-instrument gain drives the circuits harder."
       - tool: rob-papen-punch-2
         why: "24 pads that each switch between drum synthesis models, three-layer samples or loop slices, with a distortion on every pad and grooves to start from."
+      - tool: sugar-bytes-drumcomputer
+        why: "Eight synth drum engines with randomisers, fills and a Remix control."
   - heading: Acid and bass
     picks:
       - tool: arturia-acid-v

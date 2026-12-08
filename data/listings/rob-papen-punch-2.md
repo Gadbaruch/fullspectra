@@ -21,7 +21,7 @@ last_update_note: "Update of July 2021 per Rob Papen's own video; later version 
 added: 2026-12-08
 differentiators:
   - text: "Each of 24 pads switches between a drum synthesis model, a three-layer sample pad, or a slice of a loop or REX file."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-606, roland-tr-808, roland-tr-909, unfiltered-audio-battalion]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-606, roland-tr-808, roland-tr-909, unfiltered-audio-battalion, roland-tr-707, sugar-bytes-drumcomputer]
   - text: "Slice pads chop a loop equally, by detection or by tempo, with a granular mode and MIDI export of the slices."
     vs: *peers
   - text: "Eight grooves and breaks of four tracks each, combined live from an on-screen audition keyboard."
@@ -135,3 +135,4 @@ A 24-pad drum machine plug-in. Each pad plays a drum synthesis model (kicks, sna
 
 ## History
 - 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Drum synths: Rob Papen's page title calls it a "virtual drum synthesizer" and its features page a "24-PAD Drum synthesizer"; each pad can also be sample- or slice-based, so Drum samplers is the alternative.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).

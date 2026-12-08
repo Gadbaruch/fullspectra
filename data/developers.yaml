@@ -1798,3 +1798,67 @@ petit-souris:
   about: Developer of the PSOrvia audio framework and its free plugins, including PSOrvia FM.
   checked: false
   source: https://psorvia.io/plugins/psorvia-fm
+
+warsaw-wave:
+  name: Warsaw Wave
+  site: https://warsaw-wave.com/
+  kind: indie
+  about: Small Polish team behind the Revolt Patchable Synth for Mac, Windows and Linux.
+  checked: false
+  source: https://warsaw-wave.com/
+
+the-crow-hill-company:
+  name: The Crow Hill Company
+  site: https://thecrowhillcompany.com/
+  kind: company
+  about: UK sample library company of composer Christian Henson, known for free and low-cost libraries and the GUM General MIDI project.
+  checked: false
+  source: https://thecrowhillcompany.com/gum/
+
+smokestack-sounds:
+  name: Smokestack Sounds
+  site: https://smokestacksounds.com/
+  kind: indie
+  about: Small sample instrument maker behind Cloud Guitar and Snapshot Piano.
+  checked: false
+  source: https://smokestacksounds.com/products/snapshot-piano
+
+ebbandflow:
+  name: ebbandflow
+  site: https://ebbandflow.audio/
+  kind: company
+  about: Sample instrument maker behind LANES, deFORM, deCADE and Hallowed Bells.
+  checked: false
+  source: https://ebbandflow.audio/products/lanes
+
+gothic-instruments:
+  name: Gothic Instruments
+  site: https://gothicinstruments.com/
+  kind: company
+  about: Instrument line of trailer-music label Gothic Storm, maker of DRONAR.
+  checked: false
+  source: https://gothicinstruments.com/prelaunch/dronar/
+
+luma-audio:
+  name: Luma Audio
+  site: https://luma.audio/
+  kind: startup
+  about: Plugin maker behind the luma texture instrument and the luma fx effect.
+  checked: false
+  source: https://luma.audio/plugins/luma-fx
+
+eventide:
+  name: Eventide
+  site: https://www.eventideaudio.com/
+  kind: company
+  about: New Jersey effects company founded in 1971, maker of the H910 and H3000 Harmonizers and the H9 and plugin effects.
+  checked: false
+  source: https://www.eventideaudio.com/
+
+sugar-bytes:
+  name: Sugar Bytes
+  site: https://www.sugar-bytes.de/
+  kind: company
+  about: Berlin plugin maker of creative effects and instruments such as Effectrix, Turnado and DrumComputer.
+  checked: false
+  source: https://www.sugar-bytes.de/drumcomputer
