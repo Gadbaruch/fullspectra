@@ -1,11 +1,11 @@
 # Listings — research and publish new tools
 
-Runs hourly through the day; target ~5 listings per run (~100 a day across runs). Follow
+Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). Follow
 `agent/LOOP.md` first.
 
 ## Steps
 1. Take the highest-`score` `queued` items from `agent/queue.json` (oldest `added` breaks ties).
-   Take 5; take fewer when they're big (DAWs, environments) and stop at the time budget.
+   Take 6; take fewer when they're big (DAWs, environments) and stop at the time budget.
 2. For each, run the full flow in `skills/music-tool-listing.md` (duplicate check, facts from the
    developer's own site and official stores, reality check, classify into the deepest fitting
    shelf of `data/taxonomy.json`, Feels keywords, differentiators vs the shelf's current tools,

@@ -6,7 +6,7 @@ desktop app's **Scheduled** tasks. Four tasks, one shared rulebook:
 | Task | When | What | Playbook |
 |---|---|---|---|
 | Scout | 06:30, 18:30 | reads publication feeds, queues new tools, updates listings from news, adds mentions | `tasks/scout.md` |
-| Listings | hourly 07:05–00:05 | researches ~5 queued tools per run and publishes them (~100/day) | `tasks/listings.md` |
+| Listings | hourly 07:05–00:05 | researches ~6 queued tools per run and publishes them (~100/day) | `tasks/listings.md` |
 | Audit | 03:45 nightly | build/tests, broken links, re-verifies facts; Sundays improves the category tree | `tasks/audit.md` |
 | Stores | Mondays 05:00 | adds official-store price readers so the nightly price check sees more discounts | `tasks/stores.md` |
 
