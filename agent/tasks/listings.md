@@ -15,9 +15,11 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
 3. If an item turns out to be out of scope (not software, a single-host add-on, discontinued with
    no official page, cracked/leaked, no official link at all), mark it `skipped` with a one-line
    `reason` and move on. Already listed → `duplicate`.
-4. When a new listing changes a shelf, the other listings on that shelf get a build warning for
-   differentiators not checked against it: re-check their claims against the newcomer and update
-   their `vs` lists in the same commit (as the v13 backfill did).
+4. When a new listing joins a shelf, re-check every existing peer's differentiators against it
+   (skill: see `skills/music-tool-listing.md`): add the new slug to the peer's `vs` where the claim
+   still holds, rewrite the claim where it no longer does, and add a History line to each peer
+   touched. The build warns "not checked against new shelf peers: <slug>" until that's done;
+   clear all such warnings for this run's listings before pushing, in the same commit.
 5. Update the queue (`status: listed`, `slug`), `npm run build`, then publish all of this run's
    listings in **one** commit: `listings: +N (<names>)`.
 
