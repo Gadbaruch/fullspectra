@@ -1,0 +1,40 @@
+{
+  "_note": "Feeds the agent loop follows (npm run feeds). The agent may add feeds here: official developer news/blog/changelog feeds, GitHub release feeds (https://github.com/<owner>/<repo>/releases.atom), and editorial outlets whose robots.txt allows Anthropic crawlers. Never retailer deal feeds, social platforms or sites that block us.",
+  "feeds": [
+    {
+      "name": "CDM",
+      "url": "https://cdm.link/feed/",
+      "kind": "outlet"
+    },
+    {
+      "name": "Synthtopia",
+      "url": "https://www.synthtopia.com/feed/",
+      "kind": "outlet"
+    },
+    {
+      "name": "Bedroom Producers Blog",
+      "url": "https://bedroomproducersblog.com/feed/",
+      "kind": "outlet"
+    },
+    {
+      "name": "Gearnews",
+      "url": "https://www.gearnews.com/feed/",
+      "kind": "outlet"
+    },
+    {
+      "name": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/feed/",
+      "kind": "outlet"
+    },
+    {
+      "name": "MusicRadar",
+      "url": "https://www.musicradar.com/feeds.xml",
+      "kind": "outlet"
+    },
+    {
+      "name": "Sound on Sound",
+      "url": "https://www.soundonsound.com/rss.xml",
+      "kind": "outlet"
+    }
+  ]
+}

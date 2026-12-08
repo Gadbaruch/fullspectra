@@ -11,7 +11,9 @@
     "test": "vitest run",
     "thumbs": "node scripts/fetch-demo-thumbs.mjs",
     "prices": "node scripts/prices/fetch.ts",
-    "discover": "node scripts/discover/crawl.ts"
+    "discover": "node scripts/discover/crawl.ts",
+    "feeds": "node scripts/discover/feeds.ts",
+    "linkcheck": "node scripts/agent/linkcheck.ts"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",
