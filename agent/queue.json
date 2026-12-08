@@ -688,8 +688,10 @@
     "https://www.soundonsound.com/reviews/steinberg-spectralayers-pro-11"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Memorymode 2",
@@ -972,8 +974,10 @@
     "https://www.gearnews.com/gforce-software-map-synths/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "IconDrum",
@@ -986,8 +990,10 @@
     "https://www.musicradar.com/music-tech/beatmaking/the-linndrum-renaissance-continues-as-gforce-software-release-icondrum-and-bring-classic-80s-beats-into-the-box"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Lucid",
@@ -1000,8 +1006,10 @@
     "https://www.gearnews.com/minimal-audio-lucid-studio/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "FXEQ",
@@ -1014,8 +1022,10 @@
     "https://www.soundonsound.com/news/izotope-launch-fxeq"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Halogen FM",
@@ -1028,8 +1038,10 @@
     "https://www.musicradar.com/music-tech/gforce-software-makes-fm-synthesis-simple-with-halogen-fm"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Oberheim TVS Pro",
@@ -1042,8 +1054,10 @@
     "https://www.synthtopia.com/content/2025/04/29/gforce-intros-oberheim-tvs-pro/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Evoke",
@@ -1056,8 +1070,10 @@
     "https://bedroomproducersblog.com/2025/10/01/minimal-audio-evoke/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Photon",
@@ -1070,8 +1086,10 @@
     "https://www.gearnews.com/izotope-photon-studio/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "D-50",
@@ -1084,8 +1102,10 @@
     "https://www.synthtopia.com/content/2023/11/13/new-sounds-for-old-synths-64-patches-for-the-roland-d-50/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Polysix",
@@ -1098,8 +1118,10 @@
     "https://www.synthtopia.com/content/2026/05/16/free-software-synth-moodysix-emulates-classic-korg-polysix/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "TRINITY",
@@ -1112,8 +1134,10 @@
     "https://www.synthtopia.com/content/2025/10/28/korg-collection-6-adds-trinity-ps-3300-sgx-2-virtual-instruments/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "PEEL",
@@ -1126,8 +1150,10 @@
     "https://www.gearnews.com/peel-stems-2-zplane-studio/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "PEEL STEMS 2",
@@ -1140,8 +1166,10 @@
     "https://www.gearnews.com/peel-stems-2-zplane-studio/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "JC-120 Jazz Chorus",
@@ -1154,8 +1182,10 @@
     "https://cdm.link/roland-cloud-jc-120-jazz-chorus/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Relab 176",
@@ -1168,8 +1198,10 @@
     "https://www.soundonsound.com/news/relab-announce-vsr-rev6000-plug"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "OneShot 2",
@@ -1182,8 +1214,10 @@
     "https://www.musicradar.com/reviews/klevgrand-oneshot-review"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "SubLab",
@@ -1196,8 +1230,10 @@
     "https://www.soundonsound.com/news/sublab-xl-future-audio-workshop"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "BEAM 2.0",
@@ -1210,8 +1246,10 @@
     "https://www.attackmagazine.com/news/lunacy-announces-effects-playground-beam-with-intro-sale/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "Tape Machine 80",
@@ -1280,8 +1318,10 @@
     "https://www.synthtopia.com/content/2021/05/06/roland-tr-606-mods-make-it-a-tr-608/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T15:00:00Z"
   },
   {
    "name": "JUNO-106",
