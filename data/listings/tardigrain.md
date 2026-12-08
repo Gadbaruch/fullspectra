@@ -20,11 +20,11 @@ last_update_note: "1.2.9 on 22 Jun 2026 (App Store version history); 1.2.8 on 25
 added: 2026-12-08
 differentiators:
   - text: Records samples from the iPhone or iPad microphone into a granular engine that fits on one screen.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, ebbandflow-lanes]
   - text: Costs $5.99 and runs as an AUv3 plug-in on iPhone as well as iPad.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, ebbandflow-lanes]
   - text: Has a built-in note sequencer and arpeggiator that drive the grains.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, ebbandflow-lanes]
 keywords:
   - k: lightweight
     why: "A small one-screen app that runs on a phone."
@@ -117,3 +117,4 @@ A granular synthesizer for iPhone and iPad: record or import a sample, then play
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 App Store screenshots (cropped)
 - 2026-12-08 differentiator 1 reworded by agent (batch 7) after FRMS and iPulsaret joined the shelf: both can also record from the device microphone.
 - 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).

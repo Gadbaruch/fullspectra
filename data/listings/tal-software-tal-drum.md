@@ -20,11 +20,11 @@ last_update_note: "4.2.0 on 4 Dec 2026 (changelog on the product page); public b
 added: 2026-12-08
 differentiators:
   - text: Unlike the others on this shelf, it runs on Linux as well as macOS and Windows, and comes as a CLAP plug-in.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
   - text: A lo-fi resampler lowers its internal sample rate and bit depth, next to a 'Vintage AK4I Cycle' time-stretch mode for drum loops.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
   - text: Loads Battery 4 kits and REX (rx2) loop files, and slices loops onto pads with BPM detection.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
 keywords:
   - k: lo-fi
     why: "Built-in lo-fi effects change the internal sample rate and bit depth, and TAL pitches it as a 'lo-fi resampler'."
@@ -123,3 +123,4 @@ A drum sampler plug-in with up to 64 pads, each holding up to eight sample mappi
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: TAL describes "sample, pad, and mapping drag and drop" with 64 pads and "a unique lo-fi resampler". Facts from tal-software.com (product page, requirements and changelog), search results (KVR release date) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).

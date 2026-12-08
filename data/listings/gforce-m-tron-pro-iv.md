@@ -22,7 +22,7 @@ tags: [emulation]
 instrument: [other-keys]
 differentiators:
   - text: "Built from Mellotron master tapes: about 200 tape banks and 3.5 GB of samples."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, modartt-pianoteq]
   - text: "800+ patches, many curated by recording artists, in a resizable interface with new browsers."
     vs: *peers
   - text: "Poly aftertouch, an extended keyboard range and expansion packs for Chamberlin, Optigan, Orchestron and Streetly."
@@ -105,3 +105,4 @@ GForce's flagship Mellotron instrument, in development since 2001, built from th
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: a tape-replay keyboard instrument (same shelf as M-Tron MkII).
+- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).

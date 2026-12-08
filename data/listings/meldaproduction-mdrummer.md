@@ -27,7 +27,7 @@ keywords:
     why: "MIDI commands tell it to play intro, groove or fills, so it can follow and jam with a player."
 differentiators:
   - text: "Each drum stacks layers from several engines (MultiSampler, Sampler, Scratcher, SubSampleSynth, Synthesizer4NN), so kits can mix samples and synthesis."
-    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
+    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5]
   - text: "A rhythm generator builds a full rhythm with fills from one loop, and its rhythms span styles from salsa and rumba to metal in 11/4."
     vs: *peers
   - text: "Included in MeldaProduction's subscription with the company's other 120-odd plug-ins, as well as sold outright."
@@ -134,3 +134,4 @@ A drum instrument and virtual drummer from MeldaProduction. Its kits are built f
 
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Drums & percussion › Drum kits: the product page calls it "the ultimate drum machine and virtual drummer" with "a huge library of samples, multisamples, rhythms, drumsets". Facts from meldaproduction.com (product, features, pricing, support and change-list pages, news page), search results (KVR, MusicRadar) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (bfd-3, steven-slate-drums-ssd-5) after merging main; still hold, `vs` updated (Claude).

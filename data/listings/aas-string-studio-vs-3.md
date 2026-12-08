@@ -20,11 +20,11 @@ last_update_note: "3.3.0 on 17 Dec 2025 (redesigned Settings panel, NKS in VST3)
 added: 2026-12-08
 differentiators:
   - text: Replaces a synth's oscillators with modelled strings that can be bowed, plucked or hammered, then runs them through filters and envelopes like a subtractive synth.
-    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, korg-prophecy, physical-audio-preparation-2]
   - text: Two layers can be stacked or split across the keyboard, each with its own string oscillator and soundboard.
-    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, korg-prophecy, physical-audio-preparation-2]
   - text: Supports Scala files for alternative tunings.
-    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, korg-prophecy, physical-audio-preparation-2]
 keywords:
   - k: warm
     why: "Modelled string and soundboard resonance give its tones an acoustic body."
@@ -119,3 +119,4 @@ none
 
 ## History
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 official images
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).

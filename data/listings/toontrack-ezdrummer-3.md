@@ -21,7 +21,7 @@ last_update_note: "current version 3.1.2 per KVR Audio; its release date not fou
 added: 2026-12-08
 differentiators:
   - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
-    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5]
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
   - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
     vs: *peers
 keywords:
@@ -148,3 +148,4 @@ Toontrack's drum instrument for songwriters: seven acoustic kits recorded at Han
 - 2026-12-08 run lead: merged the Bandmate and Song Creator differentiators into one that names Superior Drummer 3 as sharing both (toontrack.com's SD3 page lists them).
 - 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under drum-kits: Toontrack calls it a virtual drum plugin with seven kits and MIDI grooves.
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).

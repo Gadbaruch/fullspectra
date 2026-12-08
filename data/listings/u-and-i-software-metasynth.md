@@ -20,11 +20,11 @@ last_update_note: "CTX 2.0 versions released in summer 2026 with minor updates i
 added: 2026-12-08
 differentiators:
   - text: A standalone app with no plug-in version that turns images into sound and sounds into editable images.
-    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, audiothing-noises]
   - text: Seven rooms in one app, including an image sequencer, a sample editor and a 24-track Montage room for arranging and mixing.
-    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, audiothing-noises]
   - text: Runs on macOS only; the Windows version was still in testing in November 2026.
-    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: [magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, audiothing-noises]
 keywords:
   - k: visual
     why: "You paint and transform images that become sound in the Image Synth and Image Filter."
@@ -137,3 +137,4 @@ A sound design and composition app built around images. In the Image Synth you p
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Instruments › Experimental: product page calls it a "Digital Audio Workstation and Sound Design Studio" where you "paint to control sound"; filed with sound-design instruments rather than workstations because its core is the Image Synth and Spectrum Synth. Facts from uisoftware.com (MetaSynth page, store, Windows Apps page, blog posts of 6 May, 31 Oct and 9 Nov 2026), Sound On Sound (Feb 2023 review; July 2000 Eric Persing interview) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).

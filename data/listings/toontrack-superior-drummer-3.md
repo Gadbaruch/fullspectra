@@ -21,7 +21,7 @@ last_update_note: "version 3.4.4, 26 Mar 2026 (Toontrack release notes)"
 added: 2026-12-08
 differentiators:
   - text: "230 GB core library recorded at Galaxy Studios with George Massenburg, with 11 extra room mics for playback up to 11.1 surround."
-    vs: &peers [spitfire-audio-hammers, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5]
+    vs: &peers [spitfire-audio-hammers, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
   - text: "Tracker turns multitrack or stereo drum recordings into MIDI, with bleed reduction, so a recorded kit can be replaced or layered."
     vs: *peers
   - text: "Loads both its own SDX libraries and EZdrummer's EZX expansions, and mixes drums from all of them in one kit."
@@ -165,3 +165,4 @@ A drum production studio: seven multi-mic acoustic kits in a 230 GB core library
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum kits: Toontrack calls it "the complete drum production studio" with sampled acoustic kits. Release date 12 Sep 2017 from KVR release news; latest version 3.4.4 (26 Mar 2026) from Toontrack release notes.
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).

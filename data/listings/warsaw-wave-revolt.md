@@ -20,7 +20,7 @@ last_update_note: "Version 1.1 available; weekly free preset and colour packs in
 added: 2026-12-08
 differentiators:
   - text: "You fill four oscillator slots and eight modulator slots with the types you want, then connect them on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4, synthvr]
   - text: "Serial or parallel filters with free routing and four reorderable effect slots."
     vs: *peers
   - text: "A randomiser where you pick which parameters and groups may change, and by how much."
@@ -90,3 +90,4 @@ A software synth you assemble on one page: four oscillator slots (analog-style, 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Modular synths: a patchable synth where you choose and connect the modules.
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold, `vs` updated (Claude).

@@ -23,7 +23,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "The only wave-sequencing synth on this shelf: each source steps through a timed chain of PCM waves, cross-fading from one to the next."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebracm, u-he-zebralette-3, u-he-zebra-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebracm, u-he-zebralette-3, u-he-zebra-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, moog-animoog-galaxy]
   - text: "KORG's own recreation of its 1990 WAVESTATION: about 1,500 programs, 700+ waveforms and 55 effects, expansion-card sounds included."
     vs: *peers
   - text: "Four sources are mixed and morphed with a vector joystick, and a random sequence engine generates new sounds on demand."
@@ -129,3 +129,4 @@ KORG's software recreation of the WAVESTATION, its 1990 synth built on vector sy
 
 ## History
 - 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Wavetable: KORG describes a wave sequence and vector synthesizer that cross-fades PCM waveforms in time, KVR lists it as a wavetable instrument, and the vector peer Prophet-VS V is on this shelf.
+- 2026-12-08 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).

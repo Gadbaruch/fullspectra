@@ -21,7 +21,7 @@ last_update_note: "BFD 3.5.1 on 6 Oct 2026 (inMusic support release notes); BFD 
 added: 2026-12-08
 differentiators:
   - text: "Models tom resonance and bleed that follow each drum's tuning, plus a swell model for cymbal washes."
-    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, steven-slate-drums-ssd-5]
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
   - text: "48 built-in effects, 13 of them from AIR Music Tech, with DCAM-modelled compression and an external sidechain input."
     vs: *peers
   - text: "Groove Editor with rudiment-based pattern editing, plus 82 Groove Palettes of session-drummer performances."
@@ -163,3 +163,4 @@ An acoustic drum studio plug-in: 51 multi-mic kits and 60 mixed preset kits, wit
 ## History
 - 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under Drum kits: the developer calls it an acoustic drum studio with stock kits and preset kits. Not free (the free edition is the separate BFD Player, linked). Facts from bfddrums.com (BFD3 and BFD Player pages), inMusic release notes, Sound On Sound, Gearnews and MusicRadar.
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
