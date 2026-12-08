@@ -28,7 +28,7 @@ keywords:
     why: "AI models find the five stems for you; you only set each one's level and sensitivity."
 differentiators:
   - text: "Works only as a DAW insert plugin that separates the mix as it plays, with no standalone app, upload or account."
-    vs: &peers [audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: &peers [audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
   - text: "Each of its five stems has a level and a sensitivity control that can be automated, and in some hosts goes to its own output."
     vs: *peers
   - text: "Sold for a one-time $49, with no subscription or credits."
@@ -125,3 +125,4 @@ A plugin that splits a mixed track into five stems (vocals, piano, bass, drums a
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Stem separation: Acon Digital calls it "the world's first real-time stem separation plug-in". Tagged [ai] ("Powered by cutting-edge AI"). Facts from acondigital.com (product page, launch blog post, company page) and search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).

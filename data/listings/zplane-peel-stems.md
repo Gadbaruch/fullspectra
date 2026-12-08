@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Separates drums, bass, vocals and other in real time inside the DAW, with no rendering or uploads (about 245 ms latency)."
-    vs: &peers [izotope-photon]
+    vs: &peers [izotope-photon, acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "Each stem can go to its own DAW track for separate effects, from a single plugin instance."
     vs: *peers
   - text: "Soundfield display and a Focus EQ to isolate a frequency range and stereo position on top of the stems."
@@ -101,3 +101,4 @@ A real-time stem separation plugin from zplane, the company behind the élastiqu
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: a real-time stem separation plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover) after merging main; still hold, `vs` updated (Claude).

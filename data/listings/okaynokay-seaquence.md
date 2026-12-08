@@ -20,11 +20,11 @@ last_update_note: "1.4.0 about 2 Dec 2026 ('6d ago' on the App Store on 8 Dec): 
 added: 2026-12-08
 differentiators:
   - text: Each synth voice is a swimming creature whose shape and swim pattern come from its own sound and sequence; only the eight nearest the view are heard.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal, paintiano]
   - text: Runs as an AUv3 instrument in other music apps, following the host's tempo and transport.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal, paintiano]
   - text: Shared sessions keep their remix history, so you can trace who changed a piece and where it came from.
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, patatap, typatone, yatatoy-loopimal, paintiano]
 keywords:
   - k: playful
     why: "You compose by dropping and editing colourful creatures that swim around a dish."
@@ -118,3 +118,4 @@ A synthesizer for iPhone and iPad where each voice is a small creature swimming 
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Toys › Musical toys: the App Store calls it a synthesizer whose "playful and colorful interface" lets you "create music with swimming creatures". Facts from the US App Store page (description, version history, screenshots), search results (CDM, MusicRadar, Gray Area) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).

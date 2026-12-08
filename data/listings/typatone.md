@@ -27,11 +27,11 @@ keywords:
     why: "Each letter is coloured as it sounds, and moods change both colour and sound."
 differentiators:
   - text: "You play it by writing: each letter is a note chosen from English letter frequencies, so a sentence, essay or poem becomes a melody."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano]
   - text: "Six moods change the speed, filter and colour of every letter's note, and text can be pasted in from other apps."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano]
   - text: "Finished pieces can be shared as messages and downloaded as audio, the download being a paid extra."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -143,3 +143,4 @@ A web page that turns writing into music. Each letter you type plays a note, so 
 
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; web version only (the coordinator said to drop it if the site didn't load; it loads). Filed under Musical toys: Lullatone calls it "an online instrument … that is a text to tone converter"; it's for play, not track-making. Facts from typatone.com (home, stats page), lullatone.com (Typatone post, 17 Nov 2015), YouTube oEmbed and search results.
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).

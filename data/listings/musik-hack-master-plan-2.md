@@ -27,7 +27,7 @@ keywords:
     why: "A big Loud knob and tactile per-circuit controls instead of a long chain of separate plug-ins."
 differentiators:
   - text: "Masters with one window of circuits (Loud, Thick, Tape, Calm, Body, Wide and more) that you set yourself; it has no automatic genre match."
-    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, waves-online-mastering]
+    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
   - text: "An Optimal Loudness Meter shows whether the mix is in the safe range, near optimal loudness or over-limited, and Auto Input Leveling sets the input."
     vs: *peers
   - text: "Legacy Mode switches back to the whole Master Plan 1 signal chain, and a low-latency mode runs every circuit for tracking or live use."
@@ -124,3 +124,4 @@ An all-in-one mastering plug-in: one window holds a loudness maximiser around a 
 
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › Mastering assistants: "all-in-one mastering plugin" with auto input leveling and a guiding loudness meter, next to Ozone. Facts from musikhack.com (product and about pages), search results (SOS, Sonicstate, Magnetic, Mix, MusicRadar) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).

@@ -20,11 +20,11 @@ last_update_note: "iOS app 1.1.9 (6 Oct); web service updated continuously (Text
 added: 2026-12-08
 differentiators:
   - text: "Sold by the minute of audio in prepaid packs after a 20-minute trial, with no subscription."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
   - text: "You choose which stems to extract, and each split is charged by file length times the number of stems picked."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
   - text: "Splits five named stems (vocals, drums, bass, electric guitar and piano) plus the rest, and also removes background noise from speech in audio and video."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
 tags: [ai]
 keywords:
   - k: automatic
@@ -138,3 +138,4 @@ An AI stem splitter in the browser and on phones. You upload audio or video, or 
 
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Stem separation: Gaudio calls it an "Online AI Vocal Remover & Stem Splitter". Facts from gaudiolab.com (Gaudio Studio home, Stem Splitter, pricing, app-launch post) and the App Store page; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).

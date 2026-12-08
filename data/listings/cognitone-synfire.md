@@ -28,7 +28,7 @@ keywords:
     why: "Chord palettes, a harmoniser and live chord detection teach keys and scales as you work."
 differentiators:
   - text: "Stores pitch relative to the current chord and scale, so changing the harmony re-voices every phrase instead of leaving notes in place."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio]
   - text: "Arranges music as a hierarchy of nested sections; tracks are only rolled out from that structure at the end."
     vs: *peers
   - text: "Generates phrases and harmonies with rule-based symbolic AI and Factories, not models trained on other people's music."
@@ -137,3 +137,4 @@ A composition app for sketching and arranging music before production. Instead o
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under New & experimental workstations: Cognitone calls it a "Music Prototyping Studio" that gives "a creative space to develop and experiment with musical ideas" and exports to a DAW for production. Facts from cognitone.com (intro, requirements, comparison, shop, mission, media kit, screenshots) and search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio) after merging main; still hold, `vs` updated (Claude).

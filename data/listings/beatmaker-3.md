@@ -20,13 +20,13 @@ last_update_note: "3.0.17 (19 Dec 2025): sample crossfade fix, MIDI file import 
 added: 2026-12-08
 differentiators:
   - text: "Pairs its pads with a keyboard sampler, multitrack audio recording and a timeline song editor with piano roll and automation."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit]
   - text: "Each pad is a full sampler instrument with layers, modulation, slicing in Chop Lab, and Elastique time-stretch and pitch-shift."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit]
   - text: "Has a Scene Mode for looping and launching clips live, next to the linear song arrangement."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit]
   - text: "Records several inputs at once from a USB audio interface, and hosts AUv3 and Inter-App Audio instruments and effects."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit]
 keywords:
   - k: hands-on
     why: "Pad performance tools (repeat, roll, swing, scales and chords, macros) and MIDI controller binding."
@@ -156,3 +156,4 @@ An iPad beat-making studio built around pads. Each of up to 128 pad banks holds 
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Grooveboxes: the product page leads with pads, pad performance tools and a drum machine plus pattern sequencer ("PLAY, PERFORM, RECORD"). Facts from intua.net/beatmaker3 and the App Store page; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).

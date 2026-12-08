@@ -20,11 +20,11 @@ last_update_note: "Web service updated continuously; BandLab iOS 11.38.1 (Dec 20
 added: 2026-12-08
 differentiators:
   - text: "A hosted service that masters and downloads for free without limits on the four basic presets, with no credits or paid downloads."
-    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
   - text: "Built into a social music platform, so a track made in BandLab's studio can be mastered and released without exporting it."
-    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
   - text: "Runs in the browser and in the Android and iPhone apps from the same account."
-    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
 tags: [ai]
 keywords:
   - k: automatic
@@ -139,3 +139,4 @@ BandLab's automatic mastering service. You upload a finished mix or send a song 
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Mastering assistants: the App Store copy calls it instant mastering with presets "designed by Grammy-winning engineers", and BandLab's help centre calls it BandLab Mastering. Kept separate from `bandlab` (Browser DAWs) as Gad decided. Facts from the BandLab App Store page and search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).

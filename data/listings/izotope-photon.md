@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "13 AI models for music stems (up to six, now with guitar and piano), drum kit pieces, film stems and up to six speakers."
-    vs: &peers [zplane-peel-stems]
+    vs: &peers [zplane-peel-stems, acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "All processing runs locally on the GPU, with no uploads; results play back from any point in seconds."
     vs: *peers
   - text: "Works standalone or as an ARA2 plugin inside a DAW, and handles video files as well as audio."
@@ -105,3 +105,4 @@ iZotope's AI stem separation app and ARA2 plugin. Thirteen models split songs in
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI stem separation.
+- 2026-12-08 differentiators re-checked against new shelf peers (acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover) after merging main; still hold, `vs` updated (Claude).

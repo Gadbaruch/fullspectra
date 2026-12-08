@@ -20,11 +20,11 @@ last_update_note: "iOS 6.3.7 on 16 Nov 2026 (App Store version history); Gadget 
 added: 2026-12-08
 differentiators:
   - text: Its 45 gadgets (synths, drum machines, samplers and audio and MIDI tools) also load as plug-ins in other DAWs, and many as AUv3 on iOS.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit]
   - text: Projects move between iPad and Mac through iCloud and can be exported as Ableton Live projects; separate editions run on Nintendo Switch and VR headsets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit]
   - text: Genre Select starts a song from a 5×5 grid of ready-made phrases played by the gadgets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit]
 keywords:
   - k: hardware-like
     why: "Each gadget is a small synth or drum machine with its own hardware-style panel."
@@ -131,3 +131,4 @@ A music production app built from more than 40 small instruments called gadgets:
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Workstations › Grooveboxes: KORG calls it "all-in-one music production software and plug-in suite featuring over 40 small synthesizers/drum machines". Facts from korg.com (product and specifications pages), the US App Store page (price, version history, screenshots), search results (launch, reviews) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).

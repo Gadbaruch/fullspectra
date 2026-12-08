@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Builds a DJ mix on a timeline instead of decks: every transition is a clip you can move, edit and replay."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja, zrythm, cognitone-synfire, suno-studio]
   - text: "Orders a playlist by key and tempo automatically and, since v5, starts each transition on a phrase."
     vs: *peers
   - text: "Exports to audio, video with beat-synced visuals, or an Ableton Live set, and imports old MixMeister mixes."
@@ -91,3 +91,4 @@ A desktop workstation for building DJ mixes, mashups and radio shows on a timeli
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under New & experimental: a timeline workstation for DJ mixes.
+- 2026-12-08 differentiators re-checked against new shelf peers (cognitone-synfire, suno-studio) after merging main; still hold, `vs` updated (Claude).

@@ -21,11 +21,11 @@ last_update_note: "2.0.6 on 19 Oct 2022 is the latest release on PyPI (PyPI rele
 added: 2026-12-08
 differentiators:
   - text: Masters a track by matching a reference song you supply, copying its loudness, frequency balance, peak level and stereo width.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
   - text: Free and open source (GPL-3.0); runs as a Python library, a command-line tool or a self-hosted Docker web app.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
   - text: Has no plug-in version; it processes finished audio files outside the DAW.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master]
 tags: [open-source]
 keywords:
   - k: automatic
@@ -114,3 +114,4 @@ A free, open-source tool that masters a track by matching it to a reference song
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 images (frames from the README animation)
 - 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
