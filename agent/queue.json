@@ -613,8 +613,10 @@
     "https://www.soundonsound.com/news/lunacy-audios-latest-cube-expansion"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Oberheim OB-1",
@@ -627,8 +629,10 @@
     "https://cdm.link/oberheim-ob-1-review/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Instant Flanger Mk II",
@@ -803,8 +807,10 @@
     "https://www.synthtopia.com/content/2019/11/13/steinberg-releases-padshop-2-granular-synthesizer/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "FORM",
@@ -817,8 +823,10 @@
     "https://cdm.link/reason-10-is-a-return-to-form-all-about-the-instruments/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "TONEX",
@@ -831,8 +839,10 @@
     "https://www.soundonsound.com/news/ik-multimedia-tonex-2-player-now-available"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Blofeld",
@@ -845,8 +855,10 @@
     "https://www.gearnews.com/waldorf-blofeld-synth/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Filterverse",
@@ -859,8 +871,10 @@
     "https://bedroomproducersblog.com/2025/07/10/polyverse-filterverse-update/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "GENOME",
@@ -873,8 +887,10 @@
     "https://www.soundonsound.com/news/two-notes-unveil-genome-20"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Anukari",
@@ -887,8 +903,10 @@
     "https://www.gearnews.com/anukari-synthesizer/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Oberheim OB-X",
@@ -901,8 +919,10 @@
     "https://www.gearnews.com/oberheim-ob-x-emulation-synth/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Oberheim Matrix-12",
@@ -915,8 +935,10 @@
     "https://www.gearnews.com/gforce-software-oberheim-matrix-12-synths/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "multi/poly native",
@@ -929,8 +951,10 @@
     "https://cdm.link/korg-multi-poly-native-review/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Lounge Lizard EP-5",
@@ -943,8 +967,10 @@
     "https://bedroomproducersblog.com/2025/07/03/lounge-lizard-ep-5/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "MAP",
@@ -1652,8 +1678,10 @@
     "https://cdm.link/roland-now-has-4-ways-to-play-their-1991-jd-800-polysynth-heres-a-breakdown/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Blade 2",
@@ -1666,8 +1694,10 @@
     "https://www.gearnews.com/rob-papen-blade-2-morph-harmolators-with-additive-synthesis-and-roll-your-own-waveforms/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "SYSTEM-100",
@@ -1680,8 +1710,10 @@
     "https://www.synthtopia.com/content/2023/04/22/roland-system-100-vintage-synth-demo/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Phase Plant",
@@ -1694,8 +1726,10 @@
     "https://www.attackmagazine.com/reviews/gear-software/kilohearts-phase-plant/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Imagine",
@@ -1708,8 +1742,10 @@
     "https://www.musicradar.com/reviews/expressive-e-imagine-review"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "Comet",
@@ -1722,8 +1758,10 @@
     "https://www.musicradar.com/reviews/polyverse-music-comet"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "W495",
@@ -1736,8 +1774,10 @@
     "https://cdm.link/pulsar-w495-eq/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T12:25:04Z"
   },
   {
    "name": "WaveLab Pro 13",
