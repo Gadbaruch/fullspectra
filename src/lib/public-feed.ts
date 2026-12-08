@@ -27,7 +27,7 @@ function toPublic(e: Listing, alts: string[]): PublicListing {
   const sales = salesOf(d.slug);
   const sale: PublicSale[] = (['USD', 'EUR'] as const).flatMap((c) => {
     const s = sales[c];
-    return s ? [{ currency: c, current: s.current, regular: s.regular, percent_off: s.pct, store: s.store, url: s.url, checked: s.checked }] : [];
+    return s ? [{ currency: c, current: s.current, regular: s.regular, percent_off: Math.round(s.pct * 100), store: s.store, url: s.url, checked: s.checked }] : [];
   });
   return {
     slug: d.slug,
