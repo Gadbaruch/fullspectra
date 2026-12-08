@@ -3,7 +3,7 @@ title: "One synth, many lives: deep instruments worth learning"
 status: approved
 group: sound-design
 premise: "Instead of collecting synths, learn one properly. Each of these has enough engines, routing and modulation to grow with you."
-how_picked: "Hybrids with several engines, modular-style synths, and two classics with famously deep programming. One is free and open source, and Pigments has a free edition to start on."
+how_picked: "Hybrids with several engines, modular-style synths, and three classics with famously deep programming. Two are free and open source, and Pigments has a free edition to start on."
 updated: 2026-12-08
 sections:
   - heading: Many engines in one
@@ -30,4 +30,6 @@ sections:
         why: "The Oberheim Matrix-12's 15 filter modes, five envelopes and huge modulation matrix. Com Truise used it for the main pads and chords on 'Existence Schematic' (Soundfly)."
       - tool: native-instruments-fm8
         why: "Six FM operators plus noise and filter operators in a free-routing matrix. An Easy Edit page hides the maths until you want it."
+      - tool: dexed
+        why: "Free and open source: the DX7's six operators and 32 algorithms, with all 144 parameters on one panel. FM programming takes study, and the original patch library is there to learn from."
 ---

@@ -18,6 +18,8 @@ sections:
         why: "Free and open source: two layers of three oscillators from 12 types, a large effects section and 2,800+ patches. Room to grow into serious sound design."
       - tool: u-he-tyrelln6
         why: "A free, classic-sounding virtual analogue synth from u-he: two oscillators, a twin filter related to an early Diva and loopable envelopes on one panel."
+      - tool: dexed
+        why: "Free and open source: a close model of the Yamaha DX7 that loads original DX7 patches, for FM electric pianos, bells and basses."
   - heading: Sounds
     picks:
       - tool: spitfire-audio-labs

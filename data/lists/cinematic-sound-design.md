@@ -3,7 +3,7 @@ title: "Field recordings, foley and cinematic sound design"
 status: approved
 group: sound-design
 premise: "Sounds for picture: textures, impacts, ambiences and movement, from real recordings or built from scratch."
-how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. One is free."
+how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. Two are free."
 updated: 2026-12-08
 sections:
   - heading: Recorded source material
@@ -24,6 +24,8 @@ sections:
         why: "An open-weights model for sounds, not songs: foley, ambiences, textures and effects up to 47 seconds from a text prompt. Free under its community licence below a revenue cap."
       - tool: sononym
         why: "Analyses your sound library and finds the closest matches to a sample, your voice or a tapped rhythm. For big, messy folders of recordings."
+      - tool: paulxstretch
+        why: "Free and open source: stretches a few seconds of any recording into hours of slowly shifting texture, for drones, ambiences and tension beds."
   - heading: Clean and place
     picks:
       - tool: waves-x-noise
