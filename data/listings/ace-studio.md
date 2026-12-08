@@ -20,13 +20,13 @@ last_update_note: "2.0.7 on 20 Mar 2026 added Video Composer (KVR news via searc
 added: 2026-12-08
 differentiators:
   - text: Besides singers, it plays AI violin, cello, trumpet and saxophone parts from MIDI.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
   - text: Can clone a voice from your own recordings and convert a sung take into another voice.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
   - text: Renders its voices and AI instruments on its servers, so it needs an internet connection while you work.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
   - text: Sold as rent-to-own, monthly or yearly, turning into a lifetime licence after two years.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
 tags: [ai]
 instrument: [voice, choir, bowed-strings, brass, woodwind]
 keywords:

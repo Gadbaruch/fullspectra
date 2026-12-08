@@ -20,11 +20,11 @@ last_update_note: "Released 11 Nov 2026 after a 9 Oct 2026 announcement (search 
 added: 2026-12-08
 differentiators:
   - text: Imports projects from other singing editors, including Synthesizer V (SVP), UTAU (UST), CeVIO (CCS) and VoiSona (TSSLN), plus MIDI and MusicXML.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
   - text: Runs inside Cubase's own Key Editor, and the box includes Cubase AI.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
   - text: Has a free two-track Lite version and still loads voicebanks made for VOCALOID3 to 6.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino]
 tags: [ai]
 instrument: [voice]
 keywords:

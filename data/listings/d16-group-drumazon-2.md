@@ -31,11 +31,11 @@ keywords:
     why: "Per-channel dynamics, two effect buses and a master compressor and limiter push the drums harder than the dry original."
 differentiators:
   - text: "Emulates all 11 sounds of the Roland TR-909 by synthesis, including the machine's audible trigger-out pulse used in electro."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker]
   - text: "Every instrument has its own channel strip with filters, two-band EQ and dynamics, plus two effect buses and a master compressor and limiter."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker]
   - text: "Its sequencer offers up to 64 steps with flam and substep articulations, tap recording, a randomiser and drag-and-drop MIDI export."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker]
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -27,7 +27,7 @@ keywords:
     why: "Deep modulation for moving sounds."
 differentiators:
   - text: "Two oscillators that each switch between 26 modes, from FM to microsound."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, waves-flow-motion-fm-synth]
   - text: "BYOME's 40-plus effects built in."
     vs: *peers
 tags: [experimental]

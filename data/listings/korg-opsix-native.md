@@ -31,7 +31,7 @@ keywords:
     why: "Reviewers single out its bells, percussive tones and electric pianos."
 differentiators:
   - text: "Runs the same engine as KORG's opsix hardware, and patches move between the two through the opsix Sound Librarian."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "A polyphonic motion sequencer stores a sequence with every program, with up to six notes and six parameter changes per step."
     vs: *peers
   - text: "An operator mixer gives each of the six operators a level fader, so you change the FM sound like a mixer."

@@ -30,9 +30,9 @@ keywords:
     why: "Each grain can take its own offset, size and pitch, and each layer has its own envelope and output."
 differentiators:
   - text: "Four layers, each a granulator, oscillator, wavetable or granular wavetable, that can be wired into each other in eight FM modes."
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, new-sonic-arts-granite, tardigrain, tracktion-novum]
   - text: "Also sold as a separate mobile app that runs on Android as well as iPhone and iPad."
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, new-sonic-arts-granite, tardigrain, tracktion-novum]
 tags: []
 industry_use: none found
 risk_label: none

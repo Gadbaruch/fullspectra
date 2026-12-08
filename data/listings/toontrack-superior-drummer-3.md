@@ -19,11 +19,11 @@ last_update_note: "3.4.4 on 26 Mar 2026 (Toontrack release notes via search)."
 added: 2026-12-08
 differentiators:
   - text: Its core library was recorded at Galaxy Studios by George Massenburg, with surround mic positions up to 11.1.
-    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5]
+    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5, ujam-virtual-drummer-deep]
   - text: Tracker converts recorded drum audio into MIDI so its kits can replace or reinforce your own drum tracks.
-    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5]
+    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5, ujam-virtual-drummer-deep]
   - text: Exposes every microphone and its bleed in a 35-effect mixer, from a 230+ GB library.
-    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5]
+    vs: [toontrack-ezdrummer-3, xln-audio-addictive-drums-2, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, ik-multimedia-modo-drum, bfd-drums-bfd3, steven-slate-drums-5-5, ujam-virtual-drummer-deep]
 instrument: [percussion]
 keywords:
   - k: realistic

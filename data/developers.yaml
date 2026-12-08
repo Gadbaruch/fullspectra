@@ -2245,3 +2245,69 @@ thinkersnacks:
   about: "ThinkerSnacks LLC, maker of the PlugInfo audio plug-in explorer for Mac."
   checked: false
   source: https://apps.apple.com/app/id1626412949
+
+expressive-e:
+  name: Expressive E
+  site: https://www.expressivee.com/
+  kind: company
+  size: small
+  about: "Maker of the Touché and Osmose expressive controllers and the Imagine and Noisy plug-ins."
+  checked: false
+  source: https://www.expressivee.com/63-imagine
+
+studio-neutrino:
+  name: STUDIO NEUTRINO
+  site: https://studio-neutrino.com/
+  kind: indie
+  about: "Japanese project behind the free NEUTRINO AI singing synthesizer, started by SHACHI and funded by supporters."
+  checked: false
+  source: https://studio-neutrino.com/about/
+
+cevio-project:
+  name: CeVIO Project
+  site: https://cevio.jp/
+  kind: company
+  about: "Japanese project of Techno-Speech, V-Sync, Sony Music Entertainment and Frontier Works behind CeVIO voice synthesis."
+  checked: false
+  source: https://cevio.jp/about_cevio/
+
+new-sonic-arts:
+  name: New Sonic Arts
+  site: https://www.newsonicarts.com/
+  kind: indie
+  about: "Maker of the Granite granular plug-in."
+  checked: false
+  source: https://www.newsonicarts.com/granite
+
+bram-bos:
+  name: Bram Bos
+  site: https://apps.apple.com/us/app/ruismaker/id1122156899
+  kind: indie
+  size: solo
+  about: "Solo developer of iOS music apps and AUv3 plug-ins."
+  checked: false
+  source: https://apps.apple.com/us/app/ruismaker/id1122156899
+
+ujam:
+  name: UJAM
+  site: https://www.ujam.com/
+  kind: company
+  about: "Style-based virtual players (drummers, bassists) and Beatmaker drum plug-ins."
+  checked: false
+  source: https://www.ujam.com/drummer/deep/
+
+air-music-technology:
+  name: AIR Music Technology
+  site: https://www.airmusictech.com/
+  kind: company
+  about: "Instrument and effect plug-ins that began as Avid Pro Tools' Creative Collection."
+  checked: false
+  source: https://www.airmusictech.com/virtual-instruments/loom-ii/
+
+u-i-software:
+  name: U&I Software
+  site: https://uisoftware.com/
+  kind: indie
+  about: "Eric Wenger's company behind MetaSynth and the ArtMatic visual apps."
+  checked: false
+  source: https://uisoftware.com/metasynth/

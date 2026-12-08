@@ -33,13 +33,13 @@ keywords:
     why: "The seed swarm and per-seed pattern matrix write melodic and textural patterns hands-free."
 differentiators:
   - text: "Re-synthesizes incoming audio in real time through neural audio models, with separate models on the left and right channels."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth]
   - text: "You steer the sound by placing seeds that physics forces and strange attractors move through a latent space, instead of turning synth parameters."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth]
   - text: "Loads your own trained neural models as well as the 7 or 12 included ones."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth]
   - text: "Every sound can be recalled exactly from a single seed number."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

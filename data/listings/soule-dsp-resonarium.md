@@ -28,11 +28,11 @@ keywords:
     why: "Many presets are made for MPE controllers, responding to pressure and timbre as you play."
 differentiators:
   - text: "Free and open source under the GPL."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo]
   - text: "Built on coupled string waveguides: four model banks excited by impulses, noise, a step sequence or a sampler."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo]
   - text: "Declared feature-complete: the developer fixes bugs but adds no new features."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, madrona-labs-kaivo]
 tags: []
 industry_use: none found
 risk_label: use at your own risk

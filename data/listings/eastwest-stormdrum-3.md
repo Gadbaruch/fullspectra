@@ -30,11 +30,11 @@ keywords:
     why: "Five mic positions, plus small objects such as antique clocks, seed pods and deer hooves."
 differentiators:
   - text: "Includes tempo-synced loop performances by Mickey Hart, Greg Ellis and Chalo Eduardo alongside the single hits."
-    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
   - text: "Built from Mickey Hart's and Remo's private collections: a 12 ft redwood branch, gourd marimba, deer hooves and antique clock shops."
-    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
   - text: "Five mic positions, including a Vintage set of RCA ribbon mics."
-    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+    vs: [eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii]
 tags: []
 industry_use: none found
 risk_label: none

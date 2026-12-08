@@ -21,7 +21,7 @@ last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Yamaha DX7, with real-time control added to a famously hard-to-program synth."
-    vs: &peers [arturia-cz-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Electric pianos, bells and basses of 1980s pop."
     vs: *peers
 keywords:

@@ -27,7 +27,7 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [audio-damage-axon-3, baby-audio-tekno, d16-group-drumazon-2, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic]
+    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic]
   - text: "A graphic sequencer and modulation per voice."
     vs: *peers
 tags: [experimental]

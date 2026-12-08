@@ -31,11 +31,11 @@ keywords:
     why: "The main screen is a plant whose branches you drag around to hear new sounds."
 differentiators:
   - text: "Genopatch builds a synth patch from an imported audio clip, using AI to search for settings that match it."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
   - text: "Patches are made by growing and mutating seeds on a plant-like interface rather than with knobs or presets alone."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
   - text: "A synthesizer engine rather than a sample library, so every patch can be reopened and edited in the DNA Editor."
-    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai]
+    vs: [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, semilla-ai, u-and-i-software-metasynth]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

@@ -21,7 +21,7 @@ last_update_note: "v1.9.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only phase-distortion synth here, from Casio's CZ-1 and CZ-101."
-    vs: &peers [arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-dx7-v, arturia-synclavier-v, dexed, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Arturia reverse-engineered the original code."
     vs: *peers
 keywords:

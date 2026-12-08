@@ -29,7 +29,7 @@ keywords:
     why: "Groove AI listens to your song and suggests MIDI grooves that fit its transients."
 differentiators:
   - text: "Groove AI analyses a dropped-in audio track and suggests matching MIDI grooves, which you arrange into a song in a Build lane."
-    vs: &peers [bfd-drums-bfd3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
+    vs: &peers [bfd-drums-bfd3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
   - text: "Its expansion packs are named for mix engineers and drummers, such as Chris Lord-Alge, Terry Date, Patrick Carney and David Bendeth."
     vs: *peers
   - text: "Each expansion is also sold for Trigger 2, Steven Slate's drum replacement plugin, so the same kits can reinforce recorded drums."

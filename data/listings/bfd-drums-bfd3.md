@@ -27,7 +27,7 @@ keywords:
     why: "A groove editor lets you paint your own parts from drum rudiments, not just pick loops."
 differentiators:
   - text: "Models tom resonance, kit bleed and cymbal swells on top of the samples, and applies them to older BFD libraries too."
-    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
+    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, steven-slate-drums-5-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2]
   - text: "Ships with 48 mixer effects, 13 of them from AIR Music Tech, and can export every channel as multichannel audio to disk."
     vs: *peers
   - text: "A groove editor builds parts from drum rudiments, alongside 82 groove palettes."

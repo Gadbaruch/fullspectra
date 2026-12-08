@@ -30,7 +30,7 @@ keywords:
     why: "All 144 DX7 parameters are edited directly on one panel."
 differentiators:
   - text: "Free and open source (GPL v3), and the only synth on this shelf with a Linux version."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Sends and receives DX7 sysex, so it doubles as a patch editor and cartridge librarian for a hardware DX7 or TX7."
     vs: *peers
   - text: "Three engine types let you switch between a modern 24-bit engine and approximations of the DX7 and OPL chips' limits."

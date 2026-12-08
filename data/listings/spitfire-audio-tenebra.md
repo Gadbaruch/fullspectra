@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Horror and suspense sounds from The Newton Brothers."
-    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, u-he-triple-cheese]
+    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "182 sounds from modular synths, orchestras and field recordings."
     vs: *peers
 keywords:
