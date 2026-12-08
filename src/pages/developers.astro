@@ -3,9 +3,10 @@
 // tools themselves. Doubles as the curators' coverage list (who we've done, who's gone stale).
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import { getListings, getDevelopers, fmtDate, DEV_KIND_LABEL, DEV_KIND_COLOR, DEV_SIZE_LABEL } from '../lib/listings';
+import Scene from '../components/Scene.astro';
+import { getListings, getDevelopers, fmtDate, makerScene, sceneOf, DEV_KIND_LABEL, DEV_KIND_COLOR, DEV_SIZE_LABEL } from '../lib/listings';
 import { tint } from '../lib/colors';
-import { devSlug } from '../lib/filter-core';
+import { devSlug, SCENE_LABELS, SCENE_DESC, GRAD } from '../lib/filter-core';
 import { resolvePath, href } from '../lib/taxonomy';
 
 const all = (await getListings()).filter((e) => !e.data.fixture);
@@ -21,6 +22,7 @@ const devs = [...byDev].map(([name, items]) => {
     name,
     slug: devSlug(name),
     info: info.get(devSlug(name)),
+    scene: makerScene(devSlug(name)),
     items: sorted,
     first: sorted[sorted.length - 1].data.added,
     last: sorted[0].data.added,
@@ -33,6 +35,7 @@ const where = (p: string) => {
 };
 const intro = `All ${devs.length} developers in the library, who they are, and when we added their tools.`;
 const kinds = (Object.keys(DEV_KIND_LABEL) as (keyof typeof DEV_KIND_LABEL)[]).map((k) => ({ k, n: devs.filter((d) => d.info?.kind === k).length })).filter((x) => x.n);
+const scenes = SCENE_LABELS.map((label, i) => ({ i, label, n: devs.filter((d) => d.scene === i).length })).filter((x) => x.n);
 const DEV = import.meta.env.DEV;
 ---
 <Base title="Developers" description={intro}>
@@ -50,6 +53,8 @@ const DEV = import.meta.env.DEV;
         <option value="recent">latest added</option>
         <option value="stale">longest since added</option>
         <option value="founded">oldest first</option>
+        <option value="fringe">fringe first</option>
+        <option value="mainstream">mainstream first</option>
       </select>
     </label>
   </div>
@@ -59,12 +64,18 @@ const DEV = import.meta.env.DEV;
     {kinds.map((x) => <button type="button" class="kw" data-kind={x.k} aria-pressed="false" style={tint(DEV_KIND_COLOR[x.k])}>{DEV_KIND_LABEL[x.k]} <span class="mono">{x.n}</span></button>)}
   </div>
 
-  <div class="head mono" aria-hidden="true"><span>DEVELOPER</span><span>TYPE</span><span>FOUNDED</span><span>TOOLS</span><span>LAST ADDED</span></div>
+  <div class="kinds" role="group" aria-label="Fringe to mainstream">
+    <span class="mono klbl">FRINGE TO MAINSTREAM</span>
+    {scenes.map((x) => <button type="button" class="kw" data-scene-f={x.i} aria-pressed="false" title={SCENE_DESC[x.i]} style={tint(GRAD.scene[x.i])}>{x.label} <span class="mono">{x.n}</span></button>)}
+  </div>
+
+  <div class="head mono" aria-hidden="true"><span>DEVELOPER</span><span>SCALE</span><span>TYPE</span><span>FOUNDED</span><span>TOOLS</span><span>LAST ADDED</span></div>
   <div data-list>
     {devs.map((d) => (
-      <details class="dev" id={d.slug} data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)} data-kind={d.info?.kind ?? ''} data-founded={d.info?.founded ?? 9999}>
+      <details class="dev" id={d.slug} data-name={d.name.toLowerCase()} data-count={d.items.length} data-last={iso(d.last)} data-kind={d.info?.kind ?? ''} data-founded={d.info?.founded ?? 9999} data-scene={d.scene}>
         <summary>
           <span class="name">{d.name}</span>
+          <span class="scale"><Scene n={d.scene} /></span>
           <span class="kind">{d.info && <span class="kw" style={tint(DEV_KIND_COLOR[d.info.kind])}>{DEV_KIND_LABEL[d.info.kind]}</span>}</span>
           <span class="mono yr"><span class="lbl">Founded </span>{d.info?.founded ?? '—'}</span>
           <span class="mono n"><span class="lbl">Tools </span>{d.items.length}</span>
@@ -86,6 +97,7 @@ const DEV = import.meta.env.DEV;
               <li>
                 <a href={href.tool(e.data.slug)}>{e.data.name}</a>
                 <span class="where">{where(e.data.category)}</span>
+                <Scene n={sceneOf(e.data)} />
                 <span class="mono tmeta">released {e.data.first_release.slice(0, 4)} · added {fmtDate(e.data.added)}{e.data.status === 'draft' && ' · DRAFT'}</span>
               </li>
             ))}
@@ -108,6 +120,8 @@ const DEV = import.meta.env.DEV;
     count: (a, b) => Number(b.dataset.count) - Number(a.dataset.count) || by.name(a, b),
     recent: (a, b) => b.dataset.last!.localeCompare(a.dataset.last!) || by.name(a, b),
     stale: (a, b) => a.dataset.last!.localeCompare(b.dataset.last!) || by.name(a, b),
+    fringe: (a, b) => Number(a.dataset.scene) - Number(b.dataset.scene) || Number(b.dataset.count) - Number(a.dataset.count) || by.name(a, b),
+    mainstream: (a, b) => Number(b.dataset.scene) - Number(a.dataset.scene) || Number(b.dataset.count) - Number(a.dataset.count) || by.name(a, b),
     founded: (a, b) => Number(a.dataset.founded) - Number(b.dataset.founded) || by.name(a, b),
   };
   const kindBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-kind]')].filter((b) => b.tagName === 'BUTTON');
@@ -117,10 +131,17 @@ const DEV = import.meta.env.DEV;
     kindBtns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.kind === kind)));
     render();
   }));
+  const sceneBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-scene-f]')];
+  let scene = '';
+  sceneBtns.forEach((b) => b.addEventListener('click', () => {
+    scene = scene === b.dataset.sceneF ? '' : b.dataset.sceneF!;
+    sceneBtns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.sceneF === scene)));
+    render();
+  }));
   function render() {
     const q = find.value.trim().toLowerCase();
     let shown = 0;
-    for (const r of rows) { r.hidden = (!!q && !r.dataset.name!.includes(q)) || (!!kind && r.dataset.kind !== kind); if (!r.hidden) shown++; }
+    for (const r of rows) { r.hidden = (!!q && !r.dataset.name!.includes(q)) || (!!kind && r.dataset.kind !== kind) || (!!scene && r.dataset.scene !== scene); if (!r.hidden) shown++; }
     [...rows].sort(by[sort.value] ?? by.name).forEach((r) => list.appendChild(r));
     none.hidden = shown > 0;
   }
@@ -149,7 +170,10 @@ const DEV = import.meta.env.DEV;
   .kinds button[aria-pressed='true'] { opacity: 1; }
   .kinds button[data-kind=''][aria-pressed='true'] { color: var(--text-hi); background: var(--hover); }
   .kinds .mono { margin-left: 5px; font-size: 10px; opacity: .7; }
-  .head, summary { display: grid; grid-template-columns: minmax(0, 1fr) 110px 80px 60px 120px; gap: 16px; align-items: center; }
+  .kinds .klbl { margin: 0 6px 0 0; align-self: center; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); opacity: 1; }
+  .kinds:has([data-scene-f][aria-pressed='true']) button[data-scene-f][aria-pressed='false'] { opacity: .4; }
+  .scale :global(.scene) { margin: 0; }
+  .head, summary { display: grid; grid-template-columns: minmax(0, 1fr) 120px 110px 80px 60px 120px; gap: 16px; align-items: center; }
   .head { padding: 0 0 8px 22px; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); border-bottom: 1px solid var(--hair); }
   .dev { border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
   .dev:target summary .name { color: var(--text-hi); }
@@ -172,7 +196,7 @@ const DEV = import.meta.env.DEV;
   .filter { font-size: 13px; color: var(--text-2); }
   .filter:hover { color: var(--text-hi); }
   ul { list-style: none; margin: 0; padding: 0; }
-  li { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr) auto; gap: 4px 16px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--hair); font-size: 14px; }
+  li { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr) auto auto; gap: 4px 16px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--hair); font-size: 14px; }
   li a { color: var(--text); }
   li a:hover { color: var(--text-hi); }
   .where { color: var(--text-3); font-size: 13px; }
@@ -183,7 +207,9 @@ const DEV = import.meta.env.DEV;
     .head { display: none; }
     summary { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; column-gap: 12px; }
     .yr, .n, .date { grid-column: 1 / -1; display: inline; }
+    .scale { order: 5; }
     .yr, .n { display: none; }
+    .scale { grid-column: 1 / -1; }
     .lbl { display: inline; }
     li { grid-template-columns: 1fr; }
     .tmeta { white-space: normal; }

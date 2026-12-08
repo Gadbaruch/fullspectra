@@ -7,7 +7,7 @@ const col = GRAD.scene[n];
 ---
 <span class:list={['scene', { 'scene--big': big }]} style={`--a:${col}`} title={`${SCENE_LABELS[n]}: ${SCENE_DESC[n]}`}>
   <span class="bars" aria-hidden="true">{SCENE_LABELS.map((_, i) => <i class:list={{ on: i <= n }} style={`height:${3 + i * 2}px`}></i>)}</span>
-  <span class="lab">{SCENE_LABELS[n]}</span>
+  <span class="scene-lab">{SCENE_LABELS[n]}</span>
 </span>
 <style>
   .scene { display: inline-flex; align-items: flex-end; gap: 7px; margin-top: 6px; font-size: 12px; color: var(--text-2b); }

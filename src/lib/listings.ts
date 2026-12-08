@@ -102,15 +102,24 @@ function devSince(slug: string): number | undefined {
  */
 export function sceneOf(d: Listing['data']): number {
   const slug = devSlug(d.developer);
+  const use = d.industry_use.toLowerCase();
+  const n = makerScene(slug);
+  if (use === 'staple') return 4;
+  if (use.startsWith('used by')) return n === 3 ? 4 : Math.max(sizeScene(slug), 1);
+  return n;
+}
+
+/** Where a developer sits on the scale by who they are, before any one tool's use: size or kind,
+ *  and a young or volunteer-run open-source small team counts as fringe. */
+export function makerScene(slug: string): number {
+  const n = sizeScene(slug);
+  return n <= 1 && (isYoung(slug) || devCache.get(slug)?.kind === 'open-source') ? 0 : n;
+}
+function sizeScene(slug: string): number {
   const dev = devCache.get(slug);
   const bySize = { solo: 0, small: 1, medium: 2, large: 3 } as const;
   const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
-  let n: number = dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
-  const use = d.industry_use.toLowerCase();
-  if (use === 'staple') return 4;
-  if (use.startsWith('used by')) return n === 3 ? 4 : Math.max(n, 1);
-  if (n <= 1 && (isYoung(slug) || dev?.kind === 'open-source')) n = 0;
-  return n;
+  return dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
 }
 const isYoung = (slug: string) => (devSince(slug) ?? 0) >= THIS_YEAR - YOUNG_YEARS;
 
