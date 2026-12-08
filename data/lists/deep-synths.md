@@ -18,6 +18,8 @@ sections:
         why: "Starts empty: add as many generators (wavetable, analogue, sample, granular), modulators and effects as a patch needs, with audio-rate FM between them."
       - tool: surge-xt
         why: "Free and open source: two layers of three oscillators from 12 types, 12 LFOs with MSEGs, MPE and microtuning, and 2,800+ patches to take apart."
+      - tool: minimal-audio-current
+        why: "Two wavetable oscillators with spectral warping, a granular engine, a time-stretching sampler and a sub, under two morphing filters and nine modulators."
   - heading: Modular-style
     picks:
       - tool: u-he-zebra-legacy

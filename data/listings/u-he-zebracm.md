@@ -21,7 +21,7 @@ last_update_note: "v1.1.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "A free, fixed-layout cut of Zebra2."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current]
   - text: "Two wavetable oscillators with a spectral filter."
     vs: *peers
 keywords:
@@ -107,3 +107,4 @@ A stripped-down, free Zebra2 made for Computer Music magazine: two wavetable osc
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).

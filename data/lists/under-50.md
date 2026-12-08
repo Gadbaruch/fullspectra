@@ -44,4 +44,6 @@ sections:
         why: "Play full chords from single keys, then run them through an eight-lane pattern arpeggiator. One note in, a progression out."
       - tool: xfer-lfo-tool
         why: "Draw a curve and it shapes volume, filter or pan in time with the track. Best known for sidechain-style pumping without routing a kick."
+      - tool: minimal-audio-ripple-phaser
+        why: "A phaser with seven modes and up to 24 notches you drag on a spectrum display, moved by a morphing LFO with stereo offset."
 ---

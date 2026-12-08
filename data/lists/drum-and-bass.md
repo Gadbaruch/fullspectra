@@ -32,6 +32,8 @@ sections:
         why: "Free, one knob, and a fixture of electronic bass: pushes detail up and peaks down for that hyped, in-your-face sound."
       - tool: native-instruments-transient-master
         why: "Three knobs to push the attack of a break forward or pull back its room. Quick punch for chopped drums."
+      - tool: minimal-audio-rift
+        why: "Distortion with a multi-band crossover, a feedback module tuned to notes and drag-and-drop modulation, for basses that move."
   - heading: Space
     picks:
       - tool: valhalla-supermassive
