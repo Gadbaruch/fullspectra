@@ -189,3 +189,7 @@ Gad's notes after testing the branch.
 - One number can't describe a product sold at several prices (FabFilter Pro-Q: desktop $199, iPad $29.99). New optional `prices` list: one row per edition or platform build, with its own $ / € and optional platforms. The build derives the headline price (cheapest row) and "From".
 - Listing page: a small price table. Rows: "From <cheapest>" with the cheapest row's label under it. With Runs on set, the price filter, the price sort and that label use the cheapest row on the chosen platforms. The public JSON feed and llms-full.txt carry the options.
 - `price_from` stays for listings not converted yet. Converted first: Pro-Q, Ableton Live, Mixcraft.
+
+## 2026-12-08 — Curated lists, and new listings are checked against them (Gad)
+- `/lists/` holds curated lists (`data/lists/*.md`, frontmatter only): a premise, how we picked, and sections of picks (listing slug + one-line reason). Prices, level and sales come from the listing; a pick with no published listing fails the build. 50 lists in seven themes; list pages have the shelf filter column.
+- The listing skill gained **Step 6b**: before publishing, check every list and add the new tool where it genuinely fits (8–14 picks per list, facts from the listing only, update stated counts, same commit). New lists are not created by the listing flow.

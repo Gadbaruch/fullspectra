@@ -219,10 +219,20 @@ url: <developer link; for free/freemium, the page where the free version is visi
 - <date> created and published by agent from link sent by <curator>
 ```
 
+## Step 6b — Lists: does it belong in one?
+_Since 8 Dec 2026 (Gad): every new listing is checked against the curated lists at /lists/._
+- The lists are `data/lists/*.md` (frontmatter only: `title`, `group`, `premise`, `how_picked`, `sections` of `picks`, each a listing `tool` slug and a one-line `why`). Read every list's title, premise and how_picked, plus its section headings, before publishing.
+- Add the new tool to a list only if it genuinely fits the premise and the how_picked rule (e.g. "$50 or less" needs `0 < price_usd <= 50`; "A complete studio for €0" needs a real free version; "Studio staples" needs `industry_use: staple` and a sourced "used by"). Put it in the section where it fits; add a section only if none does. Several lists can take the same tool, but keep any one tool to about five lists.
+- The `why`: one line, max 220 characters, about why it fits *that* list. Facts only from the listing; no praise, no prices (except "free"), people only from its sourced `used_by` (say so when the source is the developer).
+- Keep each list at **8–14 picks**. If a list is full, add the new tool only if it fits better than an existing pick, and replace that pick (note which in the commit message).
+- If the new tool changes a count the premise or how_picked states ("Four are free", "most are free"), update that text.
+- Set the list's `updated` to today. Commit list changes with the listing (same commit), and mention them in the report line: `<name> — <shelf> — <link> · added to: <list titles>`.
+- Don't create new lists here. If a tool shows a gap (a list idea with no home), note it in the report for Gad.
+
 ## Step 7 — Publish (no approval step)
 _Since 7 Dec 2026 (Gad): Claude publishes listings directly; there is no approval step._
 - Before publishing, check the hard rules yourself: official links only, no single-host add-ons, "used by" only with a source you read, images from an official origin when one exists (otherwise any public source, credited), with `source` recorded, AI model licence shown. If a listing fails a hard rule you can't fix, don't publish it: set `status: rejected` with the reason in History.
-- Set `status: approved`, `approved_by: [claude]`, `approved_on` and `added` to today, run `npm run build` (it fails on invalid listings), commit and push to `main`, which deploys.
+- Set `status: approved`, `approved_by: [claude]`, `approved_on` and `added` to today, make the list changes from Step 6b, run `npm run build` (it fails on invalid listings), commit and push to `main`, which deploys.
 - Judgement calls (keywords, difficulty, category, risk label) are yours. Note anything uncertain in *Missing / to check*; it doesn't block publishing. Pending keywords outside the Feels list may be added to the shared list in `data/taxonomy.json` when they're clearly needed; log it in DECISIONS.md.
 - Report to Gad afterwards with one line per listing (name, shelf, link), not a review card.
 
