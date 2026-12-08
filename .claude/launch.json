@@ -21,6 +21,20 @@
         "4322"
       ],
       "port": 4322
+    },
+    {
+      "name": "fullspectra-worktree",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "/Users/gadbaruchhinkis/Documents/Projects/FullSpectra/.claude/worktrees/ux-review-fixes",
+        "--",
+        "--port",
+        "4330"
+      ],
+      "port": 4330
     }
   ]
 }
