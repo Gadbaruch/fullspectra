@@ -134,7 +134,7 @@ This is a status, not a keyword. It never counts as a quality word, and it never
 6. Keep **3–6 keywords**, ranked, each with a one-phrase reason.
 
 ## Step 6 — Write the listing
-**Differentiators (schema v13).** Before writing, read every live listing on the same shelf (same `category` path). Then write 2–4 one-sentence `differentiators`, each saying what sets this tool apart from those peers: a concrete feature, workflow, platform, price model or sound. Never a quality claim. Say "the only…" or "unlike the others here…" only when you've checked every peer; otherwise state the trait plainly. Put the checked peers' slugs in `vs`. A trait the whole shelf shares doesn't count. If the tool is the first on its shelf, compare with the closest shelf and say so in History.
+**Differentiators (schema v13).** Before writing, read every live listing on the same shelf (same `category` path). Then write 2–4 one-sentence `differentiators`, each saying what sets this tool apart from those peers: a concrete feature, workflow, platform, price model or sound. Never a quality claim. Say "the only…" or "unlike the others here…" only when you've checked every peer; otherwise state the trait plainly. Put the checked peers' slugs in `vs`. A trait the whole shelf shares doesn't count. If the tool is the first on its shelf, compare with the closest shelf and say so in History. **Then re-check the peers:** a new tool on a shelf can make an existing listing's "the only…" claim untrue. Read each peer's differentiators against the new tool; where one still holds, add the new slug to that peer's `vs`, and where one no longer holds, rewrite it. Add a History line to each peer. The build warns "not checked against new shelf peers" until this is done.
 
 Write a summary in your own words. The summary says what it is, how it works and who it's for; comparisons belong in differentiators, not the summary. No more than one short quoted line (under 15 words) per source, and never copy reviews or posts.
 
@@ -185,13 +185,6 @@ url: <developer link>
 ## Community
 - Reddit: <overall sentiment in our words> — <thread URLs>
 - Instagram / TikTok: <official account, notable creator posts, or nothing found>
-
-## Community links
-- Discord (official/unofficial): <URL or none found> — <where the link came from>
-- Forum: <URL or none found>
-- Subreddit: <URL or none found>
-- Other (Facebook group, GitHub Discussions, Slack…): <URL or none found>
-- Official channels: <YouTube · Instagram · TikTok · X · …>
 
 ## Community links
 - Discord (official/unofficial): <URL or none found> — <where the link came from>

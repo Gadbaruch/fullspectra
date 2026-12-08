@@ -21,7 +21,7 @@ last_update_note: "v1.2.1 (R282) per Output Help Center (current versions list, 
 added: 2026-12-07
 differentiators:
   - text: "Rebuilds any track as grain clouds, stutters or pitched grain delays from a circular XY pad."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
   - text: "Granular textures without loading samples into a synth."
     vs: *peers
 keywords:
@@ -157,3 +157,4 @@ A granular effect plugin: put it on any track and it breaks the audio into grain
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/spectral-granular: Output calls it a 'Granular FX Plugin' (product page and shop section 'Output FX Plugins')
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
