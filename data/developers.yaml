@@ -65,6 +65,14 @@ adptr-audio:
   about: Plugin developer; sold through Plugin Alliance and its own site.
   checked: false
 
+air-music-technology:
+  name: AIR Music Technology
+  site: https://www.airmusictech.com/
+  kind: company
+  about: inMusic's plug-in maker, behind Hybrid, Vacuum, Loom and the instruments bundled with Pro Tools.
+  checked: false
+  source: https://www.airmusictech.com/
+
 alex-mclean-and-tidalcycles-contributors:
   name: Alex McLean and TidalCycles contributors
   site: https://tidalcycles.org/

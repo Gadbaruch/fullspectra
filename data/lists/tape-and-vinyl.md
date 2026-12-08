@@ -16,6 +16,8 @@ sections:
         why: "A rare 1/4-inch reel-to-reel machine, developed with Eddie Kramer: speed, bias, flux, noise, wow and flutter, and tape slap delay."
       - tool: chow-tape-model
         why: "Free and open source: a physical model of a reel-to-reel machine with drive, bias, tape speed, wow, flutter and worn-tape degradation."
+      - tool: ik-multimedia-tape-machine-80
+        why: "Models the Studer A80 MkII two-inch multitrack, with four tape formulas, 15 or 30 ips and record bias to set how the tape responds."
   - heading: Wobble and warble
     picks:
       - tool: baby-audio-pitch-drift

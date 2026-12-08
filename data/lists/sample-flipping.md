@@ -10,6 +10,8 @@ sections:
     picks:
       - tool: demucs
         why: "Free and open source: splits a finished mix into drums, bass, vocals and the rest (six stems in one version), so you can sample just the part you want."
+      - tool: zplane-peel
+        why: "Draw a box around a sound on a map of frequency against stereo position to solo, mute or route it: one part lifted from a sample without AI separation."
   - heading: Chop it
     picks:
       - tool: koala-sampler

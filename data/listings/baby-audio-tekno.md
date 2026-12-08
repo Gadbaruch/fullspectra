@@ -21,7 +21,7 @@ last_update_note: "iOS v1.2 (App Store, 21 May 2026); desktop v1.1 added the seq
 added: 2026-12-07
 differentiators:
   - text: "18 analog-modelled drum engines and no samples at all."
-    vs: &peers [unfiltered-audio-battalion, roland-tr-808, roland-tr-909, d16-group-punchbox-2, roland-tr-606]
+    vs: &peers [unfiltered-audio-battalion, roland-tr-808, roland-tr-909, d16-group-punchbox-2, roland-tr-606, rob-papen-punch-2]
   - text: "A generative sequencer, and drag hits straight into your DAW."
     vs: *peers
 keywords:
@@ -141,3 +141,4 @@ A drum synthesizer with 18 analog-modelled engines (kicks, snares, claps, hats, 
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).

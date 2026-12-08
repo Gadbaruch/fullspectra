@@ -30,6 +30,8 @@ sections:
         why: "Granular and spectral engines for slow, shifting pads from any sample you load."
       - tool: spitfire-audio-eric-whitacre-eternity
         why: "Eric Whitacre's electronic rig: a Soma Lyra-8, analogue synths, a felt piano and granular choir, with pads and drones that morph."
+      - tool: korg-wavestation
+        why: "Wave sequences step through chains of PCM waves and cross-fade between them, so one held chord keeps changing."
   - heading: Very big spaces
     picks:
       - tool: valhalla-supermassive

@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "KORG's own model of its 1981 Polysix, built with its component modelling (CMT)."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, cherry-audio-memorymode-2, cherry-audio-quadra, fabfilter-one, fabfilter-twin, gforce-axxess, gforce-novation-bass-station, gforce-oberheim-matrix-12, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-sem, gforce-oberheim-tvs-pro, korg-arp-odyssey, korg-microkorg, korg-multi-poly-native, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-sh-101, roland-system-8, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, cherry-audio-memorymode-2, cherry-audio-quadra, fabfilter-one, fabfilter-twin, gforce-axxess, gforce-novation-bass-station, gforce-oberheim-matrix-12, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-sem, gforce-oberheim-tvs-pro, korg-arp-odyssey, korg-microkorg, korg-multi-poly-native, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-sh-101, roland-system-8, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-juno-106]
   - text: "Built-in chorus, phaser and ensemble that gave the original its wide strings and pads."
     vs: *peers
   - text: "Adds 32-voice polyphony, unison up to 16 voices, an arpeggiator, MIDI clock sync and two extra multi-effects."
@@ -83,3 +83,4 @@ KORG's software model of its 1981 Polysix, a six-voice analog polysynth known fo
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Analog-style: a KORG analog polysynth emulation.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-106); still hold, `vs` updated (Claude).

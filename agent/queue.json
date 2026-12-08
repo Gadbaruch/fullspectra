@@ -1138,8 +1138,9 @@
     "https://www.gearnews.com/peel-stems-2-zplane-studio/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "zplane-peel"
   },
   {
    "name": "PEEL STEMS 2",
@@ -1242,8 +1243,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-t-racks-tape-machine-collection"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "ik-multimedia-tape-machine-80"
   },
   {
    "name": "Tape Machine 99",
@@ -1256,8 +1258,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-t-racks-tape-machine-collection"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "ik-multimedia-tape-machine-99"
   },
   {
    "name": "Tape Machine 24",
@@ -1270,8 +1273,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-t-racks-tape-machine-collection"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "ik-multimedia-tape-machine-24"
   },
   {
    "name": "Tape Machine 440",
@@ -1284,8 +1288,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-t-racks-tape-machine-collection"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "ik-multimedia-tape-machine-440"
   },
   {
    "name": "TR-606",
@@ -1313,8 +1318,9 @@
     "https://www.gearnews.com/new-updates-of-the-roland-cloud-jupiter-4-jupiter-8-and-juno-106/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "roland-juno-106"
   },
   {
    "name": "M-Tron Mk II",
@@ -1371,8 +1377,9 @@
     "https://www.soundonsound.com/reviews/sounds-ok-dreamwaves-korg-wavestation-sound-cards"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "korg-wavestation"
   },
   {
    "name": "Prophecy",
@@ -1385,8 +1392,9 @@
     "https://www.synthtopia.com/content/2021/10/23/patch-base-synth-editor-updated-to-support-korg-prophecy/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "korg-prophecy"
   },
   {
    "name": "DJ.STUDIO Studio Edition",
@@ -1428,8 +1436,9 @@
     "https://www.musicradar.com/reviews/air-music-technology-loom-ii"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "air-music-technology-loom-ii"
   },
   {
    "name": "Punch 2",
@@ -1442,8 +1451,9 @@
     "https://www.synthtopia.com/content/2013/12/19/rob-papen-brings-his-punch-to-reason/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "rob-papen-punch-2"
   },
   {
    "name": "JUNO-60 CHORUS",

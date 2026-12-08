@@ -28,6 +28,8 @@ sections:
         why: "Three oscillator channels, each chaining two hybrid modules, shaped by long multi-point envelopes and a granular effect. Built for evolving pads and strange textures."
       - tool: unfiltered-audio-lion
         why: "Two oscillators with 26 modes each, from FM to microsound, plus experimental mixing modes, 16 filter shapes and BYOME's 40-plus effects."
+      - tool: air-music-technology-loom-ii
+        why: "Builds sounds from up to 512 sine partials shaped by up to 10 of 34 spectral modules, with a Morph Pad that moves between a patch's variations."
   - heading: Deep classics
     picks:
       - tool: arturia-matrix-12-v

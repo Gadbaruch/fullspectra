@@ -27,7 +27,7 @@ keywords:
     why: "Frozen and shifted spectra give washed, ambient textures."
 differentiators:
   - text: "Works on thousands of frequency bins: up to three of 36 spectral effects on different bands."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, soundtoys-crystallizer, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, minimal-audio-lucid]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, soundtoys-crystallizer, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, minimal-audio-lucid, zplane-peel]
   - text: "Six modulators including a 16-step sequencer."
     vs: *peers
 tags: [experimental]
@@ -137,3 +137,4 @@ A spectral effects processor: it splits audio into thousands of frequency bins a
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
