@@ -237,8 +237,10 @@
     "https://www.attackmagazine.com/news/get-uvi-falcon-19-expansions-for-80-off/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "ARP 2600",
@@ -251,8 +253,10 @@
     "https://www.gearnews.com/first-look-review-korg-arp-2600-m/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "X-Stream",
@@ -265,8 +269,10 @@
     "https://cdm.link/free-spectral-synth-from-steinberg-x-stream/"
    ],
    "score": 7,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "XILS 3",
@@ -279,8 +285,10 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "XILS 505",
@@ -293,8 +301,10 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "ARC X",
@@ -307,8 +317,10 @@
     "https://www.gearnews.com/arc-on-ear-ik-multimedia-studio/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Kaoss Pad",
@@ -321,8 +333,10 @@
     "https://www.synthtopia.com/content/2026/01/16/korg-kaoss-pad-v-brings-back-the-popular-touch-controlled-sampling-effects-box/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Novation Bass Station",
@@ -335,8 +349,10 @@
     "https://cdm.link/novation-bass-station-documentary/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "PS-3300",
@@ -349,8 +365,10 @@
     "https://www.synthtopia.com/content/2025/10/28/korg-collection-6-adds-trinity-ps-3300-sgx-2-virtual-instruments/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Tonal Balance Control 3",
@@ -363,8 +381,10 @@
     "https://www.musicradar.com/music-tech/izotopes-tonal-balance-control-3-captures-audio-directly-from-spotify-youtube-and-your-daw-timeline-for-fast-and-intuitive-referencing"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "JUNO-60",
@@ -377,8 +397,10 @@
     "https://www.musicradar.com/music-tech/behringer-officially-releases-its-supercharged-roland-juno-60-clone-the-jn-80"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "SynthMaster 3",
@@ -391,8 +413,10 @@
     "https://www.musicradar.com/music-tech/kv331-audio-is-giving-away-synthmaster-one-for-free-until-january-4"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "TR-909",
@@ -405,8 +429,10 @@
     "https://www.synthtopia.com/content/2026/02/20/roland-tr-909-vs-tr-1000-head-to-head-comparison/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Skew v2",
@@ -419,8 +445,10 @@
     "https://cdm.link/sinevibes-skew-2-free/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "PunchBox 2",
@@ -433,8 +461,10 @@
     "https://www.attackmagazine.com/news/d16-group-releases-punchbox-2/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Streichfett",
@@ -699,8 +729,10 @@
     "https://www.attackmagazine.com/news/xils-lab-launches-memorytone-software-synthesiser/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "SynthMaster 2",
@@ -713,8 +745,10 @@
     "https://www.gearnews.com/kv331-audio-synthmaster-2-deal/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "ARP ODYSSEY",
@@ -727,8 +761,10 @@
     "https://www.soundonsound.com/news/korg-launch-arp-odyssey-fs-kit"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Stutter Edit 2",
@@ -741,8 +777,10 @@
     "https://www.attackmagazine.com/news/izotope-stutter-edit-2-redesigned-with-more-effects-new-ui/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Oberheim SEM",
@@ -755,8 +793,10 @@
     "https://www.soundonsound.com/news/gforce-release-oberheim-sem"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "Web scraping music magazines",
+   "claimed_at": "2026-12-08T11:50:43+01:00"
   },
   {
    "name": "Padshop 2",
