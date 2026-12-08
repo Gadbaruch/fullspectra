@@ -1,0 +1,78 @@
+---
+// One curated list: premise, how we picked, then the picks in short sections with one reason each.
+// Prices, levels and sales come from the listings, so they stay current.
+import Base from '../../layouts/Base.astro';
+import ListPick from '../../components/ListPick.astro';
+import { getLists, listHref } from '../../lib/lists';
+import { fmtDate } from '../../lib/listings';
+import { href } from '../../lib/taxonomy';
+
+export async function getStaticPaths() {
+  const lists = await getLists();
+  return lists.map((l) => ({ params: { slug: l.slug }, props: { list: l, others: lists.filter((x) => x.slug !== l.slug) } }));
+}
+const { list, others } = Astro.props;
+const d = list.data;
+let n = 0;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: d.title,
+  description: d.premise,
+  itemListElement: list.items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.data.name, url: new URL(href.tool(e.data.slug), Astro.site).toString() })),
+};
+---
+<Base title={d.title} description={`${d.premise} ${list.items.length} tools, each with the reason it's here.`} jsonLd={jsonLd} showTree={false}>
+  <nav aria-label="Path" class="path"><ol><li><a class="crumb" href="/lists/">LISTS</a><span aria-hidden="true">/</span></li></ol></nav>
+  <header class="lhead">
+    <h1>{d.title}</h1>
+    <p class="premise">{d.premise}</p>
+    <p class="how"><span class="sec">HOW WE PICKED</span>{d.how_picked}</p>
+    <p class="lmeta mono">{list.items.length} TOOLS · UPDATED {fmtDate(d.updated).toUpperCase()}{d.status === 'draft' && ' · DRAFT'}</p>
+  </header>
+
+  {list.sections.map((s) => (
+    <section class="lsec">
+      <h2 class="sec">{s.heading.toUpperCase()}</h2>
+      <ol class="picks">
+        {s.picks.map((p) => <ListPick item={p.item} why={p.why} n={++n} />)}
+      </ol>
+    </section>
+  ))}
+
+  <p class="note">Prices are list prices from each tool's page, with current sales where we've found one. Missing something? <a href="/suggest/">Suggest a tool</a>.</p>
+
+  {others.length > 0 && (
+    <aside class="more">
+      <h2 class="sec">MORE LISTS</h2>
+      <ul>{others.map((o) => <li><a href={listHref(o.slug)}>{o.data.title}</a><span class="mono">{o.items.length}</span></li>)}</ul>
+    </aside>
+  )}
+</Base>
+<style>
+  .path ol { list-style: none; margin: 0 0 8px; padding: 0; display: flex; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; }
+  .path li { display: flex; gap: 8px; }
+  .path span { color: var(--muted-2); }
+  .lhead { max-width: 760px; margin-bottom: 30px; }
+  h1 { margin: 0; font-weight: 200; font-size: 30px; letter-spacing: -.3px; line-height: 1.2; }
+  .premise { margin: 12px 0 0; font-size: 17px; line-height: 1.55; color: var(--text); font-weight: 300; }
+  .how { margin: 16px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--text-2b); }
+  .how .sec { display: block; margin-bottom: 4px; }
+  .lmeta { margin: 14px 0 0; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
+  .lsec { margin-top: 30px; }
+  .lsec h2 { margin: 0 0 2px; font-weight: 400; }
+  .picks { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hair); }
+  .note { margin: 28px 0 0; font-size: 13px; color: var(--text-3b); }
+  .note a { color: var(--text-2b); }
+  .more { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hair); }
+  .more h2 { font-weight: 400; }
+  .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .more li { display: flex; gap: 10px; align-items: baseline; }
+  .more a { color: var(--text); text-decoration: none; font-size: 16px; font-weight: 300; }
+  .more a:hover { color: var(--text-hi); }
+  .more .mono { font-size: 10px; color: var(--text-4); }
+  @media (max-width: 860px) {
+    h1 { font-size: 25px; }
+    .premise { font-size: 16px; }
+  }
+</style>

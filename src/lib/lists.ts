@@ -1,0 +1,28 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { getListings, type Listing } from './listings';
+
+export type List = CollectionEntry<'lists'>;
+export type ResolvedList = { slug: string; data: List['data']; sections: { heading: string; picks: { item: Listing; why: string }[] }[]; items: Listing[] };
+
+export const listHref = (slug: string) => `/lists/${slug}/`;
+
+/** Approved lists (plus drafts in `astro dev`), each pick resolved to its listing. A pick whose
+ *  listing doesn't exist (or isn't published) fails the build rather than leaving a dead link. */
+export async function getLists(): Promise<ResolvedList[]> {
+  const [lists, listings] = await Promise.all([getCollection('lists'), getListings()]);
+  const bySlug = new Map(listings.map((e) => [e.data.slug, e]));
+  return lists
+    .filter((l) => l.data.status === 'approved' || import.meta.env.DEV)
+    .map((l) => {
+      const sections = l.data.sections.map((s) => ({
+        heading: s.heading,
+        picks: s.picks.map((p) => {
+          const item = bySlug.get(p.tool);
+          if (!item) throw new Error(`lists/${l.id}: no published listing "${p.tool}"`);
+          return { item, why: p.why };
+        }),
+      }));
+      return { slug: l.id, data: l.data, sections, items: sections.flatMap((s) => s.picks.map((p) => p.item)) };
+    })
+    .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime() || a.data.title.localeCompare(b.data.title));
+}

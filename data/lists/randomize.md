@@ -1,0 +1,36 @@
+---
+title: "Roll the dice: tools that randomise for you"
+status: approved
+premise: "For when you already know what you'd do next, and that's the problem."
+how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
+updated: 2026-12-08
+sections:
+  - heading: Start free
+    picks:
+      - tool: baby-audio-magic-dice
+        why: "One button that rolls a new chain of delay, reverb and modulation. The fastest way to try this way of working."
+      - tool: u-he-protoverb
+        why: "A reverb with two randomise buttons and a shareable code for every result. Rooms you'd never dial in yourself."
+      - tool: stochas
+        why: "A step sequencer where every note has a chance of playing, and of landing early, late, loud or soft. Drives any instrument over MIDI."
+  - heading: Rhythms and lines
+    picks:
+      - tool: patterning-3
+        why: "A circular drum machine with probability per step and loops of different lengths, so patterns keep shifting against each other."
+      - tool: roland-tb-303
+        why: "Roland's own 303 with a pattern randomiser. Acid lines you didn't write, on the sound they were made for."
+      - tool: baby-audio-tekno
+        why: "A drum synth with no samples and a built-in generative sequencer: design the hits, then let it write the groove."
+  - heading: New sounds
+    picks:
+      - tool: baby-audio-atoms
+        why: "A physical-modelling synth with six main controls and a randomiser that hands you new patches on demand. Few controls means each result is easy to tweak."
+      - tool: unfiltered-audio-lion
+        why: "A deep synth with 26 oscillator modes and 40+ effects. The randomiser is the quickest way through all of that."
+  - heading: Effect chains
+    picks:
+      - tool: baby-audio-spaced-out
+        why: "The full version of the engine behind Magic Dice: roll a chain, then open it up and edit everything."
+      - tool: waves-berzerk-distortion
+        why: "Ten distortion shapes plus feedback, and a 'Go Berzerk!' button that randomises the lot."
+---

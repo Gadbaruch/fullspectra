@@ -143,4 +143,23 @@ const developers = defineCollection({
   }),
 });
 
-export const collections = { listings, developers };
+/** Curated lists ("Weird effects to break your sound"): data/lists/*.md, frontmatter only. Each pick's
+ *  `tool` is a listing slug; /lists/[slug] fails the build if one doesn't exist. Prices come from the listing. */
+const lists = defineCollection({
+  loader: glob({ base: './data/lists', pattern: '*.md' }),
+  schema: z.object({
+    title: z.string().min(1),
+    status: z.enum(['draft', 'approved']),
+    premise: z.string().min(1),
+    how_picked: z.string().min(1),
+    updated: z.coerce.date(),
+    sections: z
+      .array(z.object({
+        heading: z.string().min(1),
+        picks: z.array(z.object({ tool: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/), why: z.string().min(1).max(260) })).min(1),
+      }))
+      .min(1),
+  }),
+});
+
+export const collections = { listings, developers, lists };

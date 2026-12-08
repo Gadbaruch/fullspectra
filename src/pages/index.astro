@@ -6,7 +6,9 @@ import ShelfList from '../components/ShelfList.astro';
 import ComingSoon from '../components/ComingSoon.astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, under, topThree, countLabel } from '../lib/listings';
+import { getLists, listHref } from '../lib/lists';
 const all = await getListings();
+const lists = await getLists();
 const total = all.length;
 const full = categories.filter((c) => under(all, c).length > 0);
 const empty = categories.filter((c) => under(all, c).length === 0);
@@ -23,4 +25,23 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
     </div>
     <ComingSoon items={empty.map((c) => ({ name: c.name, url: href.category(c) }))} />
   </ShelfList>
+  {lists.length > 0 && (
+    <section class="home-lists" aria-labelledby="home-lists-h">
+      <div class="home-lists-top"><h2 class="sec" id="home-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL LISTS →</a></div>
+      <ul>{lists.slice(0, 6).map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a><span class="mono">{l.items.length} TOOLS</span></li>)}</ul>
+    </section>
+  )}
 </Base>
+<style>
+  .home-lists { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--hair); }
+  .home-lists-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .home-lists h2 { margin: 0; font-weight: 400; }
+  .all { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); text-decoration: none; }
+  .all:hover { color: var(--text-hi); }
+  .home-lists ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; }
+  .home-lists li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+  .home-lists li a { color: var(--text); text-decoration: none; font-size: 16px; font-weight: 300; }
+  .home-lists li a:hover { color: var(--text-hi); }
+  .home-lists li .mono { flex: none; font-size: 10px; letter-spacing: 1px; color: var(--text-4); }
+  @media (max-width: 720px) { .home-lists ul { grid-template-columns: 1fr; } }
+</style>

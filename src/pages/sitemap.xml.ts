@@ -1,11 +1,13 @@
 import type { APIRoute } from 'astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, keywordIndex } from '../lib/listings';
+import { getLists, listHref } from '../lib/lists';
 
 export const GET: APIRoute = async ({ site }) => {
   const all = (await getListings()).filter((e) => !e.data.fixture);
+  const lists = await getLists();
   const paths = [
-    '/', '/feels/', '/developers/', '/suggest/', '/report/',
+    '/', '/feels/', '/lists/', ...lists.map((l) => listHref(l.slug)), '/developers/', '/suggest/', '/report/',
     ...categories.flatMap((c) => [href.category(c), ...c.shelves.flatMap((s) => [href.shelf(c, s), ...s.sub_shelves.map((x) => href.sub(c, s, x))])]),
     ...all.map((e) => href.tool(e.data.slug)),
     ...[...keywordIndex(all).keys()].map((k) => `/feels/${k}/`),

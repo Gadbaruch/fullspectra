@@ -1,0 +1,38 @@
+---
+title: Weird effects to break your sound
+status: approved
+premise: "For when the usual EQ, compressor and reverb chain makes everything sound like everything else."
+how_picked: "Each one changes what a sound is, not just how polished it is. No two do the same job, two are free, and they run from one button to a deep rabbit hole."
+updated: 2026-12-08
+sections:
+  - heading: Start free
+    picks:
+      - tool: baby-audio-magic-dice
+        why: "One button. Each click rolls a new chain of delay, reverb and modulation. For when you don't want to decide anything."
+      - tool: paulxstretch
+        why: "Stretches a few seconds of audio into minutes or hours of slowly shifting sound, then reshapes it spectrally. Turns a vocal into an ambient bed."
+  - heading: Time and grains
+    picks:
+      - tool: unfiltered-audio-sandman-pro
+        why: "A delay that can freeze its buffer and turn the frozen audio into loops and grains you can re-pitch, reverse and crush."
+      - tool: baby-audio-hyperwarp
+        why: "Draw speed changes, stutters and reverses on a graph and the audio follows. Tape stops and half-time drops without editing."
+      - tool: output-portal
+        why: "Breaks any track into grains and rebuilds it as clouds, stutters or pitched grain delays from one XY pad. The easiest way into granular."
+      - tool: soundtoys-crystallizer
+        why: "Reversed, pitch-shifted slices fed back into themselves, based on the Eventide H3000 'Crystal Echoes' sound. Icy, shimmering, a bit glitchy by design."
+  - heading: Pitch and spectrum
+    picks:
+      - tool: unfiltered-audio-specops
+        why: "Works on thousands of frequency bands at once: freeze, shift and smear different parts of a sound separately."
+      - tool: unfiltered-audio-fault
+        why: "Stereo pitch shifters with FM and LFOs. Subtle doubling at one end, unrecognisable at the other."
+  - heading: Distortion
+    picks:
+      - tool: izotope-trash
+        why: "Blends two of 60 distortion curves, then runs them through 600+ impulse responses. Distortion that also changes the space and body of a sound."
+  - heading: Build your own
+    picks:
+      - tool: unfiltered-audio-byome
+        why: "40 effect modules you chain in any order and modulate. If you outgrow everything above, this is where you make your own weird."
+---
