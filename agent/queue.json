@@ -2770,10 +2770,9 @@
     "https://www.synthtopia.com/content/2020/07/16/ik-multimedia-intros-roland-space-echo-inspired-audio-effect-t-racks-space-delay/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "ikmultimedia.com robots.txt blocks ClaudeBot"
   },
   {
    "name": "ShimmerVerb",
