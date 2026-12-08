@@ -12,7 +12,7 @@ formats: [VST3, AU, AAX]
 price_usd: 0
 price_eur: 0
 price_model: freemium
-price_note: "Discover edition free (sign-in, 34 instruments) · Core $449 / €449 · Professional $999 / €999 (spitfireaudio.com list prices, 7 Dec 2026) · also inside a Splice INSTRUMENT plan"
+price_note: "Discover edition free (Spitfire account sign-in, on the Discover page; 34 instruments) · Core $449 / €449 · Professional $999 / €999 (spitfireaudio.com list prices, 7 Dec 2026) · also inside a Splice INSTRUMENT plan"
 difficulty: intermediate
 difficulty_reason: "Discover and Core are preset-ready ensembles; Professional adds mic mixing and many articulations to learn."
 first_release: "2019-08"
@@ -42,15 +42,15 @@ backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
-url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-core
+url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-discover
 stores: []
 links:
-  - label: Developer
+  - label: "Developer (Discover, free)"
+    url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-discover
+  - label: "Core edition"
     url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-core
   - label: "Changelog"
     url: https://support.spitfireaudio.com/en/articles/13169200-bbc-symphony-orchestra-plugin-changelogs-v1-1
-  - label: "Discover edition (free)"
-    url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-discover
   - label: "Professional edition"
     url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-professional
   - label: Support
@@ -156,3 +156,4 @@ A complete symphony orchestra (strings, brass, woodwinds, percussion) recorded w
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “a staggering 1,000,000+ samples at your fingertips, sounding exactly as they would if you had the orchestra in the room (Professional page)”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 complaint (Gad): "we say it's freemium but I don't find a free download" on the Core page. Re-checked spitfireaudio.com 8 Dec 2026: Discover page shows "Free" (needs a Spitfire account sign-in); Core page shows €449 and no free download. Freemium stands; main link moved from the Core page to the Discover page, Core added as its own link, price note says where the free edition is.
