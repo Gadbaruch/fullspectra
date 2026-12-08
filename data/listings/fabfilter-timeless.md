@@ -21,7 +21,7 @@ last_update_note: "v3.10 (installer dated April 2026); Timeless 3 launched 10 Ma
 added: 2026-12-07
 differentiators:
   - text: "Behaves like real tape when you change time, or time-stretches smoothly."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2]
   - text: "Up to six filters and effects inside the feedback loop; also AUv3 on iPad."
     vs: *peers
 keywords:
@@ -158,3 +158,4 @@ A tape-style stereo delay that can behave like real tape (pitching when you chan
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).

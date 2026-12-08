@@ -27,7 +27,7 @@ keywords:
     why: "A filter bank and spot filter for focused listening."
 differentiators:
   - text: "Loudness-matches reference tracks against your mix for A/B switching."
-    vs: &peers [brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+    vs: &peers [brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3]
   - text: "Compare spectrum, stereo image and LUFS side by side, and listen through a filter bank."
     vs: *peers
 tags: []
@@ -139,3 +139,4 @@ A mix referencing tool: load reference tracks, loudness-match and switch between
 - 2026-12-07 filed under utilities/metering-analysis: metering and comparison tool (PA: 'mix referencing and analysis plugin')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).

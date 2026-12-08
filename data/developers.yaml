@@ -1566,3 +1566,27 @@ xils-lab:
   about: French plugin maker of vintage synth, vocoder and effect recreations, such as the XILS 3 and XILS 4 matrix synths.
   checked: false
   source: https://www.xils-lab.com/store/xils4/
+
+kv331-audio:
+  name: KV331 Audio
+  site: https://www.kv331audio.com/
+  kind: company
+  about: Synth maker behind SynthMaster 2, SynthMaster One and SynthMaster 3, on desktop and iOS.
+  checked: false
+  source: https://www.kv331audio.com/synthmaster3.aspx
+
+sinevibes:
+  name: Sinevibes
+  site: https://www.sinevibes.com/
+  kind: company
+  about: Effect plugin maker founded in 2006, also making effects for KORG instruments.
+  checked: false
+  source: https://www.sinevibes.com/skew/
+
+d16-group:
+  name: D16 Group
+  site: https://d16.pl/
+  kind: company
+  about: Polish maker of drum-machine and synth emulations and effects.
+  checked: false
+  source: https://d16.pl/punchbox

@@ -20,7 +20,7 @@ last_update_note: "Version 1.5.1 (fixes a high-pitched ringing at higher sample 
 added: 2026-12-08
 differentiators:
   - text: "Up to eight taps whose levels, timing and stereo positions are shaped with Ramp, Spacing and Scatter and drawn live on a tap display."
-    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, arturia-delay-eternity, native-instruments-psyche-delay, native-instruments-replika, fabfilter-timeless, soundtoys-primaltap, native-instruments-replika-xt, psp-audioware-psp-285, valhalla-delay, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-freq-echo, brainworx-bx-pulsar, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, soundtoys-echoboy, waves-supertap, valhalla-ubermod, waves-rogue-bbd]
+    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, arturia-delay-eternity, native-instruments-psyche-delay, native-instruments-replika, fabfilter-timeless, soundtoys-primaltap, native-instruments-replika-xt, psp-audioware-psp-285, valhalla-delay, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-freq-echo, brainworx-bx-pulsar, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, soundtoys-echoboy, waves-supertap, valhalla-ubermod, waves-rogue-bbd, sinevibes-skew-v2]
   - text: "Six effects (diffusion, chorus, wobble, frequency shifter, phaser, flanger), each placed on the input, the output or inside the feedback loop."
     vs: *peers
   - text: "Stereo or mid/side delay modes, with Spread and Crossfeed controls for offset and ping-pong echoes."
@@ -135,3 +135,4 @@ A multi-tap delay that builds echo patterns from up to eight taps, shaped with R
 
 ## History
 - 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Delay: Minimal Audio calls it a tap delay ("Cluster Delay's fresh take on tap delay") and sells it as a multi-tap delay plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).

@@ -27,7 +27,7 @@ keywords:
     why: "A small, single-purpose meter."
 differentiators:
   - text: "Shows peak and RMS side by side with the dynamic range between them."
-    vs: &peers [adptr-metric-ab, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+    vs: &peers [adptr-metric-ab, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3]
   - text: "Left/right or mid/side mode, for spotting over-compression."
     vs: *peers
 tags: []
@@ -105,3 +105,4 @@ A meter that shows peak and RMS levels side by side with the dynamic range betwe
 - 2026-12-07 filed under utilities/metering-analysis: plugin-alliance.com lists it as a meter
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
