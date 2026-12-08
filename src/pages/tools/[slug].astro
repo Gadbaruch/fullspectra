@@ -4,6 +4,7 @@ import Sale from '../../components/Sale.astro';
 import Base from '../../layouts/Base.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
 import Demo from '../../components/Demo.astro';
+import Flag from '../../components/Flag.astro';
 import { resolvePath, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
@@ -260,7 +261,7 @@ const jsonLd = {
             <span class="badge">REALITY CHECK · {d.reality_confidence.toUpperCase()}</span>
           </div>
           {d.disclosure && <p class="disclosure">Disclosure: {d.disclosure}</p>}
-          <a class="report-link" href={`/report/?tool=${d.slug}&name=${encodeURIComponent(d.name)}`} data-pagefind-ignore>Something wrong here? Report a problem</a>
+          <Flag slug={d.slug} name={d.name} />
         </section>
       </aside>
     </div>
@@ -337,8 +338,6 @@ const jsonLd = {
   .used li { padding: 6px 0; }
   .used-note { margin: 10px 0 0; font-size: 13px; line-height: 1.55; color: var(--text-2b); }
   .src { color: var(--text-3); font-size: 12px; text-decoration: none; }
-  .report-link { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--text-3); }
-  .report-link:hover { color: var(--text); }
   .disclosure { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; font-size: 13px; line-height: 1.55; color: var(--disclosure); background: rgba(242, 226, 138, .05); box-shadow: inset 0 0 0 1px rgba(242, 226, 138, .18); }
   .mention:hover span { color: var(--text-hi); }
   @media (max-width: 860px) {

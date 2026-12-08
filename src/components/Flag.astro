@@ -1,0 +1,85 @@
+---
+// One-click problem report for a listing. Picking a reason sends it straight away (Web3Forms,
+// same key as Suggest); an optional detail can follow as a second message. Without a key the
+// control says reports open soon instead of failing.
+import { WEB3FORMS_KEY } from '../config';
+interface Props { slug: string; name: string }
+const { slug, name } = Astro.props;
+const reasons = [
+  ['wrong-info', 'Wrong or outdated info'],
+  ['broken-link', 'Broken link or video'],
+  ['rights', 'Image or rights issue'],
+  ['remove', 'Shouldn’t be listed'],
+];
+---
+<details class="flag" data-flag data-slug={slug} data-name={name} data-key={WEB3FORMS_KEY ?? ''} data-pagefind-ignore>
+  <summary>⚑ Flag a problem</summary>
+  <div class="flag-body">
+    <div class="flag-reasons" data-step="pick">
+      {reasons.map(([v, l]) => <button type="button" class="flag-r" data-reason={v}>{l}</button>)}
+    </div>
+    <form class="flag-more" data-step="more" hidden>
+      <p class="flag-ok" role="status" aria-live="polite"></p>
+      <textarea name="details" rows="2" maxlength="1000" aria-label="Add a detail (optional)" placeholder="Add a detail? (optional)"></textarea>
+      <button type="submit" class="flag-send">Send detail</button>
+    </form>
+  </div>
+</details>
+<script>
+  type Fields = Record<string, string>;
+  async function send(key: string, fields: Fields) {
+    const r = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: key, from_name: 'Fullspectra flag', ...fields }),
+    });
+    const j = await r.json().catch(() => ({}));
+    return r.ok && (j.success ?? true);
+  }
+  document.querySelectorAll<HTMLDetailsElement>('[data-flag]').forEach((el) => {
+    const { slug = '', name = '' } = el.dataset;
+    const key = () => el.dataset.key ?? '';
+    const page = `${location.origin}/tools/${slug}/`;
+    const pick = el.querySelector<HTMLElement>('[data-step="pick"]')!;
+    const more = el.querySelector<HTMLFormElement>('[data-step="more"]')!;
+    const ok = more.querySelector<HTMLElement>('.flag-ok')!;
+    let reason = '';
+    pick.addEventListener('click', async (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-reason]');
+      if (!b) return;
+      reason = b.dataset.reason!;
+      pick.querySelectorAll('button').forEach((x) => (x.disabled = true));
+      let sent = false;
+      if (key()) { try { sent = await send(key(), { subject: `Fullspectra flag: ${name} (${reason})`, tool: name, page, reason }); } catch {} }
+      pick.hidden = true;
+      more.hidden = !sent;
+      ok.textContent = !key() ? 'Reports open very soon. Thanks!' : sent ? 'Thanks, flagged. We’ll look at it.' : 'Couldn’t send. Please try again in a minute.';
+      if (!sent) { more.hidden = false; more.querySelector('textarea')!.hidden = true; more.querySelector('button')!.hidden = true; }
+    });
+    more.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const ta = more.querySelector('textarea')!;
+      if (!ta.value.trim()) return;
+      const btn = more.querySelector('button')!;
+      btn.disabled = true;
+      let sent = false;
+      try { sent = await send(key(), { subject: `Fullspectra flag detail: ${name} (${reason})`, tool: name, page, reason, details: ta.value.trim() }); } catch {}
+      if (sent) { ta.hidden = true; btn.hidden = true; ok.textContent = 'Thanks, detail sent.'; } else { btn.disabled = false; ok.textContent = 'Couldn’t send. Please try again in a minute.'; }
+    });
+  });
+</script>
+<style>
+  .flag { margin-top: 14px; font-size: 13px; }
+  .flag summary { display: inline-block; cursor: pointer; color: var(--text-3); list-style: none; }
+  .flag summary::-webkit-details-marker { display: none; }
+  .flag summary:hover, .flag[open] summary { color: var(--text); }
+  .flag-body { margin-top: 10px; }
+  .flag-reasons { display: flex; flex-wrap: wrap; gap: 6px; }
+  .flag-r { padding: 7px 11px; border: 0; border-radius: 9px; background: transparent; box-shadow: 0 0 0 1px var(--border-5); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+  .flag-r:hover { box-shadow: 0 0 0 1px var(--text-3); }
+  .flag-r:disabled { opacity: .5; cursor: progress; }
+  .flag-more { display: flex; flex-direction: column; gap: 8px; }
+  .flag-ok { margin: 0; color: var(--ut); }
+  .flag-more textarea { padding: 9px 12px; border: 0; border-radius: 9px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; resize: vertical; }
+  .flag-send { align-self: flex-start; padding: 7px 14px; border: 0; border-radius: 9px; background: transparent; box-shadow: 0 0 0 1px var(--border-5); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+</style>
