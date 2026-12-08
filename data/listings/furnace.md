@@ -26,7 +26,7 @@ keywords:
     why: "Writes music within the limits of real retro sound chips, which can drive hardware."
 differentiators:
   - text: "Emulates many classic sound chips, within their real limits."
-    vs: &peers [bassoontracker, milkytracker, openmpt, radium, renoise, sunvox]
+    vs: &peers [bassoontracker, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Export for the original hardware."
     vs: *peers
 tags: [open-source]

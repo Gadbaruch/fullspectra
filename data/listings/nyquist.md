@@ -27,7 +27,7 @@ keywords:
     why: "NyquistIDE ships with many examples, and the book Algorithmic Composition teaches with it."
 differentiators:
   - text: "Offers two syntaxes for the same language: Lisp (based on XLISP) and the more conventional SAL."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, supercollider]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, supercollider, vult]
   - text: "Also runs inside Audacity, where the Nyquist Prompt and Nyquist plug-ins process or generate audio in the editor."
     vs: *peers
   - text: "Comes with NyquistIDE, an editor with built-in examples, and a textbook on algorithmic composition written around it."

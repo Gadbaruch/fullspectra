@@ -20,7 +20,7 @@ last_update_note: "26.3.0 on the App Store (3 Jul 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Composes generative music that never repeats exactly."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, sound-particles, zrythm]
   - text: "The continuation of SSEYO Koan; also runs as a plugin."
     vs: *peers
 keywords:

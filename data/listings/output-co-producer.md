@@ -27,7 +27,7 @@ keywords:
     why: "About 200 MB to install; samples are fetched as you pick them."
 differentiators:
   - text: "Listens to your session and suggests samples that fit its key and rhythm."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, sononym, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, sononym, soundly, splice-desktop, waves-cosmos-sample-finder]
   - text: "Re-imagine generates variations of a sample."
     vs: *peers
 tags: [ai]

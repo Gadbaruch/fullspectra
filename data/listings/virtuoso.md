@@ -20,7 +20,7 @@ last_update_note: "Steam Frame release (Steam news, 16 Nov 2026); Holiday Update
 added: 2026-12-07
 differentiators:
   - text: "Seven instruments invented for VR, such as a three-dimensional organ."
-    vs: &peers [drops-rhythm-garden, electronauts, operator-xr-music-creation, pianovision, tribe-xr]
+    vs: &peers [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, pianovision, tribe-xr]
   - text: "A looper for layering and sharing what you play."
     vs: *peers
 keywords:

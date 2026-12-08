@@ -28,11 +28,11 @@ keywords:
     why: "Splits further than the usual four stems: lead vs backing vocals, electric vs acoustic guitar, piano, keys, winds and strings."
 differentiators:
   - text: "Separates electric from acoustic guitar and lead from backing vocals, alongside drums, bass, piano, keys, winds and strings."
-    vs: [hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, fadr]
+    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "The same models are sold to record labels, publishers and film studios for sync, remastering and immersive mixes."
-    vs: [hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, fadr]
+    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "Runs entirely in the browser, with an API and SDK from the same company for building it into other software."
-    vs: [hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, fadr]
+    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

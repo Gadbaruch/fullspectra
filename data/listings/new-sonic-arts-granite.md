@@ -20,11 +20,11 @@ last_update_note: "v1.6931 in Nov 2025 per a KVR search result (not read directl
 added: 2026-12-08
 differentiators:
   - text: Motion Recorders let you drag a control's outer ring to record a gesture, which then replays as modulation.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, polyfreq-phonon, tardigrain, tracktion-novum]
   - text: Cycle Modulators step through set or random LFO-type shapes with each new grain, and effects are applied per grain.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, polyfreq-phonon, tardigrain, tracktion-novum]
   - text: Factory and expansion sound packs stream from a built-in cloud browser, so they play without installers.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, polyfreq-phonon, tardigrain, tracktion-novum]
 keywords:
   - k: evolving
     why: "Recorded control motions and loop-position modulation keep textures moving, from slow drones onward (Sound On Sound)."

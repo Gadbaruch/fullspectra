@@ -31,9 +31,9 @@ keywords:
     why: "Abstract shapes and colour fields move with the music on screen."
 differentiators:
   - text: "You trace abstract shapes with a finger and the tone changes along the path, rather than tapping single notes."
-    vs: [bloom, brian-eno-reflection, endel, generative-fm, moodscaper]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, scape]
   - text: "Has a Listen mode that composes on its own and a Create mode where your traced shapes steer the piece, with a choice of moods."
-    vs: [bloom, brian-eno-reflection, endel, generative-fm, moodscaper]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, scape]
 industry_use: none found
 risk_label: none
 reality_confidence: high

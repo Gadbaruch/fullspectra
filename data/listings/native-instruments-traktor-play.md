@@ -21,7 +21,7 @@ last_update_note: "No dated update found; first release per launch coverage (Mus
 added: 2026-12-07
 differentiators:
   - text: "A two-deck, beginner-focused DJ app on the Traktor Pro 4 engine."
-    vs: &peers [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "AutoMix and Beatport previews; works with AlphaTheta FLX controllers."
     vs: *peers
 keywords:

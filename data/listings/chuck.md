@@ -21,7 +21,7 @@ last_update_note: "1.5.5.9 (VERSIONS log, November 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Time is part of the code: you say exactly when things happen."
-    vs: &peers [cmajor, csound, faust, mimium, nyquist, supercollider]
+    vs: &peers [cmajor, csound, faust, mimium, nyquist, supercollider, vult]
   - text: "Runs in the browser, Unity and TouchDesigner."
     vs: *peers
 keywords:

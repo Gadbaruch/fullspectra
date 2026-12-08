@@ -21,7 +21,7 @@ last_update_note: "2.95.5 (GitHub release, 28 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A functional language that compiles signal flow into C++, WebAssembly, Rust and more."
-    vs: &peers [chuck, cmajor, csound, mimium, nyquist, supercollider]
+    vs: &peers [chuck, cmajor, csound, mimium, nyquist, supercollider, vult]
   - text: "A browser IDE where you hear code as you type."
     vs: *peers
 keywords:

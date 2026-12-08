@@ -20,7 +20,7 @@ last_update_note: "2.0.33 on the App Store (5 Dec 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A pocket sampler that also runs on Android."
-    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, drumbit, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "64 pads on three pages, and cheap to try."
     vs: *peers
 keywords:

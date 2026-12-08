@@ -27,11 +27,11 @@ keywords:
     why: "A snapshot pad morphs between stored settings, and sensors can modulate parameters as you move the device."
 differentiators:
   - text: "Five grain sources: a waveform, a Trainlet generator, a sample, live input and a Harmonic generator."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tardigrain, tracktion-novum]
+    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum]
   - text: "Has microsound controls for grain envelope deformation, glisson pitch sweeps within grains and grainlet linkage."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tardigrain, tracktion-novum]
+    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum]
   - text: "A snapshot pad morphs between stored presets, and parameters can follow the device's gyroscope and accelerometer."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tardigrain, tracktion-novum]
+    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum]
 tags: []
 industry_use: none found
 risk_label: none

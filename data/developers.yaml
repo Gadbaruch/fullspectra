@@ -2311,3 +2311,124 @@ u-i-software:
   about: "Eric Wenger's company behind MetaSynth and the ArtMatic visual apps."
   checked: false
   source: https://uisoftware.com/metasynth/
+
+excite-audio:
+  name: Excite Audio
+  site: https://www.excite-audio.com/
+  kind: company
+  about: "Plugin maker behind the Bloom series of loop-and-phrase instruments, the Evolve and Motion effects, and VISION 4X made with Noisia."
+  checked: false
+  source: https://www.excite-audio.com/about
+
+tal-software:
+  name: TAL Software
+  site: https://tal-software.com/
+  kind: company
+  about: "TAL Software GmbH: maker of TAL-Drum, TAL-Sampler, TAL-U-NO-LX and other plug-ins for macOS, Windows and Linux."
+  checked: false
+  source: https://tal-software.com/products/tal-drum
+
+polyfreq:
+  name: PolyFreq
+  site: https://polyfreq.com/
+  kind: indie
+  based: Bristol, UK
+  about: "Boutique instrument maker (PolyFreq Limited) founded by audio technologist Nick Mariette; Phonon is its first product."
+  checked: false
+  source: https://polyfreq.com/about
+
+rob-papen:
+  name: Rob Papen
+  site: https://www.robpapen.com/
+  kind: company
+  about: "Rob Papen Inspiration Soundware: sound designer Rob Papen's plug-in company, maker of Predator, Blade, Punch and Punch-BD."
+  checked: false
+  source: https://www.robpapen.com/
+
+feelyoursound:
+  name: FeelYourSound
+  site: https://feelyoursound.com/
+  kind: indie
+  based: Dresden, Germany
+  about: "Maker of MIDI composition plug-ins and apps: ChordPotion, ChordConverter, MelodicFlow and Sundog."
+  checked: false
+  source: https://feelyoursound.com/chordpotion
+
+okaynokay:
+  name: Okaynokay
+  site: https://apps.apple.com/us/app/seaquence/id1106270489
+  kind: indie
+  size: small
+  about: "Two-person studio (Okaynokay, LLC) behind Seaquence, which grew from a Flash web toy made in 2010."
+  checked: false
+  source: https://apps.apple.com/us/app/seaquence/id1106270489
+
+aaron-glass:
+  name: Aaron Glass
+  site: https://www.plugpane.com/
+  kind: indie
+  size: solo
+  about: "Independent Mac developer behind PlugPane, a plugin manager sold through Gumroad."
+  checked: false
+  source: https://alternativeto.net/software/plugpane/about/
+
+pierre-cusa:
+  name: Pierre Cusa
+  site: https://www.cusamusic.com/
+  kind: indie
+  size: solo
+  about: "Composer, mostly of film soundtracks, and creator of experimental programming projects including ambient.garden."
+  checked: false
+  source: https://ambient.garden/
+
+lyravr:
+  name: LyraVR
+  site: http://www.lyravr.com
+  kind: startup
+  about: "Studio behind the LyraVR music-making app for SteamVR, which won the AR/VR track of Leap Motion's 3D Jam 2.0."
+  checked: false
+  source: https://store.steampowered.com/app/572630/
+
+soundly:
+  name: Soundly
+  site: https://getsoundly.com/
+  kind: company
+  based: Oslo, Norway
+  about: "Soundly AS, makers of the Soundly sound-effects platform; started around 2015 by sound designer and developer Peder."
+  checked: false
+  source: https://getsoundly.com/news/the-soundly-story/
+
+acon-digital:
+  name: Acon Digital
+  site: https://acondigital.com/
+  kind: company
+  based: Oslo, Norway
+  about: "Acon Digital AS, making audio restoration, editing and mastering software for over 25 years, including Acoustica and Remix."
+  checked: false
+  source: https://acondigital.com/company
+
+schism-tracker-contributors:
+  name: Schism Tracker contributors
+  site: https://schismtracker.org/
+  kind: open-source
+  about: "Volunteer project started by Storlek and Mrs. Brisby that reimplements Impulse Tracker; on GitHub under shared maintainership since 2016."
+  checked: false
+  source: https://schismtracker.org/
+
+cognitone:
+  name: Cognitone
+  site: https://www.cognitone.com/
+  kind: company
+  based: Hamburg, Germany
+  about: "Founded by computer scientist and musician André Schnoor; makes Synfire, music prototyping software based on symbolic AI."
+  checked: false
+  source: "https://www.cognitone.com/company/mission/page.stml?a=5&b=0&c=0"
+
+leonardo-laguna-ruiz:
+  name: Leonardo Laguna Ruiz
+  site: https://vult-dsp.github.io/vult/
+  kind: indie
+  size: solo
+  about: "Developer (modlfö) of the Vult DSP language and Vult-DSP's VCV Rack and Eurorack modules."
+  checked: false
+  source: https://raw.githubusercontent.com/vult-dsp/vult/master/README.md

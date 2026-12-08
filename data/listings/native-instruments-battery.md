@@ -21,7 +21,7 @@ last_update_note: "Battery 4 launched 2013 (MusicRadar, Attack reviews); no newe
 added: 2026-12-07
 differentiators:
   - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
-    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, steinberg-groove-agent-6, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
     vs: *peers
 keywords:

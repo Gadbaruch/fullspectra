@@ -21,7 +21,7 @@ last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
 differentiators:
   - text: "Searches your own library by sound: pick a sample, hum or tap, and it finds matches."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, soundly, splice-desktop, waves-cosmos-sample-finder]
   - text: "Runs on Linux and spots duplicates."
     vs: *peers
 keywords:

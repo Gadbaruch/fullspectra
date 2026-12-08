@@ -21,7 +21,7 @@ last_update_note: "Csound 7.0.0 (GitHub release, 21 Oct 2026): new syntax, struc
 added: 2026-12-07
 differentiators:
   - text: "One of the oldest sound languages still in use, with 1,500+ building blocks."
-    vs: &peers [chuck, cmajor, faust, mimium, nyquist, supercollider]
+    vs: &peers [chuck, cmajor, faust, mimium, nyquist, supercollider, vult]
   - text: "Runs on phones and embedded boards as well as desktops."
     vs: *peers
 keywords:

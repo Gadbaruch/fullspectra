@@ -20,11 +20,11 @@ last_update_note: "2.1.0 (27 Feb): shows each plugin's installation date (Mac Ap
 added: 2026-12-08
 differentiators:
   - text: "Shows the CPU architectures in every plugin, so you can see which run natively on Apple silicon and which need Rosetta."
-    vs: [midifex-plugoff, owlplug, pluginhub, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginhub, plugpane, sonic-republic-pluginize]
   - text: "Only lists and reports: it doesn't install, update, disable or move plugins, but selects them in Finder for you to back up or delete."
-    vs: [midifex-plugoff, owlplug, pluginhub, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginhub, plugpane, sonic-republic-pluginize]
   - text: "Copies full plugin details for a spreadsheet, or exports them as a .tsv file."
-    vs: [midifex-plugoff, owlplug, pluginhub, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginhub, plugpane, sonic-republic-pluginize]
 keywords:
   - k: lightweight
     why: "A 3.6 MB app that refreshes itself as plugins are added or removed."

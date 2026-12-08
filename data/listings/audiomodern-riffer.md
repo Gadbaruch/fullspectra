@@ -19,9 +19,9 @@ last_update_note: "Riffer 4 released October 2026 (Rekkerd)."
 added: 2026-12-08
 differentiators:
   - text: Generates a whole riff in one click from five generation engines, within the key, range, density and timing you set.
-    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord]
+    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion]
   - text: Each generated riff can be edited note by note, varied, and dragged out as a MIDI file.
-    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord]
+    vs: [scaler-3, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion]
 tags: [generative]
 keywords:
   - k: generative

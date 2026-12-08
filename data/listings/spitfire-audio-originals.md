@@ -21,7 +21,7 @@ last_update_note: "range keeps growing (four new Originals in 2026; moved into S
 added: 2026-12-07
 differentiators:
   - text: "23 low-cost, single-instrument libraries."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, spitfire-audio-labs, waves-cr8-creative-sampler]
   - text: "Run in Splice's free INSTRUMENT plug-in."
     vs: *peers
 keywords:

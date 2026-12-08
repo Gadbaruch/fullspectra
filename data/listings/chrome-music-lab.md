@@ -20,7 +20,7 @@ last_update_note: "Song Maker added Feb 2018 (Experiments with Google); later ch
 added: 2026-12-07
 differentiators:
   - text: "Browser experiments that make music ideas visible, from spectrograms to Song Maker."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
   - text: "For kids and classrooms."
     vs: *peers
 keywords:

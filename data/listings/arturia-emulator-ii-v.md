@@ -21,7 +21,7 @@ last_update_note: "v1.6.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models E-mu's Emulator II, with 8-bit sound and analog filters."
-    vs: &peers [arturia-cmi-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Load its classic library or your own samples."
     vs: *peers
 keywords:

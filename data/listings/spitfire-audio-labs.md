@@ -20,7 +20,7 @@ last_update_note: "the separate LABS plug-in and LABS+ ended 31 Oct 2026 (Produc
 added: 2026-12-07
 differentiators:
   - text: "Free instruments, now inside Splice INSTRUMENT."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Dozens of soft pianos, strings, choirs and textures."
     vs: *peers
 keywords:

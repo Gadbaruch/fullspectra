@@ -21,7 +21,7 @@ last_update_note: "v4.5.1 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Four-deck DJ software with per-deck stem separation."
-    vs: &peers [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, quantiloop, sooperlooper]
   - text: "Timecode vinyl/CD control and Remix decks."
     vs: *peers
 keywords:

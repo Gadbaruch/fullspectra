@@ -21,7 +21,7 @@ last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 202
 added: 2026-12-07
 differentiators:
   - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, wotja, zrythm]
   - text: "From film post, with output up to 7.1.4."
     vs: *peers
 tags: [ai]

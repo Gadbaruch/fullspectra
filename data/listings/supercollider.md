@@ -21,7 +21,7 @@ last_update_note: "3.14.1 (GitHub release, 24 Nov 2025); development continues o
 added: 2026-12-07
 differentiators:
   - text: "A real-time audio server plus its own language and editor."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, vult]
   - text: "Its server sits under TidalCycles, Sonic Pi and others."
     vs: *peers
 keywords:

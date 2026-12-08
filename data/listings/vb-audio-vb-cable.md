@@ -29,11 +29,11 @@ keywords:
     why: "Passes audio between apps live, for streaming, calls and recording."
 differentiators:
   - text: "Installs a single virtual audio cable as a system driver with no app to run: CABLE Input forwards everything to CABLE Output."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, vb-audio-voicemeeter, waves-immersive-wrapper, rogue-amoeba-audio-hijack]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Free to use on both Windows and macOS, with a pay-what-you-like licence."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, vb-audio-voicemeeter, waves-immersive-wrapper, rogue-amoeba-audio-hijack]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Up to four more cables (A+B and C+D) come with a donation, to link more apps at once."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, vb-audio-voicemeeter, waves-immersive-wrapper, rogue-amoeba-audio-hijack]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
 industry_use: none found
 risk_label: none
 reality_confidence: high

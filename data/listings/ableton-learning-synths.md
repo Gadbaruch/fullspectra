@@ -20,7 +20,7 @@ last_update_note: "Export to Live, recording and new oscillators/filters (Ableto
 added: 2026-12-07
 differentiators:
   - text: "Teaches synthesis with a playable synth in every lesson."
-    vs: &peers [ableton-learning-music, blob-opera, chrome-music-lab, groove-pizza, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
   - text: "Sends patches to Live."
     vs: *peers
 keywords:

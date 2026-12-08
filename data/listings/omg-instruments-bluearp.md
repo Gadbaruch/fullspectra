@@ -29,7 +29,7 @@ keywords:
     why: "Recognises the chord you hold and can force output to a scale derived from it."
 differentiators:
   - text: "Four modes in one plugin: arpeggiator, fixed arp, drum sequencer and guitar strum with picking patterns."
-    vs: &peers [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, scaler-3, stochas, trackbout-ripchord, xfer-cthulhu]
   - text: "Chains link patterns into longer ones, and chain variations switch them by chord, velocity and other conditions."
     vs: *peers
   - text: "Free with no paid tier, and also sold as a hand-made hardware unit, BlueARP DM, with the same engine."

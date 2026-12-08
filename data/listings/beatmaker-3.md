@@ -20,13 +20,13 @@ last_update_note: "3.0.17 (19 Dec 2025): sample crossfade fix, MIDI file import 
 added: 2026-12-08
 differentiators:
   - text: "Pairs its pads with a keyboard sampler, multitrack audio recording and a timeline song editor with piano roll and automation."
-    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Each pad is a full sampler instrument with layers, modulation, slicing in Chop Lab, and Elastique time-stretch and pitch-shift."
-    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Has a Scene Mode for looping and launching clips live, next to the linear song arrangement."
-    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Records several inputs at once from a USB audio interface, and hosts AUv3 and Inter-App Audio instruments and effects."
-    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+    vs: [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
 keywords:
   - k: hands-on
     why: "Pad performance tools (repeat, roll, swing, scales and chords, macros) and MIDI controller binding."

@@ -33,13 +33,13 @@ keywords:
     why: "You write notes and pick takes; AI Performance Retakes generate alternative phrasings."
 differentiators:
   - text: "Generates every note with a neural acoustic model instead of playing samples or a hand-built physical model."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
   - text: "Works as a note editor with MusicXML import, picking articulations and dynamics from the written part rather than from keyswitches or a breath controller."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
   - text: "AI Performance Retakes re-roll a phrase's timbre, micro-pitch or intensity to give alternative takes."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
   - text: "One platform covers woodwinds, brass, jazz saxophones and solo strings, sold one instrument at a time."
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, vienna-symphonic-library-synchron-woodwinds, orchestral-tools-berlin-woodwinds, orchestral-tools-berlin-brass, vienna-symphonic-library-synchron-brass]
 industry_use: none found
 risk_label: none
 reality_confidence: high

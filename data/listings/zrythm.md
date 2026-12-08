@@ -27,7 +27,7 @@ keywords:
     why: "A young open-source DAW; version 2 is in public alpha."
 differentiators:
   - text: "Chord tools that suggest progressions from a scale."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, output-creator, sound-particles, wotja]
   - text: "Free and open source, with LFO and envelope automation."
     vs: *peers
 tags: [open-source]

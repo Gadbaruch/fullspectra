@@ -20,7 +20,7 @@ last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = firs
 added: 2026-12-07
 differentiators:
   - text: "Slices loops with groove extraction, and resynthesises sounds offline with no CPU cost."
-    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-groove-agent-6, waves-intrigger-drum-replacer, xln-audio-xo]
+    vs: &peers [decomposer-sitala, klevgrand-oneshot-2, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xln-audio-xo]
   - text: "Per-pad pattern lengths for polyrhythms."
     vs: *peers
 keywords:

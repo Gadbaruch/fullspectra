@@ -28,7 +28,7 @@ keywords:
     why: "A small free MIDI plugin with low CPU use, according to KVR user reviews."
 differentiators:
   - text: "Imports any MIDI file, or an MPC chord progression file, and turns the chords it finds into a playable preset."
-    vs: &peers [audiomodern-riffer, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, stochas, xfer-cthulhu]
   - text: "Presets are key-to-chord maps you can edit, tag and share, with free community presets and third-party expansion packs to load."
     vs: *peers
   - text: "Free and open source (GPL v3); a built-in recorder captures what you play as MIDI to drag into your DAW."

@@ -26,7 +26,7 @@ keywords:
     why: "A compact, keyboard-driven interface with everything on one screen."
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
-    vs: &peers [bassoontracker, furnace, openmpt, radium, renoise, sunvox]
+    vs: &peers [bassoontracker, furnace, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "A built-in synth for making samples from scratch."
     vs: *peers
 tags: [open-source]

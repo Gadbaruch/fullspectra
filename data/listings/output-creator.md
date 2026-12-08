@@ -20,7 +20,7 @@ last_update_note: "Public launch with Yamaha Creator Pass (Output blog, 10 Mar 2
 added: 2026-12-07
 differentiators:
   - text: "A sound palette that adapts to what you've recorded."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, helio, ossia-score, sound-particles, wotja, zrythm]
   - text: "Uses human-made samples rather than prompt-based generation."
     vs: *peers
 keywords:

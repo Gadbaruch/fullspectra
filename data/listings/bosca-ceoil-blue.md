@@ -27,7 +27,7 @@ keywords:
     why: "Up to 8 channels and a simple step sequencer; nothing to install or configure."
 differentiators:
   - text: "A beginner-friendly music box with over 300 instruments, rebuilt in Godot."
-    vs: &peers [helio, ossia-score, output-creator, sound-particles, wotja, zrythm]
+    vs: &peers [cognitone-synfire, helio, ossia-score, output-creator, sound-particles, wotja, zrythm]
   - text: "Exports to WAV, MIDI or XM for game soundtracks."
     vs: *peers
 tags: [open-source]

@@ -20,7 +20,7 @@ last_update_note: "Arcade 2.16.1 (4 Aug 2026, Output Help Center release notes)"
 added: 2026-12-07
 differentiators:
   - text: "A subscription cloud library of loops and instruments, updated daily."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Kits lock to your key and tempo; black keys add modifiers."
     vs: *peers
 keywords:

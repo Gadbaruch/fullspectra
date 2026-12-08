@@ -27,7 +27,7 @@ keywords:
     why: "A new type of music editor developed since 1999 from ideas based on OctaMED."
 differentiators:
   - text: "Mixes a tracker grid with graphical editing of notes and effects."
-    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, renoise, sunvox]
+    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, renoise, schism-tracker, sunvox]
   - text: "Built-in Pure Data and a modular mixer; pay-what-you-choose."
     vs: *peers
 tags: [open-source]

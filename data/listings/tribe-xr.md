@@ -20,13 +20,13 @@ last_update_note: "Version 0.12.4.9 announced on the Tribe blog on 24 Jun 2026; 
 added: 2026-12-08
 differentiators:
   - text: "Teaches DJing on virtual copies of club gear such as AlphaTheta's CDJ-3000X and DJM-A9 mixer, plus vinyl decks, an acid synth and a drum machine."
-    vs: [drops-rhythm-garden, electronauts, operator-xr-music-creation, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, pianovision, virtuoso]
   - text: "Runs daily live workshops with instructors, and lessons from the Pete Tong DJ Academy and pointblank Music School."
-    vs: [drops-rhythm-garden, electronauts, operator-xr-music-creation, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, pianovision, virtuoso]
   - text: "Sold as a membership (monthly, yearly or lifetime) that also unlocks a desktop version for Windows and Mac."
-    vs: [drops-rhythm-garden, electronauts, operator-xr-music-creation, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, pianovision, virtuoso]
   - text: "You mix your own music, loaded from Dropbox or streamed from Beatport, TIDAL, SoundCloud Go+ and Monstercat."
-    vs: [drops-rhythm-garden, electronauts, operator-xr-music-creation, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, pianovision, virtuoso]
 keywords:
   - k: educational
     why: "Built around guided lessons and live workshops for learning to DJ, from first steps to club gear."

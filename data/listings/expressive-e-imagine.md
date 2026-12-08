@@ -20,11 +20,11 @@ last_update_note: "Native Apple Silicon (M1/M2) update in July 2023, from a Synt
 added: 2026-12-08
 differentiators:
   - text: Each of its two layers loads one of hundreds of ready-made modelled instruments, edited through per-layer macros.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
   - text: Has an expressive fx module of 11 modulation effects and ships 200 MSEG presets for drawn modulation shapes.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
   - text: Made for Expressive E's Touché controller and its Lié software, using legacy MIDI; the product page says it does not support MPE.
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, madrona-labs-kaivo, soule-dsp-resonarium]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium]
 keywords:
   - k: experimental
     why: "Its layers are atypical instruments rather than modelled copies of conventional ones (Sound On Sound)."

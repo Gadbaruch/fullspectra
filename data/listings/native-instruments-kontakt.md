@@ -21,7 +21,7 @@ last_update_note: "v8.14.1 listed in NI's macOS 27 compatibility table (read 7 D
 added: 2026-12-07
 differentiators:
   - text: "The platform most commercial sample libraries are built for."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "The free Player runs libraries; the full version adds scripting to build your own."
     vs: *peers
 keywords:

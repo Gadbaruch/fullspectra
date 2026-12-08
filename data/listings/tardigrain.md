@@ -20,11 +20,11 @@ last_update_note: "1.2.9 on 22 Jun 2026 (App Store version history); 1.2.8 on 25
 added: 2026-12-08
 differentiators:
   - text: Records samples from the iPhone or iPad microphone into a granular engine that fits on one screen.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tracktion-novum]
   - text: Costs $5.99 and runs as an AUv3 plug-in on iPhone as well as iPad.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tracktion-novum]
   - text: Has a built-in note sequencer and arpeggiator that drive the grains.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tracktion-novum]
 keywords:
   - k: lightweight
     why: "A small one-screen app that runs on a phone."

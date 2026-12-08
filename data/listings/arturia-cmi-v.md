@@ -21,7 +21,7 @@ last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Fairlight CMI Series IIx, the first commercial digital sampling system."
-    vs: &peers [arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Adds additive and sequencing features."
     vs: *peers
 keywords:

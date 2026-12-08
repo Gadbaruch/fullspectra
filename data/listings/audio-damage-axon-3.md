@@ -27,13 +27,13 @@ keywords:
     why: "Trigger likelihood, ratchets and the randomiser keep the patterns shifting over time."
 differentiators:
   - text: "Seven neurons with firing thresholds trigger each other to create rhythms, in place of a step sequencer."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
   - text: "Each neuron can also send MIDI notes, so the network can drive other instruments as well as its own voices."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
   - text: "Runs on Linux (CLAP, VST3, LV2) and as an iPad AUv3 as well as on Mac and Windows, with no copy protection."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
   - text: "Its seven voices can modulate each other through shared FM and AM busses."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker]
+    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-group-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd]
 industry_use: none found
 risk_label: none
 reality_confidence: high

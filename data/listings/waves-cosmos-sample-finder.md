@@ -28,13 +28,13 @@ keywords:
     why: "Results can be browsed as waveforms with short descriptions or as a detailed list."
 differentiators:
   - text: "Uses AI to categorise and tag the samples already on your drives, and groups identical files across folders."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, splice-desktop]
   - text: "As a DAW insert plugin it auditions samples auto-adjusted to the session's BPM and key."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, splice-desktop]
   - text: "Opens from inside Waves' CR8 sampler, where a double-click loads the sample into a slot."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, splice-desktop]
   - text: "Comes with 2,500+ royalty-free samples, and is included free with the CR8 Creative Sampler."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, splice-desktop]
 industry_use: none found
 risk_label: none
 reality_confidence: high

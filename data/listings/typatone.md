@@ -27,11 +27,11 @@ keywords:
     why: "Each letter is coloured as it sounds, and moods change both colour and sound."
 differentiators:
   - text: "You play it by writing: each letter is a note chosen from English letter frequencies, so a sentence, essay or poem becomes a melody."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, yatatoy-loopimal]
   - text: "Six moods change the speed, filter and colour of every letter's note, and text can be pasted in from other apps."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, yatatoy-loopimal]
   - text: "Finished pieces can be shared as messages and downloaded as audio, the download being a paid extra."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, patatap, yatatoy-loopimal]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, okaynokay-seaquence, patatap, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
