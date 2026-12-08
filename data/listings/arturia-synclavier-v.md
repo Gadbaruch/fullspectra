@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Synclavier V"
 slug: arturia-synclavier-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v2.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the Synclavier, combining additive synthesis, FM and sampling."
+    vs: &peers [arturia-cz-v, arturia-dx7-v, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+  - text: "Triples the original's sound generation."
+    vs: *peers
 keywords:
   - k: glassy
     why: "Bright, digital additive and FM tones."
@@ -148,3 +153,4 @@ A recreation of the Synclavier, the high-end 1980s digital system combining addi
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

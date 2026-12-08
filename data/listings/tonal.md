@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Tonal
 slug: tonal
 developer: Tonal contributors
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "tonal 6.19.1 on npm (1 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Music theory rather than audio: chords, scales, intervals and voicings."
+    vs: &peers [essentia, librosa, pedalboard]
+  - text: "JavaScript and TypeScript."
+    vs: *peers
 keywords:
   - k: high-level
     why: "Notes, intervals, chords, scales, keys, voicings and progressions as simple functions."
@@ -92,3 +97,4 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - 2026-12-07 approved by Gad ("approve Tonal too")
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-07 image replaced at Gad's request (code-tool rule: playground screenshot over logo): screenshot of the official Chord finder app (docs site).
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.

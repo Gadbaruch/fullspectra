@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Electronauts"
 slug: electronauts
 developer: Survios
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2019-08"
 last_update_note: "Heatwave Update with 35+ new songs (Steam news, 15 Aug 2019); no updates since"
 added: 2026-12-07
+differentiators:
+  - text: "Remix real tracks from a floating stage, with stems as orbs and pads."
+    vs: &peers [virtuoso]
+  - text: "You remix the included songs rather than write your own."
+    vs: *peers
 keywords:
   - k: immersive
     why: "You stand inside a stage of floating instruments and visuals in VR."
@@ -121,3 +126,4 @@ A VR music game where you remix real tracks from a floating stage. Song stems be
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: last_update from Steam news (Heatwave Update, Aug 2019); Quest release confirmed as June 2019; Steam community URL checked (200)
 - 2026-12-07 resolved more Missing items: PlayStation Store link added (PS VR, $19.99); searched for official game channels, none found; Equipboard checked (no page)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

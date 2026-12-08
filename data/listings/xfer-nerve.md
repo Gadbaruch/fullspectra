@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Nerve
 slug: xfer-nerve
 developer: Xfer Records
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2010"
 last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = first release."
 added: 2026-12-07
+differentiators:
+  - text: "Slices loops with groove extraction, and resynthesises sounds offline with no CPU cost."
+    vs: &peers [native-instruments-battery, waves-intrigger-drum-replacer]
+  - text: "Per-pad pattern lengths for polyrhythms."
+    vs: *peers
 keywords:
   - k: loop-based
     why: "Slices REX and WAV loops across a pad and pulls their groove onto other parts."
@@ -119,3 +124,4 @@ A drum machine plug-in for building beats from your own samples or its 2 GB fact
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Battery 4"
 slug: native-instruments-battery
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2013"
 last_update_note: "Battery 4 launched 2013 (MusicRadar, Attack reviews); no newer dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
+    vs: &peers [waves-intrigger-drum-replacer, xfer-nerve]
+  - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
+    vs: *peers
 keywords:
   - k: gritty
     why: "Tape saturation, LoFi and bus compression on cells and groups."
@@ -122,3 +127,4 @@ A drum sampler built around a grid of colour-coded cells: drop in samples or loa
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/drums-percussion/drum-samplers: NI description ("drum sampler")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: ChucK
 slug: chuck
 developer: ChucK Team (Stanford CCRMA)
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "1.5.5.9 (VERSIONS log, November 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Time is part of the code: you say exactly when things happen."
+    vs: &peers [cmajor, csound, faust, mimium, supercollider]
+  - text: "Runs in the browser, Unity and TouchDesigner."
+    vs: *peers
 keywords:
   - k: real-time
     why: "'Strongly-timed': code says exactly when each sample-accurate event happens."
@@ -119,3 +124,4 @@ A programming language for real-time sound where time is part of the code: you s
 ## History
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer calls it "a programming language for real-time sound synthesis and music creation".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

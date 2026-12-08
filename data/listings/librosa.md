@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: librosa
 slug: librosa
 developer: librosa contributors
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "1.0.1 (GitHub release, 12 Nov 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "The Python library widely taught in music information retrieval."
+    vs: &peers [essentia, pedalboard, tonal]
+  - text: "Tempo, beats, chroma and ML features from a track."
+    vs: *peers
 keywords:
   - k: detailed
     why: "Tempo, beats, pitch, chroma, onsets and spectral features from any recording."
@@ -97,3 +102,4 @@ The go-to Python library for analysing music and audio: load a track and get its
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "Python library for audio and music analysis".
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Eric Whitacre Choir"
 slug: spitfire-audio-eric-whitacre-choir
 developer: Spitfire Audio
@@ -20,6 +20,11 @@ first_release_confidence: medium
 last_update: "2018-10"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Crafted and conducted by Eric Whitacre at AIR Studios to blend with Spitfire's orchestras."
+    vs: &peers [spitfire-audio-mervyn-warren-choir]
+  - text: "Intimate, gritty and suspenseful techniques beyond sacred clichés."
+    vs: *peers
 keywords:
   - k: lush
     why: "Wide choral pads in the Hall at AIR Studios."
@@ -123,3 +128,4 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “a choir that captures the breathtaking range of our most personal musical instrument”. Flagged for Gad.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Essentia
 slug: essentia
 developer: Music Technology Group (UPF)
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Repository pushed Nov 2026; latest PyPI build 2.1b6.dev1438 (May 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Hundreds of analysis algorithms plus pretrained models for mood and genre."
+    vs: &peers [librosa, pedalboard, tonal]
+  - text: "C++ with Python bindings, and runs in the browser via Essentia.js."
+    vs: *peers
 keywords:
   - k: detailed
     why: "A large set of algorithms for spectral, rhythmic, tonal and high-level music descriptors."
@@ -97,3 +102,4 @@ A research-grade library for analysing audio and music, from Barcelona's Music T
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "C++ library for audio and music analysis, description and synthesis".
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.

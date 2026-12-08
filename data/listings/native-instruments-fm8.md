@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "FM8"
 slug: native-instruments-fm8
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v1.4.6 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Six operators plus noise and filter operators in a free-routing matrix."
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+  - text: "Loads Yamaha DX patches; an Easy Edit page hides the maths."
+    vs: *peers
 keywords:
   - k: glassy
     why: "Bells, electric pianos and bright DX-style tones."
@@ -122,3 +127,4 @@ A six-operator FM synth (plus noise and filter operators) in a free-routing matr
 - 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
 - 2026-12-07 filed under instruments/synths/fm-additive: NI description ("digital FM synthesizer")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.

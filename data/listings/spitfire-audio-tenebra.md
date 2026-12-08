@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Tenebra by The Newton Brothers"
 slug: spitfire-audio-tenebra
 developer: Spitfire Audio
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2025-07"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "Horror and suspense sounds from The Newton Brothers."
+    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, u-he-triple-cheese]
+  - text: "182 sounds from modular synths, orchestras and field recordings."
+    vs: *peers
 keywords:
   - k: cold
     why: "Dread, tension and suspense."
@@ -97,3 +102,4 @@ Horror and suspense sounds from The Newton Brothers (Doctor Sleep, The Haunting 
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under experimental (horror sound design). release month from the official YouTube launch video's publish date.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.

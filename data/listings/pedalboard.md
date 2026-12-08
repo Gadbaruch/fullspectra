@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Pedalboard
 slug: pedalboard
 developer: Spotify (Audio Intelligence Lab)
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "v0.9.26 (GitHub release, 7 Oct 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Processes audio with effect chains, including your own VST3 and AU plugins."
+    vs: &peers [essentia, librosa, tonal]
+  - text: "Built by Spotify on JUCE for batch and research work."
+    vs: *peers
 keywords:
   - k: high-level
     why: "Chain built-in effects or your own VST3/AU plugins in a few lines of Python."
@@ -97,3 +102,4 @@ A Python library for processing audio with effects: load a file, run it through 
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
