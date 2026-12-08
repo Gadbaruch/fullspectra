@@ -36,6 +36,8 @@ sections:
         why: "The sampler most commercial sample libraries are built for. Strings on records by NF and Dua Lipa were played in it, per Sound On Sound's Inside Track."
       - tool: xfer-serum-2
         why: "Drag-and-drop wavetable editing with everything on one screen. Both drop basses of David Guetta & Bebe Rexha's 'I'm Good (Blue)' were made in Serum, per Sound On Sound."
+      - tool: xln-audio-addictive-drums-2
+        why: "Named by producers and mixers in four Sound On Sound Inside Tracks; its drums are on Lukas Graham's '7 Years'."
   - heading: Finishing
     picks:
       - tool: waves-l2-ultramaximizer

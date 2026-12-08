@@ -3107,9 +3107,10 @@
    "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "utilities/mastering-assistants"
+   "shelf": "utilities/mastering-assistants",
+   "slug": "ik-multimedia-master-match"
   },
   {
    "name": "LANDR Mastering Plugin PRO",
@@ -3129,9 +3130,10 @@
    "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "utilities/mastering-assistants"
+   "shelf": "utilities/mastering-assistants",
+   "slug": "mastering-the-mix-faster-master"
   },
   {
    "name": "Superior Drummer 3",
@@ -3140,9 +3142,10 @@
    "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/drums-percussion/drum-kits"
+   "shelf": "instruments/drums-percussion/drum-kits",
+   "slug": "toontrack-superior-drummer-3"
   },
   {
    "name": "EZdrummer 3",
@@ -3151,9 +3154,10 @@
    "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/drums-percussion/drum-kits"
+   "shelf": "instruments/drums-percussion/drum-kits",
+   "slug": "toontrack-ezdrummer-3"
   },
   {
    "name": "Addictive Drums 2",
@@ -3162,9 +3166,10 @@
    "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/drums-percussion/drum-kits"
+   "shelf": "instruments/drums-percussion/drum-kits",
+   "slug": "xln-audio-addictive-drums-2"
   },
   {
    "name": "BFD 3.5",
@@ -3173,9 +3178,10 @@
    "why": "fills instruments/drums-percussion/drum-kits (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/drums-percussion/drum-kits"
+   "shelf": "instruments/drums-percussion/drum-kits",
+   "slug": "bfd-3"
   },
   {
    "name": "Chromaphone 3",

@@ -38,4 +38,8 @@ sections:
     picks:
       - tool: brainworx-bx-masterdesk
         why: "A complete mastering chain on one screen: EQ, compression, limiting, de-essing, saturation and stereo tools."
+      - tool: mastering-the-mix-faster-master
+        why: "Analyses the loudest part of your track and offers ten matched mastering presets to flip through, with any module lockable while you try the rest."
+      - tool: ik-multimedia-master-match
+        why: "Sets EQ, compression and limiting from your own reference tracks or built-in genre references, then leaves every setting for you to adjust."
 ---
