@@ -4,7 +4,8 @@
 // the repo is public, and search text is typed by visitors.
 // Needs a PostHog *personal* API key with the "query:read" scope, in $POSTHOG_API_KEY or the keychain:
 //   security add-generic-password -a fullspectra -s posthog-api -w '<phx_… key>'
-// Project id: $POSTHOG_PROJECT_ID, else the first project the key can see.
+// Project id: $POSTHOG_PROJECT_ID, else the only project the key can see, else the one named
+// "Fullspectra". Never guesses between several: Gad's account also holds his personal site.
 // Without a key it prints "analytics off" and exits 0, so runs don't fail before Gad sets it up.
 import { execFileSync } from 'node:child_process';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
@@ -31,8 +32,11 @@ let project = process.env.POSTHOG_PROJECT_ID;
 if (!project) {
   const r = await fetch(`${API}/api/projects/`, { headers: auth, signal: AbortSignal.timeout(30_000) });
   if (!r.ok) throw new Error(`PostHog projects ${r.status}: ${(await r.text()).slice(0, 300)}`);
-  project = String(((await r.json()) as { results: { id: number }[] }).results[0]?.id ?? '');
-  if (!project) throw new Error('PostHog: the key sees no project; set POSTHOG_PROJECT_ID');
+  const all = ((await r.json()) as { results: { id: number; name: string }[] }).results;
+  const pick = all.length === 1 ? all[0] : all.filter((p) => /fullspectra/i.test(p.name));
+  const one = Array.isArray(pick) ? (pick.length === 1 ? pick[0] : undefined) : pick;
+  if (!one) throw new Error(`PostHog: can't tell which project is Fullspectra (${all.map((p) => `${p.id} "${p.name}"`).join(', ') || 'none visible'}). Name it "Fullspectra" or set POSTHOG_PROJECT_ID.`);
+  project = String(one.id);
 }
 
 /** One SQL (HogQL) query → rows. Only our own fixed queries; no visitor text is ever put into SQL. */
