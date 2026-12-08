@@ -220,7 +220,7 @@ const jsonLd = {
               <table class="price-opts">
                 <tbody>
                   {priceOptions(d).map((o) => {
-                    const usd = `$${o.usd % 1 ? o.usd.toFixed(2) : o.usd}`;
+                    const usd = `${o.usd.estimated ? '≈' : ''}$${o.usd.value % 1 ? o.usd.value.toFixed(2) : o.usd.value}`;
                     const eur = `${o.eur.estimated ? '≈' : ''}€${o.eur.value % 1 ? o.eur.value.toFixed(2) : o.eur.value}`;
                     const only = o.runs.length < d.platforms.length && o.runs.join(' · ') !== o.label ? o.runs.join(' · ') : '';
                     return (

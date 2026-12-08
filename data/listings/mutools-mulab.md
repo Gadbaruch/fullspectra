@@ -8,10 +8,12 @@ category: workstations/full-daws
 platforms: [Windows, macOS]
 platforms_note: "MuLab 10.3 for Windows (64-bit, 32-bit fading out) and macOS (64-bit) · also sold as a VST2 plug-in for other hosts · hosts VST2, VST3 and CLAP"
 formats: [Standalone]
-price_usd: 79
-price_eur: 79
 price_model: paid
-price_note: "MuLab 10 App €79 · Plugin €78 · MuLab For Life (app + plugin, lifetime upgrades) €119 (sale price shown, regular €149) · free demo, plus the older MuLab Free 8"
+prices:
+  - { label: "MuLab 10 App", eur: 79 }
+  - { label: "MuLab 10 Plugin", eur: 78 }
+  - { label: "MuLab For Life", eur: 149, note: "app + plugin, lifetime upgrades" }
+price_note: "mutools.com, 7 Dec 2026 (For Life on sale for €119 that day) · free demo, plus the older MuLab Free 8"
 difficulty: intermediate
 difficulty_reason: "A plain interface and a working setup out of the box, but the modular sound engine has real depth."
 first_release: "2012"
@@ -99,3 +101,4 @@ A compact DAW with a built-in modular engine: you can patch your own synths, sam
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.

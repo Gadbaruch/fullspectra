@@ -107,7 +107,7 @@ Set the **risk label** to `use at your own risk` for unsigned or unknown-develop
 - **Platforms:** macOS, Windows, Linux, iOS/iPadOS, Android, Web, VR.
 - **Formats:** VST3, VST2, AU, AUv3, AAX, CLAP, LV2, standalone, web app. Leave empty if not applicable.
 - **Price model:** free, paid (with price), freemium, subscription, open source.
-  - **Several prices for the same product** (editions like Intro / Standard / Suite, or platform builds like desktop vs iPad): leave out `price_usd`, `price_eur` and `price_from`, and give one `prices` row per edition or build instead. The site shows a price table, "From <cheapest>" on rows, and the right price when someone filters by platform. List prices only; `eur` only when the developer publishes it; `platforms` only when a row applies to some of the listing's platforms:
+  - **Several prices for the same product** (editions like Intro / Standard / Suite, or platform builds like desktop vs iPad): leave out `price_usd`, `price_eur` and `price_from`, and give one `prices` row per edition or build instead. The site shows a price table, "From <cheapest>" on rows, and the right price when someone filters by platform. List prices only. Give `usd`, `eur` or both, whichever the developer or official store publishes (never convert one yourself); the site estimates a missing one and marks it "≈"; `platforms` only when a row applies to some of the listing's platforms:
     ```yaml
     prices:
       - { label: "Desktop", platforms: [macOS, Windows], usd: 199, eur: 169, note: "plug-in" }

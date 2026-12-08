@@ -9,11 +9,11 @@ instrument: [bowed-strings]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
-price_usd: 299
-price_eur: 299
 price_model: paid
-price_from: true
-price_note: "$299 / €299 (list, 7 Dec 2026); Professional edition with more mics and techniques sold separately (€499 on spitfireaudio.com/en-eu, 8 Dec 2026; US price not checked)"
+prices:
+  - { label: "Standard", usd: 299, eur: 299 }
+  - { label: "Professional", eur: 499, note: "more mics and techniques" }
+price_note: "List, 7–8 Dec 2026 (Professional € price read on spitfireaudio.com/en-eu; US price not checked)"
 difficulty: intermediate
 difficulty_reason: "A small string band with ready mixes; the Professional edition adds signal mixing."
 first_release: "2021-12"
@@ -138,3 +138,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.

@@ -1,4 +1,5 @@
 import { defineCollection } from 'astro:content';
+import { bothCurrencies } from './lib/currency';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { validateListingPath } from './lib/taxonomy';
@@ -31,10 +32,10 @@ const link = z.object({ label: z.string().min(1), url: z.url() });
 const priceOption = z.object({
   label: z.string().min(1),
   platforms: z.array(z.enum(PLATFORMS)).optional(),
-  usd: z.number().min(0),
+  usd: z.number().min(0).optional(), // give usd, eur or both; a missing one is estimated ("≈")
   eur: z.number().min(0).optional(),
   note: z.string().optional(),
-});
+}).refine((o) => o.usd !== undefined || o.eur !== undefined, { message: 'a price row needs usd, eur or both' });
 export type PriceOption = z.infer<typeof priceOption>;
 
 const listings = defineCollection({
@@ -147,12 +148,18 @@ const listings = defineCollection({
       if (PROD && d.fixture) ctx.addIssue({ code: 'custom', path: ['fixture'], message: 'fixtures must never ship to production' });
     })
     .transform((d) => {
-      if (!d.prices) return { ...d, price_usd: d.price_usd ?? 0 };
-      // The headline price is the cheapest option; euros only when every option has an official one.
-      const usd = Math.min(...d.prices.map((o) => o.usd));
-      const eurs = d.prices.map((o) => o.eur);
-      const eur = eurs.every((e) => e !== undefined) ? Math.min(...(eurs as number[])) : undefined;
-      return { ...d, price_usd: usd, price_eur: eur, price_from: new Set(d.prices.map((o) => o.usd)).size > 1 };
+      if (!d.prices) return { ...d, price_usd: d.price_usd ?? 0, price_usd_est: false, price_eur_est: false };
+      // The headline price is the cheapest option in each currency; estimated figures stay marked.
+      const rows = d.prices.map((o) => bothCurrencies(o.usd, o.eur));
+      const cheapest = (k: 'usd' | 'eur') => rows.reduce((a, b) => (b[k].value < a[k].value ? b : a))[k];
+      const usd = cheapest('usd');
+      const eur = cheapest('eur');
+      return {
+        ...d,
+        price_usd: usd.value, price_usd_est: usd.estimated,
+        price_eur: eur.value, price_eur_est: eur.estimated,
+        price_from: new Set(rows.map((r) => r.usd.value)).size > 1,
+      };
     }),
 });
 

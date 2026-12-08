@@ -20,9 +20,9 @@ export interface PublicListing {
   runs_on: string[];
   formats: string[];
   price: {
-    model: string; usd: number; eur: number; eur_estimated: boolean; label: string; note?: string;
+    model: string; usd: number; usd_estimated?: boolean; eur: number; eur_estimated: boolean; label: string; note?: string;
     /** Editions or platform builds, each with its own price (when there's more than one). */
-    options?: { label: string; platforms: string[]; usd: number; eur: number; eur_estimated: boolean; note?: string }[];
+    options?: { label: string; platforms: string[]; usd: number; usd_estimated: boolean; eur: number; eur_estimated: boolean; note?: string }[];
   };
   sale: PublicSale[];
   level: string;

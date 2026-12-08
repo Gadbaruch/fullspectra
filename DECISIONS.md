@@ -193,3 +193,6 @@ Gad's notes after testing the branch.
 ## 2026-12-08 — Curated lists, and new listings are checked against them (Gad)
 - `/lists/` holds curated lists (`data/lists/*.md`, frontmatter only): a premise, how we picked, and sections of picks (listing slug + one-line reason). Prices, level and sales come from the listing; a pick with no published listing fails the build. 50 lists in seven themes; list pages have the shelf filter column.
 - The listing skill gained **Step 6b**: before publishing, check every list and add the new tool where it genuinely fits (8–14 picks per list, facts from the listing only, update stated counts, same commit). New lists are not created by the listing flow.
+
+## 2026-12-08 — Price rows may give € only (Gad)
+- Some developers publish only euro prices (MuLab), or we can only read them from Europe (Spitfire, Image-Line). A `prices` row now takes `usd`, `eur` or both; the missing one is estimated and shown with "≈". Converted the same day: MuLab, FL Studio, Abbey Road Two, Abbey Road Orchestra.

@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { priceIn, SYMBOL, type Currency } from './currency';
+import { priceIn, bothCurrencies, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
 import { devSlug, TAG_FEEL, THIS_YEAR } from './filter-core';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
@@ -142,18 +142,17 @@ export function priceOptions(d: Listing['data']) {
     label: o.label,
     note: o.note,
     runs: o.platforms ?? [...d.platforms],
-    usd: o.usd,
-    eur: priceIn({ price_usd: o.usd, price_eur: o.eur }, 'EUR'),
+    ...bothCurrencies(o.usd, o.eur),
   }));
 }
 
 /** Compact option data for the filters: [platforms, usd, eur] per option (empty when one price). */
-export const filterOpts = (d: Listing['data']) => priceOptions(d).map((o) => ({ l: o.label, r: o.runs, u: o.usd, e: o.eur.value }));
+export const filterOpts = (d: Listing['data']) => priceOptions(d).map((o) => ({ l: o.label, r: o.runs, u: o.usd.value, e: o.eur.value }));
 
 /** The cheapest option's label (shown under a "From" price), or undefined for a single price. */
 export const cheapestOption = (d: Listing['data']) => {
   const o = priceOptions(d);
-  return o.length ? o.reduce((a, b) => (b.usd < a.usd ? b : a)) : undefined;
+  return o.length ? o.reduce((a, b) => (b.usd.value < a.usd.value ? b : a)) : undefined;
 };
 
 /** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
