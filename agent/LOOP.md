@@ -25,8 +25,14 @@ cd "$WT"
 - **Hard rules** (CLAUDE.md) are yours to check before every push: official developer/store links
   only, no downloads hosted, no cracks, keywords never describe quality, "used by" only with a
   source you read, third-party content = headline + link + very short excerpt + own summary,
-  images only from the developer's site or official store pages (product UI/hardware only;
-  source recorded), AI model licences shown.
+  AI model licences shown.
+- **Images** (rule changed by Gad, 8 Dec 2026; skill Step 2.6 has the details): official origins
+  first (press kit or permission → developer's site, docs, GitHub, official videos/socials →
+  official store pages). Only if none shows the current product, any public source (retailer,
+  KVR, review, article, video frame): credit the publisher (`Image: MusicRadar`), permission
+  "third-party, no official image found" with URL and date, and list the official places checked
+  in *Missing / to check*. Always the product's current interface (or hardware), never cover
+  art, logos or portraits; stored on our site; removed on request.
 - **Free/freemium listings** (skill rule, Gad 8 Dec 2026): `url` (Visit developer) must open a page
   where the free version is visible (Free price, free download or sign-up, free plan; a FAQ mention or
   a trial doesn't count). A separate free edition (Player, Lite, Discover, Intro, Play, Nucleus…)

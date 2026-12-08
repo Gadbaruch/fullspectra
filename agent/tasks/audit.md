@@ -17,15 +17,17 @@ fix (`audit: links (…)`, `audit: facts (…)`, `audit: taxonomy (…)`).
    price, platforms, formats, last update, price model, and for free/freemium tools that `url`
    still shows the free version (see the free-edition rule in LOOP.md). Fix differences, add a History line,
    record the date.
-4. **Reports from the public:** none reach the agent yet (they arrive in Gad's email). Skip.
+4. **Missing images:** give up to 10 listings that have no image one, per the image rule in
+   LOOP.md (official sources first, third-party only when none shows the current product).
+5. **Reports from the public:** none reach the agent yet (they arrive in Gad's email). Skip.
 
 ## Sundays: categorisation
-5. Look at the tree with the content: shelves/sub-shelves with > 40 tools (split?), < 3 tools
+6. Look at the tree with the content: shelves/sub-shelves with > 40 tools (split?), < 3 tools
    (merge or fold?), tools whose keywords and summary fit another shelf better (move), sample
    counts and top products in `data/taxonomy.json` that drift from real content, Feels that are
    unused, near-duplicates or missing (a sound several listings describe in `why` text but no
    Feel covers).
-6. Apply the clear improvements directly (Gad: everything live). For each structural change:
+7. Apply the clear improvements directly (Gad: everything live). For each structural change:
    update `data/taxonomy.json` (descriptions, intros), move listings' `category`, add redirects in
    `astro.config.mjs` for every renamed/removed URL, re-check affected differentiators, and log
    one dated line in `DECISIONS.md` with the reasoning. Feels list changes also follow the
