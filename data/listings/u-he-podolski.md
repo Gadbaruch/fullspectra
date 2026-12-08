@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Podolski
 slug: u-he-podolski
 developer: u-he
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.2.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
+differentiators:
+  - text: "One of three free synths on this shelf, CPU-light and maintained since 2005."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "One oscillator with an arpeggiator and 16-step sequencer."
+    vs: *peers
 keywords:
   - k: vintage
     why: "A straightforward virtual analogue design."
@@ -111,3 +116,4 @@ A free, CPU-light virtual analogue synth from 2005, still maintained: one oscill
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
 - 2026-12-07 filed under instruments/synths/analog-style from u-he's product description and shop section
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

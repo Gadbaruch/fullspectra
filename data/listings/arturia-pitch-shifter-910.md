@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Pitch SHIFTER-910"
 slug: arturia-pitch-shifter-910
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "v1.0.0 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Based on the H910 Harmonizer, with dual-voice shifting."
+    vs: &peers [baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "An LFO and envelope follower move the pitch."
+    vs: *peers
 keywords:
   - k: glitchy
     why: "Digital H910 grit and artefacts."
@@ -123,3 +128,4 @@ A pitch and formant shifter based on the H910 Harmonizer, with an LFO, envelope 
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 independent mentions added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.

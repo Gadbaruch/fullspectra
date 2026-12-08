@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Memory V"
 slug: arturia-memory-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "v1.0.0 (2026-05-20, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the 1982 Memorymoog, a six-voice polysynth with ladder filters."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Over 300 presets for heavy basses, leads and pads."
+    vs: *peers
 keywords:
   - k: warm
     why: "Ladder-filter analog tone."
@@ -134,3 +139,4 @@ A recreation of the 1982 Memorymoog, a six-voice analog polysynth with ladder fi
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

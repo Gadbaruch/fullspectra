@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "One"
 slug: fabfilter-one
 developer: FabFilter
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026-04"
 last_update_note: "v3.52 (installer dated April 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "One alias-free oscillator, one filter, one envelope and an LFO, all on one page."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "FabFilter's first plugin, suited to learning subtractive synthesis."
+    vs: *peers
 keywords:
   - k: vintage
     why: "Tuned for the character of a classic analog monosynth."
@@ -108,3 +113,4 @@ FabFilter's first plugin: a simple synth with a single alias-free oscillator (tr
 - 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Synths › Analog-style: fabfilter.com calls it a basic synthesizer tuned for "the character and warmth of a classic analog synthesizer"
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

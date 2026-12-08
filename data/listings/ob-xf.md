@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: OB-Xf
 slug: ob-xf
 developer: Surge Synth Team
@@ -26,6 +26,13 @@ keywords:
     why: "Analog-style detune, filters and voice variation."
   - k: lush
     why: "Brassy, wide polyphonic pads are its home ground."
+differentiators:
+  - text: "One of three free synths on this shelf, and open source."
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+  - text: "Carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift."
+    vs: *peers
+  - text: "Runs on Linux, as CLAP and LV2."
+    vs: *peers
 tags: [emulation]
 industry_use: none found
 risk_label: none
@@ -112,3 +119,4 @@ A free, open-source virtual analog polysynth inspired by Oberheim's OB-X, carryi
 ## History
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Analog-style: official page "inspired by the venerable Oberheim OB-X" (virtual analog synthesizer on the panel).
 - 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

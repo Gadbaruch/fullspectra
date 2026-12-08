@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: Warp
 slug: baby-audio-warp
 developer: Baby Audio
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2024-12"
 last_update_note: "v1.0"
 added: 2026-12-07
+differentiators:
+  - text: "The only free plugin on this shelf."
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+  - text: "Varispeed with a Stretch knob that moves pitch independently of time."
+    vs: *peers
+  - text: "Also runs on iPhone and iPad as an AUv3."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Slow down while pitching up: pitch and time pulled apart."
@@ -120,3 +127,4 @@ A free varispeed effect made with Andrew Huang, taken from one of Transit 2's mo
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
