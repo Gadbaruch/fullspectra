@@ -20,7 +20,7 @@ last_update_note: "Current version date not found"
 added: 2026-12-08
 differentiators:
   - text: "Delay lines that change their sample rate, the method of PSP's older 84 and 85 delays, for tape-like pitch and filter effects."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
   - text: "Semi-modular routing of 17 filter types, a drive stage and a spring, plate or room reverb around two delay lines."
     vs: *peers
   - text: "Delay gating limits how many echoes sound, and wet-signal ducking clears them while the source plays."
@@ -109,3 +109,4 @@ A semi-modular stereo delay built on PSP's 84 and 85 delays, whose delay lines c
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Delay: PSP calls it "the ultimate creative semi-modular delay machine".
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).

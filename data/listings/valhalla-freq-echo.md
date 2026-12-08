@@ -20,7 +20,7 @@ last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
 differentiators:
   - text: "One of two free delays on this shelf: a frequency shifter with an analog echo."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, psp-audioware-psp-285]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
   - text: "Barberpole phasing and endless rising or falling echoes."
     vs: *peers
 keywords:
@@ -133,3 +133,4 @@ Valhalla's first plugin and still free: a Bode-style frequency shifter combined 
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).

@@ -471,10 +471,9 @@
     "https://www.musicradar.com/news/waldorf-streichfett-string-synth-plugin"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "waldorf-streichfett"
   },
   {
    "name": "SplitEQ 2",
@@ -487,10 +486,9 @@
     "https://www.synthtopia.com/content/2022/03/21/eventide-updates-spliteq-with-user-requested-features/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "eventide-spliteq-2"
   },
   {
    "name": "Infiltrator 2",
@@ -503,10 +501,9 @@
     "https://www.musicradar.com/reviews/devious-machines-infiltrator-2"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "devious-machines-infiltrator"
   },
   {
    "name": "UltraVox 2",
@@ -645,10 +642,9 @@
     "https://www.attackmagazine.com/reviews/gear-software/eventide-instant-flanger-mk-ii/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "eventide-instant-flanger-mk-ii"
   },
   {
    "name": "Cluster Delay",
@@ -661,10 +657,9 @@
     "https://www.musicradar.com/news/minimal-audio-cluster-delay-plugin"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "minimal-audio-cluster-delay"
   },
   {
    "name": "Crumar Spirit",
@@ -677,10 +672,9 @@
     "https://www.synthtopia.com/content/2025/08/19/cherry-audio-crumar-spirit-virtual-instrument-now-available/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings run",
-   "claimed_at": "2026-12-08T13:00:00+01:00"
+   "slug": "cherry-audio-crumar-spirit"
   },
   {
    "name": "SpectraLayers Pro 13",
