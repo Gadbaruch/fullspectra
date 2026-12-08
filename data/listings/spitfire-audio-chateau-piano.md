@@ -21,7 +21,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "The 1901 Steinway B from Château d'Hérouville, which Spitfire says is heard on Elton John, Bowie and Fleetwood Mac albums."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, aas-lounge-lizard-ep-5]
   - text: "8 signals and 37 presets."
     vs: *peers
 keywords:
@@ -114,3 +114,4 @@ The 1901 Steinway B from Château d’Hérouville (‘Strawberry Studios’) nea
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “The pure, unadulterated, and stunningly authentic sound of the Steinway B, as it exists in the legendary Château.”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).

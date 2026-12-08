@@ -22,6 +22,8 @@ sections:
         why: "A tonewheel organ with drawbars, percussion and rotary speed. The sound behind gospel, soul and house organ parts."
       - tool: arturia-stage-73-v
         why: "A physically modelled Rhodes with an amp and pedal rig: the Motown and 1970s funk electric piano, for soulful chords."
+      - tool: aas-lounge-lizard-ep-5
+        why: "Modelled tine and reed electric pianos, from mellow chords to a growling bark. A small download that plays straight away."
       - tool: arturia-solina-v
         why: "A modelled Solina String Ensemble, the 1970s string machine heard in disco. Warm, swirling string pads."
       - tool: roland-juno-60

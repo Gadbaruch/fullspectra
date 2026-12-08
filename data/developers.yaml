@@ -1622,3 +1622,27 @@ polyverse:
   about: Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse.
   checked: false
   source: https://polyversemusic.com/products/comet/
+
+two-notes:
+  name: Two notes
+  site: https://www.two-notes.com/
+  kind: company
+  about: French maker of Torpedo cab simulators, Captor load boxes, DynIR virtual cabinets and GENOME.
+  checked: false
+  source: https://www.two-notes.com/en/genome-2/
+
+applied-acoustics-systems:
+  name: Applied Acoustics Systems
+  site: https://www.applied-acoustics.com/
+  kind: company
+  about: Canadian physical-modelling plugin maker (Lounge Lizard, Chromaphone, String Studio).
+  checked: false
+  source: https://www.applied-acoustics.com/lounge-lizard-ep-5/
+
+waldorf:
+  name: Waldorf
+  site: https://waldorfmusic.com/
+  kind: company
+  about: German synthesizer maker (founded 1989) of hardware and software wavetable instruments.
+  checked: false
+  source: https://waldorfmusic.com/blofeld-plugin/

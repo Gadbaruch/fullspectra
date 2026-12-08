@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A sampled Fazioli F228 recorded at Metropolis Studios, which Waves says was used on Adele's 'Hello'."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, aas-lounge-lizard-ep-5]
   - text: "Blendable mic positions in a compact instrument."
     vs: *peers
 keywords:
@@ -126,3 +126,4 @@ A sampled Fazioli F228 concert grand recorded at Metropolis Studios in London, t
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in Waves' description), instrument piano; judgement → Backfill to review. Agent, requested by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).

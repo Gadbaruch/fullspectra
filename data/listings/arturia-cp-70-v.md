@@ -22,7 +22,7 @@ last_update_note: "v1.0.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only Yamaha CP-70 electric grand here."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, aas-lounge-lizard-ep-5]
   - text: "Eight dynamic layers and a 16-slot effects rig."
     vs: *peers
 keywords:
@@ -142,3 +142,4 @@ A recreation of Yamaha's CP-70 electric grand, the electro-acoustic piano of 197
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in the product page wording), instrument electric-piano; judgement → Backfill to review. Agent, requested by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
