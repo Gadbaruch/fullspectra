@@ -7,9 +7,12 @@ category: workstations/plugin-hosts
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows · hosts AU, VST and VST3 plug-ins"
 formats: [Standalone]
-price_usd: 169
 price_model: paid
-price_note: "Two editions, Gig Performer Pro and Essentials · $169 for one platform, $199 for Mac + Windows as listed on gigperformer.com (edition mapping to check) · 14-day free trial"
+prices:
+  - { label: "Essentials", usd: 59, note: "Mac + Windows" }
+  - { label: "Pro, one platform", usd: 169 }
+  - { label: "Pro, Mac + Windows", usd: 199 }
+price_note: "gigperformer.com, 8 Dec 2026 · 14-day free trial"
 difficulty: intermediate
 difficulty_reason: "You wire plugins together in a patch view rather than channel strips; flexible, but it takes some planning to build a live rig."
 first_release: "2016"
@@ -107,3 +110,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. Essentials $59 read on gigperformer.com/gig-performer-essentials 8 Dec 2026.

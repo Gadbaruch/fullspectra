@@ -8,10 +8,11 @@ category: workstations/full-daws
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS (Apple Silicon and Intel), Windows and Linux downloads listed on the Harrison store"
 formats: [Standalone]
-price_usd: 29.99
 price_model: paid
-price_from: true
-price_note: "Two editions: Mixbus 12 ($29.99) and Mixbus 12 Pro ($99.99, adds SSL 9000 J channel strip and Dolby Atmos tools), as shown on store.harrisonaudio.com on 7 Dec 2026"
+prices:
+  - { label: "Mixbus 12", usd: 29.99 }
+  - { label: "Mixbus 12 Pro", usd: 99.99, note: "adds SSL 9000 J channel strip and Dolby Atmos tools" }
+price_note: "store.harrisonaudio.com, 7 Dec 2026"
 difficulty: intermediate
 difficulty_reason: "The console-style mixer is quick to read if you know analog desks; the Ardour-based editing side takes longer."
 first_release: "2009"
@@ -113,3 +114,4 @@ A DAW laid out like a Harrison analog mixing console: every channel has its own 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

@@ -8,10 +8,11 @@ category: effects/dynamics
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
-price_usd: 199
-price_eur: 169
 price_model: paid
-price_note: "$199 list \u00b7 30-day full trial \u00b7 iPad version $29.99 on the App Store \u00b7 also in FabFilter bundles"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 199, eur: 169, note: "plug-in" }
+  - { label: "iPad", platforms: [iOS], usd: 29.99, note: "App Store" }
+price_note: "30-day full desktop trial · also in FabFilter bundles"
 difficulty: beginner
 difficulty_reason: "Pick Single Vocal or Allround, set Threshold and Range, and listen to what it catches; useful results in minutes."
 first_release: "2012-10"
@@ -140,3 +141,4 @@ A de-esser that listens for sibilance with an intelligent detector tuned for sin
 - 2026-12-07 approved by Gad
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

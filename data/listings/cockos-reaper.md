@@ -8,10 +8,11 @@ category: workstations/full-daws
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS and Linux · hosts VST2, VST3, AU, CLAP, LV2 and JSFX plug-ins · small download, portable install possible"
 formats: [Standalone]
-price_usd: 60
 price_model: paid
-price_from: true
-price_note: "One full version: $60 discounted license (personal use, businesses under $20k/year, education, non-profits) or $225 commercial license · includes updates through version 8.99 · 60-day full evaluation, DRM-free"
+prices:
+  - { label: "Discounted licence", usd: 60, note: "personal use, businesses under $20k/year, education, non-profits" }
+  - { label: "Commercial licence", usd: 225 }
+price_note: "One full version, two licences · includes updates through version 8.99 · 60-day full evaluation, DRM-free"
 difficulty: advanced
 difficulty_reason: "Everything is customisable, which is powerful but means a lot of settings and actions to learn."
 first_release: "2006"
@@ -131,3 +132,4 @@ A full-featured, very customisable DAW from a small independent developer: one v
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

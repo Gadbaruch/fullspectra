@@ -13,7 +13,7 @@ price_usd: 299
 price_eur: 299
 price_model: paid
 price_from: true
-price_note: "$299 / €299 (list, 7 Dec 2026); Professional edition with more mics and techniques sold separately"
+price_note: "$299 / €299 (list, 7 Dec 2026); Professional edition with more mics and techniques sold separately (€499 on spitfireaudio.com/en-eu, 8 Dec 2026; US price not checked)"
 difficulty: intermediate
 difficulty_reason: "A small string band with ready mixes; the Professional edition adds signal mixing."
 first_release: "2021-12"

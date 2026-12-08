@@ -8,11 +8,11 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.14+ (Intel and Apple Silicon) · Windows 7–11, 64-bit · iPhone and iPad with iOS/iPadOS 16+ · also VST2 · standalone on iOS only · Waldorf's own licence (my Waldorf account, up to 3 computers, no dongle)"
 formats: [VST3, AU, AAX, AUv3, Standalone]
-price_usd: 14.99
-price_eur: 17.99
-price_from: true
 price_model: paid
-price_note: "iOS app $14.99 / 17.99 € (App Store and Waldorf's iOS page) · desktop plugin 99 € on Waldorf's shop, $109.99 on KVR Marketplace · free trial version of the plugin from Waldorf"
+prices:
+  - { label: "iOS app", platforms: [iOS], usd: 14.99, eur: 17.99, note: "App Store" }
+  - { label: "Desktop plug-in", platforms: [macOS, Windows], usd: 109.99, eur: 99, note: "$ price from KVR Marketplace" }
+price_note: "Free trial version of the desktop plug-in from Waldorf"
 difficulty: beginner
 difficulty_reason: "One panel of knobs and buttons like the hardware: pick a registration, balance strings against solo, add effects."
 first_release: "2022-11"
@@ -139,3 +139,4 @@ Waldorf's string synthesizer as software: the sound engine of its Streichfett ha
 ## History
 - 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Analog-style: Waldorf calls it a string machine ("String Synthesizer"), and string machines live on this shelf (Solina V, XILS 505).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

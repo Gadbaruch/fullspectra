@@ -8,9 +8,11 @@ category: effects/reverb
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · iOS version as an AUv3 app · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX, AUv3]
-price_usd: 90
 price_model: paid
-price_note: "List price $90 (plugin-alliance.com, 7 Dec 2026; on sale for $24.99 that day) · iOS version sold separately on the App Store ($4.99)"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 90, note: "plug-in" }
+  - { label: "iOS", platforms: [iOS], usd: 4.99, note: "App Store" }
+price_note: "Desktop list price on plugin-alliance.com, 7 Dec 2026 (on sale for $24.99 that day)"
 difficulty: advanced
 difficulty_reason: "Granular controls plus modulation make it a sound-design tool."
 first_release: "2021-04"
@@ -136,3 +138,4 @@ A granular reverb: incoming audio is cut into tiny grains whose size, shape, spe
 - 2026-12-07 filed under effects/reverb: reverb built from granular processing (PA: 'granular reverb')
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

@@ -8,9 +8,11 @@ category: effects/pitch-vocal
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows plugin suite · Moments needs an ARA host and isn't available on Intel Macs"
 formats: [VST3, AU, AAX]
-price_usd: 249
 price_model: paid
-price_note: "$249 list ($179 launch price until 7 Dec 2026) · upgrade from Nectar 4 from $89 · Nectar 5 Elements $55"
+prices:
+  - { label: "Nectar 5 Elements", usd: 55 }
+  - { label: "Nectar 5", usd: 249 }
+price_note: "$179 launch price until 7 Dec 2026 · upgrade from Nectar 4 from $89"
 difficulty: intermediate
 difficulty_reason: "Vocal Assistant builds a usable chain in one click; the modules and Moments reward mixing experience."
 first_release: "2026-11"
@@ -101,3 +103,4 @@ A vocal mixing suite: Vocal Assistant listens to a vocal and builds a chain of E
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Pitch & vocal: a vocal processing suite.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

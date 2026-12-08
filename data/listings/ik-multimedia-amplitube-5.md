@@ -8,10 +8,11 @@ category: effects/multi-fx
 platforms: [macOS, Windows]
 platforms_note: "Standalone and plugin on Mac and Windows (AU on Mac only) · separate AmpliTube apps for iPhone and iPad"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 199.99
 price_model: paid
-price_from: true
-price_note: "$199.99 regular (often on sale, e.g. $29.99 in Nov 2026) · free AmpliTube 5 CS edition with a smaller gear set · MAX v2 edition $299.99 regular"
+prices:
+  - { label: "AmpliTube 5", usd: 199.99 }
+  - { label: "AmpliTube 5 MAX v2", usd: 299.99 }
+price_note: "Often on sale (e.g. $29.99 in Nov 2026) · free AmpliTube 5 CS edition with a smaller gear set"
 difficulty: beginner
 difficulty_reason: "Presets and drag-and-drop gear chains are quick to use; mic placement, routing and the full gear list go deep."
 first_release: "2021-01"
@@ -120,3 +121,4 @@ A guitar and bass amp simulator that runs standalone or as a plugin: you build a
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 differentiators re-checked against new shelf peers (devious-machines-infiltrator); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-kaoss-pad); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

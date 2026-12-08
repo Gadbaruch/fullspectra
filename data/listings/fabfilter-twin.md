@@ -8,10 +8,11 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
-price_usd: 149
-price_eur: 129
 price_model: paid
-price_note: "$149 list \u00b7 30-day full trial \u00b7 iPad version $24.99 on the App Store \u00b7 also in FabFilter bundles"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 149, eur: 129, note: "plug-in" }
+  - { label: "iPad", platforms: [iOS], usd: 24.99, note: "App Store" }
+price_note: "30-day full desktop trial · also in FabFilter bundles"
 difficulty: intermediate
 difficulty_reason: "Presets and a clean layout make it easy to play; building patches with the drag-and-drop modulation needs synthesis basics."
 first_release: "2005-12"
@@ -165,3 +166,4 @@ A virtual-analog subtractive synth with four analog-modelled oscillators, filter
 - 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (waldorf-streichfett, cherry-audio-crumar-spirit); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

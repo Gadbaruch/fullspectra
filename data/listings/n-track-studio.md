@@ -8,11 +8,12 @@ category: workstations/full-daws
 platforms: [Windows, macOS, Linux, iOS, Android]
 platforms_note: "Desktop (Windows, macOS, Linux) and mobile apps (iOS, Android) share the same project format"
 formats: [Standalone]
-price_usd: 69
-price_eur: 69
 price_model: paid
-price_from: true
-price_note: "Desktop editions: Standard €69, Extended €139, Suite €229 (adds 400+ sample instruments and loops) · Suite+ subscription covers all platforms from €14.95/month · mobile apps are free to download with in-app upgrades · free trial"
+prices:
+  - { label: "Standard", platforms: [Windows, macOS, Linux], usd: 69, eur: 69 }
+  - { label: "Extended", platforms: [Windows, macOS, Linux], usd: 139, eur: 139 }
+  - { label: "Suite", platforms: [Windows, macOS, Linux], usd: 229, eur: 229, note: "adds 400+ sample instruments and loops" }
+price_note: "Desktop list prices (ntrack.com; US prices from n-Track's press page) · Suite+ subscription covers all platforms from €14.95/month · mobile apps are free to download with in-app upgrades · free trial"
 difficulty: intermediate
 difficulty_reason: "A conventional recording DAW with a friendly layout; the many editions and add-ons take some sorting out."
 first_release: "1996"
@@ -114,3 +115,4 @@ A long-running multitrack DAW from Italy that runs on Windows, Mac, Linux, iPhon
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. US desktop prices $69 / $139 / $229 from ntrack.com/press.php (search result, 8 Dec 2026).

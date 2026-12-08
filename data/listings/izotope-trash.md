@@ -8,9 +8,11 @@ category: effects/saturation-distortion
 platforms: [macOS, Windows, iOS]
 platforms_note: "Mac and Windows plugin, 64-bit only (no VST2) · iPad app (iPadOS 15+), AUv3, officially supported in Logic Pro for iPad"
 formats: [VST3, AU, AAX, AUv3]
-price_usd: 99
 price_model: paid
-price_note: "$99 list · upgrade from earlier versions $49 · free Trash Lite version · iPad app free to download, full version $19.99 in-app"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 99 }
+  - { label: "iPad", platforms: [iOS], usd: 19.99, note: "free download, full version in-app" }
+price_note: "Upgrade from earlier versions $49 · free Trash Lite version"
 difficulty: intermediate
 difficulty_reason: "One Drive knob and a dice button give quick results; blending two distortion curves, convolution and the envelope follower takes exploring."
 first_release: "2024-03"
@@ -125,3 +127,4 @@ A creative distortion plugin that blends two distortion curves (60 types), sends
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Saturation & distortion: iZotope sells it as a "creative distortion plugin".
 - 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
