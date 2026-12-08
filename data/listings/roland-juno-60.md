@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1982 JUNO-60 polysynth."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-novation-bass-station, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-novation-bass-station, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-system-8, gforce-axxess]
   - text: "Switchable JUNO-60 or JUNO-106 high-pass filter voicing, and polyphony raised to eight voices."
     vs: *peers
   - text: "Condition knob ages the virtual circuits; Circuit Mod tweaks the character in real time."
@@ -107,3 +107,4 @@ Roland's plugin recreation of the JUNO-60, its 1982 polysynth, modelled with ACB
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Analog-style: Roland's model of its analogue JUNO-60.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).

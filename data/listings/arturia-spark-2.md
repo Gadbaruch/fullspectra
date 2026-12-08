@@ -21,7 +21,7 @@ last_update_note: "v1.23.1 (2026-10-30, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Synthesised and sampled drums with a pattern sequencer."
-    vs: &peers [ableton-note, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, akai-mpc-3]
+    vs: &peers [ableton-note, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, akai-mpc-3, audiomodern-playbeat-4]
   - text: "Loads samples and REX loops."
     vs: *peers
 keywords:
@@ -145,3 +145,4 @@ A drum instrument combining synthesised and sampled drums with a pattern sequenc
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).

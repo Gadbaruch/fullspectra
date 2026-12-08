@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Made with Novation: a model of its 1993 Bass Station, with the original oscillators, 12 and 24 dB filters and envelopes."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-juno-60, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-system-8, gforce-axxess]
   - text: "Adds up to 16-voice polyphony and unison to a synth that was mono, plus a sub oscillator, FM and a high-pass filter."
     vs: *peers
   - text: "X-LFO and X-ADSR are pre-wired to almost every parameter, so modulation needs no routing."
@@ -112,3 +112,4 @@ A software Novation Bass Station, made by GForce with Novation: the 1993 analogu
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Analog-style: a model of Novation's 1993 analogue bass synth.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).

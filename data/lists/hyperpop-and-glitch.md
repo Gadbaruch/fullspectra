@@ -12,6 +12,8 @@ sections:
         why: "Turns sung takes into robotic, hypermodern vocals with FFT retuning, formant shifting and freeze; play new melodies from one take via MIDI. For pop, hyperpop and electronic producers."
       - tool: brainworx-bx-crispytuner
         why: "A vocal tuner that goes from subtle correction to the hard-tuned effect, with formant control and a zero-latency Live mode."
+      - tool: izotope-vocalsynth-2
+        why: "Vocoder, talkbox and bitcrushed Compuvox robot voices in one plugin, played from MIDI or following the voice, with a tempo-synced stutter effect after them."
   - heading: Stutters and skips
     picks:
       - tool: izotope-stutter-edit-2

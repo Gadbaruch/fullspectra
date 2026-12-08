@@ -312,9 +312,10 @@
     "https://www.gearnews.com/arc-on-ear-ik-multimedia-studio/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-08",
-   "note": "2026-12-08: skipped, ikmultimedia.com disallows ClaudeBot, first release date not found in any source, no official image reachable."
+   "note": "2026-12-08: skipped, ikmultimedia.com disallows ClaudeBot, first release date not found in any source, no official image reachable.",
+   "reason": "ikmultimedia.com robots.txt disallows ClaudeBot; no official page can be read"
   },
   {
    "name": "Kaoss Pad",
@@ -507,8 +508,9 @@
     "https://www.soundonsound.com/reviews/leapwing-ultravox"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "leapwing-ultravox-2"
   },
   {
    "name": "SYSTEM-8",
@@ -521,8 +523,9 @@
     "https://www.soundonsound.com/reviews/roland-system-8"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "roland-system-8"
   },
   {
    "name": "SampleTank 4",
@@ -535,8 +538,9 @@
     "https://www.musicradar.com/news/ik-multimedia-offer-up-their-popular-se-titles-for-only-dollareuro3999-this-memorial-day-with-amplitube-modo-drums-and-sampletank-included"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "skipped",
+   "added": "2026-12-08",
+   "reason": "ikmultimedia.com robots.txt disallows ClaudeBot; no official page can be read"
   },
   {
    "name": "Revoice Pro 5",
@@ -549,8 +553,9 @@
     "https://www.soundonsound.com/reviews/synchro-arts-revoice-pro-4"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "synchro-arts-revoice-pro"
   },
   {
    "name": "Playbeat 4",
@@ -563,8 +568,9 @@
     "https://bedroomproducersblog.com/2022/06/02/audiomodern-playbeat-lite/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "audiomodern-playbeat-4"
   },
   {
    "name": "VocalSynth 2",
@@ -577,8 +583,9 @@
     "https://www.soundonsound.com/reviews/izotope-vocalsynth-2"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "izotope-vocalsynth-2"
   },
   {
    "name": "AXXESS",
@@ -591,8 +598,9 @@
     "https://bedroomproducersblog.com/2024/05/14/gforce-axxess-free/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "gforce-axxess"
   },
   {
    "name": "CUBE",

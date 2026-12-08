@@ -22,6 +22,8 @@ sections:
         why: "Roland's own 303 with a pattern randomiser. Acid lines you didn't write, on the sound they were made for."
       - tool: baby-audio-tekno
         why: "A drum synth with no samples and a built-in generative sequencer: design the hits, then let it write the groove."
+      - tool: audiomodern-playbeat-4
+        why: "Rolls a whole drum pattern and kit from up to three chosen genres; keep the parts you like and roll the rest, or let Infinity mode write a new pattern every loop."
   - heading: New sounds
     picks:
       - tool: baby-audio-atoms

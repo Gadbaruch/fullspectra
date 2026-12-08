@@ -20,7 +20,7 @@ last_update_note: "3.3.1 on the App Store (2 Dec 2026); Patterning 3 came out Ma
 added: 2026-12-07
 differentiators:
   - text: "Each track is a ring on a circle; different ring lengths drift into polymeters."
-    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, akai-mpc-3]
+    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, akai-mpc-3, audiomodern-playbeat-4]
   - text: "Probability and swing per loop."
     vs: *peers
 keywords:
@@ -134,3 +134,4 @@ A drum machine where each track is a ring on a circle instead of a row on a grid
 - 2026-12-07 resolved more Missing items: Equipboard checked (no artists)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).

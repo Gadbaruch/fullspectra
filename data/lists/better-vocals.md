@@ -3,7 +3,7 @@ title: "Vocals sound amateur? Tuning, cleanup, de-essing, space"
 status: approved
 group: fix
 premise: "A vocal chain in order: clean it, tune it, tame the esses, even out the level, then give it a space."
-how_picked: "One or two tools for each stage of the chain, most of them built for voice. The last section is one plugin that builds the whole chain for you."
+how_picked: "One or two tools for each stage of the chain, most of them built for voice. The last section is two plugins that each cover the whole chain for you."
 updated: 2026-12-08
 sections:
   - heading: Clean up
@@ -38,4 +38,6 @@ sections:
     picks:
       - tool: izotope-nectar-5
         why: "Vocal Assistant listens and builds a full chain (EQ, compression, de-essing, pitch, delay, reverb) for you to adjust. In ARA hosts, Moments puts effects on single words."
+      - tool: leapwing-ultravox-2
+        why: "Six processors in a fixed vocal chain (compression, gate, de-esser, harmonics, air, reverb), each set with one control while attack and release run automatically."
 ---
