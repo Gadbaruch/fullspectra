@@ -1,5 +1,5 @@
 import {
-  parseState, serializeState, matches, anyActive, rangeText, clickStop, colorAt,
+  parseState, serializeState, matches, priceFor, anyActive, rangeText, clickStop, colorAt,
   emptyState, FULL, GRAD, mergeQuery, rememberState, RUNS_LABEL, INSTRUMENT_LABEL, type SliderKey, TAG_LABEL, TAG_FEEL, TAG_COLOR, type FilterState, type RowData,
 } from '../lib/filter-core';
 
@@ -30,10 +30,13 @@ export function initShelf(root: HTMLElement) {
       inst: (el.dataset.inst ?? '').split(',').filter(Boolean),
       feels: (el.dataset.feels ?? '').split(','),
       tags: (el.dataset.tags ?? '').split(',').filter(Boolean),
+      opts: undefined as RowData['opts'],
     } satisfies RowData,
+    // Per-edition / per-platform prices in both currencies: [{ r: platforms, u: usd, e: eur }].
+    optsRaw: el.dataset.opts ? (JSON.parse(el.dataset.opts) as { l: string; r: string[]; u: number; e: number }[]) : [],
   }));
   // Card mode (home, category): each card carries its tools' filter data as JSON.
-  type CardRow = RowData & { usd: number; eur: number };
+  type CardRow = RowData & { usd: number; eur: number; opts?: { r: string[]; u: number; e: number; price: number }[] };
   const cards = $$<HTMLAnchorElement>('[data-card]').map((el) => ({
     el,
     base: el.dataset.href ?? el.getAttribute('href')!,
@@ -45,8 +48,16 @@ export function initShelf(root: HTMLElement) {
   const cur = () => (document.documentElement.dataset.cur === 'EUR' ? 'EUR' : 'USD');
   const sym = () => (cur() === 'EUR' ? '€' : '$');
   const applyCur = () => {
-    for (const r of rows) r.data.price = Number(cur() === 'EUR' ? r.el.dataset.priceEur : r.el.dataset.price);
-    for (const c of cards) for (const it of c.items) it.price = cur() === 'EUR' ? it.eur : it.usd;
+    const eur = cur() === 'EUR';
+    for (const r of rows) {
+      r.data.price = Number(eur ? r.el.dataset.priceEur : r.el.dataset.price);
+      r.data.opts = r.optsRaw.length ? r.optsRaw.map((o) => ({ r: o.r, price: eur ? o.e : o.u })) : undefined;
+    }
+    for (const c of cards) for (const it of c.items) {
+      it.price = eur ? it.eur : it.usd;
+      for (const o of it.opts ?? []) o.price = eur ? o.e : o.u;
+      if (!it.opts?.length) it.opts = undefined;
+    }
   };
   applyCur();
   window.addEventListener('fs:currency', () => { applyCur(); render(); });
@@ -209,6 +220,13 @@ export function initShelf(root: HTMLElement) {
     for (const r of rows) {
       const ok = matches(r.data, s);
       r.el.hidden = !ok;
+      // With Runs on set, a tool priced per platform names the price that applies there.
+      const hint = r.el.querySelector<HTMLElement>('[data-opt-hint]');
+      if (hint && r.data.opts) {
+        const p = priceFor(r.data, s);
+        const o = p !== r.data.price ? r.optsRaw.find((x, k) => r.data.opts![k].price === p && x.r.some((y) => s.runs.includes(y))) : undefined;
+        hint.textContent = o ? `${o.l} ${sym()}${p % 1 ? p.toFixed(2) : p}` : hint.dataset.default ?? '';
+      }
       if (ok) shown++;
     }
     // Curated lists: a section whose picks are all filtered out hides with them.
@@ -217,7 +235,7 @@ export function initShelf(root: HTMLElement) {
       const sorted = [...rows].sort((x, y) => {
         switch (s.sort) {
           case 'newest': return y.added.localeCompare(x.added) || x.i - y.i;
-          case 'price': return x.data.price - y.data.price || x.i - y.i;
+          case 'price': return priceFor(x.data, s) - priceFor(y.data, s) || x.i - y.i;
           case 'name': return x.name.localeCompare(y.name);
           default: return x.i - y.i;
         }

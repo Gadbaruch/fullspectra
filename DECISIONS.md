@@ -184,3 +184,8 @@ Gad's notes after testing the branch.
 - The relay checks the origin (fullspectra.org, localhost), slug, reason and lengths, has a honeypot and a per-IP rate limit (10 per 10 minutes), quotes visitor text so it can't ping anyone or render links, and stores no IPs. Its GitHub token is fine-grained: Issues read/write on the flags repo only.
 - The site uses the relay when the `PUBLIC_FLAG_ENDPOINT` Actions variable is set, else falls back to Web3Forms email. `/report/` uses the same relay (`site: <reason>` issues).
 - The daily run reads open `flag` issues with `gh`, fixes, comments what it did and closes them. Gmail is no longer involved.
+
+## 2026-12-08 — Per-edition and per-platform prices (Gad)
+- One number can't describe a product sold at several prices (FabFilter Pro-Q: desktop $199, iPad $29.99). New optional `prices` list: one row per edition or platform build, with its own $ / € and optional platforms. The build derives the headline price (cheapest row) and "From".
+- Listing page: a small price table. Rows: "From <cheapest>" with the cheapest row's label under it. With Runs on set, the price filter, the price sort and that label use the cheapest row on the chosen platforms. The public JSON feed and llms-full.txt carry the options.
+- `price_from` stays for listings not converted yet. Converted first: Pro-Q, Ableton Live, Mixcraft.

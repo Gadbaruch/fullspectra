@@ -8,11 +8,12 @@ category: workstations/full-daws
 platforms: [macOS, Windows]
 platforms_note: "Live 12: macOS 11+ (Intel Core i5 or Apple Silicon), Windows 10/11 · 8 GB RAM · hosts VST2, VST3 and AU plug-ins · Live 13 announced for early 2027"
 formats: [Standalone]
-price_usd: 99
-price_eur: 79
 price_model: paid
-price_from: true
-price_note: "Three editions: Intro $99 / €79 (16 tracks), Standard $349 / €279, Suite $749 / €599 (adds Max for Live and every instrument) · list prices on ableton.com, 8 Dec 2026 · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
+prices:
+  - { label: "Intro", usd: 99, eur: 79, note: "16 tracks" }
+  - { label: "Standard", usd: 349, eur: 279 }
+  - { label: "Suite", usd: 749, eur: 599, note: "adds Max for Live and every instrument" }
+price_note: "List prices on ableton.com, 8 Dec 2026 · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
 difficulty: advanced
 difficulty_reason: "Clips and loops get you going quickly, but arranging, warping, racks and Max for Live take a long time to master."
 first_release: "2001-10"
@@ -175,3 +176,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 complaint (Gad): price wrong and Feels misleading ("it's not generative even though it has some features like that"). Price: $99 is Intro's list price; Gad chose "from $99", so `price_from: true` added and the note now gives all three editions in $ and € (Standard is $349 on Ableton's current US pages, Sweetwater lists $299). Feels: generative removed (MIDI generators are a feature, not what Live is); modular and hardware-like removed for the same reason (Racks/Max for Live are features; hardware-like is about sound, not controllers); added live (Session View for performing) and hands-on (controller-first). Differentiators unchanged.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.

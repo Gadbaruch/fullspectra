@@ -76,6 +76,15 @@ export interface RowData {
   runs: string[];
   fmt: string[];
   feels: string[];
+  /** Per-edition or per-platform prices (current currency); `price` is the cheapest. */
+  opts?: { r: string[]; price: number }[];
+}
+
+/** The price that counts for this filter state: with Runs on set, the cheapest option on those platforms. */
+export function priceFor(r: RowData, s: Pick<FilterState, 'runs'>): number {
+  if (!r.opts?.length || !s.runs.length) return r.price;
+  const ok = r.opts.filter((o) => o.r.some((x) => s.runs.includes(x)));
+  return ok.length ? Math.min(...ok.map((o) => o.price)) : r.price;
 }
 
 export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number], scene: [0, SCENES.length - 1] as [number, number] };
@@ -146,7 +155,8 @@ export function matches(r: RowData, s: FilterState): boolean {
   const lo = PRICE_STOPS[s.price[0]];
   const hiIdx = s.price[1];
   const hi = hiIdx === PRICE_STOPS.length - 1 ? Infinity : PRICE_STOPS[hiIdx];
-  if (r.price < lo || r.price > hi) return false;
+  const price = priceFor(r, s);
+  if (price < lo || price > hi) return false;
   const lv = LEVELS.indexOf(r.level as (typeof LEVELS)[number]);
   if (lv < s.level[0] || lv > s.level[1]) return false;
   if (r.year !== undefined && !isFull(s.released, FULL.released)) {

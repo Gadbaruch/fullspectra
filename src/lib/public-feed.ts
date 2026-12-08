@@ -1,5 +1,5 @@
 // Builds the public feed from the content collection (build time only).
-import { getListings, summaryOf, priceLabel, tagsOf, type Listing } from './listings';
+import { getListings, summaryOf, priceLabel, priceOptions, tagsOf, type Listing } from './listings';
 import { priceIn } from './currency';
 import { resolvePath, href } from './taxonomy';
 import { alternatives } from './related';
@@ -43,7 +43,7 @@ function toPublic(e: Listing, alts: string[]): PublicListing {
     tags: tagsOf(d),
     runs_on: d.platforms,
     formats: d.formats,
-    price: { model: d.price_model, usd: d.price_usd, eur: eur.value, eur_estimated: eur.estimated, label: priceLabel(d, 'USD'), ...(d.price_note && { note: d.price_note }) },
+    price: { model: d.price_model, usd: d.price_usd, eur: eur.value, eur_estimated: eur.estimated, label: priceLabel(d, 'USD'), ...(d.price_note && { note: d.price_note }), ...(d.prices && { options: priceOptions(d).map((o) => ({ label: o.label, platforms: o.runs, usd: o.usd, eur: o.eur.value, eur_estimated: o.eur.estimated, ...(o.note && { note: o.note }) })) }) },
     sale,
     level: d.difficulty,
     level_reason: d.difficulty_reason,

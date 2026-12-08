@@ -136,11 +136,31 @@ export function sceneWhy(d: Listing['data']): string {
 }
 const DEV_SIZE_WHO = { solo: 'one person', small: 'a small team', medium: 'a mid-size company', large: 'a large company' } as const;
 
+/** Price options with the platforms each applies to, in both currencies (euros estimated when not official). */
+export function priceOptions(d: Listing['data']) {
+  return (d.prices ?? []).map((o) => ({
+    label: o.label,
+    note: o.note,
+    runs: o.platforms ?? [...d.platforms],
+    usd: o.usd,
+    eur: priceIn({ price_usd: o.usd, price_eur: o.eur }, 'EUR'),
+  }));
+}
+
+/** Compact option data for the filters: [platforms, usd, eur] per option (empty when one price). */
+export const filterOpts = (d: Listing['data']) => priceOptions(d).map((o) => ({ l: o.label, r: o.runs, u: o.usd, e: o.eur.value }));
+
+/** The cheapest option's label (shown under a "From" price), or undefined for a single price. */
+export const cheapestOption = (d: Listing['data']) => {
+  const o = priceOptions(d);
+  return o.length ? o.reduce((a, b) => (b.usd < a.usd ? b : a)) : undefined;
+};
+
 /** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
+  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, opts: filterOpts(d), level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
 }
 
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;

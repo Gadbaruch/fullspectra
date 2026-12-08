@@ -14,7 +14,7 @@ import { priceIn } from '../../lib/currency';
 import { salesOf, saleUntil } from '../../lib/sales';
 import {
   sceneOf, sceneWhy,
-  getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
+  getListings, summaryOf, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
 export async function getStaticPaths() {
@@ -215,7 +215,25 @@ const jsonLd = {
       </div>
       <div class="g-facts">
         <dl class="facts" style="margin:26px 0 0" data-pagefind-ignore>
-          <dt>PRICE</dt><dd><Price d={d} /><Sale slug={d.slug} />{d.price_note && <span class="note">{d.price_note}</span>}</dd>
+          <dt>PRICE</dt><dd><Price d={d} /><Sale slug={d.slug} />
+            {d.prices && (
+              <table class="price-opts">
+                <tbody>
+                  {priceOptions(d).map((o) => {
+                    const usd = `$${o.usd % 1 ? o.usd.toFixed(2) : o.usd}`;
+                    const eur = `${o.eur.estimated ? '≈' : ''}€${o.eur.value % 1 ? o.eur.value.toFixed(2) : o.eur.value}`;
+                    const only = o.runs.length < d.platforms.length ? o.runs.join(' · ') : '';
+                    return (
+                      <tr>
+                        <th scope="row">{o.label}{(only || o.note) && <span class="po-sub mono">{[only, o.note].filter(Boolean).join(' · ')}</span>}</th>
+                        <td><Price usd={usd} eur={eur} /></td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            )}
+            {d.price_note && <span class="note">{d.price_note}</span>}</dd>
           <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
           <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
           <dt>LEVEL</dt><dd><span style={`--a:${levelCol}`}>{LEVEL_LABEL[d.difficulty]}</span><span class="note">{d.difficulty_reason}</span></dd>
@@ -319,6 +337,12 @@ const jsonLd = {
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
   .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: var(--text-3b); }
   .note { display: block; font-size: 12px; color: var(--text-3); margin-top: 2px; }
+  .price-opts { width: 100%; max-width: 360px; margin: 8px 0 4px; border-collapse: collapse; font-size: 13px; }
+  .price-opts th, .price-opts td { padding: 5px 0; border-top: 1px solid var(--border-3); vertical-align: baseline; }
+  .price-opts tr:first-child th, .price-opts tr:first-child td { border-top: 0; }
+  .price-opts th { text-align: left; font-weight: 400; color: var(--text-2); padding-right: 12px; }
+  .price-opts td { text-align: right; color: var(--text); white-space: nowrap; }
+  .po-sub { display: block; font-size: 10px; letter-spacing: .4px; color: var(--text-4); margin-top: 1px; }
   .why { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px; }
   .why span:last-child { color: var(--text-2); }
   .gallery, .demos-block { min-width: 0; }

@@ -8,10 +8,12 @@ category: workstations/full-daws
 platforms: [Windows]
 platforms_note: "Windows only · hosts VST plug-ins and supports audio interfaces and controllers"
 formats: [Standalone]
-price_usd: 39
 price_model: paid
-price_from: true
-price_note: "Three editions: Home Studio ($39, 16 tracks), Recording Studio ($79, unlimited tracks) and Pro Studio ($149, adds stem separation and advanced routing) · rent-to-own from $8/month · frequent sales"
+prices:
+  - { label: "Home Studio", usd: 39, note: "16 tracks" }
+  - { label: "Recording Studio", usd: 79, note: "unlimited tracks" }
+  - { label: "Pro Studio", usd: 149, note: "adds stem separation and advanced routing" }
+price_note: "Rent-to-own from $8/month · frequent sales"
 difficulty: beginner
 difficulty_reason: "Designed to balance features with ease of use; loops and a clear layout make the first songs quick."
 first_release: "2004"
@@ -112,3 +114,4 @@ A Windows DAW aimed at people who want a full feature set without a steep learni
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 price: Home Studio is $39 list on store.acoustica.com (8 Dec 2026; $19 on sale that day), so price_usd 79 → 39 with `price_from: true` (Gad: "anytime there are various prices on same product say From").
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.

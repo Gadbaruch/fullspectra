@@ -26,6 +26,16 @@ const PRAISE = /\b(best|greatest|most powerful|high-quality|world-class|industry
 
 const yearMonth = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'use "YYYY" or "YYYY-MM"');
 const link = z.object({ label: z.string().min(1), url: z.url() });
+// One way to buy the product: an edition (Intro, Suite…) or a platform build (Desktop, iPad…).
+// List prices only. `platforms` limits the row to those platforms (omit = every platform it runs on).
+const priceOption = z.object({
+  label: z.string().min(1),
+  platforms: z.array(z.enum(PLATFORMS)).optional(),
+  usd: z.number().min(0),
+  eur: z.number().min(0).optional(),
+  note: z.string().optional(),
+});
+export type PriceOption = z.infer<typeof priceOption>;
 
 const listings = defineCollection({
   loader: glob({ base: './data', pattern: PROD ? 'listings/*.md' : '{listings,fixtures}/*.md' }),
@@ -41,11 +51,12 @@ const listings = defineCollection({
       platforms: z.array(z.enum(PLATFORMS)).min(1),
       platforms_note: z.string().optional(),
       formats: z.array(z.enum(FORMATS)).min(1),
-      price_usd: z.number().min(0),
+      price_usd: z.number().min(0).optional(), // set from `prices` when that is given
       price_eur: z.number().min(0).optional(), // official euro price, when the developer publishes one
       price_model: z.enum(PRICE_MODELS),
       price_note: z.string().optional(),
       price_from: z.boolean().optional(), // paid with several editions: show "From $X" (X = cheapest edition)
+      prices: z.array(priceOption).min(2).optional(), // several editions or platform prices; price_usd/eur/from are derived
       difficulty: z.enum(LEVELS),
       difficulty_reason: z.string().min(1),
       first_release: yearMonth,
@@ -98,6 +109,17 @@ const listings = defineCollection({
       featured: z.boolean().default(false),
     })
     .superRefine((d, ctx) => {
+      if (d.prices) {
+        if (d.price_usd !== undefined || d.price_eur !== undefined || d.price_from !== undefined) {
+          ctx.addIssue({ code: 'custom', path: ['prices'], message: 'with `prices`, leave out price_usd, price_eur and price_from (they are worked out from it)' });
+        }
+        for (const [i, o] of d.prices.entries()) {
+          const off = (o.platforms ?? []).filter((p) => !d.platforms.includes(p));
+          if (off.length) ctx.addIssue({ code: 'custom', path: ['prices', i, 'platforms'], message: `${off.join(', ')} not in the listing's platforms` });
+        }
+      } else if (d.price_usd === undefined) {
+        ctx.addIssue({ code: 'custom', path: ['price_usd'], message: 'price_usd is required (or give `prices`)' });
+      }
       const pathErr = validateListingPath(d.category);
       if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
       if (d.instrument.length && !d.category.startsWith('instruments/')) {
@@ -123,6 +145,14 @@ const listings = defineCollection({
         ctx.addIssue({ code: 'custom', path: ['name'], message: 'fixture names must be in [brackets]' });
       }
       if (PROD && d.fixture) ctx.addIssue({ code: 'custom', path: ['fixture'], message: 'fixtures must never ship to production' });
+    })
+    .transform((d) => {
+      if (!d.prices) return { ...d, price_usd: d.price_usd ?? 0 };
+      // The headline price is the cheapest option; euros only when every option has an official one.
+      const usd = Math.min(...d.prices.map((o) => o.usd));
+      const eurs = d.prices.map((o) => o.eur);
+      const eur = eurs.every((e) => e !== undefined) ? Math.min(...(eurs as number[])) : undefined;
+      return { ...d, price_usd: usd, price_eur: eur, price_from: new Set(d.prices.map((o) => o.usd)).size > 1 };
     }),
 });
 

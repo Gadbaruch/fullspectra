@@ -19,7 +19,11 @@ export interface PublicListing {
   tags: string[];
   runs_on: string[];
   formats: string[];
-  price: { model: string; usd: number; eur: number; eur_estimated: boolean; label: string; note?: string };
+  price: {
+    model: string; usd: number; eur: number; eur_estimated: boolean; label: string; note?: string;
+    /** Editions or platform builds, each with its own price (when there's more than one). */
+    options?: { label: string; platforms: string[]; usd: number; eur: number; eur_estimated: boolean; note?: string }[];
+  };
   sale: PublicSale[];
   level: string;
   level_reason: string;
@@ -45,7 +49,7 @@ export function listingMarkdown(p: PublicListing, nameOf: (slug: string) => stri
     line('Page', p.page) +
     line('Developer', `${p.developer} (${p.website})`) +
     line('Category', p.category) +
-    line('Price', `${p.price.label}${p.price.note ? `. ${p.price.note}` : ''}`) +
+    line('Price', `${p.price.label}${p.price.options ? ` (${p.price.options.map((o) => `${o.label} $${o.usd}`).join(', ')})` : ''}${p.price.note ? `. ${p.price.note}` : ''}`) +
     line('On sale', sale) +
     line('Runs on', p.runs_on.join(', ')) +
     line('Formats', p.formats.join(', ')) +
