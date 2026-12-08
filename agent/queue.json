@@ -471,8 +471,10 @@
     "https://www.musicradar.com/news/waldorf-streichfett-string-synth-plugin"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "SplitEQ 2",
@@ -485,8 +487,10 @@
     "https://www.synthtopia.com/content/2022/03/21/eventide-updates-spliteq-with-user-requested-features/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "Infiltrator 2",
@@ -499,8 +503,10 @@
     "https://www.musicradar.com/reviews/devious-machines-infiltrator-2"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "UltraVox 2",
@@ -639,8 +645,10 @@
     "https://www.attackmagazine.com/reviews/gear-software/eventide-instant-flanger-mk-ii/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "Cluster Delay",
@@ -653,8 +661,10 @@
     "https://www.musicradar.com/news/minimal-audio-cluster-delay-plugin"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "Crumar Spirit",
@@ -667,8 +677,10 @@
     "https://www.synthtopia.com/content/2025/08/19/cherry-audio-crumar-spirit-virtual-instrument-now-available/"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings run",
+   "claimed_at": "2026-12-08T13:00:00+01:00"
   },
   {
    "name": "SpectraLayers Pro 13",
