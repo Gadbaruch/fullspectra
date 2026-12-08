@@ -27,7 +27,7 @@ keywords:
     why: "Waveform 14 adds an assistant that edits the project from chat, and 14.1 can generate plug-ins."
 differentiators:
   - text: "Everything in one window, with Racks for patching your own chains."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, universal-audio-luna, audacity]
   - text: "An AI assistant that edits the project from a chat box, using your own API key."
     vs: *peers
 tags: [ai]
@@ -39,13 +39,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://www.tracktion.com/products/waveform-pro
+url: https://www.tracktion.com/products/waveform-free
 stores: []
 links:
-  - label: Developer
-    url: https://www.tracktion.com/products/waveform-pro
-  - label: Waveform Free
+  - label: "Waveform Free"
     url: https://www.tracktion.com/products/waveform-free
+  - label: "Waveform Pro"
+    url: https://www.tracktion.com/products/waveform-pro
 images:
   - src: /images/tools/tracktion-waveform/ui-1.webp
     alt: "Waveform 14 on a studio monitor above a mixing console"
@@ -110,3 +110,5 @@ A DAW that keeps everything in one window: tracks, plug-ins and mixing sit on th
 - 2026-12-07 images from tracktion.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: Pro page offers only a 30-day trial; Waveform Free page is the free download. Main link moved to the free edition's page; the paid page kept as its own link.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

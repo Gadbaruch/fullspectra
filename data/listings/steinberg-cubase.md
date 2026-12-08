@@ -8,10 +8,12 @@ category: workstations/full-daws
 platforms: [macOS, Windows]
 platforms_note: "Cubase 16: macOS 15+ and Windows 10/11 (64-bit) · hosts VST3 plug-ins (VST2 legacy support varies by platform) · iPad/Android sister app Cubasis is a separate product"
 formats: [Standalone]
-price_usd: 99.99
-price_eur: 99.99
 price_model: paid
-price_note: "Three editions: Elements, Artist and Pro · EUR list 99.99 / 299 / 599 on steinberg.net (US $99.99 / $299.99 / $599.99) · free 30-day trial · Cubase AI and LE come free with Steinberg and Yamaha hardware"
+prices:
+  - { label: "Elements", usd: 99.99, eur: 99.99 }
+  - { label: "Artist", usd: 299.99, eur: 299 }
+  - { label: "Pro", usd: 599.99, eur: 599 }
+price_note: "List prices on steinberg.net · free 30-day trial · Cubase AI and LE come free with Steinberg and Yamaha hardware"
 difficulty: advanced
 difficulty_reason: "Deep MIDI, scoring and mixing tools; Elements is approachable but Pro has a lot to learn."
 first_release: "1989"
@@ -21,7 +23,7 @@ last_update_note: "Cubase 16 released 4 Nov 2026 (Sound On Sound, MusicTech)"
 added: 2026-12-07
 differentiators:
   - text: "Detailed MIDI editing with score and expression maps."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Instrument Stacks for layering instruments."
     vs: *peers
 keywords:
@@ -145,3 +147,6 @@ One of the longest-running DAWs, known for detailed MIDI editing, score and expr
 - 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

@@ -8,10 +8,11 @@ category: effects/reverb
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
-price_usd: 199
-price_eur: 169
 price_model: paid
-price_note: "$199 list \u00b7 30-day full trial \u00b7 iPad version $39.99 on the App Store \u00b7 also in FabFilter bundles"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 199, eur: 169, note: "plug-in" }
+  - { label: "iPad", platforms: [iOS], usd: 39.99, note: "App Store" }
+price_note: "30-day full desktop trial · also in FabFilter bundles"
 difficulty: intermediate
 difficulty_reason: "Musical controls (Space, Decay, Brightness, Character) make it quick; the Decay Rate EQ and IR import take some exploring."
 first_release: "2016-11"
@@ -21,7 +22,7 @@ last_update_note: "v2.06 (installer dated April 2026); Pro-R 2 launched 2 Nov 20
 added: 2026-12-07
 differentiators:
   - text: "Musical controls instead of acoustics jargon: one Space knob, plus a Decay Rate EQ for how long each frequency rings."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, polyverse-comet]
   - text: "Handles surround up to Dolby Atmos and imports impulse responses."
     vs: *peers
   - text: "Also runs as AUv3 on iPad and as CLAP."
@@ -158,3 +159,5 @@ An algorithmic reverb built around musical controls instead of room-acoustics ja
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
 - 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).

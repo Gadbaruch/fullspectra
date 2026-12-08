@@ -1,0 +1,9 @@
+# Fullspectra flag relay. Deploy: npx wrangler deploy (from this folder).
+# Secret: npx wrangler secret put GITHUB_TOKEN  (fine-grained token, Issues read/write on REPO only)
+name = "fullspectra-flags"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+REPO = "Gadbaruch/fullspectra-flags"

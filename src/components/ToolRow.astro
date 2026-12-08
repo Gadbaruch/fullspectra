@@ -4,6 +4,7 @@
 // pages, are their own controls on top of it.
 import { LEVEL_COLOR, LEVEL_LABEL, summaryOf, tagsOf, sceneOf, type Listing } from '../lib/listings';
 import { priceIn } from '../lib/currency';
+import { filterOpts, cheapestOption } from '../lib/listings';
 import { devSlug } from '../lib/filter-core';
 import Scene from './Scene.astro';
 import Price from './Price.astro';
@@ -17,7 +18,7 @@ const img = d.images[0];
 const scene = sceneOf(d);
 ---
 <div class="row"
-  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={scene}>
+  data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-opts={d.prices ? JSON.stringify(filterOpts(d)) : undefined} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={scene}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
     <div class="row-head">
@@ -39,7 +40,8 @@ const scene = sceneOf(d);
     </div>
   </div>
   <div class="row-key">
-    <div class="row-price"><Price d={d} /></div>
+    <div class="row-price" data-row-price><Price d={d} /></div>
+    {d.prices && <div class="row-price-opt mono" data-opt-hint data-default={cheapestOption(d)!.label}>{cheapestOption(d)!.label}</div>}
     <Sale slug={d.slug} chip />
     <div class="row-level" style={`--a:${LEVEL_COLOR[d.difficulty]}`}>{LEVEL_LABEL[d.difficulty]}</div>
     <Scene n={scene} />
@@ -70,6 +72,7 @@ const scene = sceneOf(d);
   .row-tag[aria-pressed='true'] { box-shadow: 0 0 0 1px currentColor; }
   .row-key { text-align: right; }
   .row-price { font-size: 20px; font-weight: 300; color: var(--text); }
+  .row-price-opt { margin-top: 1px; font-size: 10px; letter-spacing: .5px; color: var(--text-3); }
   .row-level { margin-top: 4px; font-size: 14px; }
   .row-runs { margin-top: 10px; font-size: 10px; letter-spacing: .5px; color: var(--text-4); }
   @media (max-width: 860px) {

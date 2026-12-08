@@ -13,7 +13,9 @@
     "prices": "node scripts/prices/fetch.ts",
     "discover": "node scripts/discover/crawl.ts",
     "feeds": "node scripts/discover/feeds.ts",
-    "linkcheck": "node scripts/agent/linkcheck.ts"
+    "linkcheck": "node scripts/agent/linkcheck.ts",
+    "mcp": "node mcp/src/stdio.ts",
+    "mcp:http": "node mcp/src/dev-http.ts"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",

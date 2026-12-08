@@ -8,10 +8,12 @@ category: workstations/full-daws
 platforms: [macOS, Windows]
 platforms_note: "Live 12: macOS 11+ (Intel Core i5 or Apple Silicon), Windows 10/11 · 8 GB RAM · hosts VST2, VST3 and AU plug-ins · Live 13 announced for early 2027"
 formats: [Standalone]
-price_usd: 99
-price_eur: 79
 price_model: paid
-price_note: "Three editions: Intro (16 tracks), Standard and Suite (adds Max for Live and every instrument) · EUR list 79 / 279 / 599 on ableton.com · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
+prices:
+  - { label: "Intro", usd: 99, eur: 79, note: "16 tracks" }
+  - { label: "Standard", usd: 349, eur: 279 }
+  - { label: "Suite", usd: 749, eur: 599, note: "adds Max for Live and every instrument" }
+price_note: "List prices on ableton.com, 8 Dec 2026 · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
 difficulty: advanced
 difficulty_reason: "Clips and loops get you going quickly, but arranging, warping, racks and Max for Live take a long time to master."
 first_release: "2001-10"
@@ -21,7 +23,7 @@ last_update_note: "Live 12.4.16 (30 Oct 2026, ableton.com release notes); Live 1
 added: 2026-12-07
 differentiators:
   - text: "A Session grid for launching clips live next to the Arrangement timeline."
-    vs: &peers [acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Max for Live in Suite lets you build your own devices."
     vs: *peers
   - text: "Pairs closely with Ableton's Push and Move hardware."
@@ -29,11 +31,9 @@ differentiators:
 keywords:
   - k: loop-based
     why: "Session View lets you launch and combine clips in a grid, separate from the timeline."
-  - k: generative
-    why: "Live 12's MIDI generators and transformations create and vary patterns for you."
-  - k: modular
-    why: "Racks, and Max for Live in Suite, let you build your own devices and chains."
-  - k: hardware-like
+  - k: live
+    why: "Session View is built for performing on stage: launching clips, scenes and effects in real time."
+  - k: hands-on
     why: "Designed to be played from Push, Move and other controllers as an instrument."
 industry_use: staple
 risk_label: none
@@ -160,10 +160,10 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- hardware-like: kept from the Workstations feels set, used here for the controller-first workflow; check it's the intended meaning.
+(none)
 
 ## Missing / to check
-- price_usd: the US page wasn't readable from Europe (ableton.com shows EUR by region). $99 Intro / $749 Suite come from search snippets of ableton.com's US shop; confirm on the US store before approval. EUR figures read from ableton.com on 7 Dec 2026 (a 20% Live 13 pre-order sale was running; list prices used).
+- USD prices from search snippets of ableton.com's US shop (8 Dec 2026: Intro $99, Standard $349, Suite $749; the store shows EUR from Europe). EUR list prices read on ableton.com 8 Dec 2026. A 20% Live 12 sale runs until Live 13's release; list prices used.
 - Live 13 is announced for early 2027: update version, images and price note on release.
 - Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). Large unofficial subreddit r/ableton not verified.
 - Equipboard page not checked.
@@ -174,3 +174,6 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-07 links added to Max for Live, Packs, Extensions SDK and the built-in devices by edition, requested by Gad: Live's own devices, packs and Max for Live are not listed separately (single-host rule)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 complaint (Gad): price wrong and Feels misleading ("it's not generative even though it has some features like that"). Price: $99 is Intro's list price; Gad chose "from $99", so `price_from: true` added and the note now gives all three editions in $ and € (Standard is $349 on Ableton's current US pages, Sweetwater lists $299). Feels: generative removed (MIDI generators are a feature, not what Live is); modular and hardware-like removed for the same reason (Racks/Max for Live are features; hardware-like is about sound, not controllers); added live (Session View for performing) and hands-on (controller-first). Differentiators unchanged.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.

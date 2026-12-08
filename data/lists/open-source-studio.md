@@ -1,0 +1,43 @@
+---
+title: "An open-source studio"
+status: approved
+group: start
+premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
+how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
+updated: 2026-12-08
+sections:
+  - heading: Record and arrange
+    picks:
+      - tool: ardour
+        why: "A full DAW for audio and MIDI, with a cue grid for launching clips next to the timeline. It routes anything to anything and is the main full DAW on Linux."
+      - tool: audacity
+        why: "Record and edit audio on a multitrack timeline, with spectrogram editing. Open source since 2000, with free installers for Windows, macOS and Linux."
+  - heading: Write
+    picks:
+      - tool: helio
+        why: "A minimal, distraction-free piano roll with tools for reworking melodies and chords, arpeggiators and microtonal tunings. Also runs on iOS and Android."
+      - tool: stochas
+        why: "A step sequencer where every note has a probability: whether, when and how loud it plays. Four layers for polyrhythms, sending MIDI to any instrument."
+  - heading: Instruments
+    picks:
+      - tool: surge-xt
+        why: "A hybrid synth with two layers of three oscillators from 12 types, MPE and microtuning built in, and 2,800+ patches."
+      - tool: ob-xf
+        why: "An OB-X-inspired polysynth that carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift. For brassy pads, leads and 80s polysynth sounds."
+      - tool: dexed
+        why: "A close model of the Yamaha DX7 that loads original DX7 cartridges and can edit a hardware DX7 or TX7. For 80s FM pianos, bells and basses."
+  - heading: Effects
+    picks:
+      - tool: surge-xt-effects
+        why: "Surge XT's effects as their own plugin, one per instance on any audio track: delays, reverbs, distortion, EQs, modulation and a tape model."
+      - tool: paulxstretch
+        why: "Extreme time-stretching: a few seconds of sound become hours of slow drift, then a chain of spectral stages reshapes it. For drones, pads and long textures."
+      - tool: chow-tape-model
+        why: "A physical model of reel-to-reel tape: drive, bias, speed, wow and flutter, and worn-tape degradation."
+  - heading: Patch and host
+    picks:
+      - tool: cardinal
+        why: "VCV Rack's engine as a normal plugin, with 1,382 open-source modules built in, so a patch opens the same on every machine. Also runs in a browser."
+      - tool: carla
+        why: "A plugin host that loads almost every format, with a rack view and a patchbay. It can load as a plugin itself, to bring other formats into your DAW."
+---

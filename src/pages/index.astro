@@ -6,14 +6,35 @@ import ShelfList from '../components/ShelfList.astro';
 import ComingSoon from '../components/ComingSoon.astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, under, topThree, countLabel } from '../lib/listings';
+import { getLists, listHref, HOME_LISTS, LIST_GROUP_LABEL } from '../lib/lists';
 const all = await getListings();
+const lists = await getLists();
 const total = all.length;
 const full = categories.filter((c) => under(all, c).length > 0);
 const empty = categories.filter((c) => under(all, c).length === 0);
+const homeLists = HOME_LISTS.map((s) => lists.find((l) => l.slug === s)).filter((l) => l !== undefined);
+// The first few featured lists sit above the library as cards; the rest stay in the section below.
+const TOP_LISTS = 4;
+const topLists = homeLists.slice(0, TOP_LISTS);
+const moreLists = homeLists.slice(TOP_LISTS);
+const thumbs = (l: (typeof lists)[number]) => l.items.filter((i) => i.data.images[0]).slice(0, 3).map((i) => i.data.images[0].src);
 const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
 <Base title="Library" description={intro} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
+  {topLists.length > 0 && (
+    <section class="top-lists" aria-labelledby="top-lists-h">
+      <div class="home-lists-top"><h2 class="sec" id="top-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>
+      <ul>{topLists.map((l) => (
+        <li><a href={listHref(l.slug)}>
+          <span class="tl-thumbs" aria-hidden="true">{thumbs(l).map((src) => <img src={src} alt="" loading="lazy" />)}</span>
+          <span class="mono tl-group">{LIST_GROUP_LABEL[l.data.group as keyof typeof LIST_GROUP_LABEL] ?? ''}</span>
+          <span class="tl-title">{l.data.title}</span>
+          <span class="mono tl-count">{l.items.length} TOOLS</span>
+        </a></li>
+      ))}</ul>
+    </section>
+  )}
   <ShelfList items={all} mode="cards">
     <div class="grid-cards">
       {full.map((c) => {
@@ -23,4 +44,40 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
     </div>
     <ComingSoon items={empty.map((c) => ({ name: c.name, url: href.category(c) }))} />
   </ShelfList>
+  {moreLists.length > 0 && (
+    <section class="home-lists" aria-labelledby="home-lists-h">
+      <div class="home-lists-top"><h2 class="sec" id="home-lists-h">MORE LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>
+      <ul>{moreLists.map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a><span class="mono">{l.items.length} TOOLS</span></li>)}</ul>
+    </section>
+  )}
 </Base>
+<style>
+  .top-lists { margin: 4px 0 26px; }
+  .top-lists h2 { margin: 0; font-weight: 400; }
+  .top-lists ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .top-lists li a { display: flex; flex-direction: column; gap: 6px; height: 100%; box-sizing: border-box; padding: 12px; border: 1px solid var(--border-1); border-radius: 10px; background: var(--bar-1); color: var(--text); text-decoration: none; transition: border-color var(--ease); }
+  .top-lists li a:hover { border-color: var(--text-3); }
+  .top-lists li a:hover .tl-title { color: var(--text-hi); }
+  .tl-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 4px; }
+  .tl-thumbs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: var(--hair); }
+  .tl-group { font-size: 9.5px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text-3b); }
+  .tl-title { font-size: 15px; font-weight: 300; line-height: 1.35; flex: 1; }
+  .tl-count { font-size: 10px; letter-spacing: 1px; color: var(--text-4); }
+  @media (max-width: 980px) { .top-lists ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 720px) {
+    .top-lists ul { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
+    .top-lists ul::-webkit-scrollbar { display: none; }
+    .top-lists li { flex: 0 0 72%; scroll-snap-align: start; }
+  }
+  .home-lists { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--hair); }
+  .home-lists-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .home-lists h2 { margin: 0; font-weight: 400; }
+  .all { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); text-decoration: none; }
+  .all:hover { color: var(--text-hi); }
+  .home-lists ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; }
+  .home-lists li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+  .home-lists li a { color: var(--text); text-decoration: none; font-size: 16px; font-weight: 300; }
+  .home-lists li a:hover { color: var(--text-hi); }
+  .home-lists li .mono { flex: none; font-size: 10px; letter-spacing: 1px; color: var(--text-4); }
+  @media (max-width: 720px) { .home-lists ul { grid-template-columns: 1fr; } }
+</style>

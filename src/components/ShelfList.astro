@@ -2,6 +2,8 @@
 import Price from './Price.astro';
 // Filter column + results, at every level of the library.
 // Shelf / sub-shelf (mode 'rows'): Feels (the ones this page's tools use, most used first), Instrument (when mixed), Tags, Price, Level, Runs on, Format · count, sort, tool rows.
+// Curated list (mode 'list'): the same filter column as a shelf; the picks (slot, ListPick rows in
+// [data-pick-section] groups) keep their order and sections, and a section with no match hides.
 // Home / category (mode 'cards'): Tags, Price, Level, Runs on, Format · the card grid (slot); cards
 // show how many of their tools match, hide at zero, and pass the filters on when clicked.
 // Everything is server-rendered; the script only shows/hides and reorders. Filter state lives in
@@ -12,10 +14,10 @@ import type { Category } from '../lib/taxonomy';
 import { keywordColor } from '../lib/colors';
 import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAGS, TAG_LABEL, TAG_COLOR, TAG_FEEL, devSlug, RELEASE_LABELS, INSTRUMENTS, INSTRUMENT_LABEL, SCENE_LABELS, SCENE_DESC } from '../lib/filter-core';
 
-interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' }
+interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' | 'list' }
 const { items, category, mode = 'rows' } = Astro.props;
 const feelCount = new Map<string, number>();
-if (mode === 'rows') for (const i of items) for (const { k } of i.data.keywords) feelCount.set(k, (feelCount.get(k) ?? 0) + 1);
+if (mode !== 'cards') for (const i of items) for (const { k } of i.data.keywords) feelCount.set(k, (feelCount.get(k) ?? 0) + 1);
 const feels = [...feelCount].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k]) => k);
 
 // Format filter: hide Library unless something on this page is a library; hide the group
@@ -31,7 +33,7 @@ for (const i of items) {
 }
 // Instrument filter: shelf pages only, and only when the tools here are more than one kind of instrument.
 const usedInst = new Set(items.flatMap((i) => i.data.instrument));
-const instOptions = mode === 'rows' ? INSTRUMENTS.filter((v) => usedInst.has(v)) : [];
+const instOptions = mode !== 'cards' ? INSTRUMENTS.filter((v) => usedInst.has(v)) : [];
 const devs = [...devMap].map(([slug, v]) => ({ slug, ...v })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
 const fmtOptions = FORMATS.filter((f) => f !== 'Library' || usedFmt.has('Library'));
 const showFormat = items.length === 0 || items.some((i) => i.data.formats.some((f) => f !== 'Library'));
@@ -180,7 +182,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
           </span>
         </label>}
       </div>
-      {mode === 'cards' && <slot />}
+      {mode !== 'rows' && <slot />}
       {mode === 'rows' && items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} feels={feels} />)}</div>}
       <p class="empty" data-empty hidden>No tools match these filters. <button type="button" class="ghost" data-clear style="padding:0;color:var(--text)">Clear filters</button></p>
       {mode === 'rows' && items.length === 0 && <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}

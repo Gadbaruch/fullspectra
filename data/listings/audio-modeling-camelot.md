@@ -8,10 +8,11 @@ category: workstations/plugin-hosts
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.14–27 (hosts AU, VST, VST3) · Windows 10/11 (hosts VST, VST3) · iPad, iOS 11+ (hosts AUv3), sold on the App Store as Camelot Pro"
 formats: [Standalone]
-price_usd: 149
-price_eur: 149
 price_model: paid
-price_note: "$149 / €149 on audiomodeling.com for Mac and Windows (7 Dec 2026), taxes included, 15-day trial · iPad app $29.99 on the US App Store"
+prices:
+  - { label: "Mac and Windows", platforms: [macOS, Windows], usd: 149, eur: 149, note: "taxes included" }
+  - { label: "iPad", platforms: [iOS], usd: 29.99, note: "US App Store" }
+price_note: "15-day desktop trial (audiomodeling.com, 7 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "An all-in-one live workstation; set lists and layers are approachable, but there's a lot to configure."
 first_release: "2018"
@@ -102,3 +103,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-07 slug renamed from audio-modeling-camelot-pro to audio-modeling-camelot
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

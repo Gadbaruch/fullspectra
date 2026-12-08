@@ -8,10 +8,12 @@ category: workstations/full-daws
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS, Windows and Linux · hosts VST2, VST3 and CLAP plug-ins · touch profile for tablets and touchscreens"
 formats: [Standalone]
-price_usd: 99
-price_eur: 99
 price_model: paid
-price_note: "Three editions: Essentials, Producer and Bitwig Studio, EUR list 99 / 199 / 399 on bitwig.com (US launch prices $99 / $199 / $399) · licenses include 12 months of updates, then optional upgrade plan · free demo"
+prices:
+  - { label: "Essentials", usd: 99, eur: 99 }
+  - { label: "Producer", usd: 199, eur: 199 }
+  - { label: "Bitwig Studio", usd: 399, eur: 399 }
+price_note: "Licenses include 12 months of updates, then an optional upgrade plan · US prices are launch prices · free demo"
 difficulty: advanced
 difficulty_reason: "Familiar clip-and-timeline basics, but the modulation system and The Grid reward deep study."
 first_release: "2014-03"
@@ -21,7 +23,7 @@ last_update_note: "Bitwig Studio 6.1.10 is the current download (bitwig.com, 7 D
 added: 2026-12-07
 differentiators:
   - text: "Built around modulation: modulators can drive almost any parameter."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "The Grid lets you patch your own instruments and effects."
     vs: *peers
   - text: "Runs on Linux and supports CLAP."
@@ -154,3 +156,6 @@ A DAW with both a clip launcher and an arranger, built around modulation: modula
 - 2026-12-07 images from bitwig.com; demos oEmbed-checked; used-by from Bitwig artist pages (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

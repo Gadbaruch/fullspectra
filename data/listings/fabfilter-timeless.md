@@ -8,10 +8,11 @@ category: effects/delay
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
-price_usd: 149
-price_eur: 129
 price_model: paid
-price_note: "$149 list \u00b7 30-day full trial \u00b7 iPad version $24.99 on the App Store \u00b7 also in FabFilter bundles"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 149, eur: 129, note: "plug-in" }
+  - { label: "iPad", platforms: [iOS], usd: 24.99, note: "App Store" }
+price_note: "30-day full desktop trial · also in FabFilter bundles"
 difficulty: intermediate
 difficulty_reason: "Works as an everyday stereo delay out of the box; the tap patterns, filters and modulation matrix take time."
 first_release: "2006-10"
@@ -21,7 +22,7 @@ last_update_note: "v3.10 (installer dated April 2026); Timeless 3 launched 10 Ma
 added: 2026-12-07
 differentiators:
   - text: "Behaves like real tape when you change time, or time-stretches smoothly."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2]
   - text: "Up to six filters and effects inside the feedback loop; also AUv3 on iPad."
     vs: *peers
 keywords:
@@ -156,3 +157,7 @@ A tape-style stereo delay that can behave like real tape (pitching when you chan
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

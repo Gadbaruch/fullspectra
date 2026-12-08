@@ -21,7 +21,7 @@ last_update_note: "Cubasis 3.8.6 (4 Sep 2026, App Store version history and Stei
 added: 2026-12-07
 differentiators:
   - text: "A mobile DAW for iPhone, iPad, Android and Chromebook, with AUv3 hosting on iOS."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Projects move to Cubase on the desktop."
     vs: *peers
 keywords:
@@ -120,3 +120,4 @@ Steinberg's mobile DAW for iPhone, iPad, Android and Chromebook: multitrack audi
 - 2026-12-07 price and version from the App Store; images are App Store screenshots; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).

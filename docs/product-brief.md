@@ -119,7 +119,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill researche
 - Keywords never describe quality.
 - No conflict-of-interest check (Gad, 7 Dec 2026): it's Gad's site, and his own or friends' products are listed like any other. A `disclosure` line is optional and shown when a listing has one.
 - Third-party content: headline, link, a very short excerpt and our own summary only.
-- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (its interface, or the hardware), never artwork, logos, studio photos or portraits. AI models show their licence.
+- Product images: check official origins first (press kit or explicit permission, then the developer's own site, docs, GitHub, videos or socials, then official store pages). Only if none shows the current product, take one from anywhere public (retailers, KVR, reviews, articles, video frames, image search), credited to whoever published it. Always stored on our site, credited, with the source recorded, and removed on request. Images always show the product itself (its interface, or the hardware), never artwork, logos, studio photos or portraits. AI models show their licence.
 
 ## Listings so far
 - `data/listings/patchworld.md` — approved.

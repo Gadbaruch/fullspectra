@@ -8,10 +8,11 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
-price_usd: 149
-price_eur: 129
 price_model: paid
-price_note: "$149 list \u00b7 30-day full trial \u00b7 iPad version $24.99 on the App Store \u00b7 also in FabFilter bundles"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 149, eur: 129, note: "plug-in" }
+  - { label: "iPad", platforms: [iOS], usd: 24.99, note: "App Store" }
+price_note: "30-day full desktop trial · also in FabFilter bundles"
 difficulty: intermediate
 difficulty_reason: "Presets and a clean layout make it easy to play; building patches with the drag-and-drop modulation needs synthesis basics."
 first_release: "2005-12"
@@ -21,7 +22,7 @@ last_update_note: "v3.10 (installer dated Oct 2026); Twin 3 launched 7 Feb 2023"
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators and filters taken from FabFilter's filter plugins."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-one, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, gforce-axxess, roland-system-8, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra]
   - text: "Drag any modulation source onto any control; supports MPE and runs as AUv3 on iPad."
     vs: *peers
 keywords:
@@ -158,3 +159,15 @@ A virtual-analog subtractive synth with four analog-modelled oscillators, filter
 - 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-streichfett, cherry-audio-crumar-spirit); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).

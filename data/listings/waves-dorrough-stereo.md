@@ -27,7 +27,7 @@ keywords:
     why: "Readable for mixing decisions."
 differentiators:
   - text: "Models Dorrough meters, showing peak and average level in one display."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3]
   - text: "For stereo; a separate surround version exists."
     vs: *peers
 tags: [emulation]
@@ -102,3 +102,4 @@ Models of Dorrough's level meters, showing peak and average level together in on
 - 2026-12-07 filed under utilities/metering-analysis from Waves' official description (Waves lists it under 'Meters Plugins')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).

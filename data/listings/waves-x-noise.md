@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Learns a noiseprint, then removes broadband noise like hiss and air conditioning."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-z-noise]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-z-noise]
   - text: "For tracks, mixes or damaged recordings."
     vs: *peers
 keywords:
@@ -110,3 +110,4 @@ Noiseprint-based broadband noise reduction: learn the noise, then remove tape hi
 - 2026-12-07 filed under effects/spectral-granular from Waves' official description (Waves lists it under 'Post Production')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.

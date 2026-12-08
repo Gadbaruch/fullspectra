@@ -20,7 +20,7 @@ last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range up
 added: 2026-12-07
 differentiators:
   - text: "Based on the Eventide H3000's Reverse Shift 'Crystal Echoes', which Soundtoys' founders worked on."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, paulxstretch, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
   - text: "Reversed, pitch-shifted slices fed back into shimmering textures."
     vs: *peers
 keywords:
@@ -150,3 +150,4 @@ A granular echo synthesizer based on the Eventide H3000's Reverse Shift algorith
 - 2026-12-07 filed under effects/spectral-granular: soundtoys.com product page subtitle and description ("Granular Echo Synthesizer")
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.

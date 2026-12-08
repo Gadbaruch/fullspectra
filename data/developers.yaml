@@ -2553,3 +2553,107 @@ pipewire:
   about: "Open-source Linux audio and video server, created by Wim Taymans at Red Hat."
   checked: false
   source: https://pipewire.org/
+
+akai-professional:
+  name: Akai Professional
+  site: https://www.akaipro.com/
+  kind: company
+  about: Maker of the MPC beat-production line, hardware and software; part of inMusic.
+  checked: false
+  source: https://www.akaipro.com/mpc-software-3/
+
+pulsar-audio:
+  name: Pulsar Audio
+  site: https://pulsar.audio/
+  kind: company
+  about: Plugin maker known for models of vintage compressors and EQs.
+  checked: false
+  source: https://pulsar.audio/comp-1178/
+
+pspaudioware:
+  name: PSPaudioware
+  site: https://www.pspaudioware.com/
+  kind: company
+  about: Plugin maker known for its delays, EQs and compressors.
+  checked: false
+  source: https://www.pspaudioware.com/
+
+roland:
+  name: Roland
+  site: https://www.roland.com/
+  kind: company
+  about: Instrument maker; Roland Cloud sells software versions of its classic synths and drum machines.
+  checked: false
+  source: https://www.roland.com/global/products/rc_sh-101/
+
+audacity-team:
+  name: Audacity Team
+  site: https://www.audacityteam.org/
+  kind: open-source
+  about: Open-source project behind the Audacity audio editor, developed by Muse Group since 2021.
+  checked: false
+  source: https://www.audacityteam.org/
+
+uvi:
+  name: UVI
+  site: https://www.uvi.net/
+  kind: company
+  about: Maker of the Falcon hybrid instrument, sample libraries and effects.
+  checked: false
+  source: https://www.uvi.net/falcon
+
+gforce-software:
+  name: GForce Software
+  site: https://www.gforcesoftware.com/
+  kind: company
+  about: Plugin maker known for officially licensed Oberheim recreations and other vintage synths.
+  checked: false
+  source: https://www.gforcesoftware.com/products/oberheim-sem/
+
+xils-lab:
+  name: XILS-lab
+  site: https://www.xils-lab.com/
+  kind: company
+  about: French plugin maker of vintage synth, vocoder and effect recreations, such as the XILS 3 and XILS 4 matrix synths.
+  checked: false
+  source: https://www.xils-lab.com/store/xils4/
+
+kv331-audio:
+  name: KV331 Audio
+  site: https://www.kv331audio.com/
+  kind: company
+  about: Synth maker behind SynthMaster 2, SynthMaster One and SynthMaster 3, on desktop and iOS.
+  checked: false
+  source: https://www.kv331audio.com/synthmaster3.aspx
+
+sinevibes:
+  name: Sinevibes
+  site: https://www.sinevibes.com/
+  kind: company
+  about: Effect plugin maker founded in 2006, also making effects for KORG instruments.
+  checked: false
+  source: https://www.sinevibes.com/skew/
+
+lunacy:
+  name: Lunacy
+  site: https://lunacy.audio/
+  kind: company
+  about: Plugin maker (formerly Lunacy Audio) behind CUBE, BEAM and the NOVA instrument platform.
+  checked: false
+  source: https://lunacy.audio/products/cube/
+
+kilohearts:
+  name: Kilohearts
+  site: https://kilohearts.com/
+  kind: company
+  about: Swedish plugin maker of the Phase Plant synth, Snapin effects and the free Kilohearts Essentials.
+  checked: false
+  source: https://kilohearts.com/products/phase_plant
+
+polyverse:
+  name: Polyverse
+  site: https://polyversemusic.com/
+  kind: company
+  about: Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse.
+  checked: false
+  source: https://polyversemusic.com/products/comet/

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { devSlug, parseState, serializeState, matches, rangeText, clickStop, colorAt, emptyState, anyActive, mergeQuery, rememberState } from '../src/lib/filter-core';
+import { devSlug, parseState, serializeState, matches, priceFor, rangeText, clickStop, colorAt, emptyState, anyActive, mergeQuery, rememberState } from '../src/lib/filter-core';
 
 const row = { price: 49, level: 'intermediate', runs: ['macOS', 'Windows'], fmt: ['VST3', 'AU'], feels: ['warm', 'gritty', 'lush'] };
 const st = (q: string) => parseState(new URLSearchParams(q), ['warm', 'gritty', 'lush', 'cold']);
@@ -112,10 +112,10 @@ describe('fringe ↔ mainstream', () => {
   it('round-trips and filters by scene', () => {
     expect(serializeState(st('scene=0-1'))).toBe('scene=0-1');
     expect(matches({ ...row, scene: 0 }, st('scene=0-1'))).toBe(true);
-    expect(matches({ ...row, scene: 3 }, st('scene=0-1'))).toBe(false);
+    expect(matches({ ...row, scene: 4 }, st('scene=0-1'))).toBe(false);
     expect(rangeText('scene', [0, 0])).toBe('Fringe');
-    expect(rangeText('scene', [2, 3])).toBe('Established–Mainstream');
-    expect(rangeText('scene', [0, 3])).toBe(null);
+    expect(rangeText('scene', [3, 4])).toBe('Big company–Mainstream');
+    expect(rangeText('scene', [0, 4])).toBe(null);
   });
 });
 
@@ -134,5 +134,22 @@ describe('filters persist across pages', () => {
     expect(r.feels).toEqual(['lush']);
     expect(r.dev).toEqual(['xfer-records']);
     expect(r.price).toEqual([0, 0]);
+  });
+});
+
+describe('per-platform prices', () => {
+  const proq = {
+    price: 29.99, level: 'intermediate', runs: ['macOS', 'Windows', 'iOS'], fmt: ['VST3'], feels: [],
+    opts: [{ r: ['macOS', 'Windows'], price: 199 }, { r: ['iOS'], price: 29.99 }],
+  };
+  it('uses the cheapest option with no platform chosen', () => {
+    expect(priceFor(proq, st(''))).toBe(29.99);
+    expect(matches(proq, st('price=0-2'))).toBe(true);
+  });
+  it('uses the chosen platform price when Runs on is set', () => {
+    expect(priceFor(proq, st('runs=Windows'))).toBe(199);
+    expect(matches(proq, st('runs=Windows&price=0-2'))).toBe(false);
+    expect(matches(proq, st('runs=iOS&price=0-2'))).toBe(true);
+    expect(priceFor(proq, st('runs=Windows,iOS'))).toBe(29.99);
   });
 });

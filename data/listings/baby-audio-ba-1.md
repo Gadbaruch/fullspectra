@@ -30,7 +30,7 @@ keywords:
     why: "Easter eggs, Re-gen button and stepped Gliss glides."
 differentiators:
   - text: "Keeps the hardware's quirks: drain the battery, circuit-bend it, play it through a tiny speaker."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, brainworx-bx-oberhausen, fabfilter-one, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra]
   - text: "Also runs on iPhone and iPad as an AUv3, and standalone."
     vs: *peers
 tags: [emulation]
@@ -132,3 +132,14 @@ An analog-modelled synth that began as an emulation of a quirky 1982 monosynth (
 - 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
 - 2026-12-07 euro prices added; approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-streichfett, cherry-audio-crumar-spirit); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).

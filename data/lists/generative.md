@@ -1,0 +1,33 @@
+---
+title: "Music that writes itself: generative tools"
+status: approved
+group: ideas
+premise: "Set the rules, press play and let it keep composing."
+how_picked: "Each one keeps producing music from rules, patterns or a model, not from a finished timeline. They run from tap-and-listen apps to systems you build yourself."
+updated: 2026-12-08
+sections:
+  - heading: Start free
+    picks:
+      - tool: wotja
+        why: "Composes as it plays: ambient beds, drones and MIDI that never repeat exactly. It descends from SSEYO Koan, the 1990s software that gave generative music its name."
+      - tool: strudel
+        why: "Type a short pattern in the browser and it loops, shifts and evolves. Nothing to install."
+      - tool: magenta-realtime
+        why: "An AI model that streams music continuously while you steer it with text and audio prompts. More like a band you jam with than a song generator."
+  - heading: Apps that compose for you
+    picks:
+      - tool: bloom
+        why: "Tap to play notes that echo and fade; stop touching and it carries on by itself. The classic generative music app."
+      - tool: fugue-machine-rubato
+        why: "One piano roll read by several playheads at different speeds and directions, like a canon. Sends MIDI to any synth."
+      - tool: spitfire-audio-olafur-arnalds-cells
+        why: "Strings that answer your playing, with notes coming back at random intervals. Generative, but it sounds like players in a room."
+  - heading: Build your own system
+    picks:
+      - tool: vcv-rack
+        why: "A virtual modular rack with 2,000+ modules. Clocks, random sources and quantisers are what generative patches are built from."
+      - tool: orca
+        why: "A grid where every letter is an operator: a sequencer you rewire while it runs. It drives your synths over MIDI or OSC."
+      - tool: arturia-buchla-easel-v
+        why: "A recreation of Buchla's 1970s West Coast instrument, built for sounds that evolve on their own. Hard to learn, worth it."
+---

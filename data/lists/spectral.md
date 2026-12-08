@@ -1,0 +1,33 @@
+---
+title: "Spectral tricks: freeze, smear and re-pitch"
+status: approved
+group: sound-design
+premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
+how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
+updated: 2026-12-08
+sections:
+  - heading: Freeze and smear
+    picks:
+      - tool: unfiltered-audio-specops
+        why: "Splits audio into thousands of frequency bins to freeze, pitch-shift or frequency-shift them, with up to three of 36 spectral effects on different bands."
+      - tool: paulxstretch
+        why: "Free and open source. Stretches a few seconds into hours of slowly shifting sound, then reshapes harmonics, pitch and tone in a chain of spectral stages."
+      - tool: steinberg-x-stream
+        why: "Free. Rebuilds any sample as a spectrum you can stretch to extreme lengths, blur over time and stack into chord-like layers."
+      - tool: unfiltered-audio-lo-fi-af
+        why: "Its spectral module adds MP3 artefacts and pitch ripple, alongside broken-mic, digital and analog degradation modules you can reorder."
+  - heading: Rebuild a voice
+    picks:
+      - tool: baby-audio-humanoid
+        why: "FFT retuning, formant shifting, resynthesis and freeze turn a sung take into robotic vocals. Play new melodies and chords from the same take via MIDI."
+      - tool: waves-ovox-vocal-resynthesis
+        why: "Analyses a vocal and resynthesises it as vocoder, talkbox, harmonies or synth sounds, driven by your voice or by MIDI."
+  - heading: Spectral synths
+    picks:
+      - tool: vital
+        why: "Free. Spectral warping bends a sound's harmonics directly, and samples or typed text become wavetables."
+      - tool: xfer-serum-2
+        why: "Adds a spectral resynthesis oscillator (and a granular one) to Serum's visual wavetable editing, so a sample can be reshaped inside the synth."
+      - tool: spitfire-audio-phoenix
+        why: "BT's hybrid synth: six engines including spectral wavetables and subharmonics share one signal path. Built for cinematic sound design."
+---

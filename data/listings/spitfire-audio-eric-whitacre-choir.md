@@ -129,3 +129,4 @@ A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “a choir that captures the breathtaking range of our most personal musical instrument”. Flagged for Gad.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).

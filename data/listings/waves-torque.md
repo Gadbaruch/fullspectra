@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A pitch shifter tuned for drums, in recordings or live."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro]
   - text: "Changes the tone of snares, toms, kicks or a whole kit."
     vs: *peers
 keywords:
@@ -121,3 +121,5 @@ A pitch shifter tuned for drums: change the tone of snares, toms, kicks or a who
 - 2026-12-07 filed under effects/pitch-vocal from Waves' official description (Waves lists it under 'Pitch & Time')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).

@@ -139,3 +139,6 @@ A physical-modelling synth built on a simulation of masses and springs, set vibr
 - 2026-12-07 euro prices added; approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 54 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/synths (54 listings).
 - 2026-12-08 differentiator 1 reworded by agent (batch 7) after Anukari joined the shelf: Anukari is also a mass-and-spring simulation with a bow exciter, but you build its structures yourself.
+- 2026-12-08 differentiators re-checked against new shelf peers (expressive-e-noisy-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (expressive-e-imagine); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer anukari: still hold; added to vs (agent loop).

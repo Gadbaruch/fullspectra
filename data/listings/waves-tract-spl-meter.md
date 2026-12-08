@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Monitors and logs sound pressure level with A- and C-weighting and a threshold warning."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3]
   - text: "Runs inside the eMotion LV1 mixer or SuperRack."
     vs: *peers
 keywords:
@@ -98,3 +98,4 @@ Sound pressure level monitoring and logging inside Waves' eMotion LV1 mixer or S
 - 2026-12-07 filed under utilities/metering-analysis from Waves' official description (Waves lists it under 'Meters Plugins')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).

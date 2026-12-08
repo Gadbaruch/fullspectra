@@ -45,7 +45,10 @@ current from the news. Follow `agent/LOOP.md` first.
   developer is already listed, +1 if it fills a shelf with < 8 tools. Higher goes first.
 - Never queue: presets/expansions/sample packs, single-host add-ons (Max/Reaktor/VCV patches,
   Kontakt-only libraries, factory devices), bundles, upgrades, courses, cracked/leaked software.
-- Statuses: `queued` → `listed` (with `slug`) | `skipped` (with `reason`) | `duplicate`.
+- Statuses: `queued` → `claimed` (optional) → `listed` (with `slug`) | `skipped` (with `reason`) | `duplicate`.
+  A session that researches items outside a run (drafting without the lock) first claims them: under
+  the lock, set `status: claimed`, `claimed_by: <session name>`, `claimed_at: <ISO time>`, publish,
+  release. Claims older than 6 hours lapse back to `queued`.
   Keep finished items 60 days, then drop them.
 
 ## Report

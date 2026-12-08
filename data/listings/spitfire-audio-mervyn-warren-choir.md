@@ -123,3 +123,4 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).

@@ -25,8 +25,19 @@ cd "$WT"
 - **Hard rules** (CLAUDE.md) are yours to check before every push: official developer/store links
   only, no downloads hosted, no cracks, keywords never describe quality, "used by" only with a
   source you read, third-party content = headline + link + very short excerpt + own summary,
-  images only from the developer's site or official store pages (product UI/hardware only;
-  source recorded), AI model licences shown.
+  AI model licences shown.
+- **Images** (rule changed by Gad, 8 Dec 2026; skill Step 2.6 has the details): official origins
+  first (press kit or permission → developer's site, docs, GitHub, official videos/socials →
+  official store pages). Only if none shows the current product, any public source (retailer,
+  KVR, review, article, video frame): credit the publisher (`Image: MusicRadar`), permission
+  "third-party, no official image found" with URL and date, and list the official places checked
+  in *Missing / to check*. Always the product's current interface (or hardware), never cover
+  art, logos or portraits; stored on our site; removed on request.
+- **Free/freemium listings** (skill rule, Gad 8 Dec 2026): `url` (Visit developer) must open a page
+  where the free version is visible (Free price, free download or sign-up, free plan; a FAQ mention or
+  a trial doesn't count). A separate free edition (Player, Lite, Discover, Intro, Play, Nucleus…)
+  gets its own page linked first, labelled e.g. "Kontakt Player (free)", with the paid page as a
+  separate link; `price_note` says where the free edition is and what it needs.
 - **Manners on the web:** honour robots.txt (skip sites that block ClaudeBot/anthropic-ai), no
   faked user agents, no bot-challenge bypassing, no logins, no social-platform scraping, a few
   seconds between requests to one host. Removal requests always win.
@@ -44,6 +55,21 @@ cd "$WT"
   main deploys). Prefer one commit per coherent batch, message starting with the task name, e.g.
   `listings: +5 (Reverb, Granular…)`.
 - Rules or taxonomy changes also get a dated line in `DECISIONS.md` ("by the agent loop").
+
+## 3b. QA live (Gad's rule, CLAUDE.md: after every push, without asking)
+- Wait for the deploy: `gh run list --workflow Deploy --branch main --limit 3`, then
+  `gh run watch <id> --exit-status` on the newest run. Runs cancel each other, so make sure the
+  newest *successful* run's commit includes yours (`git merge-base --is-ancestor <yours> <its sha>`).
+  If the deploy fails, fix it first: that outranks everything else in the run.
+- Then check on https://fullspectra.org, desktop and mobile (375 px wide), with the browser tools
+  this session has (the gstack `/browse` skill is preferred): every page the push changed (new or
+  edited `/tools/<slug>/` pages, their shelf page with its filters, any changed category, keyword
+  or redirect), plus the buttons and links on them (Visit developer, stores, demos, alternatives).
+  Look for console errors, broken images or layout, and sideways scrolling.
+- Data-only pushes that change no page (queue, `agent/state/`, run logs, playbooks) need only the
+  deploy check.
+- Fix anything broken and push again (then QA that push). Log what you checked in the run report:
+  `QA: <pages>, desktop + 375 px — ok` or what was fixed.
 
 ## 4. Report
 Append to `reports/loop/<YYYY-MM-DD>.md` (create with a `# Agent loop — <date>` heading if new),

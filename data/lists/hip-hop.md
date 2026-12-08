@@ -1,0 +1,35 @@
+---
+title: "Hip-hop and boom bap: samplers, vinyl colour and dusty drums"
+status: approved
+group: genres
+premise: "Chop a record, make the drums knock and keep the dust in."
+how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
+updated: 2026-12-08
+sections:
+  - heading: Sample and chop
+    picks:
+      - tool: akai-mpc-3
+        why: "The software from Akai's MPC hardware, on Mac and Windows: 16-pad sampling and sequencing, as its own app or as a plugin inside another DAW."
+      - tool: koala-sampler
+        why: "Record or load anything on a phone, chop it onto 64 pads and sequence a beat. Shabaka Hutchings calls it his favourite sampler for beatmaking (MusicRadar)."
+      - tool: arturia-emulator-ii-v
+        why: "A model of E-mu's 1980s 8-bit sampler with analog filters. Load your own samples to get its dusty, lo-fi grain."
+      - tool: native-instruments-battery
+        why: "A drum sampler with seven sample modes, including classic sampler and groovebox emulations, plus tape saturation and Transient Master on every cell."
+  - heading: Vinyl and old-sampler colour
+    picks:
+      - tool: unfiltered-audio-needlepoint
+        why: "Physically models the record, stylus and turntable rather than looping noise, from subtle record colour to warped playback."
+      - tool: waves-rogue-samptone
+        why: "Six vintage digital sampler circuits, each with its own quirks, from crunchy and dusty to punchy and fat. Made for beatmakers."
+  - heading: Drums that knock
+    picks:
+      - tool: soundtoys-decapitator
+        why: "Analog saturation with a Punish button. Matt Schaeffer used it for grit on bass and kicks on Kendrick Lamar and SZA's 'All The Stars' (SOS)."
+      - tool: waves-nls-non-linear-summer
+        why: "Console summing for analogue colour. Used on the beat sub-mix of 'All The Stars' and on every beat track of Lil Tecca's 'Ransom' (SOS Inside Track)."
+  - heading: Where it comes together
+    picks:
+      - tool: image-line-fl-studio
+        why: "A pattern-based DAW: drums in the Channel Rack, then arrange. Hit-Boy started on FruityLoops around 2002 and still makes his beats in FL Studio (SOS)."
+---

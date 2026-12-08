@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 199.99
 price_eur: 229.99
 price_model: paid
+price_from: true
 price_note: "Mac: $199.99 one-time on the Mac App Store (€229.99 in Germany), free updates so far · Mac and iPad also included in the Apple Creator Studio subscription ($12.99/month or $129/year) · iPad version is subscription-only · free trial for Mac on apple.com"
 difficulty: advanced
 difficulty_reason: "GarageBand users feel at home quickly, but the full feature set (Flex, Smart Tempo, Atmos, scripting) is deep."
@@ -21,7 +22,7 @@ last_update_note: "Logic Pro 13.0 for Mac (5 Nov 2026) and Logic Pro for iPad 4.
 added: 2026-12-07
 differentiators:
   - text: "Apple's DAW for Mac and iPad, with Session Players, Chord ID and Stem Splitter."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Dolby Atmos mixing and a large sound library included."
     vs: *peers
 keywords:
@@ -141,3 +142,5 @@ Apple's own DAW for Mac and iPad: recording, comping, MIDI and scoring on a time
 - 2026-12-07 price and versions from the App Store pages; images are official App Store screenshots; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".

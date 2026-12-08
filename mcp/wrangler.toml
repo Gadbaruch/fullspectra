@@ -1,0 +1,7 @@
+# Cloudflare Workers config for the Fullspectra MCP server (free tier: 100,000 requests/day).
+name = "fullspectra-mcp"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+FEED_URL = "https://fullspectra.org/api/listings.json"

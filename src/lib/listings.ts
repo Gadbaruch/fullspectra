@@ -1,13 +1,14 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { priceIn, SYMBOL, type Currency } from './currency';
+import { priceIn, bothCurrencies, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA } from '../content.config';
-import { devSlug, TAG_FEEL } from './filter-core';
+import { devSlug, TAG_FEEL, THIS_YEAR } from './filter-core';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 export type Listing = CollectionEntry<'listings'>;
 
 let cache: Listing[] | null = null;
 let devCache = new Map<string, Developer>();
+let devFirst = new Map<string, number>();
 let warned = false;
 
 /** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then name). Logs build warnings once. */
@@ -40,6 +41,11 @@ export async function getListings(): Promise<Listing[]> {
   }
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
+  devFirst = new Map();
+  for (const e of all) {
+    const k = devSlug(e.data.developer), y = Number(e.data.first_release.slice(0, 4));
+    if (y && !(devFirst.get(k)! <= y)) devFirst.set(k, y);
+  }
   devCache = new Map((await getCollection('developers')).map((e) => [e.id, { ...e.data, slug: e.id }]));
   cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);
   return cache;
@@ -76,38 +82,84 @@ export function tagsOf(d: Listing['data']): string[] {
   return [...t];
 }
 
+/** Years a developer can be "young": started this recently or later, it counts as a new project. */
+export const YOUNG_YEARS = 6;
+
+/** When a developer started: `founded`, else the earliest first release among its listings. */
+function devSince(slug: string): number | undefined {
+  return devCache.get(slug)?.founded ?? devFirst.get(slug);
+}
+
 /**
  * Fringe ↔ mainstream (index into SCENES), from who makes the tool and how widely it's used:
- * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → mainstream),
+ * the developer's size (one person → fringe, small team → indie, mid-size → established, 100+ → big company),
  * or, with no size on record, its kind (research → fringe; indie, startup, open-source → indie; company → established).
- * An industry standard is mainstream whoever makes it; a tool used by notable artists is at least indie.
+ * With no notable use, a small team or one person that started in the last YOUNG_YEARS, or a small
+ * open-source project, is fringe.
+ * Mainstream: an industry standard whoever makes it, or a big company's tool used by notable artists.
+ * Otherwise a tool used by notable artists is at least indie.
  * Needs getListings() to have run (it loads the developers).
  */
 export function sceneOf(d: Listing['data']): number {
-  const dev = devCache.get(devSlug(d.developer));
-  const bySize = { solo: 0, small: 1, medium: 2, large: 3 } as const;
-  const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
-  let n: number = dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
+  const slug = devSlug(d.developer);
   const use = d.industry_use.toLowerCase();
-  if (use === 'staple') n = 3;
-  else if (use.startsWith('used by')) n = Math.max(n, 1);
+  const n = makerScene(slug);
+  if (use === 'staple') return 4;
+  if (use.startsWith('used by')) return n === 3 ? 4 : Math.max(sizeScene(slug), 1);
   return n;
 }
 
+/** Where a developer sits on the scale by who they are, before any one tool's use: size or kind,
+ *  and a young or volunteer-run open-source small team counts as fringe. */
+export function makerScene(slug: string): number {
+  const n = sizeScene(slug);
+  return n <= 1 && (isYoung(slug) || devCache.get(slug)?.kind === 'open-source') ? 0 : n;
+}
+function sizeScene(slug: string): number {
+  const dev = devCache.get(slug);
+  const bySize = { solo: 0, small: 1, medium: 2, large: 3 } as const;
+  const byKind = { research: 0, indie: 1, startup: 1, 'open-source': 1, company: 2 } as const;
+  return dev?.size ? bySize[dev.size] : dev ? byKind[dev.kind] : 1;
+}
+const isYoung = (slug: string) => (devSince(slug) ?? 0) >= THIS_YEAR - YOUNG_YEARS;
+
 /** One line on why a tool sits where it does on the fringe ↔ mainstream scale. */
 export function sceneWhy(d: Listing['data']): string {
-  const dev = devCache.get(devSlug(d.developer));
-  const who = dev?.size ? `${d.developer}: ${DEV_SIZE_WHO[dev.size]}` : dev ? `${d.developer}: ${DEV_KIND_LABEL[dev.kind].toLowerCase()}` : d.developer;
+  const slug = devSlug(d.developer);
+  const dev = devCache.get(slug);
+  let who = dev?.size ? `${d.developer}: ${DEV_SIZE_WHO[dev.size]}` : dev ? `${d.developer}: ${DEV_KIND_LABEL[dev.kind].toLowerCase()}` : d.developer;
+  const since = devSince(slug);
+  if (since && isYoung(slug)) who += `, started in ${since}`;
+  if (dev?.kind === 'open-source' && (!dev.size || dev.size === 'small')) who += ' (volunteer-run)';
   const use = d.industry_use.toLowerCase();
   return use === 'staple' ? `${who}; an industry standard.` : use.startsWith('used by') ? `${who}; used by notable artists.` : `${who}.`;
 }
 const DEV_SIZE_WHO = { solo: 'one person', small: 'a small team', medium: 'a mid-size company', large: 'a large company' } as const;
 
+/** Price options with the platforms each applies to, in both currencies (euros estimated when not official). */
+export function priceOptions(d: Listing['data']) {
+  return (d.prices ?? []).map((o) => ({
+    label: o.label,
+    note: o.note,
+    runs: o.platforms ?? [...d.platforms],
+    ...bothCurrencies(o.usd, o.eur),
+  }));
+}
+
+/** Compact option data for the filters: [platforms, usd, eur] per option (empty when one price). */
+export const filterOpts = (d: Listing['data']) => priceOptions(d).map((o) => ({ l: o.label, r: o.runs, u: o.usd.value, e: o.eur.value }));
+
+/** The cheapest option's label (shown under a "From" price), or undefined for a single price. */
+export const cheapestOption = (d: Listing['data']) => {
+  const o = priceOptions(d);
+  return o.length ? o.reduce((a, b) => (b.usd.value < a.usd.value ? b : a)) : undefined;
+};
+
 /** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
+  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, opts: filterOpts(d), level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
 }
 
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
@@ -132,7 +184,7 @@ export function priceLabel(d: Listing['data'], cur: Currency = 'USD') {
   const { value, estimated } = priceIn(d, cur);
   const n = `${estimated ? '≈' : ''}${SYMBOL[cur]}${value % 1 ? value.toFixed(2) : value}`;
   if (d.price_model === 'freemium' || d.price_model === 'subscription') return d.price_usd === 0 ? (d.price_model === 'freemium' ? 'Freemium' : 'Free + subscription') : `From ${n}`;
-  return n;
+  return d.price_from ? `From ${n}` : n;
 }
 
 /** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */

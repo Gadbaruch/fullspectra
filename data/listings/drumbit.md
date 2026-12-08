@@ -27,7 +27,7 @@ keywords:
     why: "Every step, volume, pitch and pan is set right on the grid, with a keyboard mode for fast editing."
 differentiators:
   - text: "The only browser groovebox here: free, with a 16-step grid."
-    vs: &peers [ableton-note, arturia-spark-2, beatmaker-3, drambo, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
   - text: "Share patterns in the drumbit Club."
     vs: *peers
 tags: []
@@ -103,3 +103,5 @@ A free, very simple drum machine in the browser. You pick a kit, click steps int
 - 2026-12-07 image from drumbit.app/about; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).

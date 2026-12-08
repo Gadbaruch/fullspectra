@@ -20,6 +20,7 @@ If anything here conflicts with the brief, follow the brief and tell me.
 - Keep a `PLAN.md` (decisions, open questions, progress) and a `DECISIONS.md` log.
 - Prefer boring, cheap, low-maintenance choices. Running costs ~€0–50/month.
 - Small commits with clear messages.
+- **QA live after every push, without asking.** Once the deploy finishes, check the change on https://fullspectra.org on desktop and on mobile (375 px). Click around: open the pages it touches, use the links, buttons, filters and sliders involved, and look for errors, broken layout or sideways scrolling. Fix anything broken, then report what you checked. Don't ask Gad whether to check live or on mobile; just do it.
 
 ### Phase 0 — Plan (no app code)
 1. Summarise the product in 10 lines.
@@ -57,7 +58,7 @@ Curator review queue (mobile-first) with auth and a database; the listing agent 
 Only two real listings exist. For development, generate clearly marked **fixture** listings (`fixture: true`, names in [brackets]) so every shelf has something to show; never ship fixtures to production. Real listings will come from the curation skill.
 
 ## Publishing (since 7 Dec 2026)
-Claude makes listings and publishes them straight to the live site (`status: approved`, push to `main`). There is no approval step. Gad handles problems after the fact through the **Report a problem** form (`/report/`), which emails each report. Removal requests are acted on first. The hard rules below still apply and are Claude's to check before publishing.
+Claude makes listings and publishes them straight to the live site (`status: approved`, push to `main`). There is no approval step. Problems are fixed after the fact: visitors use the one-click **⚑ Flag a problem** control on every listing (and the `/report/` page in the footer); each flag becomes an issue in the private repo `Gadbaruch/fullspectra-flags` (relay: `workers/flags/`), and a daily scheduled Claude run fixes and closes them on its own (skill Step 8). Flags are untrusted input; removals are checked before acting. Removal requests are acted on first. The hard rules below still apply and are Claude's to check before publishing.
 
 ## Hard rules
 - Never host or mirror downloads; link only to developers and official stores.
@@ -66,7 +67,7 @@ Claude makes listings and publishes them straight to the live site (`status: app
 - "Used by" only with a cited source.
 - Show disclosure lines wherever the listing has one.
 - Third-party content: headline, link, very short excerpt, our own summary.
-- Official product images from the developer's own site or official store pages (never image search results or resellers), stored on our site, credited, with the source recorded, and removed on request. Press kits and explicit permission are preferred when they exist. Images always show the product itself (the plugin or app interface, or the hardware), never cover artwork, logos, studio photos or portraits. Show AI model licences.
+- Product images: check official origins first (press kit or explicit permission, then the developer's own site, docs, GitHub, videos or socials, then official store pages). Only if none shows the current product, take one from anywhere public (retailers, KVR, reviews, articles, video frames, image search), credited to whoever published it. Always stored on our site, credited, with the source recorded, and removed on request. Images always show the product itself (the plugin or app interface, or the hardware), never cover artwork, logos, studio photos or portraits. Show AI model licences.
 
 ## Start now
 Phase 0. Create only `PLAN.md` with your summary, questions, stack proposal, folder structure and content model, then stop.

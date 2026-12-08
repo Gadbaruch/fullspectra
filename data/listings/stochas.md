@@ -21,7 +21,7 @@ last_update_note: "v1.4.0 (GitHub, 19 Nov 2026): chain dialog, mono-mode weights
 added: 2026-12-07
 differentiators:
   - text: "Every note has a probability for whether, when and how it plays."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, trackbout-ripchord, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, scaler-music-scaler-3, trackbout-ripchord, xfer-cthulhu]
   - text: "Free and open source, with four layers for polyrhythms."
     vs: *peers
 keywords:
@@ -121,3 +121,4 @@ A free, open-source step sequencer where every note can have a probability: whet
 - 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".
 - 2026-12-07 approved by Gad ("approve all")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).

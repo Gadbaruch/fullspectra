@@ -23,6 +23,9 @@ const all = await getListings();
     <a href="/feels/" class:list={['catlink', 'catlink--feels']} aria-current={Astro.url.pathname.startsWith('/feels/') ? 'page' : undefined}>
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7 C5 4.5, 7 4.5, 8.5 7 S12 9.5, 13.5 7 S16 4.5, 17 6" /><path d="M3.5 13 C5 10.5, 7 10.5, 8.5 13 S12 15.5, 13.5 13 S16 10.5, 17 12" opacity=".55" /></svg>Feels
     </a>
+    <a href="/lists/" class:list={['catlink', 'catlink--lists']} aria-current={Astro.url.pathname.startsWith('/lists/') ? 'page' : undefined}>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7.5 5.5 H16.5 M7.5 10 H16.5 M7.5 14.5 H16.5" /><circle cx="4" cy="5.5" r=".9" fill="currentColor" stroke="none" /><circle cx="4" cy="10" r=".9" fill="currentColor" stroke="none" /><circle cx="4" cy="14.5" r=".9" fill="currentColor" stroke="none" /></svg>Lists
+    </a>
   </div>
 </nav>
 <script>
@@ -45,12 +48,15 @@ const all = await getListings();
   .catlink.is-empty { color: var(--text-3); }
   .catlink--free { margin-left: auto; }
   .catlink--free[data-on] { color: var(--text-hi); box-shadow: inset 0 -2px 0 #4FD8C8; }
-  .catlink--feels[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 var(--text-2); }
+  .catlink--feels[aria-current='page'], .catlink--lists[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 var(--text-2); }
   .catlink.is-empty :global(svg) { opacity: .55; }
-  @media (max-width: 720px) {
+  @media (max-width: 1100px) { .catlink { padding: 13px 10px; } }
+  /* Narrow screens: one scrolling row; Lists comes first so it's visible without scrolling. */
+  @media (max-width: 900px) {
     .catbar-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-left: 4px; padding-right: 24px; -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
     .catbar-inner::-webkit-scrollbar { display: none; }
     .catlink { padding: 12px 10px; font-size: 13px; }
-    .catlink--feels, .catlink--free { margin-left: 0; }
+    .catlink--feels, .catlink--free, .catlink--lists { margin-left: 0; }
+    .catlink--lists { order: -1; }
   }
 </style>

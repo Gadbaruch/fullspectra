@@ -9,9 +9,11 @@ instrument: [piano]
 platforms: [macOS, Windows]
 platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
-price_usd: 99
 price_model: paid
-price_note: "Core $99 · Professional $189 (spitfireaudio.com, 7 Dec 2026); the Professional page says a Discover edition also exists (price not checked)"
+prices:
+  - { label: "Core", usd: 99, eur: 89 }
+  - { label: "Professional", usd: 189, eur: 179 }
+price_note: "spitfireaudio.com, 7–8 Dec 2026 · a lite Discover version comes inside the free BBC Symphony Orchestra Discover plug-in"
 difficulty: intermediate
 difficulty_reason: "Preset-led instrument with a simple main page; deeper controls are optional."
 first_release: "2023-06"
@@ -117,3 +119,4 @@ A Steinway Model D recorded in concerto position at Maida Vale Studio One, home 
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “faithfully captures the live concert sound of a pristine Steinway Model D grand”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. € prices read on spitfireaudio.com/en-eu 8 Dec 2026 (Core €89, Professional €179); the Core page says Discover is the lite version inside BBCSO Discover.

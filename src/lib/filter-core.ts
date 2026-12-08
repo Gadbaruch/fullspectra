@@ -39,15 +39,16 @@ export const THIS_YEAR = new Date().getFullYear();
 export const RELEASE_STOPS = [0, 2005, 2010, 2015, 2020, 2023, THIS_YEAR] as const;
 export const RELEASE_LABELS = ['Older', '2005', '2010', '2015', '2020', '2023', 'Now'];
 /** Fringe ↔ mainstream: who makes a tool and how widely it's used (see sceneOf in lib/listings.ts). */
-export const SCENES = ['fringe', 'indie', 'established', 'mainstream'] as const;
-export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Mainstream'];
+export const SCENES = ['fringe', 'indie', 'established', 'big', 'mainstream'] as const;
+export const SCENE_LABELS = ['Fringe', 'Indie', 'Established', 'Big company', 'Mainstream'];
 export const SCENE_DESC = [
-  'One person or a research lab, not yet widely used',
+  'One person, a research lab, a young project or a volunteer open-source one, not yet widely used',
   'A small team or an open-source community',
   'A mid-size company',
-  'A big company, or an industry standard',
+  'A big company (100+ people)',
+  'An industry standard, or a big company’s tool used by notable artists',
 ];
-export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'], scene: ['#FF8FC0', '#B79CFF', '#9FB6FF', '#D7DDE8'] } as const;
+export const GRAD = { price: ['#4FD8C8', '#B79CFF'], level: ['#7EE08A', '#F2E28A', '#FF7F7F'], released: ['#9FB6FF', '#8EEBCB'], scene: ['#FF8FC0', '#B79CFF', '#9FB6FF', '#BFD0EC', '#E6EAF2'] } as const;
 export type SliderKey = 'price' | 'level' | 'released' | 'scene';
 
 export interface FilterState {
@@ -75,6 +76,15 @@ export interface RowData {
   runs: string[];
   fmt: string[];
   feels: string[];
+  /** Per-edition or per-platform prices (current currency); `price` is the cheapest. */
+  opts?: { r: string[]; price: number }[];
+}
+
+/** The price that counts for this filter state: with Runs on set, the cheapest option on those platforms. */
+export function priceFor(r: RowData, s: Pick<FilterState, 'runs'>): number {
+  if (!r.opts?.length || !s.runs.length) return r.price;
+  const ok = r.opts.filter((o) => o.r.some((x) => s.runs.includes(x)));
+  return ok.length ? Math.min(...ok.map((o) => o.price)) : r.price;
 }
 
 export const FULL = { price: [0, PRICE_STOPS.length - 1] as [number, number], level: [0, LEVELS.length - 1] as [number, number], released: [0, RELEASE_STOPS.length - 1] as [number, number], scene: [0, SCENES.length - 1] as [number, number] };
@@ -145,7 +155,8 @@ export function matches(r: RowData, s: FilterState): boolean {
   const lo = PRICE_STOPS[s.price[0]];
   const hiIdx = s.price[1];
   const hi = hiIdx === PRICE_STOPS.length - 1 ? Infinity : PRICE_STOPS[hiIdx];
-  if (r.price < lo || r.price > hi) return false;
+  const price = priceFor(r, s);
+  if (price < lo || price > hi) return false;
   const lv = LEVELS.indexOf(r.level as (typeof LEVELS)[number]);
   if (lv < s.level[0] || lv > s.level[1]) return false;
   if (r.year !== undefined && !isFull(s.released, FULL.released)) {

@@ -16,11 +16,11 @@ difficulty_reason: "Presets and one Mode selector get you huge results immediate
 first_release: "2020-05"
 first_release_confidence: high
 last_update: "2026-11"
-last_update_note: "v6.0.0 adds the Helios mode (KVR, 25 Nov 2026)"
+last_update_note: "v6.0.1 adds the Sól reverb mode (Valhalla DSP blog, 24 Nov 2026)"
 added: 2026-12-06
 differentiators:
   - text: "One of three free reverbs on this shelf."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb]
+    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, polyverse-comet]
   - text: "23 modes for both reverb and endless feedback echoes, with new modes added nearly every year."
     vs: *peers
 keywords:
@@ -103,11 +103,11 @@ mentions:
     url: https://cdm.link/valhalla-supermassive-is-the-free-reverb-at-the-end-of-the-universe/
     date: "2020-05"
     note: "Launch coverage."
-  - outlet: "Bedroom Producers Blog"
-    title: "Valhalla Supermassive 6.0 adds Helios mode"
-    url: https://bedroomproducersblog.com/2026/11/25/valhalla-supermassive-helios/
-    date: "2026-11"
-    note: "Helios mode aims at more natural decays; 20 new presets."
+  - outlet: "CDM"
+    title: "Let the sun shine: touring the wonders of Sól in the free Supermassive reverb"
+    url: https://cdm.link/free-supermassive-6/
+    date: "2026-12"
+    note: "A tour of the new Sól mode: 80s-style digital halls stretched into long, non-repeating tails."
   - outlet: "Synthtopia"
     title: "Free ValhallaSupermassive 6.0 Adds New Reverb Mode"
     url: https://www.synthtopia.com/content/2026/11/27/free-valhallasupermassive-6-0-adds-new-reverb-mode/
@@ -172,6 +172,7 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 (none: all keywords are from the Effects feels set)
 
 ## Missing / to check
+- Mode count (23) not re-counted after the 6.0.1 Sól update; check against the product page.
 - Images are official screenshots from valhalladsp.com (rule v9). They show older versions than the current release; swap for current ones if Valhalla publishes them or sends a press kit.
 - Reddit sentiment not checked (reddit.com is blocked for the research tools); KVR/Gearspace used instead.
 - No Discord or subreddit found; Reddit itself can't be searched or opened from the research tools, so a r/ValhallaDSP may exist.
@@ -183,3 +184,5 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 - 2026-12-06 schema v9: official UI screenshots from the product page added
 - 2026-12-06 dedicated industry-use search (SOS Inside Track, MusicTech, MusicRadar, Equipboard) and more demos incl. shorts
 - 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 agent loop (scout): latest update corrected to v6.0.1 with the Sól mode (Valhalla DSP blog, 24 Nov 2026); the "Helios mode" note and its Bedroom Producers Blog mention could not be verified and were replaced by CDM's Sól article.
+- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).

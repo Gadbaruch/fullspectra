@@ -1,0 +1,39 @@
+---
+title: "Your track sounds flat: width, depth and movement"
+status: approved
+group: fix
+premise: "When every part sits in the middle, at the same distance, standing still."
+how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
+updated: 2026-12-08
+sections:
+  - heading: Width
+    picks:
+      - tool: xfer-dimension-expander
+        why: "Free, with few controls: short modulated delays spread a mono or narrow part across the stereo field. A quick first move on pads and synths."
+      - tool: baby-audio-magic-switch
+        why: "Free and one button: a darker, more detuned take on the Juno chorus for instant width and vintage movement. Blend it in with the mix slider."
+      - tool: soundtoys-microshift
+        why: "Detunes and delays each side slightly, in three styles modelled on the Eventide H3000 and AMS DMX. A Focus knob keeps the lows and mids in the centre."
+      - tool: brainworx-bx-stereomaker
+        why: "Builds a synthetic side signal from a mono track, so it gets wider without reverb or chorus and still folds back to mono cleanly."
+      - tool: waves-doubler
+        why: "Two or four detuned, delayed voices that thicken and widen a vocal or instrument when you didn't record doubles."
+  - heading: Depth
+    picks:
+      - tool: waves-trueverb
+        why: "A detailed early-reflections simulator with a distance control: set how far from the listener a sound stands in the room."
+      - tool: spitfire-audio-air-studios-reverb
+        why: "A convolution reverb of AIR's Lyndhurst Hall where you place and aim a sound anywhere in the room, then blend up to eight mic signals."
+      - tool: valhalla-room
+        why: "Rooms and halls that sit naturally in a mix, with separate early and late controls. Designed around how we hear space rather than a physical room."
+  - heading: Movement
+    picks:
+      - tool: output-movement
+        why: "Four tempo-synced rhythm engines drive filters, delay, distortion and more, so pads and vocals pulse and morph without drawing automation."
+      - tool: soundtoys-panman
+        why: "A rhythmic auto-panner with tempo-synced LFO, step and random modes. A threshold lets the music's own dynamics move the pan."
+      - tool: eventide-instant-flanger-mk-ii
+        why: "Eventide's 1975 Instant Flanger, with the sweep driven by an oscillator or by an envelope follower that tracks your playing."
+      - tool: waves-brauer-motion
+        why: "A circular auto-panner designed with mixer Michael Brauer for 3D-like, spherical motion, with two panners you can sync and modulate."
+---

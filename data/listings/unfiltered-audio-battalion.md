@@ -8,9 +8,11 @@ category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · iOS version as an AUv3 app · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX, AUv3]
-price_usd: 199
 price_model: paid
-price_note: "List price $199 (plugin-alliance.com, 7 Dec 2026; on sale for $70.00 that day) · iOS version sold separately on the App Store ($29.99)"
+prices:
+  - { label: "Desktop", platforms: [macOS, Windows], usd: 199, note: "plug-in" }
+  - { label: "iOS", platforms: [iOS], usd: 29.99, note: "App Store" }
+price_note: "Desktop list price on plugin-alliance.com, 7 Dec 2026 (on sale for $70.00 that day)"
 difficulty: advanced
 difficulty_reason: "A full drum machine with synthesis, sampling, sequencing and effects."
 first_release: "2024-04"
@@ -27,7 +29,7 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic]
+    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic]
   - text: "A graphic sequencer and modulation per voice."
     vs: *peers
 tags: [experimental]
@@ -137,3 +139,6 @@ A drum machine that mixes synthesized and sampled voices, with synthesis control
 - 2026-12-07 filed under instruments/drums-percussion/drum-synths: drums generated from synthesis (plus samples)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

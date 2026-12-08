@@ -3,40 +3,38 @@ schema_version: 13
 name: "Dexed"
 slug: dexed
 developer: Digital Suburban
-developer_note: "Open-source project maintained by GitHub user asb2m10 (released as Digital Suburban on KVR); engine from Google's music-synthesizer-for-android, with contributions from the Surge Synth Team"
+developer_note: "Open-source project maintained by asb2m10 on GitHub (Digital Suburban on KVR); sound engine from Google's music-synthesizer-for-android, with contributions from the Surge Synth Team"
 category: instruments/synths/fm-additive
 platforms: [macOS, Windows, Linux]
-platforms_note: "Official downloads for Windows and macOS; Linux from source or distribution packages; macOS builds are notarized"
-formats: [VST3, AU, CLAP, LV2, Standalone]
+platforms_note: "Builds for macOS, Windows and Linux (x86-64) on GitHub Releases · Linux build ships VST3, CLAP and a standalone app · microtuning and MPE support contributed by the Surge Synth Team"
+formats: [VST3, AU, CLAP, Standalone]
 price_usd: 0
 price_model: open-source
-price_note: "Free, GPL v3 (the msfa engine stays Apache 2.0); donations have ended"
+price_note: "Free and open source (GPL-3.0); free download on the developer page and GitHub Releases · donations discontinued (README)"
 licence: "GPL-3.0"
-difficulty: intermediate
-difficulty_reason: "Loading DX7 patches is easy; programming six-operator FM from scratch takes study (the wiki points to Yamaha's DX7 manual)."
-first_release: "2014"
+tags: [open-source, emulation]
+difficulty: advanced
+difficulty_reason: "DX7 cartridges play instantly, but programming six-operator FM from 144 parameters on one panel takes real study."
+first_release: "2014-06"
 first_release_confidence: medium
-last_update: "2024-09"
-last_update_note: "The official site offers version 1.1.1 (undated; 1.1.0 rewrote event handling); the latest dated build found is 0.9.7 from Sep 2024 (KVR forum)"
+last_update: "2026-11"
+last_update_note: "v1.1.1, 27 Nov 2026 (GitHub Releases); v1.1.0 (Oct 2026) rewrote event handling for better automation. Repo created Dec 2013; v0.5 announced June 2014 (Rekkerd)."
 added: 2026-12-08
+differentiators:
+  - text: "The only free, open-source synth on this shelf, and the only one that runs on Linux."
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2]
+  - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
+    vs: *peers
+  - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
+    vs: *peers
 keywords:
   - k: vintage
-    why: "Closely modelled on the 1983 Yamaha DX7 and its sound."
-  - k: hardware-like
-    why: "Uses the DX7's own parameters and sysex, so it can act as an editor and librarian for a real DX7 or TX7."
+    why: "Modelled on the 1983 Yamaha DX7 and loads its original patches."
+  - k: glassy
+    why: "Bell, electric piano and metallic FM tones."
   - k: bright
-    why: "Its home turf is DX-style bells, electric pianos and glassy keys."
-  - k: low-level
-    why: "All 144 DX7 parameters are edited directly on one panel."
-differentiators:
-  - text: "Free and open source (GPL v3), and the only synth on this shelf with a Linux version."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, korg-opsix-native, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth]
-  - text: "Sends and receives DX7 sysex, so it doubles as a patch editor and cartridge librarian for a hardware DX7 or TX7."
-    vs: *peers
-  - text: "Three engine types let you switch between a modern 24-bit engine and approximations of the DX7 and OPL chips' limits."
-    vs: *peers
-tags: [emulation, open-source]
-industry_use: none found
+    why: "Sharp, harmonically rich FM attacks."
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -49,90 +47,111 @@ stores: []
 links:
   - label: "Developer"
     url: https://asb2m10.github.io/dexed/
-  - label: "Source code"
-    url: https://github.com/asb2m10/dexed
+  - label: "Downloads (GitHub Releases)"
+    url: https://github.com/asb2m10/dexed/releases
   - label: "Wiki"
     url: https://github.com/asb2m10/dexed/wiki
-images: []
+  - label: "Source code (GitHub)"
+    url: https://github.com/asb2m10/dexed
+images:
+  - src: /images/tools/dexed/ui-1.webp
+    alt: "Dexed: the six operator panels above the global section with algorithm, LFO and pitch envelope, and the on-screen keyboard"
+    source: "Image: MusicRadar"
+    permission: "third-party, no official image found: MusicRadar, 'Fantastic (free) synths and how to use them: Dexed', https://www.musicradar.com/news/fantastic-free-synths-dexed, downloaded 2026-12-08; layout matches the current release's UI assets on GitHub"
 demos:
-  - title: "Get started with Dexed, the Free VST FM synths based on the Yamaha DX7"
-    youtube_id: "y-JMZxbiNRE"
-    source: "The Fellow Passenger (YouTube)"
+  - title: "DEXED - Open source DX7 librarian / emulator VSTi demo"
+    youtube_id: "wSs1-020nNY"
+    source: "artofdreammusic (YouTube)"
     official: false
-  - title: "Free Synths: Dexed - Yamaha DX7 Emulating VST Synth"
-    youtube_id: "bW_WiuVBA_s"
-    source: "musictechtuition (YouTube)"
+  - title: "How To Learn Dexed Part 1 - Unboxing and Comparing Yamaha DX7 Synthesizer Parameters"
+    youtube_id: "-lfG2AubBsQ"
+    source: "Power DX7 (YouTube)"
+    official: false
+  - title: "How To Learn Dexed Part 2 - Accurate & Definitive Sound Comparison With Yamaha DX7 Synthesizer"
+    youtube_id: "FjsJeybu85I"
+    source: "Power DX7 (YouTube)"
     official: false
   - title: "DEXED VST Tutorial (FM Synthesis)"
     youtube_id: "toqNpSShSFo"
     source: "Synthwave Dojo (YouTube)"
     official: false
-  - title: "Free VST - Dexed FM Synthesizer (DX-7)"
-    youtube_id: "DY5p4c-VJlg"
-    source: "HRS Courses (YouTube)"
+  - title: "Get started with Dexed, the Free VST FM synths based on the Yamaha DX7"
+    youtube_id: "y-JMZxbiNRE"
+    source: "The Fellow Passenger (YouTube)"
     official: false
   - title: "FM pads - Sound design tutorial, Dexed VST"
     youtube_id: "I-QBF-NLDzQ"
     source: "The Fellow Passenger (YouTube)"
     official: false
-  - title: "DEXED - loading DX7 patches"
-    youtube_id: "AT65zDt55Bc"
-    source: "abominable music (YouTube)"
+  - title: "Digital Suburban Dexed [Free DX7 Style Synth Plugin]"
+    youtube_id: "mUz7DmcCq2w"
+    source: "Higher Hz (YouTube)"
     official: false
 mentions:
-  - outlet: MusicTech
-    title: "Learn FM synthesis basics with free DX7 plug-in Dexed"
-    url: https://musictech.com/tutorials/fm-synthesis-basics-dexed/
-    note: "Tutorial using Dexed to teach FM basics; the Dexed wiki links to it."
-  - outlet: MusicRadar
+  - outlet: "MusicRadar"
     title: "Fantastic (free) synths and how to use them: Dexed"
     url: https://www.musicradar.com/news/fantastic-free-synths-dexed
-    note: "Free-synth feature with patch-making tips."
+    date: "2022-10"
+    note: "Feature: what Dexed is and how to get sounds out of it."
+  - outlet: "MusicTech"
+    title: "Learn FM synthesis basics with free DX7 plug-in Dexed"
+    url: https://musictech.com/tutorials/fm-synthesis-basics-dexed/
+    date: "2020-05"
+    note: "Tutorial: FM basics taught in Dexed."
+  - outlet: "Synthtopia"
+    title: "Hardware vs Software: Yamaha DX7 vs Arturia DX7 V vs Dexed VST"
+    url: https://www.synthtopia.com/content/2017/12/22/hardware-vs-software-yamaha-dx7-vs-arturia-dx7-v-vs-dexed-vst/
+    date: "2017-12"
+    note: "Video comparison against the hardware and Arturia's DX7 V."
+  - outlet: "Rekkerd.org"
+    title: "Dexed free synth plugin closely modeled on the Yamaha DX7"
+    url: https://rekkerd.org/dexed-free-fm-synthesizer-plugin-v0-5-released/
+    date: "2014-06"
+    note: "Release news for v0.5."
   - outlet: "Bedroom Producers Blog"
     title: "Dexed - Free FM Synthesizer VSTi Plugin Released By Digital Suburban"
     url: https://bedroomproducersblog.com/2014/06/15/digital-suburban-dexed/
     date: "2014-06"
-    note: "Early release news."
-  - outlet: Synthtopia
-    title: "Free Yamaha DX-7 Patch Editor & Virtual Synthesizer"
-    url: https://www.synthtopia.com/content/2014/12/29/free-yamaha-dx-7-patch-editor-virtual-synthesizer/
-    date: "2014-12"
-    note: "Covers its use as a DX7 patch editor as well as a synth."
-  - outlet: MusicRadar
-    title: "6 of the best FM synth plugins"
-    url: https://www.musicradar.com/news/6-of-the-best-fm-synth-plugins
-    note: "Included in a round-up of FM plugins."
+    note: "Release news."
 community:
   places:
-    - type: Forum
-      status: unofficial
-      url: https://www.kvraudio.com/forum/viewtopic.php?t=413885
-      note: "Long-running KVR thread 'Free FM Synthesizer Dexed', where the developer posts builds"
+    - type: GitHub Discussions
+      status: official
+      url: https://github.com/asb2m10/dexed/discussions
+      note: "Discussions enabled on the official repository"
+    - type: GitHub Issues
+      status: official
+      url: https://github.com/asb2m10/dexed/issues
+      note: "Bug reports"
     - type: Discord
       status: none-found
-    - type: Subreddit
-      status: none-found
+      note: "No Discord, forum or subreddit linked from the developer page (8 Dec 2026)"
   channels: []
-  sentiment: "Widely recommended as a free DX7 stand-in in round-ups and tutorials; the main caveat is that DX7-style programming is hard."
+used_by:
+  - who: "Temporex (artist and producer)"
+    what: "Uses it on 'pretty much every song' of the album Bowling and since his 2017 album Care, MusicTech 'Plug-ins I Actually Use', May 2021"
+    source_url: https://musictech.com/features/plug-ins-i-actually-use-temporex/
+  - who: "Max Tundra (artist and producer)"
+    what: "Names it as the plugin he uses without fully understanding it, MusicTech 'Plugins I Actually Use', Nov 2022"
+    source_url: https://musictech.com/features/interviews/plugins-i-actually-use-max-tundra-hyperpop/
 ---
 
 ## Summary
-A free, open-source FM synth modelled on the Yamaha DX7. It puts all 144 DX7 parameters on one panel, loads original DX7 cartridges and patches, and can talk to a hardware DX7 as an editor. It's for anyone who wants classic DX sounds or a free way to learn FM synthesis.
+A free, open-source FM synth closely modelled on the Yamaha DX7, with six operators, the DX7's 32 algorithms and all 144 of its parameters on one panel. It loads original DX7 patch cartridges and can also edit and back up a hardware DX7 or TX7 over MIDI. For anyone after 1980s FM electric pianos, bells and basses, and for DX7 owners who want a patch editor.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- DX7 → suggest: vintage
-- librarian / sysex → suggest: hardware-like
+(none: all keywords are from the Feels list)
 
 ## Missing / to check
-- Images: none. The official site (asb2m10.github.io/dexed) has no screenshots, and github.com (README images, releases) is refused from this session. Next step: get an interface image from the GitHub repo or wiki when github.com is reachable.
-- last_update: 1.1.1 is the current version on the official site, but no date was found (GitHub releases page blocked). Changelog read from README via raw.githubusercontent.com.
-- first_release: 2014 from Bedroom Producers Blog release news (June 2014); asb2m10 reportedly said 1.0 was released on 5 Jan 2015 (KVR forum, search result).
-- Formats: the site lists VST, AU and LV2; CLAP added in 0.9.7 (README); a 2024 KVR forum post says the Mac zip contains AU, CLAP, VST3 and standalone. LV2 is for Linux.
-- Developer name: KVR and press list it as "Dexed by Digital Suburban"; the site only says "maintained by asb2m10".
-- An iOS port, "Dexed Synth", exists on the App Store (different product, not checked).
-- Famous use: none found. Reddit not searchable from this session.
+- Image is third-party (MusicRadar, 2022). Official origins checked first: developer page, GitHub README, repo files (only UI sprite assets), wiki, gh-pages site; no press kit or store page. Swap it for an official screenshot if the developer publishes one.
+- LV2: the developer page still says "VST, AU, LV2", but the current Linux release ships VST3, CLAP and standalone only, so LV2 is left out. AU is per KVR and the macOS build; the macOS DMG contents weren't inspected.
+- First release: repo created Dec 2013; v0.5 announced June 2014. Earlier public builds may exist.
+- Used by: Four Tet and Barely Alive appear on Equipboard; their cited sources weren't read. MusicRadar's Aphex Twin feature only notes Dexed has the same DX7 preset; not a use claim.
+- Reddit not searched (not reachable from the search tool).
 
 ## History
-- 2026-12-08 created and published by agent (batch 7, thin shelves); filed under FM & additive: "a multi platform, multi format plugin synth that is closely modeled on the Yamaha DX7" (official site)
+- 2026-12-08 created and published by agent (Claude), requested by Gad; filed under instruments/synths/fm-additive: the developer describes "an FM plugin synth closely modeled on the Yamaha DX7". Differentiators checked against all 6 other live listings on the shelf. Free edition check: the developer page (url) shows the free download.
+- 2026-12-08 image added under the new image rule (Claude): no official screenshot exists, so MusicRadar's interface screenshot is used, credited.
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).

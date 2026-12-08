@@ -40,13 +40,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://www.native-instruments.com/products/massive-xl
+url: https://www.native-instruments.com/products/massive-xl-player
 stores: []
 links:
-  - label: Developer
-    url: https://www.native-instruments.com/products/massive-xl
-  - label: Massive XL Player (free)
+  - label: "Massive XL Player (free)"
     url: https://www.native-instruments.com/products/massive-xl-player
+  - label: "Massive XL (full)"
+    url: https://www.native-instruments.com/products/massive-xl
   - label: Support
     url: https://support.native-instruments.com/
 images:
@@ -139,3 +139,4 @@ NI's flagship wavetable synth and the successor to Massive X. It adds an in-hous
 - 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable synth, successor to Massive X)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page mentions the Player only in its FAQ; Player page: "The free version of our flagship synth". Main link moved to the free edition's page; the paid page kept as its own link.

@@ -1,0 +1,41 @@
+---
+title: "Rescue a bad recording: noise, hum, clicks and room"
+status: approved
+group: fix
+premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
+how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity is the free way in."
+updated: 2026-12-08
+sections:
+  - heading: Hiss, hum and rumble
+    picks:
+      - tool: waves-x-noise
+        why: "Learn a noiseprint, then remove broadband noise like tape hiss, air conditioning and computer noise from tracks, mixes or damaged recordings."
+      - tool: waves-z-noise
+        why: "Noise reduction for music with real-time noise profiling, transient preservation and higher low-frequency resolution."
+      - tool: waves-x-hum
+        why: "Eight harmonically linked notch filters remove 50/60 Hz ground-loop hum, plus DC offset and low rumble from turntables and tape."
+  - heading: Clicks and crackle
+    picks:
+      - tool: waves-x-click
+        why: "Removes strong clicks, spikes, switching noise and crosstalk. Built for restoring vinyl and shellac records."
+      - tool: waves-x-crackle
+        why: "For the quieter layer under the clicks: low-level crackle and surface noise on vinyl and damaged recordings."
+  - heading: Voice
+    picks:
+      - tool: waves-clarity-vx
+        why: "A neural network separates the voice from background noise, with one main control for how much to remove. For vocals, podcasts and video."
+      - tool: waves-ns1-noise-suppressor
+        why: "One fader that reduces background noise between and under words in real time. Made for dialogue, podcast and broadcast clean-up."
+      - tool: waves-clarity-vx-dereverb
+        why: "Takes the room out of voice recorded in an untreated space, for a vocal or interview recorded somewhere that echoes."
+  - heading: Bleed and phase
+    picks:
+      - tool: fabfilter-pro-g
+        why: "A gate and expander for cleaning bleed off drum close mics and noise off live tracks, with side-chain filtering you can audition."
+      - tool: waves-inphase
+        why: "Lines up multi-miked recordings (kick in and out, snare top and bottom, DI and amp) with delay, polarity and phase-shift filters and a waveform display."
+  - heading: The free option
+    picks:
+      - tool: audacity
+        why: "A free, open-source editor with a restoration workspace and a spectrogram for finding problems by eye. Runs on Windows, macOS and Linux."
+---

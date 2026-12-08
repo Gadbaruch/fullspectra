@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Loudness standards presets for broadcast, trailers, games and music."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, izotope-tonal-balance-control-3]
   - text: "True peak limiting and correction tools, not just measurement."
     vs: *peers
 keywords:
@@ -116,3 +116,4 @@ A loudness meter for broadcast, trailers, games and music with loudness standard
 - 2026-12-07 filed under utilities/metering-analysis from Waves' official description (Waves lists it under 'Meters Plugins')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).

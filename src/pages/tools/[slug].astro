@@ -4,14 +4,17 @@ import Sale from '../../components/Sale.astro';
 import Base from '../../layouts/Base.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
 import Demo from '../../components/Demo.astro';
+import Flag from '../../components/Flag.astro';
 import { resolvePath, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
 import { alternatives, related } from '../../lib/related';
 import { devSlug } from '../../lib/filter-core';
 import Scene from '../../components/Scene.astro';
+import { priceIn } from '../../lib/currency';
+import { salesOf, saleUntil } from '../../lib/sales';
 import {
   sceneOf, sceneWhy,
-  getListings, summaryOf, priceLabel, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
+  getListings, summaryOf, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
 export async function getStaticPaths() {
@@ -55,19 +58,49 @@ const places = d.community.places.filter((c) => c.status !== 'none-found');
 const levelCol = LEVEL_COLOR[d.difficulty];
 const ext = { rel: 'nofollow noopener', target: '_blank' };
 const OS: Record<string, string> = { Web: 'Web browser' };
+const free = d.price_model === 'free' || d.price_model === 'open-source';
+const eurPrice = priceIn(d, 'EUR');
+const sales = salesOf(d.slug);
+const pageUrl = new URL(href.tool(d.slug), Astro.site).toString();
+const crumbs = [
+  { name: ctx.category.name, url: href.category(ctx.category) },
+  ...(ctx.shelf ? [{ name: ctx.shelf.name, url: href.shelf(ctx.category, ctx.shelf) }] : []),
+  ...(ctx.sub ? [{ name: ctx.sub.name, url: href.sub(ctx.category, ctx.shelf!, ctx.sub) }] : []),
+  { name: d.name, url: href.tool(d.slug) },
+];
+const offer = (cur: 'USD' | 'EUR', price: number) => {
+  const s = sales[cur];
+  return { '@type': 'Offer', price: s ? s.current : price, priceCurrency: cur, url: s ? s.url : (d.stores[0]?.url ?? d.url), ...(s && { priceValidUntil: saleUntil(s.checked) }) };
+};
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: d.name,
-  description: summary,
-  applicationCategory: 'MultimediaApplication',
-  applicationSubCategory: [ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › '),
-  operatingSystem: d.platforms.map((p) => OS[p] ?? p).join(', '),
-  author: { '@type': 'Organization', name: d.developer },
-  url: d.url,
-  keywords: d.keywords.map((k) => k.k).join(', '),
-  ...(d.images[0] && { image: new URL(d.images[0].src, Astro.site).toString() }),
-  offers: { '@type': 'Offer', price: d.price_usd, priceCurrency: 'USD' },
+  '@graph': [
+    {
+      '@type': 'SoftwareApplication',
+      '@id': `${pageUrl}#app`,
+      name: d.name,
+      description: summary,
+      applicationCategory: 'MultimediaApplication',
+      applicationSubCategory: [ctx.category.name, ctx.shelf?.name, ctx.sub?.name].filter(Boolean).join(' › '),
+      operatingSystem: d.platforms.map((p) => OS[p] ?? p).join(', '),
+      author: { '@type': 'Organization', name: d.developer },
+      url: d.url,
+      mainEntityOfPage: pageUrl,
+      keywords: d.keywords.map((k) => k.k).join(', '),
+      ...(d.differentiators.length && { featureList: d.differentiators.map((x) => x.text) }),
+      ...(d.images[0] && { image: new URL(d.images[0].src, Astro.site).toString(), screenshot: new URL(d.images[0].src, Astro.site).toString() }),
+      ...(d.licence && { license: d.licence }),
+      isAccessibleForFree: free || d.price_usd === 0,
+      datePublished: d.first_release,
+      dateModified: d.last_update,
+      sameAs: [d.url, ...d.stores.map((s) => s.url)].filter((u, i, a) => a.indexOf(u) === i),
+      offers: [offer('USD', d.price_usd), ...(eurPrice.estimated ? [] : [offer('EUR', eurPrice.value)])],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.url, Astro.site).toString() })),
+    },
+  ],
 };
 ---
 <Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
@@ -182,7 +215,25 @@ const jsonLd = {
       </div>
       <div class="g-facts">
         <dl class="facts" style="margin:26px 0 0" data-pagefind-ignore>
-          <dt>PRICE</dt><dd><Price d={d} /><Sale slug={d.slug} />{d.price_note && <span class="note">{d.price_note}</span>}</dd>
+          <dt>PRICE</dt><dd><Price d={d} /><Sale slug={d.slug} />
+            {d.prices && (
+              <table class="price-opts">
+                <tbody>
+                  {priceOptions(d).map((o) => {
+                    const usd = `${o.usd.estimated ? '≈' : ''}$${o.usd.value % 1 ? o.usd.value.toFixed(2) : o.usd.value}`;
+                    const eur = `${o.eur.estimated ? '≈' : ''}€${o.eur.value % 1 ? o.eur.value.toFixed(2) : o.eur.value}`;
+                    const only = o.runs.length < d.platforms.length && o.runs.join(' · ') !== o.label ? o.runs.join(' · ') : '';
+                    return (
+                      <tr>
+                        <th scope="row">{o.label}{(only || o.note) && <span class="po-sub mono">{[only, o.note].filter(Boolean).join(' · ')}</span>}</th>
+                        <td><Price usd={usd} eur={eur} /></td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            )}
+            {d.price_note && <span class="note">{d.price_note}</span>}</dd>
           <dt>RUNS ON</dt><dd>{d.platforms.map((p) => (p === 'Web' ? 'Web browser' : p)).join(' · ')}{d.platforms_note && <span class="note">{d.platforms_note}</span>}</dd>
           <dt>FORMAT</dt><dd>{d.formats.join(' · ')}</dd>
           <dt>LEVEL</dt><dd><span style={`--a:${levelCol}`}>{LEVEL_LABEL[d.difficulty]}</span><span class="note">{d.difficulty_reason}</span></dd>
@@ -228,7 +279,7 @@ const jsonLd = {
             <span class="badge">REALITY CHECK · {d.reality_confidence.toUpperCase()}</span>
           </div>
           {d.disclosure && <p class="disclosure">Disclosure: {d.disclosure}</p>}
-          <a class="report-link" href={`/report/?tool=${d.slug}&name=${encodeURIComponent(d.name)}`} data-pagefind-ignore>Something wrong here? Report a problem</a>
+          <Flag slug={d.slug} name={d.name} />
         </section>
       </aside>
     </div>
@@ -286,6 +337,12 @@ const jsonLd = {
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
   .go-note { margin: 10px 0 0; font-size: 10px; letter-spacing: .5px; color: var(--text-3b); }
   .note { display: block; font-size: 12px; color: var(--text-3); margin-top: 2px; }
+  .price-opts { width: 100%; max-width: 360px; margin: 8px 0 4px; border-collapse: collapse; font-size: 13px; }
+  .price-opts th, .price-opts td { padding: 5px 0; border-top: 1px solid var(--border-3); vertical-align: baseline; }
+  .price-opts tr:first-child th, .price-opts tr:first-child td { border-top: 0; }
+  .price-opts th { text-align: left; font-weight: 400; color: var(--text-2); padding-right: 12px; }
+  .price-opts td { text-align: right; color: var(--text); white-space: nowrap; }
+  .po-sub { display: block; font-size: 10px; letter-spacing: .4px; color: var(--text-4); margin-top: 1px; }
   .why { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 8px 0; font-size: 14px; }
   .why span:last-child { color: var(--text-2); }
   .gallery, .demos-block { min-width: 0; }
@@ -305,8 +362,6 @@ const jsonLd = {
   .used li { padding: 6px 0; }
   .used-note { margin: 10px 0 0; font-size: 13px; line-height: 1.55; color: var(--text-2b); }
   .src { color: var(--text-3); font-size: 12px; text-decoration: none; }
-  .report-link { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--text-3); }
-  .report-link:hover { color: var(--text); }
   .disclosure { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; font-size: 13px; line-height: 1.55; color: var(--disclosure); background: rgba(242, 226, 138, .05); box-shadow: inset 0 0 0 1px rgba(242, 226, 138, .18); }
   .mention:hover span { color: var(--text-hi); }
   @media (max-width: 860px) {

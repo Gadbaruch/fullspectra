@@ -262,6 +262,29 @@ Listing status (v13):
 - `jambl`, `patchworld`: applied early (first examples). They stay on `schema_version: 1` until their v2 steps are done.
 - Everyone else: backfilled 7–8 Dec 2026, all 696 live listings, shelf by shelf (busiest first), from each listing's own summary and fields compared with every other live listing on its shelf. Six single-tool shelves were compared with the rest of their parent category, noted in History. Listings already on v12 moved to `schema_version: 13`; older ones keep their version until their earlier steps are done.
 
+### v13 addendum — 2026-12-08 — free edition link (no version bump)
+Decided by Gad after a report on BBC Symphony Orchestra ("we say it's freemium but I don't find a free download"):
+- For `price_model: free` or `freemium`, `url` (the **Visit developer** button) must open a page where the free version is visible: a "Free" price, a free download or sign-up, or a free plan. A FAQ mention or a trial doesn't count.
+- If the free edition is a separate product (Player, Lite, Discover, Intro, Play, Free, Nucleus…), `url` and the first link go to its page, labelled with the edition name ("Kontakt Player (free)"); the paid page is added as its own link.
+- `price_note` says where the free edition is and what it needs (account sign-in, free plan).
+- Backfill: done on 8 Dec 2026 for all 137 live free, freemium and open-source listings (mechanical). Fixed: BBC Symphony Orchestra, Guitar Rig, Massive XL, Reaktor, Waveform, Voltage Modular. No version bump, so no listing needs re-backfilling.
+
+### v13 addendum — 2026-12-08 — `price_from`; Feels name what's central (no version bump)
+Decided by Gad after a report on Ableton Live (price "$99" read as the price of Live; "it's not generative even though it has some features like that"):
+- New optional field `price_from: true` for paid tools sold in several editions. `price_usd` / `price_eur` stay the cheapest edition's list price; the site shows "From $99". `price_note` names every edition with its price.
+- Feels describe what the tool is, not features it has. A side feature (a DAW's MIDI generators, Racks) doesn't earn `generative` or `modular`.
+- Backfill: none required; apply when a listing is next touched. Ableton Live updated the same day.
+- **Superseded the same day by `prices`** (Gad: "maybe need better ui for dif price on different platforms"): an optional list of editions or platform builds, each `{ label, platforms?, usd, eur?, note? }` (at least 2). With `prices`, leave out `price_usd`, `price_eur` and `price_from`: the build sets them from the cheapest row (cheapest row in each currency). The listing page shows a price table; rows show "From <cheapest>" with the cheapest row's label under it; with Runs on set, the price filter, sort and that label use the cheapest row on the chosen platforms. `price_from: true` stays valid for listings not yet converted. Converted first: FabFilter Pro-Q, Ableton Live, Mixcraft.
+- **€-only rows** (Gad, 8 Dec 2026): a row may give `usd`, `eur` or both. The missing currency is estimated at the site rate and shown with "≈" (`price_usd_est` / `price_eur_est` mark an estimated headline). Never convert a price yourself; enter only what the developer or official store shows. First used for MuLab, FL Studio, Abbey Road Two and Abbey Road Orchestra.
+
+### v13 addendum — 2026-12-08 — images from anywhere when no official one exists (no version bump)
+What changed (Gad, after Dexed went live with no image because the developer publishes no screenshot):
+- **Check official origins first**, in order: press kit or explicit permission; the developer's own site, docs, GitHub, official videos and socials; official store pages.
+- **Only if none shows the current product**, take an image from anywhere public (retailers, KVR, reviews, articles, video frames, image search). Credit whoever published it in `source` ("Image: KVR Audio"); set `permission` to `third-party, no official image found` plus page URL and date; list the official places checked in *Missing / to check*.
+- Everything else stands: the image shows the product itself (interface or hardware), current version, stored on our site, removed on request. Swap a third-party image for an official one when one appears.
+
+Backfill: none required. Listings with no images may get one under this rule (mechanical: factual), noted in History.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

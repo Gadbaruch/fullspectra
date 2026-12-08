@@ -1,0 +1,52 @@
+---
+// All curated lists: tools picked for a use, a genre or a way of working, each with the reason it's there.
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { getLists, listHref, LIST_GROUP_LABEL } from '../../lib/lists';
+import { LIST_GROUPS } from '../../content.config';
+const lists = await getLists();
+const groups = LIST_GROUPS.map((g) => ({ g, label: LIST_GROUP_LABEL[g], lists: lists.filter((l) => l.data.group === g) })).filter((x) => x.lists.length);
+const intro = 'Short, curated lists of tools for a use, a sound or a way of working. Each pick comes with the reason it’s there.';
+---
+<Base title="Lists" description={intro} showTree={false}>
+  <PageHead title="Lists" intro={intro} />
+  <nav class="jump" aria-label="Themes">{groups.map((x) => <a href={`#${x.g}`}>{x.label} <span class="mono">{x.lists.length}</span></a>)}</nav>
+  {groups.map((x) => (
+  <section class="grp" id={x.g} aria-labelledby={`h-${x.g}`}>
+  <h2 class="sec" id={`h-${x.g}`}>{x.label.toUpperCase()}</h2>
+  <ul class="lists">
+    {x.lists.map((l) => (
+      <li class="li">
+        <a class="li-title" href={listHref(l.slug)}>{l.data.title}</a>
+        <p class="li-premise">{l.data.premise}</p>
+        <div class="li-thumbs" aria-hidden="true">
+          {l.items.slice(0, 6).map((e) => e.data.images[0] ? <img src={e.data.images[0].src} alt="" loading="lazy" /> : <span></span>)}
+        </div>
+        <p class="li-meta mono">{l.items.length} TOOLS{l.data.status === 'draft' && ' · DRAFT'}</p>
+      </li>
+    ))}
+  </ul>
+  </section>
+  ))}
+</Base>
+<style>
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -6px 0 26px; font-size: 14px; }
+  .jump a { color: var(--text-2b); text-decoration: none; }
+  .jump a:hover { color: var(--text-hi); }
+  .jump .mono { font-size: 10px; color: var(--text-4); }
+  .grp { margin-bottom: 34px; scroll-margin-top: 16px; }
+  .grp h2 { margin: 0 0 12px; font-weight: 400; }
+  .lists { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .li { position: relative; padding: 20px; border-radius: var(--r-tile); background: linear-gradient(160deg, var(--p0), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); transition: box-shadow .2s; }
+  .li:hover { box-shadow: inset 0 0 0 1px var(--muted-2); }
+  .li-title { font-size: 20px; font-weight: 300; line-height: 1.3; color: var(--text); text-decoration: none; }
+  .li-title::after { content: ''; position: absolute; inset: 0; }
+  .li:hover .li-title { color: var(--text-hi); }
+  .li:has(.li-title:focus-visible) { outline: 2px solid var(--text-2b); outline-offset: 3px; }
+  .li-title:focus-visible { outline: none; }
+  .li-premise { margin: 8px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-2b); }
+  .li-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 16px; }
+  .li-thumbs img, .li-thumbs span { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; border-radius: 3px; background: var(--p2); }
+  .li-meta { margin: 12px 0 0; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
+  @media (max-width: 720px) { .lists { grid-template-columns: 1fr; } }
+</style>

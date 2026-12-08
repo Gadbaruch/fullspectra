@@ -8,9 +8,11 @@ category: workstations/full-daws
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS and Linux · hosts VST2, VST3, AU, CLAP, LV2 and JSFX plug-ins · small download, portable install possible"
 formats: [Standalone]
-price_usd: 60
 price_model: paid
-price_note: "One full version: $60 discounted license (personal use, businesses under $20k/year, education, non-profits) or $225 commercial license · includes updates through version 8.99 · 60-day full evaluation, DRM-free"
+prices:
+  - { label: "Discounted licence", usd: 60, note: "personal use, businesses under $20k/year, education, non-profits" }
+  - { label: "Commercial licence", usd: 225 }
+price_note: "One full version, two licences · includes updates through version 8.99 · 60-day full evaluation, DRM-free"
 difficulty: advanced
 difficulty_reason: "Everything is customisable, which is powerful but means a lot of settings and actions to learn."
 first_release: "2006"
@@ -20,7 +22,7 @@ last_update_note: "REAPER 7.86 (13 Nov 2026, reaper.fm)"
 added: 2026-12-07
 differentiators:
   - text: "One version with every feature, scriptable in Lua, EEL and Python, plus its own JSFX plug-in language."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "Cheap to license, with a 60-day evaluation; runs on Linux."
     vs: *peers
 keywords:
@@ -128,3 +130,6 @@ A full-featured, very customisable DAW from a small independent developer: one v
 - 2026-12-07 version and prices from reaper.fm; images from reaper.fm; demos oEmbed-checked; used-by from MusicRadar (page read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.

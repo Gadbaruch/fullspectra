@@ -11,6 +11,7 @@ formats: [Standalone]
 price_usd: 299
 price_eur: 239
 price_model: paid
+price_from: true
 price_note: "Reason 14 perpetual license from $299 / €239 · or Reason+ subscription ($169/year, includes Reason, Rack, sounds and services) · prices cut in January 2026 (KVR, Reason Studios news)"
 difficulty: intermediate
 difficulty_reason: "The rack of virtual devices is easy to understand; cabling and combinator patches take time."
@@ -21,7 +22,7 @@ last_update_note: "Reason 14 released 11 May 2026 (Reason Studios press); later 
 added: 2026-12-07
 differentiators:
   - text: "A virtual rack of instruments you patch with on-screen cables."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, audacity]
   - text: "The Rack also runs as a plugin inside other DAWs."
     vs: *peers
 keywords:
@@ -131,3 +132,5 @@ A DAW built around a virtual rack of synths, samplers, drum machines and effects
 - 2026-12-07 images from reasonstudios.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
