@@ -14,7 +14,8 @@ fix (`audit: links (…)`, `audit: facts (…)`, `audit: taxonomy (…)`).
    the reason. Commit `agent/state/links.json` too.
 3. **Re-verify facts** on the 15 listings with the oldest `last_checked` in
    `agent/state/verified.json` (`{slug: date}`; missing = never): developer page still matches
-   price, platforms, formats, last update, price model. Fix differences, add a History line,
+   price, platforms, formats, last update, price model, and for free/freemium tools that `url`
+   still shows the free version (see the free-edition rule in LOOP.md). Fix differences, add a History line,
    record the date.
 4. **Reports from the public:** none reach the agent yet (they arrive in Gad's email). Skip.
 

@@ -27,6 +27,11 @@ cd "$WT"
   source you read, third-party content = headline + link + very short excerpt + own summary,
   images only from the developer's site or official store pages (product UI/hardware only;
   source recorded), AI model licences shown.
+- **Free/freemium listings** (skill rule, Gad 8 Dec 2026): `url` (Visit developer) must open a page
+  where the free version is visible (Free price, free download or sign-up, free plan; a FAQ mention or
+  a trial doesn't count). A separate free edition (Player, Lite, Discover, Intro, Play, Nucleus…)
+  gets its own page linked first, labelled e.g. "Kontakt Player (free)", with the paid page as a
+  separate link; `price_note` says where the free edition is and what it needs.
 - **Manners on the web:** honour robots.txt (skip sites that block ClaudeBot/anthropic-ai), no
   faked user agents, no bot-challenge bypassing, no logins, no social-platform scraping, a few
   seconds between requests to one host. Removal requests always win.
