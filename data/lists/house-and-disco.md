@@ -1,0 +1,36 @@
+---
+title: "House and disco: groove, filters and classic keys"
+status: approved
+premise: "Four on the floor, a bassline that moves, warm keys and a filter you can ride."
+how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
+updated: 2026-12-08
+sections:
+  - heading: Groove
+    picks:
+      - tool: native-instruments-maschine
+        why: "Pads, patterns and scenes for building grooves by hand. Carl Craig calls it the next step on from his MPC for morphing beats and basslines (MusicRadar)."
+      - tool: roland-tb-303
+        why: "Roland's own model of the bass synth behind acid house, with the original accent-and-slide sequencer and a randomiser for new lines."
+  - heading: Keys and strings
+    picks:
+      - tool: korg-m1
+        why: "KORG's own version of its 1988 M1 workstation, with all the programs from the ROM and expansion cards: the classic M1 pianos, organs and pads in a DAW."
+      - tool: arturia-b-3-v
+        why: "A tonewheel organ with drawbars, percussion and rotary speed. The sound behind gospel, soul and house organ parts."
+      - tool: arturia-stage-73-v
+        why: "A physically modelled Rhodes with an amp and pedal rig: the Motown and 1970s funk electric piano, for soulful chords."
+      - tool: arturia-solina-v
+        why: "A modelled Solina String Ensemble, the 1970s string machine heard in disco. Warm, swirling string pads."
+      - tool: u-he-diva
+        why: "Circuit-modelled analogue synth. Disclosure used it a lot on the album Caracal for its Juno-like warmth (MusicRadar)."
+  - heading: Filters
+    picks:
+      - tool: xfer-djmfilter
+        why: "Free, one knob, styled on club mixer filters: left for low-pass, right for high-pass. Made for sweeps, build-ups and transitions."
+      - tool: arturia-filter-ms-20
+        why: "The MS-20's filters as an effect, with distortion built in. Arturia points it at French house and techno."
+  - heading: The pump
+    picks:
+      - tool: xfer-lfo-tool
+        why: "Draw the ducking curve and get sidechain pumping without routing a kick. You can see and shape exactly how the bass and pads breathe."
+---

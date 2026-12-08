@@ -1,0 +1,36 @@
+---
+title: "Lo-fi and bedroom pop"
+status: approved
+premise: "A laptop or a phone, soft keys, a wobble in the pitch and a bit of hiss."
+how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Three are free."
+updated: 2026-12-08
+sections:
+  - heading: Make it at home
+    picks:
+      - tool: apple-garageband
+        why: "Free on Mac, iPhone and iPad. Steve Lacy recorded his 2017 debut EP on his iPhone in GarageBand (MusicRadar, citing his Wired video)."
+      - tool: apple-logic-pro
+        why: "The step up from GarageBand, and projects carry over. Joe Keery made the whole Djo album 'Twenty Twenty' in Logic on a laptop (SOS Inside Track)."
+  - heading: Soft, worn instruments
+    picks:
+      - tool: arturia-pure-lofi
+        why: "A synth built for lo-fi: sampling, synthesis and wobble, noise and bit reduction in one instrument. Aimed at lo-fi hip hop and worn-out sounds."
+      - tool: spitfire-audio-labs
+        why: "Free soft pianos, strings, choirs and textures, now inside Splice INSTRUMENT. Soft keys and textures without spending anything."
+      - tool: baby-audio-ba-1
+        why: "A simple retro synth that keeps the hardware's quirks: drain the battery, circuit-bend it, play it through a tiny speaker."
+  - heading: Wobble and hiss
+    picks:
+      - tool: baby-audio-super-vhs
+        why: "Six one-knob effects, from VHS static and tape saturation to pitch drift and a cheap 'bad hall' reverb. Makes clean sounds feel like a worn tape."
+      - tool: baby-audio-pitch-drift
+        why: "Free: Super VHS's pitch-wobble on one slider, from the slight drift of a real instrument to warped tape."
+      - tool: arturia-tape-mello-fi
+        why: "Mellotron-style tape behaviour as an effect: wobble, saturation and filtering for lo-fi keys and vocals."
+      - tool: waves-retro-fi
+        why: "Cassette, vinyl and vintage sampler textures in one chain, aimed at lofi beat producers."
+  - heading: Small spaces
+    picks:
+      - tool: waves-lofi-space
+        why: "A bright, saturated delay with spring and plate reverbs, for vintage-coloured throws rather than big clean halls."
+---

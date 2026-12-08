@@ -10,7 +10,17 @@ import { href } from '../../lib/taxonomy';
 
 export async function getStaticPaths() {
   const lists = await getLists();
-  return lists.map((l) => ({ params: { slug: l.slug }, props: { list: l, others: lists.filter((x) => x.slug !== l.slug) } }));
+  // More lists: the six that share the most tools with this one (ties keep the index order).
+  return lists.map((l) => {
+    const mine = new Set(l.items.map((e) => e.data.slug));
+    const others = lists
+      .filter((x) => x.slug !== l.slug)
+      .map((x, i) => ({ x, i, n: x.items.filter((e) => mine.has(e.data.slug)).length }))
+      .sort((a, b) => b.n - a.n || a.i - b.i)
+      .slice(0, 6)
+      .map((o) => o.x);
+    return { params: { slug: l.slug }, props: { list: l, others } };
+  });
 }
 const { list, others } = Astro.props;
 const d = list.data;
@@ -47,7 +57,7 @@ const jsonLd = {
 
   {others.length > 0 && (
     <aside class="more">
-      <h2 class="sec">MORE LISTS</h2>
+      <div class="more-top"><h2 class="sec">MORE LISTS</h2><a class="mono all" href="/lists/">ALL LISTS →</a></div>
       <ul>{others.map((o) => <li><a href={listHref(o.slug)}>{o.data.title}</a><span class="mono">{o.items.length}</span></li>)}</ul>
     </aside>
   )}
@@ -69,7 +79,9 @@ const jsonLd = {
   .note { margin: 28px 0 0; font-size: 13px; color: var(--text-3b); }
   .note a { color: var(--text-2b); }
   .more { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hair); }
-  .more h2 { font-weight: 400; }
+  .more h2 { font-weight: 400; margin: 0; }
+  .more-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+  .more .all { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
   .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .more li { display: flex; gap: 10px; align-items: baseline; }
   .more a { color: var(--text); text-decoration: none; font-size: 16px; font-weight: 300; }

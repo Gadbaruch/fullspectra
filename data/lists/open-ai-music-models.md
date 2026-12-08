@@ -1,0 +1,36 @@
+---
+title: "Open AI music models you can run yourself"
+status: approved
+premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
+how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
+updated: 2026-12-08
+sections:
+  - heading: Whole songs
+    picks:
+      - tool: ace-step
+        why: "Style description plus lyrics in, a full song with vocals out, in seconds on modest GPUs or Apple Silicon. Code and weights are MIT."
+      - tool: yue
+        why: "Writes an editable melody-and-chord plan, then renders the song. Weights are CC BY-NC with an extra permission: individuals may sell the results, companies need a licence."
+      - tool: diffrhythm
+        why: "A full song from a lyrics file and a style in words or a reference clip, in one pass. Main weights Apache-2.0, but its VAE carries Stability AI's Community licence."
+  - heading: Clips and sounds
+    picks:
+      - tool: musicgen
+        why: "Meta's text-to-music model makes short instrumental clips and can follow a melody you give it. The weights are non-commercial only: for experiments, not releases."
+      - tool: stable-audio-open
+        why: "Sounds rather than songs: drum loops, foley and textures up to 47 seconds, trained on Creative Commons audio. Stability AI's Community licence; commercial use free below a revenue cap."
+  - heading: Play it live
+    picks:
+      - tool: magenta-realtime
+        why: "Streams instrumental music continuously while you steer it with text and audio prompts. Ships Mac apps and an AUv3. Weights CC BY 4.0 plus Google's additional terms."
+      - tool: rave
+        why: "Train it on your own recordings and it turns any incoming sound into that timbre, live, in Max, Pure Data or a DAW. Code and models are non-commercial (CC BY-NC 4.0)."
+  - heading: Take audio apart
+    picks:
+      - tool: demucs
+        why: "Splits a finished mix into four or six stems and powers several free stem-splitting apps. Code is MIT; no separate licence is stated for the weights."
+      - tool: spleeter
+        why: "Deezer's 2019 splitter: two, four or five stems, lightweight and still behind various apps. Code is MIT; the weights state no licence."
+      - tool: basic-pitch
+        why: "Spotify's audio-to-MIDI model writes out notes, chords and pitch bends from a recording. Try it in the browser. Code and weights are Apache-2.0."
+---

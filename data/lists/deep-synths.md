@@ -1,0 +1,30 @@
+---
+title: "One synth, many lives: deep instruments worth learning"
+status: approved
+premise: "Instead of collecting synths, learn one properly. Each of these has enough engines, routing and modulation to grow with you."
+how_picked: "Hybrids with several engines, modular-style synths, and two classics with famously deep programming. One is free and open source, and Pigments has a free edition to start on."
+updated: 2026-12-08
+sections:
+  - heading: Many engines in one
+    picks:
+      - tool: arturia-pigments
+        why: "Six engine types (wavetable, virtual analog, granular, sampling, harmonic and modal) with a visual modulation system. The free Pigments Play edition is a way in."
+      - tool: uvi-falcon
+        why: "Sampling and synthesis in one patch: 28 oscillator types, 120+ effects, event processors and scripting to build whole instruments."
+      - tool: surge-xt
+        why: "Free and open source: two layers of three oscillators from 12 types, 12 LFOs with MSEGs, MPE and microtuning, and 2,800+ patches to take apart."
+  - heading: Modular-style
+    picks:
+      - tool: u-he-zebra-legacy
+        why: "Zebra2's 'wireless modular': drag modules into a grid, no cables. Hans Zimmer scored The Dark Knight films with a custom build, included here as ZebraHZ (MusicRadar)."
+      - tool: native-instruments-absynth
+        why: "Three oscillator channels, each chaining two hybrid modules, shaped by long multi-point envelopes and a granular effect. Built for evolving pads and strange textures."
+      - tool: unfiltered-audio-lion
+        why: "Two oscillators with 26 modes each, from FM to microsound, plus experimental mixing modes, 16 filter shapes and BYOME's 40-plus effects."
+  - heading: Deep classics
+    picks:
+      - tool: arturia-matrix-12-v
+        why: "The Oberheim Matrix-12's 15 filter modes, five envelopes and huge modulation matrix. Com Truise used it for the main pads and chords on 'Existence Schematic' (Soundfly)."
+      - tool: native-instruments-fm8
+        why: "Six FM operators plus noise and filter operators in a free-routing matrix. An Easy Edit page hides the maths until you want it."
+---

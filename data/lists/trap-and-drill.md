@@ -1,0 +1,34 @@
+---
+title: "Trap and drill: 808s, hats and vocal FX"
+status: approved
+premise: "Booming 808s, rolling hats and tuned vocals."
+how_picked: "One or two tools for each layer: the drum machine itself, making the 808 heavy and audible on phones, tuning and bending vocals, and finishing the beat. Several have sourced use on rap records."
+updated: 2026-12-08
+sections:
+  - heading: Drums and hats
+    picks:
+      - tool: roland-tr-808
+        why: "Roland's own model of the 808, with its kick, snare and claps. The edit view adds flams and sub-steps for hat rolls."
+      - tool: unfiltered-audio-battalion
+        why: "A drum machine mixing synthesized and sampled voices, with per-voice modulation. The developer aims it at trap."
+      - tool: image-line-fl-studio
+        why: "Pattern-based beatmaking in the Channel Rack and piano roll. Metro Boomin uses it as his main program when not on the MPC, per his engineer (SOS Inside Track)."
+  - heading: The 808
+    picks:
+      - tool: soundtoys-decapitator
+        why: "Saturation from warm to full Punish. Used on a distorted copy of Pharrell's 808 on Beyoncé and Jay-Z's 'Apeshit' (SOS Inside Track)."
+      - tool: waves-h-comp-hybrid-compressor
+        why: "A hybrid compressor with a punch control and tempo-synced release. Brockhampton's mix team put it on the 808 on 'Weight' (SOS Inside Track)."
+      - tool: waves-maxxbass
+        why: "Adds harmonics so the low end is heard even on small speakers. David Pensado used it on the bass and 808 kick of Pussycat Dolls' 'Beep' (SOS)."
+  - heading: Vocals
+    picks:
+      - tool: waves-tune-real-time
+        why: "Low-latency automatic tuning while recording or on stage. Set key, scale and how fast notes snap, from subtle to hard-tuned."
+      - tool: waves-vocal-bender
+        why: "Two controls for pitched-up or pitched-down vocal effects, with zero latency. For quick vocal character changes while tracking or mixing."
+  - heading: Finish
+    picks:
+      - tool: waves-s1-stereo-imager
+        why: "Width, rotation and balance for tracks and mixes. Used to widen the beat bus on Lil Tecca's 'Ransom' and for vocal width on Stormzy's 'Hide & Seek' (SOS Inside Track)."
+---

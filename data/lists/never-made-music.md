@@ -34,7 +34,7 @@ sections:
   - heading: Other ways in
     picks:
       - tool: beepbox
-        why: "Click notes into a grid and the whole song lives in the page link. A favourite first step into game-style music."
+        why: "Click notes into a grid and the whole song lives in the page link. A common first step into game-style music."
       - tool: sonic-pi
         why: "Make music by writing a few lines of code and changing them while they play. Comes with a full tutorial; it started in schools."
 ---
