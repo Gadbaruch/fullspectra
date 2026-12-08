@@ -1758,3 +1758,60 @@ phosfiend-systems:
   about: Richard Flanagan's studio, with Quynh Nguyen and Henk Boom; made FRACT OSC.
   checked: false
   source: https://store.steampowered.com/app/224760/FRACT_OSC/
+
+yamaha:
+  name: Yamaha
+  site: https://www.vocaloid.com/en/
+  kind: company
+  about: "Makes the VOCALOID singing-synthesis software, sold since 2003."
+  checked: false
+  source: https://www.vocaloid.com/en/vocaloid7/
+
+ace-studio:
+  name: ACE Studio
+  site: https://acestudio.ai/
+  kind: startup
+  about: "Timedomain's AI singing workstation, ACE Studio; separate from the ACE-Step model entry."
+  checked: false
+  source: https://www.soundonsound.com/reviews/ace-studio-2
+
+ik-multimedia:
+  name: IK Multimedia
+  site: https://www.ikmultimedia.com/
+  kind: company
+  about: "Makes T-RackS, AmpliTube and the MODO modelled instruments."
+  checked: false
+  source: https://www.soundonsound.com/reviews/ik-multimedia-modo-drum
+
+humbletune:
+  name: humbleTUNE
+  site: https://humbletune.com/
+  kind: indie
+  size: solo
+  about: "Erik Sigth's iOS music apps, including Tardigrain."
+  checked: false
+  source: https://apps.apple.com/us/app/tardigrain/id1344470087
+
+sergree:
+  name: sergree
+  site: https://github.com/sergree
+  kind: open-source
+  about: "Author of the open-source Matchering, which grew out of the closed Sound.Tools service."
+  checked: false
+  source: https://github.com/sergree/matchering
+
+mixed-in-key:
+  name: Mixed In Key
+  site: https://mixedinkey.com/
+  kind: company
+  about: "Key-detection software for DJs and the Captain Plugins songwriting suite."
+  checked: false
+  source: https://mixedinkey.com/captain-plugins/
+
+audiomodern:
+  name: Audiomodern
+  site: https://audiomodern.com/
+  kind: company
+  about: "Makes generative MIDI and sound tools such as Riffer."
+  checked: false
+  source: https://rekkerd.org/audiomodern-releases-riffer-4-midi-sequencer-for-ipad/
