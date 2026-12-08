@@ -3,7 +3,7 @@ title: "Guitar: amps, pedals and mixing, in software"
 status: approved
 group: character
 premise: "Plug a guitar into your interface and record without a mic, an amp or a pedalboard."
-how_picked: "Amp simulators for recording direct, a few single pedals, the tools mixers use to make guitars sit, and a DAW with guitar amps built in. One has a free version; the rest are paid."
+how_picked: "Amp simulators for recording direct, a few single pedals, the tools mixers use to make guitars sit, and a DAW with guitar amps built in. Two have a free version; the rest are paid."
 updated: 2026-12-08
 sections:
   - heading: Amps and rigs
@@ -18,6 +18,8 @@ sections:
         why: "Eight amps in one simple plugin, from a maker that has modelled amps for Ampeg, ENGL, Friedman and Mesa."
       - tool: waves-prs-supermodels
         why: "Models of three high-end PRS amps, including the rare Blue Sierra, made with Paul Reed Smith."
+      - tool: ik-multimedia-tonex
+        why: "AI captures of real amps, pedals and cabs, played back as Tone Models, with more shared by players on ToneNET. The CS edition is free."
   - heading: Single pedals
     picks:
       - tool: native-instruments-kolor

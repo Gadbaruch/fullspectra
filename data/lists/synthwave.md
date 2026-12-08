@@ -18,6 +18,8 @@ sections:
         why: "Roland's own model of its 1982 polysynth, with the JUNO chorus and polyphony raised to eight voices."
       - tool: gforce-oberheim-ob-x
         why: "Oberheim's 1979 OB-X, officially endorsed, with up to 16 voices, chord mode and an arpeggiator. Brassy pads and wide unison leads."
+      - tool: cherry-audio-memorymode-2
+        why: "Modelled on Moog's 1982 Memorymoog, with two 16-voice layers to split or stack and the 100 original factory patches recreated."
       - tool: ob-xf
         why: "A free, open-source polysynth inspired by Oberheim's OB-X, for brassy pads, leads and 80s polysynth sounds."
   - heading: FM and mono lines

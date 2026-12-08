@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1981 TB-303 bass synth."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra]
   - text: "Built-in pattern sequencer with accent and slide, plus a randomiser that generates new lines."
     vs: *peers
   - text: "Extended panel adds drive and delay; an edit view sets pitch, gate, accent and slide per step."
@@ -121,3 +121,5 @@ Roland's plugin recreation of the TB-303, its 1981 bass synth, modelled at circu
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).

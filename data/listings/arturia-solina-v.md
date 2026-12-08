@@ -21,7 +21,7 @@ last_update_note: "v2.13.4 (2025-10-10, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Solina String Ensemble, the 1970s string machine heard in disco, funk and synth-pop."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-ps-3300, gforce-novation-bass-station, roland-juno-60, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra]
   - text: "Warm, swirling 1970s string pads."
     vs: *peers
 keywords:
@@ -140,3 +140,5 @@ A modelled Solina String Ensemble, the 1970s string machine heard in disco, funk
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).

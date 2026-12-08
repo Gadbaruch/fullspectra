@@ -34,6 +34,8 @@ sections:
         why: "Free, one knob, styled on club mixer filters: left for low-pass, right for high-pass. Made for sweeps, build-ups and transitions."
       - tool: arturia-filter-ms-20
         why: "The MS-20's filters as an effect, with distortion built in. Arturia points it at French house and techno."
+      - tool: polyverse-filterverse
+        why: "Three filter slots in series or parallel, with eight modulators to make the sweeps move on their own."
   - heading: The pump
     picks:
       - tool: xfer-lfo-tool
