@@ -14,7 +14,7 @@ export function initShelf(root: HTMLElement) {
   const $$ = <T extends Element = HTMLElement>(sel: string) => [...root.querySelectorAll<T & Element>(sel)] as T[];
   const feelsAllowed = (root.dataset.feels ?? '').split(',').filter(Boolean);
   const rowsBox = $<HTMLElement>('[data-rows]');
-  const rows = $$<HTMLAnchorElement>('[data-rows] > .row').map((el) => ({
+  const rows = $$<HTMLAnchorElement>('[data-rows] > .row, [data-pick]').map((el) => ({
     el,
     i: Number(el.dataset.i),
     name: el.dataset.name ?? '',
@@ -211,6 +211,8 @@ export function initShelf(root: HTMLElement) {
       r.el.hidden = !ok;
       if (ok) shown++;
     }
+    // Curated lists: a section whose picks are all filtered out hides with them.
+    for (const sec of $$<HTMLElement>('[data-pick-section]')) sec.hidden = !sec.querySelector('[data-pick]:not([hidden])');
     if (rowsBox) {
       const sorted = [...rows].sort((x, y) => {
         switch (s.sort) {

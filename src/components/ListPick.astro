@@ -1,7 +1,9 @@
 ---
 // One pick in a curated list: image · name, developer, why we picked it · price and level.
-// The whole row opens the listing; the developer name is its own link on top.
-import { LEVEL_COLOR, LEVEL_LABEL, type Listing } from '../lib/listings';
+// The whole row opens the listing; the developer name is its own link on top. Carries the same
+// filter data as ToolRow so the list page's filter column (ShelfList mode 'list') can show/hide it.
+import { LEVEL_COLOR, LEVEL_LABEL, tagsOf, sceneOf, type Listing } from '../lib/listings';
+import { priceIn } from '../lib/currency';
 import { devSlug } from '../lib/filter-core';
 import { href } from '../lib/taxonomy';
 import Price from './Price.astro';
@@ -11,7 +13,8 @@ const { item, why, n } = Astro.props;
 const d = item.data;
 const img = d.images[0];
 ---
-<li class="pick">
+<li class="pick" data-pick
+  data-i={n} data-name={d.name.toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={sceneOf(d)}>
   {img ? <img class="pick-img" src={img.src} alt="" loading="lazy" /> : <span class="pick-img pick-img--none" aria-hidden="true"></span>}
   <div class="pick-body">
     <div class="pick-head">
@@ -29,6 +32,7 @@ const img = d.images[0];
   </div>
 </li>
 <style>
+  .pick[hidden] { display: none; }
   .pick { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr) 130px; gap: 24px; align-items: start; padding: 22px 0; border-bottom: 1px solid var(--hair); }
   .pick-img { width: 100%; height: auto; max-height: 96px; object-fit: contain; object-position: left top; border-radius: 4px; }
   .pick-img--none { height: 72px; border-radius: var(--r-tile); background: linear-gradient(160deg, var(--p0), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); }
