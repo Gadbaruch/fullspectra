@@ -1,0 +1,40 @@
+---
+title: "Never made music? Start here"
+status: approved
+premise: "No theory, no gear, no money needed. Make something tonight."
+how_picked: "Everything here works for someone who has never touched a music app. Most are free, most run in a browser or on the phone you already have, and the order goes from playing around, to learning the basics, to finishing a whole track."
+updated: 2026-12-08
+sections:
+  - heading: Just play
+    picks:
+      - tool: chrome-music-lab
+        why: "Free experiments in the browser: draw a picture and hear it, build a rhythm, write a short song and share the link. Zero setup."
+      - tool: bloom
+        why: "Tap the screen and every touch becomes a note that echoes and fades. It can't sound wrong, which is the point."
+      - tool: jambl
+        why: "Tap and swipe to build beats from ready-made sound packs in many styles. Feels like a game, sounds like a track."
+  - heading: Learn the basics
+    picks:
+      - tool: ableton-learning-music
+        why: "A free, hands-on course in the browser: beats, melodies, chords, basslines and song structure, with famous songs as examples. A good way to spend your first hour."
+      - tool: ableton-learning-synths
+        why: "The same idea for sound: short lessons on what makes a synth sound the way it does, each with a synth to play."
+  - heading: Make a whole track
+    picks:
+      - tool: apple-garageband
+        why: "Free on every Mac, iPhone and iPad. Loops, touch instruments and a virtual drummer, and projects open in Logic Pro if you go further."
+      - tool: bandlab
+        why: "A free studio in the browser and on any phone, Android included. Record, add loops and instruments, and invite friends into the same project."
+      - tool: fl-studio-web
+        why: "FL Studio's step sequencer in the browser, with lessons built in. The way into the DAW a lot of beatmakers end up using."
+  - heading: Beats in your pocket
+    picks:
+      - tool: koala-sampler
+        why: "Record any sound with your phone's mic, chop it onto pads and make a beat out of it. The cheapest way to learn sampling."
+  - heading: Other ways in
+    picks:
+      - tool: beepbox
+        why: "Click notes into a grid and the whole song lives in the page link. A favourite first step into game-style music."
+      - tool: sonic-pi
+        why: "Make music by writing a few lines of code and changing them while they play. Comes with a full tutorial; it started in schools."
+---
