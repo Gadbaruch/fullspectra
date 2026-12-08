@@ -32,6 +32,8 @@ sections:
         why: "Blends two of 60 distortion curves through 600+ impulse responses, with a scream filter. From light grit to wrecked."
       - tool: xfer-ott
         why: "Free three-band upward and downward compression on one Depth knob, for a crushed, hyped sound. Cirkut uses a little on the master (SOS)."
+      - tool: newfangled-audio-obliterate
+        why: "Free and built to overdo it, with modes named TOO MUCH and TOO MOST."
   - heading: Write it
     picks:
       - tool: dexed

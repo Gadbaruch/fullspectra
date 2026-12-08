@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Over 1,000 cinematic drum sounds made with Charlie Clouser."
-    vs: &peers [bfd-3, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, baby-audio-tekno, native-instruments-battery, unfiltered-audio-battalion, waves-intrigger-drum-replacer, xfer-nerve]
+    vs: &peers [bfd-3, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, baby-audio-tekno, native-instruments-battery, unfiltered-audio-battalion, waves-intrigger-drum-replacer, xfer-nerve, steven-slate-drums-ssd-5]
   - text: "Recorded in a Brutalist concrete space for sharp attack and controlled reverb."
     vs: *peers
 keywords:
@@ -113,3 +113,4 @@ Over 1,000 cinematic drum sounds across 50+ drums with Charlie Clouser (Saw, Nin
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/drums-percussion (5 listings).
 - 2026-12-08 differentiators re-checked against new shelf peers bfd-3, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2 (agent loop): both still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).

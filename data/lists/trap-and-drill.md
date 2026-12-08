@@ -14,6 +14,8 @@ sections:
         why: "A drum machine mixing synthesized and sampled voices, with per-voice modulation. The developer aims it at trap."
       - tool: image-line-fl-studio
         why: "Pattern-based beatmaking in the Channel Rack and piano roll. Metro Boomin uses it as his main program when not on the MPC, per his engineer (SOS Inside Track)."
+      - tool: dystopian-waves-krusis
+        why: "Generates trap and drill drum patterns with fills and stutters, then drags them into your DAW."
   - heading: The 808
     picks:
       - tool: soundtoys-decapitator

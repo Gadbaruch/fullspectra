@@ -10,6 +10,8 @@ sections:
     picks:
       - tool: ableton-learning-synths
         why: "Short browser lessons on oscillators, filters, envelopes and LFOs, each with a synth to play. Free, no account, works on a phone."
+      - tool: psorvia-fm
+        why: "A free six-operator FM synth with a learning mode and short lessons that explain each step."
   - heading: One page, nothing hidden
     picks:
       - tool: u-he-podolski

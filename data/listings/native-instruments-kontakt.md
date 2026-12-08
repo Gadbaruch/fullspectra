@@ -21,7 +21,7 @@ last_update_note: "v8.14.1 listed in NI's macOS 27 compatibility table (read 7 D
 added: 2026-12-07
 differentiators:
   - text: "The platform most commercial sample libraries are built for."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, serato-sample]
   - text: "The free Player runs libraries; the full version adds scripting to build your own."
     vs: *peers
 keywords:
@@ -166,3 +166,4 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).

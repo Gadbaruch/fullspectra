@@ -38,4 +38,6 @@ sections:
         why: "Click notes into a grid and the whole song lives in the page link. A common first step into game-style music."
       - tool: sonic-pi
         why: "Make music by writing a few lines of code and changing them while they play. Comes with a full tutorial; it started in schools."
+      - tool: paintiano
+        why: "Play a song and watch it paint, or turn a photo into music, free in the browser."
 ---

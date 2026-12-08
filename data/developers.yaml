@@ -1742,3 +1742,59 @@ the-usual-suspects:
   about: Open-source group emulating classic synths at chip level (Osirus, OsTIrus, Jade).
   checked: false
   source: https://theusualsuspects.io/downloads/jade
+
+steven-slate-drums:
+  name: Steven Slate Drums
+  site: https://stevenslatedrums.com/
+  kind: company
+  about: Drum software line from producer Steven Slate's company, maker of the SSD drum sampler and expansion packs.
+  checked: false
+  source: https://stevenslatedrums.com/ssd5/
+
+arctone-systems:
+  name: Arctone Systems
+  site: https://arctone.studio/
+  kind: company
+  about: Software company behind arctone.studio, a layering plugin host for Mac and Windows.
+  checked: false
+  source: https://arctone.studio/
+
+newfangled-audio:
+  name: Newfangled Audio
+  site: https://www.newfangledaudio.com/
+  kind: company
+  about: Plugin brand of DSP designer Dan Gillespie (EQuivocate, Elevate, Saturate, Obliterate), sold with Eventide.
+  checked: false
+  source: https://www.newfangledaudio.com/
+
+rastislav-durica:
+  name: Rastislav Durica
+  site: https://paintiano.app/
+  kind: indie
+  about: Independent developer of Paintiano, a music-to-painting app.
+  checked: false
+  source: https://www.synthtopia.com/content/2026/12/07/paintiano-turns-music-into-paintings-and-photos-into-music/
+
+dystopian-waves:
+  name: Dystopian Waves
+  site: https://dystopianwaves.gumroad.com/
+  kind: indie
+  about: Independent developer of MIDI and rhythm plugins, including the KRUSIS drum generator.
+  checked: false
+  source: https://dystopianwaves.gumroad.com/l/pkrusis
+
+octav0asis:
+  name: Octav0asis
+  site: https://firstcircuit.octavoasis.com/
+  kind: indie
+  about: One-person label of Hungarian developer Péter Kamocsai, maker of the First Circuit groovebox plugin.
+  checked: false
+  source: https://firstcircuit.octavoasis.com/
+
+petit-souris:
+  name: Petit Souris
+  site: https://psorvia.io/
+  kind: indie
+  about: Developer of the PSOrvia audio framework and its free plugins, including PSOrvia FM.
+  checked: false
+  source: https://psorvia.io/plugins/psorvia-fm

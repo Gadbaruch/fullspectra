@@ -21,7 +21,7 @@ last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Yamaha DX7, with real-time control added to a famously hard-to-program synth."
-    vs: &peers [arturia-cz-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii]
+    vs: &peers [arturia-cz-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii, psorvia-fm]
   - text: "Electric pianos, bells and basses of 1980s pop."
     vs: *peers
 keywords:
@@ -143,3 +143,4 @@ A software Yamaha DX7, the best-selling FM synth that defined 1980s chart sounds
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).

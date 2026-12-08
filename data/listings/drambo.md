@@ -20,7 +20,7 @@ last_update_note: "v2.60, 4 Dec 2026 (App Store): Dispersion and Phase Distortio
 added: 2026-12-07
 differentiators:
   - text: "Each track is a rack of modules that snap together without cables."
-    vs: &peers [ableton-note, arturia-spark-2, drumbit, koala-sampler, native-instruments-maschine, patterning-3, akai-mpc-3, audiomodern-playbeat-4]
+    vs: &peers [ableton-note, arturia-spark-2, drumbit, koala-sampler, native-instruments-maschine, patterning-3, akai-mpc-3, audiomodern-playbeat-4, first-circuit]
   - text: "Runs as an AUv3 instrument, effect or MIDI effect."
     vs: *peers
 keywords:
@@ -148,3 +148,4 @@ A modular groovebox for iPad, iPhone and Apple-silicon Macs: each track is a rac
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).

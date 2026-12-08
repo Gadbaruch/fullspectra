@@ -12,6 +12,8 @@ sections:
         why: "Mix Assistant listens to a track and builds a processing chain with a few macro controls, and Unmask cuts the frequencies where two tracks hide each other."
       - tool: izotope-nectar-5
         why: "Vocal Assistant builds a full vocal chain from what it hears. Moments transcribes the lyrics so you can put effects on single words in ARA hosts."
+      - tool: izotope-ozone
+        why: "Master Assistant listens and builds a starting mastering chain toward a genre or reference."
   - heading: Clean up a recording
     picks:
       - tool: waves-clarity-vx

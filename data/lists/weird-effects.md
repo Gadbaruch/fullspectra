@@ -36,6 +36,8 @@ sections:
     picks:
       - tool: izotope-trash
         why: "Blends two of 60 distortion curves, then runs them through 600+ impulse responses. Distortion that also changes the space and body of a sound."
+      - tool: newfangled-audio-obliterate
+        why: "Free, born from a filter bug: extreme distortions, noise and a tuned reverb between two filters."
   - heading: Build your own
     picks:
       - tool: unfiltered-audio-byome

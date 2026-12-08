@@ -36,6 +36,8 @@ sections:
         why: "Multi-sampled kits with velocity layers, round robins and humanize controls, plus a Motion engine for cymbal swells and brushes."
       - tool: toontrack-superior-drummer-3
         why: "Seven acoustic kits multi-miked at Galaxy Studios with George Massenburg, with bleed and room-mic controls, and Tracker to turn recorded drums into MIDI."
+      - tool: steven-slate-drums-ssd-5
+        why: "Record-ready rock and pop kits; a free version covers the basics."
   - heading: Voices
     picks:
       - tool: spitfire-audio-mervyn-warren-choir

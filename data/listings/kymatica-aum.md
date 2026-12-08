@@ -20,7 +20,7 @@ last_update_note: "1.4.8 (23 Nov 2025, App Store)"
 added: 2026-12-07
 differentiators:
   - text: "The only iPad-only host on this shelf, for AUv3 instruments and effects."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, native-instruments-komplete-kontrol, pluginguru-unify]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
   - text: "A mixer-style hub with Ableton Link sync and multitrack recording."
     vs: *peers
 keywords:
@@ -91,3 +91,4 @@ The central hub of many iPad music setups: a mixer-style host where you load AUv
 - 2026-12-07 images from the App Store listing; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).

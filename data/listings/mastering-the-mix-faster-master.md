@@ -30,7 +30,7 @@ keywords:
     why: "Reviewed as relatively light on CPU."
 differentiators:
   - text: "A DAW plug-in (VST3, AU, AAX) that analyses your loudest section and offers 10 matched presets to flip through, from a library of 166 genre presets."
-    vs: &peers [brainworx-bx-mastering-studio, ik-multimedia-master-match]
+    vs: &peers [brainworx-bx-mastering-studio, ik-multimedia-master-match, izotope-ozone]
   - text: "Co-created with David Guetta and Nicky Romero; their names sit on the interface."
     vs: *peers
   - text: "Stereo width set in four fixed bands, and any module can be locked while you audition other presets."
@@ -177,3 +177,4 @@ A mastering plug-in that sits last on your master bus: you play the loudest part
 - 2026-12-08 created and published by Claude (100-listing round requested by Gad).
 - 2026-12-08 filed under utilities/mastering-assistants: developer calls it a "One-Click Mastering Plugin" that analyses a song and generates mastering starting points.
 - 2026-12-08 differentiators checked against brainworx-bx-mastering-studio (live) and ik-multimedia-master-match (in progress).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-ozone); still hold, `vs` updated (Claude).

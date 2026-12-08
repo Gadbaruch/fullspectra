@@ -20,7 +20,7 @@ last_update_note: "Version 3.3 features shown on the product page (July 2026); e
 added: 2026-12-08
 differentiators:
   - text: "Suggests chords and progressions by genre and mood, and can detect the key and chords of audio or MIDI you play into it."
-    vs: &peers [fugue-machine-rubato, stochas, xfer-cthulhu]
+    vs: &peers [fugue-machine-rubato, stochas, xfer-cthulhu, dystopian-waves-krusis]
   - text: "Hosts your own VST and AU instruments and effects on its chord tracks and MIDI lanes."
     vs: *peers
   - text: "Arranges chords, melody, bass and phrases on a multi-lane timeline before you drag them to your DAW."
@@ -138,3 +138,4 @@ A music-theory workstation that runs as a plugin or standalone app: it detects k
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under MIDI tools: Scaler calls it a "music theory workstation" that generates chords, melodies and basslines.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).

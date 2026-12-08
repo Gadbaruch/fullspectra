@@ -21,7 +21,7 @@ last_update_note: "range keeps growing (four new Originals in 2026; moved into S
 added: 2026-12-07
 differentiators:
   - text: "23 low-cost, single-instrument libraries."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, waves-cr8-creative-sampler, serato-sample]
   - text: "Run in Splice's free INSTRUMENT plug-in."
     vs: *peers
 keywords:
@@ -141,3 +141,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 - 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Export to Live, recording and new oscillators/filters (Ableto
 added: 2026-12-07
 differentiators:
   - text: "Teaches synthesis with a playable synth in every lesson."
-    vs: &peers [ableton-learning-music, chrome-music-lab]
+    vs: &peers [ableton-learning-music, chrome-music-lab, paintiano]
   - text: "Sends patches to Live."
     vs: *peers
 keywords:
@@ -123,3 +123,4 @@ A free website from Ableton that teaches synthesis by doing: short interactive l
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser synth made for learning and play, not production
 - 2026-12-07 approved by Gad ("Approve all 4")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).

@@ -1913,10 +1913,9 @@
     "https://www.musicradar.com/reviews/cherry-audio-novachord-solovox-review"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "cherry-audio-novachord-solovox"
   },
   {
    "name": "Miniverse",
@@ -1929,10 +1928,9 @@
     "https://www.soundonsound.com/news/cherry-audio-miniverse-module-collection"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "cherry-audio-miniverse"
   },
   {
    "name": "VCA Compressor",
@@ -1945,10 +1943,9 @@
     "https://www.soundonsound.com/news/softube-vca-compressor-plug-currently-free"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "softube-vca-compressor"
   },
   {
    "name": "ReSing",
@@ -1961,10 +1958,9 @@
     "https://www.soundonsound.com/news/ik-multimedia-introduce-resing-doubling"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "ikmultimedia.com robots.txt disallows ClaudeBot"
   },
   {
    "name": "Steven Slate Drums 5",
@@ -1977,10 +1973,9 @@
     "https://www.musicradar.com/music-tech/5-creative-ways-to-use-distortion-in-ableton-live-from-punchier-drums-to-dub-techno-delays"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "steven-slate-drums-ssd-5"
   },
   {
    "name": "KNOCK 2",
@@ -1993,10 +1988,9 @@
     "https://www.musicradar.com/artists/im-getting-on-an-airplane-im-listening-to-a-song-and-it-has-my-sound-in-it-how-decaps-drums-that-knock-became-the-must-have-sample-pack-for-modern-producers"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "pluginsthatknock.com robots.txt disallows ClaudeBot"
   },
   {
    "name": "JUPITER-8",
@@ -2009,10 +2003,9 @@
     "https://www.synthtopia.com/content/2026/03/10/udo-super-8-vs-roland-jupiter-8-head-to-head-comparison/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "roland-jupiter-8"
   },
   {
    "name": "arctone.studio",
@@ -2023,10 +2016,9 @@
     "https://www.synthtopia.com/content/2026/12/07/arctone-studio-1-0-lets-you-create-multi-synth-patches-splits-more/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "arctone-studio"
   },
   {
    "name": "Obliterate 2",
@@ -2037,10 +2029,9 @@
     "https://cdm.link/free-obliterate-2/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "newfangled-audio-obliterate"
   },
   {
    "name": "Paintiano",
@@ -2051,10 +2042,9 @@
     "https://www.synthtopia.com/content/2026/12/07/paintiano-turns-music-into-paintings-and-photos-into-music/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "paintiano"
   },
   {
    "name": "Jonny Larsson Synth",
@@ -2065,10 +2055,9 @@
     "https://www.synthtopia.com/content/2026/12/07/free-browser-based-groovebox-features-four-synth-engines/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "No official page found; gesturesynth.org is a different product"
   },
   {
    "name": "KRUSIS",
@@ -2079,10 +2068,9 @@
     "https://www.synthtopia.com/content/2026/12/07/dystopian-waves-intros-krusis-algorithmic-drum-generator/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "dystopian-waves-krusis"
   },
   {
    "name": "Orthrus",
@@ -2093,10 +2081,9 @@
     "https://www.synthtopia.com/content/2026/12/07/orthrus-a-two-layer-sampler-with-cross-sculpting-now-available/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Still in beta; release planned for 14 Dec 2026, no price yet"
   },
   {
    "name": "First Circuit",
@@ -2107,10 +2094,9 @@
     "https://www.synthtopia.com/content/2026/12/07/free-first-circuit-sampler-synth-sequencer-now-available-for-mac-windows/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "first-circuit"
   },
   {
    "name": "SynthMaker Filament",
@@ -2121,10 +2107,9 @@
     "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "No official site found yet (8 Dec 2026)"
   },
   {
    "name": "PSOrvia FM",
@@ -2135,10 +2120,9 @@
     "https://www.synthtopia.com/content/2026/12/07/free-six-operator-fm-synthesizer-psorvia-fm-designed-to-make-fm-easy/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "psorvia-fm"
   },
   {
    "name": "Nearizer FX",
@@ -2149,10 +2133,9 @@
     "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "No official product page found yet (8 Dec 2026)"
   },
   {
    "name": "DBridge",
@@ -2163,10 +2146,9 @@
     "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Only official page is Analog Obsession's Patreon, which refuses automated access (403)"
   },
   {
    "name": "VISTA",
@@ -2177,10 +2159,9 @@
     "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "No official product page found yet (8 Dec 2026)"
   },
   {
    "name": "MY DRUM CORE Lite",
@@ -3094,11 +3075,10 @@
    "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "utilities/mastering-assistants",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "izotope-ozone"
   },
   {
    "name": "Master Match",
@@ -3576,10 +3556,9 @@
     "https://www.soundonsound.com/news/serato-sample-20-now-available"
    ],
    "score": 5,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "serato-sample"
   },
   {
    "name": "Space Replicator",
