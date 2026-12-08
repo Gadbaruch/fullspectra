@@ -21,7 +21,7 @@ last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "A ring modulator and frequency shifter with a tunable oscillator."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, minimal-audio-ripple-phaser]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, minimal-audio-ripple-phaser, roland-juno-60-chorus, bleass-dragonfly]
   - text: "A Radio mode mimics tuning through broadcasts."
     vs: *peers
 keywords:
@@ -115,3 +115,4 @@ A ring modulator and frequency shifter with an oscillator you can tune, sweep or
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).

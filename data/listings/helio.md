@@ -27,7 +27,7 @@ keywords:
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."
 differentiators:
   - text: "A minimal piano-roll sequencer with microtonal tuning support."
-    vs: &peers [bosca-ceoil-blue, ossia-score, output-creator, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, ossia-score, output-creator, sound-particles, wotja, zrythm, dj-studio]
   - text: "Runs on mobile as well as desktop."
     vs: *peers
 tags: [open-source]
@@ -90,3 +90,4 @@ A free, open-source MIDI sequencer for desktop and mobile that rethinks the pian
 - 2026-12-07 image from helio.fm; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).

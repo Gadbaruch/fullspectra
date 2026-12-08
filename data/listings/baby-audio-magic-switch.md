@@ -21,7 +21,7 @@ last_update_note: "iOS v1.2 (App Store, 15 Nov 2023)"
 added: 2026-12-07
 differentiators:
   - text: "One of three free plugins here: a one-button chorus from Super VHS."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, minimal-audio-ripple-phaser]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, minimal-audio-ripple-phaser, roland-juno-60-chorus, bleass-dragonfly]
   - text: "Darker and more detuned than the Juno chorus that inspired it; also runs as AUv3 on iOS."
     vs: *peers
 tags: [minimal]
@@ -127,3 +127,4 @@ A free one-button chorus taken from Super VHS's 'Magic' control: inspired by the
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).

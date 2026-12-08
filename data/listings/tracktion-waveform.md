@@ -27,7 +27,7 @@ keywords:
     why: "Waveform 14 adds an assistant that edits the project from chat, and 14.1 can generate plug-ins."
 differentiators:
   - text: "Everything in one window, with Racks for patching your own chains."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, universal-audio-luna, audacity]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, universal-audio-luna, audacity, serato-studio, steinberg-wavelab-pro]
   - text: "An AI assistant that edits the project from a chat box, using your own API key."
     vs: *peers
 tags: [ai]
@@ -112,3 +112,4 @@ A DAW that keeps everything in one window: tracks, plug-ins and mixing sit on th
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: Pro page offers only a 30-day trial; Waveform Free page is the free download. Main link moved to the free edition's page; the paid page kept as its own link.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).

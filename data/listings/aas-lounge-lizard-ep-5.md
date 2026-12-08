@@ -21,7 +21,7 @@ last_update_note: "MPE sound bank for Osmose with Expressive E, Nov 2025 (Attack
 added: 2026-12-08
 differentiators:
   - text: "Electric pianos built by physical modelling, not samples: under 80 MB to download."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, gforce-m-tron-mkii]
   - text: "Separate redesigned models for tine-based and reed-based pianos."
     vs: *peers
   - text: "Simple view for playing, advanced view for the hammer, tine or reed and pickup settings."
@@ -113,3 +113,4 @@ Applied Acoustics Systems' physically modelled electric piano, now in its fifth 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Keys: a modelled electric piano.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).

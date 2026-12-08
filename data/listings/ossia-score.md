@@ -27,7 +27,7 @@ keywords:
     why: "Processes, scripts and devices are wired together inside an interactive timeline."
 differentiators:
   - text: "Sequences audio, video, lighting and control on one timeline that branches and waits for triggers."
-    vs: &peers [bosca-ceoil-blue, helio, output-creator, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, helio, output-creator, sound-particles, wotja, zrythm, dj-studio]
   - text: "Made for interactive shows and installations."
     vs: *peers
 tags: [open-source]
@@ -93,3 +93,4 @@ A free, open-source "intermedia sequencer" for interactive shows and installatio
 - 2026-12-07 image from ossia.io; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).

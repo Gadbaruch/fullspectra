@@ -28,6 +28,8 @@ sections:
         why: "Free and open source: stretches a few seconds of any recording into hours of slowly shifting texture, for drones, ambiences and tension beds."
       - tool: zynaptiq-wormhole
         why: "Made for film, game and TV sound design: spectral warp, pitch and frequency shift and reverb for creature voices, drones and shifted tails."
+      - tool: audiothing-noises
+        why: "36 banks of noise Hainbach recorded from vintage test gear, tape machines and field experiments, scanned with one big dial and sequenced."
   - heading: Clean and place
     picks:
       - tool: waves-x-noise

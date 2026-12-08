@@ -30,6 +30,8 @@ sections:
         why: "The 2026.11 update adds AI stem separation to the DAW long used in commercial studios and post."
       - tool: universal-audio-luna
         why: "Version 3.0 adds stem separation, audio-to-MIDI and lyric and chord tools powered by Moises."
+      - tool: serato-studio
+        why: "A beat-making DAW that splits any track into vocals, melody, bass and drums in real time."
   - heading: Sample it, play it
     picks:
       - tool: native-instruments-maschine

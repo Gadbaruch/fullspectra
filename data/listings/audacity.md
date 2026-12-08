@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [open-source, staple]
 differentiators:
   - text: "Built mainly to record and edit audio, with spectrogram editing and Vamp analysis tools, rather than around MIDI and instruments."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio, steinberg-wavelab-pro]
   - text: "Free and open source since 2000, with ready-made installers at no cost on Windows, macOS and Linux."
     vs: *peers
   - text: "Version 4's workspaces switch the toolbar and ruler between time-based editing and bars and beats for music."
@@ -129,3 +129,4 @@ A free, open-source audio editor and recorder for Windows, macOS and Linux. You 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Full DAWs: a multitrack recorder and editor; no audio-editor shelf exists.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).

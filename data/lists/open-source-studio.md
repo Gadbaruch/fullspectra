@@ -26,6 +26,8 @@ sections:
         why: "An OB-X-inspired polysynth that carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift. For brassy pads, leads and 80s polysynth sounds."
       - tool: dexed
         why: "A close model of the Yamaha DX7 that loads original DX7 cartridges and can edit a hardware DX7 or TX7. For 80s FM pianos, bells and basses."
+      - tool: the-usual-suspects-jade
+        why: "GPL-licensed emulation of Roland's JD-990 that runs the original firmware; you supply the ROM files."
   - heading: Effects
     picks:
       - tool: surge-xt-effects

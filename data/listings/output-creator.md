@@ -20,7 +20,7 @@ last_update_note: "Public launch with Yamaha Creator Pass (Output blog, 10 Mar 2
 added: 2026-12-07
 differentiators:
   - text: "A sound palette that adapts to what you've recorded."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, sound-particles, wotja, zrythm, dj-studio]
   - text: "Uses human-made samples rather than prompt-based generation."
     vs: *peers
 keywords:
@@ -110,3 +110,4 @@ A standalone desktop app for sketching songs: record a vocal, guitar or piano, t
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under workstations/new-experimental: Output calls it a 'music creation desktop app' with recording, arranging and stem export
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).

@@ -1694,3 +1694,51 @@ future-audio-workshop:
   about: Plugin maker behind SubLab, SubLab XL and Circle².
   checked: false
   source: https://www.futureaudioworkshop.com/sublab
+
+dj-studio:
+  name: DJ.Studio
+  site: https://dj.studio/
+  kind: company
+  about: Company behind DJ.Studio, a timeline-based workstation for DJ mixes, mashups and radio shows.
+  checked: false
+  source: https://dj.studio/
+
+physical-audio:
+  name: Physical Audio
+  site: https://www.physicalaudio.co.uk/
+  kind: company
+  about: UK maker of physical modelling instruments and reverbs (Preparation, Modus, Tetrad) from Edinburgh University research.
+  checked: false
+  source: https://www.physicalaudio.co.uk/preparation
+
+audiothing:
+  name: AudioThing
+  site: https://www.audiothing.net/
+  kind: company
+  about: Italian plugin maker of characterful effects and instruments, several made with Hainbach.
+  checked: false
+  source: https://www.audiothing.net/instruments/noises/
+
+bleass:
+  name: BLEASS
+  site: https://www.bleass.com/
+  kind: company
+  about: French developer of synths and effects for desktop and iOS.
+  checked: false
+  source: https://www.bleass.com/dragonfly/
+
+serato:
+  name: Serato
+  site: https://serato.com/
+  kind: company
+  about: New Zealand maker of Serato DJ and the Serato Studio beat-making DAW.
+  checked: false
+  source: https://serato.com/studio
+
+the-usual-suspects:
+  name: The Usual Suspects
+  site: https://theusualsuspects.io/
+  kind: open-source
+  about: Open-source group emulating classic synths at chip level (Osirus, OsTIrus, Jade).
+  checked: false
+  source: https://theusualsuspects.io/downloads/jade

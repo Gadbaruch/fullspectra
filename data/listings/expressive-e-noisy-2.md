@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Excites acoustic and analogue resonator models with noise, oscillators, FM or wavetables, two layers at once."
-    vs: &peers [baby-audio-atoms, expressive-e-imagine, anukari, korg-prophecy]
+    vs: &peers [baby-audio-atoms, expressive-e-imagine, anukari, korg-prophecy, physical-audio-preparation-2]
   - text: "Made for MPE: pressure, slide and per-note bends shape each voice, with mappings for Expressive E's Touché."
     vs: *peers
   - text: "Ships with separate preset banks for MPE controllers and ordinary MIDI keyboards."
@@ -120,3 +120,4 @@ A two-layer synth built on resonators: noise, oscillators, FM, unison, harmonic 
 - 2026-12-08 differentiators re-checked against new shelf peers (expressive-e-imagine); still hold, `vs` updated (Claude).
 - 2026-12-08 checked differentiators against new shelf peer anukari: still hold; added to vs (agent loop).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
