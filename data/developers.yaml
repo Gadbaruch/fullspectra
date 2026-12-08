@@ -1874,3 +1874,47 @@ modartt:
   about: "French maker (MODARTT S.A.S) of the physically modelled Pianoteq and Organteq."
   checked: false
   source: https://www.modartt.com/pianoteq
+
+rob-jackson:
+  name: Rob Jackson
+  site: https://apps.apple.com/us/app/moodscaper/id1088768073
+  kind: indie
+  about: "Musician and developer of the moodscaper, pianoscaper and guitarscaper generative iOS apps."
+  checked: false
+  source: https://apps.apple.com/us/app/moodscaper/id1088768073
+
+zach-mcnees:
+  name: Zach McNees
+  site: https://www.pluginhubapp.com/
+  kind: indie
+  size: solo
+  based: Brooklyn, New York, USA
+  about: "Post-production mixer who makes PluginHub and OneRig through Halcyon Digital LLC."
+  checked: false
+  source: https://www.pluginhubapp.com/about
+
+fadr:
+  name: Fadr
+  site: https://fadr.com/
+  kind: company
+  about: "Pebble LLC's AI music platform for stems, remixes, DJ sets and the Siren and DrumGPT plugins."
+  checked: false
+  source: https://fadr.com/
+
+audioshake:
+  name: AudioShake
+  site: https://www.audioshake.ai/
+  kind: startup
+  based: San Francisco, USA
+  about: "AI audio separation company founded by Jessica Powell and Luke Miner."
+  checked: false
+  source: https://www.audioshake.ai/team
+
+splice:
+  name: Splice
+  site: https://splice.com/
+  kind: company
+  founded: 2013
+  about: "Sample subscription and music-creation platform founded by Steve Martocci and Matt Aimonetti."
+  checked: false
+  source: https://splice.com/innovation/timeline
