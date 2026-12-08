@@ -21,9 +21,12 @@ export const MCP_URL = import.meta.env.PUBLIC_MCP_URL as string | undefined;
 //   https://fullspectra-flags.<account>.workers.dev. Without it, flags fall back to Web3Forms email.
 export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | undefined;
 
-// Analytics: Plausible (cookieless, EU-hosted; no consent banner needed). In Plausible, add the site
-//   fullspectra.org, then copy the script URL from its install snippet (https://plausible.io/js/pa-….js)
-//   → PUBLIC_PLAUSIBLE_SCRIPT. Without it, no analytics code is loaded at all.
-//   Events sent (see Base.astro): Search {q, results}, Outbound {slug, kind, host}. The agent loop
-//   reads them weekly with scripts/agent/usage.ts (needs PLAUSIBLE_API_KEY, never in the repo).
-export const PLAUSIBLE_SCRIPT = import.meta.env.PUBLIC_PLAUSIBLE_SCRIPT as string | undefined;
+// Analytics: PostHog, EU cloud, free tier (1M events/month), cookieless: nothing is stored in the
+//   visitor's browser, so no consent banner. In PostHog (eu.posthog.com): Settings → Project → turn on
+//   "Cookieless server hash mode" (without it PostHog drops every event), then copy the Project API
+//   key (phc_…, public by design) → PUBLIC_POSTHOG_KEY. Without it, no analytics code loads at all.
+//   Events (src/components/Analytics.astro): $pageview, Search {q, results}, Outbound {slug, kind,
+//   host}, Demo {slug}. The agent loop reads them with scripts/agent/usage.ts (personal API key with
+//   query:read in the keychain, never in the repo).
+export const POSTHOG_KEY = import.meta.env.PUBLIC_POSTHOG_KEY as string | undefined;
+export const POSTHOG_HOST = (import.meta.env.PUBLIC_POSTHOG_HOST as string | undefined) ?? 'https://eu.i.posthog.com';
