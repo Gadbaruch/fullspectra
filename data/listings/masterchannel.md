@@ -28,11 +28,11 @@ keywords:
     why: "Nothing to install: it runs in the browser."
 differentiators:
   - text: "Offers a mastering model licensed from and credited to a named engineer, Wez Clarke, who receives the extra revenue it earns."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
   - text: "Its engine is also sold white-label inside distributors' sites such as Ditto, Symphonic and recordJet."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
 industry_use: none found
 risk_label: none
 reality_confidence: high

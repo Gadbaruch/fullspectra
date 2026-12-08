@@ -20,11 +20,11 @@ last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
-    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper]
+    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Turns each session into a music video, auto-edited to your beat.
-    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper]
+    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: The only app on this shelf made for Android phones as well as iPhone.
-    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper]
+    vs: [circular-labs-mobius, dublive, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 tags: [funky-design]
 keywords:
   - k: playful

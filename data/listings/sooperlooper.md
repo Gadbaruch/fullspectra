@@ -32,11 +32,11 @@ keywords:
     why: "Controlled over OSC and MIDI with JACK routing, so you wire it into your own setup."
 differentiators:
   - text: "The only looper on this shelf that runs on Linux, and its source code is published under the GPL."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius]
+    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop]
   - text: "Its looping engine runs separately from the window and takes OSC commands, so it can run headless from MIDI pedals or be controlled from another computer."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius]
+    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop]
   - text: "Its loop functions follow the Echoplex Digital Pro hardware looper: overdub, multiply, insert, replace, substitute and reverse."
-    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop]
 industry_use: none found
 risk_label: none
 reality_confidence: high

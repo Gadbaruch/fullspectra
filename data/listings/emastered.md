@@ -28,11 +28,11 @@ keywords:
     why: "Nothing to install: it all happens in the browser."
 differentiators:
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering]
   - text: "Masters against an uploaded reference track as well as by its own targets."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering]
   - text: "Its plans give unlimited masters for a flat monthly or yearly fee rather than a one-off licence."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel]
+    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering]
 industry_use: none found
 risk_label: none
 reality_confidence: high

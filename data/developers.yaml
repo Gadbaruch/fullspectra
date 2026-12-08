@@ -2169,3 +2169,79 @@ klevgrand:
   about: "Plugin and app maker (Klevgränd Produktion), co-founded by Johan Sundhage; makes OneShot, Walls and Fosfat."
   checked: false
   source: https://klevgrand.com/products/oneshot
+
+tribe-xr:
+  name: Tribe XR
+  site: https://www.tribexr.com/
+  kind: startup
+  size: small
+  about: "Tribe XR, Inc.; makes the Tribe XR VR DJ academy, the Tribe Studio desktop app and the Tribe DJ browser app."
+  checked: false
+  source: https://www.tribexr.com/about
+
+zarapps:
+  name: ZarApps
+  site: https://www.pianovision.com/
+  kind: indie
+  about: "Publisher of PianoVision, the mixed-reality piano teacher for Meta Quest, led by founder Zac Reid."
+  checked: false
+  source: https://www.meta.com/experiences/pianovision/5271074762922599/
+
+melodics:
+  name: Melodics
+  site: https://melodics.com/
+  kind: company
+  founded: 2014
+  about: "Melodics Limited, started by former Serato CEO Sam Gribben; makes the Melodics practice app for drums, keys and pads."
+  checked: false
+  source: https://melodics.com/about
+
+7th-beat-games:
+  name: 7th Beat Games
+  site: http://7thbe.at
+  kind: indie
+  about: "Indie studio behind Rhythm Doctor."
+  checked: false
+  source: https://rhythmdr.com/
+
+cuthbertlab:
+  name: cuthbertLab
+  site: https://www.music21.org/music21docs/
+  kind: open-source
+  about: "Michael Scott Asato Cuthbert's lab; maintains music21, a Python toolkit begun at MIT."
+  checked: false
+  source: https://raw.githubusercontent.com/cuthbertLab/music21/master/README.md
+
+marl-nyu:
+  name: MARL (NYU)
+  site: https://steinhardt.nyu.edu/marl
+  kind: research
+  based: New York, USA
+  about: "Music and Audio Research Laboratory at New York University; published the CREPE pitch tracker."
+  checked: false
+  source: https://raw.githubusercontent.com/marl/crepe/master/README.md
+
+intua:
+  name: INTUA
+  site: https://intua.net/
+  kind: company
+  about: "Makers of the BeatMaker apps for iPad."
+  checked: false
+  source: https://intua.net/beatmaker3/
+
+stephan-marx:
+  name: Stephan Marx
+  site: https://quantiloop.com/
+  kind: indie
+  size: solo
+  about: "Independent developer of the Quantiloop live looper for iOS."
+  checked: false
+  source: https://apps.apple.com/app/id1268082518
+
+thinkersnacks:
+  name: ThinkerSnacks
+  site: https://www.thinkersnacks.com/
+  kind: indie
+  about: "ThinkerSnacks LLC, maker of the PlugInfo audio plug-in explorer for Mac."
+  checked: false
+  source: https://apps.apple.com/app/id1626412949

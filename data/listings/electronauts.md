@@ -20,7 +20,7 @@ last_update_note: "Heatwave Update with 35+ new songs (Steam news, 15 Aug 2019);
 added: 2026-12-07
 differentiators:
   - text: "Remix real tracks from a floating stage, with stems as orbs and pads."
-    vs: &peers [drops-rhythm-garden, operator-xr-music-creation, virtuoso]
+    vs: &peers [drops-rhythm-garden, operator-xr-music-creation, pianovision, tribe-xr, virtuoso]
   - text: "You remix the included songs rather than write your own."
     vs: *peers
 keywords:

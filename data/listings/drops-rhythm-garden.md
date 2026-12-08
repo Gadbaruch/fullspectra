@@ -27,9 +27,9 @@ keywords:
     why: "You make rhythms by placing shapes and watching balls drop and bounce on them, not by playing notes."
 differentiators:
   - text: "Balls fall under gravity onto shapes you place, so the rhythm comes from where and when they hit."
-    vs: [electronauts, operator-xr-music-creation, virtuoso]
+    vs: [electronauts, operator-xr-music-creation, pianovision, tribe-xr, virtuoso]
   - text: "Its shape and sound sets were made with electronic musician Patrick Russell and composer Patrick Higgins."
-    vs: [electronauts, operator-xr-music-creation, virtuoso]
+    vs: [electronauts, operator-xr-music-creation, pianovision, tribe-xr, virtuoso]
 tags: []
 industry_use: none found
 risk_label: none

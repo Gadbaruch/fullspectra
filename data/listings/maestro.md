@@ -27,11 +27,11 @@ keywords:
     why: "You lead a full symphony orchestra, cueing sections rather than playing one instrument."
 differentiators:
   - text: "You conduct existing orchestral pieces with hand-tracked gestures for tempo, cues and dynamics, rather than building a track of your own."
-    vs: [incredibox, oddada, rytmos, fract-osc]
+    vs: [incredibox, oddada, rytmos, fract-osc, melodics, rhythm-doctor]
   - text: "The only game on this shelf played in VR (Quest, PS VR2, Pico, SteamVR), with a separate motion-control version for Switch and Switch 2."
-    vs: [incredibox, oddada, rytmos, fract-osc]
+    vs: [incredibox, oddada, rytmos, fract-osc, melodics, rhythm-doctor]
   - text: "Its set list of about 30 pieces runs from Beethoven and Vivaldi to Star Wars and Harry Potter themes, partly sold as DLC packs."
-    vs: [incredibox, oddada, rytmos, fract-osc]
+    vs: [incredibox, oddada, rytmos, fract-osc, melodics, rhythm-doctor]
 industry_use: none found
 risk_label: none
 reality_confidence: high

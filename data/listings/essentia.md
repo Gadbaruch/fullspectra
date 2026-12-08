@@ -21,7 +21,7 @@ last_update_note: "Repository pushed Nov 2026; latest PyPI build 2.1b6.dev1438 (
 added: 2026-12-07
 differentiators:
   - text: "Hundreds of analysis algorithms plus pretrained models for mood and genre."
-    vs: &peers [aubio, librosa, madmom, pedalboard, tonal]
+    vs: &peers [aubio, crepe, librosa, madmom, music21, pedalboard, tonal]
   - text: "C++ with Python bindings, and runs in the browser via Essentia.js."
     vs: *peers
 keywords:

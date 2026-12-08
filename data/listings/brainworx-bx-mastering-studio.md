@@ -27,7 +27,7 @@ keywords:
     why: "A desktop app with a short path from file to master."
 differentiators:
   - text: "A standalone mastering app with no DAW needed."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, emastered, fugue-machine-rubato, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-immersive-wrapper, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, emastered, fugue-machine-rubato, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-immersive-wrapper, waves-key-detector, waves-online-mastering, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
   - text: "Uses the machine-guided process from Brainworx's mastering.studio service."
     vs: *peers
 tags: []

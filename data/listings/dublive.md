@@ -29,7 +29,7 @@ keywords:
     why: "Instruments are built from cells, morphs and effects on an open canvas, and you can read and rewrite their DSP."
 differentiators:
   - text: "A shared canvas in the browser for jamming live with friends."
-    vs: &peers [circular-labs-mobius, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper]
+    vs: &peers [circular-labs-mobius, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Every instrument is open: tweak anyone's public canvas or rewrite its DSP."
     vs: *peers
 tags: []

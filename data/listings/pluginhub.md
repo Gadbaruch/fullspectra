@@ -27,13 +27,13 @@ keywords:
     why: "Share a session's plugin list from Pro Tools, Logic or Cubase, or compare two machines."
 differentiators:
   - text: "Downloads and installs updates in a queued batch from inside the app, straight from each vendor's server (nearly 60 vendors)."
-    vs: [midifex-plugoff, owlplug, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginfo, sonic-republic-pluginize]
   - text: "Checks installed AAX, AU, VST and CLAP plugins for updates across 357 vendors, and flags paid upgrades."
-    vs: [midifex-plugoff, owlplug, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginfo, sonic-republic-pluginize]
   - text: "Keeps third-party licence keys in an encrypted vault on your own computer."
-    vs: [midifex-plugoff, owlplug, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginfo, sonic-republic-pluginize]
   - text: "Builds a plugin list from a Pro Tools, Logic or Cubase session and compares plugin versions between two computers."
-    vs: [midifex-plugoff, owlplug, sonic-republic-pluginize]
+    vs: [midifex-plugoff, owlplug, pluginfo, sonic-republic-pluginize]
 industry_use: none found
 risk_label: none
 reality_confidence: high

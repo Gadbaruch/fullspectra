@@ -20,8 +20,8 @@ last_update: "2026-12"
 last_update_note: "tonal 6.19.1 on npm (1 Dec 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "Music theory rather than audio: chords, scales, intervals and voicings."
-    vs: &peers [aubio, essentia, librosa, madmom, pedalboard]
+  - text: "Music theory rather than audio: chord, scale, interval and voicing helpers for building apps."
+    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, pedalboard]
   - text: "JavaScript and TypeScript."
     vs: *peers
 keywords:
@@ -98,3 +98,4 @@ A music theory library for JavaScript and TypeScript: get the notes of a chord o
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-07 image replaced at Gad's request (code-tool rule: playground screenshot over logo): screenshot of the official Chord finder app (docs site).
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiator 1 reworded after music21 (also theory, not audio) joined the shelf: now says the helpers are for building apps; checked against crepe and music21.
