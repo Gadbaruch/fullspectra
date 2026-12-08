@@ -32,11 +32,11 @@ keywords:
     why: "Packs model 17th- to 19th-century keyboards and classic electric pianos and clavinets."
 differentiators:
   - text: "The only keys listing on this shelf that runs on Linux, iPhone and iPad as well as macOS and Windows."
-    vs: [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
   - text: "One modelling engine plays more than 20 instrument packs, from grand pianos and electric pianos to harpsichords, harps, vibraphones and steelpans."
-    vs: [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
   - text: "A licence bought on the iOS App Store also unlocks the desktop versions."
-    vs: [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -155,3 +155,4 @@ A physically modelled piano and keyboard instrument from the French developer Mo
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Real instruments › Keys as decided by the coordinator: Modartt calls it "an award-winning virtual piano and instrument suite" using physical modelling. Facts from modartt.com (product, instruments, changes and buy pages), the App Store, Sound On Sound (review April 2026, news 16 Oct 2025, Inside Track October 2015) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer (aas-lounge-lizard-ep-5) after merging main; still hold (Claude).

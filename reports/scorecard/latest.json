@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-08",
+ "listings": 772,
+ "leaves": 53,
+ "empty_leaves": 5,
+ "thin_leaves": 5,
+ "crowded_leaves": 5,
+ "with_image_pct": 98.7,
+ "with_demo_pct": 96.5,
+ "with_mention_pct": 75.5,
+ "with_community_pct": 100,
+ "with_store_pct": 12.8,
+ "with_used_by_pct": 23.7,
+ "with_eur_price_pct": 31.1,
+ "open_questions_avg": 4.6,
+ "stale_90d_pct": 0,
+ "old_schema": 2,
+ "low_confidence": 0,
+ "critic_reviewed_7d": 0,
+ "critic_errors_per_listing_7d": "",
+ "broken_links": 0,
+ "queued": 127,
+ "added_7d": 772,
+ "leaves_detail": {
+  "empty": [
+   "instruments/real-instruments/winds",
+   "instruments/real-instruments/percussion",
+   "utilities/plugin-managers",
+   "utilities/stem-separation",
+   "toys/music-games"
+  ],
+  "thin": [
+   "instruments/drums-percussion/drum-kits",
+   "utilities/routing",
+   "utilities/mastering-assistants",
+   "toys/vr-xr-worlds",
+   "toys/generative-pieces"
+  ],
+  "crowded": [
+   "instruments/synths/analog-style",
+   "effects/saturation-distortion",
+   "effects/dynamics",
+   "effects/eq-filter",
+   "effects/multi-fx"
+  ]
+ }
+}

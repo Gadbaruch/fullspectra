@@ -1,0 +1,4 @@
+{
+  "_note": "Rule changes made by the Retro task (agent/tasks/retro.md §4–5) and their reviews. Each active change is re-checked on review_on against its metric; kept, reverted or adjusted with a reason.",
+  "changes": []
+}

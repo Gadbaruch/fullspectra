@@ -1,6 +1,6 @@
 # Fullspectra agent loop — shared rules
 
-Every scheduled run (scout, listings, audit, stores) follows this file first, then its own
+Every scheduled run (scout, listings, audit, stores, retro) follows this file first, then its own
 playbook in `agent/tasks/`. Runs start with no memory: everything that must survive between runs
 lives in the repo (`agent/queue.json`, `agent/state/`, `reports/loop/`) and is pushed.
 

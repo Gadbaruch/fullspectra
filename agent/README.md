@@ -1,7 +1,7 @@
 # Agent loop
 
 Claude keeps Fullspectra growing and healthy on its own, from Gad's Mac, through the Claude
-desktop app's **Scheduled** tasks. Four tasks, one shared rulebook:
+desktop app's **Scheduled** tasks. Five tasks (plus "Fix Fullspectra flags"), one shared rulebook:
 
 | Task | When | What | Playbook |
 |---|---|---|---|
@@ -9,6 +9,16 @@ desktop app's **Scheduled** tasks. Four tasks, one shared rulebook:
 | Listings | hourly 07:05–00:05 | researches ~6 queued tools per run and publishes them (~100/day) | `tasks/listings.md` |
 | Audit | 03:45 nightly | build/tests, broken links, re-verifies facts; Sundays improves the category tree | `tasks/audit.md` |
 | Stores | Mondays 05:00 | adds official-store price readers so the nightly price check sees more discounts | `tasks/stores.md` |
+| Retro | Saturdays 05:30 | finds mistakes that keep getting through, changes the rules that let them (max 3 a week, Tier A), reviews earlier changes and reverts the ones that didn't help, points the scout at search misses and empty shelves | `tasks/retro.md` |
+
+**How it improves itself.** Every night the audit's *critic* re-reviews 8 random listings with
+fresh eyes and logs each error and the rule that should have caught it (`state/critic.jsonl`).
+`npm run scorecard` measures coverage, depth and trust from the content (`reports/scorecard/`).
+`npm run usage` reads visitor analytics (Plausible; off until set up) into `~/.fullspectra/usage/`,
+outside the public repo. Retro turns those into rule changes, each recorded in
+`state/rule-ledger.json` with a metric and a review date, so changes that don't help get reverted.
+Retro may change playbooks, the listing skill's steps and code checks; changes to CLAUDE.md, the
+brief, Feels, the tree's structure, schema fields and policy are proposals for Gad.
 
 Shared rules: `LOOP.md`. State: `queue.json`, `state/`, `feeds.json` (all committed, so the
 agent remembers between runs). What it did: `reports/loop/<date>.md`.

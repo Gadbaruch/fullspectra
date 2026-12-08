@@ -6,6 +6,7 @@ import CategoryBar from '../components/CategoryBar.astro';
 import TreeRows from '../components/TreeRows.astro';
 import Footer from '../components/Footer.astro';
 import type { Resolved } from '../lib/taxonomy';
+import { PLAUSIBLE_SCRIPT } from '../config';
 interface Props { title: string; description: string; ctx?: Resolved; showTree?: boolean; image?: string; jsonLd?: object; noindex?: boolean }
 const { title, description, ctx, showTree = true, image = '/og.png', jsonLd, noindex } = Astro.props;
 const ogImage = new URL(image, Astro.site);
@@ -45,6 +46,23 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.png" sizes="48x48" type="image/png" />
+    {PLAUSIBLE_SCRIPT && <script async src={PLAUSIBLE_SCRIPT} />}
+    {PLAUSIBLE_SCRIPT && (
+      <script is:inline>
+        // Plausible queue (events sent before the script loads are kept), and fsTrack() for our own events.
+        window.plausible = window.plausible || function () { (plausible.q = plausible.q || []).push(arguments); };
+        plausible.init = plausible.init || function (i) { plausible.o = i || {}; };
+        plausible.init();
+        window.fsTrack = function (name, props) { try { plausible(name, { props: props }); } catch (e) {} };
+        // Clicks out to developers, stores and demos: the closest thing we have to "this page helped".
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[data-out]');
+          if (!a) return;
+          var host = ''; try { host = new URL(a.href).host.replace(/^www\./, ''); } catch (x) {}
+          fsTrack('Outbound', { kind: a.dataset.out, slug: a.dataset.slug || '', host: host });
+        }, true);
+      </script>
+    )}
   </head>
   <body>
     <a href="#main" class="sr-only">Skip to content</a>

@@ -21,7 +21,7 @@ last_update_note: "v3.0.0 (rev. 20399, 10 Dec 2025)"
 added: 2026-12-07
 differentiators:
   - text: "A free synth around one Zebra 3 oscillator: draw waves with splines or freehand."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
   - text: "Render them as wavetable or additive."
     vs: *peers
 keywords:
@@ -144,3 +144,4 @@ A free synth built around a single oscillator taken from Zebra 3: draw and morph
 - 2026-12-07 filed under instruments/synths/wavetable from u-he's product description and shop section
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).

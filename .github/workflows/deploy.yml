@@ -4,7 +4,8 @@
 # workflow's own token doesn't start another run, so there's no loop.
 # Setup: repo Settings → Pages → Source: "GitHub Actions"; custom domain fullspectra.org.
 # Form keys: Settings → Secrets and variables → Actions → Variables:
-#   PUBLIC_KIT_FORM_ID, PUBLIC_WEB3FORMS_KEY, PUBLIC_FLAG_ENDPOINT (all public values, not secrets).
+#   PUBLIC_KIT_FORM_ID, PUBLIC_WEB3FORMS_KEY, PUBLIC_FLAG_ENDPOINT, PUBLIC_PLAUSIBLE_SCRIPT
+#   (all public values, not secrets).
 name: Deploy
 
 on:
@@ -60,6 +61,7 @@ jobs:
           PUBLIC_WEB3FORMS_KEY: ${{ vars.PUBLIC_WEB3FORMS_KEY }}
           PUBLIC_FLAG_ENDPOINT: ${{ vars.PUBLIC_FLAG_ENDPOINT }}
           PUBLIC_MCP_URL: ${{ vars.PUBLIC_MCP_URL }}
+          PUBLIC_PLAUSIBLE_SCRIPT: ${{ vars.PUBLIC_PLAUSIBLE_SCRIPT }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -203,3 +203,10 @@ Gad's notes after testing the branch.
 
 ## 2026-12-08 — Price rows may give € only (Gad)
 - Some developers publish only euro prices (MuLab), or we can only read them from Europe (Spitfire, Image-Line). A `prices` row now takes `usd`, `eur` or both; the missing one is estimated and shown with "≈". Converted the same day: MuLab, FL Studio, Abbey Road Two, Abbey Road Orchestra.
+
+## 2026-12-08 — The loop improves its own rules (Gad)
+- New weekly **Retro** task (`agent/tasks/retro.md`, Saturdays): reads the week's loop reports, corrections in History lines, visitor flag counts, the critic log, the scorecard and (when on) visitor analytics; finds mistakes that keep getting through and changes the rule that let them through.
+- **Tiered autonomy** (Gad's choice): Retro changes playbooks, the listing skill's research steps and code checks live, at most 3 changes a week, each recorded in `agent/state/rule-ledger.json` with a metric and a review date 14 days later; changes that don't help are reverted. CLAUDE.md, the brief, the design spec, LOOP.md, Feels, the tree's structure, schema fields, curated lists and policy are proposals for Gad. Hard rules can't be weakened, and Retro can't widen its own permissions.
+- The nightly audit gains a **critic** step: 8 random listings re-reviewed with fresh eyes, every error fixed and logged with the rule that should have caught it (`agent/state/critic.jsonl`).
+- **Scorecard** (`npm run scorecard` → `reports/scorecard/`): coverage (empty, thin and crowded shelves), depth (images, demos, mentions, stores, used-by, € prices), trust (open questions, stale facts, critic error rate, broken links) and growth, one row a day.
+- **Analytics: Plausible** (Gad asked for the best system for the agent to work with): cookieless, EU-hosted, a Stats API with custom event properties (Business plan, ~$19/month). Events: Search {q, results}, Outbound {slug, kind, host}, Demo {slug}. Off until `PUBLIC_PLAUSIBLE_SCRIPT` is set. `npm run usage` writes visitor data to `~/.fullspectra/usage/`, outside the public repo. Search misses feed the scout queue.

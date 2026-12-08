@@ -852,8 +852,9 @@
     "https://www.gearnews.com/waldorf-blofeld-synth/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "waldorf-blofeld-plugin"
   },
   {
    "name": "Filterverse",
@@ -881,8 +882,9 @@
     "https://www.soundonsound.com/news/two-notes-unveil-genome-20"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "two-notes-genome"
   },
   {
    "name": "Anukari",
@@ -940,8 +942,9 @@
     "https://cdm.link/korg-multi-poly-native-review/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "korg-multi-poly-native"
   },
   {
    "name": "Lounge Lizard EP-5",
@@ -954,8 +957,9 @@
     "https://bedroomproducersblog.com/2025/07/03/lounge-lizard-ep-5/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "aas-lounge-lizard-ep-5"
   },
   {
    "name": "MAP",
@@ -1178,8 +1182,9 @@
     "https://www.musicradar.com/reviews/klevgrand-oneshot-review"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "klevgrand-oneshot-2"
   },
   {
    "name": "SubLab",
@@ -1402,8 +1407,9 @@
     "https://www.musicradar.com/reviews/air-music-technology-loom-ii"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "air-music-technology-loom-ii"
   },
   {
    "name": "Punch 2",
@@ -1753,8 +1759,9 @@
     "https://cdm.link/pulsar-w495-eq/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "pulsar-audio-w495"
   },
   {
    "name": "WaveLab Pro 13",
@@ -1907,8 +1914,9 @@
     "https://www.musicradar.com/music-tech/5-creative-ways-to-use-distortion-in-ableton-live-from-punchier-drums-to-dub-techno-delays"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "steven-slate-drums-5-5"
   },
   {
    "name": "KNOCK 2",

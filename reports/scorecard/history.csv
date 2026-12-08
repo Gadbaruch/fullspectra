@@ -1,0 +1,2 @@
+date,listings,leaves,empty_leaves,thin_leaves,crowded_leaves,with_image_pct,with_demo_pct,with_mention_pct,with_community_pct,with_store_pct,with_used_by_pct,with_eur_price_pct,open_questions_avg,stale_90d_pct,old_schema,low_confidence,critic_reviewed_7d,critic_errors_per_listing_7d,broken_links,queued,added_7d
+2026-12-08,772,53,5,5,5,98.7,96.5,75.5,100,12.8,23.7,31.1,4.6,0,2,0,0,,0,127,772
