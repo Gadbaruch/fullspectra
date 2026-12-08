@@ -39,13 +39,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://www.tracktion.com/products/waveform-pro
+url: https://www.tracktion.com/products/waveform-free
 stores: []
 links:
-  - label: Developer
-    url: https://www.tracktion.com/products/waveform-pro
-  - label: Waveform Free
+  - label: "Developer (Waveform Free)"
     url: https://www.tracktion.com/products/waveform-free
+  - label: "Waveform Pro"
+    url: https://www.tracktion.com/products/waveform-pro
 images:
   - src: /images/tools/tracktion-waveform/ui-1.webp
     alt: "Waveform 14 on a studio monitor above a mixing console"
@@ -110,3 +110,4 @@ A DAW that keeps everything in one window: tracks, plug-ins and mixing sit on th
 - 2026-12-07 images from tracktion.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: Pro page offers only a 30-day trial; Waveform Free page is the free download. Main link moved to the free edition's page; the paid page kept as its own link.

@@ -37,15 +37,15 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://cherryaudio.com/products/voltage-modular
+url: https://store.cherryaudio.com/bundles/voltage-modular-nucleus
 stores: []
 links:
-  - label: Developer
+  - label: "Developer (Nucleus (free))"
+    url: https://store.cherryaudio.com/bundles/voltage-modular-nucleus
+  - label: "Full Voltage Modular"
     url: https://cherryaudio.com/products/voltage-modular
   - label: "Module store"
     url: https://store.cherryaudio.com/modules
-  - label: "Nucleus (free)"
-    url: https://store.cherryaudio.com/bundles/voltage-modular-nucleus
   - label: "User guide"
     url: https://docs.cherryaudio.com/voltage-modular-user-guide/getting-started
   - label: "Version history"
@@ -143,3 +143,4 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 - 2026-12-07 filed under workstations/modular-patching: "the most feature-rich, sonically flexible software modular platform" with an in-app module store (cherryaudio.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: product page names Nucleus but never says it is free; Nucleus store page: "FREE". Main link moved to the free edition's page; the paid page kept as its own link.

@@ -42,13 +42,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://www.native-instruments.com/products/guitar-rig-pro
+url: https://www.native-instruments.com/products/guitar-rig-player
 stores: []
 links:
-  - label: Developer
-    url: https://www.native-instruments.com/products/guitar-rig-pro
-  - label: Guitar Rig 7 Player (free)
+  - label: "Developer (Guitar Rig 7 Player (free))"
     url: https://www.native-instruments.com/products/guitar-rig-player
+  - label: "Guitar Rig 7 Pro"
+    url: https://www.native-instruments.com/products/guitar-rig-pro
   - label: Support
     url: https://support.native-instruments.com/
 images:
@@ -146,3 +146,4 @@ A drag-and-drop rack of guitar and bass amps, cabinets, pedals and studio effect
 - 2026-12-07 filed under effects/multi-fx: NI description ("multi-effects rack and amp simulator")
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 61 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: Pro page has no free download or Player mention in the page body; Player page: "Free inspiration suite". Main link moved to the free edition's page; the paid page kept as its own link.
