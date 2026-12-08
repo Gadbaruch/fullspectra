@@ -34,6 +34,8 @@ sections:
         why: "Cassette, vinyl and vintage sampler textures in one chain, aimed at lofi beat producers."
       - tool: chow-tape-model
         why: "Free and open source: a reel-to-reel tape model with wow, flutter and a section for worn, degraded tape, from subtle warmth to heavy lo-fi."
+      - tool: izotope-vinyl
+        why: "Free: record dust, scratches, warp and wear picked by decade, plus a Lo-fi mode for the worn tone of late-80s sampled records."
   - heading: Small spaces
     picks:
       - tool: waves-lofi-space

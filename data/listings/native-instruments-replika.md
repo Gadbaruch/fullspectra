@@ -21,7 +21,7 @@ last_update_note: "v1.6.7 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "One of two free delays on this shelf; it comes with Komplete Start."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo]
   - text: "Three algorithms with a filter and phaser on the repeats."
     vs: *peers
 keywords:
@@ -112,3 +112,4 @@ A free delay with three algorithms: clean Modern, gritty Vintage Digital and a s
 - 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).

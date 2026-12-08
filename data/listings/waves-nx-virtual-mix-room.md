@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A generic high-end mix room over headphones, rather than a named studio."
-    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, sonnox-voxdoubler]
   - text: "Optional head tracking."
     vs: *peers
 keywords:
@@ -130,3 +130,4 @@ A virtual mix room over headphones: recreates the acoustics of a high-end studio
 - 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Stereo Imaging')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Four parallel processors around the delay: reverb, distortion, doubler and phaser."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo]
   - text: "Designed with Manny Marroquin."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ A delay-based multi-effect from mixer Manny Marroquin with four parallel process
 - 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).

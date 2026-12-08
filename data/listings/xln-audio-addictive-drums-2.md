@@ -23,7 +23,7 @@ last_update_note: "version 2.9.3, 23 Nov 2026 (XLN release notes); 2.5 redesign 
 added: 2026-12-08
 differentiators:
   - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
-    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, bfd-3, steven-slate-drums-ssd-5]
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, bfd-3, steven-slate-drums-ssd-5, bfd-player]
   - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
     vs: *peers
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
@@ -161,3 +161,4 @@ A drum instrument built around multi-sampled acoustic kits recorded in studios, 
 ## History
 - 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under Drum kits: XLN describes it as a drum plug-in with multi-sampled kits played by session drummers. Differentiators checked against spitfire-audio-hammers, toontrack-ezdrummer-3 (live) and toontrack-superior-drummer-3, bfd-3 (written in parallel).
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).

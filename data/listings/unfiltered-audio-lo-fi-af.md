@@ -29,7 +29,7 @@ keywords:
     why: "Bit crushing and tape saturation."
 differentiators:
   - text: "Four reorderable degradation modules, from broken-mic convolution to MP3 artefacts and CD skips."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl]
   - text: "Also runs as AUv3 on iOS."
     vs: *peers
 tags: [experimental]
@@ -139,3 +139,4 @@ A degradation multi-effect with four reorderable modules: convolution with broke
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).

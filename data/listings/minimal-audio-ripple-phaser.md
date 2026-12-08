@@ -20,7 +20,7 @@ last_update_note: "KVR lists version 1.5.0 in December 2026; its date wasn't fou
 added: 2026-12-08
 differentiators:
   - text: "Seven modes: classic, inverted and clean phasing, lowpass, highpass and bandpass phaser-filter hybrids, and an all-pass Disperse mode."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, roland-juno-60-chorus, bleass-dragonfly]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, eventide-instant-flanger-mk-ii, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, roland-juno-60-chorus, bleass-dragonfly, cableguys-timeshaper, minimal-audio-flex-chorus]
   - text: "Up to 24 notches placed with Center, Spread and a Bend control that skews them toward the lows or highs; the LFO can sweep Bend for barber-pole effects."
     vs: *peers
   - text: "Left-right cross-feedback and a stereo frequency offset for wide stereo phasing, with an output soft clipper to tame resonance."
@@ -159,3 +159,4 @@ A phaser plug-in with seven modes, from classic phasing to phaser-filter hybrids
 ## History
 - 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Modulation: Minimal Audio calls it a "multi-mode phase manipulator" and "Multi-mode Stereo Phaser" (page title), Plugin Boutique sells it under Effects / Phaser, and the shelf covers phasers.
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).

@@ -20,6 +20,8 @@ sections:
         why: "A limiter, a flexible clipper and a tone control in one plugin, with precision loudness metering. For the master or busses."
       - tool: black-box-hg-2
         why: "Four tube stages add saturation and density, so tracks sound fuller and louder at the same peak level. On the master bus of the KPop Demon Hunters soundtrack, per Sound On Sound."
+      - tool: minimal-audio-fuse-compressor
+        why: "Up to six bands of upward and downward compression, so quiet detail comes up and peaks come down before the limiter."
   - heading: The limiter
     picks:
       - tool: fabfilter-pro-l

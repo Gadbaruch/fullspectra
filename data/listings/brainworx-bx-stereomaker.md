@@ -27,7 +27,7 @@ keywords:
     why: "Widened pads and vocals sound fuller."
 differentiators:
   - text: "Builds a synthetic side signal with filters, so mono-to-stereo folds back to mono cleanly."
-    vs: &peers [soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+    vs: &peers [soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, sonnox-voxdoubler]
   - text: "Adds width without reverb or chorus."
     vs: *peers
 tags: []
@@ -119,3 +119,4 @@ Turns a mono track into stereo by building a synthetic side signal with filters,
 - 2026-12-07 filed under effects/stereo-imaging: plugin-alliance.com describes it as an M/S upmixer; filed under stereo-imaging
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).

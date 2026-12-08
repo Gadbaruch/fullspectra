@@ -22,6 +22,8 @@ sections:
         why: "A warm BBD delay with a Colour control and a panic button for when the feedback runs away."
       - tool: brainworx-bx-delay-2500
         why: "Delay-time changes can be automated without clicks, for pitch-warping throws, with a Mono Maker for the low end of the repeats."
+      - tool: roland-re-201-space-echo
+        why: "Roland's own model of the original tape echo and spring reverb, with tape wear, wow and flutter to push into runaway feedback. Roland Cloud Ultimate only."
   - heading: Springs
     picks:
       - tool: arturia-rev-spring-636

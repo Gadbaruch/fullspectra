@@ -38,4 +38,6 @@ sections:
         why: "Six FM operators plus noise and filter operators in a free-routing matrix. An Easy Edit page hides the maths until you want it."
       - tool: dexed
         why: "Free and open source: the DX7's six operators and 32 algorithms, with all 144 parameters on one panel. FM programming takes study, and the original patch library is there to learn from."
+      - tool: xils-lab-polykb-iii
+        why: "A rare French polysynth with morphing oscillators, two mod matrices and a 128-step polyphonic sequencer to dig into."
 ---

@@ -20,7 +20,7 @@ last_update_note: "v2.2.0 is the version AIR's support pages list for macOS 26 a
 added: 2026-12-08
 differentiators:
   - text: "Builds sound from up to 512 sine partials per voice, shaped by up to 10 of 34 spectral modules per patch, each with its own spectrum display."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, psorvia-fm]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, psorvia-fm, audio-damage-phosphor-3, nektar-bolt]
   - text: "A Morph Pad moves between up to four variations of one patch, free-form, tempo-synced or run like an envelope (X-Axis mode)."
     vs: *peers
   - text: "A Spectral Noise section replaces or thickens the partials with noise, and two sub-harmonic partials sit below the spectrum."
@@ -139,3 +139,4 @@ A modular additive synth from AIR Music Technology. Each voice is built from up 
 ## History
 - 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under FM & additive: AIR calls it a modular additive synthesizer built from up to 512 harmonic partials ("pushing the boundaries of additive synthesis"), and KVR files it as Synth (Additive).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).

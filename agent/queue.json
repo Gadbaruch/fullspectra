@@ -2380,10 +2380,9 @@
     "https://www.synthtopia.com/content/2018/04/01/korg-turns-classic-monopoly-board-game-into-a-synthesizer/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "korg-mono-poly"
   },
   {
    "name": "PolyKB III",
@@ -2396,10 +2395,9 @@
     "https://www.gearnews.com/polykb-iii-morphing-french-analog-oscillators-xils/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "xils-lab-polykb-iii"
   },
   {
    "name": "TR-707",
@@ -2442,10 +2440,9 @@
     "https://www.gearnews.com/audio-damage-phosphor-3-from-80s-alphasyntauri-to-hypermodern-mpe-and-expanded-modulations/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "audio-damage-phosphor-3"
   },
   {
    "name": "Vecto",
@@ -2458,10 +2455,9 @@
     "https://www.synthtopia.com/content/2019/02/20/rob-papen-vecto-synthesizer-now-available-as-vst-au-aax/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "rob-papen-vecto"
   },
   {
    "name": "Grind",
@@ -2474,10 +2470,9 @@
     "https://www.soundonsound.com/reviews/audio-damage-grind-distortion"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Legacy freeware: listed only under Free & Legacy with a Dropbox download, no product page or support"
   },
   {
    "name": "DrumComputer",
@@ -2505,10 +2500,9 @@
     "https://www.musicradar.com/reviews/minimal-audio-morph-eq"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "minimal-audio-morph-eq"
   },
   {
    "name": "RP-VERB 2",
@@ -2521,10 +2515,9 @@
     "https://www.musicradar.com/news/rob-papens-rp-verb-2-plugin-enables-you-to-reverse-your-reverb"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "rob-papen-rp-verb-2"
   },
   {
    "name": "TAL-Vocoder",
@@ -2537,10 +2530,9 @@
     "https://www.musicradar.com/how-to/fantastic-free-synths-tal-vocoder"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "tal-vocoder"
   },
   {
    "name": "Bolt",
@@ -2553,10 +2545,9 @@
     "https://www.synthtopia.com/content/2018/12/21/nektar-intros-bolt-harmonics-synthesizer/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "nektar-bolt"
   },
   {
    "name": "BFD Player",
@@ -2569,10 +2560,9 @@
     "https://www.soundonsound.com/news/bfd-release-free-bfd-player"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "bfd-player"
   },
   {
    "name": "Fuse Compressor",
@@ -2585,10 +2575,9 @@
     "https://www.musicradar.com/news/minimal-audio-fuse-compressor"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "minimal-audio-fuse-compressor"
   },
   {
    "name": "Permut8",
@@ -2601,10 +2590,9 @@
     "https://www.synthtopia.com/content/2012/08/14/sonic-charge-permut8-sound-mangling/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "sonic-charge-permut8"
   },
   {
    "name": "Flex Chorus",
@@ -2617,10 +2605,9 @@
     "https://www.soundonsound.com/news/minimal-audio-launch-flex-chorus"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "minimal-audio-flex-chorus"
   },
   {
    "name": "RE-201 Space Echo",
@@ -2633,10 +2620,9 @@
     "https://www.musicradar.com/news/boss-has-delivered-the-re-201-space-echo-and-boss-ce-1-chorus-ensemble-preamps-in-a-single-pedal-for-the-bp-1w-booster"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "roland-re-201-space-echo"
   },
   {
    "name": "TimeShaper 3",
@@ -2649,10 +2635,9 @@
     "https://www.musicradar.com/reviews/cableguys-timeshaper"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "cableguys-timeshaper"
   },
   {
    "name": "Other Desert Cities",
@@ -2665,10 +2650,9 @@
     "https://www.synthtopia.com/content/2021/09/04/audio-damage-intros-other-desert-cities-delay-for-ios-macos-windows/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "audio-damage-other-desert-cities"
   },
   {
    "name": "Rift Feedback Lite",
@@ -2681,10 +2665,9 @@
     "https://www.gearnews.com/minimal-audio-rift-feedback-lite/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "reason": "Duplicate: free bonus with Rift, covered in the minimal-audio-rift listing"
   },
   {
    "name": "Vinyl",
@@ -2697,10 +2680,9 @@
     "https://www.gearnews.com/vinyl-is-back-free-plugin-by-izotope/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "izotope-vinyl"
   },
   {
    "name": "VoxDoubler",
@@ -2713,10 +2695,9 @@
     "https://www.soundonsound.com/news/namm-2018-paul-white-finds-out-about-sonnox-voxdoubler"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "sonnox-voxdoubler"
   },
   {
    "name": "LuSH-2",
@@ -2729,10 +2710,9 @@
     "https://www.attackmagazine.com/news/d16-release-lush-2-a-roland-sh-101-emulation/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "listings-round-100 (Gad session)",
-   "claimed_at": "2026-12-08T19:01"
+   "slug": "d16-lush-2"
   },
   {
    "name": "Speldosa",

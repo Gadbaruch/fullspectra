@@ -20,7 +20,7 @@ last_update_note: "v1.230 new GUI with delay-line display (BPB, Jun 2021); freew
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin here."
-    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226]
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, sonnox-voxdoubler]
   - text: "A chorus-style 'dimension' effect rather than mid/side tricks."
     vs: *peers
 keywords:
@@ -109,3 +109,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 - 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad; its own notes had flagged the missing shelf)
 - 2026-12-07 interface image added from the official installer's interface graphics
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).

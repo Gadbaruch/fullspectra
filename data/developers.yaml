@@ -1862,3 +1862,64 @@ sugar-bytes:
   about: Berlin plugin maker of creative effects and instruments such as Effectrix, Turnado and DrumComputer.
   checked: false
   source: https://www.sugar-bytes.de/drumcomputer
+
+tal-software:
+  name: TAL Software
+  site: https://tal-software.com/
+  kind: indie
+  based: Switzerland
+  size: solo
+  about: One-person Swiss plugin company (Togu Audio Line) known for TAL-U-NO-LX, TAL-Sampler and free classics.
+  checked: false
+  source: https://tal-software.com/
+
+bfd:
+  name: BFD
+  site: https://www.bfddrums.com/
+  kind: company
+  about: Acoustic drum software brand behind BFD3 and the free BFD Player, part of inMusic.
+  checked: false
+  source: https://www.bfddrums.com/bfd-player
+
+sonic-charge:
+  name: Sonic Charge
+  site: https://soniccharge.com/
+  kind: indie
+  based: Sweden
+  about: Plugin maker of Magnus Lidström, behind Synplant, Microtonic, Bitspeek and Permut8.
+  checked: false
+  source: https://soniccharge.com/permut8
+
+cableguys:
+  name: Cableguys
+  site: https://www.cableguys.com/
+  kind: company
+  based: Berlin, Germany
+  about: Plugin maker behind ShaperBox, HalfTime and VolumeShaper.
+  checked: false
+  source: https://www.cableguys.com/timeshaper
+
+sonnox:
+  name: Sonnox
+  site: https://sonnox.com/
+  kind: company
+  based: Oxford, UK
+  about: Plugin company that grew out of the Sony Oxford console, maker of the Oxford EQ and Inflator.
+  checked: false
+  source: https://sonnox.com/products/voxdoubler
+
+audio-damage:
+  name: Audio Damage
+  site: https://www.audiodamage.com/
+  kind: indie
+  about: US plugin company known for characterful effects and synths such as Dubstation, Other Desert Cities and Phosphor.
+  checked: false
+  source: https://www.audiodamage.com/
+
+nektar-technology:
+  name: Nektar Technology
+  site: https://nektartech.com/
+  kind: company
+  about: MIDI keyboard and controller maker (Panorama, Impact, LX) whose first software synth was Bolt.
+  checked: false
+  source: https://nektartech.com/bolt-harmonics-synthesizer-vst-au-2/
