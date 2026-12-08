@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Renoise"
 slug: renoise
 developer: Renoise
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2025-07"
 last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Jul 2025); later 3.5.x point releases not checked"
 added: 2026-12-07
+differentiators:
+  - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
+    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, radium, sunvox]
+  - text: "One licence covers Windows, Mac and Linux."
+    vs: *peers
 keywords:
   - k: glitchy
     why: "A go-to for breakcore, jungle and glitch, with per-note commands for stutters, retriggers and slices."
@@ -96,3 +101,4 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 - 2026-12-07 images from renoise.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `glitchy` from the listing's own text.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

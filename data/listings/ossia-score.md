@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "ossia score"
 slug: ossia-score
 developer: ossia
@@ -25,6 +25,11 @@ keywords:
     why: "Scores can branch and react to external conditions, so each run can differ."
   - k: modular
     why: "Processes, scripts and devices are wired together inside an interactive timeline."
+differentiators:
+  - text: "Sequences audio, video, lighting and control on one timeline that branches and waits for triggers."
+    vs: &peers [bosca-ceoil-blue, helio, output-creator, sound-particles, wotja, zrythm]
+  - text: "Made for interactive shows and installations."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -87,3 +92,4 @@ A free, open-source "intermedia sequencer" for interactive shows and installatio
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: the taxonomy names it as a sample product of this shelf; ossia.io calls it "a free, open-source, cross-platform intermedia sequencer"
 - 2026-12-07 image from ossia.io; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

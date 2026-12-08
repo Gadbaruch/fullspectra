@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "drumbit"
 slug: drumbit
 developer: João Santos
@@ -25,6 +25,11 @@ keywords:
     why: "Opens instantly in the browser, with no account needed to play."
   - k: hands-on
     why: "Every step, volume, pitch and pan is set right on the grid, with a keyboard mode for fast editing."
+differentiators:
+  - text: "The only browser groovebox here: free, with a 16-step grid."
+    vs: &peers [ableton-note, arturia-spark-2, drambo, koala-sampler, native-instruments-maschine, patterning-3]
+  - text: "Share patterns in the drumbit Club."
+    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -97,3 +102,4 @@ A free, very simple drum machine in the browser. You pick a kit, click steps int
 - 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Grooveboxes: drumbit.app/about: "a web based drum machine … a very easy to use drum machine."
 - 2026-12-07 image from drumbit.app/about; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

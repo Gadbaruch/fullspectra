@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Patterning 3"
 slug: patterning-3
 developer: Olympia Noise Co.
@@ -18,6 +18,11 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "3.3.1 on the App Store (2 Dec 2026); Patterning 3 came out May 2024, the original Patterning in 2015"
 added: 2026-12-07
+differentiators:
+  - text: "Each track is a ring on a circle; different ring lengths drift into polymeters."
+    vs: &peers [ableton-note, arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine]
+  - text: "Probability and swing per loop."
+    vs: *peers
 keywords:
   - k: visual
     why: "Each drum track is a ring on a circle, so rhythms are something you see as well as hear."
@@ -127,3 +132,4 @@ A drum machine where each track is a ring on a circle instead of a row on a grid
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: the site's "Buy now $29.99" goes (via patterning.app) to the paid Patterning 3 app (id1631913793, iPad and Mac, May 2024), so price set to $29.99 paid and first_release to 2024-05; the free id6778567476 app added as a second store; Ben Kamen confirmed on his Bandcamp bio (Olympia, WA; teaches at Evergreen); Discord invite added
 - 2026-12-07 resolved more Missing items: Equipboard checked (no artists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

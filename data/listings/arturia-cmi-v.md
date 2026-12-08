@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "CMI V"
 slug: arturia-cmi-v
 developer: Arturia
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
+differentiators:
+  - text: "Models the Fairlight CMI Series IIx, the first commercial digital sampling system."
+    vs: &peers [arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+  - text: "Adds additive and sequencing features."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "The grainy 8-bit Fairlight sample sound."
@@ -137,3 +142,4 @@ A recreation of the Fairlight CMI Series IIx, the first commercially available d
 - 2026-12-07 used-by research added by agent, requested by Gad
 - 2026-12-07 independent demos added by agent, requested by Gad
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

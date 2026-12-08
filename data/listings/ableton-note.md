@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Note"
 slug: ableton-note
 developer: Ableton
@@ -19,6 +19,11 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "v2.1.2 (App Store, 22 Oct 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Ableton's iPhone sketchpad, with Capture turning what you played into loops."
+    vs: &peers [arturia-spark-2, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3]
+  - text: "Ideas move to Live through Ableton Cloud."
+    vs: *peers
 keywords:
   - k: loop-based
     why: "Ideas become clips and scenes in a small Session View."
@@ -147,3 +152,4 @@ Ableton's iOS sketchpad: finger-drum on 16 pads, play melodies on a 25-pad grid,
 ## History
 - 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Grooveboxes from ableton.com/en/note (pads, sampler, Session View clips)
 - 2026-12-07 approved by Gad ("Approve all 4")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Spitfire Originals"
 slug: spitfire-audio-originals
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "range keeps growing (four new Originals in 2026; moved into Splice INSTRUMENT in 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "23 low-cost, single-instrument libraries."
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, waves-cr8-creative-sampler]
+  - text: "Run in Splice's free INSTRUMENT plug-in."
+    vs: *peers
 keywords:
   - k: warm
     why: "Felt, upright and vintage pianos, intimate strings and brass."
@@ -135,3 +140,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): shop range ‘Orig!nals’ spans Pianos & Keys, Orchestras, Choir, Drums. Engine: Splice INSTRUMENT per Felt Piano product page.
 - 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

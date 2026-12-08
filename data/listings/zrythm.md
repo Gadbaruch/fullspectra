@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Zrythm"
 slug: zrythm
 developer: Zrythm contributors
@@ -25,6 +25,11 @@ keywords:
     why: "A chord pad and chord track generate and audition chords from scales."
   - k: experimental
     why: "A young open-source DAW; version 2 is in public alpha."
+differentiators:
+  - text: "Chord tools that suggest progressions from a scale."
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja]
+  - text: "Free and open source, with LFO and envelope automation."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -90,3 +95,4 @@ A free, open-source DAW with a conventional timeline, flexible automation (inclu
 - 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: the taxonomy names it as a sample product of this shelf; zrythm.org calls it "a highly automated and intuitive digital audio workstation"
 - 2026-12-07 image from zrythm.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: WebPd
 slug: webpd
 developer: Sébastien Piquemal (sebpiq)
@@ -19,6 +19,11 @@ first_release_confidence: low
 last_update: "2025-10"
 last_update_note: "npm 1.0.0-alpha.14 (19 Oct 2025); repo commits until Jul 2026 (GitHub)"
 added: 2026-12-07
+differentiators:
+  - text: "Compiles Pure Data patches into JavaScript or WebAssembly."
+    vs: &peers [elementary-audio, howler-js, meyda, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
+  - text: "Publish Pd pieces online without Pd installed."
+    vs: *peers
 keywords:
   - k: low-level
     why: "Compiles a patch's audio graph into plain, readable JavaScript or WebAssembly."
@@ -78,3 +83,4 @@ A compiler that turns Pure Data patches into code that runs in a web page. It co
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the README calls it "a compiler for the Pure Data audio programming language allowing to run .pd patches in web pages".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

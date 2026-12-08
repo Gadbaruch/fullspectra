@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Heirloom"
 slug: spitfire-audio-heirloom
 developer: Spitfire Audio
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2022-03"
 last_update_note: "no dated update found"
 added: 2026-12-07
+differentiators:
+  - text: "An emotional chamber ensemble from Keaton Henson, with strings, woodwinds, piano and guitars."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, waves-bass-fingers, waves-bass-slapper]
+  - text: "Recorded at London's Church Studios."
+    vs: *peers
 keywords:
   - k: warm
     why: "Intimate strings, woodwinds, piano and guitars."
@@ -114,3 +119,4 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 - 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral: chamber ensemble (also piano and guitars). release month from the official YouTube launch video's publish date.
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “The natural sounds of the players and their instruments captured during a performance.”. Flagged for Gad.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.

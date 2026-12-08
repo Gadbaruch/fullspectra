@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Wotja"
 slug: wotja
 developer: Intermorphic
@@ -18,6 +18,11 @@ first_release_confidence: medium
 last_update: "2026-07"
 last_update_note: "26.3.0 on the App Store (3 Jul 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Composes generative music that never repeats exactly."
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, zrythm]
+  - text: "The continuation of SSEYO Koan; also runs as a plugin."
+    vs: *peers
 keywords:
   - k: generative
     why: "Composes music live from rules, templates and chance; the developers' Koan is where the term generative music comes from."
@@ -129,3 +134,4 @@ A generative music system that composes as it plays: pick a template or build yo
 - 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
 - 2026-12-07 resolved Missing items: first_release 2014 checked on wotja.com; no Microsoft Store listing found for Windows
 - 2026-12-07 resolved more Missing items: US App Store Pro prices recorded; Microsoft Store link added (Intermorphic Limited); Equipboard checked (no artists)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

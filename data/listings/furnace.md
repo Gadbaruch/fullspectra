@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Furnace"
 slug: furnace
 developer: tildearrow and contributors
@@ -24,6 +24,11 @@ keywords:
     why: "Emulates many classic console and computer sound chips (FM, PSG and wavetable)."
   - k: hardware-like
     why: "Writes music within the limits of real retro sound chips, which can drive hardware."
+differentiators:
+  - text: "Emulates many classic sound chips, within their real limits."
+    vs: &peers [bassoontracker, milkytracker, openmpt, radium, renoise, sunvox]
+  - text: "Export for the original hardware."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -86,3 +91,4 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `detailed` from the listing's own text.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

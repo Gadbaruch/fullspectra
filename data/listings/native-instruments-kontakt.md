@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Kontakt 8"
 slug: native-instruments-kontakt
 developer: Native Instruments
@@ -19,6 +19,11 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v8.14.1 listed in NI's macOS 27 compatibility table (read 7 Dec 2026); Kontakt 8 itself launched 23 Sep 2024"
 added: 2026-12-07
+differentiators:
+  - text: "The platform most commercial sample libraries are built for."
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+  - text: "The free Player runs libraries; the full version adds scripting to build your own."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Host for most deep-sampled orchestral, piano and guitar libraries, NI's and third parties'."
@@ -160,3 +165,4 @@ NI's sampler and the platform most commercial sample libraries are built for. Th
 - 2026-12-07 link to Output's Kontakt libraries added (those listings rejected as single-host add-ons), requested by Gad
 - 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.

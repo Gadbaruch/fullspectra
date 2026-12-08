@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "X-Click"
 slug: waves-x-click
 developer: Waves
@@ -18,6 +18,11 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
+differentiators:
+  - text: "Removes strong clicks, spikes and crosstalk from vinyl and shellac."
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-crackle, waves-x-noise, waves-z-noise]
+  - text: "A restoration tool rather than a creative effect."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Removes clicks while preserving the source."
@@ -104,3 +109,4 @@ Removes strong clicks, spikes, switching noise and crosstalk, ideal for restorin
 - 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
 - 2026-12-07 filed under effects/spectral-granular from Waves' official description (Waves lists it under 'Post Production')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.

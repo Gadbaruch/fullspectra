@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "OpenMPT"
 slug: openmpt
 developer: OpenMPT developers
@@ -25,6 +25,11 @@ keywords:
     why: "Writes and plays the classic MOD/XM/IT/S3M module formats of the demoscene."
   - k: experimental
     why: "Popular for breakcore and other sample-chopping styles."
+differentiators:
+  - text: "A Windows tracker based on ModPlug, with VST hosting and ASIO."
+    vs: &peers [bassoontracker, furnace, milkytracker, radium, renoise, sunvox]
+  - text: "Edits Impulse, FastTracker and ProTracker formats."
+    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -86,3 +91,4 @@ A free, open-source tracker for Windows, based on the original ModPlug Tracker. 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
