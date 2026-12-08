@@ -29,12 +29,12 @@ keywords:
   - k: detailed
     why: "Hits, rolls, rim taps, mallet and hand variations with round robins across 15 instrument sets."
 differentiators:
-  - text: "Built around folk and ritual percussion (bodhráns, a 600 lb nagado-daiko, ceng ceng, krakeb, goatnail shakers) rather than a standard orchestral section."
-    vs: [orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+  - text: "Its folk and ritual percussion includes bodhráns, a 600 lb nagado-daiko, ceng ceng, krakeb and goatnail shakers, rather than a standard orchestral section."
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
   - text: "Soft, Classic and Epic mood buttons switch mic mix, reverb and dynamic emphasis for the whole instrument at once."
-    vs: [orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
-  - text: "Can be rented with the rest of EastWest's catalogue through the ComposerCloud+ subscription instead of bought outright."
-    vs: [orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
+  - text: "Can be rented with the rest of EastWest's catalogue (Stormdrum 3 included) through the ComposerCloud+ subscription instead of bought outright."
+    vs: [eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -121,3 +121,4 @@ A percussion library for fantasy film, TV and game music, part of EastWest's Hol
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Real instruments › Percussion: EastWest describes "a full suite of thunderous, mystical struck and shaken instruments", recorded at EastWest Studio One with Close, Mid, Main and Surround mics. Facts from soundsonline.com (Hollywood Fantasy Orchestra page), Plugin Boutique (system requirements, price), Sound On Sound (news 31 Jul 2023, review Feb 2024) and YouTube oEmbed.
+- 2026-12-08 differentiators 1 and 3 reworded by agent (batch 7) after Stormdrum 3 joined the shelf: Stormdrum 3 is also world percussion outside an orchestral section, and is also in ComposerCloud+.

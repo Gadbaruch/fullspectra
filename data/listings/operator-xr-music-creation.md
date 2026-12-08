@@ -29,11 +29,11 @@ keywords:
     why: "The developer describes it as a spatial modular experience built from interchangeable cubes."
 differentiators:
   - text: "Runs on Apple Vision Pro, while the others on this shelf run on Meta Quest, SteamVR and PlayStation VR headsets."
-    vs: [electronauts, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, virtuoso]
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
-    vs: [electronauts, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, virtuoso]
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
-    vs: [electronauts, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, virtuoso]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

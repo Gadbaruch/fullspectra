@@ -19,12 +19,12 @@ last_update: "2026-06"
 last_update_note: "1.2.9 on 22 Jun 2026 (App Store version history); 1.2.8 on 25 Nov 2025."
 added: 2026-12-08
 differentiators:
-  - text: Records samples straight from the iPhone or iPad microphone into the granular engine.
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, tracktion-novum]
+  - text: Records samples from the iPhone or iPad microphone into a granular engine that fits on one screen.
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tracktion-novum]
   - text: Costs $5.99 and runs as an AUv3 plug-in on iPhone as well as iPad.
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tracktion-novum]
   - text: Has a built-in note sequencer and arpeggiator that drive the grains.
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, tracktion-novum]
 keywords:
   - k: lightweight
     why: "A small one-screen app that runs on a phone."
@@ -115,3 +115,4 @@ A granular synthesizer for iPhone and iPad: record or import a sample, then play
 
 ## History
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 App Store screenshots (cropped)
+- 2026-12-08 differentiator 1 reworded by agent (batch 7) after FRMS and iPulsaret joined the shelf: both can also record from the device microphone.

@@ -2096,3 +2096,76 @@ yatatoy:
   about: "Studio making playful apps for kids, including LOOPIMAL, BANDIMAL and MIXIMAL; the App Store seller is YATATOY Oy."
   checked: false
   source: https://www.yatatoy.com/
+
+planeta:
+  name: Planeta
+  site: https://planeta.cc/
+  kind: company
+  based: New York, USA
+  about: "Product studio that made the VR rhythm toy Drops and the AR music app Fields."
+  checked: false
+  source: https://www.meta.com/blog/vr-visionaries-planeta/
+
+imaginando:
+  name: Imaginando
+  site: https://www.imaginando.pt/
+  kind: company
+  founded: 2014
+  based: Braga, Portugal
+  about: "Makes music apps and plugins for desktop and mobile, including FRMS, VS and COLAPSO."
+  checked: false
+  source: https://www.imaginando.pt/products/frms-granular-synthesizer
+
+apesoft:
+  name: apeSoft
+  site: https://www.apesoft.it/
+  kind: indie
+  based: Cagli, Italy
+  size: solo
+  about: "Alessandro Petrolati's label for granular and microsound apps such as iPulsaret and iDensity."
+  checked: false
+  source: https://apps.apple.com/us/app/ipulsaret/id565880268
+
+emvoice:
+  name: Emvoice
+  site: https://emvoiceapp.com/
+  kind: company
+  about: "Makes Emvoice One, a vocal plugin whose voices are rendered on its servers."
+  checked: false
+  source: https://support.emvoiceapp.com/manual
+
+openutau-community:
+  name: OpenUtau community
+  site: https://github.com/stakira/OpenUtau
+  kind: open-source
+  about: "Volunteer project started by stakira that maintains OpenUtau, an open editor for UTAU voicebanks."
+  checked: false
+  source: https://github.com/stakira/OpenUtau
+
+anukari:
+  name: Anukari
+  site: https://anukari.com/
+  kind: indie
+  founded: 2023
+  based: Prescott, Arizona, USA
+  size: solo
+  about: "Evan Mezeske's company (Anukari LLC), maker of the 3D physics synthesizer Anukari."
+  checked: false
+  source: https://anukari.com/press
+
+gabriel-soule:
+  name: Gabriel Soule
+  site: https://github.com/gabrielsoule
+  kind: indie
+  size: solo
+  about: "Developer of Resonarium, with his research hosted at Stanford's CCRMA; press calls the label Soule DSP."
+  checked: false
+  source: https://github.com/gabrielsoule/resonarium
+
+klevgrand:
+  name: Klevgrand
+  site: https://klevgrand.com/
+  kind: company
+  about: "Plugin and app maker (Klevgränd Produktion), co-founded by Johan Sundhage; makes OneShot, Walls and Fosfat."
+  checked: false
+  source: https://klevgrand.com/products/oneshot
