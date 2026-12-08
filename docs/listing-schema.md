@@ -262,6 +262,13 @@ Listing status (v13):
 - `jambl`, `patchworld`: applied early (first examples). They stay on `schema_version: 1` until their v2 steps are done.
 - Everyone else: backfilled 7–8 Dec 2026, all 696 live listings, shelf by shelf (busiest first), from each listing's own summary and fields compared with every other live listing on its shelf. Six single-tool shelves were compared with the rest of their parent category, noted in History. Listings already on v12 moved to `schema_version: 13`; older ones keep their version until their earlier steps are done.
 
+### v13 addendum — 2026-12-08 — free edition link (no version bump)
+Decided by Gad after a report on BBC Symphony Orchestra ("we say it's freemium but I don't find a free download"):
+- For `price_model: free` or `freemium`, `url` (the **Visit developer** button) must open a page where the free version is visible: a "Free" price, a free download or sign-up, or a free plan. A FAQ mention or a trial doesn't count.
+- If the free edition is a separate product (Player, Lite, Discover, Intro, Play, Free, Nucleus…), `url` and the first link go to its page, labelled with the edition name ("Kontakt Player (free)"); the paid page is added as its own link.
+- `price_note` says where the free edition is and what it needs (account sign-in, free plan).
+- Backfill: done on 8 Dec 2026 for all 137 live free, freemium and open-source listings (mechanical). Fixed: BBC Symphony Orchestra, Guitar Rig, Massive XL, Reaktor, Waveform, Voltage Modular. No version bump, so no listing needs re-backfilling.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

@@ -46,6 +46,7 @@ Triggered by "backfill", "update old listings", or the user accepting the Step 0
 ## Step 2 — Collect facts
 Do the research yourself, roughly 10–20 lookups. Run independent searches in parallel.
 1. **Developer page** (WebFetch): name, developer, what it is, platforms, formats, price model, version, system requirements, release or changelog dates, learning resources (manual, tutorials).
+   - **Free edition link (since 8 Dec 2026).** If the price model is free or freemium, open the page you'll use as `url` and check that the free version is visible there (a "Free" price, a free download or sign-up, or a free plan). If the free edition is a separate product with its own page (Player, Lite, Discover, Intro, Play, Free, Nucleus…), make that page the `url` and the first link (label it with the edition name, e.g. `Kontakt Player (free)`), and add the paid page as its own link (`Kontakt (full)`). A FAQ mention or a trial isn't enough. Say in `price_note` where the free edition is and what it needs (account sign-in, a free plan).
 2. **Release history:** search for the original launch date (not the latest version date) and the most recent update. KVR product pages, changelogs, GitHub releases and app store pages help.
 3. **Targeted publication search.** Many mentions don't surface in a general search, so search each group of outlets directly using WebSearch with `allowed_domains` (one query per group, product name as the query):
    - Reviews and news: soundonsound.com, musicradar.com, musictech.com, attackmagazine.com, gearnews.com, kvraudio.com, synthtopia.com, rekkerd.org
@@ -166,7 +167,7 @@ curator: <name>
 approved_by: [claude]
 approved_on: <YYYY-MM-DD>
 added: <YYYY-MM-DD>
-url: <developer link>
+url: <developer link; for free/freemium, the page where the free version is visible>
 ---
 
 ## Summary
@@ -220,6 +221,7 @@ _Since 7 Dec 2026 (Gad): Claude publishes listings directly; there is no approva
 ## Step 8 — Complaints and change requests
 - The public flags problems with the one-click **⚑ Flag a problem** control on every listing (wrong info, broken link, image or rights, shouldn't be listed, plus an optional detail). Each flag arrives by email via Web3Forms, subject "Fullspectra flag: <tool> (<reason>)". The `/report/` page (footer only) covers problems that aren't about one listing.
 - Gad forwards or pastes a complaint in plain text. Fix facts after re-checking the source. **Removal requests** (a developer asking to be taken down, an image or quote owner asking for removal, anything about cracks, rights or a wrong "used by"): act first, then check — remove the item (or set `status: rejected`), push, then reply with what changed.
+- When a report says the free version can't be found, apply the free edition link rule (Step 2), then check the developer's other listings for the same problem.
 - Record each complaint and what was done in the listing's History.
 - If a change request is really a **new rule for all listings** ("from now on, also add X"), apply it here, then follow **Changing the rules (protocol)** above.
 
