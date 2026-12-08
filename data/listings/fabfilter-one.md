@@ -21,7 +21,7 @@ last_update_note: "v3.52 (installer dated April 2026)"
 added: 2026-12-07
 differentiators:
   - text: "One alias-free oscillator, one filter, one envelope and an LFO, all on one page."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana]
+    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, fabfilter-twin, native-instruments-superstarsaw, ob-xf, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waves-element-2, roland-sh-101, korg-microkorg, roland-tb-303, moog-mariana, korg-arp-odyssey, gforce-oberheim-sem]
   - text: "FabFilter's first plugin, suited to learning subtractive synthesis."
     vs: *peers
 keywords:
@@ -117,3 +117,4 @@ FabFilter's first plugin: a simple synth with a single alias-free oscillator (tr
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).

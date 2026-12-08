@@ -1542,3 +1542,19 @@ moog-music:
   about: Synth maker; also makes iOS and desktop software versions of its instruments.
   checked: false
   source: https://software.moogmusic.com/store/mariana
+
+uvi:
+  name: UVI
+  site: https://www.uvi.net/
+  kind: company
+  about: Maker of the Falcon hybrid instrument, sample libraries and effects.
+  checked: false
+  source: https://www.uvi.net/falcon
+
+gforce-software:
+  name: GForce Software
+  site: https://www.gforcesoftware.com/
+  kind: company
+  about: Plugin maker known for officially licensed Oberheim recreations and other vintage synths.
+  checked: false
+  source: https://www.gforcesoftware.com/products/oberheim-sem/

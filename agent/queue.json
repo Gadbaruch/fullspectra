@@ -237,10 +237,9 @@
     "https://www.attackmagazine.com/news/get-uvi-falcon-19-expansions-for-80-off/"
    ],
    "score": 7,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "uvi-falcon"
   },
   {
    "name": "ARP 2600",
@@ -253,10 +252,9 @@
     "https://www.gearnews.com/first-look-review-korg-arp-2600-m/"
    ],
    "score": 7,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "korg-arp-2600"
   },
   {
    "name": "X-Stream",
@@ -761,10 +759,9 @@
     "https://www.soundonsound.com/news/korg-launch-arp-odyssey-fs-kit"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "korg-arp-odyssey"
   },
   {
    "name": "Stutter Edit 2",
@@ -777,10 +774,9 @@
     "https://www.attackmagazine.com/news/izotope-stutter-edit-2-redesigned-with-more-effects-new-ui/"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "izotope-stutter-edit-2"
   },
   {
    "name": "Oberheim SEM",
@@ -793,10 +789,9 @@
     "https://www.soundonsound.com/news/gforce-release-oberheim-sem"
    ],
    "score": 6,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
-   "claimed_by": "Web scraping music magazines",
-   "claimed_at": "2026-12-08T11:50:43+01:00"
+   "slug": "gforce-oberheim-sem"
   },
   {
    "name": "Padshop 2",
