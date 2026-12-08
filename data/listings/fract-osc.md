@@ -27,11 +27,11 @@ keywords:
     why: "Neon, TRON-inspired abstract worlds with an ambient electronic score."
 differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
-    vs: [incredibox, oddada, rytmos, maestro, melodics, rhythm-doctor]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor]
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
-    vs: [incredibox, oddada, rytmos, maestro, melodics, rhythm-doctor]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor]
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-    vs: [incredibox, oddada, rytmos, maestro, melodics, rhythm-doctor]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -141,3 +141,4 @@ A first-person puzzle and exploration game set in an abandoned world built on so
 
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Music games: Steam calls it "a musical exploration game" in which you "bring the world back to life by shaping sound and creating music". Facts from the Steam store API, store page and news feed, YouTube oEmbed and search results.
+- 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.

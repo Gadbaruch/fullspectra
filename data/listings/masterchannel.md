@@ -28,11 +28,11 @@ keywords:
     why: "Nothing to install: it runs in the browser."
 differentiators:
   - text: "Offers a mastering model licensed from and credited to a named engineer, Wez Clarke, who receives the extra revenue it earns."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
   - text: "Its engine is also sold white-label inside distributors' sites such as Ditto, Symphonic and recordJet."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -125,3 +125,4 @@ An online AI mastering service from Oslo. You upload a mix, its engine (trained 
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Mastering assistants: an automatic AI mastering service ("AI-driven mastering service", Sound On Sound). Tagged ai. Facts from MusicRadar (1 and 15 Dec 2023), Sound On Sound news (24 Jan 2024), search results and YouTube oEmbed; developer site unreachable.
+- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.

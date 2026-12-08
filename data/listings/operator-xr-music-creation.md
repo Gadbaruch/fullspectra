@@ -29,11 +29,11 @@ keywords:
     why: "The developer describes it as a spatial modular experience built from interchangeable cubes."
 differentiators:
   - text: "Runs on Apple Vision Pro, while the others on this shelf run on Meta Quest, SteamVR and PlayStation VR headsets."
-    vs: [drops-rhythm-garden, electronauts, lyravr, pianovision, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, pianovision, tribe-xr, virtuoso]
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
-    vs: [drops-rhythm-garden, electronauts, lyravr, pianovision, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, pianovision, tribe-xr, virtuoso]
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
-    vs: [drops-rhythm-garden, electronauts, lyravr, pianovision, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, pianovision, tribe-xr, virtuoso]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -103,3 +103,4 @@ An Apple Vision Pro app where you make electronic music by building a sculpture.
 
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under VR & XR worlds: the App Store calls it "a spatial modular experience", "easy to use and playful", accessible "to people with any level of experience in music production". Facts from the App Store page (description, version history, compatibility, seller) and search results.
+- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.

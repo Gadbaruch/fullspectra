@@ -2475,3 +2475,81 @@ jimaudio:
   about: "Dmitrij Pavlov's iOS music apps, including Groove Rider GR-16, Groove Rider 2, Poison-202 and Pure Acid."
   checked: false
   source: https://apps.apple.com/us/app/id6480135731
+
+wide-blue-sound:
+  name: Wide Blue Sound
+  site: https://www.widebluesound.com/
+  kind: company
+  founded: 2015
+  about: "Instrument maker co-founded by composers Nathan Rightnour and Jeff Rona."
+  checked: false
+  source: https://www.widebluesound.com/
+
+future-moments:
+  name: Future Moments
+  site: https://apps.apple.com/us/app/music-mastering-audiomaster/id1091734833
+  kind: company
+  about: "Developer of the AudioMaster mastering apps for iOS and Mac."
+  checked: false
+  source: https://apps.apple.com/us/app/music-mastering-audiomaster/id1091734833
+
+aesthetic-interactive:
+  name: Aesthetic Interactive
+  site: https://store.steampowered.com/app/606920
+  kind: indie
+  size: solo
+  about: "Zach Kinstner's studio, maker of EXA: The Infinite Instrument."
+  checked: false
+  source: https://store.steampowered.com/app/606920
+
+ubisoft:
+  name: Ubisoft
+  site: https://www.ubisoft.com/
+  kind: company
+  size: large
+  about: "Video game publisher; Rocksmith+ is developed by Ubisoft San Francisco with other Ubisoft studios."
+  checked: false
+  source: https://store.steampowered.com/app/2834910
+
+gaudio-lab:
+  name: Gaudio Lab
+  site: https://www.gaudiolab.com/
+  kind: startup
+  about: "Audio AI company behind the GSEP separation model and Gaudio Studio."
+  checked: false
+  source: https://www.gaudiolab.com/
+
+iced-audio:
+  name: Iced Audio
+  site: https://www.icedaudio.com/
+  kind: indie
+  size: solo
+  about: "One-person Mac developer of AudioFinder and AudioCortex."
+  checked: false
+  source: https://www.icedaudio.com/
+
+audeering:
+  name: audEERING
+  site: https://www.audeering.com/
+  kind: company
+  based: Gilching, Germany
+  about: "Audio AI company spun out of TU München research; maintains openSMILE."
+  checked: false
+  source: https://raw.githubusercontent.com/audeering/opensmile/master/README.md
+
+kometbomb:
+  name: kometbomb
+  site: https://kometbomb.itch.io/klystrack
+  kind: indie
+  size: solo
+  about: "Handle of Tero Lindeman, author of the klystrack chiptune tracker."
+  checked: false
+  source: https://kometbomb.itch.io/klystrack
+
+pipewire:
+  name: PipeWire
+  site: https://pipewire.org/
+  kind: open-source
+  about: "Open-source Linux audio and video server, created by Wim Taymans at Red Hat."
+  checked: false
+  source: https://pipewire.org/

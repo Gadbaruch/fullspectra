@@ -21,7 +21,7 @@ last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Ju
 added: 2026-12-07
 differentiators:
   - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
-    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, radium, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, furnace, klystrack, milkytracker, openmpt, radium, schism-tracker, sunvox]
   - text: "One licence covers Windows, Mac and Linux."
     vs: *peers
 keywords:
@@ -102,3 +102,4 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `glitchy` from the listing's own text.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.

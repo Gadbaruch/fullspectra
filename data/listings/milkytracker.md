@@ -26,7 +26,7 @@ keywords:
     why: "A compact, keyboard-driven interface with everything on one screen."
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
-    vs: &peers [bassoontracker, furnace, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, furnace, klystrack, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "A built-in synth for making samples from scratch."
     vs: *peers
 tags: [open-source]
@@ -95,3 +95,4 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.

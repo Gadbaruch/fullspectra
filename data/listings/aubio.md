@@ -28,11 +28,11 @@ keywords:
     why: "Plain C with no required dependencies since version 0.4.0; ffmpeg, libsndfile and FFTW are optional."
 differentiators:
   - text: "Written in C with no required dependencies, and its detectors work causally with low delay, so they can run inside live audio software."
-    vs: [essentia, librosa, pedalboard, tonal, madmom, crepe, music21]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21]
   - text: "Ships command-line tools (aubioonset, aubiopitch, aubiotrack, aubionotes, aubiocut) that turn a sound file into onsets, pitch, beats or note lists, or slice it."
-    vs: [essentia, librosa, pedalboard, tonal, madmom, crepe, music21]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21]
   - text: "Also comes as Pure Data objects, Vamp plugins and an openFrameworks addon (pd-aubio, vamp-aubio-plugins, ofxAubio), listed on its download page."
-    vs: [essentia, librosa, pedalboard, tonal, madmom, crepe, music21]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -111,3 +111,4 @@ A C library with Python bindings for labelling music and sounds: it finds note o
 
 ## History
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Audio & analysis libraries: aubio.org calls it "a library for audio labelling" and "a tool designed for the extraction of annotations from audio signals". Facts from aubio.org (home, news, download, help, pub/), the manual (index, about), the README and ChangeLog on raw.githubusercontent.com, PyPI, YouTube oEmbed and search results.
+- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.

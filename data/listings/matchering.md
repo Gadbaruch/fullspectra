@@ -21,11 +21,11 @@ last_update_note: "2.0.6 on 19 Oct 2022 is the latest release on PyPI (PyPI rele
 added: 2026-12-08
 differentiators:
   - text: Masters a track by matching a reference song you supply, copying its loudness, frequency balance, peak level and stereo width.
-    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
   - text: Free and open source (GPL-3.0); runs as a Python library, a command-line tool or a self-hosted Docker web app.
-    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
   - text: Has no plug-in version; it processes finished audio files outside the DAW.
-    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, waves-online-mastering]
 tags: [open-source]
 keywords:
   - k: automatic
@@ -112,3 +112,4 @@ A free, open-source tool that masters a track by matching it to a reference song
 
 ## History
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 images (frames from the README animation)
+- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.

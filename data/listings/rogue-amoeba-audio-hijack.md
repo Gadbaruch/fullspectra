@@ -27,13 +27,13 @@ keywords:
     why: "Processes and monitors audio live while it records, streams or broadcasts."
 differentiators:
   - text: "Records audio from any single app, any input device or the whole system on a Mac, each to its own file if needed."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Can stream a session live to RTMP services such as YouTube Live and Twitch, or broadcast to Shoutcast and Icecast servers."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Transcribes recorded speech to text on the computer, alongside the recording."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Sessions are drawn as connected blocks for sources, effects such as Magic Boost and Simple Compressor, and outputs."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -141,3 +141,4 @@ A Mac app that records any audio: a single app such as a browser or Zoom, a micr
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Routing (nearest shelf; the developer calls it a recorder, "If you can hear it on your Mac, Audio Hijack can record it"). Facts from rogueamoeba.com (product, buy, release notes, press kit) and MusicRadar; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.

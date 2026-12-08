@@ -28,11 +28,11 @@ keywords:
     why: "Splits further than the usual four stems: lead vs backing vocals, electric vs acoustic guitar, piano, keys, winds and strings."
 differentiators:
   - text: "Separates electric from acoustic guitar and lead from backing vocals, alongside drums, bass, piano, keys, winds and strings."
-    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "The same models are sold to record labels, publishers and film studios for sync, remastering and immersive mixes."
-    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "Runs entirely in the browser, with an API and SDK from the same company for building it into other software."
-    vs: [acon-digital-remix, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -133,3 +133,4 @@ A browser app that splits a song into stems with AI. Upload a track and choose w
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad as "AudioShake Indie"; filed under Stem separation: AudioShake calls itself an AI audio-separation company and Studio splits songs into stems. Facts from audioshake.ai (home, product, team, Indie launch post, press); demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.

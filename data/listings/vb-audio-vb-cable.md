@@ -29,11 +29,11 @@ keywords:
     why: "Passes audio between apps live, for streaming, calls and recording."
 differentiators:
   - text: "Installs a single virtual audio cable as a system driver with no app to run: CABLE Input forwards everything to CABLE Output."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Free to use on both Windows and macOS, with a pay-what-you-like licence."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Up to four more cables (A+B and C+D) come with a donation, to link more apps at once."
-    vs: [existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-voicemeeter, waves-immersive-wrapper]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -131,3 +131,4 @@ A free virtual audio cable for Windows and Mac. It installs as a sound driver th
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Routing: VB-Audio describes it as "a virtual audio device working as virtual audio cable". Kept separate from Voicemeeter (same shelf), which is a mixer app built on top of these drivers. Facts from vb-audio.com/Cable and MusicRadar; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.

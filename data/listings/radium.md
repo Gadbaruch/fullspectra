@@ -27,7 +27,7 @@ keywords:
     why: "A new type of music editor developed since 1999 from ideas based on OctaMED."
 differentiators:
   - text: "Mixes a tracker grid with graphical editing of notes and effects."
-    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, renoise, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, furnace, klystrack, milkytracker, openmpt, renoise, schism-tracker, sunvox]
   - text: "Built-in Pure Data and a modular mixer; pay-what-you-choose."
     vs: *peers
 tags: [open-source]
@@ -93,3 +93,4 @@ A music editor that mixes a tracker's vertical grid with graphical editing of no
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `visual` from the listing's own text.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.

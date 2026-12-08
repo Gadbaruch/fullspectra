@@ -27,13 +27,13 @@ keywords:
     why: "Bridge plays previews in your project's key and tempo, and Create mode assembles layered Stacks with AI."
 differentiators:
   - text: "Browses and downloads from the whole Splice Sounds subscription catalogue, rather than organising only samples already on your drive."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
   - text: "Its AI Create mode builds layered Stacks from the samples you're browsing or have licensed, synced with the Splice web and mobile apps."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
   - text: "The free Bridge plugin previews samples in your track's key and tempo before you spend a credit."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
   - text: "Also installs and manages Splice's own plugins, such as Astra, Beatmaker and Rent-to-Own titles."
-    vs: [adsr-sample-manager, algonaut-atlas-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, waves-cosmos-sample-finder]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -122,3 +122,4 @@ Splice's desktop app for Mac and Windows: the place to search, preview and downl
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Sample management: Splice describes it as the place to "browse, preview, and download Splice Sounds – right from your desktop". Facts from splice.com (desktop page, plans, blog, timeline); demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.

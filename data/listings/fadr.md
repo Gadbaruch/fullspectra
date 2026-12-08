@@ -30,13 +30,13 @@ keywords:
     why: "The free tier runs in any browser with nothing to install."
 differentiators:
   - text: "The free tier splits unlimited songs into vocals, melodies, drums and bass as MP3s, with no time-based quota."
-    vs: [acon-digital-remix, audioshake-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "The paid plan offers 18 stem types, including kick, snare, piano, strings, winds and separate lead and backing vocals, for $10 a month."
-    vs: [acon-digital-remix, audioshake-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "Its Stems Plugin has a Live Mode that separates what the DAW is playing in real time, plus Record and Upload modes."
-    vs: [acon-digital-remix, audioshake-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
   - text: "Builds remixes, mashups and DJ sets from the stems, and extracts melodies as MIDI."
-    vs: [acon-digital-remix, audioshake-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: [acon-digital-remix, audioshake-studio, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -143,3 +143,4 @@ An AI stem splitter that runs in the browser, on iPhone and iPad, and as a plugi
 
 ## History
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Stem separation: the developer's Stems page is titled "Vocal Remover - Free Stem Splitter" and stems are its lead product. Facts from fadr.com (home, stems, stems-plugin, plus, docs, blog) and the App Store page; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.

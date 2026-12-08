@@ -26,7 +26,7 @@ keywords:
     why: "Writes music within the limits of real retro sound chips, which can drive hardware."
 differentiators:
   - text: "Emulates many classic sound chips, within their real limits."
-    vs: &peers [bassoontracker, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, klystrack, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Export for the original hardware."
     vs: *peers
 tags: [open-source]
@@ -92,3 +92,4 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `detailed` from the listing's own text.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.

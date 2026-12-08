@@ -21,7 +21,7 @@ last_update_note: "v0.9.26 (GitHub release, 7 Oct 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Processes audio with effect chains, including your own VST3 and AU plugins."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, tonal]
+    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, tonal]
   - text: "Built by Spotify on JUCE for batch and research work."
     vs: *peers
 keywords:
@@ -103,3 +103,4 @@ A Python library for processing audio with effects: load a file, run it through 
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.

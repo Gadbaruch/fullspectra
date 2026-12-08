@@ -27,7 +27,7 @@ keywords:
     why: "Colour-coded tags and format badges let you sort a large library by eye."
 differentiators:
   - text: "Opens Logic Pro, Pro Tools, Cubase, Ableton Live, Reaper and Studio One sessions to list the plugins they use and which are missing."
-    vs: &peers [midifex-plugoff, owlplug, pluginfo, pluginhub, sonic-republic-pluginize]
+    vs: &peers [midifex-plugoff, owlplug, pluginfo, pluginhub, sonic-republic-pluginize, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Saves your whole collection, with tags and licence details, as a CSV snapshot, and imports iLok License Manager exports to restore them."
     vs: *peers
   - text: "After a 7-day trial, scanning and browsing stay free; a $9.99 one-time licence unlocks updates, tags and cleanup."
@@ -106,3 +106,4 @@ A Mac app that finds every VST, VST3, AU, AAX, CLAP and Waves plugin on your com
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Plugin managers: the developer calls it "a purpose-built plugin manager for macOS". Facts from plugpane.com (home, /learn, /release-notes) and search results.
+- 2026-12-08 differentiators re-checked against new shelf peer `wide-blue-sound-audio-plugin-uninstaller` (batch 10a): still true, peer added to `vs`.

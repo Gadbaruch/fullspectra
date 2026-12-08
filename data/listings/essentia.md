@@ -21,7 +21,7 @@ last_update_note: "Repository pushed Nov 2026; latest PyPI build 2.1b6.dev1438 (
 added: 2026-12-07
 differentiators:
   - text: "Hundreds of analysis algorithms plus pretrained models for mood and genre."
-    vs: &peers [aubio, crepe, librosa, madmom, music21, pedalboard, tonal]
+    vs: &peers [aubio, crepe, librosa, madmom, music21, opensmile, pedalboard, tonal]
   - text: "C++ with Python bindings, and runs in the browser via Essentia.js."
     vs: *peers
 keywords:
@@ -103,3 +103,4 @@ A research-grade library for analysing audio and music, from Barcelona's Music T
 - 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
 - 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.

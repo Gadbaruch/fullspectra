@@ -28,7 +28,7 @@ keywords:
     why: "A single text-mode window with no mixer, plugins or timeline beyond the pattern list."
 differentiators:
   - text: "Reimplements Impulse Tracker's keyboard-driven DOS interface and aims to keep its 'finger feel', down to the screens and key commands."
-    vs: &peers [bassoontracker, furnace, milkytracker, openmpt, radium, renoise, sunvox]
+    vs: &peers [bassoontracker, furnace, klystrack, milkytracker, openmpt, radium, renoise, sunvox]
   - text: "Builds are offered for Wii, Wii U, the original Xbox, OS/2 and Mac OS 9 as well as Windows, macOS and Linux."
     vs: *peers
 industry_use: none found
@@ -117,3 +117,4 @@ A free, open-source remake of Impulse Tracker, the 1990s DOS tracker, for modern
 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Trackers: the project calls itself "a free and open-source reimplementation of Impulse Tracker". Facts from schismtracker.org, the GitHub README and COPYING (via raw.githubusercontent.com) and search results; demos checked with YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
