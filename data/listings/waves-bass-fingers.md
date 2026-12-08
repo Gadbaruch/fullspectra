@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "The only fingerstyle electric bass here, with keyswitched slides, ghost notes and mutes."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-slapper]
   - text: "Real-sounding basslines from a keyboard."
     vs: *peers
 keywords:

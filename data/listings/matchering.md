@@ -21,11 +21,11 @@ last_update_note: "2.0.6 on 19 Oct 2022 is the latest release on PyPI (PyPI rele
 added: 2026-12-08
 differentiators:
   - text: Masters a track by matching a reference song you supply, copying its loudness, frequency balance, peak level and stereo width.
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin]
+    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel]
   - text: Free and open source (GPL-3.0); runs as a Python library, a command-line tool or a self-hosted Docker web app.
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin]
+    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel]
   - text: Has no plug-in version; it processes finished audio files outside the DAW.
-    vs: [brainworx-bx-mastering-studio, izotope-ozone, landr-mastering-plugin]
+    vs: [brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel]
 tags: [open-source]
 keywords:
   - k: automatic

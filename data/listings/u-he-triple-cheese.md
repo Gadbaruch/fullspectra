@@ -21,7 +21,7 @@ last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free instrument here: three comb filters generate the sound, with no oscillators."
-    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra]
+    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra]
   - text: "Won the 2006 KVR Developer Challenge."
     vs: *peers
 tags: [funky-design]

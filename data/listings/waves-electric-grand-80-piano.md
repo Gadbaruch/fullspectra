@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A sampled 'Electric Grand 80', the chiming electric/acoustic grand of 80s pop."
-    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-grand-rhapsody-piano]
+    vs: &peers [arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, modartt-pianoteq, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-grand-rhapsody-piano]
   - text: "Effects to shape the sound."
     vs: *peers
 keywords:

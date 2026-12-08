@@ -28,7 +28,7 @@ keywords:
     why: "Softube pitches it as open-world experimentation, for sounds and effects alike."
 differentiators:
   - text: "Component-modelled Doepfer modules, with optional Buchla, Intellijel, 4ms and Mutable modules."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "Works as an effect as well as an instrument."
     vs: *peers
 tags: [emulation]

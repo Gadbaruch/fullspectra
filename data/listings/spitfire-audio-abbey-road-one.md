@@ -22,7 +22,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "A 90-piece orchestra in Abbey Road's Studio One, grouped into ready-to-play ensembles."
-    vs: &peers [spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Later volumes add sections recorded in the same room."
     vs: *peers
 keywords:

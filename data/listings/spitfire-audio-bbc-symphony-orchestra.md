@@ -22,7 +22,7 @@ last_update_note: "Core page lists a later update (muted brass, extended legatos
 added: 2026-12-07
 differentiators:
   - text: "A full symphony orchestra with a free Discover edition."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Projects move between free, Core and Professional editions."
     vs: *peers
 keywords:

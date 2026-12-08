@@ -21,7 +21,7 @@ last_update_note: "v2.1.2 (rev. 16520, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Three synth engines and 2D wavetables, built for quick patch-making."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
   - text: "CPU-friendly, with XY pads and a step sequencer."
     vs: *peers
 keywords:

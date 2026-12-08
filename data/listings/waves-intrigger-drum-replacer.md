@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Replaces or layers recorded drum hits, handling ghost notes and bleed."
-    vs: &peers [native-instruments-battery, xfer-nerve]
+    vs: &peers [decomposer-sitala, native-instruments-battery, xfer-nerve, xln-audio-xo]
   - text: "For fixing recorded drums rather than programming beats."
     vs: *peers
 keywords:

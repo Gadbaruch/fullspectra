@@ -21,7 +21,7 @@ last_update_note: "v3.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only ARP 2600 here, a pre-wired semi-modular that plays without cables."
-    vs: &peers [arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "Arturia adds extra modules."
     vs: *peers
 keywords:

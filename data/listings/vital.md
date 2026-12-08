@@ -21,7 +21,7 @@ last_update_note: "1.6.0 early access for Pro owners (Vital forum, 16 Apr 2026);
 added: 2026-12-07
 differentiators:
   - text: "Spectral warping bends a sound's harmonics directly."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, waves-codex-wavetable-synth]
   - text: "The full synth is free; turn samples or typed text into wavetables."
     vs: *peers
 keywords:

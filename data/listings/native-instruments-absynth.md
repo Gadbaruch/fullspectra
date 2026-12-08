@@ -21,7 +21,7 @@ last_update_note: "v6.1.0 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Long multi-point envelopes shape three hybrid oscillator channels."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "The Aetherizer granular effect and a Mutator for presets."
     vs: *peers
 keywords:

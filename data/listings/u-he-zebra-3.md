@@ -21,7 +21,7 @@ last_update_note: "v3.0.2 (rev. 22175, 15 Jul 2026), from u-he's release history
 added: 2026-12-07
 differentiators:
   - text: "Modules appear only when added, with wavetable or additive oscillators shaped by splines."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
   - text: "Physical-modelling and modal resonators, 13 filter models and 1,200+ presets."
     vs: *peers
 keywords:

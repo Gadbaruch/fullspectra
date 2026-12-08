@@ -20,7 +20,7 @@ last_update_note: "2.0.5 on the App Store (26 Nov 2025); 2.0 added MIDI clips in
 added: 2026-12-07
 differentiators:
   - text: "Design your own canvas of loops, one-shots, buttons and faders."
-    vs: &peers [dublive, jambl, native-instruments-traktor-play, native-instruments-traktor-pro]
+    vs: &peers [circular-labs-mobius, dublive, jambl, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper]
   - text: "Hosts AUv3 instruments and effects, played by touch, MIDI or foot pedal."
     vs: *peers
 keywords:

@@ -21,7 +21,7 @@ last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only West Coast instrument on this shelf: Buchla's Music Easel with low-pass gates."
-    vs: &peers [arturia-arp-2600-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "Complex oscillators, AM and FM for evolving music."
     vs: *peers
 keywords:

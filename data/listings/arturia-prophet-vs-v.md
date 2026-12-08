@@ -21,7 +21,7 @@ last_update_note: "v1.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only vector synth here: mix four waveforms with a joystick."
-    vs: &peers [arturia-sq80-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
   - text: "Over 450 waveforms and loopable envelopes."
     vs: *peers
 keywords:

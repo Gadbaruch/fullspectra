@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith."
-    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
   - text: "600+ textures and pads."
     vs: *peers
 keywords:

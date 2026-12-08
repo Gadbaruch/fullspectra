@@ -28,7 +28,7 @@ keywords:
     why: "Generates an editable patch from a short audio clip and mutates presets."
 differentiators:
   - text: "An AI model builds an editable patch from a short audio clip."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, moog-animoog-galaxy, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
   - text: "A free Player version plays presets with macros."
     vs: *peers
 tags: [ai]

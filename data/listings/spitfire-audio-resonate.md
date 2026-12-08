@@ -21,7 +21,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Percussion focused on what happens after the hit: resonances and scrapes."
-    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-tenebra, u-he-triple-cheese]
   - text: "Made with Dame Evelyn Glennie."
     vs: *peers
 keywords:

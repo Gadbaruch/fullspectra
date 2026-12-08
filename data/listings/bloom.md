@@ -20,8 +20,8 @@ last_update_note: "Bloom 3.2 on the App Store (19 Sep 2023); Bloom: 10 Worlds la
 added: 2026-12-07
 differentiators:
   - text: "Composes on its own once you stop touching the screen."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, electronauts, virtuoso]
-  - text: "By Brian Eno and Peter Chilvers."
+    vs: &peers [ableton-learning-music, ableton-learning-synths, brian-eno-reflection, chrome-music-lab, electronauts, endel, generative-fm, moodscaper, trope, virtuoso]
+  - text: "Each tap plays a note with a spreading circle that repeats and fades, so you seed the piece by touch."
     vs: *peers
 keywords:
   - k: generative

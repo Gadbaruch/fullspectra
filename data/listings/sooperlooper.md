@@ -36,7 +36,7 @@ differentiators:
   - text: "Its looping engine runs separately from the window and takes OSC commands, so it can run headless from MIDI pedals or be controlled from another computer."
     vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius]
   - text: "Its loop functions follow the Echoplex Digital Pro hardware looper: overdub, multiply, insert, replace, substitute and reverse."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
+    vs: [circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro]
 industry_use: none found
 risk_label: none
 reality_confidence: high

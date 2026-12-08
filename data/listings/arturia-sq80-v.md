@@ -21,7 +21,7 @@ last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Ensoniq SQ-80: sampled waves through analog filters."
-    vs: &peers [arturia-prophet-vs-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth]
   - text: "15 modern effects added."
     vs: *peers
 keywords:

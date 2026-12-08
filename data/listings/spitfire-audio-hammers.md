@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Over 1,000 cinematic drum sounds made with Charlie Clouser."
-    vs: &peers [baby-audio-tekno, native-instruments-battery, unfiltered-audio-battalion, waves-intrigger-drum-replacer, xfer-nerve]
+    vs: &peers [baby-audio-tekno, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, native-instruments-battery, toontrack-ezdrummer-3, toontrack-superior-drummer-3, unfiltered-audio-battalion, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-addictive-drums-2]
   - text: "Recorded in a Brutalist concrete space for sharp attack and controlled reverb."
     vs: *peers
 keywords:

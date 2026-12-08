@@ -21,7 +21,7 @@ last_update_note: "v1.0.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free synth on this shelf: a compact Bazille on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-zebra-legacy]
   - text: "A 16-step sequencer with morphable snapshots."
     vs: *peers
 keywords:

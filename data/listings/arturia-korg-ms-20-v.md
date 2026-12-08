@@ -21,7 +21,7 @@ last_update_note: "v1.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The KORG MS-20 with its aggressive filters and patch bay."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "Arturia adds 6-voice polyphony and a 3-channel sequencer."
     vs: *peers
 keywords:

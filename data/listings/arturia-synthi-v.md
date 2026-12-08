@@ -21,7 +21,7 @@ last_update_note: "v1.9.4 (2025-10-10, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The EMS Synthi, patched with a pin matrix instead of cables."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "Modern modulation added."
     vs: *peers
 keywords:

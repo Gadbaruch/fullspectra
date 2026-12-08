@@ -21,7 +21,7 @@ last_update_note: "v1.4.3 (rev. 16518, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A compact, pre-wired semi-modular with a carefully chosen set of modules."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy]
   - text: "A first step into modular synthesis; runs on Linux."
     vs: *peers
 keywords:

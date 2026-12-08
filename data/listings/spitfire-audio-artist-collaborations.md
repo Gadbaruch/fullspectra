@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Small, low-cost libraries each made with one artist, such as Hainbach and Lea Bertucci."
-    vs: &peers [spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
+    vs: &peers [semilla-ai, sonic-charge-synplant-2, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese]
   - text: "$29–49 each."
     vs: *peers
 keywords:

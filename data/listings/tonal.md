@@ -21,7 +21,7 @@ last_update_note: "tonal 6.19.1 on npm (1 Dec 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Music theory rather than audio: chords, scales, intervals and voicings."
-    vs: &peers [essentia, librosa, pedalboard]
+    vs: &peers [aubio, essentia, librosa, madmom, pedalboard]
   - text: "JavaScript and TypeScript."
     vs: *peers
 keywords:

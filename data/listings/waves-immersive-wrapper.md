@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Turns mono plugins from any brand into multichannel immersive processors."
-    vs: &peers [adptr-metric-ab, brainworx-bx-mastering-studio, brainworx-bx-meter, fugue-machine-rubato, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+    vs: &peers [adptr-metric-ab, brainworx-bx-mastering-studio, brainworx-bx-meter, existential-audio-blackhole, fugue-machine-rubato, jack-audio-connection-kit, output-co-producer, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, sononym, stochas, vb-audio-vb-cable, vb-audio-voicemeeter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
   - text: "Made for object-based and multichannel immersive mixes."
     vs: *peers
 keywords:

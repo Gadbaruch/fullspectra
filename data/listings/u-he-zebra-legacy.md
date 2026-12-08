@@ -21,7 +21,7 @@ last_update_note: "v2.9.4 (rev. 16765, 11 Nov 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A 'wireless' modular: drag modules into a grid with no cables."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, native-instruments-absynth, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm]
   - text: "Includes ZebraHZ, Hans Zimmer's custom version from The Dark Knight."
     vs: *peers
 keywords:

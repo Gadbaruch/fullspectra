@@ -21,7 +21,7 @@ last_update_note: "v1.2 (new light theme shown on the product page); exact date 
 added: 2026-12-07
 differentiators:
   - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, audio-damage-quanta-2, borderlands-granular, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, tardigrain, tracktion-novum, waves-cr8-creative-sampler]
   - text: "Load two sources and morph between them."
     vs: *peers
 keywords:
