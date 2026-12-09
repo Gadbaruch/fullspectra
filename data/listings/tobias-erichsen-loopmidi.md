@@ -49,7 +49,11 @@ links:
     url: https://www.tobias-erichsen.de/software/virtualmidi.html
   - label: "All software by Tobias Erichsen"
     url: https://www.tobias-erichsen.de/software.html
-images: []
+images:
+  - src: /images/tools/tobias-erichsen-loopmidi/ui-1.webp
+    alt: "loopMIDI's Setup window on Windows 7 with one loopback port and the new port-name field"
+    source: "Image: theretouchcontrolTV (YouTube)"
+    permission: "third-party video frame, https://www.youtube.com/watch?v=37j33Oy6tg0 (theretouchcontrolTV), cropped to the interface, downloaded 2026-12-09; credited per image policy, removed on request"
 demos:
   - title: "Advanced routing of loopMIDI and MIDI OX with Windows"
     youtube_id: "_QqlmD-uWG4"
@@ -95,7 +99,6 @@ A free Windows utility that creates virtual MIDI ports, so one program can send 
 - virtual MIDI cable → function, not a Feel
 
 ## Missing / to check
-- Images: none. The developer's page has no screenshot; tutorial thumbnails checked (5) don't show the loopMIDI window clearly. A frame from a demo video or a third-party screenshot (e.g. alternativeto.net, heise.de; hosts not reachable here) could be added under the third-party image rule.
 - first_release: the site's copyright starts in 2010 and a KVR forum post from February 2011 (search text) reports it working; exact first version date unknown. Multi-client support came in August 2012 (developer blog).
 - Windows 11: the developer page still says "Windows 7 up to Windows 10"; a Steinberg forum thread (March 2026, search text) reports a Windows 11 problem that was solved. Microsoft's Windows MIDI Services now includes its own loopback endpoints (microsoft.github.io/MIDI, search text), an alternative to check.
 - Mentions: no dedicated reviews found. A Sound On Sound PC Notes column (soundonsound.com/techniques/pc-notes-16) appeared in search but its title and content weren't seen, so it isn't listed. Ableton help article not opened.
@@ -104,3 +107,4 @@ A free Windows utility that creates virtual MIDI ports, so one program can send 
 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Routing: the developer calls it a "virtual loopback MIDI cable" to "interconnect applications on Windows"; first MIDI tool on the shelf. Facts from tobias-erichsen.de (loopMIDI, software, about pages, loopMIDI tag archive) and YouTube oEmbed.
+- 2026-12-09 images added (third-party YouTube frame from theretouchcontrolTV's installation tutorial) (Claude).

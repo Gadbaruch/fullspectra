@@ -51,7 +51,11 @@ links:
     url: https://www.orchestraltools.com/tallinn
   - label: "Tallinn notes (help centre)"
     url: https://orchestraltools.helpscoutdocs.com/article/402-tallinn-notes
-images: []
+images:
+  - src: /images/tools/orchestral-tools-tallinn/ui-1.webp
+    alt: "SINE Player's library view with Tallinn loaded: the Female Choir patch, its articulation list and keyswitches"
+    source: "Image: Julian Doe (YouTube)"
+    permission: "third-party video frame, https://www.youtube.com/watch?v=6Ud7UUvrOSU (Julian Doe), cropped to the interface, downloaded 2026-12-09; credited per image policy, removed on request"
 demos:
   - title: "Tallinn: Trailer"
     youtube_id: "-LyWpqxKEPk"
@@ -69,6 +73,14 @@ demos:
     youtube_id: "lHHy2dewiM8"
     source: "Orchestral Tools (YouTube)"
     official: true
+  - title: "Wild Location Scoring with Tallinn [REVIEW]"
+    youtube_id: "7Xnz30Kd5a0"
+    source: "Guy Michelmore (YouTube)"
+    official: false
+  - title: "Orchestral Tools Tallinn - Review/Walkthrough + Demo Breakdown \"Seraphim\""
+    youtube_id: "kdIdHjKQCE0"
+    source: "Benjamin Botkin (YouTube)"
+    official: false
 mentions:
   - outlet: Sound On Sound
     title: "Orchestral Tools Tallinn"
@@ -98,13 +110,13 @@ A sample library recorded in St Nicholas' Church (Niguliste) in Tallinn, Estonia
 - none
 
 ## Missing / to check
-- Images: none. The product page shows artwork, photos of the musicians and the church, and no SINE screenshot; the official walkthrough thumbnail shows only SINE's library tile. Third-party images not checked.
 - Last update: no changelog found; release month used.
 - Filing: one library covers choir, chamber strings and organ; filed under Voices because the choir leads the product ("Baltic voices and strings"), with strings and organ in `instrument`.
 - Co-producers: Sound On Sound names Michael Pärt and Richard Harvey as co-developers; not stated on the product page, so left out of the summary.
-- Demos: only official videos; no independent video review found in search.
 - MusicRadar review: title from search results; not read in full.
 - Used by: none found.
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Voices (choir-led library with chamber strings and organs). Facts from orchestraltools.com/tallinn (text, price, sizes, video IDs), the Sound On Sound review (Aug 2021), release dates via search results, and YouTube oEmbed.
+- 2026-12-09 images added (third-party YouTube frame from Julian Doe's patches demo) (Claude).
+- 2026-12-09 independent video demo(s) added: Guy Michelmore, Benjamin Botkin (Claude).

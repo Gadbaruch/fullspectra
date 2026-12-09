@@ -47,7 +47,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/lyra
-images: []
+images:
+  - src: /images/tools/orchestral-tools-lyra/ui-1.webp
+    alt: "SINE Player's library view with Lyra loaded: the instrument list from triple harp to hammered psalterion and the Gothic harp articulations"
+    source: "Image: The Sampleist (YouTube)"
+    permission: "third-party video frame, https://www.youtube.com/watch?v=L7vUh4Qw_28 (The Sampleist), cropped to the interface, downloaded 2026-12-09; credited per image policy, removed on request"
 demos:
   - title: "Lyra | Official Walkthrough | Narrated by Richard Harvey"
     youtube_id: "_NHpFw6JJDc"
@@ -57,6 +61,10 @@ demos:
     youtube_id: "4hyzbC7hwpY"
     source: "Orchestral Tools (YouTube)"
     official: true
+  - title: "Lyra by Orchestral Tools - Plucked beauty"
+    youtube_id: "L7vUh4Qw_28"
+    source: "The Sampleist (YouTube)"
+    official: false
 mentions:
   - outlet: The Beat Community
     title: "Orchestral Tools release Lyra for SINE Player"
@@ -82,11 +90,11 @@ A collection of eleven plucked and hammered string instruments from the classica
 - none
 
 ## Missing / to check
-- Images: none. The product page shows artwork and photos of the physical instruments, and no SINE screenshot; the walkthrough thumbnails show a harp and the title. Third-party images not checked.
 - The product page names ten instruments in its list but says 11; the Celtic harp is split into two (sustains and special articulations), which may be the eleventh.
 - Release news title and date from search results (The Beat Community); not read in full.
-- Demos: only official videos; no independent review found (released April 2026).
 - Used by: none found; the page lists film credits of Richard Harvey, which are his own, not uses of the library.
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Strings (plucked strings). Facts from orchestraltools.com/lyra (text, price, sizes, video IDs), release news via search results, and YouTube oEmbed.
+- 2026-12-09 images added (third-party YouTube frame from The Sampleist's review) (Claude).
+- 2026-12-09 independent video demo(s) added: The Sampleist (Claude).

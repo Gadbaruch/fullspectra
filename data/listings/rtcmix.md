@@ -58,7 +58,11 @@ links:
     url: https://rtcmix.org/rtcmix_
   - label: "History"
     url: https://rtcmix.org/about
-images: []
+images:
+  - src: /images/tools/rtcmix/ui-1.webp
+    alt: "RTcmixShell on macOS with a STRUM2 score in the editor and the console output below"
+    source: "Image: Neil Thornock (YouTube)"
+    permission: "third-party video frame, https://www.youtube.com/watch?v=bbamU5YUQUw (Neil Thornock), cropped to the interface, downloaded 2026-12-09; credited per image policy, removed on request"
 demos:
   - title: "uRTcmixviditut3"
     youtube_id: "8yfFbqZX-Og"
@@ -71,6 +75,10 @@ demos:
   - title: "RTcmix PVOC"
     youtube_id: "EicYjd9Nwhg"
     source: "Akihiko Matsumoto (YouTube)"
+    official: false
+  - title: "RTcmix loop counter"
+    youtube_id: "bbamU5YUQUw"
+    source: "Neil Thornock (YouTube)"
     official: false
 mentions:
   - outlet: Cycling '74
@@ -102,7 +110,6 @@ A computer-music language and real-time engine for synthesizing and processing s
 - MUSIC-N / score language → function, not a Feel
 
 ## Missing / to check
-- Images: none. rtcmix.org has no screenshots; RTcmixShell's page (cecm.indiana.edu) isn't reachable from this session. A screenshot of RTcmixShell would be the obvious image.
 - Developer name: no company; "RTcmix" used as the project name, with the development team from the AUTHORS file in the note. Needs a developers.yaml entry (kind open-source).
 - Demos: only 3 found that clearly show RTcmix (two of Brad Garton's uRTcmix tutorials for Unity, one PVOC demo). A "RTcmix Tutorial 0: Introduction" video appeared in search but failed the oEmbed check.
 - Platforms: Windows support is only through rtcmix~ and RTcmixShell; the command-line build is Unix-only.
@@ -111,3 +118,5 @@ A computer-music language and real-time engine for synthesizing and processing s
 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio languages: rtcmix.org calls it "a real-time software system for synthesizing and processing digital audio" with scores "written using the Minc language". Facts from rtcmix.org (home, about) and the GitHub README, AUTHORS and LICENSE via raw.githubusercontent.com, and YouTube oEmbed.
+- 2026-12-09 images added (third-party YouTube frame of RTcmixShell from Neil Thornock's video) (Claude).
+- 2026-12-09 independent video demo(s) added: Neil Thornock (Claude).

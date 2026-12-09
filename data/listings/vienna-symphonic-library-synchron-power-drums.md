@@ -52,7 +52,15 @@ links:
     url: https://www.vsl.co.at/instruments/synchron/power-drums
   - label: "Version history"
     url: https://www.vsl.co.at/instruments/changelogs/sy-power-drums
-images: []
+images:
+  - src: /images/tools/vienna-symphonic-library-synchron-power-drums/ui-1.webp
+    alt: "Synchron Player with the Sonor kit loaded: articulation slots and the per-mic Mix page"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official video frame, https://www.youtube.com/watch?v=JInxUeyV7hA (Vienna Symphonic Library), cropped to the interface, downloaded 2026-12-09; shows Synchron Player 1.1 at launch"
+  - src: /images/tools/vienna-symphonic-library-synchron-power-drums/ui-2.webp
+    alt: "Synchron Player with the Tama Star kit loaded: articulation slots, Perform page faders and the keyboard map"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official video frame (thumbnail), https://www.youtube.com/watch?v=JInxUeyV7hA (Vienna Symphonic Library), cropped to the interface, downloaded 2026-12-09; shows Synchron Player 1.1 at launch"
 demos:
   - title: "Synchron Power Drums Trailer"
     youtube_id: "4FoEX7dUADI"
@@ -93,7 +101,6 @@ A drum library from Vienna Symphonic Library with three complete acoustic kits r
 - none
 
 ## Missing / to check
-- Images: no official interface screenshot found. The product page's screenshot carousel shows World Percussion screens, the manual has only small (415 px) crops of the articulation slots, and the official video thumbnails show the hall and drummer. Third-party sources not checked (resellers not reachable here).
 - Release month: inferred from the introductory offer ending 5 Dec 2018 and the 17 Dec 2018 changelog fix; exact launch date not read.
 - When the loop count reached 3,500: VSL's video calls it a free library update; the changelog's 8 Oct 2019 loop addition is the likely date, not confirmed.
 - Per-drum tuning: SOS (2019) notes there is none; not re-checked against the current player.
@@ -102,3 +109,4 @@ A drum library from Vienna Symphonic Library with three complete acoustic kits r
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Drums & percussion › Drum kits (acoustic drum kits with grooves), not Real instruments › Percussion. Facts from VSL's page API for /products/synchron/power-drums (text, kit details, data sizes), the live product page (prices, 9 Dec 2026), VSL's changelog, the Sound On Sound review (June 2019) and YouTube oEmbed.
+- 2026-12-09 images added (official VSL walkthrough video frames) (Claude).
