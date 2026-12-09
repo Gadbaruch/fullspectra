@@ -21,7 +21,7 @@ last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
 differentiators:
   - text: "Searches your own library by sound: pick a sample, hum or tap, and it finds matches."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, soundly, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, soundly, splice-desktop, waves-cosmos-sample-finder]
   - text: "Runs on Linux and spots duplicates."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ A sample browser that listens to your library. It analyses every file, sorts it 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).

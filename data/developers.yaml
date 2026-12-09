@@ -3094,3 +3094,12 @@ cvssp-university-of-surrey:
   about: "Centre for Vision, Speech and Signal Processing; publishes the AudioLDM 2 weights on Hugging Face."
   checked: false
   source: https://huggingface.co/cvssp/audioldm2
+
+audio-helper-project:
+  name: Audio Helper Project
+  site: https://audiohelperproject.com/
+  kind: indie
+  size: small
+  about: "Small Mac developer behind Samplism and the Simplism player; its App Store seller is Young Ho Lee."
+  checked: false
+  source: https://apps.apple.com/us/app/samplism/id1034950576

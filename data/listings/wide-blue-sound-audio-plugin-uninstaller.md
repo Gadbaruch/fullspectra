@@ -20,11 +20,11 @@ last_update_note: "Current version 1.1.2 (product page); its release date wasn't
 added: 2026-12-08
 differentiators:
   - text: "Removes a plugin by reading its original installer receipts and reversing them, while keeping files that other installed plugins still use."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
   - text: "Does one job, uninstalling: it doesn't update, disable, back up or track licences for your plugins."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
   - text: "Lets you open a plugin's installer package to find the presets, preferences and other hidden files it put on your Mac."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
 keywords:
   - k: lightweight
     why: "A small single-purpose Mac app for removing plugins and their leftovers."
@@ -128,3 +128,4 @@ A Mac app for removing audio plugins and everything they installed. In Uninstall
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Plugin managers: the developer lists it under Utilities and calls it "the missing plugin uninstaller for Mac". Facts from widebluesound.com (product and about pages); mentions and dates from search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).

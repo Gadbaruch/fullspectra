@@ -20,7 +20,7 @@ last_update_note: "Version history not reachable from this session; the product 
 added: 2026-12-08
 differentiators:
   - text: "Manages only Native Instruments' own products: it doesn't scan, update or track plugins from any other maker."
-    vs: &peers [midifex-plugoff, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, wide-blue-sound-audio-plugin-uninstaller]
+    vs: &peers [midifex-plugoff, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Free, but only works online and signed in to a Native Instruments account, which it uses to activate each product."
     vs: *peers
   - text: "Also installs and keeps up to date the products in NI subscriptions such as Komplete Now, from one Subscriptions tab."
@@ -133,3 +133,4 @@ Native Instruments' free installer and licence manager for its own software. You
 
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Plugin managers: NI calls it an "administration tool for music creation software" for downloading, activating and updating its products. Differentiator says plainly that it only manages NI's own products.
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).

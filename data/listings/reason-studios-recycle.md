@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [staple]
 differentiators:
   - text: "Slices loops at their transients and saves them as REX files that play back at any tempo without time-stretching."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, sononym, soundly, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, samplism, sononym, soundly, splice-desktop, waves-cosmos-sample-finder]
   - text: "Works on one loop at a time, with its own transient shaper, EQ, envelope and tail stretch."
     vs: *peers
   - text: "The loop-slicing tool from 1994, updated in 2025 for current Macs and PCs and given away free."
@@ -119,3 +119,4 @@ A loop slicer: ReCycle finds the transients in a drum or groove loop, cuts it in
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Sample management: it slices loops into REX files for other tools to play.
 - 2026-12-08 differentiators re-checked against new shelf peers (adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, soundly, splice-desktop, waves-cosmos-sample-finder) after merging main; still hold (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
