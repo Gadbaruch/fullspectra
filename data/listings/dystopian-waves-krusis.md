@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [generative]
 differentiators:
   - text: "20 genre-based groove generators, from trap, drill and boom bap to house, techno, drum & bass, UK garage, funk, jazz and synthwave."
-    vs: &peers [fugue-machine-rubato, landr-composer, scaler-music-scaler-3, stochas, xfer-cthulhu, audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, w-a-production-instachord-2]
+    vs: &peers [fugue-machine-rubato, landr-composer, scaler-music-scaler-3, stochas, xfer-cthulhu, audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, w-a-production-instachord-2, pitch-innovations-fluid-chords-2]
   - text: "Density, complexity, syncopation and mutation controls, eight fill types, and tools to blend, transition and cross patterns."
     vs: *peers
   - text: "A built-in 24-voice drum sampler and piano roll, with MIDI drag-and-drop export and real-time MIDI output."
@@ -88,3 +88,4 @@ An algorithmic drum and rhythm generator with 20 genre engines, from trap and bo
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under MIDI tools: a MIDI drum pattern generator.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, w-a-production-instachord-2) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).

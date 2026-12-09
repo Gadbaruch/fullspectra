@@ -31,7 +31,7 @@ keywords:
     why: "Built to be played, including a kit patch for pad controllers and electronic drums."
 differentiators:
   - text: "A composer's own drum collection: Tom Holkenborg's kits, surdos, tupans and Yamaha Custom drums, as heard on his film scores."
-    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, ample-percussion-cloudrum, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso]
+    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, ample-percussion-cloudrum, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Up to 100 dynamic layers per instrument, spread across the keyboard from very quiet to very loud, so you play dynamics by choosing keys."
     vs: *peers
   - text: "Includes a kit patch laid out for pad controllers and e-drums such as MPC and Maschine, and Quad Toms patches with four kits playing at once."
@@ -135,3 +135,4 @@ Film composer Tom Holkenborg's personal drum collection, sampled for Orchestral 
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Real instruments › Percussion: a sampled library of real drums ("Tom's own drum kits, plus surdos, tupans, and Yamaha Custom drums"), cinematic ensemble percussion rather than a drum-kit instrument. Facts from orchestraltools.com (product page incl. SINE specs and €299 price), search results (SOS, MusicRadar, KVR) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

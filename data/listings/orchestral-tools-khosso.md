@@ -29,7 +29,7 @@ keywords:
     why: "Sampled acoustic balafon, dholak and gamelan with up to 15 articulations and 3 mic positions."
 differentiators:
   - text: "Focuses on buzzing, rattling sounds: balafon, dholak and gamelan alongside prepared drums and cymbals."
-    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Adds processed patches made from the recordings: 4 pads, 5 plucks, 1 bass and 3 percussion instruments."
     vs: *peers
   - text: "A €49 Creative Soundpack with 6 single instruments (10 GB), much smaller than Orchestral Tools' Berlin Percussion."
@@ -96,3 +96,4 @@ A small percussion library from Orchestral Tools built around the buzzing sound 
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Real instruments / Percussion: Orchestral Tools sells it as "natural distorted percussion" sampled from acoustic instruments. Facts from orchestraltools.com/khosso; demos checked with YouTube oEmbed; 1 official video-frame image.
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

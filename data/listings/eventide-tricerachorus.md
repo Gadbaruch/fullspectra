@@ -20,7 +20,7 @@ last_update_note: "Plugin since 2020; a dot9 pedal version followed in Oct 2021"
 added: 2026-12-09
 differentiators:
   - text: "A bucket-brigade tri-chorus, after the 1970s string-machine and stompbox choruses, combined with Eventide's micro-pitch detuning."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, crql-uzu]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, crql-uzu, sync-audio-megamod]
   - text: "Separate depth for left, centre and right voices, plus an envelope that changes the mix or rate with your playing."
     vs: *peers
   - text: "Swirl and HotSwitch for live tweaks; the UI is built for performance."
@@ -100,3 +100,4 @@ A chorus after the tri-chorus units and stompboxes of the 1970s and early 80s: t
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Modulation: a tri-chorus.
 - 2026-12-09 differentiators re-checked against new shelf peer `crql-uzu` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

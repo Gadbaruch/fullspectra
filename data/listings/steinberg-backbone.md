@@ -29,7 +29,7 @@ keywords:
     why: "Steinberg pitches it for 'cinematic hits, rises and swooshes' as well as drums."
 differentiators:
   - text: "Builds one drum sound at a time from up to eight layers and exports it as audio, rather than playing a full kit or sequencing beats."
-    vs: &peers [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen]
+    vs: &peers [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
   - text: "Decompose splits a sample into tonal and noise layers, and Resynth turns it into a spectral version you can speed up 800 times, slow down or freeze."
     vs: *peers
   - text: "DrumGAN, a neural network from Sony CSL, generates new kicks, snares and cymbals or variations of a loaded sample."
@@ -135,3 +135,4 @@ A drum designer from Steinberg for making single hits rather than whole kits. Yo
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: Steinberg calls it a "drum designer" for "single kicks, snares, hi-hats" that layers and re-synthesizes your samples. Tagged ai for the DrumGAN generator described on the page. Facts from steinberg.net (product page text), search results (SOS, MusicTech, Tape Op, Rekkerd, Synthtopia, KVR) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).

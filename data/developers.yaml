@@ -3506,3 +3506,131 @@ devious-machines:
   checked: false
   source: https://www.deviousmachines.com/
 
+antares:
+  name: Antares
+  site: https://www.antarestech.com/
+  kind: company
+  about: Maker of Auto-Tune and other vocal plugins, now sold under the AutoTune brand.
+  checked: false
+  source: https://www.antarestech.com/
+
+antelope-audio:
+  name: Antelope Audio
+  site: https://en.antelopeaudio.com/
+  kind: company
+  based: Sofia, Bulgaria
+  about: Maker of audio interfaces, clocks and modelled effects that run natively or on its Synergy Core hardware.
+  checked: false
+  source: https://en.antelopeaudio.com/
+
+nugen-audio:
+  name: NUGEN Audio
+  site: https://nugenaudio.com/
+  kind: company
+  based: Leeds, UK
+  about: Maker of loudness metering, mixing and immersive-audio plugins.
+  checked: false
+  source: https://nugenaudio.com/
+
+sync-audio:
+  name: Sync Audio
+  site: https://syncaudio.io/
+  kind: indie
+  about: Plugin maker behind the free MegaMod modulation host and Fractiv.
+  checked: false
+  source: https://syncaudio.io/
+
+techivation:
+  name: Techivation
+  site: https://techivation.com/
+  kind: company
+  about: Maker of mixing plugins including T-De-Esser, M-Clarity and AI-Loudener.
+  checked: false
+  source: https://techivation.com/
+
+wavesfactory:
+  name: Wavesfactory
+  site: https://www.wavesfactory.com/
+  kind: indie
+  based: Spain
+  about: Maker of Trackspacer, Quantum and other mixing plugins, plus Kontakt libraries.
+  checked: false
+  source: https://www.wavesfactory.com/
+
+slate-digital:
+  name: Slate Digital
+  site: https://slatedigital.com/
+  kind: company
+  about: Plugin company known for console and tape emulations and the Complete Access subscription.
+  checked: false
+  source: https://slatedigital.com/
+
+modeaudio:
+  name: ModeAudio
+  site: https://modeaudio.com/
+  kind: company
+  about: UK maker of sample packs, synth presets and the Airspace plugin.
+  checked: false
+  source: https://modeaudio.com/
+
+tone-empire:
+  name: Tone Empire
+  site: https://tone-empire.com/
+  kind: company
+  about: Maker of analog-modelled compressors, preamps and saturation plugins.
+  checked: false
+  source: https://tone-empire.com/
+
+lewitt:
+  name: LEWITT
+  site: https://www.lewitt-audio.com/
+  kind: company
+  based: Vienna, Austria
+  about: Microphone maker that also makes the Space Replicator headphone-monitoring plugin.
+  checked: false
+  source: https://www.lewitt-audio.com/
+
+fiedler-audio:
+  name: Fiedler Audio
+  site: https://fiedler-audio.com/
+  kind: company
+  based: Germany
+  about: Developer of the Dolby Atmos Composer and other immersive and mastering tools.
+  checked: false
+  source: https://fiedler-audio.com/
+
+pitch-innovations:
+  name: Pitch Innovations
+  site: https://www.pitchinnovations.com/
+  kind: company
+  about: Maker of chord and pitch-bending MIDI plugins, including Fluid Chords and Fluid Pitch.
+  checked: false
+  source: https://www.pitchinnovations.com/
+
+
+
+beat-games:
+  name: Beat Games
+  site: https://beatsaber.com/
+  kind: company
+  based: Prague, Czech Republic
+  about: Studio behind Beat Saber, owned by Meta since 2019.
+  checked: false
+  source: https://beatsaber.com/
+
+drool:
+  name: Drool
+  site: https://thumpergame.com/
+  kind: indie
+  size: small
+  about: Small studio (Marc Flury and Brian Gibson) behind Thumper.
+  checked: false
+  source: https://thumpergame.com/
+
+lyra:
+  name: Lyra
+  site: https://lyravr.com/
+  kind: indie
+  about: Studio behind LyraVR, a VR music-making app.
+  checked: false
+  source: https://lyravr.com/

@@ -22,7 +22,7 @@ last_update_note: "Released 4 April 2024 with an introductory offer until 1 May 
 added: 2026-12-09
 differentiators:
   - text: "Covers three regional ensembles rather than an orchestral section: West Africa (djembes, sabar, talking drums), the Middle East (daf, darabuka, tombak) and Brazil (surdos, cuíca, pandeiro)."
-    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, klevgrand-speldosa, orchestral-tools-khosso]
+    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Over 500 MIDI loops of traditional grooves played by Ibou Ba, Hamidreza Ojaghi and Luis Ribeiro, per instrument and for whole ensembles set up as Vienna Ensemble projects."
     vs: *peers
   - text: "Its Standard Library is a 3 GB download with three close-mic options (condenser, tube, dynamic); the room and surround mics come only with the Full Library."
@@ -110,3 +110,4 @@ A world percussion library from Vienna Symphonic Library with 29 instruments fro
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Percussion next to VSL's Synchron Percussion I–III. Facts from VSL's page API for /products/synchron/world-percussion and the manual page (text, screenshots), the live product page (prices, 9 Dec 2026), Sound On Sound and Rekkerd launch news (4 Apr 2024) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "PanShaper 4 arrived with ShaperBox 3"
 added: 2026-12-08
 differentiators:
   - text: "Draw panning curves for lows, mids and highs separately, synced to the beat or triggered by MIDI or audio."
-    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine, polyverse-wider]
+    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "Blends normal panning with Haas panning, up to Doppler-like effects."
     vs: *peers
   - text: "Envelope followers pan harder as the sound gets louder; a vectorscope shows the stereo image."
@@ -91,3 +91,4 @@ An autopanner you draw: separate panning curves for lows, mids and highs, synced
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Stereo imaging: multiband autopanning.
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

@@ -20,11 +20,11 @@ last_update_note: "iPad version 5.0.2083, released hours before this listing was
 added: 2026-12-08
 differentiators:
   - text: "Scores you on a real instrument, a MIDI keyboard, a pad controller or a drum kit, rather than on a screen or game controller."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
   - text: "Its lessons follow a structured learning path for drums, keys and finger drumming, with song lessons from popular tracks."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
   - text: "Sold as a subscription, with monthly or yearly plans after a 7-day free trial, unlike most games on this shelf."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
 keywords:
   - k: educational
     why: "A practice app with thousands of lessons covering rhythms, chords, melodies and rudiments."
@@ -160,3 +160,4 @@ A practice app that teaches drums, keys and finger drumming on your own instrume
 - 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).

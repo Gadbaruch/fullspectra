@@ -27,7 +27,7 @@ keywords:
     why: "Distorts by locking spectral phases rather than by waveshaping or clipping, with a phase-smearing mode for reverbs and drums."
 differentiators:
   - text: "Distorts by locking the phases of the spectrum to a saw or square shape, rather than by granulating or filtering it."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, bleass-granulizer]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, bleass-granulizer, imaginando-grfx]
   - text: "A free download with no account, with Linux VST3 and CLAP builds as well as Mac and Windows."
     vs: *peers
   - text: "Its main dial also has a diffusion mode that smears phases, for softening reverbs and drums."
@@ -112,3 +112,4 @@ A free spectral phase-locking effect. It works on the audio's spectrum and locks
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Spectral & granular: CRQL calls it "a spectral device" for "spectral phase-locking". Saturation & distortion is the alternative (several reviewers call it distortion). Image is a frame from the official product video on crql.works.
 - 2026-12-09 differentiators re-checked against new shelf peer `bleass-granulizer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).

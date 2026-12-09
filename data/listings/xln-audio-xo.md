@@ -19,11 +19,11 @@ last_update_note: "1.8.10 on 7 Aug 2026 (XLN release notes)."
 added: 2026-12-08
 differentiators:
   - text: Scans all your drum samples and lays them out on a map by sound similarity, so you browse by clicking near a sound you like.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
   - text: Its sequencer shapes a beat's feel with an Accentuator, groove templates and Nudge timing controls.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
   - text: Comes with 8,700+ one-shots and 240+ beat presets, and exports beats as audio stems or MIDI.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
 keywords:
   - k: visual
     why: "Samples appear as dots on a coloured map grouped by how they sound."
@@ -120,3 +120,4 @@ none
 - 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).

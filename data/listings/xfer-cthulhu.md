@@ -20,7 +20,7 @@ last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = firs
 added: 2026-12-07
 differentiators:
   - text: "A chord memoriser plus an eight-lane pattern arpeggiator."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2]
+    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, pitch-innovations-fluid-chords-2]
   - text: "Feed it one note for a progression, or a chord for a riff."
     vs: *peers
 keywords:
@@ -118,3 +118,4 @@ A MIDI plug-in with two halves: a chord memoriser that plays full chords from si
 - 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).

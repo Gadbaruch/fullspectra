@@ -20,7 +20,7 @@ last_update_note: "v1.230 new GUI with delay-line display (BPB, Jun 2021); freew
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin here."
-    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, sonnox-voxdoubler, klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper, photondsp-3d-wideengine, polyverse-wider]
+    vs: &peers [brainworx-bx-stereomaker, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, sonnox-voxdoubler, klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "A chorus-style 'dimension' effect rather than mid/side tricks."
     vs: *peers
 keywords:
@@ -113,3 +113,4 @@ A free stereo widener built on a chorus-style "dimension" effect rather than mid
 - 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

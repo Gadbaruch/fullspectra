@@ -20,7 +20,7 @@ last_update_note: "Released at NAMM, Jan 2019"
 added: 2026-12-09
 differentiators:
   - text: "Modelled on Eventide's 1972 Instant Phaser, the first studio phaser, made to imitate tape flanging."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, crql-uzu]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, crql-uzu, sync-audio-megamod]
   - text: "An Age knob adds component drift and leakage; Shallow, Deep and Wide set how many phase stages are used."
     vs: *peers
   - text: "Oscillator, envelope follower and sidechain can drive the sweep together."
@@ -100,3 +100,4 @@ A model of the 1972 Instant Phaser, the first studio phaser, built to fake tape 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Modulation: a phaser.
 - 2026-12-09 differentiators re-checked against new shelf peer `crql-uzu` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

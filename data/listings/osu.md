@@ -29,7 +29,7 @@ keywords:
     why: "Played with mouse, tablet, keyboard or touch, depending on the mode."
 differentiators:
   - text: "Free with nothing to buy for gameplay; optional osu!supporter tags fund the servers and licensed music."
-    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
   - text: "Its song library is beatmaps made and ranked by players, with licensed tracks from its Featured Artist programme."
     vs: *peers
   - text: "Four modes share the beatmaps: osu! (aim and click), taiko (drum), catch and the piano-style mania; lazer adds custom rulesets."
@@ -123,3 +123,4 @@ A free rhythm game for computers and phones. You hit circles, follow sliders and
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Music games: osu! calls itself a "free-to-win rhythm game". Facts from osu.ppy.sh (home, download, support, wiki pages on game modes, history and lazer) and the ppy/osu README; demos checked with YouTube oEmbed; 2 official images.
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).

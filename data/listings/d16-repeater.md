@@ -20,7 +20,7 @@ last_update_note: "Made with Slate Digital, released 2016"
 added: 2026-12-09
 differentiators:
   - text: "23 modelled delay units in one plugin, from oil cans, tape and plates to vintage digital delays."
-    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, klevgrand-parrot]
   - text: "Two delay lines with their own time, feedback, filters, color, panning and mix."
     vs: *peers
   - text: "Made together with Slate Digital."
@@ -80,3 +80,4 @@ A delay with 23 modelled units inside, from oil cans and tape echoes to plates a
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a multi-model delay.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).

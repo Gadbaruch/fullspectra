@@ -29,7 +29,7 @@ keywords:
     why: "Recorded in situ at Teldex Studios in Berlin with up to seven mic positions."
 differentiators:
   - text: "Sold as ready-made sections: a2 flutes, oboes, clarinets and bassoons, plus two mixed groups of flutes and piccolo, one with clarinets added."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute]
   - text: "Shares most of its articulation list with Berlin Woodwinds, so parts can be copied between the soloists and the ensembles."
     vs: *peers
   - text: "Performance articulations morph between attack options inside legato and switch between vibrato and non-vibrato playing on the fly."
@@ -99,3 +99,4 @@ A woodwind-section library in Orchestral Tools' Berlin Series, for the free SINE
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Real instruments › Winds: product page calls it "flagship woodwind ensembles", recorded in situ at Teldex. Facts from orchestraltools.com (product page incl. SINE specs and €299 price), search results (VI-Control thread) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).

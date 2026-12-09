@@ -28,7 +28,7 @@ keywords:
     why: "Sampled from a real steel tongue drum with open, muted and release articulations."
 differentiators:
   - text: "A free instrument devoted to one tuned steel tongue drum with a three-octave range, rather than a percussion collection."
-    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, orchestral-tools-tom-holkenborgs-percussion, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso]
+    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, orchestral-tools-tom-holkenborgs-percussion, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Its Cycle x3 option stretches each note's round robin from 4 to 12 samples, and Double plays different samples on the left and right channels."
     vs: *peers
   - text: "Has had no update since its 2017 v1.01 release; its Mac requirements still name Intel Macs and OS X 10.7."
@@ -133,3 +133,4 @@ A free sampled steel tongue drum from Ample Sound, the makers of Ample Guitar. I
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Real instruments › Percussion: the developer calls it "a unique and relaxing Steel Tongue Drum with a range of 3 octaves", sampled with two mic positions. Facts from amplesound.net (product, downloads and about pages, Cloudrum manual PDF) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Released Nov 2024; reviewed Feb 2025"
 added: 2026-12-09
 differentiators:
   - text: "A tape-style delay with adaptive unmasking: it ducks the echoes where they would clash with the dry sound."
-    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, klevgrand-parrot]
   - text: "Beat-synced or free time, ping-pong and reverse modes, pitch drift and width."
     vs: *peers
   - text: "Part of iZotope's low-cost Catalyst series of one-job plugins."
@@ -95,3 +95,4 @@ A tape-style delay that keeps its echoes from muddying the mix: it listens to th
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a tape-style delay with unmasking.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).

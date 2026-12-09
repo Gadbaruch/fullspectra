@@ -29,7 +29,7 @@ keywords:
     why: "Exposes the resynthesis itself: wavetable choice, partial shifting and transposition, phase-locking (LOCD) and smoothing, per mid and side."
 differentiators:
   - text: "An additive resynthesis effect: it rebuilds the input with up to 1024 wavetable oscillators, and you can load your own wavetable for them to use."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, bleass-granulizer]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, bleass-granulizer, imaginando-grfx]
   - text: "Replaces a dry/wet knob with an XY pad that morphs between the signal's cepstral envelope and its phase information."
     vs: *peers
   - text: "Runs on Linux as VST3 and CLAP as well as on Mac and Windows, with a 7-day trial and a £33 price."
@@ -118,3 +118,4 @@ An additive resynthesis effect plugin. It analyses incoming audio and rebuilds i
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Spectral & granular: CRQL calls it "an additive resynthesis EFFECT" that "re-constructs input audio with a wavetable-powered oscillator bank". Image is a frame from the official product video on crql.works.
 - 2026-12-09 differentiators re-checked against new shelf peer `bleass-granulizer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).

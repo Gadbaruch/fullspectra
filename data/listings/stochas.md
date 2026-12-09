@@ -21,7 +21,7 @@ last_update_note: "v1.4.0 (GitHub, 19 Nov 2026): chain dialog, mono-mode weights
 added: 2026-12-07
 differentiators:
   - text: "Every note has a probability for whether, when and how it plays."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu]
+    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2]
   - text: "Free and open source, with four layers for polyrhythms."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A free, open-source step sequencer where every note can have a probability: whet
 - 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).

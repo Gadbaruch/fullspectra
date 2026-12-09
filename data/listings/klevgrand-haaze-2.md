@@ -20,7 +20,7 @@ last_update_note: "Version 2 of the 2016 Haaze; exact v2 date not shown"
 added: 2026-12-08
 differentiators:
   - text: "Splits audio into 16 bands and delays left or right on each, using the Haas effect to place sound more naturally than panning."
-    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, cableguys-panshaper, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine, polyverse-wider]
+    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, cableguys-panshaper, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "Per-band pan, mid-side width and gain modes, with a draw tool for the curve."
     vs: *peers
   - text: "Width and level meters per band; keeps good mono compatibility."
@@ -96,3 +96,4 @@ A stereo tool that places sound by delaying the left or right channel by tiny am
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Stereo imaging: Haas-based placement and widening.
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

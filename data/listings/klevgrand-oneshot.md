@@ -20,7 +20,7 @@ last_update_note: "OneShot2 (Motion engine) released March 2026, per Klevgrand's
 added: 2026-12-08
 differentiators:
   - text: "Multi-sampled drum kits with velocity layers, round robins and humanize controls, focused on realistic dynamics."
-    vs: &peers [gforce-icondrum, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen]
+    vs: &peers [gforce-icondrum, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
   - text: "OneShot2's Motion engine plays timed phrases such as cymbal swells, shaker patterns and brush strokes."
     vs: *peers
   - text: "Drop in your own samples to make them playable; each slot has its own mixer channel and multi-output routing."
@@ -97,3 +97,4 @@ A drum sampler from Klevgrand built for realistic single hits: multi-sampled kit
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum samplers: a sampled drum instrument.
 - 2026-12-08 differentiators re-checked against new shelf peers (decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).

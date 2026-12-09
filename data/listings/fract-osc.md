@@ -27,11 +27,11 @@ keywords:
     why: "Neon, TRON-inspired abstract worlds with an ambient electronic score."
 differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -146,3 +146,4 @@ A first-person puzzle and exploration game set in an abandoned world built on so
 - 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).

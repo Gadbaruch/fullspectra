@@ -20,7 +20,7 @@ last_update_note: "Released Jun 2021"
 added: 2026-12-09
 differentiators:
   - text: "A granular effect that slices incoming audio into grains, with a random-amount dial beside every control."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, crql-locd, crql-resynth]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, crql-locd, crql-resynth, imaginando-grfx]
   - text: "Four audio inputs that can be mixed as grain sources."
     vs: *peers
   - text: "Grains shown in a 3D view; tuning to scales and chords."
@@ -91,3 +91,4 @@ A granular effect that chops incoming sound into small grains and scatters them,
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Spectral & granular: a granular effect.
 - 2026-12-09 differentiators re-checked against new shelf peers `crql-locd`, `crql-resynth` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).

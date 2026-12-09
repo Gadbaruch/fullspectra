@@ -21,7 +21,7 @@ added: 2026-12-08
 instrument: [mallets]
 differentiators:
   - text: "The music box sound of Wintergatan's Martin Molin, sampled through an acoustic guitar body as a resonator."
-    vs: &peers []
+    vs: &peers [ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Four models: Modern, Vintage, Antique and Eternal, which plays reversed."
     vs: *peers
   - text: "Two room simulations, an algorithmic reverb and a damper for shorter notes."
@@ -99,3 +99,4 @@ A music box instrument made with Martin Molin of Wintergatan, who sampled his mu
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Percussion: a sampled music box.
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
