@@ -51,5 +51,9 @@ fix (`audit: links (…)`, `audit: facts (…)`, `audit: taxonomy (…)`).
    the site doesn't churn; note further ideas in the log under **For Gad**.
 
 ## Report
+First `npm run usage -- --log`: it adds yesterday's visitors (Milan day) to today's log as its own
+`## <time> visitors — …` section, counts only (the log is public). Commit it with the audit's report.
+Don't run it in other tasks; it skips a day already logged.
+
 `## <time> audit — build ok/fixed, L links fixed, F facts updated, C critic errors in 8 reviewed, T taxonomy changes`, then one
 line per change.
