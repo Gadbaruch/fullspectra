@@ -8086,10 +8086,9 @@
     "https://store.steampowered.com/app/1001160/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "not released on Steam yet"
   },
   {
    "name": "Crescendo",
@@ -8100,10 +8099,9 @@
     "https://store.steampowered.com/app/1035180/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "nch-crescendo"
   },
   {
    "name": "foreverloops BEATS",
@@ -8114,10 +8112,9 @@
     "https://store.steampowered.com/app/1046610/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "foreverloops-beats"
   },
   {
    "name": "WEJAM",
@@ -8128,10 +8125,9 @@
     "https://store.steampowered.com/app/1094110/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "wejam"
   },
   {
    "name": "SoundTriggersVR",
@@ -8142,10 +8138,9 @@
     "https://store.steampowered.com/app/1148250/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "no developer presence; cannot verify a usable product"
   },
   {
    "name": "Mazetools Mutant",
@@ -8156,10 +8151,9 @@
     "https://store.steampowered.com/app/1174980/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mazetools-mutant"
   },
   {
    "name": "MixPad",
@@ -8170,10 +8164,9 @@
     "https://store.steampowered.com/app/1176140/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "nch-software-mixpad"
   },
   {
    "name": "DanielX.net Paint Composer",
@@ -8184,10 +8177,9 @@
     "https://store.steampowered.com/app/1208550/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "danielx-paint-composer"
   },
   {
    "name": "SOUND FORGE Audio Studio 14",
@@ -8198,10 +8190,9 @@
     "https://store.steampowered.com/app/1228510/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "no longer sold by the developer (Boris FX sells only Sound Forge 2026)"
   },
   {
    "name": "I Can't Believe It's Not Music!",
@@ -8212,10 +8203,9 @@
     "https://store.steampowered.com/app/1279020/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "wholetone-games-i-cant-believe-its-not-music"
   },
   {
    "name": "Mix Universe",
@@ -8226,10 +8216,9 @@
     "https://store.steampowered.com/app/1654810/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mix-universe"
   },
   {
    "name": "Woodrow the Old Piano",
@@ -8240,10 +8229,9 @@
     "https://store.steampowered.com/app/1667090/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "woodrow-the-old-piano"
   },
   {
    "name": "Manhattan",
@@ -8254,10 +8242,9 @@
     "https://store.steampowered.com/app/1766320/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "nash-audio-manhattan"
   },
   {
    "name": "MuGen - The Music Generator",
@@ -8268,10 +8255,9 @@
     "https://store.steampowered.com/app/1806340/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "koding-nights-mugen"
   },
   {
    "name": "1BITDRAGON",
@@ -8282,10 +8268,9 @@
     "https://store.steampowered.com/app/1864790/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "1bitdragon"
   },
   {
    "name": "OZ Chord Player",
@@ -8296,10 +8281,9 @@
     "https://store.steampowered.com/app/1949650/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "oz-chord-player"
   },
   {
    "name": "KORG Gadget VR",
@@ -8310,10 +8294,9 @@
     "https://store.steampowered.com/app/2298070/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "korg-gadget-vr"
   },
   {
    "name": "Ohm Studio",
@@ -8324,10 +8307,9 @@
     "https://store.steampowered.com/app/241660/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead: app access ended 31 Dec 2020"
   },
   {
    "name": "SFXEngine",
@@ -8338,10 +8320,9 @@
     "https://store.steampowered.com/app/2438590/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "sfxengine"
   },
   {
    "name": "FantasySynth - GrooveBox",
@@ -8352,10 +8333,9 @@
     "https://store.steampowered.com/app/2490830/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "fantasysynth"
   },
   {
    "name": "MUKKE: Music Machine",
@@ -8366,10 +8346,9 @@
     "https://store.steampowered.com/app/2579440/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mukke-music-machine"
   },
   {
    "name": "Odesi Music Composition",
@@ -8380,10 +8359,9 @@
     "https://store.steampowered.com/app/260990/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mixed-in-key-odesi"
   },
   {
    "name": "Liquid Rhythm",
@@ -8394,10 +8372,9 @@
     "https://store.steampowered.com/app/262610/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead: WaveDNA's store offline since Mar 2026, needs Java 1.6"
   },
   {
    "name": "Ohmicide",
@@ -8408,10 +8385,9 @@
     "https://store.steampowered.com/app/279280/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "ohm-force-ohmicide-s"
   },
   {
    "name": "picoSYNTH",
@@ -8422,10 +8398,9 @@
     "https://store.steampowered.com/app/2949300/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "picosynth"
   },
   {
    "name": "Cosmic DJ",
@@ -8436,10 +8411,9 @@
     "https://store.steampowered.com/app/297110/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "cosmic-dj"
   },
   {
    "name": "10 Second Mixtape",
@@ -8450,10 +8424,9 @@
     "https://store.steampowered.com/app/3046540/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "10-second-mixtape"
   },
   {
    "name": "Sound Blocks",
@@ -8464,10 +8437,9 @@
     "https://store.steampowered.com/app/3431440/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "sound-blocks"
   },
   {
    "name": "Rytmik Ultimate",
@@ -8478,10 +8450,9 @@
     "https://store.steampowered.com/app/375840/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "rytmik-studio"
   },
   {
    "name": "Rytmik Studio",
@@ -8492,10 +8463,9 @@
     "https://store.steampowered.com/app/657280/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "rytmik-studio"
   },
   {
    "name": "Rytmik Lite Chiptune Synthesizer",
@@ -8506,10 +8476,9 @@
     "https://store.steampowered.com/app/432330/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "rytmik-studio"
   },
   {
    "name": "DvDrum, Ultimate Drum Simulator!",
@@ -8520,10 +8489,9 @@
     "https://store.steampowered.com/app/385130/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "dvdrum"
   },
   {
    "name": "BITCRUSHER-FX",
@@ -8534,10 +8502,9 @@
     "https://store.steampowered.com/app/4237790/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "isocube-bitcrusher-fx"
   },
   {
    "name": "Hexen - Modular Synthesizer",
@@ -8548,10 +8515,9 @@
     "https://store.steampowered.com/app/4255900/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "silicon-droid-hexen"
   },
   {
    "name": "Cassette Tape Bouncer",
@@ -8562,10 +8528,9 @@
     "https://store.steampowered.com/app/4399790/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "isocube-cassette-tape-bouncer"
   },
   {
    "name": "The Music Room",
@@ -8576,10 +8541,9 @@
     "https://store.steampowered.com/app/431030/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead: no update since 2017, domain now redirects elsewhere"
   },
   {
    "name": "Tombé Drums VR",
@@ -8590,10 +8554,9 @@
     "https://store.steampowered.com/app/632620/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead (Music Room family), no official page"
   },
   {
    "name": "Rumpus",
@@ -8604,10 +8567,9 @@
     "https://store.steampowered.com/app/458200/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead: no updates since 2016, site gone"
   },
   {
    "name": "Triangles",
@@ -8618,10 +8580,9 @@
     "https://store.steampowered.com/app/4594920/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "detune-triangles"
   },
   {
    "name": "NeuralBeat Studio",
@@ -8632,10 +8593,9 @@
     "https://store.steampowered.com/app/4603410/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "isolated-frame-neuralbeat-studio"
   },
   {
    "name": "TinyChip Workstation",
@@ -8646,10 +8606,9 @@
     "https://store.steampowered.com/app/4661420/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "tinychip-workstation"
   },
   {
    "name": "Garage Drummer VR",
@@ -8660,10 +8619,9 @@
     "https://store.steampowered.com/app/467890/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "abandoned Early Access, developer site offline"
   },
   {
    "name": "Craft Forge SYNTH",
@@ -8674,10 +8632,9 @@
     "https://store.steampowered.com/app/4769480/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "craft-forge-synth"
   },
   {
    "name": "ABC Music Maker",
@@ -8688,10 +8645,9 @@
     "https://store.steampowered.com/app/4801960/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "abc-music-maker"
   },
   {
    "name": "Photosounder",
@@ -8702,10 +8658,9 @@
     "https://store.steampowered.com/app/4923680/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "photosounder"
   },
   {
    "name": "Melody Explorer",
@@ -8716,10 +8671,9 @@
     "https://store.steampowered.com/app/4939510/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "tranczmeq-melody-explorer"
   },
   {
    "name": "GrooveDeck",
@@ -8730,10 +8684,9 @@
     "https://store.steampowered.com/app/4940260/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "groovedeck"
   },
   {
    "name": "Chunk DAW",
@@ -8757,10 +8710,9 @@
     "https://store.steampowered.com/app/5011870/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "part-time-monkey-ballad"
   },
   {
    "name": "Oktopus Synthesizer Standalone",
@@ -8771,10 +8723,9 @@
     "https://store.steampowered.com/app/5024220/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "tatreal-oktopus"
   },
   {
    "name": "HyperION DAW",
@@ -8785,10 +8736,9 @@
     "https://store.steampowered.com/app/5024590/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "hyperion-daw"
   },
   {
    "name": "PokeTrack",
@@ -8799,10 +8749,9 @@
     "https://store.steampowered.com/app/5043200/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "poketrack"
   },
   {
    "name": "Rippusion",
@@ -8813,10 +8762,9 @@
     "https://store.steampowered.com/app/5065060/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "jsm-digital-engineering-rippusion"
   },
   {
    "name": "MusiCo:3 | Code for Music",
@@ -8827,10 +8775,9 @@
     "https://store.steampowered.com/app/5067350/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "musico-3"
   },
   {
    "name": "RXB Workstation",
@@ -8841,10 +8788,9 @@
     "https://store.steampowered.com/app/5157640/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "rxb-workstation"
   },
   {
    "name": "Resonance",
@@ -8855,10 +8801,9 @@
     "https://store.steampowered.com/app/5209950/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "detilium-resonance"
   },
   {
    "name": "MPE Keys",
@@ -8869,10 +8814,9 @@
     "https://store.steampowered.com/app/5216600/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mpe-keys"
   },
   {
    "name": "TrackCrafter",
@@ -8883,10 +8827,9 @@
     "https://store.steampowered.com/app/5352130/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "trackcrafter"
   },
   {
    "name": "Chipforge",
@@ -8897,10 +8840,9 @@
     "https://store.steampowered.com/app/5438700/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "chipforge"
   },
   {
    "name": "Mega 2612 Sound Former",
@@ -8911,10 +8853,9 @@
     "https://store.steampowered.com/app/5678970/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "not released yet (coming December 2026)"
   },
   {
    "name": "Vinyl Reality - DJ in VR",
@@ -8925,10 +8866,9 @@
     "https://store.steampowered.com/app/642770/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "vinyl-reality"
   },
   {
    "name": "MuX",
@@ -8939,10 +8879,9 @@
     "https://store.steampowered.com/app/673970/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "discontinued 2021, moved to PatchWorld (listed)"
   },
   {
    "name": "Mazetools Soniface Lab",
@@ -8953,10 +8892,9 @@
     "https://store.steampowered.com/app/766300/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "mazetools-soniface"
   },
   {
    "name": "Limouzik",
@@ -8967,10 +8905,9 @@
     "https://store.steampowered.com/app/864760/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "dead: no update since 2019, site empty"
   },
   {
    "name": "Samplitude Music Studio 2019",
@@ -8981,10 +8918,9 @@
     "https://store.steampowered.com/app/868400/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "boris-fx-music-studio"
   },
   {
    "name": "Symphonics: Make Music in VR",
@@ -8995,10 +8931,9 @@
     "https://store.steampowered.com/app/896350/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "reason": "abandoned since 2018"
   },
   {
    "name": "Tranzient",
@@ -9009,10 +8944,9 @@
     "https://store.steampowered.com/app/903910/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "tranzient"
   },
   {
    "name": "CLAVIER-36",
@@ -9023,10 +8957,9 @@
     "https://store.steampowered.com/app/3614060/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "clavier-36"
   },
   {
    "name": "Musical Instrument Simulator",
@@ -9037,10 +8970,9 @@
     "https://store.steampowered.com/app/3844030/"
    ],
    "score": 1,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "steam-round",
-   "claimed_at": "2026-12-09T22:37:54+00:00"
+   "slug": "honeyeatbees-musical-instrument-simulator"
   }
  ]
 }
