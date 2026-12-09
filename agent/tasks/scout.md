@@ -49,6 +49,15 @@ current from the news. Follow `agent/LOOP.md` first.
    Think wider than plugin stores too: open-source tools (GitHub topics such as `synthesizer`,
    `daw`, `audio-plugin`, `live-coding`), web audio toys, iOS/Android music apps, AI music
    models on Hugging Face with clear licences.
+   **Steam** (Gad, 9 Dec 2026), about once a week: the Audio Production tag
+   (`https://store.steampowered.com/search/results/?tags=1027&sort_by=Released_DESC&json=1&infinite=1`)
+   and the "make music" search (`…/search/results/?term=make+music&infinite=1`); app facts from
+   `https://store.steampowered.com/api/appdetails?appids=<id>`. robots.txt allows these; ≥1 s
+   between requests. Most results aren't in scope: queue only tools for making or shaping music or
+   sound (DAWs, trackers, synths, effects, sequencers, VR instruments, music toys like Incredibox).
+   Skip rhythm and band-sim games, soundboards, voice changers, TTS, visualizers, players, video
+   editors, sound packs and DLC, and anything not released yet. Steam-only tools use their Steam
+   page as `url`.
 
 6. **Aim at what visitors need.** Run `npm run scorecard` and read `reports/scorecard/latest.json`:
    for each shelf in `leaves_detail.empty` keep ≥ 5 candidates queued, for each in `.thin` ≥ 3

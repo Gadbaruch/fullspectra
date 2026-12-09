@@ -8176,6 +8176,834 @@
    "added": "2026-12-09",
    "claimed_by": "itch-round-100",
    "claimed_at": "2026-12-09T15:30:00+01:00"
+  },
+  {
+   "name": "Modus Sonum",
+   "developer": "Music Breath",
+   "url": "https://store.steampowered.com/app/1001160/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Modus Sonum is a sequencer of a new generation with the ability to process incoming audio streams and produce an accomplished musical composition.",
+   "sources": [
+    "https://store.steampowered.com/app/1001160/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Crescendo",
+   "developer": "NCH Software",
+   "url": "https://store.steampowered.com/app/1035180/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Crescendo Master’s edition is a simple and intuitive program to write sheet music and guitar tabs. Choose the key and time signatures, create music, and listen Release on Steam: Jun 27, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/1035180/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "foreverloops BEATS",
+   "developer": "foreverloops",
+   "url": "https://www.foreverloops.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Play around with beats - compose, perform, record. Create and experience beats from a new perspective. Easy-to-use, but deep in complexity. Release on Steam: Sep 26, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/1046610/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "WEJAM",
+   "developer": "Interaction Ideas GmbH",
+   "url": "https://store.steampowered.com/app/1094110/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Unleash your musical genius with WEJAM and make music with people from around the world in real-time. Its intuitive design allows anyone to create stunning groo Release on Steam: Oct 24, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/1094110/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SoundTriggersVR",
+   "developer": "Codekus",
+   "url": "https://store.steampowered.com/app/1148250/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: SoundTriggersVR is a fully costumizable VR intrument for HTC VIVE. It outputs MIDI signal that can be used inside a DAW. Instrument is set inside a desktop inte Release on Steam: Oct 10, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/1148250/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Mazetools Mutant",
+   "developer": "Stephan Kloss,Ectoplastic UG",
+   "url": "https://mazetools.com",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Create your own beat loops and melodies. Play live synth, drum, sampler loops with effects on the square surfaces of an interactive hypercube. Mutate your loops Release on Steam: Mar 27, 2020.",
+   "sources": [
+    "https://store.steampowered.com/app/1174980/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MixPad",
+   "developer": "NCH Software",
+   "url": "https://www.nch.com.au/mixpad/index.html",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Created for all levels of music production, you can mix an unlimited number of music, vocal, instrument, and audio tracks with MixPad Master's Edition. Perfect Release on Steam: Dec 18, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/1176140/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "DanielX.net Paint Composer",
+   "developer": "Daniel X Moore",
+   "url": "https://store.steampowered.com/app/1208550/",
+   "why": "Steam (\"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Create beautiful music simply and easily! Save your compositions and share them with friends and the world. Interesting characters are fun for both kids and adu Release on Steam: Jan 30, 2020.",
+   "sources": [
+    "https://store.steampowered.com/app/1208550/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SOUND FORGE Audio Studio 14",
+   "developer": "MAGIX Software GmbH",
+   "url": "https://store.steampowered.com/app/1228510/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Quick and easy audio editing with cutting-edge technology: SOUND FORGE Audio Studio 14 Steam Edition delivers comprehensive digital audio editing tools and func Release on Steam: Feb 14, 2020.",
+   "sources": [
+    "https://store.steampowered.com/app/1228510/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "I Can't Believe It's Not Music!",
+   "developer": "Wholetone Games",
+   "url": "https://store.steampowered.com/app/1279020/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Have you ever wanted to write a song like a pro? Well, you're one button click away from writing tunes! And best of all, you own all the copyrights to your crea Release on Steam: Apr 22, 2020.",
+   "sources": [
+    "https://store.steampowered.com/app/1279020/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Mix Universe",
+   "developer": "Chris Zukowski",
+   "url": "https://www.mixuniverse.net/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: A musical sandbox game where you connect nodes together to create music. You can upload your mix to the universe for everyone to play and checkout 100's of othe Release on Steam: Jul 27, 2023.",
+   "sources": [
+    "https://store.steampowered.com/app/1654810/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Woodrow the Old Piano",
+   "developer": "Silicon Kiwi",
+   "url": "https://silicon.kiwi/products/woodrow-the-old-piano/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Woodrow the Old Piano is a novelty musical toy and MIDI player, using real sounds from a distressed antique piano. Connect a keyboard controller or use your PC Release on Steam: Mar 28, 2023.",
+   "sources": [
+    "https://store.steampowered.com/app/1667090/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Manhattan",
+   "developer": "nash.audio",
+   "url": "https://nash.audio/manhattan",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Manhattan is a hybrid music editor and coding language combining MIDI sequencing with powerful procedural generation features. Designed for both newcomers and e Release on Steam: Dec 27, 2022.",
+   "sources": [
+    "https://store.steampowered.com/app/1766320/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MuGen - The Music Generator",
+   "developer": "Koding Nights",
+   "url": "https://dkit.no/kodingnights/press/mugen/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Go from a blank project to an original, royalty-free song in seconds. Set the key, tempo and structure, generate, and get a full arrangement you can play, solo, Release on Steam: Oct 18, 2022.",
+   "sources": [
+    "https://store.steampowered.com/app/1806340/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "1BITDRAGON",
+   "developer": "1BITDRAGON",
+   "url": "https://1bitdragon.com",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Create Music for Your Game: make loop-perfect, royalty-free tracks without a DAW, plugins, or music theory. Release on Steam: Mar 18, 2022.",
+   "sources": [
+    "https://store.steampowered.com/app/1864790/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "OZ Chord Player",
+   "developer": "ChuckDoo",
+   "url": "https://store.steampowered.com/app/1949650/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: OZ Chord Player is a very simple tool for playing chords. When composing with Computer Music, you can easily find and try chords that match your melody. You can Release on Steam: May 2, 2022.",
+   "sources": [
+    "https://store.steampowered.com/app/1949650/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "KORG Gadget VR",
+   "developer": "DETUNE LTD,KORG INC,DEGUSOFT",
+   "url": "https://www.detune.co.jp/KORG_Gadget_VR.html",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Make Music in VR ! A real music production studio in VR space! Release on Steam: May 8, 2024.",
+   "sources": [
+    "https://store.steampowered.com/app/2298070/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Ohm Studio",
+   "developer": "GRAOUMF",
+   "url": "http://www.ohmstudio.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Ohm Studio is the first real-time, pro-grade collaborative digital audio workstation. Record seamlessly with distant friends and meet other Steam musicians. Lea Release on Steam: Dec 9, 2013.",
+   "sources": [
+    "https://store.steampowered.com/app/241660/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SFXEngine",
+   "developer": "Cornutopia Software",
+   "url": "https://www.indiesfx.co.uk",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: SFXEngine is powerful sound effect creation software for Windows, designed to for the creation of sound effects in a modular way. Using a plug-in based synthesi Release on Steam: Jun 23, 2023.",
+   "sources": [
+    "https://store.steampowered.com/app/2438590/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "FantasySynth - GrooveBox",
+   "developer": "Cameron Thomas",
+   "url": "https://store.steampowered.com/app/2490830/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: FantasySynth is a Groovebox Synth that's Fully Controllable by Gamepad, midi, or QWERTY keys. Easy to use and customize with a 5 Track Pattern based Arranger an Release on Steam: Mar 25, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/2490830/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MUKKE: Music Machine",
+   "developer": "APETENSE Interactive",
+   "url": "https://www.apetense.com/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Create mean beats and sick tracks from scratch with MUKKE's easy-to-learn music machine! Play around with a variety of sounds, instruments & tools to compose an Release on Steam: Mar 29, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/2579440/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Odesi Music Composition",
+   "developer": "Mixed In Key",
+   "url": "http://odesi.mixedinkey.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Buy Odesi to produce your own hot tracks. Release on Steam: Mar 15, 2016.",
+   "sources": [
+    "https://store.steampowered.com/app/260990/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Liquid Rhythm",
+   "developer": "WaveDNA",
+   "url": "http://www.wavedna.com",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Liquid Rhythm is a wildly innovative beat generator, sequencer, and software MIDI controller. It's powered by a rhythm synthesis engine that gives you instant a Release on Steam: Mar 28, 2014.",
+   "sources": [
+    "https://store.steampowered.com/app/262610/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Ohmicide",
+   "developer": "Ohm Force",
+   "url": "https://www.ohmforce.com/ViewProduct.do?p=Ohmicide",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: A multi-band distortion audio effect available as a 64-bit VST plug-in for Windows. Release on Steam: Jul 23, 2014.",
+   "sources": [
+    "https://store.steampowered.com/app/279280/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "picoSYNTH",
+   "developer": "Johan Peitz",
+   "url": "https://apskeppet.se",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Connect equipment with springy cables and create sounds no one has heard before. A playful toy system for making funky beats and crazy loops! Release on Steam: May 15, 2024.",
+   "sources": [
+    "https://store.steampowered.com/app/2949300/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Cosmic DJ",
+   "developer": "Gl33k",
+   "url": "http://www.cosmicdjgame.com/",
+   "why": "Steam (\"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Cosmic DJ is a quick, \"pick-up and play\" musical experience about the joy of music creation for budding intergalactic musicians of all skill levels. Set among t Release on Steam: Oct 30, 2014.",
+   "sources": [
+    "https://store.steampowered.com/app/297110/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "10 Second Mixtape",
+   "developer": "Different Folks",
+   "url": "https://10secondmixtape.xyz/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Make mini music with other people online! A creative, low-stress game with async co-creation. Make unique songs with crazy instruments, or just hang out and wat Release on Steam: Nov 17, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/3046540/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Sound Blocks",
+   "developer": "Nazaray",
+   "url": "https://www.nazaray.co/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Sound Blocks is a playful music composition app designed for gamers and non-musicians. You simply place blocks of sound anywhere on the grid, connect them toget Release on Steam: Jul 26, 2025.",
+   "sources": [
+    "https://store.steampowered.com/app/3431440/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rytmik Ultimate",
+   "developer": "CINEMAX GAMES",
+   "url": "http://rytmikultimate.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Rytmik is a powerful music station allowing you not only to play with samples and musical instruments but also to mix them together, shape them and create music Release on Steam: Dec 10, 2015.",
+   "sources": [
+    "https://store.steampowered.com/app/375840/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rytmik Studio",
+   "developer": "CINEMAX GAMES",
+   "url": "http://rytmikstudio.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Rytmik Studio is a music creation software based around a beautifully simple, yet wonderfully powerful concept. It’s flexible, instant and fun. Create a basic m Release on Steam: Nov 15, 2017.",
+   "sources": [
+    "https://store.steampowered.com/app/657280/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rytmik Lite Chiptune Synthesizer",
+   "developer": "CINEMAX GAMES",
+   "url": "http://rytmikultimate.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Rytmik Lite Chiptune Synthesizer is an ultimate tool for chiptunes and oldschool gaming music creation allowing you not only to play with wavetable synthesizer Release on Steam: Jan 26, 2016.",
+   "sources": [
+    "https://store.steampowered.com/app/432330/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "DvDrum, Ultimate Drum Simulator!",
+   "developer": "DarkTiger Developments",
+   "url": "https://DvDrumGame.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: DvDrum is a realistic, customizable Drum Simulator Software with high-quality Studio Sound. Build, Learn, Play your Virtual Drums in Real-Time using MIDI, Keybo Release on Steam: Feb 9, 2017.",
+   "sources": [
+    "https://store.steampowered.com/app/385130/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "BITCRUSHER-FX",
+   "developer": "Isocube Software",
+   "url": "https://store.steampowered.com/app/4237790/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Bitcrusher with effects. Great for giving audio grit (like crushing to 13 bit), creating broken robot-sounds or emulating bad signal on radio and creating digit Release on Steam: Jan 2, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4237790/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Hexen - Modular Synthesizer",
+   "developer": "Silicon Droid Inc.",
+   "url": "https://www.silicondroid.com/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Hexen is a virtually rendered 3D modular Eurorack-style synthesizer. With more than 50 unique modules and a highly interactive virtual environment, Hexen allows Release on Steam: Mar 7, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4255900/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Cassette Tape Bouncer",
+   "developer": "ISOCUBE SOFTWARE",
+   "url": "https://store.steampowered.com/app/4399790/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Cassette Tape Bouncer is a digital approximation of a good quality three-head cassette tape deck from the mid-80's. As such, it is an emulator which attempts to Release on Steam: Feb 25, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4399790/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "The Music Room",
+   "developer": "Chroma Coda",
+   "url": "http://www.musicroomvr.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: The Music Room is an award nominated expressive MIDI controller. It combines virtual reality instruments and inspiring spaces. Unlike keyboard MIDI controllers, Release on Steam: Aug 17, 2017.",
+   "sources": [
+    "https://store.steampowered.com/app/431030/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Tombé Drums VR",
+   "developer": "Chroma Coda",
+   "url": "http://musicroomvr.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Tombé Drums VR is part of The Music Room family of instruments. Combining accurate feel and ultra low latency these kits sound and feel great. Release on Steam: Sep 19, 2017.",
+   "sources": [
+    "https://store.steampowered.com/app/632620/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rumpus",
+   "developer": "Luke Iannini",
+   "url": "http://rumpus.land",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Rumpus is a live-coding playground for room-scale VR. Release on Steam: Jul 4, 2016.",
+   "sources": [
+    "https://store.steampowered.com/app/458200/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Triangles",
+   "developer": "DETUNE LTD",
+   "url": "https://www.detune.co.jp/Triangles.html",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Music freed from the timeline. Place triangles, launch balls, and build your own soundscape. Release on Steam: May 18, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4594920/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "NeuralBeat Studio",
+   "developer": "Isolated Frame ",
+   "url": "https://isolatedframe.netlify.app/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Cross-feature procedural & AI-assisted creation for music, audio, voice, dialogue, and FX mixing. Practical manual control with a 100% local-first privacy archi Release on Steam: Sep 15, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4603410/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TinyChip Workstation",
+   "developer": "JamJam Foundry",
+   "url": "https://store.steampowered.com/app/4661420/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Create retro-inspired game music from the sound up. Build layered synth instruments, shape sampled sounds and drum kits, compose in a modern timeline and piano Release on Steam: Sep 16, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4661420/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Garage Drummer VR",
+   "developer": "Blazing Tree Studio",
+   "url": "http://blazingtreestudio.com/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: An immersive drum kit simulation in a virtual garage on a beach. Release on Steam: Jun 21, 2016.",
+   "sources": [
+    "https://store.steampowered.com/app/467890/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Craft Forge SYNTH",
+   "developer": "Craft Forge",
+   "url": "https://store.steampowered.com/app/4769480/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Audio & MIDI sequencer with multitrack visual timeline and powerful synth engine. Create patterns with the intelligent generator, import WAV/MP3, record via vir Release on Steam: Jun 11, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4769480/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "ABC Music Maker",
+   "developer": "BTA Electronics",
+   "url": "https://store.steampowered.com/app/4801960/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: ABC Music Maker is a music creation studio built around ABC notation — a compact, human-readable text format for composing music. Write melodies as plain text, Release on Steam: Jul 3, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4801960/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Photosounder",
+   "developer": "Michel Rouzic",
+   "url": "https://store.steampowered.com/app/4923680/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: An innovative audio design tool that turns images into sound and sound into images. Import audio to edit its spectrogram like a photograph using powerful visual Release on Steam: Aug 11, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4923680/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Melody Explorer",
+   "developer": "TranczMeq",
+   "url": "https://store.steampowered.com/app/4939510/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Set the Scale. Follow your dopamine. Melody Explorer turns your QWERTY keyboard into an intuitive, harmoniously safe music production tool. Explore beautiful sc Release on Steam: Jul 28, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4939510/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "GrooveDeck",
+   "developer": "Wavefolder Technology Inc.",
+   "url": "https://store.steampowered.com/app/4940260/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: GrooveDeck is inspired by hardware grooveboxes and excellent with controllers. Sequence beats, program melodies, and shape your sound live. Pick it up, press pl Release on Steam: Nov 15, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/4940260/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Chunk DAW",
+   "developer": "Mackenzie Gray",
+   "url": "https://store.steampowered.com/app/4940350/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Build music out of blocks! Place, pitch, and sequence sounds in a 3D world, solo or with friends in real time. Jam over built-in voice chat, shape terrain and s Release on Steam: Dec 4, 2026. Gad sent this one directly.",
+   "sources": [
+    "https://store.steampowered.com/app/4940350/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Ballad",
+   "developer": "Part Time Monkey",
+   "url": "https://store.steampowered.com/app/5011870/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Ballad is a toy box for melodies: pick one, tweak it or write your own, then get mesmerized by what it looks like, play it, fiddle with it, and share a clip if Release on Steam: Oct 1, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5011870/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Oktopus Synthesizer Standalone",
+   "developer": "Tatreal",
+   "url": "https://tatreal.pro/oktopus/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Shape complex sounds across 8 independent synth blocks, combine high-fidelity oscillators with custom samples, route MIDI creatively, and activate dynamic movem Release on Steam: Aug 18, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5024220/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "HyperION DAW",
+   "developer": "Feo Matif",
+   "url": "https://www.hyperiondaw.com/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Everything in Standard, plus unlimited generators, Hum to MIDI, Beatbox to Drums, Mix Assistant, Stem Remix Studio, Sample Flip to Song, synced lyric videos, Hy Release on Steam: Aug 12, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5024590/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "PokeTrack",
+   "developer": "Konsumer",
+   "url": "https://konsumer.js.org/poketrack/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Cross-platform joystick-driven music-tracker. Release on Steam: Sep 14, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5043200/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rippusion",
+   "developer": "JSM Digital Engineering",
+   "url": "https://store.steampowered.com/app/5065060/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Type a prompt. Get a full two-minute track in about a second. Rippusion is a fully offline AI music engine - no cloud, no subscription, no data collection. Powe Release on Steam: Sep 27, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5065060/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MusiCo:3 | Code for Music",
+   "developer": "someone, ",
+   "url": "https://iloveje.ws/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Write a beat. Press RUN. Make it yours. A Strudel music studio with a retro terminal look, beginner lessons, a seven-octave Piano Roll, Sound Math and bundled p Release on Steam: Dec 3, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5067350/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "RXB Workstation",
+   "developer": "Brand RPB",
+   "url": "https://rynobrand.github.io/rxb-workstation/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: A pad-first production and mixing workstation. Sixteen pads, always live - nothing to arm, nothing to route. Five mix buses, eight backing-track lanes, non-dest Release on Steam: Sep 16, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5157640/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Resonance",
+   "developer": "Detilium",
+   "url": "https://store.steampowered.com/app/5209950/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Resonance is a relaxing virtual handpan experience. Play intuitively with your keyboard, explore a variety of scales, shape your sound with effects and ambience Release on Steam: Oct 19, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5209950/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MPE Keys",
+   "developer": "Christophe Kalkau",
+   "url": "https://store.steampowered.com/app/5216600/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: A real-time piano visualizer for any MIDI keyboard, with a built-in MPE synth and live sheet music. Each key shows velocity, pressure, pitch bend and timbre, mi Release on Steam: Sep 24, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5216600/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TrackCrafter",
+   "developer": "Face One Productions",
+   "url": "https://store.steampowered.com/app/5352130/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Make music with TrackCrafter. Play synths, build beats, record audio, and arrange full tracks. Connect a MIDI controller or use your computer keyboard. Import M Release on Steam: Oct 20, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5352130/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Chipforge",
+   "developer": "John Augustino Spounias",
+   "url": "https://chipforge.lol/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Chipforge is a hands-on synthesizer and music generator for chiptune, heavy bass, beats, and experimental sound. Explore a deep style bank, shape your own sound Release on Steam: Nov 11, 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5438700/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Mega 2612 Sound Former",
+   "developer": "Sound Former",
+   "url": "https://www.youtube.com/@SOUNDFORMER",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Create original Sega Mega Drive-inspired music with a procedural composition engine powered by authentic YM2612 FM and SN76489 PSG sound generation. Learn from Release on Steam: December 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/5678970/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Vinyl Reality - DJ in VR",
+   "developer": "EntroPi Games",
+   "url": "https://store.steampowered.com/app/642770/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Vinyl Reality is the most realistic and authentic simulation of DJing with vinyl in VR. Load and mix your own tracks with two fully-functional turntables and a Release on Steam: Nov 16, 2022.",
+   "sources": [
+    "https://store.steampowered.com/app/642770/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MuX",
+   "developer": "Decochon",
+   "url": "https://www.playmux.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Build sound. Release on Steam: Dec 18, 2017.",
+   "sources": [
+    "https://store.steampowered.com/app/673970/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Mazetools Soniface Lab",
+   "developer": "Stephan Kloss,Ectoplastic UG",
+   "url": "https://mazetools.com",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Create your own sound scenes and music with lots of instruments, effects and fascinating visuals. Explore the combination of movement and music with Kinect V2 o Release on Steam: Mar 28, 2018.",
+   "sources": [
+    "https://store.steampowered.com/app/766300/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Limouzik",
+   "developer": "Limouzik SAS",
+   "url": "https://www.limouzik.com/",
+   "why": "Steam (Audio Production tag + \"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: Limouzik is a software that transform your computer into a music instrument and makes you a musician. Release on Steam: Jun 18, 2018.",
+   "sources": [
+    "https://store.steampowered.com/app/864760/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Samplitude Music Studio 2019",
+   "developer": "MAGIX Software GmbH",
+   "url": "https://store.steampowered.com/app/868400/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Everything you need for gaming soundtracks: With Samplitude Music Studio – Steam Edition, you're best equipped for every step of game sound production! Release on Steam: Jul 5, 2018.",
+   "sources": [
+    "https://store.steampowered.com/app/868400/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Symphonics: Make Music in VR",
+   "developer": "Brian Fitzgerald",
+   "url": "https://github.com/brianfitzgerald/symphonics-resources",
+   "why": "Steam (\"make music\" search; sources sent by Gad 9 Dec 2026). Steam says: A unique way to compose music in VR by physically manipulating the melodies and beats you write. Interact with your songs in a completely new way. Release on Steam: Sep 6, 2018.",
+   "sources": [
+    "https://store.steampowered.com/app/896350/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Tranzient",
+   "developer": "AliveIn Tech Ltd.",
+   "url": "http://aliveintech.com/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: Make beats in VR. Full looping music production and sequencing environment in VR with visuals.Who made the beats? You did! This is not a rhythm game. Release on Steam: Jun 3, 2019.",
+   "sources": [
+    "https://store.steampowered.com/app/903910/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "CLAVIER-36",
+   "developer": "River Dillon",
+   "url": "https://clavier36.com/about",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: CLAVIER-36 is a live programming language for generative music, inspired by the world of cellular automata. Compose music by writing strange programs that evolv Release on Steam: 2026.",
+   "sources": [
+    "https://store.steampowered.com/app/3614060/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Musical Instrument Simulator",
+   "developer": "HoneyEatBees",
+   "url": "https://store.steampowered.com/app/3844030/",
+   "why": "Steam (Audio Production tag; sources sent by Gad 9 Dec 2026). Steam says: This is a software related to musical instruments, with various instrument software available for self playing and automatic playing, as well as for music and i Release on Steam: Jul 31, 2025.",
+   "sources": [
+    "https://store.steampowered.com/app/3844030/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-09"
   }
  ]
 }
