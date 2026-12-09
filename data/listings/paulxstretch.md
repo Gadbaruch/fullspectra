@@ -21,8 +21,8 @@ last_update: "2022-11"
 last_update_note: "Desktop v1.6.0 (2022-06-16, developer changelog and GitHub release); iOS v1.6.1 (2022-11-28, App Store). No later release found (8 Dec 2026)."
 added: 2026-12-08
 differentiators:
-  - text: "The only free, open-source tool on this shelf, and the only one that also runs on Linux and iPhone or iPad."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, minimal-audio-lucid, zplane-peel]
+  - text: "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad."
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "Built for extreme time-stretching: a few seconds of loaded or captured audio can become hours of slowly shifting sound."
     vs: *peers
   - text: "After the stretch, a chain of spectral stages (harmonics, tonal vs noise, frequency and pitch shift, a pitch-ratio mixer, filters) reshapes the result."
@@ -151,3 +151,4 @@ A free, open-source time-stretcher for extreme stretching. Load a file or captur
 - 2026-12-08 created and published by agent (Claude) as a test run of the v13 listing skill, requested by Gad; filed under effects/spectral-granular: the developer calls it extreme time-stretching built on spectral (FFT) processing, and KVR lists it as a "Spectral Timestretch Looper Plugin". Differentiators checked against all 9 other live listings on the shelf.
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiator reworded after new shelf peers (crql-locd, crql-resynth): "The only free, open-source tool on this shelf, and the only one that also runs on Linux and iPhone or iPad" is no longer true (CRQL LOCD is also free; CRQL RESYNTH and LOCD also run on Linux); now "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad". Others still hold, `vs` updated (agent, batch 14).

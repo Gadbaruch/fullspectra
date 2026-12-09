@@ -20,11 +20,11 @@ last_update_note: "1.6.12 (26 Nov 2026, GitLab releases); 1.0 came out in Nov 20
 added: 2026-12-08
 differentiators:
   - text: "Replaces both PulseAudio and the JACK server on Linux, so desktop apps and low-latency JACK music apps share one graph."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Routes video as well as audio, such as camera and screen capture for sandboxed Flatpak apps."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Ships as the default sound system in major Linux distributions, so most users already run it without installing anything."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
 keywords:
   - k: real-time
     why: "A low-latency, graph-based engine that its developers say matches JACK's latency."
@@ -134,3 +134,4 @@ The audio and video server used by most current Linux systems. It sits between a
 - 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).

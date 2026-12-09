@@ -21,7 +21,7 @@ last_update_note: "v1.9.2, released 30 Dec 2025 (bome.com download section). The
 added: 2026-12-09
 differentiators:
   - text: "Translates between MIDI, keystrokes, mouse moves, timers, serial-port data and AppleScript, with rules and variables deciding what is sent."
-    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Its projects can run with no computer on Bome's BomeBox MIDI, USB and Wi-Fi hardware hub."
     vs: *peers
   - text: "Handles MIDI and control data only, no audio: it creates virtual MIDI ports and routes them between apps and devices on Windows and macOS."
@@ -132,3 +132,4 @@ A MIDI mapping, routing and scripting tool for Windows and macOS. You build tran
 
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › Routing rather than MIDI tools: Bome calls it a "MIDI mapping, processing, and scripting tool" to "create custom MIDI routings", and the MIDI tools shelf is for generators, arpeggiators and chord helpers. Facts from bome.com/products/miditranslator (features, price, trial, system requirements, v1.9.2 date), CDM, Rekkerd and DJ TechTools (search results) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).

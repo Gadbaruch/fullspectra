@@ -20,7 +20,7 @@ last_update_note: "Update with native Apple Silicon support and more sounds, Jul
 added: 2026-12-08
 differentiators:
   - text: "Physically modelled instrument bodies by Applied Acoustics Systems, combined two at a time into new acoustic-synth hybrids."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium]
+    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: "Hundreds of modelled layers, each shaped with a few visual macros instead of raw model parameters."
     vs: *peers
   - text: "Drawable MSEG envelopes modulate any parameter, with dozens of presets and tempo sync."
@@ -108,3 +108,4 @@ A physical-modelling synth from Expressive E built with Applied Acoustics System
 - 2026-12-08 differentiators re-checked against new shelf peers (aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).

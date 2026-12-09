@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates Eventide's own 1975 Instant Flanger rackmount (FL 201), with its Shallow, Deep and Wide modes."
-    vs: &peers [arturia-chorus-jun-6, arturia-chorus-dimension-d, arturia-efx-refract, arturia-efx-motions, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, soundtoys-phasemistress, soundtoys-panman, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-mondomod, waves-metaflanger, waves-rogue-dimension, xfer-lfo-tool, minimal-audio-ripple-phaser, roland-juno-60-chorus, bleass-dragonfly, cableguys-timeshaper, minimal-audio-flex-chorus, eventide-undulator]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
   - text: "A Bounce control imitates a tape machine's capstan overshooting after a hand-pressed tape flange is let go."
     vs: *peers
   - text: "The sweep can come from an oscillator, an envelope follower with external side-chain, a big manual knob or the mod wheel."
@@ -151,3 +151,4 @@ A plug-in version of Eventide's 1975 Instant Flanger, the rack unit that brought
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).

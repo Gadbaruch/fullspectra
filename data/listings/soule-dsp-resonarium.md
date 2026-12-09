@@ -28,11 +28,11 @@ keywords:
     why: "Many presets are made for MPE controllers, responding to pressure and timbre as you play."
 differentiators:
   - text: "Free and open source under the GPL."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, korg-prophecy, physical-audio-preparation-2]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor]
   - text: "Built on coupled string waveguides: four model banks excited by impulses, noise, a step sequence or a sampler."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, korg-prophecy, physical-audio-preparation-2]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor]
   - text: "Declared feature-complete: the developer fixes bugs but adds no new features."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, rhizomatic-plasmonic, korg-prophecy, physical-audio-preparation-2]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor]
 tags: []
 industry_use: none found
 risk_label: use at your own risk
@@ -133,3 +133,4 @@ A free, open-source physical-modelling synthesizer built on coupled string waveg
 ## History
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Synths › Physical modelling because the README calls it "a MPE-compatible physical modeling synthesizer, based on coupled string waveguide models", designed for "abstract sound design". Facts come from the README (raw.githubusercontent.com), the CCRMA samples page, BPB, Synth Anatomy, gearnews and MusicRadar (search results), and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).

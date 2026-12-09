@@ -21,7 +21,7 @@ last_update_note: "Version 1.2.7 on 22 Mar 2024 per KVR's product timeline (sear
 added: 2026-12-08
 differentiators:
   - text: Pairs a self-oscillating waveguide resonator with a multimode ladder filter, in series or parallel, fed by two wavetable oscillators, an impulse and noise.
-    vs: &pm [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, soule-dsp-resonarium, korg-prophecy, physical-audio-preparation-2]
+    vs: &pm [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: All 300 factory presets are MPE-playable and mapped to eight macros.
     vs: *pm
   - text: Its delay effects self-oscillate, and a Sympathetic effect adds harmonic resonances that respond to the incoming sound.
@@ -121,3 +121,4 @@ A synthesizer that mixes physical modelling with subtractive synthesis. Two wave
 ## History
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Synths › Physical modelling: developer page says it "captures the complex acoustic resonances of Physical Modeling" and adds subtractive synthesis. Facts from rhizomatic.fr (product page: specs, formats, price, screenshot), search results (release and update dates) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).

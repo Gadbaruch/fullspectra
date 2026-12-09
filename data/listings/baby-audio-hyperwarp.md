@@ -21,7 +21,7 @@ last_update_note: "Launch version"
 added: 2026-12-07
 differentiators:
   - text: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine follows."
-    vs: &peers [arturia-efx-fragments, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, minimal-audio-lucid, zplane-peel]
+    vs: &peers [arturia-efx-fragments, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "Made for tape stops, half-time drops and glitch edits."
     vs: *peers
 keywords:
@@ -134,3 +134,4 @@ A time-bending granular multi-effect: draw speed shifts, stutter steps and direc
 - 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).

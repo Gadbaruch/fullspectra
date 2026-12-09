@@ -23,7 +23,7 @@ last_update_note: "Fall 2026 Feature Drop, 2 Nov 2026 (CloudShare, Bounce & Reca
 added: 2026-12-09
 differentiators:
   - text: "Sold as one-time perpetual licences in Lite, Standard and Ultra editions, with no subscription; licences can be cloud, USB or iLok, machine-bound or floating."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Sends sounds straight into Wwise, FMOD Studio and Unreal Engine and recalls them later with their settings (Standard and Ultra)."
     vs: *peers
   - text: "The Ultra edition opens a local API and MCP access, so your own scripts and AI agents can drive searches and transfers."
@@ -152,3 +152,4 @@ A sound-effects search and library manager for Windows and macOS. It indexes you
 
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › Sample management: the developer calls it "the Ultra SFX Search Engine" to "find and organize your SFX". Facts from baseheadinc.com (home, compare, store and edition product page, licensing, KB requirements, Fall 2026 and v2024 posts), Designing Sound and Production Expert (search results) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

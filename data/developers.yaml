@@ -3305,3 +3305,63 @@ heartmula:
   about: "Open-source song-generation model family from a team led by Dongchao Yang (CUHK), with contributors from Peking University and Scale Global / Ario (arXiv 2601.10547)."
   checked: false
   source: https://github.com/HeartMuLa/heartlib
+
+crql:
+  name: CRQL
+  site: https://crql.works/
+  kind: indie
+  size: small
+  about: "Two-person team (Ewan Bristow on DSP; Will on plugin core and backend) making spectral plugins for Windows, Mac and Linux."
+  checked: false
+  source: https://crql.works/aboutus
+
+tensorpunk:
+  name: Tensorpunk
+  site: https://tensorpunk.com/
+  kind: indie
+  size: solo
+  about: "One-person company making local generative-audio plugins (MACE, VAELIS)."
+  checked: false
+  source: https://tensorpunk.com/product/mace/
+
+dowfi-audio:
+  name: Dowfi Audio
+  site: https://dowfimusic.com/
+  kind: indie
+  about: "Producer dowfi's plugin label (VINE, LOAM), which also sells texture kits."
+  checked: false
+  source: https://dowfimusic.com/
+
+vibseek:
+  name: Vibseek
+  site: https://vibseek.com/
+  kind: startup
+  based: "Berlin, Germany"
+  about: "Berlin music software company founded by Aleksander and Fronx; makes Vibseek Studio and MusicMapper."
+  checked: false
+  source: https://vibseek.com/about
+
+darktype:
+  name: DARKTYPE
+  site: https://darktypeaudio.com/
+  kind: indie
+  about: "Trading name of Afinity LLC; makes Bassify."
+  checked: false
+  source: https://darktypeaudio.com/license.html
+
+tabs-labs:
+  name: tabs labs
+  site: https://yoink.media/
+  kind: indie
+  about: "Makes the yoink vocal-sample search app and the Sculptor voice plugin."
+  checked: false
+  source: https://yoink.media/
+
+sameset:
+  name: SameSet
+  site: https://sameset.app/
+  kind: startup
+  based: "Almaty, Kazakhstan"
+  about: "Ableton Live collaboration app run by Distrib by Yamka LLP."
+  checked: false
+  source: https://sameset.app/terms

@@ -27,7 +27,7 @@ keywords:
     why: "Full metadata editing, UCS categories, a spectrogram and segments for picking one take from a long file."
 differentiators:
   - text: "Built for sound effects in film, TV and games: a cloud library of 250,000 Soundly Pro sounds plus your own files, sent straight to Pro Tools, Premiere or Wwise."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Search in plain language, or translated from other languages, across cloud and local libraries at once."
     vs: *peers
   - text: "Teams share libraries through Soundly's own cloud as well as Dropbox, Google Drive and Amazon S3 storage."
@@ -149,3 +149,4 @@ A sound-effects browser for Mac and Windows that searches Soundly's cloud librar
 - 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

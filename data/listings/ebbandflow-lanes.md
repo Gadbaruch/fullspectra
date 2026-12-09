@@ -20,7 +20,7 @@ last_update_note: "Launched Dec 2026 (Sound On Sound)"
 added: 2026-12-08
 differentiators:
   - text: "Up to eight sampler lanes in one window, each with its own sound, engine and key range."
-    vs: &peers [baby-audio-grainferno, steinberg-padshop-2, steinberg-x-stream, apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum]
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
   - text: "Six engines per lane, from plain streaming and tape-style stretch to several granular modes."
     vs: *peers
   - text: "A Positions page moves each lane near or far, and the movements can be recorded and replayed."
@@ -86,3 +86,4 @@ A sampler that stacks up to eight lanes, each with its own sample, engine and ke
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Granular: a multi-lane sampler built around granular engines.
 - 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).

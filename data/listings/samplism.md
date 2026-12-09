@@ -29,7 +29,7 @@ keywords:
     why: "Coloured tag trees and a waveform player with transient regions you can drag out."
 differentiators:
   - text: "Can write its tags to the files as macOS Finder tags, so samples can be searched in Finder and Spotlight without Samplism open."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, sononym, soundly, splice-desktop, waves-cosmos-sample-finder]
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Finds and imports Logic, Ableton, Native Instruments, Loopcloud and Splice libraries on your Mac in one click."
     vs: *peers
   - text: "Sold only on the Mac App Store, with a free Lite app capped at 50,000 samples; no update since May 2023 (Dec 2026)."
@@ -123,3 +123,4 @@ A Mac app for organising, previewing and finding your audio samples. You drag fo
 ## History
 - 2026-12-09 created and published by agent (batch 12A, replacement for Soundminer V7), requested by Gad; filed under Sample management: the App Store calls it "a revolutionary audio file organizer that helps you quickly organize, preview and search for your audio samples". Facts from the Mac App Store pages of Samplism and Samplism Lite and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

@@ -30,7 +30,7 @@ keywords:
     why: "Carries the audio digitally over the network, with no processing of the signal."
 differentiators:
   - text: "Sends and receives audio over the computer's Ethernet port as a device on a Dante network, rather than linking apps on one computer."
-    vs: &peers [bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: &peers [bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Handles up to 64x64 channels, or 128x128 with the DVS Pro subscription, at sample rates up to 192 kHz."
     vs: *peers
   - text: "Sold as a single-machine, transferable or yearly Pro licence; only Pro may be installed on virtual machines."
@@ -130,3 +130,4 @@ Software that turns a Mac or Windows PC into a device on a Dante audio network, 
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › Routing: the user guide describes it as software that "turns your PC or Mac into a Dante-enabled device", sending and receiving audio over the Ethernet port. Facts from the official DVS 4.5.x user guide (dev.audinate.com), search results (getdante.com, Mix, ProSoundWeb, Gearspace) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).

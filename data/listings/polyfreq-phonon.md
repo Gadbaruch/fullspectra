@@ -20,11 +20,11 @@ last_update_note: "v1.0.0 launched in May 2026 (MATRIXSYNTH 5 May 2026, Superboo
 added: 2026-12-08
 differentiators:
   - text: Controls grain density separately from grain rate, and its grain window runs from soft curves to a rectangle for synchronous 'graintable' tones.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, ebbandflow-lanes]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
   - text: A Metadata modulator turns the sample's RMS level into a modulation source, one of nine modulator types in 12 slots that can run at audio or grain rate.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, ebbandflow-lanes]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
   - text: Presets embed their samples and hold eight snapshots, with undo and redo between them.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, ebbandflow-lanes]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
 keywords:
   - k: detailed
     why: "Sub-sample grain scheduling and up to 256 grains per voice, built for precise rather than random control."
@@ -127,3 +127,4 @@ A granular synthesizer plug-in and standalone app that turns any loaded sample i
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Sample-based › Granular: PolyFreq calls it a "precision granular laboratory" with a "granular engine" that turns "any sound into a playable, expressive synth". Facts from polyfreq.com (product, About and News pages), search results (price, release coverage) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
