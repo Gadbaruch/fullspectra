@@ -28,7 +28,7 @@ keywords:
     why: "No server or setup: the samples stream from online repositories when an instrument loads."
 differentiators:
   - text: "Ships ready-to-play sampled instruments: a Steinway grand, electric pianos, drum machines, Mellotron, mallets, a double bass and General MIDI soundfonts."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Loads samples from public online repositories when an instrument starts, so an app needs no sample files of its own."
     vs: *peers
   - text: "Reads SoundFont2 (.sf2) files and SFZ-style presets directly in the browser."
@@ -86,3 +86,4 @@ A JavaScript library of sampled instruments for the Web Audio API. You create an
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Web audio libraries: README calls it "a collection of sampled instruments for Web Audio API ready to be used with no setup required". Facts from the repo (via raw) and the npm registry.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

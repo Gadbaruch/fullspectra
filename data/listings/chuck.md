@@ -21,7 +21,7 @@ last_update_note: "1.5.5.9 (VERSIONS log, November 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Time is part of the code: you say exactly when things happen."
-    vs: &peers [cmajor, csound, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
+    vs: &peers [ciaramella, cmajor, csound, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Runs in the browser, Unity and TouchDesigner."
     vs: *peers
 keywords:
@@ -127,3 +127,4 @@ A programming language for real-time sound where time is part of the code: you s
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

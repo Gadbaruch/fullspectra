@@ -27,7 +27,7 @@ keywords:
     why: "Downloading, installing, activating and updating happen with one button, with no installers or licence files to handle."
 differentiators:
   - text: "Starts free, time-limited trials of any UJAM plug-in from the app, counts the days left, and activates a plug-in in place once it's bought."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, wide-blue-sound-audio-plugin-uninstaller]
+    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Manages only UJAM's own plug-ins, and some of them, such as Usynth and Virtual Pianist, need it installed to run."
     vs: *peers
   - text: "Can update every installed UJAM plug-in at once from an Updates filter, and uninstall them as well."
@@ -103,3 +103,4 @@ UJAM's free app for getting its plug-ins onto your computer. You sign in, and it
 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, replacement for UA Connect), requested by Gad; filed under Plugin managers: UJAM calls it "a quick and easy way for you to install, authorize, and update all existing and new plug-ins". Facts from www.ujam.com/app/ and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

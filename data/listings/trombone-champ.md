@@ -27,7 +27,7 @@ keywords:
     why: "You play the melody yourself, sliding the pitch continuously, rather than tapping fixed notes."
 differentiators:
   - text: "You slide the pitch freely with the mouse and can play any note at any time, so the melody is yours to hit or miss, not a set of buttons."
-    vs: &peers [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, yousician]
+    vs: &peers [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, yousician]
   - text: "Its built-in Tootmaker editor makes custom tracks that you can share and download through Steam Workshop."
     vs: *peers
   - text: "Has a Freeplay mode for improvising on the trombone with no chart to follow."
@@ -156,3 +156,4 @@ A rhythm game where you play the trombone. Notes scroll past as slides, and you 
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Music games: the press kit calls it "the world's first trombone-based rhythm music game" where "you're actually playing the music". Facts from trombonechamp.com, Steam and search results.
+- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).

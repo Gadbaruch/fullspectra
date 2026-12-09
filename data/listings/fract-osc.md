@@ -27,11 +27,11 @@ keywords:
     why: "Neon, TRON-inspired abstract worlds with an ambient electronic score."
 differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -144,3 +144,4 @@ A first-person puzzle and exploration game set in an abandoned world built on so
 - 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).

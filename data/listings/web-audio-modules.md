@@ -21,7 +21,7 @@ last_update_note: "wam-examples repo last pushed Nov 2025; SDK last pushed Jul 2
 added: 2026-12-07
 differentiators:
   - text: "A plugin standard for the web, often called 'VSTs for the web'."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, webmidi-js, webpd]
+    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, webmidi-js, webpd]
   - text: "Over 40 community plugins; write in JS or compile C/C++."
     vs: *peers
 keywords:
@@ -104,3 +104,4 @@ A standard for audio plugins on the web, often described as "VSTs for the web". 
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

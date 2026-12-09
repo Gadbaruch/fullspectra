@@ -29,7 +29,7 @@ keywords:
     why: "Online races for up to six players, mixing PC and VR, and local split-screen for four."
 differentiators:
   - text: "A drumming rhythm game: you hit runes on four drums in time with the song, and your rhythm rows a Viking longship faster."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
   - text: "Online races of up to six players, with VR and flat-screen players in the same race, plus four-player local split-screen."
     vs: *peers
   - text: "Plays thousands of community-made custom songs (4,500+) alongside 46 licensed rock and metal tracks and paid song packs."
@@ -147,3 +147,4 @@ A VR rhythm game where you are the drummer on a Viking longship. Runes travel up
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under VR & XR worlds: Steam describes "Pound your drums to the sound of epic music" as a VR rhythm game with VR support for all major headsets. Picked to replace Synth Riders, whose site answers automated requests with a Cloudflare challenge.
+- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).

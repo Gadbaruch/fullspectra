@@ -21,7 +21,7 @@ last_update_note: "v16.5.6 tag (11 Sep 2026, GitHub)"
 added: 2026-12-07
 differentiators:
   - text: "The only framework here for the D programming language."
-    vs: &peers [ableton-link, audiokit, cabbage, dpf, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Exports VST3, AU, AAX, CLAP, LV2 and FL Studio's native format."
     vs: *peers
 keywords:
@@ -88,3 +88,4 @@ A lightweight, open-source framework for building audio plugins in the D program
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

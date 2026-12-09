@@ -31,11 +31,11 @@ keywords:
     why: "Samples are stacked at random for a bigger pad sound; Sound On Sound called it lush-sounding."
 differentiators:
   - text: "Doubles as a playable instrument: pads with scale hints, four loopers, and filter, dual delay and reverb effects."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
   - text: "Its five moods (light, dark, space, happy, sad) each switch both the scale and the sample set."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
   - text: "Sample-based sound from stacked recordings rather than synthesised tones."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -121,3 +121,4 @@ A generative ambient music app for iPhone and iPad. Tap automatic play and it im
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Generative pieces: the App Store describes it as "a generative music app" where you "tap automatic play" and it produces ambient music. Facts from the US App Store page; demos checked with YouTube oEmbed (the official one is from the developer's channel).
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).

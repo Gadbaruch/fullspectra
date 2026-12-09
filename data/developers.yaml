@@ -3365,3 +3365,64 @@ sameset:
   about: "Ableton Live collaboration app run by Distrib by Yamka LLP."
   checked: false
   source: https://sameset.app/terms
+
+de-productions-llc:
+  name: DE Productions LLC
+  site: https://plugindex.app/
+  kind: indie
+  based: "Nashville, Tennessee, USA"
+  about: "Company of Dylan Edmunds, a record producer, touring musician and developer; makes Plugindex."
+  checked: false
+  source: https://plugindex.app/
+
+wooji-juice:
+  name: Wooji Juice
+  site: https://www.wooji-juice.com/
+  kind: company
+  about: "Makes the Hokusai audio editor, the Ferrite podcast editor and Transcriptionist for Apple platforms."
+  checked: false
+  source: https://www.wooji-juice.com/products/hokusai/
+
+orastron:
+  name: Orastron
+  site: https://www.orastron.com/
+  kind: company
+  founded: 2021
+  based: Italy
+  about: "Audio DSP company founded by Stefano D'Angelo, who led DSP at Arturia from 2015 to 2017; makes the Ciaramella language with the University of Udine."
+  checked: false
+  source: https://www.orastron.com/
+
+ppy-pty-ltd:
+  name: ppy Pty Ltd
+  site: https://osu.ppy.sh/
+  kind: company
+  about: "Runs osu!, the rhythm game Dean \"peppy\" Herbert created in 2007; copyright holder of the MIT-licensed osu!(lazer) client."
+  checked: false
+  source: https://raw.githubusercontent.com/ppy/osu/master/LICENCE
+
+odio-media:
+  name: Odio Media
+  site: https://odio.app/
+  kind: startup
+  about: "Publishes Odio, a spatial soundscape app that won a 2022 Apple Design Award."
+  checked: false
+  source: https://developer.apple.com/news/?id=xkezgxfu
+
+brain-fm:
+  name: Brain.fm
+  site: https://www.brain.fm/
+  kind: company
+  founded: 2014
+  based: "New York, USA"
+  about: "Brain.FM, Inc. makes focus, relaxation and sleep music with a patented modulation layer."
+  checked: false
+  source: https://www.brain.fm/about
+
+henrique-vianna:
+  name: Henrique Vianna
+  site: https://henriquevianna.com
+  kind: indie
+  about: "Makes the audioMotion music player and the audioMotion-analyzer JavaScript library."
+  checked: false
+  source: https://audiomotion.dev/

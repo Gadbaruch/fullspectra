@@ -21,7 +21,7 @@ last_update_note: "Csound 7.0.0 (GitHub release, 21 Oct 2026): new syntax, struc
 added: 2026-12-07
 differentiators:
   - text: "One of the oldest sound languages still in use, with 1,500+ building blocks."
-    vs: &peers [chuck, cmajor, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
+    vs: &peers [chuck, ciaramella, cmajor, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Runs on phones and embedded boards as well as desktops."
     vs: *peers
 keywords:
@@ -148,3 +148,4 @@ One of the oldest sound and music languages still in active use, with more than 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

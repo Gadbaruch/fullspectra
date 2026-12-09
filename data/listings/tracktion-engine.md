@@ -21,7 +21,7 @@ last_update_note: "Repository pushed 5 Dec 2026; latest tagged release v3.2.0 (M
 added: 2026-12-07
 differentiators:
   - text: "A full DAW engine as a JUCE module: tracks, clips, time-stretching and recording."
-    vs: &peers [ableton-link, audiokit, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, nih-plug, vst3-sdk]
   - text: "Behind Tracktion's Waveform and hardware like the LMN-3."
     vs: *peers
 keywords:
@@ -121,3 +121,4 @@ The audio engine behind Tracktion's Waveform DAW, open-sourced as a JUCE module 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

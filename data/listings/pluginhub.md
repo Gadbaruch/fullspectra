@@ -27,13 +27,13 @@ keywords:
     why: "Share a session's plugin list from Pro Tools, Logic or Cubase, or compare two machines."
 differentiators:
   - text: "Downloads and installs updates in a queued batch from inside the app, straight from each vendor's server (nearly 60 vendors)."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Checks installed AAX, AU, VST and CLAP plugins for updates across 357 vendors, and flags paid upgrades."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Keeps third-party licence keys in an encrypted vault on your own computer."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Builds a plugin list from a Pro Tools, Logic or Cubase session and compares plugin versions between two computers."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -140,3 +140,4 @@ A plugin manager for Mac and Windows that scans every AAX, AU, VST and CLAP plug
 - 2026-12-08 differentiators re-checked against new shelf peer `wide-blue-sound-audio-plugin-uninstaller` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

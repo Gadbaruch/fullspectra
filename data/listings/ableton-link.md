@@ -21,7 +21,7 @@ last_update_note: "Link 5.0 beta 3 (GitHub, 26 Nov 2026); last stable 4.1.1 (19 
 added: 2026-12-07
 differentiators:
   - text: "Keeps apps and devices in time over a local network, and since 2026 shares audio."
-    vs: &peers [audiokit, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Built into Live and hundreds of apps; not a plugin framework."
     vs: *peers
 keywords:
@@ -151,3 +151,4 @@ Ableton's open-source technology for keeping apps and devices in time over a loc
 - 2026-12-07 approved by Gad ("Approve all 4")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

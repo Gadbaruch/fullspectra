@@ -27,9 +27,9 @@ keywords:
     why: "You make rhythms by placing shapes and watching balls drop and bounce on them, not by playing notes."
 differentiators:
   - text: "Balls fall under gravity onto shapes you place, so the rhythm comes from where and when they hit."
-    vs: [electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Its shape and sound sets were made with electronic musician Patrick Russell and composer Patrick Higgins."
-    vs: [electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
 tags: []
 industry_use: none found
 risk_label: none
@@ -139,3 +139,4 @@ A VR instrument where rhythm comes from gravity. In a calm garden you place shap
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).

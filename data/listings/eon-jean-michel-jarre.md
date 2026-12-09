@@ -31,7 +31,7 @@ keywords:
     why: "It plays on its own; there are no controls to steer the music."
 differentiators:
   - text: "An endless piece by one composer, Jean-Michel Jarre, built from his recorded material, rather than a system you play or steer."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
+    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
   - text: "Varies rhythm and tempo as well as melody and texture, drawing on a bank of beats Jarre recorded, so it isn't ambient drift alone."
     vs: *peers
   - text: "Pairs the music with generative visuals made by Sony CSL that never repeat either."
@@ -145,3 +145,4 @@ An app that plays an endless, ever-changing piece of music by Jean-Michel Jarre,
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Generative pieces: the App Store calls it "infinite and ever evolutive music composed by electronic music pioneer Jean-Michel Jarre". Picked instead of Brain.fm (originally proposed), because Brain.fm's own site says its music is "composed by humans" with entrainment added, so it isn't a self-playing generative system.
+- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).

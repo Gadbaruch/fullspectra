@@ -21,7 +21,7 @@ last_update_note: "v4.1.4 (GitHub release, 4 Dec 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Designed so a piece can be shared as source code and played anywhere."
-    vs: &peers [chuck, cmajor, csound, faust, nyquist, rtcmix, sapf, supercollider, vult]
+    vs: &peers [chuck, ciaramella, cmajor, csound, faust, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Code can be translated into Rust."
     vs: *peers
 keywords:
@@ -101,3 +101,4 @@ A small functional programming language for describing and generating music, des
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

@@ -31,7 +31,7 @@ keywords:
     why: "Slow drifting nodes and a sleep timer make it a calm background piece."
 differentiators:
   - text: "Distance sets the sequence: a note node plays later the further it sits from its generator, and dragging nodes rewrites the pattern."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, scape, trope]
+    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, scape, trope]
   - text: "Sends node and keyboard notes as MIDI, each generator on its own channel, and streams audio to other apps through Audiobus."
     vs: *peers
   - text: "Free on iOS, with nodes that can be frozen into fixed beats or left to roam."
@@ -136,3 +136,4 @@ A visual music app where you place glowing nodes on the screen and they play the
 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Generative pieces: the App Store text says "Create your own music in a matter of minutes or listen to NodeBeat generate its own", and the site calls it a visual music app. Facts from nodebeat.com, the US App Store page and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).

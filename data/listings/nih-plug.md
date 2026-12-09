@@ -21,7 +21,7 @@ last_update_note: "Last commit Sep 2026 (GitHub). README says the framework is i
 added: 2026-12-07
 differentiators:
   - text: "The only Rust framework here, building VST3 and CLAP."
-    vs: &peers [ableton-link, audiokit, cabbage, dpf, dplug, hise, iplug2, juce, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, tracktion-engine, vst3-sdk]
   - text: "In maintenance mode, with a community fork continuing."
     vs: *peers
 keywords:
@@ -100,3 +100,4 @@ An audio plugin framework for Rust that builds VST3 and CLAP plugins from one co
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

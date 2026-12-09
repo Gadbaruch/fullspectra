@@ -20,7 +20,7 @@ last_update_note: "Bloom 3.2 on the App Store (19 Sep 2023); Bloom: 10 Worlds la
 added: 2026-12-07
 differentiators:
   - text: "Composes on its own once you stop touching the screen."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, ambient-garden, brian-eno-reflection, chrome-music-lab, electronauts, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope, virtuoso]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, ambient-garden, brain-fm, brian-eno-reflection, chrome-music-lab, electronauts, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope, virtuoso]
   - text: "Each tap plays a note with a spreading circle that repeats and fades, so you seed the piece by touch."
     vs: *peers
 keywords:
@@ -136,3 +136,4 @@ An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap th
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of toys (5 listings).
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).

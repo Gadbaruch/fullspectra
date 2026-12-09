@@ -28,7 +28,7 @@ keywords:
     why: "Split into separate packages (AudioKit, SoundpipeAudioKit, AudioKitUI and more) that you add as needed."
 differentiators:
   - text: "Written in Swift for Apple platforms only (iOS, macOS, tvOS and visionOS), and added to an app as Swift packages from Xcode."
-    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, cabbage, clap, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Aimed at building iPhone, iPad and Mac apps, with ready nodes for synthesis, effects, sampling, sequencing and pitch tracking."
     vs: *peers
   - text: "Can be coded on an iPad in Swift Playgrounds, and ships a Cookbook app of one-screen recipes to copy from."
@@ -137,3 +137,4 @@ An open-source Swift framework for building audio apps on iPhone, iPad and Mac. 
 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Plugin & app frameworks: the README calls it "an audio synthesis, processing, and analysis platform for iOS, macOS (including Catalyst), and tvOS", a library for building apps. Facts from the AudioKit and Cookbook READMEs, LICENSE and Package.swift (raw.githubusercontent.com) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

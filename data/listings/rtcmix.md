@@ -30,7 +30,7 @@ keywords:
     why: "A computer-music language from academic electroacoustic composition, in the MUSIC-N family."
 differentiators:
   - text: "Scores are scripts in Minc, a C-like language, or in Perl or Python, that call ready-made instruments such as WAVETABLE."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, sapf, supercollider, vult]
+    vs: &peers [chuck, ciaramella, cmajor, csound, faust, mimium, nyquist, sapf, supercollider, vult]
   - text: "The whole engine, scheduler included, embeds in C/C++ apps, in Max and Pd as the rtcmix~ object, and in Unity as uRTcmix."
     vs: *peers
   - text: "Descends from Paul Lansky's cmix (1985), made real-time at Columbia in 1995."
@@ -120,3 +120,4 @@ A computer-music language and real-time engine for synthesizing and processing s
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio languages: rtcmix.org calls it "a real-time software system for synthesizing and processing digital audio" with scores "written using the Minc language". Facts from rtcmix.org (home, about) and the GitHub README, AUTHORS and LICENSE via raw.githubusercontent.com, and YouTube oEmbed.
 - 2026-12-09 images added (third-party YouTube frame of RTcmixShell from Neil Thornock's video) (Claude).
 - 2026-12-09 independent video demo(s) added: Neil Thornock (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

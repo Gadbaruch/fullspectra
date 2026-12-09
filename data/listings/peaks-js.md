@@ -21,7 +21,7 @@ last_update_note: "4.0.0 on npm (30 Aug 2025); documentation edits on Codeberg i
 added: 2026-12-08
 differentiators:
   - text: "Shows a zoomable, scrollable waveform and a fixed-width overview of the whole file together, with mouse, touch and keyboard control."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Point and segment markers let users annotate audio, for example to mark music versus speech or clips to cut."
     vs: *peers
   - text: "Can load waveform data precomputed on a server with the BBC's audiowaveform tool, so long recordings needn't be decoded in the browser."
@@ -103,3 +103,4 @@ A JavaScript component for showing and interacting with audio waveforms in a web
 
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Web audio libraries: the README calls it "a client-side JavaScript component to display and interact with audio waveforms in the browser".
+- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

@@ -27,7 +27,7 @@ keywords:
     why: "Colour-coded tags and format badges let you sort a large library by eye."
 differentiators:
   - text: "Opens Logic Pro, Pro Tools, Cubase, Ableton Live, Reaper and Studio One sessions to list the plugins they use and which are missing."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Saves your whole collection, with tags and licence details, as a CSV snapshot, and imports iLok License Manager exports to restore them."
     vs: *peers
   - text: "After a 7-day trial, scanning and browsing stay free; a $9.99 one-time licence unlocks updates, tags and cleanup."
@@ -109,3 +109,4 @@ A Mac app that finds every VST, VST3, AU, AAX, CLAP and Waves plugin on your com
 - 2026-12-08 differentiators re-checked against new shelf peer `wide-blue-sound-audio-plugin-uninstaller` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

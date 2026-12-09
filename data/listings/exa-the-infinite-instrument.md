@@ -20,13 +20,13 @@ last_update_note: "Full release on Steam 14 Jan 2020; the last developer news po
 added: 2026-12-08
 differentiators:
   - text: "You design your own instruments by drawing and arranging playable shapes in space, each loaded with any SoundFont or sample of your own."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Records the motions as well as the notes of each loop, and replays them with a robot performer, so a song becomes a virtual band you can watch."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Sends up to 64 channels of live MIDI to other music software and exports loops and songs as WAV."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "No developer update since its 2020 full release (Dec 2026)."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
 keywords:
   - k: immersive
     why: "A room-scale VR space where instruments surround you and you hit them with mallets and bows."
@@ -150,3 +150,4 @@ A VR music studio where you build your own instruments out of shapes called ring
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under VR & XR worlds: Steam calls it "an immersive virtual-reality environment for composing your own music". Facts from the Steam store page, the Steam app-details and news feeds; mentions from search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).

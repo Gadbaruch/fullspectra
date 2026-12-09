@@ -27,7 +27,7 @@ keywords:
     why: "Does one job, for one maker: getting Softube products installed and licensed."
 differentiators:
   - text: "Manages only Softube's own plug-ins and Flow subscription products, and activates them on iLok without the iLok License Manager."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Shows the installed and the newest version of each Softube plug-in side by side, with Uninstall All and Update All actions."
     vs: *peers
   - text: "Downloaded from a signed-in Softube account page rather than a public link, and needs an iLok account linked to it."
@@ -105,3 +105,4 @@ Softube's free app for installing and activating its plug-ins. You sign in with 
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Plugin managers: Softube calls it "the best way to install and activate your plug-ins". Facts from softube.com support pages and search results.
+- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).
