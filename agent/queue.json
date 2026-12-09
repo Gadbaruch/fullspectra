@@ -3264,9 +3264,10 @@
    "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "utilities/routing"
+   "shelf": "utilities/routing",
+   "slug": "vb-audio-voicemeeter"
   },
   {
    "name": "JACK Audio Connection Kit",
@@ -3286,9 +3287,10 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "slug": "native-instruments-native-access"
   },
   {
    "name": "Waves Central",
@@ -3352,9 +3354,10 @@
    "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "toys/music-games"
+   "shelf": "toys/music-games",
+   "slug": "so-far-so-good-incredibox"
   },
   {
    "name": "Rhythm Doctor",
@@ -4314,8 +4317,9 @@
     "https://www.musicradar.com/news/ik-multimedia-t-racks-comprexxor-free-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ik-multimedia-comprexxor"
   },
   {
    "name": "TriceraChorus",
@@ -4828,8 +4832,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-modo-bass"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ik-multimedia-modo-bass-2"
   },
   {
    "name": "Quanta 2",

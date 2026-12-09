@@ -20,8 +20,8 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The only slap bass instrument on this shelf."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers]
+  - text: "Built for slap bass alone, a sampled instrument rather than a general bass with a slap mode."
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, ik-multimedia-modo-bass-2]
   - text: "Thumb slaps, pops and ghost notes mapped for keyboard playing."
     vs: *peers
 keywords:
@@ -126,3 +126,4 @@ A sampled slap bass instrument with the thumb slaps, pops, ghost notes and slide
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-07 v12: moved to instruments/real-instruments/strings (realism goal in Waves' description), instrument bass; judgement → Backfill to review. Agent, requested by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); rewrote "the only slap bass instrument on this shelf" (MODO BASS 2 also plays slap), `vs` updated (Claude, agent loop).

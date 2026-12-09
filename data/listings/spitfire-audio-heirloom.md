@@ -21,7 +21,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "An emotional chamber ensemble from Keaton Henson, with strings, woodwinds, piano and guitars."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2]
   - text: "Recorded at London's Church Studios."
     vs: *peers
 keywords:
@@ -120,3 +120,4 @@ An emotional chamber ensemble from Keaton Henson: delicate strings, raw woodwind
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “The natural sounds of the players and their instruments captured during a performance.”. Flagged for Gad.
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); still hold, `vs` updated (Claude, agent loop).

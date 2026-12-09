@@ -1968,3 +1968,23 @@ altered-labs:
   about: Maker of drum machine plugins and apps (9A9, 8A8, 6A6, CA-78) and VCV Rack modules.
   checked: false
   source: https://alteredlabs.net/products
+
+so-far-so-good:
+  name: So Far So Good
+  site: https://www.incredibox.com/
+  kind: indie
+  founded: 2011
+  based: Lyon, France
+  size: small
+  about: Three-person studio behind Incredibox, the beatbox music game they began as a side project in 2006.
+  checked: false
+  source: https://www.incredibox.com/press
+
+vb-audio:
+  name: VB-Audio
+  site: https://vb-audio.com/
+  kind: indie
+  based: France
+  about: Vincent Burel's company; makes the Voicemeeter mixers, VB-Cable virtual audio cables and the VBAN network audio protocol.
+  checked: false
+  source: https://vb-audio.com/

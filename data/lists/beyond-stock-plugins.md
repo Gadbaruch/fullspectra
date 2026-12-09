@@ -16,6 +16,8 @@ sections:
         why: "Parallel compression and parallel saturation in one plugin, with no bus routing: blend a crushed copy and a saturated copy under the dry sound."
       - tool: softube-vca-compressor
         why: "A model of a punchy 1970s VCA compressor, with a mix knob for parallel compression."
+      - tool: ik-multimedia-comprexxor
+        why: "A model of the Distressor: fixed-threshold ratio curves you drive into, from gentle levelling to obvious squash, plus switchable harmonics. Learn gain staging into a compressor."
   - heading: Dynamics on one frequency range
     picks:
       - tool: fabfilter-pro-mb

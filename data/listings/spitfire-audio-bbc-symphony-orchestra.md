@@ -22,7 +22,7 @@ last_update_note: "Core page lists a later update (muted brass, extended legatos
 added: 2026-12-07
 differentiators:
   - text: "A full symphony orchestra with a free Discover edition."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2]
   - text: "Projects move between free, Core and Professional editions."
     vs: *peers
 keywords:
@@ -157,3 +157,4 @@ A complete symphony orchestra (strings, brass, woodwinds, percussion) recorded w
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 complaint (Gad): "we say it's freemium but I don't find a free download" on the Core page. Re-checked spitfireaudio.com 8 Dec 2026: Discover page shows "Free" (needs a Spitfire account sign-in); Core page shows €449 and no free download. Freemium stands; main link moved from the Core page to the Discover page, Core added as its own link, price note says where the free edition is.
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); still hold, `vs` updated (Claude, agent loop).
