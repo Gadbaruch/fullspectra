@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Time-stretch and pitch-shift in real-time and offline modes."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch, tal-vocoder]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch, tal-vocoder, zynaptiq-pitchmap, zynaptiq-orange-vocoder]
   - text: "Draw how pitch changes over time."
     vs: *peers
 keywords:
@@ -124,3 +124,4 @@ A time-stretch and pitch-shift processor with real-time and offline modes, for c
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).

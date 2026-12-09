@@ -24,6 +24,8 @@ sections:
         why: "Physically models the record, stylus and turntable rather than looping noise, from subtle record colour to warped playback."
       - tool: waves-rogue-samptone
         why: "Six vintage digital sampler circuits, each with its own quirks, from crunchy and dusty to punchy and fat. Made for beatmakers."
+      - tool: xln-audio-rc-20-retro-color
+        why: "Noise, wobble, distortion and bit-crush modules with one Magnitude knob; version 2 adds an echo."
   - heading: Drums that knock
     picks:
       - tool: soundtoys-decapitator

@@ -27,7 +27,7 @@ keywords:
     why: "Wow modulation adds slow, wide movement."
 differentiators:
   - text: "Three sections: wow and flutter, tape aging with crinkle, and a resonant filter."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl, softube-dirty-tape, xln-audio-rc-20-retro-color]
   - text: "Modelled on NEOLD's own approach to tape modulation."
     vs: *peers
 tags: [emulation]
@@ -134,3 +134,4 @@ A tape modulation and lo-fi effect with three sections: a modulation block for w
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).

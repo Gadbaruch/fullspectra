@@ -20,7 +20,7 @@ last_update_note: "Plugin version of the 2018 Reason Rack Extension"
 added: 2026-12-08
 differentiators:
   - text: "A vector synth: four oscillators sit at the corners of a pad, and you draw a path that moves the mix between them."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, tonecraft-tokyo-locus-wave]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, tonecraft-tokyo-locus-wave, waldorf-largo-2]
   - text: "Waves range from analog-style and additive to spectrum and sampled sources."
     vs: *peers
   - text: "Two filters with 28 types, two effect slots, an arpeggiator and over 1,300 presets."
@@ -95,3 +95,4 @@ A vector synth: four oscillators at the corners of a pad, and a path you draw th
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Wavetable: morphing between waves with vector paths.
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).

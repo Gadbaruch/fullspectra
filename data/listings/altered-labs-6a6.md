@@ -20,7 +20,7 @@ last_update_note: "Launched Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "A eight-voice drum machine with its own synthesis engine, inspired by the Roland TR-606, and seven kinds of drive on every voice."
-    vs: &peers [altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+    vs: &peers [altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, d16-drumazon-2]
   - text: "Tight voices and an accent that makes hits harder and brighter, in the spirit of the old silver drum boxes."
     vs: *peers
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
@@ -85,3 +85,4 @@ A synthesised drum machine inspired by the TR-606: eight tight voices, an accent
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesised drum machine.
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).

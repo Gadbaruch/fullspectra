@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Uses the original 1985 TR-707 sample ROM with Analog Circuit Behavior modelling of the circuits around it."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, unfiltered-audio-battalion, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, unfiltered-audio-battalion, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78, d16-drumazon-2]
   - text: "All 15 original sounds and 64 original patterns, plus 43 new patterns and kits."
     vs: *peers
   - text: "Adds tuning, decay and sample-rate controls and a sequencer with flams, sub-steps and per-instrument shuffle."
@@ -100,3 +100,4 @@ Roland's software version of the TR-707, its 1985 digital drum machine. It plays
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: with the other Roland TR drum machine models.
 - 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).

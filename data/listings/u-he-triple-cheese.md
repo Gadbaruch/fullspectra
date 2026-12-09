@@ -21,7 +21,7 @@ last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free instrument here: three comb filters generate the sound, with no oscillators."
-    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, audiothing-noises]
+    vs: &peers [spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, audiothing-noises, newfangled-audio-generate]
   - text: "Won the 2006 KVR Developer Challenge."
     vs: *peers
 tags: [funky-design]
@@ -125,3 +125,4 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - 2026-12-07 approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).

@@ -28,7 +28,7 @@ keywords:
     why: "Generates an editable patch from a short audio clip and mutates presets."
 differentiators:
   - text: "An AI model builds an editable patch from a short audio clip."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto, tonecraft-tokyo-locus-wave]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, native-instruments-massive, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto, tonecraft-tokyo-locus-wave, waldorf-largo-2]
   - text: "A free Player version plays presets with macros."
     vs: *peers
 tags: [ai]
@@ -145,3 +145,4 @@ NI's flagship wavetable synth and the successor to Massive X. It adds an in-hous
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).

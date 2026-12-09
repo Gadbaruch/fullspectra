@@ -20,7 +20,7 @@ last_update_note: "Released 18 March 2026 (Sound On Sound, MusicRadar, Gearnews 
 added: 2026-12-08
 differentiators:
   - text: "Compares a mix's tonal balance with target curves, now captured from Spotify, YouTube or any app via a standalone app."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, zplane-tonic-2, sonnox-listenhub]
   - text: "Captures new targets straight from audio on the DAW timeline."
     vs: *peers
   - text: "Adds vocal balance, dynamics and stereo width meters, and a built-in hybrid static and dynamic EQ."
@@ -97,3 +97,4 @@ A mixing and mastering meter that shows how a track's tonal balance compares wit
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Metering & analysis: a tonal-balance meter with target curves.
+- 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).

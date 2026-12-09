@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "A full orchestra, big cinematic drums and the sound design around them."
 how_picked: "A DAW built for writing to picture, orchestral libraries from a free sketchpad up, trailer-scale percussion and choir, synths and sound design with film credits, and a post DAW for games. Two have free editions."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Write to picture
     picks:
@@ -38,6 +38,8 @@ sections:
         why: "Spawns thousands of sounds in 3D and records them with virtual mics. Used at Skywalker Sound for Palpatine's Force lightning in The Rise of Skywalker (developer's blog)."
       - tool: fabfilter-volcano
         why: "Up to four analog-style filters with drag-and-drop modulation. Film and game composer James Hannigan uses it for character in his scores (FabFilter artist page)."
+      - tool: softube-parallels
+        why: "Two layers of odd multi-waveforms, made for moody cues and soundscapes."
   - heading: Games
     picks:
       - tool: steinberg-nuendo

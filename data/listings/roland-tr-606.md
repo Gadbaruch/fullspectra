@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Roland's own model of the 1981 TR-606 Drumatix, the TB-303's companion drum machine."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, roland-tr-909, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, roland-tr-808, roland-tr-909, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-707, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78, d16-drumazon-2]
   - text: "Adds tuning, decay and level per sound, flams, sub-steps and pattern variations the original lacked."
     vs: *peers
   - text: "Built-in step sequencer that syncs to the DAW, with separate outputs and a link to the TR-06 hardware."
@@ -89,3 +89,4 @@ Roland's software model of the TR-606 Drumatix, the 1981 drum machine made as a 
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).

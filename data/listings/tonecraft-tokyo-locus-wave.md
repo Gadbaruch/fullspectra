@@ -20,7 +20,7 @@ last_update_note: "Version 1.1.0 added WAVESCAPE (load your own WAVs and samples
 added: 2026-12-08
 differentiators:
   - text: "A wavetable synth that places each sound left to right and near to far, and keeps it moving while it plays."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, waldorf-largo-2]
   - text: "Delays come back from where the sound sits; effects can be put in any order."
     vs: *peers
   - text: "Load your own WAV wavetables and samples (version 1.1)."
@@ -89,3 +89,4 @@ A free wavetable synth that places each sound in space, left to right and near t
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Wavetable: a free wavetable synth.
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).

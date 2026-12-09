@@ -21,7 +21,7 @@ last_update_note: "v1.9.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "The only phase-distortion synth here, from Casio's CZ-1 and CZ-101."
-    vs: &peers [arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii, psorvia-fm, audio-damage-phosphor-3, nektar-bolt]
+    vs: &peers [arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, waves-flow-motion-fm-synth, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii, psorvia-fm, audio-damage-phosphor-3, nektar-bolt, sugar-bytes-aparillo]
   - text: "Arturia reverse-engineered the original code."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ A reimagining of Casio's CZ-1 and CZ-101, which made sounds with phase distortio
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).

@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When a mix sounds off and you can't say why, these make the problem visible or audible."
 how_picked: "Each one points at a specific problem: level, balance against reference tracks, clashing frequencies, harshness, phase, or a room you can't trust. Some also fix what they find."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Compare
     picks:
@@ -12,6 +12,8 @@ sections:
         why: "Load reference tracks, loudness-match them to your mix and switch back and forth, with spectrum, stereo image and LUFS side by side. Used for referencing on the KPop Demon Hunters soundtrack (Sound On Sound)."
       - tool: izotope-tonal-balance-control-3
         why: "Shows how your track's tonal balance compares with target curves for a genre or a reference; the standalone app captures targets from any audio playing on the computer."
+      - tool: sonnox-listenhub
+        why: "Plays reference tracks from streaming apps loudness-matched against your mix, with one-click mono, sides and band solos."
   - heading: See it
     picks:
       - tool: waves-paz-analyzer

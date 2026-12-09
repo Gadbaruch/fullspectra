@@ -3045,11 +3045,10 @@
    "why": "fills utilities/mastering-assistants (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "utilities/mastering-assistants",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "landr-mastering-plugin-pro"
   },
   {
    "name": "FASTER MASTER",
@@ -3118,11 +3117,10 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "instruments/real-instruments/percussion",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "aas-chromaphone-3"
   },
   {
    "name": "Latin Percussion",
@@ -3951,10 +3949,9 @@
     "https://www.soundonsound.com/news/izotope-announce-equinox-reverb-plug"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "izotope-equinox"
   },
   {
    "name": "Temperance Pro",
@@ -3967,10 +3964,9 @@
     "https://www.gearnews.com/eventide-temperance-pro-studio/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "eventide-temperance-pro"
   },
   {
    "name": "Wave Shifter",
@@ -3983,10 +3979,9 @@
     "https://bedroomproducersblog.com/2025/02/13/minimal-audio-wave-shifter/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "minimalaudio.com returns 403 to our crawler; retry later"
   },
   {
    "name": "MegaMod",
@@ -4041,10 +4036,9 @@
     "https://www.soundonsound.com/news/universal-audio-release-uad-topline-vocal-tune"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "uaudio.com returns 429 (rate limited) to our crawler; retry later"
   },
   {
    "name": "JX-3P",
@@ -4057,10 +4051,9 @@
     "https://www.musicradar.com/news/roland-updates-jx-3p"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "roland-jx-3p"
   },
   {
    "name": "T-De-Esser 2",
@@ -4087,10 +4080,9 @@
     "https://www.musicradar.com/news/softube-dirty-tape-free-vst-plugin"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "softube-tape"
   },
   {
    "name": "Lifeline Console",
@@ -4117,10 +4109,9 @@
     "https://www.soundonsound.com/news/steinberg-release-vst-live-pro-2"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript"
   },
   {
    "name": "Bloom Drum Machine",
@@ -4147,10 +4138,9 @@
     "https://www.synthtopia.com/content/2024/12/04/izotope-cascadia-intelligent-tape-delay-adds-depth-without-clouding-your-mix/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "izotope-cascadia"
   },
   {
    "name": "Hollow",
@@ -4163,10 +4153,9 @@
     "https://www.musicradar.com/news/sinevibes-hollow-space-reverb-plugin"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sinevibes-hollow"
   },
   {
    "name": "CrushStation",
@@ -4179,10 +4168,9 @@
     "https://www.soundonsound.com/news/eventide-crushstation-overdrive-plug-desktop-mobile"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "eventide-crushstation"
   },
   {
    "name": "Trackspacer",
@@ -4223,10 +4211,9 @@
     "https://www.synthtopia.com/content/2019/02/11/novation-offers-free-tracktion-biotek-synth-to-sound-collective-community/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "tracktion-biotek-3"
   },
   {
    "name": "Groove Agent 6",
@@ -4239,10 +4226,9 @@
     "https://www.soundonsound.com/reviews/steinberg-groove-agent"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript"
   },
   {
    "name": "Drumazon 2",
@@ -4255,10 +4241,9 @@
     "https://cdm.link/d16-drumazon-2-909-review/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "d16-drumazon-2"
   },
   {
    "name": "INTENSITY 2",
@@ -4271,10 +4256,9 @@
     "https://www.gearnews.com/deal-get-zynaptiq-intensity-at-over-50-off/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "zynaptiq-intensity"
   },
   {
    "name": "Dolby Atmos Composer",
@@ -4301,10 +4285,9 @@
     "https://www.gearnews.com/audiomodern-loopmix-is-an-advanced-real-time-loop-plugin-for-any-genre/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "audiomodern.com returns 403 to our crawler; retry later"
   },
   {
    "name": "Comprexxor",
@@ -4332,10 +4315,9 @@
     "https://www.gearnews.com/the-tricerachorus-is-the-newest-of-the-eventide-audio-dot9-pedals/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "eventide-tricerachorus"
   },
   {
    "name": "Luminance v2",
@@ -4348,10 +4330,9 @@
     "https://www.synthtopia.com/content/2021/03/23/sinevibes-luminance-2-turns-anything-into-a-pad-sound/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sinevibes-luminance"
   },
   {
    "name": "Switch v3",
@@ -4364,10 +4345,9 @@
     "https://cdm.link/sinevibes-switch-v3-gate-sequencer/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sinevibes-switch"
   },
   {
    "name": "Atomika",
@@ -4380,10 +4360,9 @@
     "https://www.gearnews.com/cherry-audio-atomika-polivoks-in-the-box/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "cherry-audio-atomika"
   },
   {
    "name": "Generate",
@@ -4396,10 +4375,9 @@
     "https://www.attackmagazine.com/reviews/gear-software/newfangled-audio-generate/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "newfangled-audio-generate"
   },
   {
    "name": "Unique",
@@ -4412,10 +4390,9 @@
     "https://www.musicradar.com/news/sugar-bytes-presents-its-unique-take-on-what-an-ios-synth-should-be"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sugar-bytes-unique"
   },
   {
    "name": "Repeater",
@@ -4428,10 +4405,9 @@
     "https://www.gearnews.com/d16-repeater-ultimate-delay-plug/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "d16-repeater"
   },
   {
    "name": "Objeq Delay 2",
@@ -4444,10 +4420,9 @@
     "https://www.musicradar.com/reviews/applied-acoustics-systems-objeq-delay"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "aas-objeq-delay-2"
   },
   {
    "name": "Instant Phaser Mk II",
@@ -4460,10 +4435,9 @@
     "https://www.musicradar.com/reviews/eventide-instant-phaser-mk-ii"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "eventide-instant-phaser-mk-ii"
   },
   {
    "name": "BASSROOM",
@@ -4476,10 +4450,9 @@
     "https://www.gearnews.com/mastering-the-mix-bassroom-gets-your-bottom-end-in-shape/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "masteringthemix.com returns 429 (rate limited) to our crawler; retry later"
   },
   {
    "name": "Vocoflex",
@@ -4492,10 +4465,9 @@
     "https://www.musicradar.com/news/dreamtonics-vocoflex"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "dreamtonics.com returns 403 to our crawler; retry later"
   },
   {
    "name": "Dawesome MYTH",
@@ -4508,10 +4480,9 @@
     "https://www.soundonsound.com/news/tracktion-present-dawesome-myth"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "tracktion-dawesome-myth"
   },
   {
    "name": "TAL-Pha",
@@ -4552,10 +4523,9 @@
     "https://www.musicradar.com/news/klevgrand-richter-compressor-plugin"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "klevgrand-richter"
   },
   {
    "name": "MO-TT",
@@ -4582,10 +4552,9 @@
     "https://www.synthtopia.com/content/2015/06/26/uvi-intros-relayer-precision-creative-delay-for-mac-windows/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "uvi-relayer"
   },
   {
    "name": "Shade",
@@ -4598,10 +4567,9 @@
     "https://www.gearnews.com/uvi-shade-a-creative-filter-with-massive-amounts-of-modulation/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "uvi-shade"
   },
   {
    "name": "LX480 Essentials",
@@ -4614,10 +4582,9 @@
     "https://www.gearnews.com/relab-lx480-essentials-4-classic-l480-reverbs-for-usd-39-introductory-offer/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "relab-lx480-essentials"
   },
   {
    "name": "Fog Convolver 2",
@@ -4630,10 +4597,9 @@
     "https://www.synthtopia.com/content/2015/06/25/audiothing-intros-fog-convolver-realtime-convolution-processor/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "audiothing-fog-convolver-2"
   },
   {
    "name": "Airspace",
@@ -4674,10 +4640,9 @@
     "https://www.synthtopia.com/content/2013/04/29/sinevibes-intros-intertia-envelope-sequencer-cluster-animated-filter/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sinevibes-cluster"
   },
   {
    "name": "V-Pan",
@@ -4704,10 +4669,9 @@
     "https://www.synthtopia.com/content/2012/01/27/zynaptiq-pitchmap-now-available-check-out-this-demo-of-what-it-can-do/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "zynaptiq-pitchmap"
   },
   {
    "name": "RC-20 Retro Color v2",
@@ -4720,10 +4684,9 @@
     "https://www.musicradar.com/reviews/tech/xln-audio-rc-20-retro-color-646595"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "xln-audio-rc-20-retro-color"
   },
   {
    "name": "Plasma",
@@ -4736,10 +4699,9 @@
     "https://www.soundonsound.com/news/plasma-intelligent-saturation-plug-izotope"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "izotope-plasma"
   },
   {
    "name": "Dirty Tape",
@@ -4752,10 +4714,9 @@
     "https://bedroomproducersblog.com/2022/01/25/softube-dirty-tape/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "softube-dirty-tape"
   },
   {
    "name": "BLEASS Granulizer",
@@ -4768,10 +4729,9 @@
     "https://cdm.link/bleass-brings-tape-stop-and-slowdown-and-granulizer-to-mac-and-pc-plus-cdm-bonus/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "bleass-granulizer"
   },
   {
    "name": "Duck 2",
@@ -4784,10 +4744,9 @@
     "https://www.musicradar.com/news/get-instant-sidechain-pumping-with-devious-machines-duck-plugin"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "devious-machines-duck-2"
   },
   {
    "name": "TONIC 2",
@@ -4800,10 +4759,9 @@
     "https://www.musicradar.com/news/zplane-tonic-music-theory-plugin"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "zplane-tonic-2"
   },
   {
    "name": "ListenHub",
@@ -4816,10 +4774,9 @@
     "https://www.synthtopia.com/content/2022/03/05/sonnox-releases-listenhub-mixing-tool-for-macos/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sonnox-listenhub"
   },
   {
    "name": "MODO BASS 2",
@@ -4847,10 +4804,9 @@
     "https://www.musicradar.com/how-to/how-to-get-started-with-audio-damage-quanta"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
   },
   {
    "name": "SubBoomBass 2",
@@ -4863,10 +4819,9 @@
     "https://www.synthtopia.com/content/2017/11/23/rob-papen-intros-subboombass-2/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "rob-papen-subboombass-2"
   },
   {
    "name": "Aparillo",
@@ -4879,10 +4834,9 @@
     "https://www.musicradar.com/news/sugar-bytes-brings-its-aparillo-soundscape-synth-to-the-ipad"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sugar-bytes-aparillo"
   },
   {
    "name": "SkyDust 3D",
@@ -4895,10 +4849,9 @@
     "https://www.musicradar.com/news/sound-particles-skydust-3d-spatial-audio-interview"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "soundparticles.com product page renders only with JavaScript (no readable facts or images for our crawler)"
   },
   {
    "name": "Model 5000",
@@ -4925,10 +4878,9 @@
     "https://www.soundonsound.com/news/zynaptiq-launch-adaptiverb"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "zynaptiq-adaptiverb"
   },
   {
    "name": "Replicant 3",
@@ -4941,10 +4893,9 @@
     "https://www.synthtopia.com/content/2017/07/27/audio-damage-brings-instant-autechre-replicant-2-to-ios/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
   },
   {
    "name": "ORANGE VOCODER IV",
@@ -4957,10 +4908,9 @@
     "https://www.gearnews.com/meet-zynaptiq-pitchmapcolors-and-orange-vocoder-nano/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "zynaptiq-orange-vocoder"
   },
   {
    "name": "Parallels",
@@ -4973,10 +4923,9 @@
     "https://www.synthtopia.com/content/2019/03/13/softube-intros-parallels-dual-source-dream-synth/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "softube-parallels"
   },
   {
    "name": "PolyM",
@@ -5003,10 +4952,9 @@
     "https://bedroomproducersblog.com/2015/07/08/waldorf-largo-review/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "waldorf-largo-2"
   },
   {
    "name": "Triaz",
@@ -5033,10 +4981,9 @@
     "https://www.gearnews.com/audio-damage-axon-2-drum-synth-driven-artificial-intelligence/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
   },
   {
    "name": "Forbidden Planet",
@@ -5063,10 +5010,9 @@
     "https://www.musicradar.com/news/minimal-audio-swarm-reverb"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "queued",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "reason": "minimalaudio.com returns 403 to our crawler; retry later"
   },
   {
    "name": "Tverb",
@@ -5079,10 +5025,9 @@
     "https://www.musicradar.com/reviews/tech/eventide-tverb-640413"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "eventide-tverb"
   },
   {
    "name": "Supermodal",
@@ -5095,10 +5040,9 @@
     "https://www.synthtopia.com/content/2023/01/23/polyverse-supermodal-filter-features-27-modes-morphing-between-modes/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "polyverse-supermodal"
   },
   {
    "name": "Wider 2",
@@ -5111,10 +5055,9 @@
     "https://www.soundonsound.com/news/polyverse-launch-free-mono-compatible-wider-plug"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "polyverse-wider"
   },
   {
    "name": "Corrosion v2",
@@ -5127,10 +5070,9 @@
     "https://www.synthtopia.com/content/2021/07/26/sinevibes-corrosion-2-gives-mac-users-15-ways-to-distort-sounds/"
    ],
    "score": 4,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "listings-58 (Gad session)",
-   "claimed_at": "2026-12-09T11:04"
+   "slug": "sinevibes-corrosion"
   },
   {
    "name": "Ultimate Vocal Remover",

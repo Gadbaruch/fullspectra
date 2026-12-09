@@ -1988,3 +1988,37 @@ vb-audio:
   about: Vincent Burel's company; makes the Voicemeeter mixers, VB-Cable virtual audio cables and the VBAN network audio protocol.
   checked: false
   source: https://vb-audio.com/
+
+zynaptiq:
+  name: Zynaptiq
+  site: https://www.zynaptiq.com/
+  kind: company
+  about: German maker of AI-driven and spectral audio processors, including UNFILTER, PITCHMAP, ADAPTIVERB and ORANGE VOCODER.
+  checked: false
+  source: https://www.zynaptiq.com/
+
+xln-audio:
+  name: XLN Audio
+  site: https://www.xlnaudio.com/
+  kind: company
+  based: Stockholm, Sweden
+  about: Swedish maker of drum and production plugins, including Addictive Drums, XO, Life and RC-20 Retro Color.
+  checked: false
+  source: https://www.xlnaudio.com/
+
+devious-machines:
+  name: Devious Machines
+  site: https://www.deviousmachines.com/
+  kind: indie
+  about: UK maker of creative effect plugins, including Duck, Texture, Infiltrator and Multiband X6.
+  checked: false
+  source: https://www.deviousmachines.com/
+
+landr:
+  name: LANDR
+  site: https://www.landr.com/
+  kind: company
+  based: Montreal, Canada
+  about: Music platform behind online AI mastering, distribution, samples and the LANDR Mastering Plugin.
+  checked: false
+  source: https://www.landr.com/

@@ -21,7 +21,7 @@ last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Ensoniq SQ-80: sampled waves through analog filters."
-    vs: &peers [arturia-prophet-vs-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto, tonecraft-tokyo-locus-wave]
+    vs: &peers [arturia-prophet-vs-v, native-instruments-massive, native-instruments-massive-xl, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waves-codex-wavetable-synth, waldorf-blofeld-plugin, minimal-audio-current, korg-wavestation, rob-papen-vecto, tonecraft-tokyo-locus-wave, waldorf-largo-2]
   - text: "15 modern effects added."
     vs: *peers
 keywords:
@@ -140,3 +140,4 @@ A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).

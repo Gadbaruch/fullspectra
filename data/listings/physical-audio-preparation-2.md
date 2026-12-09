@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Models two strings that collide with a rattle and a dynamic fret, the way a prepared piano's objects do."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-tetrad]
+    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-tetrad, aas-chromaphone-3]
   - text: "Strings can be plucked, bowed (force on pitch bend, position on mod wheel) or excited by side-chained audio."
     vs: *peers
   - text: "Comes from Edinburgh University research on collision modelling; supports MPE and MTS-ESP microtuning."
@@ -101,3 +101,4 @@ A physical modelling instrument of 'prepared' strings, from a team that grew out
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Physical modelling: a modelled prepared-string instrument.
 - 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).

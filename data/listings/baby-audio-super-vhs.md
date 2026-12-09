@@ -21,7 +21,7 @@ last_update_note: "iOS v1.0 (App Store, 27 Jul 2023); desktop changelog not chec
 added: 2026-12-07
 differentiators:
   - text: "Six one-knob 80s effects, from VHS static to a 'bad hall' reverb."
-    vs: &peers [arturia-tape-mello-fi, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl]
+    vs: &peers [arturia-tape-mello-fi, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl, softube-dirty-tape, xln-audio-rc-20-retro-color]
   - text: "Also runs on iPhone and iPad as an AUv3."
     vs: *peers
 tags: [funky-design]
@@ -126,3 +126,4 @@ An 80s nostalgia channel strip of six one-knob effects: VHS static noise, consum
 - 2026-12-07 euro prices added; approved by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).

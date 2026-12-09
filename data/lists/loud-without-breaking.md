@@ -22,6 +22,8 @@ sections:
         why: "Four tube stages add saturation and density, so tracks sound fuller and louder at the same peak level. On the master bus of the KPop Demon Hunters soundtrack, per Sound On Sound."
       - tool: minimal-audio-fuse-compressor
         why: "Up to six bands of upward and downward compression, so quiet detail comes up and peaks come down before the limiter."
+      - tool: zynaptiq-intensity
+        why: "Brings out detail and perceived loudness with one knob, without pumping."
   - heading: The limiter
     picks:
       - tool: fabfilter-pro-l

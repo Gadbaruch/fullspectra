@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Turns mono plugins from any brand into multichannel immersive processors."
-    vs: &peers [adptr-metric-ab, brainworx-bx-mastering-studio, brainworx-bx-meter, fugue-machine-rubato, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu, offscript-plugin-viewer]
+    vs: &peers [adptr-metric-ab, brainworx-bx-mastering-studio, brainworx-bx-meter, fugue-machine-rubato, output-co-producer, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu, offscript-plugin-viewer, vb-audio-voicemeeter]
   - text: "Made for object-based and multichannel immersive mixes."
     vs: *peers
 keywords:
@@ -114,3 +114,4 @@ Turns mono plugins by Waves and other brands into multichannel immersive process
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 18 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of utilities (18 listings).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (vb-audio-voicemeeter); still hold, `vs` updated (Claude).

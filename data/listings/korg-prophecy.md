@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "The only hardware recreation on this shelf: KORG's own model of its 1995 Prophecy and its MOSS engine, with five of the seven original oscillator types."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, physical-audio-preparation-2, physical-audio-tetrad]
+    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, physical-audio-preparation-2, physical-audio-tetrad, aas-chromaphone-3]
   - text: "Brass, reed and plucked-string models sit beside analog-style, VPM, cross/ring/sync and comb-filtered noise oscillators."
     vs: *peers
   - text: "Each oscillator can pass through a CLIP or RESO wave shaper blended with the dry signal, plus amp feedback."
@@ -126,3 +126,4 @@ KORG's software recreation of the Prophecy, its 1995 solo synth built on the MOS
 - 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Physical modelling: KVR's description calls it "the revival of the 90's physical modeling sound" and KORG lists brass, reed and plucked-string models in the MOSS engine, and Rekkerd calls it a physical modeling synthesizer.
 - 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).

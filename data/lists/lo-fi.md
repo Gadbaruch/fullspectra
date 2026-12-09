@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "A laptop or a phone, soft keys, a wobble in the pitch and a bit of hiss."
 how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Four are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Make it at home
     picks:
@@ -36,6 +36,8 @@ sections:
         why: "Free and open source: a reel-to-reel tape model with wow, flutter and a section for worn, degraded tape, from subtle warmth to heavy lo-fi."
       - tool: izotope-vinyl
         why: "Free: record dust, scratches, warp and wear picked by decade, plus a Lo-fi mode for the worn tone of late-80s sampled records."
+      - tool: softube-dirty-tape
+        why: "Two knobs: drive, and dirt for flutter, wobble and dropouts."
   - heading: Small spaces
     picks:
       - tool: waves-lofi-space

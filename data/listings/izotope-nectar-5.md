@@ -23,7 +23,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Moments transcribes the lyrics so you can put throws, doubling or harmonies on single words (in ARA hosts)."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch, tal-vocoder]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch, tal-vocoder, zynaptiq-pitchmap, zynaptiq-orange-vocoder]
   - text: "Vocal Assistant listens to a vocal and builds a full processing chain, guided by style, key and mood in Custom Flow."
     vs: *peers
   - text: "A whole vocal chain in one plugin: EQ, compressors, de-esser, pitch, dimension, delay and reverb."
@@ -108,3 +108,4 @@ A vocal mixing suite: Vocal Assistant listens to a vocal and builds a chain of E
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).

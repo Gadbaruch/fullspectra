@@ -20,7 +20,7 @@ last_update_note: "3D version (v1.5.x) released 4 Dec 2026; GammaDelay first lau
 added: 2026-12-09
 differentiators:
   - text: "Its interface is a 3D model of a tape machine you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
-    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, arturia-delay-eternity, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-pulsar, brainworx-bx-delay-2500, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika-xt, native-instruments-replika, psp-audioware-psp-285, roland-re-201-space-echo, rob-papen-delsane, soundtoys-echoboy, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, arturia-delay-eternity, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-pulsar, brainworx-bx-delay-2500, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika-xt, native-instruments-replika, psp-audioware-psp-285, roland-re-201-space-echo, rob-papen-delsane, soundtoys-echoboy, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia]
   - text: "Spectral unmasking: 32 detectors per channel cut only the frequencies in the repeats that clash with the dry signal, instead of ducking the whole echo."
     vs: *peers
   - text: "A 20-process tape model whose Tape Character multiplier (1x to 5x) scales the tape artefacts together."
@@ -129,3 +129,4 @@ A tape delay for Windows whose controls sit on a 3D model of a tape machine: rot
 
 ## History
 - 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Delay: developer page title "Tape Delay VST3 for Windows" and description "a feature-rich tape delay with spectral unmasking and stereo width control".
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).

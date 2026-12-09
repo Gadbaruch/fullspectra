@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "The DAWs and plugins that keep turning up in professional mix sessions, with the sessions to prove it."
 how_picked: "Only tools our listings mark as studio staples, each with named engineers or producers using them in a cited source, mostly Sound On Sound's Inside Track mix breakdowns. No popularity guesses."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Where the session lives
     picks:
@@ -30,6 +30,8 @@ sections:
         why: "30 echo styles, from tape to bucket-brigade pedals. The main verse delay on Kendrick Lamar & SZA's 'All The Stars', per its engineer in Sound On Sound."
       - tool: valhalla-vintageverb
         why: "Classic 70s and 80s digital reverb behind a very simple interface. David Wrench told Sound On Sound he reaches for it for most of his reverbs."
+      - tool: softube-tape
+        why: "Three modelled tape machines for warmth and glue, with only three knobs up front."
   - heading: Instruments
     picks:
       - tool: native-instruments-kontakt

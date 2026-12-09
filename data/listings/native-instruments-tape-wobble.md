@@ -21,7 +21,7 @@ last_update_note: "No dated update found; first part of Guitar Rig 7 Pro, later 
 added: 2026-12-07
 differentiators:
   - text: "Pulled out of Guitar Rig 7 Pro: wow, flutter, saturation and noise."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl, softube-dirty-tape, xln-audio-rc-20-retro-color]
   - text: "A small, single-purpose tape effect."
     vs: *peers
 keywords:
@@ -106,3 +106,4 @@ A lo-fi tape effect pulled out of Guitar Rig 7 Pro: wow and flutter, saturation,
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).

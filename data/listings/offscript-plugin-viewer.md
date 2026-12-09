@@ -20,7 +20,7 @@ last_update_note: "Site shows 'Out now'; terms updated 7 Dec 2026. No changelog 
 added: 2026-12-09
 differentiators:
   - text: "Runs as a Max for Live device, showing VST plugin interfaces right in Ableton Live's device view instead of floating windows."
-    vs: &peers [waves-immersive-wrapper]
+    vs: &peers [waves-immersive-wrapper, vb-audio-voicemeeter]
   - text: "Works only in Ableton Live, on Windows for now."
     vs: *peers
   - text: "Hosts up to eight plugins side by side per device, effects or an instrument on a MIDI track."
@@ -95,3 +95,4 @@ A Max for Live device that loads your VST3 and VST2 plugins inside Ableton Live'
 - 2026-12-09 first filed under workstations/plugin-hosts: developer describes it as hosting "Your VST plugins, inside Ableton Live", same job as Metaplugin and PatchWork on that shelf (Utilities has no plugin-host shelf)
 - 2026-12-09 new format value `Max for Live` added for it
 - 2026-12-09 moved to utilities/routing at Gad's request ("move it to utilities"); Routing chosen as it holds the other plugin wrapper (Waves Immersive Wrapper); Plugin managers is for installing and updating plugins. Differentiators rewritten against waves-immersive-wrapper; first shelf peer checked, so 'only' claims avoided.
+- 2026-12-09 differentiators re-checked against new shelf peer (vb-audio-voicemeeter); still hold, `vs` updated (Claude).

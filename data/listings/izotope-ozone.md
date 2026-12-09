@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai, staple]
 differentiators:
   - text: "Master Assistant listens to a track and builds a starting chain toward a genre target or reference track."
-    vs: &peers [brainworx-bx-mastering-studio, ik-multimedia-master-match, mastering-the-mix-faster-master]
+    vs: &peers [brainworx-bx-mastering-studio, ik-multimedia-master-match, mastering-the-mix-faster-master, landr-mastering-plugin-pro]
   - text: "Ozone 12 adds Stem EQ, which equalises vocals, bass, drums and the rest separately inside a stereo master."
     vs: *peers
   - text: "Twenty modules in Advanced, including Unlimiter for restoring squashed dynamics and the IRC 5 maximizer."
@@ -91,3 +91,4 @@ iZotope's mastering suite: a chain of modules (EQ, dynamics, imaging, maximizer 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Mastering assistants: the assistant-led mastering suite (same shelf as other Ozone-style tools).
+- 2026-12-09 differentiators re-checked against new shelf peers (landr-mastering-plugin-pro); still hold, `vs` updated (Claude).

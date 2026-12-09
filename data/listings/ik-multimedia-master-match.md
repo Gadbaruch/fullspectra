@@ -22,7 +22,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "A plug-in that sets EQ, compression and limiting from up to three of your own reference tracks or 24 built-in genre references."
-    vs: &peers [brainworx-bx-mastering-studio, mastering-the-mix-faster-master, izotope-ozone]
+    vs: &peers [brainworx-bx-mastering-studio, mastering-the-mix-faster-master, izotope-ozone, landr-mastering-plugin-pro]
   - text: "Snapshots placed on the waveform switch settings at chosen points in the song, and A/B/C/D slots hold alternative masters."
     vs: *peers
   - text: "A Lite version comes free in IK's T-RackS 6 INTRO; the full module is also part of the paid T-RackS 6 suites."
@@ -156,3 +156,4 @@ A reference-based mastering plug-in from IK Multimedia's T-RackS family. You loa
 - 2026-12-08 created and published by Claude (100-listing round requested by Gad).
 - 2026-12-08 filed under utilities/mastering-assistants: IK describes it as analysing your track and finalising it from references ("intelligent mastering").
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-ozone); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (landr-mastering-plugin-pro); still hold, `vs` updated (Claude).

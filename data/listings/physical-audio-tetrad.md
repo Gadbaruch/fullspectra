@@ -22,7 +22,7 @@ added: 2026-12-09
 tags: [experimental]
 differentiators:
   - text: "Four oscillators run through a 4×4 matrix mixer into four busses, each with amplitude modulation, a granulator and its own modelled metal plate."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2]
+    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, aas-chromaphone-3]
   - text: "A software twin of Gadi Sassoon's sound sculpture of slashed metal plates; the four plates are placed by hand on a virtual sound stage."
     vs: *peers
   - text: "A sidechain input can replace the oscillators with outside audio, and the four busses can leave on separate outputs."
@@ -160,3 +160,4 @@ A synth plugin modelled on Gadi Sassoon's sound sculpture, in which speakers dri
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue; filed under Physical modelling: Physical Audio calls it a hybrid of physical modelling and granular synthesis whose quad chain ends in four modelled metal plates (the granulator is one processing stage; alternative would be Hybrid).
+- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Current in Dec 2026, with a new Claude extension for text-pro
 added: 2026-12-08
 differentiators:
   - text: "Eight synth engines, each layering a resonator, a wavetable or analog oscillator and a resynth/sampler."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, unfiltered-audio-battalion, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78]
+    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, unfiltered-audio-battalion, trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78, d16-drumazon-2]
   - text: "Intelligent randomisers and a MakeKit button for new kits, plus Remix and auto-fill controls."
     vs: *peers
   - text: "Sequencer with probability, rolls, swing and humanise; everything exports as MIDI by drag and drop."
@@ -100,3 +100,4 @@ A synthetic drum machine with eight sound engines, each combining a resonator, a
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesis drum machine.
 - 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).

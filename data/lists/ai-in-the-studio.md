@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "AI that does a job in your session: builds a mix chain, cleans a vocal, finds a sample, sings a demo."
 how_picked: "Each tool here uses AI or machine learning for a specific task inside a normal production workflow, and leaves the result for you to edit. Tools that generate whole songs are in our open AI models list."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Mixing helpers
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "Vocal Assistant builds a full vocal chain from what it hears. Moments transcribes the lyrics so you can put effects on single words in ARA hosts."
       - tool: izotope-ozone
         why: "Master Assistant listens and builds a starting mastering chain toward a genre or reference."
+      - tool: landr-mastering-plugin-pro
+        why: "LANDR's AI mastering inside the DAW: it scans the song, builds a master, and you pick a style and nudge it."
   - heading: Clean up a recording
     picks:
       - tool: waves-clarity-vx

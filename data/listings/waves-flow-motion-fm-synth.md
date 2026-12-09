@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Four oscillators routed visually, made to take the menu-diving out of FM."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii, psorvia-fm, audio-damage-phosphor-3, nektar-bolt]
+    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, unfiltered-audio-lion, rob-papen-blade-2, gforce-halogen-fm, air-music-technology-loom-ii, psorvia-fm, audio-damage-phosphor-3, nektar-bolt, sugar-bytes-aparillo]
   - text: "A 16-step snapshot sequencer morphs between whole patches."
     vs: *peers
 keywords:
@@ -131,3 +131,4 @@ A hybrid FM synth with four oscillators you route visually, analogue-modelled fi
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
