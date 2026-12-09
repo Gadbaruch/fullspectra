@@ -21,7 +21,7 @@ last_update_note: "Latest release found is 24.02.2, dated 29 Jan 2024 (Softpedia
 added: 2026-12-09
 differentiators:
   - text: "Doesn't host third-party plug-ins by design: every instrument and effect is built in, so a project needs nothing else installed."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, cacophony, solid-sound-psx]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
   - text: "Written to run on low-end machines: its stated minimum is a Raspberry Pi 4 or a 15-year-old dual-core laptop with 1 GB of RAM."
     vs: *peers
   - text: "Each mixer channel is a plugin you pick per track send, with a routing matrix for sidechains."
@@ -107,3 +107,4 @@ A free, open-source DAW and plugin suite for Windows, macOS and Linux, aimed esp
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

@@ -21,7 +21,7 @@ last_update_note: "Studio 2.0 on 13 Aug 2026; latest Studio update in Suno's rel
 added: 2026-12-08
 differentiators:
   - text: "Generates new instrument stems or loops from a text prompt that match the key and tempo of the project already on its timeline."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, wotja, zrythm, cacophony, solid-sound-psx]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
   - text: "A chat bar can edit the arrangement, write MIDI parts and build custom effect plugins from a plain-language description."
     vs: *peers
   - text: "Runs only in the browser and only on a paid Premier plan, and can't load VST, AU or AAX plugins."
@@ -159,3 +159,4 @@ Suno's browser-based "generative audio workstation": a multitrack DAW where you 
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

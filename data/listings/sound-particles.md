@@ -23,7 +23,7 @@ last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 202
 added: 2026-12-07
 differentiators:
   - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
   - text: "From film post, with output up to 7.1.4."
     vs: *peers
 tags: [ai]
@@ -150,3 +150,4 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

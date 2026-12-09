@@ -20,7 +20,7 @@ last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
 differentiators:
   - text: "A music workstation that plays every note through models of the PS1 SPU and PS2 SPU2 chips."
-    vs: &peers [bosca-ceoil-blue, cacophony, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cacophony, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm, chunk-daw]
   - text: "4-bit ADPCM grit, real voice limits and console-style reverb."
     vs: *peers
   - text: "Made for low-poly, PSX-style game soundtracks."
@@ -79,3 +79,4 @@ A workstation for PlayStation-era game music: every note goes through a model of
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under New & experimental: a PS1/PS2 sound-chip workstation.
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

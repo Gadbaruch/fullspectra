@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A minimalist MIDI sequencer with no mouse input and an ASCII-style interface."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, wotja, zrythm, chunk-daw]
   - text: "Plays through SoundFonts; deliberately avoids studio emulation."
     vs: *peers
   - text: "Open source; the itch.io build supports the developer."
@@ -84,3 +84,4 @@ A deliberately minimal MIDI sequencer driven entirely from the keyboard, with a 
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under New & experimental: a keyboard-only MIDI sequencer.
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

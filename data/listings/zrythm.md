@@ -27,7 +27,7 @@ keywords:
     why: "A young open-source DAW; version 2 is in public alpha."
 differentiators:
   - text: "Chord tools that suggest progressions from a scale, inside a DAW that hosts LV2, VST, AU and CLAP plug-ins."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, cacophony, solid-sound-psx]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, cacophony, solid-sound-psx, chunk-daw]
   - text: "Free and open source, with LFO and envelope automation."
     vs: *peers
 tags: [open-source]
@@ -101,3 +101,4 @@ A free, open-source DAW with a conventional timeline, flexible automation (inclu
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).

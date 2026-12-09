@@ -28,7 +28,7 @@ keywords:
     why: "Chord palettes, a harmoniser and live chord detection teach keys and scales as you work."
 differentiators:
   - text: "Stores pitch relative to the current chord and scale, so changing the harmony re-voices every phrase instead of leaving notes in place."
-    vs: &peers [bosca-ceoil-blue, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio, stargate-daw, five12-numerology, cacophony, solid-sound-psx]
+    vs: &peers [bosca-ceoil-blue, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio, stargate-daw, five12-numerology, cacophony, solid-sound-psx, chunk-daw]
   - text: "Arranges music as a hierarchy of nested sections; tracks are only rolled out from that structure at the end."
     vs: *peers
   - text: "Generates phrases and harmonies with rule-based symbolic AI and Factories, not models trained on other people's music."
@@ -141,3 +141,4 @@ A composition app for sketching and arranging music before production. Instead o
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
