@@ -1703,9 +1703,11 @@
     "https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "Announced, not released (checked 9 Dec 2026: Bonedo announcement only, no price or date)"
+   "reason": "Announced, not released (checked 9 Dec 2026: Bonedo announcement only, no price or date)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "JD-800",
@@ -2055,9 +2057,11 @@
     "https://www.synthtopia.com/content/2026/12/07/free-browser-based-groovebox-features-four-synth-engines/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "No official page found; gesturesynth.org is a different product"
+   "reason": "No official page found; gesturesynth.org is a different product",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "KRUSIS",
@@ -2081,9 +2085,11 @@
     "https://www.synthtopia.com/content/2026/12/07/orthrus-a-two-layer-sampler-with-cross-sculpting-now-available/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "Still in beta; release planned for 14 Dec 2026, no price yet"
+   "reason": "Still in beta; release planned for 14 Dec 2026, no price yet",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "First Circuit",
@@ -2107,9 +2113,11 @@
     "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "No official site found yet (8 Dec 2026)"
+   "reason": "No official site found yet (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "PSOrvia FM",
@@ -2133,9 +2141,11 @@
     "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "No official product page found yet (8 Dec 2026)"
+   "reason": "No official product page found yet (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "DBridge",
@@ -2159,9 +2169,11 @@
     "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "No official product page found yet (8 Dec 2026)"
+   "reason": "No official product page found yet (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "MY DRUM CORE Lite",
@@ -2175,9 +2187,11 @@
     "https://www.musicradar.com/artists/shows-festivals/all-my-friends-dave-grohl-david-byrne-and-norah-jones-all-appear-at-lcd-soundsystems-100th-new-york-residency-show"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Feedback Emulator",
@@ -2188,9 +2202,11 @@
     "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "No official Veles Audio page found; only KVR listings (8 Dec 2026)"
+   "reason": "No official Veles Audio page found; only KVR listings (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "BOROZ",
@@ -2201,9 +2217,11 @@
     "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Revolt Patchable Synth",
@@ -2241,9 +2259,11 @@
     "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)"
+   "reason": "Only source is a Bedroom Producers Blog post that blocks automated access, and no official page found (8 Dec 2026)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "GUM",
@@ -3011,8 +3031,10 @@
     "https://bedroomproducersblog.com/2026/12/08/antares-vocal-reverb/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Ozone 12",
@@ -3129,9 +3151,11 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/percussion"
+   "shelf": "instruments/real-instruments/percussion",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Ample Percussion Cloudrum",
@@ -3140,9 +3164,11 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/percussion"
+   "shelf": "instruments/real-instruments/percussion",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Ample China Traditional Percussion",
@@ -3151,9 +3177,11 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/percussion"
+   "shelf": "instruments/real-instruments/percussion",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Hollywood Fantasy Percussion",
@@ -3162,9 +3190,11 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/percussion"
+   "shelf": "instruments/real-instruments/percussion",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Bloom Drum Percussion",
@@ -3173,9 +3203,11 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/percussion"
+   "shelf": "instruments/real-instruments/percussion",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "SWAM Saxophones",
@@ -3196,9 +3228,11 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "PowerBrass",
@@ -3207,9 +3241,11 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "BEAUTYFLUTE Pro",
@@ -3218,9 +3254,11 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Hollywood Pop Brass",
@@ -3229,9 +3267,11 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Varazuvi Indian Flute",
@@ -3240,9 +3280,11 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Loopback",
@@ -3251,9 +3293,11 @@
    "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/routing"
+   "shelf": "utilities/routing",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Voicemeeter",
@@ -3274,9 +3318,11 @@
    "why": "fills utilities/routing (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/routing"
+   "shelf": "utilities/routing",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Native Access",
@@ -3297,9 +3343,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Arturia Software Center",
@@ -3308,9 +3356,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "iZotope Product Portal",
@@ -3319,9 +3369,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "StudioRack",
@@ -3330,9 +3382,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Audio Plugin Deactivator",
@@ -3341,9 +3395,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "utilities/plugin-managers"
+   "shelf": "utilities/plugin-managers",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Incredibox",
@@ -3364,9 +3420,11 @@
    "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/music-games"
+   "shelf": "toys/music-games",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Beat Saber",
@@ -3375,9 +3433,11 @@
    "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/music-games"
+   "shelf": "toys/music-games",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Audiosurf 2",
@@ -3386,9 +3446,11 @@
    "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/music-games"
+   "shelf": "toys/music-games",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Thumper",
@@ -3397,9 +3459,11 @@
    "why": "fills toys/music-games (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/music-games"
+   "shelf": "toys/music-games",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "EXA: The Infinite Instrument",
@@ -3408,9 +3472,11 @@
    "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/vr-xr-worlds"
+   "shelf": "toys/vr-xr-worlds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Paradiddle",
@@ -3419,9 +3485,11 @@
    "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/vr-xr-worlds"
+   "shelf": "toys/vr-xr-worlds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "LyraVR",
@@ -3430,9 +3498,11 @@
    "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/vr-xr-worlds"
+   "shelf": "toys/vr-xr-worlds",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Endel",
@@ -3441,9 +3511,11 @@
    "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/generative-pieces"
+   "shelf": "toys/generative-pieces",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Reflection",
@@ -3452,9 +3524,11 @@
    "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/generative-pieces"
+   "shelf": "toys/generative-pieces",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Trope",
@@ -3463,9 +3537,11 @@
    "why": "fills toys/generative-pieces (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-08",
-   "shelf": "toys/generative-pieces"
+   "shelf": "toys/generative-pieces",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "M1",
@@ -3523,8 +3599,10 @@
     "https://www.gearnews.com/lewitt-space-replicator-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Usynth 2080",
@@ -3537,8 +3615,10 @@
     "https://bedroomproducersblog.com/2025/10/24/ujam-usynth-stranger/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Attack 3",
@@ -3551,8 +3631,10 @@
     "https://www.synthtopia.com/content/2026/02/13/waldorf-attack-percussion-synthesizer-gets-major-update/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "REFERENCE 3",
@@ -3565,8 +3647,10 @@
     "https://www.synthtopia.com/content/2025/07/29/sifu-audio-intros-mix-dojo-reference-mixing-tool/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "SH-MAX",
@@ -3579,8 +3663,10 @@
     "https://www.musicradar.com/music-tech/soft-synths/cherry-audio-sh-max-review"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Yellowjacket",
@@ -3593,8 +3679,10 @@
     "https://www.synthtopia.com/content/2025/04/22/cherry-audio-yellowjacket/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Parrot",
@@ -3607,8 +3695,10 @@
     "https://www.synthtopia.com/content/2025/12/15/klevgrand-intros-parrot-audio-repeater-effect/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Altitude",
@@ -3621,8 +3711,10 @@
     "https://www.soundonsound.com/news/klevgrand-introduce-altitude"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Reel-To-Reel",
@@ -3635,8 +3727,10 @@
     "https://www.musicradar.com/artists/they-perform-incredibly-well-over-many-decades-just-like-i-have-and-of-course-theyre-incredibly-good-looking-just-like-me-alice-cooper-launches-his-own-limited-edition-reel-to-reel-tape-recorder"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "MixBox",
@@ -3664,8 +3758,10 @@
     "https://www.gearnews.com/review-nugen-audio-paragon-st-a-remarkable-surround-reverb-goes-stereo/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Perfect Room 2",
@@ -3678,8 +3774,10 @@
     "https://bedroomproducersblog.com/2024/12/19/denise-audio-perfect-room-2/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "claimed",
+   "added": "2026-12-08",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "VANIX",
@@ -3802,8 +3900,10 @@
     "https://www.musicradar.com/tutorials/many-games-were-replete-with-quirky-arpeggios-an-abundance-of-pulse-wave-based-lead-melodies-and-generally-frantic-delivery-exploring-the-retro-video-game-inspired-chiptune-universe"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Prophet~5",
@@ -3891,8 +3991,10 @@
     "https://www.soundonsound.com/news/ujam-announce-vox-humana-plug"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Evil OTTO",
@@ -3920,8 +4022,10 @@
     "https://cdm.link/xen-fx-lab/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "DB-30 Drum Butter",
@@ -3979,9 +4083,11 @@
     "https://bedroomproducersblog.com/2025/02/13/minimal-audio-wave-shifter/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "minimalaudio.com returns 403 to our crawler; retry later"
+   "reason": "minimalaudio.com returns 403 to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "MegaMod",
@@ -3994,8 +4100,10 @@
     "https://bedroomproducersblog.com/2026/02/23/sync-audio-megamod/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "GRFX",
@@ -4008,8 +4116,10 @@
     "https://www.soundonsound.com/news/imaginando-release-grfx-granular-effects"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Finisher RETRO",
@@ -4022,8 +4132,10 @@
     "https://www.gearnews.com/ujam-finisher-retro-plugin/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Topline Vocal Tune",
@@ -4036,9 +4148,11 @@
     "https://www.soundonsound.com/news/universal-audio-release-uad-topline-vocal-tune"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "uaudio.com returns 429 (rate limited) to our crawler; retry later"
+   "reason": "uaudio.com returns 429 (rate limited) to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "JX-3P",
@@ -4066,8 +4180,10 @@
     "https://www.gearnews.com/t-de-esser-2-tl-easycomp-pitchmunk-free-plugins/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Tape",
@@ -4095,8 +4211,10 @@
     "https://www.attackmagazine.com/technique/tutorials/mixing-techno-drums-with-excite-audios-lifeline-console/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "VST Live 3",
@@ -4109,9 +4227,11 @@
     "https://www.soundonsound.com/news/steinberg-release-vst-live-pro-2"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript"
+   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Bloom Drum Machine",
@@ -4124,8 +4244,10 @@
     "https://www.synthtopia.com/content/2024/12/03/excite-audio-intros-bloom-drum-machine/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Cascadia",
@@ -4183,8 +4305,10 @@
     "https://www.attackmagazine.com/reviews/gear-software/wavesfactory-trackspacer-2-0/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Fluid Chords 2",
@@ -4197,8 +4321,10 @@
     "https://www.gearnews.com/deal-pitch-innovations-fluid-chords-for-eur-45-down-from-eur-69/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "BioTek 3",
@@ -4226,9 +4352,11 @@
     "https://www.soundonsound.com/reviews/steinberg-groove-agent"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript"
+   "reason": "steinberg.net blocks ClaudeBot on /products/ and other pages render only with JavaScript",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Drumazon 2",
@@ -4271,8 +4399,10 @@
     "https://www.soundonsound.com/news/dolby-atmos-composer-fiedler-audio"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Loopmix",
@@ -4285,9 +4415,11 @@
     "https://www.gearnews.com/audiomodern-loopmix-is-an-advanced-real-time-loop-plugin-for-any-genre/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "audiomodern.com returns 403 to our crawler; retry later"
+   "reason": "audiomodern.com returns 403 to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Comprexxor",
@@ -4450,9 +4582,11 @@
     "https://www.gearnews.com/mastering-the-mix-bassroom-gets-your-bottom-end-in-shape/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "masteringthemix.com returns 429 (rate limited) to our crawler; retry later"
+   "reason": "masteringthemix.com returns 429 (rate limited) to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Vocoflex",
@@ -4465,9 +4599,11 @@
     "https://www.musicradar.com/news/dreamtonics-vocoflex"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "dreamtonics.com returns 403 to our crawler; retry later"
+   "reason": "dreamtonics.com returns 403 to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Dawesome MYTH",
@@ -4495,8 +4631,10 @@
     "https://www.synthtopia.com/content/2024/02/15/new-software-synth-tal-pha-recreates-the-sounds-of-the-roland-alpha-juno/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "TV3",
@@ -4509,8 +4647,10 @@
     "https://bedroomproducersblog.com/2024/10/21/imaginando-tv3/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Richter",
@@ -4538,8 +4678,10 @@
     "https://www.musicradar.com/news/slate-digital-mo-tt-plugin-ableton-live-ott"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "ReLayer",
@@ -4612,8 +4754,10 @@
     "https://www.attackmagazine.com/reviews/gear-software/modeaudio-airspace-skys-the-limit/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "32Classic Channel",
@@ -4626,8 +4770,10 @@
     "https://www.soundonsound.com/news/harrison-unveil-32classic-channel-strip-plug"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Cluster v3",
@@ -4655,8 +4801,10 @@
     "https://www.soundonsound.com/news/rhodes-release-v-pan-plug"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "PITCHMAP",
@@ -4804,9 +4952,11 @@
     "https://www.musicradar.com/how-to/how-to-get-started-with-audio-damage-quanta"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "SubBoomBass 2",
@@ -4849,9 +4999,11 @@
     "https://www.musicradar.com/news/sound-particles-skydust-3d-spatial-audio-interview"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "soundparticles.com product page renders only with JavaScript (no readable facts or images for our crawler)"
+   "reason": "soundparticles.com product page renders only with JavaScript (no readable facts or images for our crawler)",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Model 5000",
@@ -4864,8 +5016,10 @@
     "https://www.soundonsound.com/reviews/tone-empire-model-5000"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "ADAPTIVERB",
@@ -4893,9 +5047,11 @@
     "https://www.synthtopia.com/content/2017/07/27/audio-damage-brings-instant-autechre-replicant-2-to-ios/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "ORANGE VOCODER IV",
@@ -4938,8 +5094,10 @@
     "https://www.synthtopia.com/content/2017/07/02/xils-lab-polym-virtual-polymoog/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Largo 2",
@@ -4967,8 +5125,10 @@
     "https://www.musicradar.com/news/wave-alchemy-triaz"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Axon 3",
@@ -4981,9 +5141,11 @@
     "https://www.gearnews.com/audio-damage-axon-2-drum-synth-driven-artificial-intelligence/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later"
+   "reason": "audiodamage.com returns 429 (rate limited) to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Forbidden Planet",
@@ -4996,8 +5158,10 @@
     "https://www.attackmagazine.com/technique/tutorials/making-six-sounds-with-one-preset-using-forbidden-planet-by-eastwest/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Swarm Reverb",
@@ -5010,9 +5174,11 @@
     "https://www.musicradar.com/news/minimal-audio-swarm-reverb"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "claimed",
    "added": "2026-12-09",
-   "reason": "minimalaudio.com returns 403 to our crawler; retry later"
+   "reason": "minimalaudio.com returns 403 to our crawler; retry later",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Tverb",
@@ -5081,8 +5247,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "LALAL.AI",
@@ -5091,8 +5259,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Moises",
@@ -5101,8 +5271,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "RipX DAW",
@@ -5111,8 +5283,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   },
   {
    "name": "Remix",
@@ -5121,8 +5295,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "claimed",
+   "added": "2026-12-09",
+   "claimed_by": "listings-round-100 (Gad session)",
+   "claimed_at": "2026-12-09T13:58"
   }
  ]
 }
