@@ -55,8 +55,13 @@ async function sql(query: string): Promise<unknown[][]> {
   return ((await r.json()) as { results: unknown[][] }).results;
 }
 const since = (d: number) => `timestamp > now() - INTERVAL ${d} DAY`;
-// The agent's own QA in the Claude app: the site stops sending these (Analytics.astro); this drops older ones.
-const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND coalesce(properties.$browser, '') != 'Claude'`;
+// Not people: the agent's own QA in the Claude app (the site stops sending these, see Analytics.astro;
+// this drops older ones), its 375×812 phone emulation (reports as Chrome on Android), and headless
+// crawlers, which keep the default 800×600 screen.
+const NOT_PEOPLE = `coalesce(properties.$browser, '') != 'Claude'
+  AND NOT (properties.$screen_width = 800 AND properties.$screen_height = 600)
+  AND NOT (properties.$os = 'Android' AND properties.$screen_width = 375 AND properties.$screen_height = 812)`;
+const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND ${NOT_PEOPLE}`;
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');
 
