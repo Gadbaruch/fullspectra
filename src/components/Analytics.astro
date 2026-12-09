@@ -17,7 +17,21 @@
   import { POSTHOG_KEY, POSTHOG_HOST } from '../config';
   type Ev = [string, Record<string, unknown> | undefined];
   const w = window as unknown as { fsQ?: Ev[]; fsTrack: (n: string, p?: Record<string, unknown>) => void };
+  // Our own QA isn't a visitor. The agent browses in the Claude app ("Claude/" in its user agent) or a
+  // headless/automated browser; once seen, that browser remembers it, so its emulated-phone checks
+  // (which swap the user agent) aren't counted either. `?notrack=1` turns counting off in any browser
+  // (Gad's own), `?notrack=0` back on. The only thing ever stored: that opt-out choice.
+  const optedOut = (() => {
+    try {
+      const q = new URLSearchParams(location.search).get('notrack');
+      const bot = /\bClaude\/|HeadlessChrome/.test(navigator.userAgent) || navigator.webdriver;
+      if (q === '0') localStorage.removeItem('fs-notrack');
+      else if (q === '1' || bot) localStorage.setItem('fs-notrack', '1');
+      return bot || localStorage.getItem('fs-notrack') === '1';
+    } catch { return false; }
+  })();
   const start = async () => {
+    if (optedOut) return;
     const { default: posthog } = await import('posthog-js');
     posthog.init(POSTHOG_KEY!, {
       api_host: POSTHOG_HOST,

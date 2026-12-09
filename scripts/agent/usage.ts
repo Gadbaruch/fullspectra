@@ -55,7 +55,8 @@ async function sql(query: string): Promise<unknown[][]> {
   return ((await r.json()) as { results: unknown[][] }).results;
 }
 const since = (d: number) => `timestamp > now() - INTERVAL ${d} DAY`;
-const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)}`;
+// The agent's own QA in the Claude app: the site stops sending these (Analytics.astro); this drops older ones.
+const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND coalesce(properties.$browser, '') != 'Claude'`;
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');
 
