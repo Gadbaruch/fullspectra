@@ -21,7 +21,7 @@ last_update_note: "Studio 2.0 on 13 Aug 2026; latest Studio update in Suno's rel
 added: 2026-12-08
 differentiators:
   - text: "Generates new instrument stems or loops from a text prompt that match the key and tempo of the project already on its timeline."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, ossia-score, output-creator, sound-particles, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, ossia-score, output-creator, sound-particles, stargate-daw, wotja, zrythm]
   - text: "A chat bar can edit the arrangement, write MIDI parts and build custom effect plugins from a plain-language description."
     vs: *peers
   - text: "Runs only in the browser and only on a paid Premier plan, and can't load VST, AU or AAX plugins."

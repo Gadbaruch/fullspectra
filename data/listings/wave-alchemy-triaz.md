@@ -20,13 +20,13 @@ last_update_note: "Version 1.2 update video on Wave Alchemy's YouTube channel, p
 added: 2026-12-08
 differentiators:
   - text: Each of its 12 channels layers up to three samples, blended on an XY pad that the Motion Sequencer can move step by step.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
   - text: Every channel has its own step length, rate and swing, with per-step pitch, chance, repeat and timing-offset lanes.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
   - text: Ends in a built-in mastering chain (mid/side EQ, bus compressor, maximiser and clipper), with an SP-1200-style crusher on each channel.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
   - text: Drum and pattern randomizers build new kits from your own sample folders and new grooves by genre.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
 keywords:
   - k: automatic
     why: "The Drum Randomizer fills all 36 sample layers in one click, and pattern generation writes grooves by genre."

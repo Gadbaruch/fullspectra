@@ -21,7 +21,7 @@ last_update_note: "Stable Audio Open Small model card updated Nov 2026; stable-a
 added: 2026-12-07
 differentiators:
   - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, yue]
   - text: "Trained on Creative Commons audio; a small version runs without a GPU."
     vs: *peers
 keywords:

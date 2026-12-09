@@ -20,13 +20,13 @@ last_update_note: "Version 2 (new interface, Plus subscription) is live on the M
 added: 2026-12-08
 differentiators:
   - text: "Teaches piano by overlaying falling notes on your real piano or MIDI keyboard in passthrough, and pauses until you play the right keys."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, synthspace, tribe-xr, virtuoso]
   - text: "Its learning engine splits a piece into snippets to practise, then fades the visual help so you rely on memory."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, synthspace, tribe-xr, virtuoso]
   - text: "Imports your own MIDI files, and can show scrolling sheet music beside the keyboard."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, synthspace, tribe-xr, virtuoso]
   - text: "A one-time Basic purchase, with an optional subscription for a catalogue of 10,000+ licensed popular songs."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, synthspace, tribe-xr, virtuoso]
 keywords:
   - k: educational
     why: "A piano teacher in the headset, with lessons, exercises, chords and scales and per-hand statistics."
@@ -155,3 +155,4 @@ A mixed-reality piano teacher for Meta Quest headsets. Notes fall onto the keys 
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under VR & XR worlds: the developer calls it learning "piano in Mixed Reality" on Meta Quest. Facts from pianovision.com (home page) and the Meta Horizon Store page; release dates from UploadVR coverage in search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).

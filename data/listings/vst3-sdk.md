@@ -21,7 +21,7 @@ last_update_note: "VST 3.8.1 (GitHub commit, 11 Aug 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Steinberg's official VST 3 toolkit, MIT-licensed since 3.8."
-    vs: &peers [ableton-link, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine]
+    vs: &peers [ableton-link, audiokit, cabbage, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine]
   - text: "Includes a validator and test host; no wrapper layer."
     vs: *peers
 keywords:
@@ -122,3 +122,4 @@ Steinberg's official toolkit for building VST 3 plugins and hosts in C++: the in
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: steinberg.net/developers presents it as the SDK for building VST 3 plug-ins and hosts.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).

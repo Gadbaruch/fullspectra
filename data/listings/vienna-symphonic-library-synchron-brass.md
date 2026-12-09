@@ -22,11 +22,11 @@ last_update_note: "Released July 2021 (KVR news, from search results); the produ
 added: 2026-12-08
 differentiators:
   - text: Includes a 28-player tutti patch (6 trumpets, 12 horns, 9 trombones and bass tuba) and a 12-horn ensemble next to eight solo players.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
   - text: Its Timbre Adjust filter changes loudness and tone within one velocity layer instead of crossfading between recorded layers.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
   - text: A low brass ensemble of bass trombones and tubas has recorded six-player clusters, with a crossfade between regular notes and clusters.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
 keywords:
   - k: realistic
     why: "Solo players and sections recorded in depth, with dynamics balanced for smooth velocity crossfades."

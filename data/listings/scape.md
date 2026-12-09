@@ -29,7 +29,7 @@ keywords:
     why: "Elements react to each other and change mood together as you add or remove them."
 differentiators:
   - text: "You build a scene from background textures and coloured shapes, each a musical element that reacts to the others and shifts mood with them."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, trope]
   - text: "Comes with 15 scapes by Eno and Chilvers, and saves yours to a gallery and playlists you can share by email."
     vs: *peers
   - text: "Runs on iPad only, and has had no update since October 2017."
@@ -125,3 +125,4 @@ An iPad app by Brian Eno and Peter Chilvers that works as an album you can play 
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Generative pieces with its siblings Bloom and Trope: the developers call it "a new form of album" that "makes music that thinks for itself". Facts from generativemusic.com/scape.html and the App Store page (description, version history, screenshots); demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).

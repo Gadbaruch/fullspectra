@@ -21,7 +21,7 @@ last_update_note: "Cabbage 3.0.81-beta (4 Dec 2026, cabbageaudio.com)"
 added: 2026-12-07
 differentiators:
   - text: "Turns Csound code into plugins, with interfaces built in HTML, CSS and JavaScript."
-    vs: &peers [ableton-link, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Exports from inside VS Code."
     vs: *peers
 keywords:
@@ -110,3 +110,4 @@ A framework for turning Csound code into DAW plugins. You write the sound in Cso
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).

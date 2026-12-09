@@ -21,7 +21,7 @@ last_update_note: "v0.1.8 (GitHub release, May 2026); XL models Apr 2026; reposi
 added: 2026-12-07
 differentiators:
   - text: "Renders a full song with vocals in seconds on modest GPUs or Apple Silicon."
-    vs: &peers [basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Train a small LoRA on your own songs; MIT licensed."
     vs: *peers
 keywords:

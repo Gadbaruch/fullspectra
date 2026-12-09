@@ -21,7 +21,7 @@ last_update_note: "2.4.2 on PyPI (3 Apr 2025); repository pushed Oct 2026"
 added: 2026-12-07
 differentiators:
   - text: "Deezer's stem splitter from 2019: two, four or five stems."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, stable-audio-open, yue]
   - text: "Lightweight and still behind various apps."
     vs: *peers
 keywords:

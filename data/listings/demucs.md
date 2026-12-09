@@ -21,7 +21,7 @@ last_update_note: "4.1.0 on PyPI (11 Jul 2026); repository pushed Oct 2026"
 added: 2026-12-07
 differentiators:
   - text: "Splits a mix into four or six stems with a hybrid Transformer model."
-    vs: &peers [ace-step, basic-pitch, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Powers several free stem-splitting apps."
     vs: *peers
 keywords:

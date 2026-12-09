@@ -21,7 +21,7 @@ last_update_note: "Repository activity seen in 2025 (a repo index lists an Octob
 added: 2026-12-08
 differentiators:
   - text: "A Forth-like postfix language where sound and control events are lazy, possibly infinite sequences."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, supercollider, vult]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, rtcmix, supercollider, vult]
   - text: "Borrows APL's automatic mapping, scanning and reduction, so a short line can work on whole sequences without loops."
     vs: *peers
   - text: "The only language on this shelf whose official build runs on macOS only, as an unsigned command-line interpreter."
@@ -122,3 +122,4 @@ An interpreter for a small language for creating and transforming sound, written
 
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Audio languages: the README calls it "an interpreter for a language for creating and transforming sound".
+- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).

@@ -22,7 +22,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Sings typed lyrics with AI voices, both solo singers and choirs, whose tone you shape with vocal modes."
-    vs: &peers [ace-studio, cevio-ai, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "In ARA hosts it can turn a sung audio clip into notes and lyrics to edit (voice-to-MIDI)."
     vs: *peers
   - text: "Voices are bought one by one, in several languages; the software includes one."

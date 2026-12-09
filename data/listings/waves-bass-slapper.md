@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "The only slap bass instrument on this shelf."
-    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers]
+    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers]
   - text: "Thumb slaps, pops and ghost notes mapped for keyboard playing."
     vs: *peers
 keywords:

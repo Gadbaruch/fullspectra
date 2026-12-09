@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Turns mono plugins from any brand into multichannel immersive processors."
-    vs: &peers [adptr-metric-ab, audinate-dante-virtual-soundcard, brainworx-bx-mastering-studio, brainworx-bx-meter, existential-audio-blackhole, fugue-machine-rubato, jack-audio-connection-kit, output-co-producer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sononym, stochas, vb-audio-vb-cable, vb-audio-voicemeeter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+    vs: &peers [adptr-metric-ab, audinate-dante-virtual-soundcard, brainworx-bx-mastering-studio, brainworx-bx-meter, existential-audio-blackhole, fugue-machine-rubato, jack-audio-connection-kit, output-co-producer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sononym, stochas, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
   - text: "Made for object-based and multichannel immersive mixes."
     vs: *peers
 keywords:
@@ -115,3 +115,4 @@ Turns mono plugins by Waves and other brands into multichannel immersive process
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 18 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of utilities (18 listings).
 - 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).

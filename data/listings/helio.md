@@ -27,7 +27,7 @@ keywords:
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."
 differentiators:
   - text: "A minimal piano-roll sequencer with microtonal tuning support."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
   - text: "Runs on mobile as well as desktop."
     vs: *peers
 tags: [open-source]

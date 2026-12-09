@@ -21,7 +21,7 @@ last_update_note: "Last commit 23 Oct 2025 (GitHub); no tagged releases"
 added: 2026-12-07
 differentiators:
   - text: "A small C++ framework popular in Linux audio."
-    vs: &peers [ableton-link, cabbage, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, cabbage, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Exports LV2, VST, CLAP, LADSPA and DSSI, with a standalone JACK test mode."
     vs: *peers
 keywords:
@@ -90,3 +90,4 @@ A small C++ framework for building audio plugins with custom interfaces, popular
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).

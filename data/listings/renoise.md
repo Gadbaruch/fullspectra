@@ -21,7 +21,7 @@ last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Ju
 added: 2026-12-07
 differentiators:
   - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
-    vs: &peers [bassoontracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, schism-tracker, sunvox]
   - text: "One licence covers Windows, Mac and Linux."
     vs: *peers
 keywords:

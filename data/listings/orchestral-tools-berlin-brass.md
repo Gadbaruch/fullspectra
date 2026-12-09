@@ -22,11 +22,11 @@ last_update_note: "Reviewed by Sound On Sound in March 2017 as the newly release
 added: 2026-12-08
 differentiators:
   - text: A sampled brass section of individual players and ensembles; four horns, three trumpets, two tenor trombones, bass trombone and tuba.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
   - text: Includes 'bells up' horn-ensemble patches played with the horns raised so the sound projects straight out.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
   - text: The SINE edition adds a recorded fff dynamic layer, so the range runs from pp to fff.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
 keywords:
   - k: realistic
     why: "Real players recorded in their orchestral seats at Teldex, with legato that adapts to playing speed."

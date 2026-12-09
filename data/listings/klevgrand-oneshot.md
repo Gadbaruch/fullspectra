@@ -20,7 +20,7 @@ last_update_note: "OneShot2 (Motion engine) released March 2026, per Klevgrand's
 added: 2026-12-08
 differentiators:
   - text: "Multi-sampled drum kits with velocity layers, round robins and humanize controls, focused on realistic dynamics."
-    vs: &peers [gforce-icondrum, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo]
+    vs: &peers [gforce-icondrum, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx]
   - text: "OneShot2's Motion engine plays timed phrases such as cymbal swells, shaker patterns and brush strokes."
     vs: *peers
   - text: "Drop in your own samples to make them playable; each slot has its own mixer channel and multi-output routing."

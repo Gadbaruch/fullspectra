@@ -21,7 +21,7 @@ last_update_note: "v4.9.7 (GitHub release, 25 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Built for sample libraries: a streaming sampler, scripting and visual interface designer."
-    vs: &peers [ableton-link, cabbage, dpf, dplug, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
+    vs: &peers [ableton-link, audiokit, cabbage, dpf, dplug, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "A free route to the kind of instrument often built in Kontakt."
     vs: *peers
 keywords:
@@ -132,3 +132,4 @@ An open-source toolkit for building virtual instruments and effects, especially 
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the developer calls it "the open source toolkit for building virtual instruments and audio effects".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).

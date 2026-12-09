@@ -20,7 +20,7 @@ last_update_note: "Steam Frame release (Steam news, 16 Nov 2026); Holiday Update
 added: 2026-12-07
 differentiators:
   - text: "Seven instruments invented for VR, such as a three-dimensional organ."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, tribe-xr]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr]
   - text: "A looper for layering and sharing what you play."
     vs: *peers
 keywords:
@@ -134,3 +134,4 @@ A VR music sandbox with seven instruments invented for virtual reality: floating
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).

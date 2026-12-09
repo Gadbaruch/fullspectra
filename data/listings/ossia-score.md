@@ -27,7 +27,7 @@ keywords:
     why: "Processes, scripts and devices are wired together inside an interactive timeline."
 differentiators:
   - text: "Sequences audio, video, lighting and control on one timeline that branches and waits for triggers."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, output-creator, sound-particles, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
   - text: "Made for interactive shows and installations."
     vs: *peers
 tags: [open-source]

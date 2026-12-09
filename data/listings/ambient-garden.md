@@ -29,7 +29,7 @@ keywords:
     why: "A pointillist landscape of terrain and trees drawn from generative graphics techniques."
 differentiators:
   - text: "You explore a 3D landscape in the browser where trees and plants are instruments that join in as you walk past, so the piece is laid out in space, not time."
-    vs: &peers [bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, scape, trope]
+    vs: &peers [bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
   - text: "Uses no recorded samples: every sound is synthesised in code, mostly by physical modelling, with all harmony in just intonation."
     vs: *peers
   - text: "The same sounds were made into a fixed album, A Walk Through the Ambient Garden, and the code for both is published."
@@ -99,3 +99,4 @@ A browser piece by composer Pierre Cusa: an algorithmic landscape you walk throu
 ## History
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Generative pieces: the author describes it as "an algorithmic audio landscape" and asks whether "a composition can be organized in space rather than time". Facts from ambient.garden (page and its About text in the app bundle) and search results.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).

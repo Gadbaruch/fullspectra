@@ -21,7 +21,7 @@ last_update_note: "4.2.2 on the App Store (28 Dec 2023): bug fixes and small UX 
 added: 2026-12-08
 differentiators:
   - text: "Streams AI-generated music in 40+ channels chosen by mood or activity, such as focus, sleep, calm, sports and running tempos."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, scape, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, nodebeat, scape, trope]
   - text: "Learns from your likes and dislikes, and an intensity switch drops some instruments for a calmer stream."
     vs: *peers
   - text: "Lets you generate, save and share one-minute tracks for personal use, even with a free account."
@@ -133,3 +133,4 @@ An iPhone and iPad app that streams endless AI-generated music. You choose a cha
 
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Generative pieces: a self-playing endless music stream for listening (App Store: "Listen, Generate and Share AI-powered Music"), not a production tool. Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).

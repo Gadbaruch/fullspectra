@@ -30,11 +30,11 @@ keywords:
     why: "Loops are recorded and reshaped while you play, in sync with the host or each other."
 differentiators:
   - text: "Free, and loads as a VST3 plug-in inside a DAW on both Windows and macOS."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Runs eight synchronised stereo loop tracks in one instance, each with Echoplex-style functions."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "Its current version, 3.0, is a public beta with an unfinished manual."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

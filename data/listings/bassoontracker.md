@@ -27,7 +27,7 @@ keywords:
     why: "8-bit samples and the MOD format give a gritty, retro sound."
 differentiators:
   - text: "The only tracker here that runs in the browser."
-    vs: &peers [furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Browse thousands of songs from the Mod Archive."
     vs: *peers
 tags: [open-source]

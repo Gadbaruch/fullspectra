@@ -21,7 +21,7 @@ last_update_note: "version 3.4.4, 26 Mar 2026 (Toontrack release notes)"
 added: 2026-12-08
 differentiators:
   - text: "230 GB core library recorded at Galaxy Studios with George Massenburg, with 11 extra room mics for playback up to 11.1 surround."
-    vs: &peers [spitfire-audio-hammers, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
+    vs: &peers [spitfire-audio-hammers, toontrack-ezdrummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "Tracker turns multitrack or stereo drum recordings into MIDI, with bleed reduction, so a recorded kit can be replaced or layered."
     vs: *peers
   - text: "Loads both its own SDX libraries and EZdrummer's EZX expansions, and mixes drums from all of them in one kit."

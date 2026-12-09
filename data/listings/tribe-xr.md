@@ -20,13 +20,13 @@ last_update_note: "Version 0.12.4.9 announced on the Tribe blog on 24 Jun 2026; 
 added: 2026-12-08
 differentiators:
   - text: "Teaches DJing on virtual copies of club gear such as AlphaTheta's CDJ-3000X and DJM-A9 mixer, plus vinyl decks, an acid synth and a drum machine."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, virtuoso]
   - text: "Runs daily live workshops with instructors, and lessons from the Pete Tong DJ Academy and pointblank Music School."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, virtuoso]
   - text: "Sold as a membership (monthly, yearly or lifetime) that also unlocks a desktop version for Windows and Mac."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, virtuoso]
   - text: "You mix your own music, loaded from Dropbox or streamed from Beatport, TIDAL, SoundCloud Go+ and Monstercat."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, virtuoso]
 keywords:
   - k: educational
     why: "Built around guided lessons and live workshops for learning to DJ, from first steps to club gear."
@@ -168,3 +168,4 @@ A VR app for learning and playing DJ sets on virtual club gear. You mix your own
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under VR & XR worlds: the developer's /vr page sells it as "Learn. Practice. Perform. Become a concert ready DJ in VR"; alternative shelf noted above. Facts from tribexr.com (home, /vr, /pricing, /about, /desktop, /posts), the Meta store page and the Steam page; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).

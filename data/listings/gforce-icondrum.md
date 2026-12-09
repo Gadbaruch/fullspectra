@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the early-1980s LinnDrum sound with 100 refined samples, raw and processed kits."
-    vs: &peers [klevgrand-oneshot, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo]
+    vs: &peers [klevgrand-oneshot, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx]
   - text: "Twelve channels, each with up to three sounds and its own pitch, decay, filters and delay and reverb sends."
     vs: *peers
   - text: "Over 70 MIDI pattern files of classic grooves, plus a three-slot master effects chain."

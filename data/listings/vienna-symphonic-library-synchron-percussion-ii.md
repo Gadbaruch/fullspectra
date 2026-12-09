@@ -22,9 +22,9 @@ last_update_note: "Released July 2020 (Sound On Sound, Dec 2022); no later updat
 added: 2026-12-08
 differentiators:
   - text: Its metals include a 70cm Chinese tam-tam and a four-octave chromatic set of Burmese tuned gongs.
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
   - text: Has five octaves of chromatic plate bells and a vibraphone with and without tremolo, both also sampled bowed.
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
 keywords:
   - k: realistic
     why: "Orchestral percussion recorded in depth on a scoring stage, with many performance variations per instrument."

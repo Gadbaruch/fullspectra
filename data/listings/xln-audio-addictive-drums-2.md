@@ -23,7 +23,7 @@ last_update_note: "version 2.9.3, 23 Nov 2026 (XLN release notes); 2.5 redesign 
 added: 2026-12-08
 differentiators:
   - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
-    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, toontrack-ezdrummer-3, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
     vs: *peers
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."

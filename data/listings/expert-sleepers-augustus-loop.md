@@ -20,7 +20,7 @@ last_update_note: "Latest dated news: all Expert Sleepers plug-ins updated for m
 added: 2026-12-08
 differentiators:
   - text: "Built as a tape delay with up to an hour of delay time, so changing tape speed, direction or head gap reshapes the loop as it plays."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "An FX Loop setup lets you put any other plugin inside the delay's feedback path."
     vs: *peers
   - text: "Its interface and its MIDI and OSC control are fully scriptable, and scripts can drive several synced instances from one pedalboard."

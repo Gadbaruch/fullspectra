@@ -20,13 +20,13 @@ last_update_note: "klystrack 1.7.6 (6 Jul 2019, itch.io devlog); no release sinc
 added: 2026-12-08
 differentiators:
   - text: "Synthesises sounds the way classic chips did, with SID-style filters, hard sync and ring modulation, and OPL-style FM, without tying a song to one chip's limits."
-    vs: [bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Saves songs in its own format with a tiny playback library for games and demos; the game Gravitus Minus uses it for music and effects."
-    vs: [bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Imports Commodore 64 SID tunes made with Rob Hubbard's player, as well as ProTracker and FastTracker II modules."
-    vs: [bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "No new release since version 1.7.6 in July 2019 (Dec 2026)."
-    vs: [bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
 keywords:
   - k: chiptune
     why: "Made for C64-, NES- and Amiga-style chip music."

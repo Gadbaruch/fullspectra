@@ -28,7 +28,7 @@ keywords:
     why: "Chord palettes, a harmoniser and live chord detection teach keys and scales as you work."
 differentiators:
   - text: "Stores pitch relative to the current chord and scale, so changing the harmony re-voices every phrase instead of leaving notes in place."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio]
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio, stargate-daw]
   - text: "Arranges music as a hierarchy of nested sections; tracks are only rolled out from that structure at the end."
     vs: *peers
   - text: "Generates phrases and harmonies with rule-based symbolic AI and Factories, not models trained on other people's music."

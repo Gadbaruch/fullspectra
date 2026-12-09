@@ -21,7 +21,7 @@ last_update_note: "yue2-v0.1.6 (GitHub release, Sep 2026); YuE2 weights on Huggi
 added: 2026-12-07
 differentiators:
   - text: "Writes an editable melody-and-chord plan first, then renders the song."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
   - text: "Free for individual creators, including selling results."
     vs: *peers
 keywords:

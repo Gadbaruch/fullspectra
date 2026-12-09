@@ -19,11 +19,11 @@ last_update_note: "1.8.10 on 7 Aug 2026 (XLN release notes)."
 added: 2026-12-08
 differentiators:
   - text: Scans all your drum samples and lays them out on a map by sound similarity, so you browse by clicking near a sound you like.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
   - text: Its sequencer shapes a beat's feel with an Accentuator, groove templates and Nudge timing controls.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
   - text: Comes with 8,700+ one-shots and 240+ beat presets, and exports beats as audio stems or MIDI.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx]
 keywords:
   - k: visual
     why: "Samples appear as dots on a coloured map grouped by how they sound."

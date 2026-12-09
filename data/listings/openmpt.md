@@ -27,7 +27,7 @@ keywords:
     why: "Popular for breakcore and other sample-chopping styles."
 differentiators:
   - text: "A Windows tracker based on ModPlug, with VST hosting and ASIO."
-    vs: &peers [bassoontracker, furnace, klystrack, lsdj, milkytracker, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, furnace, klystrack, lsdj, milkytracker, radium, renoise, schism-tracker, sunvox]
   - text: "Edits Impulse, FastTracker and ProTracker formats."
     vs: *peers
 tags: [open-source]

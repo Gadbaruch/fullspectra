@@ -21,7 +21,7 @@ last_update_note: "AudioCraft repo last pushed Mar 2026 (GitHub); MusicGen weigh
 added: 2026-12-07
 differentiators:
   - text: "Generates short instrumental clips from text, and can follow a melody you give it."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, rave, spleeter, stable-audio-open, yue]
   - text: "Model weights are non-commercial only."
     vs: *peers
 keywords:

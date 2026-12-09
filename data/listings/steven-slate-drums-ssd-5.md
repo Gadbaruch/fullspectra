@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [realistic, staple]
 differentiators:
   - text: "Multi-sampled rock and pop kits (148+ in the full version) mixed and processed the way they appear on records."
-    vs: &peers [bfd-3, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
+    vs: &peers [bfd-3, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "Groove AI listens to your song and suggests drum MIDI grooves from a library of 2,400+."
     vs: *peers
   - text: "A full multi-channel mixer with mic routing, plus per-drum tuning, velocity and envelope controls."

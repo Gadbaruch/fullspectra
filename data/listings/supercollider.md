@@ -21,7 +21,7 @@ last_update_note: "3.14.1 (GitHub release, 24 Nov 2025); development continues o
 added: 2026-12-07
 differentiators:
   - text: "A real-time audio server plus its own language and editor."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, sapf, vult]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, nyquist, rtcmix, sapf, vult]
   - text: "Its server sits under TidalCycles, Sonic Pi and others."
     vs: *peers
 keywords:
@@ -159,3 +159,4 @@ A free platform for sound synthesis and algorithmic composition: a real-time aud
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).

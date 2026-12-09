@@ -21,7 +21,7 @@ last_update_note: "1.0.3209 (GitHub release, 24 Sep 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A C-style language only for DSP, from the creator of JUCE."
-    vs: &peers [chuck, csound, faust, mimium, nyquist, sapf, supercollider, vult]
+    vs: &peers [chuck, csound, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Hear changes instantly in VS Code or your DAW, then export to C++ or WebAssembly."
     vs: *peers
 keywords:
@@ -127,3 +127,4 @@ A C-style language made only for audio DSP, from the creator of JUCE. You write 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).

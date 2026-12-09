@@ -21,7 +21,7 @@ last_update_note: "Repository pushed 5 Dec 2026; README refers to v2.4. Last tag
 added: 2026-12-07
 differentiators:
   - text: "Learns a timbre from your recordings and turns any incoming sound into it, live."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
   - text: "Runs in Max, Pure Data, DAWs and small embedded boards."
     vs: *peers
 keywords:

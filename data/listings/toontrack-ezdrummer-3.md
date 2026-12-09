@@ -21,7 +21,7 @@ last_update_note: "current version 3.1.2 per KVR Audio; its release date not fou
 added: 2026-12-08
 differentiators:
   - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
-    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep]
+    vs: &peers [spitfire-audio-hammers, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
     vs: *peers
 keywords:

@@ -20,11 +20,11 @@ last_update_note: "1.6.12 (26 Nov 2026, GitLab releases); 1.0 came out in Nov 20
 added: 2026-12-08
 differentiators:
   - text: "Replaces both PulseAudio and the JACK server on Linux, so desktop apps and low-latency JACK music apps share one graph."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Routes video as well as audio, such as camera and screen capture for sandboxed Flatpak apps."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Ships as the default sound system in major Linux distributions, so most users already run it without installing anything."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
 keywords:
   - k: real-time
     why: "A low-latency, graph-based engine that its developers say matches JACK's latency."
@@ -132,3 +132,4 @@ The audio and video server used by most current Linux systems. It sits between a
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Routing next to JACK: pipewire.org describes "a low-latency, graph-based processing engine" that handles what PulseAudio and JACK do. Facts from pipewire.org, the GitLab releases/tags API and NEWS; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).

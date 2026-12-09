@@ -2995,3 +2995,102 @@ sugar-bytes:
   about: Berlin plugin maker of creative effects and instruments such as Effectrix, Turnado and DrumComputer.
   checked: false
   source: https://www.sugar-bytes.de/drumcomputer
+
+ocenaudio-team:
+  name: ocenaudio team
+  site: https://www.ocenaudio.com/
+  kind: indie
+  based: Brazil
+  about: "Makes the free ocenaudio editor, built on its own Ocen Framework; started in a Brazilian research group."
+  checked: false
+  source: https://www.ocenaudio.com/whatis
+
+tobias-erichsen:
+  name: Tobias Erichsen
+  site: https://www.tobias-erichsen.de/
+  kind: indie
+  based: Wolfsburg, Germany
+  size: solo
+  about: "Windows MIDI utilities: loopMIDI, rtpMIDI and the virtualMIDI driver."
+  checked: false
+  source: https://www.tobias-erichsen.de/about.html
+
+yousician:
+  name: Yousician
+  site: https://yousician.com/
+  kind: company
+  founded: 2010
+  based: Helsinki, Finland
+  about: "Music-learning apps Yousician and GuitarTuna; founded as Ovelin, renamed in 2014."
+  checked: false
+  source: https://yousician.com/company
+
+bright-light-interstellar:
+  name: Bright Light Interstellar
+  site: https://brightlight.rocks/
+  kind: indie
+  based: Kerikeri, New Zealand
+  about: "Independent studio making games, apps and tools, including Synthspace and Loopedilooper."
+  checked: false
+  source: https://brightlight.rocks/
+
+affinityblue:
+  name: AffinityBlue
+  site: https://nodebeat.com/
+  kind: indie
+  size: small
+  about: "Seth Sandler and Justin Windle's studio behind NodeBeat; the app's store seller is now Scitta Investment LLC."
+  checked: false
+  source: https://nodebeat.com/
+
+rtcmix:
+  name: RTcmix
+  site: https://rtcmix.org/
+  kind: open-source
+  founded: 1995
+  about: "Open-source computer-music language led by Brad Garton, John Gibson, Doug Scott and David Topper, derived from Paul Lansky's cmix."
+  checked: false
+  source: https://rtcmix.org/about
+
+audiokit:
+  name: AudioKit
+  site: https://audiokit.io/
+  kind: open-source
+  about: "MIT-licensed Swift audio framework for Apple platforms, started by Aurelius Prochazka; also publishes apps as AudioKit Pro."
+  checked: false
+  source: https://raw.githubusercontent.com/AudioKit/AudioKit/main/README.md
+
+spectrasonics:
+  name: Spectrasonics
+  site: https://www.spectrasonics.net/
+  kind: company
+  based: "Burbank, California, USA"
+  about: "Makes Omnisphere, Keyscape, Trilian and the legacy Stylus RMX groove module."
+  checked: false
+  source: https://www.spectrasonics.net/products/stylusrmx/overview.php
+
+8bitbubsy:
+  name: 8bitbubsy
+  site: https://16-bits.org/
+  kind: indie
+  size: solo
+  about: "Olav Sørensen; writes accurate clones of Fasttracker II and ProTracker 2."
+  checked: false
+  source: https://16-bits.org/ft2.php
+
+stargate-daw:
+  name: Stargate DAW
+  site: https://github.com/stargatedaw/stargate
+  kind: open-source
+  size: solo
+  about: "Open-source DAW and plugin suite, developed mostly by one person according to its design principles."
+  checked: false
+  source: https://raw.githubusercontent.com/stargatedaw/stargate/main/docs/project_design_principles.md
+
+cvssp-university-of-surrey:
+  name: "CVSSP, University of Surrey"
+  site: https://huggingface.co/cvssp
+  kind: research
+  about: "Centre for Vision, Speech and Signal Processing; publishes the AudioLDM 2 weights on Hugging Face."
+  checked: false
+  source: https://huggingface.co/cvssp/audioldm2

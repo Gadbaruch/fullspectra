@@ -20,7 +20,7 @@ last_update_note: "Version 13 reviewed by Sound On Sound in Aug 2026; yearly maj
 added: 2026-12-08
 differentiators:
   - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
-    vs: &peers [audacity, steinberg-wavelab-pro]
+    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, steinberg-wavelab-pro]
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
     vs: *peers
   - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."
@@ -102,3 +102,4 @@ Steinberg's spectral audio editor: sound is shown as a spectrogram you can selec
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI unmixing plus spectral editing.
 - 2026-12-08 moved from utilities/stem-separation to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); still hold, `vs` updated (Claude).

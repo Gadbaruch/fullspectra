@@ -22,7 +22,7 @@ last_update_note: "Voice libraries keep being added (MECHASUZUKA in July 2026, p
 added: 2026-12-08
 differentiators:
   - text: Unlike the others on this shelf, it also runs on iPhone and iPad, as a standalone app and an AUv3 plug-in.
-    vs: &vp [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
+    vs: &vp [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
   - text: The editor and the Chis-A voice are free; other voices are rented monthly or yearly or bought outright, and each can be tried on 10 seconds of a song.
     vs: *vp
   - text: You move the start of each phoneme on the timeline and draw pitch, vibrato, volume and huskiness freehand over the AI's curves.

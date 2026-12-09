@@ -27,7 +27,7 @@ keywords:
     why: "One compact panel: system devices on top, the apps playing sound below, each with a slider, output menu and FX."
 differentiators:
   - text: "Sets volume, output device and effects per app from the Mac menu bar, without creating virtual devices or cables."
-    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Streams any single app's audio to one or more AirPlay devices, such as HomePods, Apple TVs and Sonos speakers, in sync."
     vs: *peers
   - text: "Adds a 10-band EQ, Audio Unit plugins and effects such as Magic Boost to any app or to the whole system output."
@@ -149,3 +149,4 @@ A Mac menu bar utility for controlling audio per app. You can set each app's vol
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Routing: Rogue Amoeba lists "per-app output redirection" ("route music from one app to your best speakers") among its fundamental features. Facts from rogueamoeba.com/soundsource/, buy.php and the SoundSource release notes; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).

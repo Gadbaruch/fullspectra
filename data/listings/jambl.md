@@ -20,11 +20,11 @@ last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Turns each session into a music video, auto-edited to your beat.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: The only app on this shelf made for Android phones as well as iPhone.
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 tags: [funky-design]
 keywords:
   - k: playful

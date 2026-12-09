@@ -29,7 +29,7 @@ keywords:
     why: "Recorded in situ at Teldex Studios in Berlin with up to seven mic positions."
 differentiators:
   - text: "Sold as ready-made sections: a2 flutes, oboes, clarinets and bassoons, plus two mixed groups of flutes and piccolo, one with clarinets added."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
   - text: "Shares most of its articulation list with Berlin Woodwinds, so parts can be copied between the soloists and the ensembles."
     vs: *peers
   - text: "Performance articulations morph between attack options inside legato and switch between vibrato and non-vibrato playing on the fly."

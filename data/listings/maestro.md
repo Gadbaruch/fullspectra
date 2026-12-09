@@ -27,11 +27,11 @@ keywords:
     why: "You lead a full symphony orchestra, cueing sections rather than playing one instrument."
 differentiators:
   - text: "You conduct existing orchestral pieces with hand-tracked gestures for tempo, cues and dynamics, rather than building a track of your own."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician]
   - text: "The only game on this shelf played in VR (Quest, PS VR2, Pico, SteamVR), with a separate motion-control version for Switch and Switch 2."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician]
   - text: "Its set list of about 30 pieces runs from Beethoven and Vivaldi to Star Wars and Harry Potter themes, partly sold as DLC packs."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -161,3 +161,4 @@ A VR rhythm game where you conduct a symphony orchestra. Your tracked hands keep
 - 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Music games by the coordinator's decision. The developer calls it "the VR orchestra conducting rhythm game", and Steam calls it "a unique VR rhythm game where you conduct a symphonic orchestra using just your hands". Facts from maestro-game.com (links, stores, socials), the Steam store API and page, the Meta Quest store page, YouTube oEmbed and search results.
 - 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).

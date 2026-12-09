@@ -21,7 +21,7 @@ last_update_note: "v0.4.0 (GitHub release, Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Converts audio to MIDI, including chords and pitch bends."
-    vs: &peers [ace-step, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Try it in the browser, or use the Python library."
     vs: *peers
 keywords:

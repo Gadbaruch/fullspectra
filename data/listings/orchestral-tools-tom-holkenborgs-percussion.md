@@ -31,7 +31,7 @@ keywords:
     why: "Built to be played, including a kit patch for pad controllers and electronic drums."
 differentiators:
   - text: "A composer's own drum collection: Tom Holkenborg's kits, surdos, tupans and Yamaha Custom drums, as heard on his film scores."
-    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, ample-percussion-cloudrum]
+    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, ample-percussion-cloudrum, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "Up to 100 dynamic layers per instrument, spread across the keyboard from very quiet to very loud, so you play dynamics by choosing keys."
     vs: *peers
   - text: "Includes a kit patch laid out for pad controllers and e-drums such as MPC and Maschine, and Quad Toms patches with four kits playing at once."

@@ -28,11 +28,11 @@ keywords:
     why: "Per-note velocity and drawn vibrato (depth, speed, length) shape the performance."
 differentiators:
   - text: "Works only as a plug-in: you write notes and type lyrics in its own piano roll inside the DAW."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "The free download includes demo versions of every voice, and full voices are bought one at a time."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Sings one syllable per note from an English dictionary; other words are entered as phonemes."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
 tags: [ai]
 industry_use: none found
 risk_label: none

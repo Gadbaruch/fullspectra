@@ -28,7 +28,7 @@ keywords:
     why: "Sampled from a real steel tongue drum with open, muted and release articulations."
 differentiators:
   - text: "A free instrument devoted to one tuned steel tongue drum with a three-octave range, rather than a percussion collection."
-    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, orchestral-tools-tom-holkenborgs-percussion]
+    vs: &peers [eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, orchestral-tools-tom-holkenborgs-percussion, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "Its Cycle x3 option stretches each note's round robin from 4 to 12 samples, and Double plays different samples on the left and right channels."
     vs: *peers
   - text: "Has had no update since its 2017 v1.01 release; its Mac requirements still name Intel Macs and OS X 10.7."

@@ -20,11 +20,11 @@ last_update_note: "iPad version 5.0.2083, released hours before this listing was
 added: 2026-12-08
 differentiators:
   - text: "Scores you on a real instrument, a MIDI keyboard, a pad controller or a drum kit, rather than on a screen or game controller."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos, yousician]
   - text: "Its lessons follow a structured learning path for drums, keys and finger drumming, with song lessons from popular tracks."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos, yousician]
   - text: "Sold as a subscription, with monthly or yearly plans after a 7-day free trial, unlike most games on this shelf."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, oddada, rhythm-doctor, rocksmith-plus, rytmos, yousician]
 keywords:
   - k: educational
     why: "A practice app with thousands of lessons covering rhythms, chords, melodies and rudiments."
@@ -157,3 +157,4 @@ A practice app that teaches drums, keys and finger drumming on your own instrume
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Music games: melodics.com calls it "the seriously satisfying practice app" with "stars, streaks and challenges" and "progressive stages". Facts from melodics.com (home, plans, about) and the iPad App Store page; launch date from CDM / DJ TechTools coverage; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): "The only subscription on this shelf" reworded to "unlike most games on this shelf", since Rocksmith+ is also a subscription; the other two still hold; `rocksmith-plus` added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).

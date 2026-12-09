@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Builds a DJ mix on a timeline instead of decks: every transition is a clip you can move, edit and replay."
-    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja, zrythm, cognitone-synfire, suno-studio]
+    vs: &peers [bosca-ceoil-blue, helio, ossia-score, output-creator, sound-particles, wotja, zrythm, cognitone-synfire, suno-studio, stargate-daw]
   - text: "Orders a playlist by key and tempo automatically and, since v5, starts each transition on a phrase."
     vs: *peers
   - text: "Exports to audio, video with beat-synced visuals, or an Ableton Live set, and imports old MixMeister mixes."

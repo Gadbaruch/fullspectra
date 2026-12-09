@@ -21,8 +21,8 @@ added: 2026-12-08
 tags: [open-source, staple]
 differentiators:
   - text: "Free and open source since 2000, with ready-made installers at no cost."
-    vs: &peers [steinberg-spectralayers-pro, steinberg-wavelab-pro]
-  - text: "The only editor here that runs on Linux as well as Windows and macOS."
+    vs: &peers [acon-digital-acoustica-8, ocenaudio, steinberg-spectralayers-pro, steinberg-wavelab-pro]
+  - text: "Runs on Linux as well as Windows and macOS."
     vs: *peers
   - text: "Runs Nyquist plugins, effects written in a small scripting language that you can also write yourself."
     vs: *peers
@@ -131,3 +131,4 @@ A free, open-source audio editor and recorder for Windows, macOS and Linux. You 
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Full DAWs: a multitrack recorder and editor; no audio-editor shelf exists.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-08 moved from workstations/full-daws to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); "The only editor here that runs on Linux…" reworded to "Runs on Linux as well as Windows and macOS." since ocenaudio also runs on Linux (and Acoustica has a Linux beta); `vs` updated (Claude).

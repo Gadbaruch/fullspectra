@@ -27,7 +27,7 @@ keywords:
     why: "NyquistIDE ships with many examples, and the book Algorithmic Composition teaches with it."
 differentiators:
   - text: "Offers two syntaxes for the same language: Lisp (based on XLISP) and the more conventional SAL."
-    vs: &peers [chuck, cmajor, csound, faust, mimium, sapf, supercollider, vult]
+    vs: &peers [chuck, cmajor, csound, faust, mimium, rtcmix, sapf, supercollider, vult]
   - text: "Also runs inside Audacity, where the Nyquist Prompt and Nyquist plug-ins process or generate audio in the editor."
     vs: *peers
   - text: "Comes with NyquistIDE, an editor with built-in examples, and a textbook on algorithmic composition written around it."
@@ -112,3 +112,4 @@ A programming language for sound synthesis and composition from Carnegie Mellon 
 ## History
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Audio languages: "a sound synthesis and composition language offering a Lisp syntax as well as an imperative language syntax" (CMU page)
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).

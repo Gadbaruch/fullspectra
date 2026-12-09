@@ -21,7 +21,7 @@ last_update_note: "v1.2 models (May 2025); repository last pushed Nov 2025"
 added: 2026-12-07
 differentiators:
   - text: "Writes a full song in one quick pass with latent diffusion."
-    vs: &peers [ace-step, basic-pitch, demucs, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Style from words or a reference clip; weights Apache-2.0, VAE under Stability's licence."
     vs: *peers
 keywords:

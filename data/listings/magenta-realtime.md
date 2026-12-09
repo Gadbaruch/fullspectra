@@ -21,7 +21,7 @@ last_update_note: "v2.0.3 (GitHub release, 30 Jul 2026); MRT2 weights published 
 added: 2026-12-07
 differentiators:
   - text: "Streams music continuously as you steer it, like a band you jam with."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Comes with Mac apps and an AUv3 plugin."
     vs: *peers
 keywords:
