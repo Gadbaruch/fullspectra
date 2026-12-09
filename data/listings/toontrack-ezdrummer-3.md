@@ -21,7 +21,7 @@ last_update_note: "current version 3.1.2 per KVR Audio; its release date not fou
 added: 2026-12-08
 differentiators:
   - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
-    vs: &peers [bfd-3, bfd-player, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
+    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
     vs: *peers
 keywords:
@@ -150,3 +150,4 @@ Toontrack's drum instrument for songwriters: seven acoustic kits recorded at Han
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

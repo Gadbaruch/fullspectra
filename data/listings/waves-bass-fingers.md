@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "The only fingerstyle electric bass here, with keyswitched slides, ghost notes and mutes."
-    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-slapper]
   - text: "Real-sounding basslines from a keyboard."
     vs: *peers
 keywords:
@@ -122,3 +122,4 @@ A multi-sampled fingerstyle electric bass with keyswitched articulations (slides
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-07 v12: moved to instruments/real-instruments/strings (realism goal in Waves' description), instrument bass; judgement → Backfill to review. Agent, requested by Gad
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).

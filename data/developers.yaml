@@ -3426,3 +3426,67 @@ henrique-vianna:
   about: "Makes the audioMotion music player and the audioMotion-analyzer JavaScript library."
   checked: false
   source: https://audiomotion.dev/
+
+five12:
+  name: Five12
+  site: https://www.five12.com/
+  kind: company
+  about: "Five12 Inc., the company of developer Jim Coker; makes Numerology, a modular step-sequencing environment for Mac."
+  checked: false
+  source: https://www.five12.com/
+
+dn-programming-core-management:
+  name: Dn-Programming-Core-Management
+  site: https://github.com/Dn-Programming-Core-Management
+  kind: open-source
+  about: "D.P.C.M., the open-source group behind Dn-FamiTracker, a fork of 0CC-FamiTracker for NES and Famicom music (GPLv3+)."
+  checked: false
+  source: https://raw.githubusercontent.com/Dn-Programming-Core-Management/Dn-FamiTracker/main/README.md
+
+andreas-pohl:
+  name: Andreas Pohl
+  site: https://audiogridder.com/
+  kind: indie
+  about: "Developer of AudioGridder, an open-source (MIT) network bridge that runs audio plug-ins on remote computers."
+  checked: false
+  source: https://audiogridder.com/
+
+mixvibes:
+  name: Mixvibes
+  site: https://www.mixvibes.com/
+  kind: company
+  about: "Makes the Remixlive loop app and Cross DJ software, plus sound packs."
+  checked: false
+  source: https://www.mixvibes.com/remixlive
+
+getgood-drums:
+  name: GetGood Drums
+  site: https://ggd.co/
+  kind: company
+  about: "GGD makes drum libraries, groove packs, Slammers processing plug-ins and the Nolly bass library; Modern & Massive 2 is its first standalone instrument."
+  checked: false
+  source: https://ggd.co/products/modern-and-massive-2
+
+hydrogen-developers:
+  name: Hydrogen developers
+  site: https://github.com/hydrogen-music
+  kind: open-source
+  about: "Volunteer team behind Hydrogen, the GPL drum machine for Linux, macOS and Windows."
+  checked: false
+  source: https://raw.githubusercontent.com/hydrogen-music/hydrogen/master/README.md
+
+goodhertz:
+  name: Goodhertz
+  site: https://goodhertz.com/
+  kind: company
+  about: "Goodhertz, Inc. makes audio plug-ins such as Lossy, Vulf Compressor, Tupe, Megaverb and CanOpener Studio."
+  checked: false
+  source: https://goodhertz.com/
+
+sonible:
+  name: sonible
+  site: https://www.sonible.com/
+  kind: company
+  about: "Makes the smart: range of AI-assisted mixing plug-ins (EQ, compression, limiting, reverb, gating, de-essing)."
+  checked: false
+  source: https://www.sonible.com/smartlimit/

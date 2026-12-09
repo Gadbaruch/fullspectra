@@ -27,7 +27,7 @@ keywords:
     why: "Processes, scripts and devices are wired together inside an interactive timeline."
 differentiators:
   - text: "Sequences audio, video, lighting and control on one timeline that branches and waits for triggers."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
   - text: "Made for interactive shows and installations."
     vs: *peers
 tags: [open-source]
@@ -96,3 +96,4 @@ A free, open-source "intermedia sequencer" for interactive shows and installatio
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).

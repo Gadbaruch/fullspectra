@@ -30,11 +30,11 @@ keywords:
     why: "Loops are recorded and reshaped while you play, in sync with the host or each other."
 differentiators:
   - text: "Free, and loads as a VST3 plug-in inside a DAW on both Windows and macOS."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "Runs eight synchronised stereo loop tracks in one instance, each with Echoplex-style functions."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "Its current version, 3.0, is a public beta with an unfinished manual."
-    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro]
+    vs: [audio-damage-enso, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -118,3 +118,4 @@ A free multitrack looper for Windows and macOS from Circular Labs, now in a publ
 - 2026-12-08 differentiator 1 reworded (batch 9): Enso (audio-damage-enso) also loads as a VST3 plug-in on Windows and macOS, so "the only looper on this shelf" was dropped.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).

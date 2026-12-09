@@ -21,7 +21,7 @@ last_update_note: "Spectrasonics calls RMX a legacy instrument that still gets m
 added: 2026-12-09
 differentiators:
   - text: "Built around sliced audio loops: Time Designer changes a playing loop's meter, feel and pattern, so a 4/4 groove can play in 9/8."
-    vs: &peers [decomposer-sitala, gforce-icondrum, klevgrand-oneshot, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
   - text: "Chaos Designer varies a loop's pattern, timing, pitch and dynamics as it plays, and Capture exports the result as a MIDI file."
     vs: *peers
   - text: "Includes nearly 10,000 grooves and sounds, with all five of Spectrasonics' S.A.G.E. Xpanders, and loads REX files and third-party RMX libraries."
@@ -107,3 +107,4 @@ A loop-based groove instrument from Spectrasonics. It plays audio grooves that a
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Drums & percussion › Drum samplers (a sample-based groove player) rather than Drum kits. Facts from spectrasonics.net (overview, buy page, video page, Apple silicon knowledgebase article), the Sound On Sound review (Jan 2005), version facts via search results, and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).

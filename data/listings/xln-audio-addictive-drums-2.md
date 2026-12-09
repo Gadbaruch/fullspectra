@@ -23,7 +23,7 @@ last_update_note: "version 2.9.3, 23 Nov 2026 (XLN release notes); 2.5 redesign 
 added: 2026-12-08
 differentiators:
   - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
-    vs: &peers [bfd-3, bfd-player, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
+    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
     vs: *peers
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
@@ -163,3 +163,4 @@ A drum instrument built around multi-sampled acoustic kits recorded in studios, 
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

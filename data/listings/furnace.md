@@ -26,7 +26,7 @@ keywords:
     why: "Writes music within the limits of real retro sound chips, which can drive hardware."
 differentiators:
   - text: "Emulates many classic sound chips within their real limits, as free, open-source software (GPLv2 or later)."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Export for the original hardware, without a paid licence."
     vs: *peers
 tags: [open-source]
@@ -95,3 +95,4 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 - 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).

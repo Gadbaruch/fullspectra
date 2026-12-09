@@ -26,7 +26,7 @@ keywords:
     why: "A compact, keyboard-driven interface with everything on one screen."
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, klystrack, lsdj, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "A built-in synth for making samples from scratch."
     vs: *peers
 tags: [open-source]
@@ -98,3 +98,4 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 - 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).

@@ -22,7 +22,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "A 90-piece orchestra in Abbey Road's Studio One, grouped into ready-to-play ensembles."
-    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Later volumes add sections recorded in the same room."
     vs: *peers
 keywords:
@@ -134,3 +134,4 @@ A 90-piece orchestra recorded in Abbey Road’s Studio One, grouped into ready-t
 - 2026-12-07 v12 backfill: moved to instruments/real-instruments/strings (Real instruments); developer wording: “we recorded a complete 90–piece symphonic orchestra the same way your favourite composer would: unmistakable acoustics, exceptional players, award-winning sound engineers and priceless microphones”
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).

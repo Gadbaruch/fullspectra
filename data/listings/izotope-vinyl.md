@@ -20,7 +20,7 @@ last_update_note: "Refreshed with a new interface and the Lo-fi effect (Nov 2020
 added: 2026-12-08
 differentiators:
   - text: "Simulates dust, scratches, warp and mechanical and electrical noise of a record, chosen by decade from 1930 to 2000."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
   - text: "A Lo-fi effect for the worn tone of late-80s hip-hop sampling."
     vs: *peers
   - text: "Spindown for turntable stops, and RPM and wear controls."
@@ -94,3 +94,4 @@ A free effect that makes audio sound like it comes off a record: dust, scratches
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Lo-fi & degrade: vinyl noise and wear.
+- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).

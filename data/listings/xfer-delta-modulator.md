@@ -20,7 +20,7 @@ last_update_note: "macOS v1.06 adds Big Sur support (so late 2020 or later); exa
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin on this shelf."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, izotope-vinyl]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, izotope-vinyl, goodhertz-lossy]
   - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
     vs: *peers
 keywords:
@@ -99,3 +99,4 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 - 2026-12-07 interface image composited from the official installer's graphics (Gad)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).

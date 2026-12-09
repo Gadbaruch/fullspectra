@@ -23,7 +23,7 @@ last_update_note: "djay Pro 6 with TrackSense released 3 Dec 2026 for Mac and Wi
 added: 2026-12-09
 differentiators:
   - text: "TrackSense maps each track's song structure on the computer, labelling intros, verses, drops and outros as coloured sections that drive cues, phrase sync and Automix."
-    vs: &peers [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper]
+    vs: &peers [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper, mixvibes-remixlive]
   - text: "One app across Mac, Windows, iPhone, iPad, Android, Vision Pro and Meta Quest, with one PRO subscription covering desktop and mobile."
     vs: *peers
   - text: "A free core DJ app with an optional $6.99 monthly or $49.99 yearly PRO subscription, where the Traktor apps are one-time purchases."
@@ -182,3 +182,4 @@ Algoriddim's DJ app for desktop, mobile and headsets: load tracks from your own 
 - 2026-12-09 created and published by Claude from the discovery queue; filed under workstations/live-looping: Algoriddim calls it "DJ software for Mac" and a DJ app; existing DJ apps (Traktor Pro 4, Traktor Play) sit on this shelf since there is no DJ shelf.
 - 2026-12-09 review: dropped a Nick Spinelli "used by" that rested only on a video title not watched (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).

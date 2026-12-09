@@ -21,7 +21,7 @@ last_update_note: "BFD 3.5.1 on 6 Oct 2026 (inMusic support release notes); BFD 
 added: 2026-12-08
 differentiators:
   - text: "Models tom resonance and bleed that follow each drum's tuning, plus a swell model for cymbal washes."
-    vs: &peers [bfd-player, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
+    vs: &peers [bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "48 built-in effects, 13 of them from AIR Music Tech, with DCAM-modelled compression and an external sidechain input."
     vs: *peers
   - text: "Groove Editor with rudiment-based pattern editing, plus 82 Groove Palettes of session-drummer performances."
@@ -165,3 +165,4 @@ An acoustic drum studio plug-in: 51 multi-mic kits and 60 mixed preset kits, wit
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

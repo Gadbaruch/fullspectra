@@ -20,11 +20,11 @@ last_update_note: iOS v2.58.5 (confidence medium)
 added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
-    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: Turns each session into a music video, auto-edited to your beat.
-    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
-  - text: One of two apps on this shelf made for Android phones as well as iPhone.
-    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+  - text: One of three apps on this shelf made for Android phones as well as iPhone.
+    vs: [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
 tags: [funky-design]
 keywords:
   - k: playful
@@ -125,3 +125,4 @@ A mobile beat-making app where you tap and swipe to build loops from sound "jam-
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); rewrote "The only app on this shelf made for Android phones as well as iPhone.", the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (mixvibes-remixlive, batch 15B); Remixlive also runs on Android, so "One of two apps…" became "One of three apps…"; the rest still hold, `vs` updated (Claude).

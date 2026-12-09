@@ -22,7 +22,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "A plug-in that sets EQ, compression and limiting from up to three of your own reference tracks or 24 built-in genre references."
-    vs: &peers [brainworx-bx-mastering-studio, mastering-the-mix-faster-master, izotope-ozone, bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering]
+    vs: &peers [brainworx-bx-mastering-studio, mastering-the-mix-faster-master, izotope-ozone, bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, sonible-smart-limit]
   - text: "Snapshots placed on the waveform switch settings at chosen points in the song, and A/B/C/D slots hold alternative masters."
     vs: *peers
   - text: "A Lite version comes free in IK's T-RackS 6 INTRO; the full module is also part of the paid T-RackS 6 suites."
@@ -157,3 +157,4 @@ A reference-based mastering plug-in from IK Multimedia's T-RackS family. You loa
 - 2026-12-08 filed under utilities/mastering-assistants: IK describes it as analysing your track and finalising it from references ("intelligent mastering").
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-ozone); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).

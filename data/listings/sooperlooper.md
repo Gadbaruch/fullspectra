@@ -32,11 +32,11 @@ keywords:
     why: "Controlled over OSC and MIDI with JACK routing, so you wire it into your own setup."
 differentiators:
   - text: "Runs on Linux, and its source code is published under the GPL."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro]
+    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "Its looping engine runs separately from the window and takes OSC commands, so it can run headless from MIDI pedals or be controlled from another computer."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro]
+    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "Its loop functions follow the Echoplex Digital Pro hardware looper: overdub, multiply, insert, replace, substitute and reverse."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, algoriddim-djay-pro]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, algoriddim-djay-pro, mixvibes-remixlive]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -131,3 +131,4 @@ A free, open-source live looping sampler for Linux and macOS. A looping engine r
 - 2026-12-08 differentiator 1 reworded (batch 9): Enso (audio-damage-enso) also runs on Linux, so "the only looper on this shelf" was dropped.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).

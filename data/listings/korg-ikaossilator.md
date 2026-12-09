@@ -20,7 +20,7 @@ last_update_note: "v3.1.7, 1 Nov 2020 ('Improved iOS 14 compatibility'), the lat
 added: 2026-12-09
 differentiators:
   - text: "Plays synth, bass, chord and drum sounds from one X–Y pad: across for pitch, up and down for tone, locked to one of 35 scales including Dorian, raga and pelog."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "Loops are recorded finger gestures in a five-part sequencer rather than recorded audio, and Mix Play swaps in or borrows parts from other loops while playing."
     vs: *peers
   - text: "App version of Korg's handheld Kaossilator synth; its last update was in November 2020."
@@ -118,3 +118,4 @@ An iPhone and iPad version of Korg's palm-sized Kaossilator synthesizer. You pla
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Not a duplicate of korg-kaoss-pad (a different product). Facts from the App Store page (description, version history, price, requirements, screenshots), korg.com (features, scales, news) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).

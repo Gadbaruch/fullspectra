@@ -21,7 +21,7 @@ last_update_note: "VSL changelog: content compressed for much smaller installs (
 added: 2026-12-09
 differentiators:
   - text: "Three kits recorded together in a scoring-stage hall (a 1975 Sonor Acryl, a 2017 Tama Star, a 1972 Tama Superstar), playable at once in their stage positions or centred."
-    vs: &peers [bfd-3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2, bfd-player]
+    vs: &peers [bfd-3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2, bfd-player, getgood-drums-modern-and-massive-2]
   - text: "Over 3,500 MIDI loops, many holding three complementary parts in one file, one for each kit, for multi-drummer grooves."
     vs: *peers
   - text: "Runs in VSL's Synchron Player rather than a dedicated drum plug-in, and was recorded in the same hall as VSL's Synchron orchestral libraries."
@@ -111,3 +111,4 @@ A drum library from Vienna Symphonic Library with three complete acoustic kits r
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Drums & percussion › Drum kits (acoustic drum kits with grooves), not Real instruments › Percussion. Facts from VSL's page API for /products/synchron/power-drums (text, kit details, data sizes), the live product page (prices, 9 Dec 2026), VSL's changelog, the Sound On Sound review (June 2019) and YouTube oEmbed.
 - 2026-12-09 images added (official VSL walkthrough video frames) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

@@ -27,7 +27,7 @@ keywords:
     why: "Used to host instruments and amp/effects chains live, controlled by MIDI."
 differentiators:
   - text: "Free and open source, with CLAP and LV2 support on Linux."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder]
   - text: "Patch plugins, MIDI and audio as nodes in a graph."
     vs: *peers
 tags: [open-source]
@@ -102,3 +102,4 @@ A free, open-source modular plugin host for Mac, Windows and Linux: you patch pl
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).

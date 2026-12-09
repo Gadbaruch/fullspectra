@@ -20,7 +20,7 @@ last_update_note: "Latest dated news: all Expert Sleepers plug-ins updated for m
 added: 2026-12-08
 differentiators:
   - text: "Built as a tape delay with up to an hour of delay time, so changing tape speed, direction or head gap reshapes the loop as it plays."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro]
+    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
   - text: "An FX Loop setup lets you put any other plugin inside the delay's feedback path."
     vs: *peers
   - text: "Its interface and its MIDI and OSC control are fully scriptable, and scripts can drive several synced instances from one pedalboard."
@@ -134,3 +134,4 @@ A looper plug-in built as a tape delay. Its virtual tape can hold up to an hour,
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Live looping: Expert Sleepers describes it as a tape delay "with some extra features to facilitate its use as a looping device" and links to Looper's Delight.
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).

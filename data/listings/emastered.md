@@ -28,11 +28,11 @@ keywords:
     why: "Nothing to install: it all happens in the browser."
 differentiators:
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Masters against an uploaded reference track as well as by its own targets."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Its plans give unlimited masters for a flat monthly or yearly fee rather than a one-off licence."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -116,3 +116,4 @@ An online mastering service: upload a finished mix as MP3, AIFF or WAV and its A
 - 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).

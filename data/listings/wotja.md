@@ -20,7 +20,7 @@ last_update_note: "26.3.0 on the App Store (3 Jul 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Composes generative music that never repeats exactly."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, zrythm]
   - text: "The continuation of SSEYO Koan; also runs as a plugin."
     vs: *peers
 keywords:
@@ -138,3 +138,4 @@ A generative music system that composes as it plays: pick a template or build yo
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
