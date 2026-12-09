@@ -20,7 +20,7 @@ last_update_note: "iOS 7.3.5 (4 Nov 2026, App Store)"
 added: 2026-12-07
 differentiators:
   - text: "A desktop-style multitrack studio for Android as well as iPhone and iPad."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "A one-off purchase on iOS."
     vs: *peers
 keywords:
@@ -89,3 +89,4 @@ A multitrack audio and MIDI studio for Android phones and tablets, iPhone and iP
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

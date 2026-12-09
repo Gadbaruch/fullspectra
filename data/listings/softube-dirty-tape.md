@@ -20,7 +20,7 @@ last_update_note: "Released Jan 2022"
 added: 2026-12-09
 differentiators:
   - text: "A “tape dirt machine”: two knobs for Drive and Dirt, from clean to flutter, dropouts and wobble."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, goodhertz-lossy, crash-united-funkloch]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, goodhertz-lossy, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "De-coupled stereo mode so left and right wobble separately."
     vs: *peers
   - text: "A low cut and output volume; that's all."
@@ -100,3 +100,4 @@ A lo-fi tape effect with two main knobs: Drive for saturation and Dirt for flutt
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Lo-fi & degrade: worn tape.
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

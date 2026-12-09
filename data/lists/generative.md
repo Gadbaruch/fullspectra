@@ -24,12 +24,18 @@ sections:
         why: "One piano roll read by several playheads at different speeds and directions, like a canon. Sends MIDI to any synth."
       - tool: spitfire-audio-olafur-arnalds-cells
         why: "Strings that answer your playing, with notes coming back at random intervals. Generative, but it sounds like players in a room."
+      - tool: chipforge
+        why: "A Linux groove machine that writes chiptune, bass and beat patterns from 59 styles, while an Auto DJ mutates and blends them as it plays."
   - heading: Build your own system
     picks:
       - tool: vcv-rack
         why: "A virtual modular rack with 2,000+ modules. Clocks, random sources and quantisers are what generative patches are built from."
       - tool: orca
         why: "A grid where every letter is an operator: a sequencer you rewire while it runs. It drives your synths over MIDI or OSC."
+      - tool: clavier-36
+        why: "Free in the browser. Programs on a letter grid evolve like a cellular automaton and can rewrite themselves, playing a built-in sampler and sine synth."
+      - tool: nash-audio-manhattan
+        why: "Free. A tracker-style sequencer where any cell can hold a formula, so patterns rewrite and generate themselves as they play. Tutorials teach the code from scratch."
       - tool: arturia-buchla-easel-v
         why: "A recreation of Buchla's 1970s West Coast instrument, built for sounds that evolve on their own. Hard to learn, worth it."
 ---

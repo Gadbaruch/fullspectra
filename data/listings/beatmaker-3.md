@@ -20,13 +20,13 @@ last_update_note: "3.0.17 (19 Dec 2025): sample crossfade fix, MIDI file import 
 added: 2026-12-08
 differentiators:
   - text: "Pairs its pads with a keyboard sampler, multitrack audio recording and a timeline song editor with piano roll and automation."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Each pad is a full sampler instrument with layers, modulation, slicing in Chop Lab, and Elastique time-stretch and pitch-shift."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Has a Scene Mode for looping and launching clips live, next to the linear song arrangement."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Records several inputs at once from a USB audio interface, and hosts AUv3 and Inter-App Audio instruments and effects."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
 keywords:
   - k: hands-on
     why: "Pad performance tools (repeat, roll, swing, scales and chords, macros) and MIDI controller binding."
@@ -158,3 +158,6 @@ An iPad beat-making studio built around pads. Each of up to 128 pad banks holds 
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

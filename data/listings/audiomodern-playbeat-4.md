@@ -22,8 +22,8 @@ last_update_note: "4.2.2 on the App Store (8 Jun 2026) and on KVR for desktop; 4
 added: 2026-12-08
 differentiators:
   - text: "Generates whole drum patterns and kits from up to three chosen genres; Infinity mode writes a new pattern on every loop."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
-  - text: "The only one here with a standalone app on both Windows and iPad: VST3, AU, AAX and standalone on desktop, AUv3 and standalone on iPad, with packs moving between them."
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
+  - text: "Runs as a plug-in and as a standalone app on both desktop and iPad: VST3, AU, AAX and standalone on desktop, AUv3 and standalone on iPad, with packs moving between them."
     vs: *peers
   - text: "Doubles as a MIDI generator: its eight sequencers can drive other plugins or hardware, with a MIDI FX version for Logic and AUv3 MIDI FX on iPad."
     vs: *peers
@@ -167,3 +167,7 @@ A drum pattern generator and sample player. Press the big button and it builds a
 - 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; d2 reworded: KORG Gadget 3 also runs on Windows and iPad, but on Windows only as plug-ins, so the claim now names the standalone app (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiator 2 rewritten: "The only one here with a standalone app on both Windows and iPad" no longer holds now that rxb-workstation (standalone on Windows and iPad) is on the shelf; now says it runs as a plug-in and standalone on desktop and iPad (Claude).

@@ -21,7 +21,7 @@ last_update_note: "v1.10.3 (Codeberg release, 2 Jul 2026)"
 added: 2026-12-07
 differentiators:
   - text: "The Haskell pattern language much of the algorave scene grew up on."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, musico-3, clavier-36]
   - text: "The model Strudel and other 'Uzu' languages copy."
     vs: *peers
 keywords:
@@ -147,3 +147,4 @@ A pattern language for live coding music, written in Haskell. You describe rhyth
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free/open source live coding environment for algorithmic patterns".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

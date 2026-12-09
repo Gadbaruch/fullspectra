@@ -21,7 +21,7 @@ last_update_note: "Nuendo 15 released 25 Mar 2026; latest build 15.0.30 listed o
 added: 2026-12-07
 differentiators:
   - text: "Built for post-production: ADR, dialogue editing and game-audio middleware links."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, tracktion-waveform, universal-audio-luna, serato-studio]
+    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "An Analyzer Track measures dialogue intelligibility."
     vs: *peers
 keywords:
@@ -126,3 +126,4 @@ Steinberg's post-production DAW: everything in Cubase plus tools for film, TV an
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

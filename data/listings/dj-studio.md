@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Builds a DJ mix on a timeline instead of decks: every transition is a clip you can move, edit and replay."
-    vs: &peers [bosca-ceoil-blue, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, wotja, zrythm, cognitone-synfire, suno-studio, stargate-daw, five12-numerology, cacophony, solid-sound-psx, chunk-daw]
+    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Orders a playlist by key and tempo automatically and, since v5, starts each transition on a phrase."
     vs: *peers
   - text: "Exports to audio, video with beat-synced visuals, or an Ableton Live set, and imports old MixMeister mixes."
@@ -96,3 +96,7 @@ A desktop workstation for building DJ mixes, mashups and radio shows on a timeli
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

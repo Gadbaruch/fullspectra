@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A chiptune tracker with an envelope-based instrument editor."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker]
+    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "Shape volume, duty cycle and smoothness over time for each instrument."
     vs: *peers
   - text: "Tween between notes to interpolate values."
@@ -76,3 +76,4 @@ An early, free chiptune tracker whose focus is its instrument editor: draw how v
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a chiptune tracker with envelope instruments.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

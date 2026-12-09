@@ -20,7 +20,7 @@ last_update_note: "Version 1.4.0 shown in the interface"
 added: 2026-12-08
 differentiators:
   - text: "A looper plugin modelled on pedal loopers and tape loops: up to 10 minutes of stereo audio, synced or free."
-    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, algoriddim-djay-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper, mixvibes-remixlive]
+    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, algoriddim-djay-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper, mixvibes-remixlive, tranzient]
   - text: "Play and record heads move independently, each from -4x to +4x, so you can overdub forwards while playing backwards."
     vs: *peers
   - text: "Four sectors, plus tape saturation, filters and chorus in the feedback path so loops age with every pass."
@@ -98,3 +98,4 @@ A looper plugin built like pedal loopers and tape loops: press once to record, a
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

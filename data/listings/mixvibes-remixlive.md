@@ -19,7 +19,7 @@ last_update_note: "9.0.1 on 30 Nov 2026 (App Store version history): portrait mo
 added: 2026-12-09
 differentiators:
   - text: "Loops from genre sound packs sit on a grid of up to 48 pads (8 × 6), all kept in key and tempo with each other."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, tranzient]
   - text: "Drum pads, a step sequencer and a song timeline sit next to the loop grid, so a jam can be turned into an arranged track."
     vs: *peers
   - text: "Splits imported songs into stems and lays the parts out on pads to remix."
@@ -119,3 +119,4 @@ A loop-based music app for phones, tablets and Macs. You load a sound pack and t
 
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Live looping: Mixvibes presents it as a "creative live music app" (looper, sampler, arranger, sequencer, drum machine) built on "a fully synced 8x6 grid of loops". Facts from mixvibes.com, the US App Store page (price, versions, requirements), search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

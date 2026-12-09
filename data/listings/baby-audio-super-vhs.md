@@ -21,7 +21,7 @@ last_update_note: "iOS v1.0 (App Store, 27 Jul 2023); desktop changelog not chec
 added: 2026-12-07
 differentiators:
   - text: "Six one-knob 80s effects, from VHS static to a 'bad hall' reverb."
-    vs: &peers [arturia-tape-mello-fi, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch]
+    vs: &peers [arturia-tape-mello-fi, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Also runs on iPhone and iPad as an AUv3."
     vs: *peers
 tags: [funky-design]
@@ -129,3 +129,4 @@ An 80s nostalgia channel strip of six one-knob effects: VHS static noise, consum
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

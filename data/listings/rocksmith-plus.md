@@ -20,13 +20,13 @@ last_update_note: "iOS 2.11.0 (28 Oct); new songs are announced on Steam most we
 added: 2026-12-08
 differentiators:
   - text: "Played on a real guitar or bass as well as a piano or MIDI keyboard, heard through a cable, an interface or the phone's microphone."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its song library is thousands of licensed master recordings by artists such as Metallica, Coldplay and Billie Eilish, with new songs added each month."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Changes a song's difficulty while you play, removing notes when you struggle and adding them as you improve."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Free to start with lessons and 20 songs; a monthly, three-month or yearly subscription unlocks the full catalogue."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
 keywords:
   - k: educational
     why: "A music-learning service with video lessons, a skills profile and practice tools such as Riff Repeater."
@@ -161,3 +161,4 @@ A game-like music learning service from Ubisoft. You plug in or play next to a r
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

@@ -27,7 +27,7 @@ last_update_note: "4.4 listed on KVR on 13 May 2022 (search result); the officia
 added: 2026-12-09
 differentiators:
   - text: "A song is built from stacks of step sequencers (mono, poly, drum, matrix, arpeggiator and chord) that each drive a hosted AU synth."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
+    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Sequencers have Generate and Evolve controls that write a new pattern or mutate the current one while it plays."
     vs: *peers
   - text: "Also runs inside Logic as an AU MIDI effect, so its sequencers can play Logic's own instruments."
@@ -143,3 +143,7 @@ A Mac music environment built around step sequencers. You stack sequencer module
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › New & experimental: Five12 describes it as "a Step Sequencer… many step sequencers… modular but structured", between a DAW and a modular environment. Facts from five12.com (product page, prices, requirements), search results (KVR, CDM, MusicRadar) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "Models the sound of wind by filtering pink noise in four algorithms."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, nu-cat, raylib-rfxgen, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tekit-audio-dubsiren, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, vesperplatte]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, nu-cat, raylib-rfxgen, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tekit-audio-dubsiren, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, vesperplatte, sfxengine, jsm-digital-engineering-rippusion]
   - text: "Separate layers for wooing, background, gusts and rumble, with reverb."
     vs: *peers
   - text: "Built in Csound; open source."
@@ -82,3 +82,5 @@ A free synth that makes wind: four filtered-noise layers for howling, background
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Experimental: a wind synth.
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

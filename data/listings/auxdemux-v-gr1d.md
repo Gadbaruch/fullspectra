@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A topographic drum machine for Android: each spot on a terrain is a different beat."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, subverselab-ru-8]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Drag to change the pattern; two fingers stretch hills or move the water line."
     vs: *peers
   - text: "Plays its own synth or your drum machine over MIDI."
@@ -74,3 +74,6 @@ A drum machine you steer across a landscape: every point on the terrain is a bea
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Grooveboxes: a terrain-based drum machine for Android.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

@@ -20,13 +20,13 @@ last_update_note: "2.98.5 (18 Aug 2025): library upgrades and iOS compatibility 
 added: 2026-12-08
 differentiators:
   - text: "Laid out like a 4-track hardware loop pedal, with big on-screen switches and MIDI foot-controller mapping for hands-free use."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Tracks can play in parallel or in serial, so each one can hold a verse, chorus and bridge to switch between."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Controls the Singular Sound BeatBuddy drum pedal, syncing tempo and triggering its fills and transitions."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Has a Dub Mode, inspired by Ed Sheeran's custom loop pedal, that turns off overdubbing so tracks start and stop with one tap."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive]
+    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
 keywords:
   - k: loop-based
     why: "Four loop tracks with endless overdub layers make up the whole performance."
@@ -146,3 +146,4 @@ A live looper for iPhone and iPad that behaves like a four-track loop pedal. You
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

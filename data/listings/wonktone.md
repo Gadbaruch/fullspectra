@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A keyboard toy tuned to 22 equal divisions of the octave."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Five built-in instruments."
     vs: *peers
   - text: "A gentle way into microtonal music."
@@ -76,3 +76,5 @@ A small free keyboard program in 22-tone equal temperament: play microtonal melo
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a 22-TET keyboard toy.
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A groovebox inspired by Propellerhead’s ReBirth RB-338: two synths, a drum machine and effects."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, subverselab-ru-8]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Song-mode sequencer to make whole tracks."
     vs: *peers
   - text: "Lo-fi 8-bit, 5.5 kHz audio, made in PICO-8."
@@ -82,3 +82,6 @@ A tiny acid groovebox in the spirit of ReBirth: two paraphonic synths, a drum ma
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Grooveboxes: a lo-fi ReBirth-style groovebox.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

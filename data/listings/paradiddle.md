@@ -22,7 +22,7 @@ last_update_note: "Avenged Sevenfold song pack on Quest and Steam (developer blo
 added: 2026-12-08
 differentiators:
   - text: "A VR drum kit you build yourself from 50+ percussion instruments, from full kits to xylophone, marimba and timpani, placed and scaled anywhere."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Each drum responds to where and how hard you hit it, with 100+ sample variations for most drums."
     vs: *peers
   - text: "Ten drumming lessons and a rhythm-game mode with 30 songs, leaderboards and paid artist song packs."
@@ -161,3 +161,4 @@ A virtual-reality drum kit for Meta Quest and PC VR. You build your own kit from
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under VR & XR worlds: the developer calls it "a realistic, responsive drum kit built for VR".
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "macOS v1.06 adds Big Sur support (so late 2020 or later); exa
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin on this shelf."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xln-audio-rc-20-retro-color, crash-united-funkloch]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
     vs: *peers
 keywords:
@@ -102,3 +102,4 @@ A free bitcrusher based on the NES console's sample (delta modulation) channel: 
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

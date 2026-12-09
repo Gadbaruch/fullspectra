@@ -20,7 +20,7 @@ last_update_note: "2.0.5 on the App Store (26 Nov 2025); 2.0 added MIDI clips in
 added: 2026-12-07
 differentiators:
   - text: "Design your own canvas of loops, one-shots, buttons and faders."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, tranzient]
   - text: "Hosts AUv3 instruments and effects, played by touch, MIDI or foot pedal."
     vs: *peers
 keywords:
@@ -149,3 +149,4 @@ A live looper for iPhone and iPad that grows into a whole performance studio. Yo
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

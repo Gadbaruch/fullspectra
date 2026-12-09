@@ -29,7 +29,7 @@ keywords:
     why: "An interactive lesson teaches modular synthesis basics, with context help for every module."
 differentiators:
   - text: "A modular synthesizer in VR: you patch 40+ Eurorack-style modules with cables and can scale them from 1:1 up to wall size."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Imports your own samples and records whole sessions or single signals; setups are shared with others by a share code."
     vs: *peers
   - text: "Its audio layer is published on GitHub so people can code their own modules."
@@ -136,3 +136,4 @@ A modular synthesizer you build and play in virtual reality. You pick from 40+ m
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under VR & XR worlds: Bright Light calls it "A VR modular synthesizer with 40+ modules" and Steam lists it as "VR Only". Facts from the Steam store page (English, US prices), the Steam news feed (update dates), brightlight.rocks and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

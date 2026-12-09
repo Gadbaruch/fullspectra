@@ -20,7 +20,7 @@ last_update_note: "Ports to Stadia and mobile around 2020"
 added: 2026-12-09
 differentiators:
   - text: "A 'rhythm violence' game: steer a metal beetle down a track, hitting turns and pads on the beat."
-    vs: &peers [audiosurf-2, beat-games-beat-saber, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
+    vs: &peers [audiosurf-2, beat-games-beat-saber, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Dark, heavy industrial soundtrack and visuals, with boss fights."
     vs: *peers
   - text: "Playable flat or in VR."
@@ -79,3 +79,4 @@ A rhythm game with a dark edge, which its makers call 'rhythm violence'. You pil
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Music games: a rhythm action game.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

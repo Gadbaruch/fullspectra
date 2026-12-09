@@ -27,11 +27,11 @@ keywords:
     why: "Each key or touch plays and animates instantly, so you can jam rhythms live."
 differentiators:
   - text: "Each letter key or tap fires one sound with its own animated shape, and you can switch colour palettes, each with a matching sound set, on the fly."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "The only toy on this shelf that runs both in the browser and as an offline iPhone, iPad and Mac app."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "The app can be played from a MIDI controller or a DAW, such as an OP-Z or Ableton Live, according to its release notes."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -150,3 +150,5 @@ A browser toy that turns your keyboard into an animated sound kit. Every letter 
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

@@ -26,7 +26,7 @@ keywords:
     why: "A compact, keyboard-driven interface with everything on one screen."
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "A built-in synth for making samples from scratch."
     vs: *peers
 tags: [open-source]
@@ -100,3 +100,4 @@ A free, open-source tracker modelled on FastTracker II, running on Windows, Mac,
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

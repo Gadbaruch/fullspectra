@@ -34,6 +34,8 @@ sections:
         why: "A free 16-step drum machine. Pick a kit, click in a beat, add swing or compression and record it as audio."
       - tool: bassoontracker
         why: "An open-source Amiga-style tracker that loads and saves MOD and XM files and browses thousands of songs from the Mod Archive."
+      - tool: poketrack
+        why: "A free, open-source tracker you can play from a gamepad, or from an on-screen gamepad on a phone, with built-in synths and SFZ sample instruments."
       - tool: pizzaboss
         why: "A pizza-shaped groovebox that teaches as you go."
 ---

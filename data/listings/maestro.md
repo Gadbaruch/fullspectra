@@ -27,11 +27,11 @@ keywords:
     why: "You lead a full symphony orchestra, cueing sections rather than playing one instrument."
 differentiators:
   - text: "You conduct existing orchestral pieces with hand-tracked gestures for tempo, cues and dynamics, rather than building a track of your own."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "The only game on this shelf played in VR (Quest, PS VR2, Pico, SteamVR), with a separate motion-control version for Switch and Switch 2."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its set list of about 30 pieces runs from Beethoven and Vivaldi to Star Wars and Harry Potter themes, partly sold as DLC packs."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper]
+    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -165,3 +165,4 @@ A VR rhythm game where you conduct a symphony orchestra. Your tracked hands keep
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

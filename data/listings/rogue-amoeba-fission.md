@@ -27,7 +27,7 @@ keywords:
     why: "Cuts and joins MP3, AAC and Apple Lossless files without re-encoding, so the edited audio isn't changed."
 differentiators:
   - text: "Edits MP3 and AAC files without decoding and re-encoding them, so trims and joins leave the remaining audio untouched."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Smart Split cuts a long recording into separate files at its silences, and cue sheets can be read or written to set the split points."
     vs: *peers
   - text: "Writes metadata and podcast chapters into the files it saves, and has a Save as iPhone Ringtone option."
@@ -153,3 +153,4 @@ A Mac audio editor for quick jobs on single files. You open a recording, select 
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Audio editors: Rogue Amoeba's page calls it "fast & lossless audio editing" for joining, cropping, trimming and splitting files. Facts from rogueamoeba.com (product, buy, release notes, trial article, press kit) and YouTube oEmbed. Replaces Adobe Audition as a pick for this shelf (adobe.com refuses automated requests).
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

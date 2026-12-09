@@ -27,7 +27,7 @@ keywords:
     why: "Up to 8 channels and a simple step sequencer; nothing to install or configure."
 differentiators:
   - text: "A beginner-friendly music box with over 300 instruments, rebuilt in Godot."
-    vs: &peers [cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
+    vs: &peers [1bitdragon, abc-music-maker, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Exports to WAV, MIDI or XM for game soundtracks."
     vs: *peers
 tags: [open-source]
@@ -119,3 +119,7 @@ A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendl
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

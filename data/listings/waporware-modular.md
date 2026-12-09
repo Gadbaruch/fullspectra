@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A modular synth toy built in PICO-8: patch oscillators, envelopes and mixers."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, wonktone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, wonktone, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "A sandbox for learning modular ideas and DSP basics."
     vs: *peers
   - text: "Includes a tracker-style sequencer."
@@ -76,3 +76,5 @@ A tiny modular synth inside the PICO-8 fantasy console: wire oscillators, envelo
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a PICO-8 modular synth toy.
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

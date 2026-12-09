@@ -20,7 +20,7 @@ last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
 differentiators:
   - text: "Runs audio through real digital telephony codecs (LPC, GSM and more) as a plugin."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Simulates weak signal, bit flips, packet loss and jitter."
     vs: *peers
   - text: "Chain several call legs, from mobile to landline."
@@ -85,3 +85,4 @@ An effect that makes anything sound like a bad digital phone call, because it ac
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Lo-fi & degrade: a digital phone-line emulator.
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

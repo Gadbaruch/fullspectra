@@ -27,11 +27,11 @@ keywords:
     why: "Each letter is coloured as it sounds, and moods change both colour and sound."
 differentiators:
   - text: "You play it by writing: each letter is a note chosen from English letter frequencies, so a sentence, essay or poem becomes a melody."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Six moods change the speed, filter and colour of every letter's note, and text can be pasted in from other apps."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Finished pieces can be shared as messages and downloaded as audio, the download being a paid extra."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -146,3 +146,5 @@ A web page that turns writing into music. Each letter you type plays a note, so 
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

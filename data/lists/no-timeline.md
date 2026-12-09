@@ -16,6 +16,8 @@ sections:
         why: "Lines like 'new sample kick time(1/4)' start a part you reshape as it plays. Small and readable, made with beginners and audiences in mind."
       - tool: signls
         why: "Signals bounce across a terminal grid and trigger MIDI."
+      - tool: clavier-36
+        why: "Free in the browser. Type operators onto a grid and the program evolves step by step while you edit it, sounding through its own sampler."
   - heading: Patch it
     picks:
       - tool: bespoke-synth
@@ -34,4 +36,6 @@ sections:
         why: "Design your own canvas of loops, one-shots, buttons and faders, and play it by touch, MIDI or foot pedal. Dub FX tours with it (developer's artist spotlight)."
       - tool: dublive
         why: "A shared canvas in the browser: tap cells of loops, synths and pads and jam live with friends. Free during the beta."
+      - tool: detune-triangles
+        why: "Notes placed in space, not time: arrange triangles on a field, launch balls, and every bounce plays a note, on and on. Steam and iPhone/iPad."
 ---

@@ -20,7 +20,7 @@ last_update_note: "Version 1.4.1 on 30 Jul 2026, after 1.4.0 added iPhone suppor
 added: 2026-12-08
 differentiators:
   - text: Combines a 16×16 clip-launch grid with an on-screen crossfader and DJ-style EQ and a timeline song editor with automation.
-    vs: &gb [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: &gb [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: Each part layers up to three built-in instruments, from a warping sampler and a wavetable synth that imports Serum-format tables to an SF2 player.
     vs: *gb
   - text: Plays modules from JimAudio's Poison-202 and Pure Acid apps without loading them as AUv3, and imports patterns from Groove Rider GR-16.
@@ -126,3 +126,6 @@ A groovebox and DAW for iPad and iPhone, the successor to Groove Rider GR-16. Yo
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

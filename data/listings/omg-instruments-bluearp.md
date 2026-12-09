@@ -29,7 +29,7 @@ keywords:
     why: "Recognises the chord you hold and can force output to a scale derived from it."
 differentiators:
   - text: "Four modes in one plugin: arpeggiator, fixed arp, drum sequencer and guitar strum with picking patterns."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Chains link patterns into longer ones, and chain variations switch them by chord, velocity and other conditions."
     vs: *peers
   - text: "Free with no paid tier, and also sold as a hand-made hardware unit, BlueARP DM, with the same engine."
@@ -130,3 +130,5 @@ A free pattern arpeggiator and step sequencer plugin that outputs MIDI to any sy
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

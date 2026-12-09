@@ -21,7 +21,7 @@ last_update_note: "Mercury repository commit 24 Nov 2026; Playground updated Oct
 added: 2026-12-07
 differentiators:
   - text: "Small, readable syntax designed for beginners and audiences."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Runs in a browser Playground or a Max-based version with visuals."
     vs: *peers
 keywords:
@@ -131,3 +131,4 @@ A small, readable live-coding language for algorithmic electronic music: lines l
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "a ... beginner-friendly, minimal and readable language for the live coding of algorithmic electronic music performances".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

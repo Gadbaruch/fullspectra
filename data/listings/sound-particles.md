@@ -23,7 +23,7 @@ last_update_note: "Sound Particles 3 early access on soundparticles.com (Dec 202
 added: 2026-12-07
 differentiators:
   - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx, chunk-daw]
+    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "From film post, with output up to 7.1.4."
     vs: *peers
 tags: [ai]
@@ -151,3 +151,7 @@ A sound-design workstation that works like a CGI engine for audio. Instead of pl
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

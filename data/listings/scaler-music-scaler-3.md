@@ -20,7 +20,7 @@ last_update_note: "Version 3.3 features shown on the product page (July 2026); e
 added: 2026-12-08
 differentiators:
   - text: "Suggests chords and progressions by genre and mood, and can detect the key and chords of audio or MIDI you play into it."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls]
+    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Hosts your own VST and AU instruments and effects on its chord tracks and MIDI lanes."
     vs: *peers
   - text: "Arranges chords, melody, bass and phrases on a multi-lane timeline before you drag them to your DAW."
@@ -144,3 +144,5 @@ A music-theory workstation that runs as a plugin or standalone app: it detects k
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

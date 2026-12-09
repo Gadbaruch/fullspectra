@@ -20,7 +20,7 @@ last_update_note: "v0.9.3-2, 6 Mar 2026 (GitHub); v0.9.4-test1 pre-release 25 No
 added: 2026-12-07
 differentiators:
   - text: "Pure Data with a modern interface, as a plugin and an iOS app."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Exports patches as C/C++ for hardware like the Daisy."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ Pure Data with a modern interface, as a standalone app, an iOS app and a VST3, A
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

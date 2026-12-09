@@ -34,4 +34,6 @@ sections:
         why: "Adds a spectral resynthesis oscillator (and a granular one) to Serum's visual wavetable editing, so a sample can be reshaped inside the synth."
       - tool: spitfire-audio-phoenix
         why: "BT's hybrid synth: six engines including spectral wavetables and subharmonics share one signal path. Built for cinematic sound design."
+      - tool: photosounder
+        why: "Shows a sound as a spectrogram you paint, blur and erase like a picture, and plays any imported image back as sound."
 ---

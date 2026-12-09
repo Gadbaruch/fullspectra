@@ -20,7 +20,7 @@ last_update_note: "Goodhertz bundle 3.15.0 on 20 Nov 2026 (downloads page); Loss
 added: 2026-12-09
 differentiators:
   - text: "Built around the sound of heavily compressed digital audio (low-bitrate mp3s, broken phone calls, streaming video) rather than tape, vinyl or bit depth."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, softube-dirty-tape, xln-audio-rc-20-retro-color, crash-united-funkloch]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, softube-dirty-tape, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Loss modes include packet loss, and a reverb section can sit before or after the codec effect."
     vs: *peers
   - text: "Also exists as a hardware guitar pedal, made with Chase Bliss."
@@ -122,3 +122,4 @@ An effect plug-in that makes audio sound like heavily compressed digital files: 
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Effects › Lo-fi & degrade: Goodhertz describes it as "Digital artifacts, on demand… the infinitely desirable sound of crappy mp3's". Facts from goodhertz.com (product page, downloads, FAQ), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers `softube-dirty-tape`, `xln-audio-rc-20-retro-color` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

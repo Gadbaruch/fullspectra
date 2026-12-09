@@ -26,8 +26,8 @@ keywords:
   - k: lo-fi
     why: "8-bit samples and the MOD format give a gritty, retro sound."
 differentiators:
-  - text: "The only tracker here that runs in the browser."
-    vs: &peers [8bitbubsy-ft2-clone, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+  - text: "Runs in the browser with no install, built around Amiga MOD and FastTracker XM files."
+    vs: &peers [8bitbubsy-ft2-clone, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Browse thousands of songs from the Mod Archive."
     vs: *peers
 tags: [open-source]
@@ -118,3 +118,4 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): `vs` updated; "the only tracker here that runs in the browser" no longer holds (PokeTrack has a free browser version), rewritten (Claude).

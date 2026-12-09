@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A minimal browser piano roll with ten 16-bit instrument sets inspired by classic consoles."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Compose and export straight to MP3."
     vs: *peers
   - text: "Over 200 ratings on itch.io."
@@ -83,3 +83,5 @@ A tiny browser sequencer in the spirit of Mario Paint: click notes onto a piano 
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a browser piano-roll toy.
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "Last commit Oct 2025; latest tagged release v0.16.3331 (Nov 2
 added: 2026-12-07
 differentiators:
   - text: "A Clojure library driving SuperCollider from a REPL."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "The project Sam Aaron worked on before Sonic Pi."
     vs: *peers
 keywords:
@@ -111,3 +111,4 @@ A Clojure library for making music with code: it talks to the SuperCollider soun
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

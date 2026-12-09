@@ -22,7 +22,7 @@ last_update_note: "iOS app 2.2.4 (10 Dec 2025, bug fixes); 2.2.3 (Nov 2025) refr
 added: 2026-12-09
 differentiators:
   - text: "Builds a song by dragging sound icons onto seven beatboxer characters, each looping one a cappella part: beats, effects, melodies or voices."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano, audiosurf-2, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano, audiosurf-2, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Nine versions, each a different musical style; finding the right sound combinations unlocks animated bonus clips."
     vs: *peers
   - text: "One version is free in the browser; a one-time $4.99 app adds every version, fan-made Incredimods, MP3 export and no ads."
@@ -182,3 +182,4 @@ A music game from the French studio So Far So Good: drag sound icons onto a row 
 - 2026-12-09 images: two V9 screenshots from the official press kit, which allows reuse with credit.
 - 2026-12-09 differentiators re-checked against new shelf peers `audiosurf-2`, `fract-osc`, `maestro`, `melodics`, `oddada`, `osu`, `rhythm-doctor`, `rocksmith-plus`, `rytmos`, `trombone-champ`, `yousician` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

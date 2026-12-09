@@ -29,7 +29,7 @@ keywords:
     why: "You play a real acoustic or electric guitar, bass, ukulele, piano or your voice, with no cable or controller."
 differentiators:
   - text: "Scores singing as well as instruments, listening through the device microphone with no cable or MIDI connection."
-    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, beat-games-beat-saber, drool-thumper]
+    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Across its apps, covers guitar, bass, ukulele, piano and singing, each with its own lesson path by music teachers."
     vs: *peers
   - text: "Includes artist courses, such as lessons from Metallica, alongside a library of popular songs with play-along tabs."
@@ -158,3 +158,4 @@ A music-learning app that turns lessons into a play-along game. You play a real 
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

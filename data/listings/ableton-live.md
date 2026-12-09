@@ -23,7 +23,7 @@ last_update_note: "Live 12.4.16 (30 Oct 2026, ableton.com release notes); Live 1
 added: 2026-12-07
 differentiators:
   - text: "A Session grid for launching clips live next to the Arrangement timeline."
-    vs: &peers [acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna, serato-studio]
+    vs: &peers [acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Max for Live in Suite lets you build your own devices."
     vs: *peers
   - text: "Pairs closely with Ableton's Push and Move hardware."
@@ -178,3 +178,4 @@ A DAW built around two views: a Session grid where you launch and combine clips 
 - 2026-12-08 complaint (Gad): price wrong and Feels misleading ("it's not generative even though it has some features like that"). Price: $99 is Intro's list price; Gad chose "from $99", so `price_from: true` added and the note now gives all three editions in $ and € (Standard is $349 on Ableton's current US pages, Sweetwater lists $299). Feels: generative removed (MIDI generators are a feature, not what Live is); modular and hardware-like removed for the same reason (Racks/Max for Live are features; hardware-like is about sound, not controllers); added live (Session View for performing) and hands-on (controller-first). Differentiators unchanged.
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

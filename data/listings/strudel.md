@@ -21,7 +21,7 @@ last_update_note: "@strudel/core 1.2.4 (Codeberg release, 10 Sep 2025); the repo
 added: 2026-12-07
 differentiators:
   - text: "TidalCycles' pattern language in JavaScript, running in a web page."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, tidalcycles]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, tidalcycles, musico-3, clavier-36]
   - text: "Built-in samples and synths with nothing to install."
     vs: *peers
 keywords:
@@ -142,3 +142,4 @@ TidalCycles' pattern language, rewritten in JavaScript so it runs in a web page.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

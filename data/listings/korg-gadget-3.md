@@ -20,11 +20,11 @@ last_update_note: "iOS 6.3.7 on 16 Nov 2026 (App Store version history); Gadget 
 added: 2026-12-08
 differentiators:
   - text: Its 45 gadgets (synths, drum machines, samplers and audio and MIDI tools) also load as plug-ins in other DAWs, and many as AUv3 on iOS.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: Projects move between iPad and Mac through iCloud and can be exported as Ableton Live projects; separate editions run on Nintendo Switch and VR headsets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: Genre Select starts a song from a 5×5 grid of ready-made phrases played by the gadgets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, first-circuit, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
+    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
 keywords:
   - k: hardware-like
     why: "Each gadget is a small synth or drum machine with its own hardware-style panel."
@@ -133,3 +133,6 @@ A music production app built from more than 40 small instruments called gadgets:
 - 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

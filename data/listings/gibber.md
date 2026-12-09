@@ -21,7 +21,7 @@ last_update_note: "Last commit 17 Sep 2024 (GitHub); the site's news ends April 
 added: 2026-12-07
 differentiators:
   - text: "Live codes music and 3D ray-marched visuals together in JavaScript."
-    vs: &peers [extempore, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Code annotations animate as patterns play."
     vs: *peers
 keywords:
@@ -112,3 +112,4 @@ A browser playground for live coding music and visuals together in JavaScript. I
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a live coding environment for audiovisual performance".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

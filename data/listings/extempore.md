@@ -21,7 +21,7 @@ last_update_note: "v0.13.0 (GitHub release, 27 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Live-code the synths and effects themselves, down to the signal."
-    vs: &peers [gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Pairs Scheme with xtlang, which compiles to native code for real-time DSP."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A live-coding environment where you can change not only the music but the synths
 - 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "A cyber-physical programming environment", docs centre on live coding.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

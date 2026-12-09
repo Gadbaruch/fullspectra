@@ -27,7 +27,7 @@ keywords:
     why: "Six modelled vintage sampler circuits."
 differentiators:
   - text: "Six vintage sampler circuits, each with its own quirks."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Part of Waves' Rogue series."
     vs: *peers
 tags: [emulation]
@@ -130,3 +130,4 @@ The sound of vintage digital samplers: six units, each modelled on a different c
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

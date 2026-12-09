@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you open a project and nothing comes. Start from a suggestion instead of a blank page."
 how_picked: "Each one gives you something to react to: a chord progression, a riff, a sample that fits, a patch built from a sound you like. You still choose what stays. Two are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Chords and melodies
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "Press one key for a full chord, play a chord and the eight-lane arpeggiator turns it into a riff. Ian Kirkpatrick says he uses it a lot when writing (Sound On Sound)."
       - tool: zrythm
         why: "An open-source DAW (the Basic installer is free) whose chord tools suggest progressions from a scale you pick."
+      - tool: mixed-in-key-odesi
+        why: "A standalone sketchpad that hands you chord progressions, bassline rhythms and drum patterns in your key, and finds the key of an acapella to write around. Exports MIDI to your DAW."
       - tool: basic-pitch
         why: "Free. Sing or play a phrase into it and it writes the notes out as MIDI, chords and pitch bends included. Turns a voice memo into something you can build on."
   - heading: Sounds that fit

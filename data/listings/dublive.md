@@ -29,7 +29,7 @@ keywords:
     why: "Instruments are built from cells, morphs and effects on an open canvas, and you can read and rewrite their DSP."
 differentiators:
   - text: "A shared canvas in the browser for jamming live with friends."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, tranzient]
   - text: "Every instrument is open: tweak anyone's public canvas or rewrite its DSP."
     vs: *peers
 tags: []
@@ -100,3 +100,4 @@ A multiplayer music canvas that runs in the browser. You play by tapping cells o
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

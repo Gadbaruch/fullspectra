@@ -21,7 +21,7 @@ last_update_note: "HH7 7.1 build 261203 (Dec 2026) is offered as a beta with a p
 added: 2026-12-07
 differentiators:
   - text: "Patches video, DMX lighting, lasers and sensors alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, vcv-rack, sigilgraph, neon-patcher]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Design your own control surfaces for live shows."
     vs: *peers
 keywords:
@@ -143,3 +143,4 @@ A modular environment for live performance and interactive installations: patch 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

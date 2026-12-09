@@ -27,7 +27,7 @@ keywords:
     why: "One waveform, a meter and a row of tools, with effects and export in simple list menus."
 differentiators:
   - text: "Runs on iPhone and iPad; of the other editors on this shelf, only Hokusai also has an iPhone and iPad version."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Hosts any AUv3 effect installed on the device, alongside its own reverb, delay, EQ, dynamics, limiter and ZTX time-stretch and pitch-shift."
     vs: *peers
   - text: "Records from the built-in or an external mic and from other apps through Audiobus, with no length limit but storage."
@@ -131,3 +131,4 @@ An audio editor and recorder for iPhone and iPad. You record or import a file, s
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Audio editors: the App Store describes it as "a very fast and easy to use audio editor and recorder". Picked to replace SOUND FORGE Pro, which moved from MAGIX to Boris FX (March 2026) and whose new official site isn't reachable from this session.
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); one reworded because a new peer shares the trait, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

@@ -29,7 +29,7 @@ keywords:
     why: "Virtual drum pads, a keyboard and an auto-player invite you to jam rather than program."
 differentiators:
   - text: "Sequences are built by placing instrument nodes in 3D space and linking them, so the composition is a structure you walk around."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Includes five controller instruments, among them the DK9 drum kit, KB88 keyboard and Autoplayer 3000 for chords and arpeggios, recorded as loops."
     vs: *peers
   - text: "Imports, records and exports WAV audio, and ships with royalty-free Loopmasters samples."
@@ -146,3 +146,4 @@ A VR music app for SteamVR headsets where you compose in 3D: you place instrumen
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

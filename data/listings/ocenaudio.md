@@ -29,7 +29,7 @@ keywords:
     why: "Effects and VST plugins play a live preview while you adjust them, before anything is applied."
 differentiators:
   - text: "Several separate parts of a file can be selected at once and then played, edited or processed together."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Free on Windows, macOS and Linux with no account, but closed source and funded by donations."
     vs: *peers
   - text: "Every effect, VST plugins included, plays a live preview while you turn its controls, with a mini waveform to pick the part you hear."
@@ -136,3 +136,4 @@ A free audio editor for Windows, macOS and Linux. You open a recording, select p
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio editors: ocenaudio.com calls it "a cross-platform, easy to use, fast and functional audio editor". Facts from ocenaudio.com (home, download, features, whatis, donate, whatsnew version list) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

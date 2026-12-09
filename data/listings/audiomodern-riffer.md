@@ -19,9 +19,9 @@ last_update_note: "Riffer 4 released October 2026 (Rekkerd)."
 added: 2026-12-08
 differentiators:
   - text: Generates a whole riff in one click from five generation engines, within the key, range, density and timing you set.
-    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls]
+    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: Generates one riff part at a time, which can be edited note by note, varied, and dragged out as a MIDI file.
-    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls]
+    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
 tags: [generative]
 keywords:
   - k: generative
@@ -108,3 +108,5 @@ none
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

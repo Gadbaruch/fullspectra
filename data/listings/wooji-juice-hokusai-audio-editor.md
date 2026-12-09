@@ -27,7 +27,7 @@ keywords:
     why: "Edits happen on a timeline of up to 32 tracks, with markers you can split exports at."
 differentiators:
   - text: "One Hokusai 3 Pro subscription ($9.99 a year) unlocks the iPhone, iPad and native Apple silicon Mac apps, with Family Sharing."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, fxchainplayer, photosounder]
   - text: "Free to download: recording, cut, copy, paste, fades, normalise, reverse and basic synthesis need no purchase; Pro adds 50+ effects."
     vs: *peers
   - text: "Undo and redo history survives closing the project or the app, and projects can sync between devices through iCloud Drive."
@@ -121,3 +121,4 @@ An audio editor and recorder for iPhone, iPad and Apple silicon Macs. You record
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: Wooji Juice calls it an audio editor for recording, editing and effects. Facts from wooji-juice.com (product page, features, gallery, Hokusai 3 and 2011 launch posts) and the App Store page; demos checked with YouTube oEmbed; 3 official images.
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

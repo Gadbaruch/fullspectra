@@ -20,13 +20,13 @@ last_update_note: "klystrack 1.7.6 (6 Jul 2019, itch.io devlog); no release sinc
 added: 2026-12-08
 differentiators:
   - text: "Synthesises sounds the way classic chips did, with SID-style filters, hard sync and ring modulation, and OPL-style FM, without tying a song to one chip's limits."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Saves songs in its own format with a tiny playback library for games and demos; the game Gravitus Minus uses it for music and effects."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Imports Commodore 64 SID tunes made with Rob Hubbard's player, as well as ProTracker and FastTracker II modules."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "No new release since version 1.7.6 in July 2019 (Dec 2026)."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
 keywords:
   - k: chiptune
     why: "Made for C64-, NES- and Amiga-style chip music."
@@ -140,3 +140,4 @@ A tracker for making Commodore 64, NES and Amiga-style chiptunes on a modern com
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
 differentiators:
   - text: "A modular sound design and generative music sandbox with 60+ devices."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, neon-patcher, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, neon-patcher, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, silicon-droid-hexen]
   - text: "Wavetable synth, FDN reverb and a mastering suite among the modules."
     vs: *peers
   - text: "Hardware-inspired patching; DRM-free and offline."
@@ -81,3 +81,4 @@ A modular environment for patching synths, effects and sequencers together, with
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modular patching: a modular sound sandbox.
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

@@ -22,7 +22,7 @@ last_update_note: "v2.0.7, 4 Nov 2026 (changelog on deflemask.com); v2.0.0 (5 Ju
 added: 2026-12-09
 differentiators:
   - text: "Its PareidoLink rooms let several people write one song together live over the internet, across desktop and mobile versions (beta since v2.0, June 2026)."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "A paid app on every platform ($14.99 on Steam and the Mac App Store, $6.99 on iOS), with the old legacy version kept as a free demo."
     vs: *peers
   - text: "Switches a song between consoles on the fly, so a NES tune can be ported to the Genesis, and builds playable ROMs for the original machines."
@@ -144,3 +144,4 @@ A chiptune tracker for writing music on the sound chips of old consoles and comp
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Workstations › Trackers: the developer calls it "a cross-platform and multi system chiptune music tracker". Facts from deflemask.com (home page, changelog.txt), the Steam page, the Mac App Store and iOS App Store pages, and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

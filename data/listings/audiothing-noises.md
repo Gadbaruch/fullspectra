@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Plays 36 banks of noise recorded by Hainbach from vintage test gear, tape machines, synths and field recordings."
-    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren]
+    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "A large central dial scans through each bank, with an 8-step sequencer to turn noises into rhythms."
     vs: *peers
   - text: "Runs on Linux and iOS as well as Mac and Windows, as VST3, AU, AAX, CLAP and AUv3 plug-ins."
@@ -106,3 +106,5 @@ An experimental instrument made with composer Hainbach, built from hundreds of h
 - 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

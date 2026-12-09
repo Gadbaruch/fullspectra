@@ -29,7 +29,7 @@ keywords:
     why: "Each soundscape comes with its own artwork and 3D visual objects."
 differentiators:
   - text: "A listening app rather than a game or instrument: you place each layer of an artist-made soundscape around you in space."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Also runs on iPhone and iPad, where AirPods head tracking keeps the sounds fixed in the room as you turn."
     vs: *peers
   - text: "Composer lets you build your own spatial soundscapes from loops you import from a DAW or record in the app; the free tier includes one project."
@@ -122,3 +122,4 @@ An app of spatial ambient soundscapes for iPhone, iPad and Apple Vision Pro. You
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under VR & XR worlds: the app has an Apple Vision Pro version that places sound objects in your room. Facts from odio.app, the US App Store page (iPhone, iPad and Vision views) and Apple Developer's "Behind the Design: Odio"; demos checked with YouTube oEmbed; 2 official store images.
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

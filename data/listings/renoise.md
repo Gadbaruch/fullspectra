@@ -21,7 +21,7 @@ last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Ju
 added: 2026-12-07
 differentiators:
   - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "One licence, sold directly by Renoise, covers Windows, Mac and Linux."
     vs: *peers
 keywords:
@@ -107,3 +107,4 @@ A complete DAW built on the tracker idea: you write music in a vertical grid of 
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

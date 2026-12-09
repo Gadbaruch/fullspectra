@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A simplified eight-channel tracker for chiptune, with NES/Game Boy-style oscillators, four-operator FM and a sampler."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker]
+    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "Built-in reverb and delay routing, a piano-roll editor and WAV/MP3 export."
     vs: *peers
   - text: "The official music tool for the Pixelbox fantasy console."
@@ -77,3 +77,4 @@ A compact chiptune tracker with eight channels and several synth types: classic 
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a simplified chiptune tracker.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

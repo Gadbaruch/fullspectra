@@ -19,7 +19,7 @@ last_update_note: "v2.9.5, 13 Jan 2025 (Cherry Audio version history); Voltage M
 added: 2026-12-07
 differentiators:
   - text: "A built-in store for modules from Cherry Audio and third-party designers."
-    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
+    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Variations switch or morph between whole-patch states."
     vs: *peers
 keywords:
@@ -145,3 +145,4 @@ A virtual modular synth platform that runs standalone or as a plugin, with a fre
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: product page names Nucleus but never says it is free; Nucleus store page: "FREE". Main link moved to the free edition's page; the paid page kept as its own link.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

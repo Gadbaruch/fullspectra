@@ -24,6 +24,8 @@ sections:
         why: "Finds the best parts of a song for you, syncs them to your tempo and key, and puts them on 32 pads."
       - tool: infinite-digits-nemabreak
         why: "Slice a loop, then stack retriggers, tape stops, reverses and bitcrush on each slice with their own odds and step patterns; capture the result and slice it again."
+      - tool: rxb-workstation
+        why: "Place slice markers by hand, automatically or at equal divisions, commit the chops straight to its 16 pads and time-stretch or repitch them, all without touching the source file."
   - heading: Stretch and repitch
     picks:
       - tool: waves-cr8-creative-sampler

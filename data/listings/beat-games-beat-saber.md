@@ -20,7 +20,7 @@ last_update_note: "New music packs still released"
 added: 2026-12-09
 differentiators:
   - text: "A VR rhythm game: slash coloured blocks in the right direction with two light sabers, in time to the music."
-    vs: &peers [audiosurf-2, drool-thumper, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
+    vs: &peers [audiosurf-2, drool-thumper, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Music packs from artists such as Coldplay and hip hop mixtapes, plus an included soundtrack."
     vs: *peers
   - text: "A level editor exists, and mods add custom songs on PC."
@@ -76,3 +76,4 @@ The best-known VR rhythm game. Notes fly at you as coloured blocks and you slice
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Music games: a VR rhythm game.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

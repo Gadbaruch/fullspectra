@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Start free
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "A drum synth with no samples and a built-in generative sequencer: design the hits, then let it write the groove."
       - tool: audiomodern-playbeat-4
         why: "Rolls a whole drum pattern and kit from up to three chosen genres; keep the parts you like and roll the rest, or let Infinity mode write a new pattern every loop."
+      - tool: koding-nights-mugen
+        why: "Writes a whole multi-track MIDI song from a seed: randomise for something new, or keep the seed and explore variations, then export each part to your DAW."
   - heading: New sounds
     picks:
       - tool: baby-audio-atoms

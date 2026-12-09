@@ -20,7 +20,7 @@ last_update_note: "Version 13 reviewed by Sound On Sound in Aug 2026; yearly maj
 added: 2026-12-08
 differentiators:
   - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
     vs: *peers
   - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."
@@ -107,3 +107,4 @@ Steinberg's spectral audio editor: sound is shown as a spectrogram you can selec
 - 2026-12-09 tagged [ai] for its AI unmix and repair processes, matching Acoustica 8 on the same shelf (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

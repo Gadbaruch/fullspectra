@@ -20,7 +20,7 @@ last_update_note: "Version 13 adds Dolby Atmos mastering; 13.0.20 maintenance up
 added: 2026-12-08
 differentiators:
   - text: "Built for mastering: an Audio Montage for albums, a batch processor and DDP and loudness tools."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Version 13 adds a Dolby Atmos mastering environment."
     vs: *peers
   - text: "Also sold as a cheaper Elements edition (€99.99) with a smaller feature set."
@@ -92,3 +92,4 @@ Steinberg's mastering and audio editing suite. An audio editor refines single fi
 - 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

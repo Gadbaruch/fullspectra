@@ -20,7 +20,7 @@ last_update_note: "Heatwave Update with 35+ new songs (Steam news, 15 Aug 2019);
 added: 2026-12-07
 differentiators:
   - text: "Remix real tracks from a floating stage, with stems as orbs and pads."
-    vs: &peers [drops-rhythm-garden, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "You remix the included songs rather than write your own."
     vs: *peers
 keywords:
@@ -131,3 +131,4 @@ A VR music game where you remix real tracks from a floating stage. Song stems be
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A NES music editor with a modern DAW-style piano roll instead of a tracker grid."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker]
+    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "Supports the NES expansion chips (VRC6, VRC7, FDS, MMC5, Namco 163, S5B, EPSM) and DPCM samples."
     vs: *peers
   - text: "Exports WAV, NSF, ROM and sound-engine code for NES homebrew."
@@ -86,3 +86,4 @@ A free NES music editor that works like a modern DAW: a piano roll with drag-and
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: an NES music editor.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

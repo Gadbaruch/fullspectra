@@ -21,7 +21,7 @@ last_update_note: "Commits on 7 Dec 2026 (GitHub); last tagged version v0.13.5 (
 added: 2026-12-07
 differentiators:
   - text: "A graph-oriented language: chain nodes like synth modules and rewire them as they run."
-    vs: &peers [extempore, gibber, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, gibber, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Written in Rust and compiled to WebAssembly; also a JS package and Rust library."
     vs: *peers
 keywords:
@@ -118,3 +118,4 @@ A "graph-oriented" live coding language: you chain nodes like synth modules (osc
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "graph-oriented live coding language".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

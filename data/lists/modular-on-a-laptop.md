@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "The patch-cable way of making sound, on the computer you already have."
 how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Five of them start free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Racks of modules
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Starts with a free set of modules and a built-in store for more from Cherry Audio and other designers. Variations switch or morph between whole-patch states."
       - tool: softube-modular
         why: "Component-modelled Doepfer modules as a plugin, used as an instrument or an effect. James Holden mentions playing his Softube modular setup on his laptop on flights (MusicRadar)."
+      - tool: silicon-droid-hexen
+        why: "A 3D Eurorack-style rack of 50+ modules with a tape recorder for WAV export, on Windows and, free, on Android phones, tablets and Chromebooks."
   - heading: Semi-modular first steps
     picks:
       - tool: u-he-bazillecm

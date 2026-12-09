@@ -29,7 +29,7 @@ keywords:
     why: "One circle is one bar that loops while you add and remove hits."
 differentiators:
   - text: "Draws a one-bar drum loop as a circle of slices with one ring per drum, so a rhythm becomes a shape you can see."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Change the number of slices to play in time signatures other than 4/4, and swing is drawn on the grid."
     vs: *peers
   - text: "Grooves can be exported as MIDI, or carried on into the Soundtrap browser DAW."
@@ -115,3 +115,5 @@ A free browser drum machine from NYU's Music Experience Design Lab. A bar of rhy
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

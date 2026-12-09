@@ -21,7 +21,7 @@ last_update_note: "itch.io page shows 'Updated 10 days ago' on 7 Dec 2026; GitHu
 added: 2026-12-07
 differentiators:
   - text: "Every letter on a grid is an operator, forming sequencers you rewire while they run."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Makes no sound itself: it sends MIDI, OSC or UDP; runs even on Android and norns."
     vs: *peers
 keywords:
@@ -127,3 +127,4 @@ A tiny programming language where every letter on a grid is an operator: some co
 - 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a flexible livecoding environment" and "not a synthesiser".
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A browser modular synth with draggable cables, inspired by Max/MSP and VCV Rack."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, sigilgraph, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, sigilgraph, symbolic-sound-kyma, usine-hollyhock, vcv-rack, silicon-droid-hexen]
   - text: "Curated patches and templates to start from."
     vs: *peers
   - text: "Built from scratch with the Web Audio API."
@@ -77,3 +77,4 @@ A free modular synth that runs in the browser: drag cables between modules like 
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modular patching: a browser modular synth.
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

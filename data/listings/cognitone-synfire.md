@@ -28,7 +28,7 @@ keywords:
     why: "Chord palettes, a harmoniser and live chord detection teach keys and scales as you work."
 differentiators:
   - text: "Stores pitch relative to the current chord and scale, so changing the harmony re-voices every phrase instead of leaving notes in place."
-    vs: &peers [bosca-ceoil-blue, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, suno-studio, wotja, zrythm, dj-studio, stargate-daw, five12-numerology, cacophony, solid-sound-psx, chunk-daw]
+    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Arranges music as a hierarchy of nested sections; tracks are only rolled out from that structure at the end."
     vs: *peers
   - text: "Generates phrases and harmonies with rule-based symbolic AI and Factories, not models trained on other people's music."
@@ -142,3 +142,7 @@ A composition app for sketching and arranging music before production. Instead o
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

@@ -29,11 +29,11 @@ keywords:
     why: "The developer describes it as a spatial modular experience built from interchangeable cubes."
 differentiators:
   - text: "Runs on Apple Vision Pro, while the others on this shelf, apart from Odio, run on Meta Quest, SteamVR and PlayStation VR headsets."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -107,3 +107,4 @@ An Apple Vision Pro app where you make electronic music by building a sculpture.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); one reworded because a new peer shares the trait, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

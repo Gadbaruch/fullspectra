@@ -28,7 +28,7 @@ keywords:
     why: "A single text-mode window with no mixer, plugins or timeline beyond the pattern list."
 differentiators:
   - text: "Reimplements Impulse Tracker's keyboard-driven DOS interface and aims to keep its 'finger feel', down to the screens and key commands."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Builds are offered for Wii, Wii U, the original Xbox, OS/2 and Mac OS 9 as well as Windows, macOS and Linux."
     vs: *peers
 industry_use: none found
@@ -122,3 +122,4 @@ A free, open-source remake of Impulse Tracker, the 1990s DOS tracker, for modern
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

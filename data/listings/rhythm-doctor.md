@@ -20,13 +20,13 @@ last_update_note: "Version 1.0 left Early Access on 6 Dec 2025 (Steam release da
 added: 2026-12-08
 differentiators:
   - text: "Played with one button: you hit space on the seventh beat of each bar while the game throws swing, polyrhythms and odd meters at you."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Has a Linux version (via Steam), which most games on this shelf don't."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
 keywords:
   - k: playful
     why: "A story game about curing patients by keeping their heartbeat in rhythm."
@@ -147,3 +147,4 @@ A rhythm game in which you cure hospital patients by pressing one button on the 
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Latest official update found: '10 New Songs Added' (SteamDB, 
 added: 2026-12-08
 differentiators:
   - text: "Builds every ride from a song you choose, often from your own music files, so the track's shape, speed and mood follow that song."
-    vs: &peers [fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper]
+    vs: &peers [fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Hundreds of player-made modes and skins on Steam Workshop, and every official mode ships with its script source to start from."
     vs: *peers
   - text: "Includes puzzle modes and a spike-dodging Ninja mode as well as the block-collecting Mono mode, with leaderboards per song."
@@ -142,3 +142,4 @@ A music game where you ride a track built from a song you pick, from your own fi
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

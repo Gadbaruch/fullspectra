@@ -36,7 +36,7 @@ keywords:
     why: "Repairs are made by painting selections on a large spectrogram, and Stems View lines up separated stems above each other."
 differentiators:
   - text: "Repair Assistant analyses a file and proposes a chain of fixes for noise, clicks, clipping and hum that you can then adjust."
-    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
+    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Version 12 adds Scene Rebalance, which splits a finished mix into dialogue, music and effects, and Trim Silence for cutting long pauses."
     vs: *peers
   - text: "Many modules also work as separate plugins inside a DAW, including real-time De-bleed and Music Rebalance plugins new in version 12."
@@ -144,3 +144,4 @@ iZotope's audio repair suite: a standalone Audio Editor built around a spectrogr
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: the core product is a standalone Audio Editor with a spectrogram. Facts from izotope.com (RX Elements, Standard and Advanced pages, what's new, release notes) and Sound On Sound (RX12 review; Inside Track and Jacob Collier articles for used_by); demos checked with YouTube oEmbed; 2 official images.
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

@@ -30,7 +30,7 @@ keywords:
     why: "Songs, albums and loops are published, browsed, tagged and remixed in-game, with credit to the original creator."
 differentiators:
   - text: "A song is a 3D block build in a voxel world: each sound block is a note you place, pitch and sequence, and it lights up as it plays."
-    vs: &peers [bosca-ceoil-blue, cacophony, cognitone-synfire, dj-studio, five12-numerology, helio, hooktheory-hookpad, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Several people build the same song online at once, hearing it in sync, with proximity voice chat for singing or talking over the music."
     vs: *peers
   - text: "Songs, albums and loops are shared and remixed inside the app, with credit tracing back to the original creator."
@@ -106,3 +106,7 @@ A multiplayer music sandbox where every song is something you build in a 3D voxe
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental: Steam calls it "a multiplayer music sandbox" and says "The game is the DAW" (mixer, stem export, MIDI in/out). Facts from the Steam store API and page; images are Steam screenshots 4, 1 and 5 (screenshot 7 skipped: logo overlay).
 - 2026-12-09 differentiators checked against all 15 live listings on the shelf (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

@@ -26,7 +26,7 @@ keywords:
     why: "Writes music within the limits of real retro sound chips, which can drive hardware."
 differentiators:
   - text: "Emulates many classic sound chips within their real limits, as free, open-source software (GPLv2 or later)."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Export for the original hardware, without a paid licence."
     vs: *peers
 tags: [open-source]
@@ -97,3 +97,4 @@ A free, open-source chiptune tracker that emulates a long list of sound chips fr
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

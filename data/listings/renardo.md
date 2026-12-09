@@ -21,7 +21,7 @@ last_update_note: "1.0 alpha (v1.0.0a1, 28 May 2025); commits through Oct 2026 (
 added: 2026-12-07
 differentiators:
   - text: "A maintained fork of FoxDot for live coding in Python."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, sardine, sonic-pi, strudel, tidalcycles]
+    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Can drive REAPER, Ableton Live and MIDI gear as well as SuperCollider."
     vs: *peers
 keywords:
@@ -114,3 +114,4 @@ A maintained fork of FoxDot for live coding music in Python. Short lines of code
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official app icon added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

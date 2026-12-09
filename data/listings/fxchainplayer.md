@@ -20,7 +20,7 @@ last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
 differentiators:
   - text: "A desktop audio player for nearly every format, including DSD, tracker modules and C64 SID files."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor]
+    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, photosounder]
   - text: "A real-time VST3/AU effect chain in the playback engine, and bounce to file."
     vs: *peers
   - text: "A dual-deck DJ mode."
@@ -79,3 +79,4 @@ A music player that plays almost anything, from FLAC and DSD to tracker modules 
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Audio editors: a player with a plugin chain.
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
