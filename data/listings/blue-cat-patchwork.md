@@ -21,7 +21,7 @@ last_update_note: "PatchWork 2.78 (KVR news, 21 May 2026: plugin management and 
 added: 2026-12-07
 differentiators:
   - text: "Builds serial and parallel plugin chains with macros, standalone or inside a DAW."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, offscript-plugin-viewer]
   - text: "Loads VST or AU plugins in hosts that don't support them, such as Pro Tools."
     vs: *peers
 keywords:
@@ -86,3 +86,4 @@ A plugin chainer and host that runs on its own or inside your DAW: you build ser
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).

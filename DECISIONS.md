@@ -2,6 +2,13 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-09 — First exception to the add-on rule: OFFSCRIPT Plugin Viewer
+Gad: "its a utility, we should have it" about OFFSCRIPT Plugin Viewer, a Max for Live device that hosts VST plugins inside Live's device view.
+- **Listed** as `offscript-plugin-viewer` under Workstations › Plugin hosts (the shelf for tools that host other plugins; Utilities has none).
+- **New format value `Max for Live`** in `FORMATS` (content config + filter core). Like `Library`, the Format filter only offers it on shelves that have one.
+- **Scope:** an exception for this product only; the single-host rule stands for everything else (packs, factory devices, other M4L devices, Kontakt libraries). Further exceptions only from Gad.
+- *Undo:* delete the listing and its images, remove `Max for Live` from both `FORMATS` lists and the ShelfList filter line.
+
 ## 2026-12-07 — New Code shelf: Audio & analysis libraries
 Gad: add an "Audio & analysis libraries" shelf and move Pedalboard, librosa and Essentia there (they had been filed under Plugin & app frameworks as the closest fit).
 - **Taxonomy:** `code/audio-analysis-libraries` ("Code libraries for processing and analysing audio files and signals."), between Web audio libraries and AI music models; new shelf icon; brief and `docs/listing-schema.md` (addendum, no version bump) updated; fixtures regenerated.

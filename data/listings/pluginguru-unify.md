@@ -19,7 +19,7 @@ last_update_note: "Unify 2 has had several free updates in 2026 (PlugInGuru vide
 added: 2026-12-07
 differentiators:
   - text: "Layers instruments and MIDI and audio effects into single playable patches."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, arctone-studio]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, arctone-studio, offscript-plugin-viewer]
   - text: "A large preset library and its own synths since version 2."
     vs: *peers
 keywords:
@@ -85,3 +85,4 @@ A host that layers instruments, MIDI effects and audio effects from any of your 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).

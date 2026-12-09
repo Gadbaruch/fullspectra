@@ -6,7 +6,7 @@ export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as cons
 export const LEVEL_LABELS = ['Beginner', 'Intermediate', 'Advanced', 'Expert'];
 export const RUNS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
 export const RUNS_LABEL: Record<string, string> = { Web: 'Web browser' };
-export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
+export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Max for Live', 'Library'] as const;
 /** Cross-category tags: filter any level of the library (home, categories, shelves). */
 export const TAGS = ['ai', 'emulation', 'experimental', 'open-source', 'staple', 'realistic', 'funky-design', 'minimal', 'generative'] as const;
 export const TAG_LABEL: Record<string, string> = {
