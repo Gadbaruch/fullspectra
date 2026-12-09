@@ -21,7 +21,7 @@ last_update_note: "iOS v1.2 (App Store, 21 May 2026); desktop v1.1 added the seq
 added: 2026-12-07
 differentiators:
   - text: "18 analog-modelled drum engines and no samples at all."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "A generative sequencer, and drag hits straight into your DAW."
     vs: *peers
 keywords:

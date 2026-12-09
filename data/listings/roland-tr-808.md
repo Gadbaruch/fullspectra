@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1980 TR-808 drum machine."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "Programmed like the original with 16 step keys; an edit view adds a per-drum grid with flams, sub-steps and variations A–H."
     vs: *peers
   - text: "Works with Roland's TR-8S and TR-08 hardware drum machines."
@@ -113,7 +113,7 @@ Roland's plugin recreation of the TR-808, its 1980 analogue drum machine, modell
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum synths: Roland calls it a "Software Rhythm Composer" recreating the analogue TR-808.
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).

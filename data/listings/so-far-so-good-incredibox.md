@@ -22,7 +22,7 @@ last_update_note: "iOS app 2.2.4 (10 Dec 2025, bug fixes); 2.2.3 (Nov 2025) refr
 added: 2026-12-09
 differentiators:
   - text: "Builds a song by dragging sound icons onto seven beatboxer characters, each looping one a cappella part: beats, effects, melodies or voices."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano, audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano, audiosurf-2, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Nine versions, each a different musical style; finding the right sound combinations unlocks animated bonus clips."
     vs: *peers
   - text: "One version is free in the browser; a one-time $4.99 app adds every version, fan-made Incredimods, MP3 export and no ads."
@@ -180,4 +180,4 @@ A music game from the French studio So Far So Good: drag sound icons onto a row 
 - 2026-12-09 filed under Toys › Music games: Steam describes it as "a music game", the press page as "part game, part tool"; built for play, not finished tracks.
 - 2026-12-09 Music games shelf was empty, so differentiators were compared with the closest shelf, Toys › Musical toys (ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano).
 - 2026-12-09 images: two V9 screenshots from the official press kit, which allows reuse with credit.
-- 2026-12-09 differentiators re-checked against new shelf peers `audiosurf-2`, `fract-osc`, `incredibox`, `maestro`, `melodics`, `oddada`, `osu`, `rhythm-doctor`, `rocksmith-plus`, `rytmos`, `trombone-champ`, `yousician` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers `audiosurf-2`, `fract-osc`, `maestro`, `melodics`, `oddada`, `osu`, `rhythm-doctor`, `rocksmith-plus`, `rytmos`, `trombone-champ`, `yousician` after merging main: still hold, `vs` updated (Claude).

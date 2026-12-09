@@ -20,7 +20,7 @@ last_update_note: "Latest official update found: '10 New Songs Added' (SteamDB, 
 added: 2026-12-08
 differentiators:
   - text: "Builds every ride from a song you choose, often from your own music files, so the track's shape, speed and mood follow that song."
-    vs: &peers [fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: &peers [fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Hundreds of player-made modes and skins on Steam Workshop, and every official mode ships with its script source to start from."
     vs: *peers
   - text: "Includes puzzle modes and a spike-dodging Ninja mode as well as the block-collecting Mono mode, with leaderboards per song."

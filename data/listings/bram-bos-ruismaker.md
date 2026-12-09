@@ -20,11 +20,11 @@ last_update_note: "2.5.4 on 14 Aug 2025 (App Store version history); 1.0 on 17 J
 added: 2026-12-08
 differentiators:
   - text: Runs only on iPhone and iPad, as an AUv3 plug-in or a standalone app; there is no desktop version.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, d16-drumazon-2]
+    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion]
   - text: The standalone app programs patterns with Euclidean algorithms, with randomise and mutation probability per channel.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, d16-drumazon-2]
+    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion]
   - text: Costs $4.99.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, d16-drumazon-2]
+    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion]
 keywords:
   - k: lightweight
     why: "Bram Bos says it is light on the CPU, so you can run many instances at once."

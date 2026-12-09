@@ -27,7 +27,7 @@ keywords:
     why: "You play the melody yourself, sliding the pitch continuously, rather than tapping fixed notes."
 differentiators:
   - text: "You slide the pitch freely with the mouse and can play any note at any time, so the melody is yours to hit or miss, not a set of buttons."
-    vs: &peers [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, yousician, so-far-so-good-incredibox]
+    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, yousician]
   - text: "Its built-in Tootmaker editor makes custom tracks that you can share and download through Steam Workshop."
     vs: *peers
   - text: "Has a Freeplay mode for improvising on the trombone with no chart to follow."

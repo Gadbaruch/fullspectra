@@ -20,7 +20,7 @@ last_update_note: "Launched Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "A fourteen-voice drum machine with its own synthesis engine, inspired by the Roland CR-78, and seven kinds of drive on every voice."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "Preset rhythms on coloured caps like the 1978 original, plus a step sequencer the original never had."
     vs: *peers
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
@@ -85,5 +85,5 @@ A synthesised rhythm machine inspired by the CR-78: fourteen voices, preset rhyt
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesised drum machine.
-- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).

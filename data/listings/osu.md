@@ -29,7 +29,7 @@ keywords:
     why: "Played with mouse, tablet, keyboard or touch, depending on the mode."
 differentiators:
   - text: "Free with nothing to buy for gameplay; optional osu!supporter tags fund the servers and licensed music."
-    vs: &peers [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Its song library is beatmaps made and ranked by players, with licensed tracks from its Featured Artist programme."
     vs: *peers
   - text: "Four modes share the beatmaps: osu! (aim and click), taiko (drum), catch and the piano-style mania; lazer adds custom rulesets."

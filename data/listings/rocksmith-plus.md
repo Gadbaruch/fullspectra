@@ -20,13 +20,13 @@ last_update_note: "iOS 2.11.0 (28 Oct); new songs are announced on Steam most we
 added: 2026-12-08
 differentiators:
   - text: "Played on a real guitar or bass as well as a piano or MIDI keyboard, heard through a cable, an interface or the phone's microphone."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician]
   - text: "Its song library is thousands of licensed master recordings by artists such as Metallica, Coldplay and Billie Eilish, with new songs added each month."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician]
   - text: "Changes a song's difficulty while you play, removing notes when you struggle and adding them as you improve."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician]
   - text: "Free to start with lessons and 20 songs; a monthly, three-month or yearly subscription unlocks the full catalogue."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
+    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rytmos, trombone-champ, yousician]
 keywords:
   - k: educational
     why: "A music-learning service with video lessons, a skills profile and practice tools such as Riff Repeater."
