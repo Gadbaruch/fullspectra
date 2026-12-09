@@ -3634,3 +3634,88 @@ lyra:
   about: Studio behind LyraVR, a VR music-making app.
   checked: false
   source: https://lyravr.com/
+
+chowdhury-dsp:
+  name: Chowdhury DSP
+  site: https://chowdsp.com/
+  kind: open-source
+  about: "Jatin Chowdhury's open-source plugin project (ChowDSP); began as a Stanford CCRMA class project."
+  checked: false
+  source: https://chowdsp.com/products.html#tape
+
+infinite-digits:
+  name: Infinite Digits
+  site: https://nemabreak.com/
+  kind: indie
+  about: "Small independent maker of sample-mangling hardware (pikocore, zeptocore) and plug-ins (AMENBREAK, One-Bit Delay, oooo)."
+  checked: false
+  source: https://nemabreak.com/downloads/
+
+isla-electronics:
+  name: Isla Electronics
+  site: https://www.islaelectronics.com/
+  kind: company
+  about: "Formerly Isla Instruments; makers of the S2400 sampler, Kordbot and the ASYX (Alesis Andromeda) plugin."
+  checked: false
+  source: https://www.islaelectronics.com/vanix
+
+leapwing-audio:
+  name: Leapwing Audio
+  site: https://www.leapwingaudio.com/
+  kind: company
+  about: "Plugin maker (CenterOne, StageOne, DynOne, RootOne, LimitOne, UltraVox)."
+  checked: false
+  source: https://www.leapwingaudio.com/product/ultravox
+
+mastering-the-mix:
+  name: Mastering The Mix
+  site: https://www.masteringthemix.com/
+  kind: company
+  based: London, UK
+  about: "London plug-in maker (Mastering The Mix Ltd) known for analysis and mix-checking tools such as REFERENCE, LEVELS and EXPOSE."
+  checked: false
+  source: https://www.masteringthemix.com/products/limiter
+
+ml-sound-lab:
+  name: ML Sound Lab
+  site: https://ml-sound-lab.com/
+  kind: company
+  based: Finland
+  about: "Finnish maker of guitar software: the Amped amp sims, MIKKO cab sims and impulse responses."
+  checked: false
+  source: https://ml-sound-lab.com/pages/amped-omni
+
+offscript:
+  name: OFFSCRIPT
+  site: https://offscriptaudio.com/
+  kind: indie
+  based: Azerbaijan
+  about: "One-person developer run by Turan Baghmanov, per OFFSCRIPT's terms page."
+  checked: false
+  source: https://offscriptaudio.com/
+
+sonosaurus:
+  name: Sonosaurus
+  site: https://sonosaurus.com/
+  kind: company
+  about: "Sonosaurus LLC makes SonoBus and has maintained PaulXStretch since 2022."
+  checked: false
+  source: https://sonosaurus.com/paulxstretch/
+
+photondsp:
+  name: PhotonDSP
+  site: https://photondsp.com/
+  kind: indie
+  based: Kyiv, Ukraine
+  about: "Maker of Windows audio plug-ins (3D GammaDelay, 3D WideEngine, free TapeEngine)."
+  checked: false
+  source: https://photondsp.com/3d-gammadelay
+
+synchro-arts:
+  name: Synchro Arts
+  site: https://www.synchroarts.com/
+  kind: company
+  based: UK
+  about: "UK maker of vocal alignment and tuning software (VocAlign, RePitch, Revoice Pro); now part of LANDR ('Synchro Arts by LANDR')."
+  checked: false
+  source: https://www.synchroarts.com/revoice-pro-5
