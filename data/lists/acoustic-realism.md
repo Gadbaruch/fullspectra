@@ -36,6 +36,8 @@ sections:
         why: "Multi-sampled kits with velocity layers, round robins and humanize controls, plus a Motion engine for cymbal swells and brushes."
       - tool: toontrack-superior-drummer-3
         why: "Seven acoustic kits multi-miked at Galaxy Studios with George Massenburg, with bleed and room-mic controls, and Tracker to turn recorded drums into MIDI."
+      - tool: ample-sound-china-traditional-percussion
+        why: "49 Chinese drums, gongs and cymbals with many playing techniques."
   - heading: Winds
     picks:
       - tool: audio-modeling-swam-saxophones

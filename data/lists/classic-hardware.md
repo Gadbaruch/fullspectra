@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "Software emulations of famous synths, drum machines and studio gear, from the Minimoog to the SSL bus compressor."
 how_picked: "Each pick models a specific, well-known piece of hardware, and the listing names it. Where the original's maker built or licensed the emulation, we say so."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Synths
     picks:
@@ -26,6 +26,8 @@ sections:
         why: "The 1975 Oberheim Two Voice: two SEMs played duophonically, plus a step sequencer. Made in collaboration with Oberheim."
       - tool: korg-trinity
         why: "KORG's own recreation of its 1995 TRINITY workstation, supervised by the original developers, with all four expansion libraries."
+      - tool: cherry-audio-sh-max
+        why: "Three 1970s Roland SH monosynths in one panel, with polyphony added."
   - heading: Drum machine
     picks:
       - tool: roland-tr-808

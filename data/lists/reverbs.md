@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "Real halls you can't book, rooms built from algorithms, plates, springs, and spaces that couldn't exist."
 how_picked: "Reverbs chosen for the kind of space they make, from convolution recordings of real rooms to the classic digital halls and impossible tails. One is free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Real rooms
     picks:
@@ -32,6 +32,8 @@ sections:
         why: "22 modes in three colour eras (1970s, 1980s, Now) of classic digital reverb, and you choose how much vintage converter colour to keep."
       - tool: native-instruments-rc-48
         why: "A 1980s flagship digital hall reverb recreated with Softube (the Lexicon 480L, per reviews), with editable early reflections and pre-echoes."
+      - tool: wave-alchemy-pulse
+        why: "A take on the 1984 entry-level digital reverb heard on countless records."
   - heading: Spaces that don't exist
     picks:
       - tool: soundtoys-spaceblender

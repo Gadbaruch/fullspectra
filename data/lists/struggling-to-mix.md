@@ -28,6 +28,8 @@ sections:
         why: "Listens to one track while processing another and carves space only where they clash, such as bass against kick or vocal against guitars."
       - tool: izotope-neutron-5
         why: "Mix Assistant listens and proposes a starting chain; Unmask and the EQ's masking meter show where two tracks hide each other and cut just there."
+      - tool: wavesfactory-trackspacer
+        why: "Ducks only the frequencies where two tracks collide, so both stay audible."
   - heading: Harshness
     picks:
       - tool: baby-audio-smooth-operator-pro
@@ -40,4 +42,6 @@ sections:
         why: "Quick phase alignment and correction for multi-miked sources, with fewer controls than the full InPhase."
       - tool: waves-nx-virtual-mix-room
         why: "Recreates a high-end mix room over headphones, so you hear speakers in a room instead of sound inside your head. Optional head tracking."
+      - tool: lewitt-space-replicator
+        why: "Hear a headphone mix as if in a treated studio, a car or a club; the free version has one room."
 ---

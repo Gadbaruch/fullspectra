@@ -18,6 +18,8 @@ sections:
         why: "Rebuilds any sound grain by grain while retuning every grain to your scale and keeping it locked to the DAW grid, so the textures stay in key and in time."
       - tool: bleass-granulizer
         why: "Scatters any input into grains, with a dice dial beside each control and a 3D view of the grains; also on iPhone and iPad."
+      - tool: imaginando-grfx
+        why: "Two grain engines with their own delay and reverb, plus freeze; desktop and iPad."
   - heading: In delays and reverbs
     picks:
       - tool: unfiltered-audio-silo

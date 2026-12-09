@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Big polysynths, FM bells, wide chorus and the reverbs of early digital gear."
 how_picked: "Models of the 1980s synths, drum machines and effects the style borrows from, plus a few free alternatives. Three are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Polysynths
     picks:
@@ -26,6 +26,8 @@ sections:
         why: "Roland's own model of the 1987 D-50: sampled attacks over synth tones, the pads, bells and choirs of late-80s pop."
       - tool: korg-polysix
         why: "KORG's model of its 1981 six-voice polysynth, with the built-in ensemble that made its strings and pads."
+      - tool: ujam-vox-humana
+        why: "The Polymoog sound from “Cars”, as one simple instrument."
   - heading: FM and mono lines
     picks:
       - tool: dexed

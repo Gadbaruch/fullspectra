@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "A DAW, synths, sounds and effects that cost nothing: free versions you keep, not time-limited trials."
 how_picked: "Only tools that are free or have a real free version. A few need a free account: the NI picks all come in NI's free Komplete Start bundle, and LABS needs a free Splice account."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: The DAW
     picks:
@@ -42,4 +42,6 @@ sections:
         why: "A stereo widener that uses short modulated delays rather than mid/side tricks. Few controls, for pads and synths that need to sit wider."
       - tool: chow-tape-model
         why: "Open-source tape: a physical model of a reel-to-reel machine for drive, wow and flutter, and worn-out tape."
+      - tool: sync-audio-megamod
+        why: "Gives any plugin LFOs, envelopes and macros, at no cost."
 ---

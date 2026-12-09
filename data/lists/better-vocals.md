@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "A vocal chain in order: clean it, tune it, tame the esses, even out the level, then give it a space."
 how_picked: "One or two tools for each stage of the chain, most of them built for voice. The last section is two plugins that each cover the whole chain for you."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Clean up
     picks:
@@ -28,6 +28,8 @@ sections:
         why: "Two main knobs and slow, smooth optical compression, modelled from Chris Lord-Alge's LA-2A. On all of NF's vocal tracks, per producer Tommee Profitt in Sound On Sound."
       - tool: waves-vocal-rider
         why: "Rides the vocal up and down like an engineer on a fader instead of compressing, and can write the moves as automation. Last in the vocal chain on Billie Eilish's 'Bad Guy' (Sound On Sound)."
+      - tool: techivation-t-de-esser-2
+        why: "A free de-esser that smooths esses without dulling the voice; also on iPad."
   - heading: Space
     picks:
       - tool: waves-cla-echosphere
@@ -36,6 +38,8 @@ sections:
         why: "Thickens and widens a vocal with delay, pitch modulation and detuning, without recording doubles. It spreads the ad libs on Rod Wave's 'Street Runner' (Sound On Sound)."
       - tool: sonnox-voxdoubler
         why: "Double makes a believable second take by varying timing and pitch; Widen spreads the vocal without a smeary chorus."
+      - tool: antares-vocal-reverb
+        why: "Sets itself up from the voice and the song, and keeps its tail clear of the sung notes."
   - heading: Or all in one
     picks:
       - tool: izotope-nectar-5

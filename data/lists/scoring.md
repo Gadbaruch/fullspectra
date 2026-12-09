@@ -40,6 +40,8 @@ sections:
         why: "Up to four analog-style filters with drag-and-drop modulation. Film and game composer James Hannigan uses it for character in his scores (FabFilter artist page)."
       - tool: softube-parallels
         why: "Two layers of odd multi-waveforms, made for moody cues and soundscapes."
+      - tool: eastwest-forbidden-planet
+        why: "Sci-fi and horror pads, drones and pulses built for scores."
   - heading: Games
     picks:
       - tool: steinberg-nuendo

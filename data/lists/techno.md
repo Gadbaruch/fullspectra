@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Machine drums, acid lines and patterns that shift slowly enough to carry a ten-minute track."
 how_picked: "Tools for the jobs a techno track leans on: designing your own drums, acid and bass lines, slow movement and drive, and patching your own machines. Three are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Drums
     picks:
@@ -26,6 +26,8 @@ sections:
         why: "A TB-303 model with a 64-step polymetric sequencer on top, so acid lines can run against the drum loop. Made for techno and acid producers."
       - tool: korg-ms-20
         why: "KORG's own MS-20 model with its self-oscillating filters. The external signal processor lets you patch drums or loops through those filters too."
+      - tool: imaginando-tv3
+        why: "A 303-style acid box whose pattern generator writes lines you can drag out as MIDI."
   - heading: Tension and drive
     picks:
       - tool: native-instruments-supercharger-gt
