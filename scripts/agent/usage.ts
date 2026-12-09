@@ -2,65 +2,18 @@
 // Reads PostHog (EU cloud) with SQL through its query API and writes a summary the Retro and Scout
 // tasks use: ~/.fullspectra/usage/<date>.json (or $FS_USAGE_DIR). Kept OUT of the repo on purpose:
 // the repo is public, and search text is typed by visitors.
-// Needs a PostHog *personal* API key with the "query:read" scope, in $POSTHOG_API_KEY or the keychain:
-//   security add-generic-password -a fullspectra -s posthog-api -w '<phx_… key>'
-// Project id: $POSTHOG_PROJECT_ID, else the only project the key can see, else the one named
-// "Fullspectra". Never guesses between several: Gad's account also holds his personal site.
-// A key limited to one project can't list projects (403): then it reads that project ("@current").
-// Without a key it prints "analytics off" and exits 0, so runs don't fail before Gad sets it up.
-import { execFileSync } from 'node:child_process';
+// PostHog access and the "who is a real person" rules: ./posthog.ts.
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
+import { NOT_PEOPLE, sql } from './posthog.ts';
 
 const ROOT = new URL('../../', import.meta.url);
-const API = process.env.POSTHOG_API ?? 'https://eu.posthog.com';
 const days = Math.max(1, Math.floor(Number(process.argv.find((a) => a.startsWith('--days='))?.split('=')[1] ?? 7)));
 const OUT = process.env.FS_USAGE_DIR ?? join(homedir(), '.fullspectra', 'usage');
 const today = new Date().toISOString().slice(0, 10);
 
-function apiKey(): string | undefined {
-  if (process.env.POSTHOG_API_KEY) return process.env.POSTHOG_API_KEY;
-  try {
-    return execFileSync('security', ['find-generic-password', '-a', 'fullspectra', '-s', 'posthog-api', '-w'], { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() || undefined;
-  } catch { return undefined; }
-}
-const key = apiKey();
-if (!key) { console.log('analytics off (no POSTHOG_API_KEY / keychain item posthog-api); nothing written'); process.exit(0); }
-const auth = { authorization: `Bearer ${key}`, 'content-type': 'application/json' };
-
-let project = process.env.POSTHOG_PROJECT_ID;
-if (!project) {
-  const r = await fetch(`${API}/api/projects/`, { headers: auth, signal: AbortSignal.timeout(30_000) });
-  const text = await r.text();
-  if (r.status === 403 && text.includes('organization_access_required')) project = '@current';
-  else if (!r.ok) throw new Error(`PostHog projects ${r.status}: ${text.slice(0, 300)}`);
-  else {
-    const all = (JSON.parse(text) as { results: { id: number; name: string }[] }).results;
-    const pick = all.length === 1 ? all[0] : all.filter((p) => /fullspectra/i.test(p.name));
-    const one = Array.isArray(pick) ? (pick.length === 1 ? pick[0] : undefined) : pick;
-    if (!one) throw new Error(`PostHog: can't tell which project is Fullspectra (${all.map((p) => `${p.id} "${p.name}"`).join(', ') || 'none visible'}). Name it "Fullspectra" or set POSTHOG_PROJECT_ID.`);
-    project = String(one.id);
-  }
-}
-
-/** One SQL (HogQL) query → rows. Only our own fixed queries; no visitor text is ever put into SQL. */
-async function sql(query: string): Promise<unknown[][]> {
-  const r = await fetch(`${API}/api/projects/${project}/query/`, {
-    method: 'POST', headers: auth,
-    body: JSON.stringify({ query: { kind: 'HogQLQuery', query } }),
-    signal: AbortSignal.timeout(60_000),
-  });
-  if (!r.ok) throw new Error(`PostHog query ${r.status}: ${(await r.text()).slice(0, 300)}`);
-  return ((await r.json()) as { results: unknown[][] }).results;
-}
 const since = (d: number) => `timestamp > now() - INTERVAL ${d} DAY`;
-// Not people: the agent's own QA in the Claude app (the site stops sending these, see Analytics.astro;
-// this drops older ones), its 375×812 phone emulation (reports as Chrome on Android), and headless
-// crawlers, which keep the default 800×600 screen.
-const NOT_PEOPLE = `coalesce(properties.$browser, '') != 'Claude'
-  AND NOT (properties.$screen_width = 800 AND properties.$screen_height = 600)
-  AND NOT (properties.$os = 'Android' AND properties.$screen_width = 375 AND properties.$screen_height = 812)`;
 const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND ${NOT_PEOPLE}`;
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');

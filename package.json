@@ -17,6 +17,7 @@
     "mcp": "node mcp/src/stdio.ts",
     "mcp:http": "node mcp/src/dev-http.ts",
     "usage": "node scripts/agent/usage.ts",
+    "visits": "node scripts/agent/visits.ts",
     "scorecard": "node scripts/agent/scorecard.ts"
   },
   "dependencies": {
