@@ -1,4 +1,4 @@
-// What visitors did, for the agent loop: `npm run usage [-- --days=7]`.
+// What visitors did, for the agent loop: `npm run usage [-- --days=7] [-- --log]` (--log: yesterday's counts into the loop log).
 // Reads PostHog (EU cloud) with SQL through its query API and writes a summary the Retro and Scout
 // tasks use: ~/.fullspectra/usage/<date>.json (or $FS_USAGE_DIR). Kept OUT of the repo on purpose:
 // the repo is public, and search text is typed by visitors.
@@ -104,3 +104,37 @@ await mkdir(OUT, { recursive: true });
 const file = join(OUT, `${today}.json`);
 await writeFile(file, JSON.stringify(report, null, 1) + '\n');
 console.log(`${file}: ${report.totals?.visitors ?? 0} visitors, ${report.search_misses.length} search misses, ${report.unseen_listings_28d.length}/${published.length} listings unseen in 28 days`);
+
+// `--log`: yesterday's visitors (Milan calendar day) as a section of today's loop log, which is in
+// the PUBLIC repo: counts only, never search text or anything a visitor typed.
+if (process.argv.includes('--log')) {
+  const tz = 'Europe/Rome';
+  const day = (offset: number) => new Date(Date.now() + offset * 864e5).toLocaleDateString('sv-SE', { timeZone: tz });
+  const [yday, logDay] = [day(-1), day(0)];
+  const on = (name: string) => `event = '${name}' AND toDate(toTimeZone(timestamp, '${tz}')) = toDate('${yday}') AND ${NOT_PEOPLE}`;
+  const [t, src, top, out, dem, srch] = await Promise.all([
+    sql(`SELECT count(), count(DISTINCT distinct_id) FROM events WHERE ${on('$pageview')}`),
+    sql(`SELECT properties.$referring_domain AS s, count(DISTINCT distinct_id) AS v FROM events WHERE ${on('$pageview')} AND coalesce(s, '') NOT IN ('fullspectra.org', 'www.fullspectra.org') GROUP BY s ORDER BY v DESC LIMIT 6`),
+    sql(`SELECT properties.$pathname AS p, count(DISTINCT distinct_id) AS v FROM events WHERE ${on('$pageview')} GROUP BY p ORDER BY v DESC, p LIMIT 5`),
+    sql(`SELECT properties.slug AS s, count() AS n FROM events WHERE ${on('Outbound')} GROUP BY s ORDER BY n DESC, s LIMIT 50`),
+    sql(`SELECT count() FROM events WHERE ${on('Demo')}`),
+    sql(`SELECT count(), countIf(properties.results = '0') FROM events WHERE ${on('Search')}`),
+  ]);
+  const name = (s: unknown) => (str(s) === '$direct' || !str(s) ? 'direct' : str(s));
+  const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  const clicks = out.reduce((a, r) => a + num(r[1]), 0);
+  const lines = [
+    `## ${new Date().toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit' })} visitors — ${yday}: ${plural(num(t[0]?.[1]), 'visitor')}, ${plural(num(t[0]?.[0]), 'pageview')}`,
+    `- From: ${src.map((r) => `${name(r[0])} ${num(r[1])}`).join(', ') || '—'}`,
+    `- Top pages: ${top.map((r) => `${str(r[0])} (${num(r[1])})`).join(', ') || '—'}`,
+    `- Clicks out: ${clicks}${clicks ? ` (${out.slice(0, 8).map((r) => `${str(r[0])}${num(r[1]) > 1 ? ` ×${num(r[1])}` : ''}`).join(', ')})` : ''} · demo plays: ${num(dem[0]?.[0])} · searches: ${num(srch[0]?.[0])} (${num(srch[0]?.[1])} with no results)`,
+    '- Not counted: the agent\'s own QA and headless bots. Visitors are daily cookieless hashes.',
+  ];
+  const log = new URL(`reports/loop/${logDay}.md`, ROOT);
+  const prev = await readFile(log, 'utf8').catch(() => `# Agent loop — ${logDay}\n`);
+  if (prev.includes(`visitors — ${yday}:`)) console.log(`loop log already has ${yday}'s visitors`);
+  else {
+    await writeFile(log, `${prev.trimEnd()}\n\n${lines.join('\n')}\n`);
+    console.log(`reports/loop/${logDay}.md: ${lines[0].slice(3)}`);
+  }
+}
