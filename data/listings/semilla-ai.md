@@ -33,13 +33,13 @@ keywords:
     why: "The seed swarm and per-seed pattern matrix write melodic and textural patterns hands-free."
 differentiators:
   - text: "Re-synthesizes incoming audio in real time through neural audio models, with separate models on the left and right channels."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
+    vs: [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
   - text: "You steer the sound by placing seeds that physics forces and strange attractors move through a latent space, instead of turning synth parameters."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
+    vs: [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
   - text: "Loads your own trained neural models as well as the 7 or 12 included ones."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
+    vs: [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
   - text: "Every sound can be recalled exactly from a single seed number."
-    vs: [magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
+    vs: [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, sonic-charge-synplant-2, u-and-i-software-metasynth, neutone-morpho, audiothing-noises]
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -124,3 +124,4 @@ A neural instrument plug-in from the Berlin studio SEMILLA.AI. Each included mod
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Experimental: the developer calls it a "Neural Audio Instrument" and "a neural synthesizer". Tagged ai. Facts from semilla.ai (product data, prices, FAQ, download page), Rekkerd (27 Jul 2026) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).

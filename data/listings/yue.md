@@ -21,8 +21,8 @@ last_update_note: "yue2-v0.1.6 (GitHub release, Sep 2026); YuE2 weights on Huggi
 added: 2026-12-07
 differentiators:
   - text: "Writes an editable melody-and-chord plan first, then renders the song."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
-  - text: "Free for individual creators, including selling results."
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
+  - text: "Free for individual creators, including selling results, but companies need a commercial licence for the weights."
     vs: *peers
 keywords:
   - k: generative
@@ -109,3 +109,4 @@ An open song-generation model from the M-A-P research community and HKUST. Give 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

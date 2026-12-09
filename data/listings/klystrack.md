@@ -20,13 +20,13 @@ last_update_note: "klystrack 1.7.6 (6 Jul 2019, itch.io devlog); no release sinc
 added: 2026-12-08
 differentiators:
   - text: "Synthesises sounds the way classic chips did, with SID-style filters, hard sync and ring modulation, and OPL-style FM, without tying a song to one chip's limits."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Saves songs in its own format with a tiny playback library for games and demos; the game Gravitus Minus uses it for music and effects."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Imports Commodore 64 SID tunes made with Rob Hubbard's player, as well as ProTracker and FastTracker II modules."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "No new release since version 1.7.6 in July 2019 (Dec 2026)."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
 keywords:
   - k: chiptune
     why: "Made for C64-, NES- and Amiga-style chip music."
@@ -137,3 +137,4 @@ A tracker for making Commodore 64, NES and Amiga-style chiptunes on a modern com
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Trackers: the developer calls it "a chiptune tracker" for C64/NES/Amiga-style music. Facts from the itch.io page and devlog, and the GitHub README and LICENSE; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).

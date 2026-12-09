@@ -22,7 +22,7 @@ last_update_note: "Pre-order from 21 Apr 2021, download from 5 May 2021 (Noizefi
 added: 2026-12-09
 differentiators:
   - text: "Combines a 16-voice choir with a 14-player chamber string orchestra and two church organs, all recorded in the same church, St Nicholas' (Niguliste) in Tallinn."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Choir sustains are sung on 12 syllables drawn from Estonian, with evolving 'dynamic wave' sustains, murmurs and whispers, rather than Latin or typed lyrics."
     vs: *peers
   - text: "Sung by the Estonian Philharmonic Chamber Choir, the Grammy-winning ensemble known for recording Arvo Pärt's music."
@@ -120,3 +120,4 @@ A sample library recorded in St Nicholas' Church (Niguliste) in Tallinn, Estonia
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Voices (choir-led library with chamber strings and organs). Facts from orchestraltools.com/tallinn (text, price, sizes, video IDs), the Sound On Sound review (Aug 2021), release dates via search results, and YouTube oEmbed.
 - 2026-12-09 images added (third-party YouTube frame from Julian Doe's patches demo) (Claude).
 - 2026-12-09 independent video demo(s) added: Guy Michelmore, Benjamin Botkin (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

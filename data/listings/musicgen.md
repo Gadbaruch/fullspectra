@@ -21,7 +21,7 @@ last_update_note: "AudioCraft repo last pushed Mar 2026 (GitHub); MusicGen weigh
 added: 2026-12-07
 differentiators:
   - text: "Generates short instrumental clips from text, and can follow a melody you give it."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, rave, spleeter, stable-audio-open, yue]
   - text: "Model weights are non-commercial only."
     vs: *peers
 keywords:
@@ -116,3 +116,4 @@ Meta's open text-to-music model, part of the AudioCraft research library. Type a
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 screenshot of the official demo Space added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

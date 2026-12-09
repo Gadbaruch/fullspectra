@@ -21,7 +21,7 @@ last_update_note: "4.1.0 on PyPI (11 Jul 2026); repository pushed Oct 2026"
 added: 2026-12-07
 differentiators:
   - text: "Splits a mix into four or six stems with a hybrid Transformer model."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Powers several free stem-splitting apps."
     vs: *peers
 keywords:
@@ -102,3 +102,4 @@ An open-source model for splitting a finished mix into stems: drums, bass, vocal
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 developer logo added at Gad's request (no product image exists)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

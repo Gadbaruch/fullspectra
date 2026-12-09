@@ -20,7 +20,7 @@ last_update_note: "2.1.4d (29 Dec 2025, warmplace.ru)"
 added: 2026-12-07
 differentiators:
   - text: "A modular synth joined to a tracker sequencer."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker]
   - text: "Runs on phones and old handhelds as well as desktops."
     vs: *peers
 keywords:
@@ -97,3 +97,4 @@ A small, fast modular synthesizer joined to a tracker-style pattern sequencer, m
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).

@@ -22,7 +22,7 @@ last_update_note: "Voice libraries keep being added (MECHASUZUKA in July 2026, p
 added: 2026-12-08
 differentiators:
   - text: Unlike the others on this shelf, it also runs on iPhone and iPad, as a standalone app and an AUv3 plug-in.
-    vs: &vp [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
+    vs: &vp [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, yamaha-vocaloid7]
   - text: The editor and the Chis-A voice are free; other voices are rented monthly or yearly or bought outright, and each can be tried on 10 seconds of a song.
     vs: *vp
   - text: You move the start of each phoneme on the timeline and draw pitch, vibrato, volume and huskiness freehand over the AI's curves.
@@ -120,3 +120,4 @@ Techno-Speech's AI singing synthesizer. You write notes and lyrics on a piano ro
 
 ## History
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Real instruments › Voices next to CeVIO AI and Synthesizer V: the site says it "realistically reproduces human singing". Tagged [ai] (the site calls it "AI singing software"). Facts from voisona.com (song page, SELENA price table), the App Store (iOS app, in-app prices, version notes), search results (dates) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

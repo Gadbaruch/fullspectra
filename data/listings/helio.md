@@ -27,8 +27,8 @@ keywords:
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."
 differentiators:
   - text: "A minimal piano-roll sequencer with microtonal tuning support."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
-  - text: "Runs on mobile as well as desktop."
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+  - text: "Runs as a native app on iOS and Android as well as desktop."
     vs: *peers
 tags: [open-source]
 industry_use: none found
@@ -92,3 +92,4 @@ A free, open-source MIDI sequencer for desktop and mobile that rethinks the pian
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

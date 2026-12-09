@@ -28,11 +28,11 @@ keywords:
     why: "Per-note velocity and drawn vibrato (depth, speed, length) shape the performance."
 differentiators:
   - text: "Works only as a plug-in: you write notes and type lyrics in its own piano roll inside the DAW."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "The free download includes demo versions of every voice, and full voices are bought one at a time."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
-  - text: "Sings one syllable per note from an English dictionary; other words are entered as phonemes."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+  - text: "Sings in a solo voice, one syllable per note from an English dictionary; other words are entered as phonemes."
+    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -142,3 +142,4 @@ A vocal plug-in that sings what you write: you draw a melody in its piano roll i
 
 ## History
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Real instruments › Voices because the official demo presents it as "a Real Singer in your DAW", and the manual describes notes and lyrics turned into a sung vocal. Facts come from support.emvoiceapp.com (user manual), Emvoice's YouTube channel, MusicRadar, gearnews, BPB and KVR (search results), and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

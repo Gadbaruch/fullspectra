@@ -21,7 +21,7 @@ last_update_note: "Stable Audio Open Small model card updated Nov 2026; stable-a
 added: 2026-12-07
 differentiators:
   - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, yue]
   - text: "Trained on Creative Commons audio; a small version runs without a GPU."
     vs: *peers
 keywords:
@@ -119,3 +119,4 @@ Stability AI's open-weights text-to-audio model, aimed at sounds rather than son
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 developer logo added at Gad's request (no product image exists)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

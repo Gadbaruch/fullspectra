@@ -28,7 +28,7 @@ keywords:
     why: "A small free MIDI plugin with low CPU use, according to KVR user reviews."
 differentiators:
   - text: "Imports any MIDI file, or an MPC chord progression file, and turns the chords it finds into a playable preset."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, w-a-production-instachord-2, xfer-cthulhu, dystopian-waves-krusis]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, w-a-production-instachord-2, xfer-cthulhu, dystopian-waves-krusis]
   - text: "Presets are key-to-chord maps you can edit, tag and share, with free community presets and third-party expansion packs to load."
     vs: *peers
   - text: "Free and open source (GPL v3); a built-in recorder captures what you play as MIDI to drag into your DAW."
@@ -146,3 +146,4 @@ A free MIDI plugin that turns single notes into chords. Each key on the input ke
 - 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).

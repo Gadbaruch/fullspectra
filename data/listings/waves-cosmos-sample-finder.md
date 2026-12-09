@@ -27,14 +27,14 @@ keywords:
   - k: visual
     why: "Results can be browsed as waveforms with short descriptions or as a detailed list."
 differentiators:
-  - text: "Uses AI to categorise and tag the samples already on your drives, and groups identical files across folders."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
+  - text: "Uses AI to tag every sample it scans by instrument, key, BPM and character, and groups identical files across folders."
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
   - text: "As a DAW insert plugin it auditions samples auto-adjusted to the session's BPM and key."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
   - text: "Opens from inside Waves' CR8 sampler, where a double-click loads the sample into a slot."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
   - text: "Comes with 2,500+ royalty-free samples, and is included free with the CR8 Creative Sampler."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -134,3 +134,4 @@ A sample manager from Waves that scans the sample folders on your computer and u
 - 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

@@ -31,7 +31,7 @@ keywords:
     why: "A Serendipity macro and models like 'Epic taiko drums with the flip of a coin' invite trial and accident."
 differentiators:
   - text: "A free tier with five models, and paid one-time licences that unlock 32+ models and custom training."
-    vs: &peers [magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese, audiothing-noises]
+    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese, audiothing-noises]
   - text: "Trains custom models from your own recordings through Neutone's service, with no code or GPU needed."
     vs: *peers
   - text: "Its models include taiko drums made with player Isaku Kageyama, and Roland's Project LYDIA pedal prototype runs Morpho models."
@@ -136,3 +136,4 @@ An AI effect plug-in that re-synthesises whatever you feed it in the timbre of a
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Instruments › Experimental (tag ai): described as "a real-time Tone Morphing plugin" that transforms timbre with AI models. Facts from search results (neutone.jp pages, Sonicstate, MusicTech, Gearnews, KVR, Plugin Boutique), YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).

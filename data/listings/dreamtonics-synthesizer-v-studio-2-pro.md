@@ -22,7 +22,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Sings typed lyrics with AI voices, both solo singers and choirs, whose tone you shape with vocal modes."
-    vs: &peers [ace-studio, cevio-ai, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "In ARA hosts it can turn a sung audio clip into notes and lyrics to edit (voice-to-MIDI)."
     vs: *peers
   - text: "Voices are bought one by one, in several languages; the software includes one."
@@ -132,3 +132,4 @@ Singing-voice synthesis software: you write notes and lyrics, and AI voice model
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Real instruments › Voices: Dreamtonics' description is a "professional AI vocal synthesizer" for lifelike singing.
 - 2026-12-08 differentiators re-checked against new shelf peers (ace-studio, cevio-ai, emvoice-one, neutrino, openutau, voisona, yamaha-vocaloid7) after merging main; d1 reworded: every new peer also sings typed lyrics with AI or synthesised voices, so it now names the solo and choir voices and vocal modes (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

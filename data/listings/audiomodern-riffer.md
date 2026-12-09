@@ -19,9 +19,9 @@ last_update_note: "Riffer 4 released October 2026 (Rekkerd)."
 added: 2026-12-08
 differentiators:
   - text: Generates a whole riff in one click from five generation engines, within the key, range, density and timing you set.
-    vs: [xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis]
-  - text: Each generated riff can be edited note by note, varied, and dragged out as a MIDI file.
-    vs: [xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis]
+    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis]
+  - text: Generates one riff part at a time, which can be edited note by note, varied, and dragged out as a MIDI file.
+    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis]
 tags: [generative]
 keywords:
   - k: generative
@@ -105,3 +105,4 @@ none
 - 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

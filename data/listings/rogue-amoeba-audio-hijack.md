@@ -27,13 +27,13 @@ keywords:
     why: "Processes and monitors audio live while it records, streams or broadcasts."
 differentiators:
   - text: "Records audio from any single app, any input device or the whole system on a Mac, each to its own file if needed."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Can stream a session live to RTMP services such as YouTube Live and Twitch, or broadcast to Shoutcast and Icecast servers."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Transcribes recorded speech to text on the computer, alongside the recording."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Sessions are drawn as connected blocks for sources, effects such as Magic Boost and Simple Compressor, and outputs."
-    vs: [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -144,3 +144,4 @@ A Mac app that records any audio: a single app such as a browser or Zoom, a micr
 - 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).

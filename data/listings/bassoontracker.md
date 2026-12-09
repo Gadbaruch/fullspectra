@@ -27,7 +27,7 @@ keywords:
     why: "8-bit samples and the MOD format give a gritty, retro sound."
 differentiators:
   - text: "The only tracker here that runs in the browser."
-    vs: &peers [8bitbubsy-ft2-clone, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, deflemask, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
   - text: "Browse thousands of songs from the Mod Archive."
     vs: *peers
 tags: [open-source]
@@ -115,3 +115,4 @@ A free, open-source Amiga-style music tracker that runs in the browser. It loads
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).

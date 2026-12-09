@@ -21,7 +21,7 @@ last_update_note: "Repository pushed 5 Dec 2026; README refers to v2.4. Last tag
 added: 2026-12-07
 differentiators:
   - text: "Learns a timbre from your recordings and turns any incoming sound into it, live."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
   - text: "Runs in Max, Pure Data, DAWs and small embedded boards."
     vs: *peers
 keywords:
@@ -117,3 +117,4 @@ A real-time neural audio model from IRCAM's ACIDS team. You train it on a set of
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

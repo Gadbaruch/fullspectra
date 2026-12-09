@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith."
-    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "600+ textures and pads."
     vs: *peers
 keywords:
@@ -110,3 +110,4 @@ Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith, wh
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).

@@ -23,9 +23,9 @@ last_update_note: "Version 9.1.20.0 on 25 Mar 2026 (adds support for the voice F
 added: 2026-12-08
 differentiators:
   - text: Runs on Windows 11 only; every other tool on this shelf also runs on macOS.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: Has a separate Talk Editor and talk voices for speech, alongside the Song Editor for singing.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
 keywords:
   - k: realistic
     why: "Its deep-learning voices are built to sound like the human singers and speakers they are modelled on."
@@ -125,3 +125,4 @@ Japanese voice-synthesis software whose deep-learning voices sing and speak. In 
 
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Voices: product pages describe CeVIO AI song voices that need the "CeVIO AIソングエディタ" (Song Editor) to sing. Facts from cevio.jp (products, downloads, about and the CeVIO AI user guide), search results for prices and mentions, and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

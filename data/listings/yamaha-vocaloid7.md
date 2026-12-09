@@ -20,11 +20,11 @@ last_update_note: "Released 11 Nov 2026 after a 9 Oct 2026 announcement (search 
 added: 2026-12-08
 differentiators:
   - text: Imports projects from other singing editors, including Synthesizer V (SVP), UTAU (UST), CeVIO (CCS) and VoiSona (TSSLN), plus MIDI and MusicXML.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
   - text: Runs inside Cubase's own Key Editor, and the box includes Cubase AI.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
   - text: Has a free two-track Lite version and still loads voicebanks made for VOCALOID3 to 6.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
 tags: [ai]
 instrument: [voice]
 keywords:
@@ -114,3 +114,4 @@ Yamaha's singing-voice editor: you enter notes and lyrics and a voicebank sings 
 
 ## History
 - 2026-12-08 created and published by agent (batch 5), VOCALOID7 listed in place of the discontinued VOCALOID6; 6 demos checked with YouTube oEmbed; no images (host blocked)
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

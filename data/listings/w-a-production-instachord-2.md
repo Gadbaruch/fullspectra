@@ -27,7 +27,7 @@ keywords:
     why: "Action keys transpose by octave or semitone while you play, and chords switch from one key."
 differentiators:
   - text: "Up to 24 chords sit on single keys, with separate pick keys that strum or riff parts of the current chord and five hold modes."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu, dystopian-waves-krusis]
+    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu, dystopian-waves-krusis]
   - text: "Learns custom chord shapes you play in on a MIDI keyboard, next to 60+ built-in shapes and voicings."
     vs: *peers
   - text: "An AI-GEN button, adapted from W. A. Production's InstaComposer, generates new chord sequences and patterns from the current scale."
@@ -127,3 +127,4 @@ A MIDI chord and strum plug-in that sits in front of any instrument. You set a k
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › MIDI tools: the product page calls it a "chord creator and mini-sequencer" and "MIDI Processor". Facts from waproduction.com (product page incl. update log and requirements), search results (KVR, Rekkerd) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).

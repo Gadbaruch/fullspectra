@@ -22,7 +22,7 @@ last_update_note: "no update found since release"
 added: 2026-12-07
 differentiators:
   - text: "A 20-voice choir celebrating the Black choral tradition, produced by Mervyn Warren."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, voisona, yamaha-vocaloid7]
+    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, voisona, yamaha-vocaloid7]
   - text: "Body-percussion kits for film, pop, jazz and R&B."
     vs: *peers
 keywords:
@@ -124,3 +124,4 @@ A 20-voice choir produced by five-time Grammy winner Mervyn Warren, celebrating 
 - 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

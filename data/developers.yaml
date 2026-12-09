@@ -3255,3 +3255,53 @@ danigb:
   about: "Author of the smplr and Tonal JavaScript music libraries."
   checked: false
   source: https://raw.githubusercontent.com/danigb/smplr/main/README.md
+
+pareidolabs:
+  name: Pareidolabs
+  site: https://www.deflemask.com/
+  kind: indie
+  about: "Makes the DefleMask chiptune tracker; its team is Leonardo Demartino (creator, coder), Darío Génova (designer) and Francisco Demartino (coder)."
+  checked: false
+  source: https://www.deflemask.com/
+
+interval-studios:
+  name: Interval Studios
+  site: https://apps.apple.com/us/developer/interval-studios/id364824624
+  kind: indie
+  about: "App Store seller (Interval Studios Inc) of Thicket; Creative Applications credits the app to Joshue Ott and Morgan Packard."
+  checked: false
+  source: https://apps.apple.com/us/app/thicket-classic/id364824621
+
+bome-software:
+  name: Bome Software
+  site: https://www.bome.com/
+  kind: company
+  based: Germany
+  about: "Makes MIDI Translator Pro, the BomeBox hardware hub, Bome Network and the BMIDI virtual MIDI driver."
+  checked: false
+  source: https://www.bome.com/products/miditranslator
+
+basehead-llc:
+  name: BaseHead LLC
+  site: https://baseheadinc.com/
+  kind: company
+  based: USA
+  about: "Maker of the basehead sound-effects search and library manager, aimed at film, TV and game sound editors."
+  checked: false
+  source: https://baseheadinc.com/
+
+hooktheory:
+  name: Hooktheory
+  site: https://www.hooktheory.com/
+  kind: company
+  about: "Makes Hookpad, TheoryTab, the Hooktheory music-theory books and the game Chord Crush."
+  checked: false
+  source: https://www.hooktheory.com/hookpad-3
+
+heartmula:
+  name: HeartMuLa
+  site: https://github.com/HeartMuLa/heartlib
+  kind: research
+  about: "Open-source song-generation model family from a team led by Dongchao Yang (CUHK), with contributors from Peking University and Scale Global / Ario (arXiv 2601.10547)."
+  checked: false
+  source: https://github.com/HeartMuLa/heartlib

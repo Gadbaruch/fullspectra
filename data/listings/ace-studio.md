@@ -20,13 +20,13 @@ last_update_note: "2.0.7 on 20 Mar 2026 added Video Composer (KVR news via searc
 added: 2026-12-08
 differentiators:
   - text: Besides singers, it plays AI violin, cello, trumpet and saxophone parts from MIDI.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
   - text: Can clone a voice from your own recordings and convert a sung take into another voice.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
   - text: Renders its voices and AI instruments on its servers, so it needs an internet connection while you work.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
   - text: Sold as rent-to-own, monthly or yearly, turning into a lifetime licence after two years.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
+    vs: [dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, voisona, yamaha-vocaloid7, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, orchestral-tools-tallinn]
 tags: [ai]
 instrument: [voice, choir, bowed-strings, brass, woodwind]
 keywords:
@@ -119,3 +119,4 @@ An AI singing workstation: you write a melody as MIDI, type the lyrics and pick 
 ## History
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; no images (SPA)
 - 2026-12-08 differentiator 3 reworded by agent (batch 7) after Emvoice One joined the shelf: Emvoice also renders voices on its servers.
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

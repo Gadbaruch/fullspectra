@@ -27,13 +27,13 @@ keywords:
     why: "Bridge plays previews in your project's key and tempo, and Create mode assembles layered Stacks with AI."
 differentiators:
   - text: "Browses and downloads from the whole Splice Sounds subscription catalogue, rather than organising only samples already on your drive."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
   - text: "Its AI Create mode builds layered Stacks from the samples you're browsing or have licensed, synced with the Splice web and mobile apps."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
   - text: "The free Bridge plugin previews samples in your track's key and tempo before you spend a credit."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
   - text: "Also installs and manages Splice's own plugins, such as Astra, Beatmaker and Rent-to-Own titles."
-    vs: [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
+    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, waves-cosmos-sample-finder]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -125,3 +125,4 @@ Splice's desktop app for Mac and Windows: the place to search, preview and downl
 - 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).

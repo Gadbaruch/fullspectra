@@ -21,7 +21,7 @@ last_update_note: "v0.1.8 (GitHub release, May 2026); XL models Apr 2026; reposi
 added: 2026-12-07
 differentiators:
   - text: "Renders a full song with vocals in seconds on modest GPUs or Apple Silicon."
-    vs: &peers [audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Train a small LoRA on your own songs; MIT licensed."
     vs: *peers
 keywords:
@@ -97,3 +97,4 @@ An open-source song-generation model you can run on your own computer. Give it a
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

@@ -22,7 +22,7 @@ last_update_note: "Last code change-log entry: 27 Aug 2023 (48 kHz and improved 
 added: 2026-12-09
 differentiators:
   - text: "One model family generates sound effects, music and speech from text; its speech checkpoints take a transcript plus a description of the speaker."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
+    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Both the code and the weights are CC BY-NC-SA 4.0, so neither may be used commercially."
     vs: *peers
   - text: "Besides generating from text, it can upsample and inpaint an existing recording (super-resolution inpainting mode)."
@@ -95,3 +95,4 @@ An open research model that generates audio from a text description: sound effec
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Facts from the GitHub README and LICENSE (via raw.githubusercontent.com), the Hugging Face model card and API (licence, checkpoints, dates, Space status), and the arXiv abstract page.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

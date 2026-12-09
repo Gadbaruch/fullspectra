@@ -21,8 +21,8 @@ last_update: "2026-09"
 last_update_note: "VSL changelog: Flow Mode added 28 Sep 2026; bansuri range fix 5 Jun 2024; lower noise floor in the quiet dynamics 20 Feb 2023. Released October 2022 with an introductory offer until 1 Nov 2022 (Rekkerd)."
 added: 2026-12-09
 differentiators:
-  - text: "Nine folk woodwinds instead of orchestral ones: tin whistles, bansuris, dizis, duduks, gajdica, hulusi, koncovka, shakuhachi and zurna, 18 instruments in all."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
+  - text: "Nine folk woodwind families instead of orchestral ones, including dizis, gajdica, koncovka and zurna next to tin whistles, bansuris, duduks, hulusi and shakuhachi: 18 instruments."
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds]
   - text: "Includes playing styles from each tradition, such as bansuri kana bends, dizi gamaka slides, koncovka overtone patterns and recorded repetitions at 120–160 BPM."
     vs: *peers
   - text: "Each instrument family is also sold on its own, from €55 for the gajdica or zurna to €215 for six tin whistles."
@@ -111,3 +111,4 @@ A collection of nine woodwinds from folk and classical traditions outside the or
 
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Winds next to Synchron Woodwinds. Facts from VSL's page API for /products/synchron/world-winds (text, articulation lists, screenshots), the live product page (prices, 9 Dec 2026), VSL's changelog, Rekkerd launch news (5 Oct 2022) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

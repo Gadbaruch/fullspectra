@@ -21,7 +21,7 @@ last_update_note: "2.4.2 on PyPI (3 Apr 2025); repository pushed Oct 2026"
 added: 2026-12-07
 differentiators:
   - text: "Deezer's stem splitter from 2019: two, four or five stems."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, magenta-realtime, musicgen, rave, stable-audio-open, yue]
+    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, stable-audio-open, yue]
   - text: "Lightweight and still behind various apps."
     vs: *peers
 keywords:
@@ -121,3 +121,4 @@ Deezer's open-source stem splitter: give it a finished song and it separates voc
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-07 official logo added (Gad: fix listings with no images)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

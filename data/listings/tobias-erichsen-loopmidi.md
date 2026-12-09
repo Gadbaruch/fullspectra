@@ -26,8 +26,8 @@ keywords:
   - k: real-time
     why: "MIDI passes live from one program to another, e.g. a sequencer driving a synth app."
 differentiators:
-  - text: "Carries MIDI rather than audio: each virtual port it creates shows up as a MIDI input and output in every Windows app."
-    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+  - text: "Carries MIDI unchanged rather than audio: each virtual port it creates shows up as a MIDI input and output in every Windows app."
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "Ports are created and named from a tray app and exist only while it runs, for the signed-in user."
     vs: *peers
   - text: "Free for private, non-commercial use only; commercial use needs the author's permission."
@@ -108,3 +108,4 @@ A free Windows utility that creates virtual MIDI ports, so one program can send 
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Routing: the developer calls it a "virtual loopback MIDI cable" to "interconnect applications on Windows"; first MIDI tool on the shelf. Facts from tobias-erichsen.de (loopMIDI, software, about pages, loopMIDI tag archive) and YouTube oEmbed.
 - 2026-12-09 images added (third-party YouTube frame from theretouchcontrolTV's installation tutorial) (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

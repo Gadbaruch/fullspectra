@@ -21,7 +21,7 @@ last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "A free instrument in which three comb filters generate the sound, with no oscillators."
-    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-and-i-software-metasynth]
   - text: "Won the 2006 KVR Developer Challenge."
     vs: *peers
 tags: [funky-design]
@@ -127,3 +127,4 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - 2026-12-08 differentiators re-checked against new shelf peer `magenta-ddsp-vst` (batch 10b): "The only free instrument here" reworded to "A free instrument in which…", since DDSP-VST is also free (open source); the other still holds; `magenta-ddsp-vst` added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).

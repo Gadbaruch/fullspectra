@@ -26,8 +26,8 @@ keywords:
   - k: experimental
     why: "A young open-source DAW; version 2 is in public alpha."
 differentiators:
-  - text: "Chord tools that suggest progressions from a scale."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja]
+  - text: "Chord tools that suggest progressions from a scale, inside a DAW that hosts LV2, VST, AU and CLAP plug-ins."
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja]
   - text: "Free and open source, with LFO and envelope automation."
     vs: *peers
 tags: [open-source]
@@ -98,3 +98,4 @@ A free, open-source DAW with a conventional timeline, flexible automation (inclu
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
