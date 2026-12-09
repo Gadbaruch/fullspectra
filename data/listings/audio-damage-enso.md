@@ -20,7 +20,7 @@ last_update_note: "Version 1.4.0 shown in the interface"
 added: 2026-12-08
 differentiators:
   - text: "A looper plugin modelled on pedal loopers and tape loops: up to 10 minutes of stereo audio, synced or free."
-    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, algoriddim-djay-pro]
+    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, algoriddim-djay-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper]
   - text: "Play and record heads move independently, each from -4x to +4x, so you can overdub forwards while playing backwards."
     vs: *peers
   - text: "Four sectors, plus tape saturation, filters and chorus in the feedback path so loops age with every pass."
@@ -96,3 +96,4 @@ A looper plugin built like pedal loopers and tape loops: press once to record, a
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Live looping: a looper plugin.
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).

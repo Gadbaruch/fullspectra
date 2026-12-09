@@ -20,7 +20,7 @@ last_update_note: "Update news on Sound On Sound (Feb 2024)"
 added: 2026-12-08
 differentiators:
   - text: "A free player for BFD's multi-mic acoustic kits, with a mixer for each kit piece."
-    vs: &peers [bfd-3, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2]
+    vs: &peers [bfd-3, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "340 grooves you can audition and drag to your DAW."
     vs: *peers
   - text: "Paid BFD expansions load in the same player, so you can grow it one kit at a time."
@@ -103,3 +103,4 @@ A free drum player from the makers of BFD3: multi-mic acoustic kits with a mixer
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum kits: a player for sampled acoustic drum kits.
+- 2026-12-09 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums) after merging main; still hold, `vs` updated (Claude).

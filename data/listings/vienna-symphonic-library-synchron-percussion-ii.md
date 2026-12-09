@@ -22,9 +22,9 @@ last_update_note: "Released July 2020 (Sound On Sound, Dec 2022); no later updat
 added: 2026-12-08
 differentiators:
   - text: Its metals include a 70cm Chinese tam-tam and a four-octave chromatic set of Burmese tuned gongs.
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa]
   - text: Has five octaves of chromatic plate bells and a vibraphone with and without tremolo, both also sampled bowed.
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa]
 keywords:
   - k: realistic
     why: "Orchestral percussion recorded in depth on a scoring stage, with many performance variations per instrument."
@@ -116,3 +116,4 @@ The second orchestral percussion collection from Vienna's Synchron Stage, adding
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Percussion next to Synchron Percussion I: Sound On Sound describes it as "the second Synchron Percussion collection" that "adds new instruments to each category". Facts from Sound On Sound (May 2021 and Dec 2022 reviews), search results of vsl.co.at for current price, and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `orchestral-tools-tom-holkenborgs-percussion` (batch 11b): still true, peers added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).

@@ -30,11 +30,11 @@ keywords:
     why: "Five mic positions, plus small objects such as antique clocks, seed pods and deer hooves."
 differentiators:
   - text: "Includes tempo-synced loop performances by Mickey Hart, Greg Ellis and Chalo Eduardo alongside the single hits."
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa]
   - text: "Built from Mickey Hart's and Remo's private collections: a 12 ft redwood branch, gourd marimba, deer hooves and antique clock shops."
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa]
   - text: "Five mic positions, including a Vintage set of RCA ribbon mics."
-    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+    vs: [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa]
 tags: []
 industry_use: none found
 risk_label: none
@@ -127,3 +127,4 @@ A cinematic percussion library built from the private collections of Grateful De
 ## History
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Real instruments › Percussion because EastWest describes recordings of "drums, woods and metals" from Mickey Hart's and Remo's collections, with "Tempo synced percussion performances played by master percussionists". Facts come from soundsonline.com (product page), Plugin Boutique (price, formats), MusicRadar, Sound On Sound and MusicTech (search results and pages), and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `orchestral-tools-tom-holkenborgs-percussion` (batch 11b): still true, peers added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).

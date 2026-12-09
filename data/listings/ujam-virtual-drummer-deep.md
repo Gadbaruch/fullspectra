@@ -21,9 +21,9 @@ last_update_note: "No version history read; the requirements list macOS 26 Tahoe
 added: 2026-12-08
 differentiators:
   - text: Plays soul and funk drumming in the style of the 1960s and 70s, from 30 styles and 690 patterns triggered by holding keys.
-    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums]
+    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums, bfd-player]
   - text: Its styles share names with UJAM's Virtual Bassist DANDY, so picking the same style in both gives matching bass and drum parts.
-    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums]
+    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums, bfd-player]
 keywords:
   - k: funky
     why: "Built on soul and funk drumming, with styles for groovy genres as well as pop and rock."
@@ -116,3 +116,4 @@ A virtual drummer plug-in for soul and funk: instead of programming hits, you ho
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Drums & percussion › Drum kits: page title "Virtual Drummer DEEP | 60s & 70s Soul & Funk Drums"; it plays recorded acoustic kits ("five distinct drum kits", "up to 60 velocity layers per instrument"). Facts from ujam.com (product page and launch press release), Sound On Sound (May 2021) and YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `meldaproduction-mdrummer` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (bfd-3, steven-slate-drums-ssd-5) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
