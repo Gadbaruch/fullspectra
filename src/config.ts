@@ -30,3 +30,8 @@ export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | un
 //   query:read in the keychain, never in the repo).
 export const POSTHOG_KEY = import.meta.env.PUBLIC_POSTHOG_KEY as string | undefined;
 export const POSTHOG_HOST = (import.meta.env.PUBLIC_POSTHOG_HOST as string | undefined) ?? 'https://eu.i.posthog.com';
+
+// "+ Add a tool" box (src/components/AddTool.astro): Cloudflare Turnstile site key (public by design;
+//   widget "fullspectra-add" in Gad's Cloudflare account; its secret is a Worker secret on the flag relay)
+//   → PUBLIC_TURNSTILE_SITEKEY. The + button shows only when this and PUBLIC_FLAG_ENDPOINT are set.
+export const TURNSTILE_SITEKEY = import.meta.env.PUBLIC_TURNSTILE_SITEKEY as string | undefined;

@@ -23,6 +23,7 @@ const updated = '9 December 2026';
     <ul>
       {WEB3FORMS_KEY && <li><strong>Suggest a tool</strong>: the link, your note and, if you give it, your email are emailed to us through Web3Forms so we can reply.</li>}
       {FLAG_ENDPOINT && <li><strong>Flag a problem</strong> and the <a href="/report/">report page</a>: your message and the page it's about become a private issue in our own GitHub repository so we can fix it. We don't keep an email or your IP address (the IP is checked only to stop spam, for a few minutes, in memory).</li>}
+      {FLAG_ENDPOINT && <li><strong>Add a tool</strong> (the + button): the link you paste, and the name if you type one, become a private issue in our GitHub repository for our listing agent. A Cloudflare Turnstile check stops bots; it doesn't use cookies to track you. To limit spam we keep a scrambled code made from your IP address, which changes every day and is deleted after two days.</li>}
       {KIT_FORM_ID && <li><strong>Newsletter</strong>: your email is stored by Kit, our newsletter provider, only to send you the newsletter. Every email has an unsubscribe link.</li>}
     </ul>
 

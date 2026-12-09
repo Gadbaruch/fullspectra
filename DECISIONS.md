@@ -225,3 +225,11 @@ Gad's notes after testing the branch.
 - `/ai/` explains the MCP connector (address, how to add it, example questions, the 7 tools). It is the connector's documentation link for directory submissions.
 - Every MCP tool is marked read-only, non-destructive and idempotent (the Claude directory needs these hints).
 - The MCP server is in the official MCP Registry as `org.fullspectra/fullspectra` (domain proof in `public/.well-known/mcp-registry-auth`).
+
+## 9 Dec 2026: "+ Add a tool" (Gad)
+- A **+** in the header opens one box: paste a link, done. It replaces nothing (/suggest/ stays for notes).
+- Links go through the flag relay (`/add`) into the private flags repo as `add` issues; the scout task
+  queues them (Gad's own adds score +10, visitors' +2). No email, no form fields beyond the link (and a
+  name when the link is a social post, since the agent doesn't read social platforms).
+- Gad asked for protection against bots and abuse: Turnstile, per-IP burst limit, daily caps per visitor
+  and per site, link checks, honeypot, one issue per link (details in workers/flags/README.md).

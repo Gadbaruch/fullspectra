@@ -7,3 +7,13 @@ workers_dev = true
 
 [vars]
 REPO = "Gadbaruch/fullspectra-flags"
+
+# "+ Add a tool" (src/add.js). Secrets: TURNSTILE_SECRET, CURATOR_KEY, IP_SALT (npx wrangler secret put …).
+[[kv_namespaces]]
+binding = "ADDS"
+id = "0209d250d9b04b1a91fd0b2240ad04c7"
+
+[[ratelimits]]
+name = "ADD_LIMIT"
+namespace_id = "1001"
+simple = { limit = 4, period = 60 }

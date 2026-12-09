@@ -62,6 +62,7 @@ jobs:
           PUBLIC_FLAG_ENDPOINT: ${{ vars.PUBLIC_FLAG_ENDPOINT }}
           PUBLIC_MCP_URL: ${{ vars.PUBLIC_MCP_URL }}
           PUBLIC_POSTHOG_KEY: ${{ vars.PUBLIC_POSTHOG_KEY }}
+          PUBLIC_TURNSTILE_SITEKEY: ${{ vars.PUBLIC_TURNSTILE_SITEKEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
