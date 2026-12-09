@@ -28,6 +28,8 @@ sections:
         why: "Generates and sequences drum grooves on iPad as standalone, AUv3 or AUv3 MIDI FX, with packs that move between iPad and desktop."
       - tool: trambustissimo-tacta-percussion
         why: "A six-voice drum synth and sequencer for iPhone and iPad with parameter locks, song mode and AUv3."
+      - tool: auxdemux-kiseleen
+        why: "A pocket acid sequencer that can drive a TD-3."
   - heading: Hosts, synths and mixing
     picks:
       - tool: kymatica-aum

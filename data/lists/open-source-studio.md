@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
 how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Record and arrange
     picks:
@@ -28,6 +28,8 @@ sections:
         why: "A close model of the Yamaha DX7 that loads original DX7 cartridges and can edit a hardware DX7 or TX7. For 80s FM pianos, bells and basses."
       - tool: the-usual-suspects-jade
         why: "GPL-licensed emulation of Roland's JD-990 that runs the original firmware; you supply the ROM files."
+      - tool: dussek
+        why: "41 modelled pianos, harpsichords and harps with no samples."
   - heading: Effects
     picks:
       - tool: surge-xt-effects

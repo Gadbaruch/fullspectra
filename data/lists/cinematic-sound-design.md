@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Sounds for picture: textures, impacts, ambiences and movement, from real recordings or built from scratch."
 how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. Two are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Recorded source material
     picks:
@@ -30,6 +30,8 @@ sections:
         why: "Made for film, game and TV sound design: spectral warp, pitch and frequency shift and reverb for creature voices, drones and shifted tails."
       - tool: audiothing-noises
         why: "36 banks of noise Hainbach recorded from vintage test gear, tape machines and field experiments, scanned with one big dial and sequenced."
+      - tool: horror-engine
+        why: "Nine modelled horror instruments on one resonant box, free."
   - heading: Clean and place
     picks:
       - tool: waves-x-noise

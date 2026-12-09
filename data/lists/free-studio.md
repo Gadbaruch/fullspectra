@@ -22,6 +22,8 @@ sections:
         why: "Free and open source: a close model of the Yamaha DX7 that loads original DX7 patches, for FM electric pianos, bells and basses."
       - tool: cherry-audio-synthesizer-expander-module
         why: "Free model of Oberheim's 1974 SEM, with its low-pass-to-high-pass multimode filter."
+      - tool: tom-trnk-deimos
+        why: "A clean two-oscillator synth with CLAP on all three systems, free."
   - heading: Sounds
     picks:
       - tool: spitfire-audio-labs

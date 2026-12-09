@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Set the rules, press play and let it keep composing."
 how_picked: "Each one keeps producing music from rules, patterns or a model, not from a finished timeline. They run from tap-and-listen apps to systems you build yourself."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Start free
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "Type a short pattern in the browser and it loops, shifts and evolves. Nothing to install."
       - tool: magenta-realtime
         why: "An AI model that streams music continuously while you steer it with text and audio prompts. More like a band you jam with than a song generator."
+      - tool: melodizer
+        why: "Each step sets the chance of a note, in your key."
   - heading: Apps that compose for you
     picks:
       - tool: bloom

@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
 how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Echoes
     picks:
@@ -38,4 +38,6 @@ sections:
         why: "The MS-20 with its aggressive filters and patch bay: route an LFO to pitch and you have a siren to play into the echoes."
       - tool: eventide-undulator
         why: "The H3000 modulated tremolo with feedback and detuned echoes, for pulsing, swaying throws."
+      - tool: tekit-audio-dubsiren
+        why: "Nine siren shapes with echo and clipping."
 ---

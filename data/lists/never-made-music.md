@@ -18,6 +18,8 @@ sections:
         why: "Drag sound icons onto a line of animated beatboxers and each one loops a part. One version is free in the browser, no music knowledge needed."
       - tool: klevgrand-speldosa
         why: "A music box you play from any keyboard; a few notes already sound like a melody."
+      - tool: goat-choir
+        why: "Pick chords and a claymation goat choir sings them."
   - heading: Learn the basics
     picks:
       - tool: ableton-learning-music

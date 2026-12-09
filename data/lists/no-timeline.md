@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "No left-to-right arrangement. Type it, patch it or loop it, and change it while it plays."
 how_picked: "Each one replaces the timeline with something else: a pattern you write as code, a canvas you patch, or a grid that loops. Most are free and open source, and some run in a browser tab."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Type it
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "The Haskell pattern language much of the algorave scene grew up on: describe rhythms as short patterns, then speed up, reverse or layer them while they play."
       - tool: mercury
         why: "Lines like 'new sample kick time(1/4)' start a part you reshape as it plays. Small and readable, made with beginners and audiences in mind."
+      - tool: signls
+        why: "Signals bounce across a terminal grid and trigger MIDI."
   - heading: Patch it
     picks:
       - tool: bespoke-synth

@@ -20,6 +20,8 @@ sections:
         why: "Scatters any input into grains, with a dice dial beside each control and a 3D view of the grains; also on iPhone and iPad."
       - tool: imaginando-grfx
         why: "Two grain engines with their own delay and reverb, plus freeze; desktop and iPad."
+      - tool: daniel-gergely-emergence
+        why: "Four grain streams with deep modulation and freeze."
   - heading: In delays and reverbs
     picks:
       - tool: unfiltered-audio-silo

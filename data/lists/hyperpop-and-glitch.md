@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Hard-tuned voices, stutters, skips and everything pushed a little too loud."
 how_picked: "Tools that do the obvious-on-purpose moves: robotic and pitched vocals, stutter edits and broken-playback artefacts, blown-out distortion and loudness, and a couple of ways to write it all. Two are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Voices
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Vocoder, talkbox and bitcrushed Compuvox robot voices in one plugin, played from MIDI or following the voice, with a tempo-synced stutter effect after them."
       - tool: minimal-audio-evoke
         why: "Resynthesizes the voice into new characters, from choirs to glassy synthetic leads, with four scale-aware harmonies and hard-tune."
+      - tool: crash-united-klattsch
+        why: "A 1980s-style speech synth that sings what you type."
   - heading: Stutters and skips
     picks:
       - tool: izotope-stutter-edit-2

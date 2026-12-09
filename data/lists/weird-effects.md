@@ -36,12 +36,16 @@ sections:
         why: "Stereo pitch shifters with FM and LFOs. Subtle doubling at one end, unrecognisable at the other."
       - tool: zynaptiq-wormhole
         why: "Chains spectral warping, pitch and frequency shifting and two reverbs, then can morph the result with the dry sound: alien voices and sci-fi drones."
+      - tool: crash-united-funkloch
+        why: "Runs audio through real phone codecs, then breaks the call."
   - heading: Distortion
     picks:
       - tool: izotope-trash
         why: "Blends two of 60 distortion curves, then runs them through 600+ impulse responses. Distortion that also changes the space and body of a sound."
       - tool: newfangled-audio-obliterate
         why: "Free, born from a filter bug: extreme distortions, noise and a tuned reverb between two filters."
+      - tool: plasmatic-cogg
+        why: "One Grind knob makes anything sound metallic."
   - heading: Build your own
     picks:
       - tool: unfiltered-audio-byome
