@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { MCP_URL } from '../config';
+const url = MCP_URL ?? 'https://fullspectra-mcp.jamscreen.workers.dev/mcp';
+const tools = [
+  ['Search music software', 'search_tools', 'Words plus filters: Feels, category, budget (sale prices count), free only, platform, format, level, on sale.'],
+  ['Get one tool', 'get_tool', 'Everything about one tool: price, platforms, formats, Feels, demos, stores and its Fullspectra page.'],
+  ['Find alternatives', 'find_alternatives', 'Similar tools: same shelf first, then the category with shared Feels. Cheaper, free or under a budget.'],
+  ['Compare tools', 'compare_tools', '2 to 5 tools side by side, facts only, no winner.'],
+  ['Current sales', 'current_sales', 'Official sales checked in the last few days, biggest discount first.'],
+  ['List categories', 'list_categories', 'The category tree with counts.'],
+  ['List Feels', 'list_feels', 'The Feels vocabulary (what a tool sounds and feels like) with counts.'],
+];
+const examples = [
+  'Find me free synths like Serum on Fullspectra.',
+  'Granular instruments for iPad under €30?',
+  'Compare Strudel and TidalCycles.',
+  'Which reverbs are on sale right now?',
+  'I make lo-fi hip hop and I’m stuck. What weird tools could get me out of a block?',
+];
+---
+<Base title="Use Fullspectra with AI" description="Connect Fullspectra to Claude, ChatGPT, Cursor and other AI assistants: search music software, find alternatives, compare and check sales from your chat.">
+  <PageHead title="Use Fullspectra with AI" intro="Ask your AI assistant about music software and let it look things up in Fullspectra: free alternatives, tools for your budget and platform, comparisons, current sales. Every answer links back to the listing." />
+  <div class="doc">
+    <h2>Connector address</h2>
+    <div class="addr"><code id="mcp-url">{url}</code><button type="button" class="btn2" data-copy>Copy</button></div>
+    <p class="small">Free, read-only, no sign-in. It speaks the Model Context Protocol (Streamable HTTP).</p>
+
+    <h2>Add it</h2>
+    <ul>
+      <li><strong>Claude</strong> (claude.ai, desktop or mobile): Settings → Connectors → Add custom connector, paste the address. Then turn it on in a chat from the tools menu.</li>
+      <li><strong>Claude Code</strong>: <code>claude mcp add --transport http fullspectra {url}</code></li>
+      <li><strong>ChatGPT</strong>: Settings → Apps and connectors → developer mode → create a connector with the address.</li>
+      <li><strong>Cursor, VS Code and others</strong>: add a remote MCP server with the address in their MCP settings.</li>
+    </ul>
+
+    <h2>Try asking</h2>
+    <ul>{examples.map((e) => <li>“{e}”</li>)}</ul>
+
+    <h2>What it can do</h2>
+    <div class="tools">
+      {tools.map(([t, n, d]) => <div class="tool"><strong>{t}</strong> <code>{n}</code><p>{d}</p></div>)}
+    </div>
+    <p>It only reads our public listings: it can't change anything, buy anything or see your conversation. Prices are checked nightly; the store has the final price. Keywords describe what a tool is like, never how good it is. See <a href="/privacy/">privacy</a>.</p>
+
+    <h2>Without the connector</h2>
+    <p>Assistants that browse the web can read <a href="/llms.txt">llms.txt</a>, the full catalogue as <a href="/llms-full.txt">text</a> or the <a href="/api/listings.json">JSON feed</a>.</p>
+
+    <h2>Help</h2>
+    <p>Something wrong or missing? Tell us on the <a href="/report/">report page</a>.</p>
+  </div>
+  <script>
+    document.querySelector('[data-copy]')?.addEventListener('click', (e) => {
+      const b = e.currentTarget as HTMLButtonElement;
+      navigator.clipboard?.writeText(document.getElementById('mcp-url')!.textContent!.trim()).then(() => { b.textContent = 'Copied'; setTimeout(() => (b.textContent = 'Copy'), 1500); });
+    });
+  </script>
+</Base>
+<style>
+  .doc { max-width: 720px; font-size: 15px; line-height: 1.65; color: var(--text-2b); }
+  .doc h2 { margin: 30px 0 8px; font-size: 18px; font-weight: 400; color: var(--text); }
+  .doc p, .doc ul { margin: 0 0 10px; }
+  .doc ul { padding-left: 20px; }
+  .doc li { margin: 4px 0; overflow-wrap: anywhere; }
+  .doc strong { font-weight: 500; color: var(--text); }
+  .doc code { font-family: var(--mono); font-size: 12.5px; overflow-wrap: anywhere; }
+  .small { font-size: 13px; }
+  .addr { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+  .addr code { padding: 10px 12px; border: 1px solid var(--border-4); border-radius: 8px; color: var(--text); min-width: 0; flex: 1 1 260px; }
+  .addr .btn2 { height: 40px; padding: 0 18px; }
+  .tools { display: grid; gap: 12px; margin-bottom: 14px; }
+  .tool p { margin: 2px 0 0; }
+  .tool code { color: var(--muted-2); }
+</style>

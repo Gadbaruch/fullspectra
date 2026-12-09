@@ -46,6 +46,8 @@ ${tree}
 ## Optional
 - [Suggest a tool](${SITE}/suggest/)
 - [Report a problem](${SITE}/report/)
+- [Use Fullspectra with AI](${SITE}/ai/): how to connect the MCP server
+- [Privacy](${SITE}/privacy/)
 `;
   return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

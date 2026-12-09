@@ -212,3 +212,9 @@ Gad's notes after testing the branch.
 ## 2026-12-08 — New shelf: Utilities › Audio editors (Gad)
 - The agent loop found no home for SpectraLayers-style editors; Gad approved a shelf for waveform and spectral editors (cutting, cleaning, restoring, mastering single recordings).
 - Moved in: Audacity and WaveLab Pro (were in Full DAWs), SpectraLayers Pro (was in Stem separation). Differentiators rewritten against each other; the moved slugs dropped from their old peers' `vs` lists. Listing URLs don't change, so no redirects. iZotope RX and similar editors go here when listed.
+
+## 9 Dec 2026: Privacy page, "Use with AI" page, Claude connector directory
+- `/privacy/` written from what the site really does (PostHog cookieless, Web3Forms, flag relay, Kit if on, the MCP connector, GitHub Pages and Cloudflare hosting). Sections only show for services that are configured. Contact goes through `/report/`; no personal email on the site.
+- `/ai/` explains the MCP connector (address, how to add it, example questions, the 7 tools). It is the connector's documentation link for directory submissions.
+- Every MCP tool is marked read-only, non-destructive and idempotent (the Claude directory needs these hints).
+- The MCP server is in the official MCP Registry as `org.fullspectra/fullspectra` (domain proof in `public/.well-known/mcp-registry-auth`).
