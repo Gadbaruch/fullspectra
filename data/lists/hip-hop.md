@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Sample and chop
     picks:
@@ -32,6 +32,8 @@ sections:
         why: "Console summing for analogue colour. Used on the beat sub-mix of 'All The Stars' and on every beat track of Lil Tecca's 'Ransom' (SOS Inside Track)."
       - tool: altered-labs-8a8
         why: "An 808-inspired drum machine for €9: a kick that stretches into a long boom, drive on every voice."
+      - tool: xln-audio-db-30-drum-butter
+        why: "A drum multi-effect whose Boom module adds a pitched low-end layer, next to compression, saturation and space, all scaled by one Magnitude slider."
   - heading: Where it comes together
     picks:
       - tool: image-line-fl-studio

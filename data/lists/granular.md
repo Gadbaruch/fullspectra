@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Cut sound into tiny grains and rebuild it as clouds, stutters, pads or a new instrument."
 how_picked: "Granular as an effect on any track, inside delays and reverbs, and as an instrument you play. Only tools where the grain engine is a main feature, not a footnote."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: On any track
     picks:
@@ -34,4 +34,6 @@ sections:
         why: "A granular engine next to wavetable, analog, sampling, harmonic and modal ones in the same synth, all under one visual modulation system."
       - tool: ebbandflow-lanes
         why: "Eight sampler lanes with granular engines and recordable movement."
+      - tool: physical-audio-tetrad
+        why: "Physical modelling meets granular: four oscillators each pass through a granulator on their own bus before ringing out through four modelled metal plates."
 ---

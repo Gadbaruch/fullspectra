@@ -3826,8 +3826,9 @@
     "https://www.gearnews.com/uvi-rumble-synths/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "uvi-rumble"
   },
   {
    "name": "Tetrad",
@@ -3840,8 +3841,9 @@
     "https://www.synthtopia.com/content/2025/06/21/new-synth-tetrad-combines-physical-modeling-granular-synthesis/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "physical-audio-tetrad"
   },
   {
    "name": "Iona",
@@ -3854,8 +3856,9 @@
     "https://www.synthtopia.com/content/2025/10/23/air-music-tech-intros-iona-a-faithful-recreation-of-the-roland-sh-101/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "air-music-technology-iona"
   },
   {
    "name": "Pentaphonic",
@@ -3868,8 +3871,9 @@
     "https://www.soundonsound.com/news/cherry-audio-release-pentaphonic"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-pentaphonic"
   },
   {
    "name": "Vox Humana",
@@ -3896,8 +3900,9 @@
     "https://www.gearnews.com/evil-otto-audio-damage-freeware/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audio-damage-evil-otto"
   },
   {
    "name": "XEN FX LAB",
@@ -3924,8 +3929,9 @@
     "https://www.attackmagazine.com/reviews/gear-software/xln-audio-db-30-drum-butter-fry-up-your-drums/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "xln-audio-db-30-drum-butter"
   },
   {
    "name": "Equinox",

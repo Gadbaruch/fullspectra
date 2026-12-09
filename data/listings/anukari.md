@@ -21,7 +21,7 @@ last_update_note: "Version 1.1 released 10 Nov 2026 (download page shows 1.1.4);
 added: 2026-12-08
 differentiators:
   - text: "You build each instrument yourself in a 3D editor from masses, springs, mallets, bows and virtual mics, and watch the structure move as it plays."
-    vs: &peers [baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2]
+    vs: &peers [baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, physical-audio-tetrad]
   - text: "Also an effect: audio input can excite the structures, and 17 kinds of FX (reverb to vocoder) can be wired inside a preset."
     vs: *peers
   - text: "Runs on Linux as standalone, VST3 and LV2, as well as on macOS and Windows."
@@ -149,3 +149,4 @@ A synth and effect built on a real-time 3D physics simulation: you build an inst
 - 2026-12-08 created and published by Claude from the scout queue; filed under Physical modelling: the developer calls it a "3D physical modeling synthesizer" built from masses and springs.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
