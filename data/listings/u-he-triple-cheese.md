@@ -21,7 +21,7 @@ last_update_note: "v1.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "A free instrument in which three comb filters generate the sound, with no oscillators."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth]
   - text: "Won the 2006 KVR Developer Challenge."
     vs: *peers
 tags: [funky-design]
@@ -129,3 +129,4 @@ A free synth with no oscillators, wavetables, FM or analogue-modelled filters: t
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).

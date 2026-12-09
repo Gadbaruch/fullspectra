@@ -20,7 +20,7 @@ last_update_note: "Version 1.0.4 current in Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "Six-operator FM with 32 algorithms shown as a coloured graph, each operator with its own envelope."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Designed for learning: a learning mode, step-by-step FM lessons on the site and a map of every preset to drive through."
     vs: *peers
   - text: "MPE, an arpeggiator with chord help and a step sequencer, plus 1,153 sounds and 29 interface languages."
@@ -91,3 +91,4 @@ A free six-operator FM synth built to make FM approachable. It shows its 32 algo
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM and additive: a six-operator FM synth.
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).

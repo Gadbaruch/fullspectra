@@ -21,7 +21,7 @@ last_update_note: "v1.1.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Five audio modules plus a 16-step beat repeater."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-instant-flanger-mk-ii, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
   - text: "Over 300 presets for rhythmic motion on loops."
     vs: *peers
 keywords:
@@ -128,3 +128,4 @@ A movement effect with five audio modules, a 16-step beat repeater and over 300 
 - 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).

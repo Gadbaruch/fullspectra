@@ -20,11 +20,11 @@ last_update_note: "Next-generation engine with reworked Precise style and lower 
 added: 2026-12-08
 differentiators:
   - text: "Paid per finished master with credits (packs of 1, 5 or 15) or yearly plans of 36 or unlimited masters."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
   - text: "Its controls are three styles (Precise, Organic, Elevating) and two tone options, Presence and Depth, with no loudness target setting."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
   - text: "Masters stay in your library for up to 180 days and can be re-previewed with new settings before you spend a credit."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
 tags: [ai]
 keywords:
   - k: automatic
@@ -139,3 +139,4 @@ Waves' browser-based AI mastering service. You upload a finished stereo mix, the
 - 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).

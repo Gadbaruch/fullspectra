@@ -27,7 +27,7 @@ keywords:
     why: "Imitates a phaser by carving the spectrum instead of shifting phase, with Blur and large block sizes for smeared sound design."
 differentiators:
   - text: "Phases in the frequency domain: it cuts 512 to 8192 notches into the spectrum's magnitudes instead of using all-pass stages or delays."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
+    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, eventide-instant-flanger-mk-ii, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, eventide-instant-phaser-mk-ii, eventide-tricerachorus, sinevibes-switch]
   - text: "The only tool on this shelf with Linux builds, and the only one available as CLAP."
     vs: *peers
   - text: "A Blur control and block sizes up to 8192 smear the sound, so it doubles as a spectral sound-design effect; expect latency."
@@ -123,3 +123,4 @@ A spectral phaser plugin. Instead of shifting phase, it cuts between 512 and 819
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Modulation: CRQL sells it as "the frequency domain phaser". Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peers `eventide-instant-phaser-mk-ii`, `eventide-tricerachorus`, `sinevibes-switch` after merging main: still hold, `vs` updated (Claude).

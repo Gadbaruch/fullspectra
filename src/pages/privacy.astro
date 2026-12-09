@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { KIT_FORM_ID, WEB3FORMS_KEY, FLAG_ENDPOINT, POSTHOG_KEY } from '../config';
+const updated = '9 December 2026';
+---
+<Base title="Privacy" description="What Fullspectra collects (very little), why, and how to reach us.">
+  <PageHead title="Privacy" intro={`Fullspectra is a guide to music software. You don't need an account and we don't sell anything, so we collect very little. Last updated ${updated}.`} />
+  <div class="doc">
+    <h2>The short version</h2>
+    <ul>
+      <li>No accounts, no ads, no cookies that track you.</li>
+      <li>We never sell or share personal data.</li>
+      <li>Things you type into a form go only where that form says.</li>
+    </ul>
+
+    {POSTHOG_KEY && (<>
+      <h2>Visitor statistics</h2>
+      <p>We count visits with PostHog (EU servers) in cookieless mode: nothing is stored in your browser. (If you'd rather not be counted at all, open any page with <code>?notrack=1</code> at the end of the address; your browser then keeps just that choice.) We see which pages are viewed, which links to developers and stores are clicked, rough country and device type. No session recordings. Your IP address is only used to make an anonymous daily code that can't be traced back to you, and it isn't stored.</p>
+    </>)}
+
+    <h2>Forms</h2>
+    <ul>
+      {WEB3FORMS_KEY && <li><strong>Suggest a tool</strong>: the link, your note and, if you give it, your email are emailed to us through Web3Forms so we can reply.</li>}
+      {FLAG_ENDPOINT && <li><strong>Flag a problem</strong> and the <a href="/report/">report page</a>: your message and the page it's about become a private issue in our own GitHub repository so we can fix it. We don't keep an email or your IP address (the IP is checked only to stop spam, for a few minutes, in memory).</li>}
+      {FLAG_ENDPOINT && <li><strong>Add a tool</strong> (the + button): the link you paste, and the name if you type one, become a private issue in our GitHub repository for our listing agent. A Cloudflare Turnstile check stops bots; it doesn't use cookies to track you. To limit spam we keep a scrambled code made from your IP address, which changes every day and is deleted after two days.</li>}
+      {KIT_FORM_ID && <li><strong>Newsletter</strong>: your email is stored by Kit, our newsletter provider, only to send you the newsletter. Every email has an unsubscribe link.</li>}
+    </ul>
+
+    <h2>AI assistants (MCP connector)</h2>
+    <p>Our <a href="/ai/">connector for AI assistants</a> is read-only and needs no sign-in. It receives only what the assistant sends to look things up, such as search words, a tool name or a budget, and answers from our public listings. We don't store these requests or link them to anyone. It doesn't receive your conversation, your name or anything from your account.</p>
+
+    <h2>Hosting and third parties</h2>
+    <ul>
+      <li>The site is hosted on GitHub Pages; the connector and the flag relay run on Cloudflare. Like any host, they may keep short technical logs (such as IP addresses) for security.</li>
+      <li>Fonts and images are served from our own site.</li>
+      <li>Videos come from YouTube's privacy-enhanced mode and load only when you press play.</li>
+      <li>Links to developers and stores take you to their sites, which have their own privacy policies.</li>
+    </ul>
+
+    <h2>Your rights</h2>
+    <p>Under the GDPR you can ask what we hold about you, and ask us to correct or delete it. Developers can ask us to change or remove a listing or an image. Write to us through the <a href="/report/">report page</a> and we'll act on it.</p>
+
+    <h2>Who we are</h2>
+    <p>Fullspectra is an independent project run from Milan, Italy. We may update this page; the date at the top shows the last change.</p>
+  </div>
+</Base>
+<style>
+  .doc { max-width: 720px; font-size: 15px; line-height: 1.65; color: var(--text-2b); }
+  .doc h2 { margin: 30px 0 8px; font-size: 18px; font-weight: 400; color: var(--text); }
+  .doc p, .doc ul { margin: 0 0 10px; }
+  .doc ul { padding-left: 20px; }
+  .doc li { margin: 4px 0; }
+  .doc strong { font-weight: 500; color: var(--text); }
+</style>

@@ -113,3 +113,5 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. Essentials $59 read on gigperformer.com/gig-performer-essentials 8 Dec 2026.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).

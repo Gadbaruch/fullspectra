@@ -21,7 +21,7 @@ last_update_note: "v1.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the 1986 Sequential Prophet-VS: four digital waveforms mixed with a joystick."
-    vs: &peers [arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth]
+    vs: &peers [arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth]
   - text: "Over 450 waveforms and loopable envelopes."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ A recreation of the Sequential Prophet-VS vector synth, mixing four digital wave
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).

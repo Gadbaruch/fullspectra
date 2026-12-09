@@ -2,6 +2,13 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-09 — First exception to the add-on rule: OFFSCRIPT Plugin Viewer
+Gad: "its a utility, we should have it" about OFFSCRIPT Plugin Viewer, a Max for Live device that hosts VST plugins inside Live's device view.
+- **Listed** as `offscript-plugin-viewer`, first under Workstations › Plugin hosts, then moved the same day to Utilities › Routing at Gad's request ("move it to utilities").
+- **New format value `Max for Live`** in `FORMATS` (content config + filter core). Like `Library`, the Format filter only offers it on shelves that have one.
+- **Scope:** an exception for this product only; the single-host rule stands for everything else (packs, factory devices, other M4L devices, Kontakt libraries). Further exceptions only from Gad.
+- *Undo:* delete the listing and its images, remove `Max for Live` from both `FORMATS` lists and the ShelfList filter line.
+
 ## 2026-12-07 — Empty-shelves batch approved
 Gad approved 12 listings that fill empty or thin shelves (Stem separation, Winds, Music games, Physical modelling, Granular, Drum synths, MIDI tools, Routing), keeping Claude's defaults:
 - **Ultimate Vocal Remover** keeps `risk_label: none` although its Mac build isn't notarized (a known open-source project, not an unknown developer).
@@ -219,3 +226,17 @@ Gad's notes after testing the branch.
 ## 2026-12-08 — New shelf: Utilities › Audio editors (Gad)
 - The agent loop found no home for SpectraLayers-style editors; Gad approved a shelf for waveform and spectral editors (cutting, cleaning, restoring, mastering single recordings).
 - Moved in: Audacity and WaveLab Pro (were in Full DAWs), SpectraLayers Pro (was in Stem separation). Differentiators rewritten against each other; the moved slugs dropped from their old peers' `vs` lists. Listing URLs don't change, so no redirects. iZotope RX and similar editors go here when listed.
+
+## 9 Dec 2026: Privacy page, "Use with AI" page, Claude connector directory
+- `/privacy/` written from what the site really does (PostHog cookieless, Web3Forms, flag relay, Kit if on, the MCP connector, GitHub Pages and Cloudflare hosting). Sections only show for services that are configured. Contact goes through `/report/`; no personal email on the site.
+- `/ai/` explains the MCP connector (address, how to add it, example questions, the 7 tools). It is the connector's documentation link for directory submissions.
+- Every MCP tool is marked read-only, non-destructive and idempotent (the Claude directory needs these hints).
+- The MCP server is in the official MCP Registry as `org.fullspectra/fullspectra` (domain proof in `public/.well-known/mcp-registry-auth`).
+
+## 9 Dec 2026: "+ Add a tool" (Gad)
+- A **+** in the header opens one box: paste a link, done. It replaces nothing (/suggest/ stays for notes).
+- Links go through the flag relay (`/add`) into the private flags repo as `add` issues; the scout task
+  queues them (Gad's own adds score +10, visitors' +2). No email, no form fields beyond the link (and a
+  name when the link is a social post, since the agent doesn't read social platforms).
+- Gad asked for protection against bots and abuse: Turnstile, per-IP burst limit, daily caps per visitor
+  and per site, link checks, honeypot, one issue per link (details in workers/flags/README.md).

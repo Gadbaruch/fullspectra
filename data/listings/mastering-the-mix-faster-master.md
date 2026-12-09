@@ -30,7 +30,7 @@ keywords:
     why: "Reviewed as relatively light on CPU."
 differentiators:
   - text: "A DAW plug-in (VST3, AU, AAX) that analyses your loudest section and offers 10 matched presets to flip through, from a library of 166 genre presets."
-    vs: &peers [brainworx-bx-mastering-studio, ik-multimedia-master-match, izotope-ozone, bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, sonible-smart-limit]
+    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, landr-mastering-plugin-pro, masterchannel, matchering, musik-hack-master-plan-2, sonible-smart-limit, waves-online-mastering]
   - text: "Co-created with David Guetta and Nicky Romero; their names sit on the interface."
     vs: *peers
   - text: "Stereo width set in four fixed bands, and any module can be locked while you audition other presets."
@@ -180,3 +180,4 @@ A mastering plug-in that sits last on your master bus: you play the loudest part
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-ozone); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (landr-mastering-plugin-pro); still hold, `vs` updated (Claude).

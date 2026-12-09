@@ -220,3 +220,22 @@ export async function getDevelopers(listings: Listing[]): Promise<Map<string, De
   return m;
 }
 let devWarned = false;
+
+/** Meta-description length: cut at the last sentence end, else the last word, within `max` characters. */
+export function clipText(s: string, max = 158): string {
+  const t = s.replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const sentence = cut.lastIndexOf('. ');
+  if (sentence > max * 0.6) return cut.slice(0, sentence + 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:—–-]$/, '') + '…';
+}
+
+/** Search title for a tool: "Arcade by Output · Samplers", shortened to fit about 60 characters with the site name. */
+export function toolTitle(name: string, developer: string, node?: string): string {
+  const dev = developer.trim();
+  const byDev = !dev || name.toLowerCase().startsWith(dev.toLowerCase()) || dev.toLowerCase() === name.toLowerCase() ? name : `${name} by ${dev}`;
+  const room = 60 - ' · Fullspectra'.length;
+  for (const t of [node && `${byDev} · ${node}`, byDev, name]) if (t && t.length <= room) return t;
+  return name;
+}

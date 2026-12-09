@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Plays 36 banks of noise recorded by Hainbach from vintage test gear, tape machines, synths and field recordings."
-    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese]
   - text: "A large central dial scans through each bank, with an 8-step sequencer to turn noises into rhythms."
     vs: *peers
   - text: "Runs on Linux and iOS as well as Mac and Windows, as VST3, AU, AAX, CLAP and AUv3 plug-ins."
@@ -104,3 +104,4 @@ An experimental instrument made with composer Hainbach, built from hundreds of h
 - 2026-12-08 differentiators re-checked against new shelf peers (magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, u-and-i-software-metasynth) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).

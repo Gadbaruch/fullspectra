@@ -303,7 +303,7 @@ const filterProps = {
   level: { type: 'array', items: { type: 'string', enum: ['beginner', 'intermediate', 'advanced', 'expert'] }, description: 'Skill levels to include.' },
 } as const;
 
-const RO = { readOnlyHint: true, openWorldHint: false };
+const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
 export const TOOLS = [
   {

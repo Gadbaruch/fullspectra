@@ -102,3 +102,5 @@ A plugin host for layering and performing with the sounds you already own. It im
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Plugin hosts: a host for layering and playing plugins.
 - 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).

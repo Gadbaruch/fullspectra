@@ -29,7 +29,7 @@ keywords:
     why: "DJ mode runs two decks of full songs through the engine bar by bar, on the beat."
 differentiators:
   - text: "Encodes your own samples into a Stable Audio 3 model's latent space and lets you morph, push and effect them there before decoding, all on your own GPU."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate]
   - text: "Trainable 'directions': give it two folders of your own samples and it learns a new path between them to use like the built-in ones."
     vs: *peers
   - text: "A DJ mode that streams two full tracks through the model bar by bar, keeping the original underneath."
@@ -108,3 +108,4 @@ A neural resampler: an instrument and effect that takes any sound into the laten
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "neural resampler", "an instrument that takes sounds into a neural latent space". Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).

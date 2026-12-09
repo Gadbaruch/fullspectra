@@ -27,7 +27,7 @@ keywords:
     why: "A desktop app with a short path from file to master."
 differentiators:
   - text: "A standalone desktop mastering app with no DAW needed."
-    vs: &peers [adptr-metric-ab, bandlab-mastering, brainworx-bx-meter, emastered, fugue-machine-rubato, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, output-co-producer, sonible-smart-limit, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-immersive-wrapper, waves-key-detector, waves-online-mastering, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+    vs: &peers [adptr-metric-ab, bandlab-mastering, brainworx-bx-meter, emastered, fugue-machine-rubato, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, landr-mastering-plugin-pro, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, output-co-producer, sonible-smart-limit, sononym, stochas, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-immersive-wrapper, waves-key-detector, waves-online-mastering, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
   - text: "Uses the machine-guided process from Brainworx's mastering.studio service."
     vs: *peers
 tags: []
@@ -134,3 +134,4 @@ A standalone desktop mastering app (no DAW needed) that uses the machine-guided 
 - 2026-12-08 differentiators re-checked against new shelf peers ik-multimedia-master-match and mastering-the-mix-faster-master (agent loop): both are DAW plug-ins, so both claims still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-ozone); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (landr-mastering-plugin-pro); still hold, `vs` updated (Claude).

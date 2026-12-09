@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "No theory and no gear needed, and most of it is free. Make something tonight."
 how_picked: "Everything here works for someone who has never touched a music app. Most are free, most run in a browser or on the phone you already have, and the order goes from playing around, to learning the basics, to finishing a whole track."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Just play
     picks:
@@ -14,8 +14,8 @@ sections:
         why: "Tap the screen and every touch becomes a note that echoes and fades. It can't sound wrong, which is the point."
       - tool: jambl
         why: "Tap and swipe to build beats from ready-made sound packs in many styles. Feels like a game, sounds like a track."
-      - tool: crow-hill-gum
-        why: "A free plugin rebuilding the General MIDI instruments, one bank at a time."
+      - tool: so-far-so-good-incredibox
+        why: "Drag sound icons onto a line of animated beatboxers and each one loops a part. One version is free in the browser, no music knowledge needed."
       - tool: klevgrand-speldosa
         why: "A music box you play from any keyboard; a few notes already sound like a melody."
   - heading: Learn the basics

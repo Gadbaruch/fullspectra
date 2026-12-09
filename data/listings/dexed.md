@@ -22,7 +22,7 @@ last_update_note: "v1.1.1, 27 Nov 2026 (GitHub Releases); v1.1.0 (Oct 2026) rewr
 added: 2026-12-08
 differentiators:
   - text: "The only free, open-source synth on this shelf, and the only one that runs on Linux."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
     vs: *peers
   - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
@@ -160,3 +160,4 @@ A free, open-source FM synth closely modelled on the Yamaha DX7, with six operat
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).

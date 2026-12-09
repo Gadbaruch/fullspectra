@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Removes low-level crackle and surface noise from records."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-noise, waves-z-noise, zplane-peel]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "A restoration tool rather than a creative effect."
     vs: *peers
 keywords:
@@ -106,3 +106,4 @@ Removes low-level crackles and surface noise from vinyl and damaged recordings u
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).

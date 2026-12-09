@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Turns mono plugins from any brand into multichannel immersive processors."
-    vs: &peers [adptr-metric-ab, audinate-dante-virtual-soundcard, bome-midi-translator-pro, brainworx-bx-mastering-studio, brainworx-bx-meter, existential-audio-blackhole, fugue-machine-rubato, jack-audio-connection-kit, output-co-producer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, sononym, stochas, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
+    vs: &peers [adptr-metric-ab, audinate-dante-virtual-soundcard, bome-midi-translator-pro, brainworx-bx-mastering-studio, brainworx-bx-meter, existential-audio-blackhole, fugue-machine-rubato, jack-audio-connection-kit, offscript-plugin-viewer, output-co-producer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, sononym, stochas, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, xfer-cthulhu]
   - text: "Made for object-based and multichannel immersive mixes."
     vs: *peers
 keywords:
@@ -118,3 +118,5 @@ Turns mono plugins by Waves and other brands into multichannel immersive process
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (vb-audio-voicemeeter); still hold, `vs` updated (Claude).

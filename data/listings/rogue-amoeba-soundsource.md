@@ -27,7 +27,7 @@ keywords:
     why: "One compact panel: system devices on top, the apps playing sound below, each with a slider, output menu and FX."
 differentiators:
   - text: "Sets volume, output device and effects per app from the Mac menu bar, without creating virtual devices or cables."
-    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Streams any single app's audio to one or more AirPlay devices, such as HomePods, Apple TVs and Sonos speakers, in sync."
     vs: *peers
   - text: "Adds a 10-band EQ, Audio Unit plugins and effects such as Magic Boost to any app or to the whole system output."
@@ -152,3 +152,4 @@ A Mac menu bar utility for controlling audio per app. You can set each app's vol
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

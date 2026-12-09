@@ -20,7 +20,7 @@ last_update_note: "3D version (v1.5.1) released 4 Dec 2026; WideEngine first lau
 added: 2026-12-09
 differentiators:
   - text: "Its interface is a 3D model of a hardware unit you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
-    vs: &peers [auburn-sounds-panagement-2, cableguys-panshaper, brainworx-bx-stereomaker, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-b360-ambisonics-encoder, waves-abbey-road-studio-3, waves-abbey-road-reel-adt, waves-center, waves-cla-nx, waves-brauer-motion, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-virtual-mix-room, waves-nx-ocean-way-nashville, waves-s1-stereo-imager, waves-ps22-stereo-maker, waves-um225-um226, xfer-dimension-expander]
+    vs: &peers [auburn-sounds-panagement-2, cableguys-panshaper, brainworx-bx-stereomaker, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-b360-ambisonics-encoder, waves-abbey-road-studio-3, waves-abbey-road-reel-adt, waves-center, waves-cla-nx, waves-brauer-motion, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-virtual-mix-room, waves-nx-ocean-way-nashville, waves-s1-stereo-imager, waves-ps22-stereo-maker, waves-um225-um226, xfer-dimension-expander, polyverse-wider]
   - text: "Five bands, each with its own pan, Haas delay and detune, and a switch to process the whole band or only its Side signal."
     vs: *peers
   - text: "An Advanced Spatial section mixes asymmetric harmonics, comb filtering, micro reflections and phase decorrelation from four simple controls."
@@ -132,3 +132,4 @@ A five-band stereo imager for Windows whose controls sit on a 3D model of a hard
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue; filed under Stereo imaging: developer page title "Five-Band Stereo Imager VST3 for Windows" and description of shaping stereo width by frequency.
+- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).

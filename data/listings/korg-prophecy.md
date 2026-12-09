@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "The only hardware recreation on this shelf: KORG's own model of its 1995 Prophecy and its MOSS engine, with five of the seven original oscillator types."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
+    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: "Brass, reed and plucked-string models sit beside analog-style, VPM, cross/ring/sync and comb-filtered noise oscillators."
     vs: *peers
   - text: "Each oscillator can pass through a CLIP or RESO wave shaper blended with the dry signal, plus amp feedback."
@@ -127,3 +127,5 @@ KORG's software recreation of the Prophecy, its 1995 solo synth built on the MOS
 - 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).

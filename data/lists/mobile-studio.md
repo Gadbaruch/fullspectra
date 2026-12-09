@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Record, sample, sequence and mix on the device in your pocket, with real DAWs, hosts and plugins."
 how_picked: "Tools that run natively on iPad or phone and go beyond toys: multitrack recording, plugin hosting, sampling and mixing. Four of them also run on Android."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Record and arrange
     picks:
@@ -38,4 +38,6 @@ sections:
         why: "A Eurorack-style modular grown from VCV Rack's code, with 700+ modules, tuned to run big patches on iPad and iPhone."
       - tool: fabfilter-pro-q
         why: "Up to 24 EQ bands with dynamic modes, drawn on a large spectrum display, and it runs as an AUv3 on iPad as well as on desktop."
+      - tool: sugar-bytes-aparillo
+        why: "A cinematic FM synth on iPad as an AUv3, with the Orbiter morphing the whole sound in one gesture."
 ---

@@ -1,3 +1,5 @@
+import { handleAdd } from './add.js';
+
 // Fullspectra flag relay: receives flags from the site and files them as GitHub issues in a
 // private repo (env.REPO), so the daily Claude run can read and close them. The GitHub token
 // (env.GITHUB_TOKEN, a fine-grained token with Issues read/write on that repo only) never
@@ -38,10 +40,19 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     if (req.method !== 'POST') return json({ success: false, error: 'POST only' }, 405);
     if (!allowed) return json({ success: false, error: 'origin' }, 403);
+    if (Number(req.headers.get('Content-Length') ?? 0) > 8000) return json({ success: false, error: 'size' }, 413);
 
     let b;
     try { b = await req.json(); } catch { return json({ success: false, error: 'json' }, 400); }
+    if (!b || typeof b !== 'object') return json({ success: false, error: 'json' }, 400);
     if (b.botcheck) return json({ success: true }); // honeypot: pretend it worked
+
+    const gh = (path, init = {}) => fetch(`https://api.github.com/repos/${env.REPO}${path}`, {
+      ...init,
+      headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'fullspectra-flag-relay', 'X-GitHub-Api-Version': '2022-11-28', ...(init.body ? { 'Content-Type': 'application/json' } : {}) },
+    });
+
+    if (new URL(req.url).pathname === '/add') return handleAdd(b, req, env, json, gh);
 
     const slug = clean(b.slug, 80);
     const reason = clean(b.reason, 20);
@@ -52,11 +63,6 @@ export default {
     if (!REASONS.includes(reason)) return json({ success: false, error: 'reason' }, 400);
     if (!slug && !details) return json({ success: false, error: 'empty' }, 400);
     if (limited(req.headers.get('CF-Connecting-IP') ?? 'x')) return json({ success: false, error: 'rate' }, 429);
-
-    const gh = (path, init = {}) => fetch(`https://api.github.com/repos/${env.REPO}${path}`, {
-      ...init,
-      headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'fullspectra-flag-relay', 'X-GitHub-Api-Version': '2022-11-28', ...(init.body ? { 'Content-Type': 'application/json' } : {}) },
-    });
 
     const when = new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
     const target = slug || 'site';

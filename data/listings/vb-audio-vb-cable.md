@@ -29,11 +29,11 @@ keywords:
     why: "Passes audio between apps live, for streaming, calls and recording."
 differentiators:
   - text: "Installs a single virtual audio cable as a system driver with no app to run: CABLE Input forwards everything to CABLE Output."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Free to use on both Windows and macOS, with a pay-what-you-like licence."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Up to four more cables (A+B and C+D) come with a donation, to link more apps at once."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -136,3 +136,4 @@ A free virtual audio cable for Windows and Mac. It installs as a sound driver th
 - 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

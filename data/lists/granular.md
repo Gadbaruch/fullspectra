@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Cut sound into tiny grains and rebuild it as clouds, stutters, pads or a new instrument."
 how_picked: "Granular as an effect on any track, inside delays and reverbs, and as an instrument you play. Only tools where the grain engine is a main feature, not a footnote."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: On any track
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine chops the audio into snapshots and replays them to match."
       - tool: minimal-audio-lucid
         why: "Rebuilds any sound grain by grain while retuning every grain to your scale and keeping it locked to the DAW grid, so the textures stay in key and in time."
+      - tool: bleass-granulizer
+        why: "Scatters any input into grains, with a dice dial beside each control and a 3D view of the grains; also on iPhone and iPad."
   - heading: In delays and reverbs
     picks:
       - tool: unfiltered-audio-silo
@@ -34,4 +36,6 @@ sections:
         why: "A granular engine next to wavetable, analog, sampling, harmonic and modal ones in the same synth, all under one visual modulation system."
       - tool: ebbandflow-lanes
         why: "Eight sampler lanes with granular engines and recordable movement."
+      - tool: physical-audio-tetrad
+        why: "Physical modelling meets granular: four oscillators each pass through a granulator on their own bus before ringing out through four modelled metal plates."
 ---

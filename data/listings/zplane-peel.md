@@ -21,7 +21,7 @@ last_update_note: "Release year shown; the demo is version 1.1.3, whose date was
 added: 2026-12-08
 differentiators:
   - text: "Shows a stereo recording as a map of frequency against left-right position, and you select a sound by drawing a box around it."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise]
   - text: "Solos, mutes or inverts the selection, and can send it to a second output so one part of a mix gets its own effects."
     vs: *peers
   - text: "Grew out of the Focus EQ in zplane's song-learning app deCoda, for pulling one instrument out of a finished mix."
@@ -107,3 +107,4 @@ A spectral and stereo isolation plugin from zplane. It draws a stereo recording 
 ## History
 - 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Spectral & granular: zplane's page calls it "flexible spectral and spatial isolation". Not a duplicate of PEEL STEMS: zplane sells both as separate products.
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).

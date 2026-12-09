@@ -23,7 +23,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "A five-player string group from Abbey Road's Studio Two, recorded by Sam Okell."
-    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Modern and vintage mixes for pop and band records."
     vs: *peers
 keywords:
@@ -140,3 +140,4 @@ A five-player string group recorded in Abbey Road’s Studio Two by engineer Sam
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.
 - 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); still hold, `vs` updated (Claude, agent loop).

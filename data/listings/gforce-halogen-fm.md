@@ -20,7 +20,7 @@ last_update_note: "Released June 2025 (CDM, Gearnews, MusicRadar); later version
 added: 2026-12-08
 differentiators:
   - text: "Four-operator FM modelled on a lesser-known Japanese FM synth, with its own tonal character."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "A Spark button generates new patches, with a per-parameter chance setting for how much changes."
     vs: *peers
   - text: "Five macro knobs (Timbre, Modulation, two envelopes, FX) for shaping sounds without FM programming; poly aftertouch and pitch bend."
@@ -104,3 +104,4 @@ A four-operator FM synth from GForce built to make FM easy. A Spark button gener
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).

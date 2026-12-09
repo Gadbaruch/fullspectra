@@ -20,13 +20,13 @@ last_update_note: "Version 1.0 left Early Access on 6 Dec 2025 (Steam release da
 added: 2026-12-08
 differentiators:
   - text: "Played with one button: you hit space on the seventh beat of each bar while the game throws swing, polyrhythms and odd meters at you."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
   - text: "Has a Linux version (via Steam), which most games on this shelf don't."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, osu, rocksmith-plus, rytmos, trombone-champ, yousician, so-far-so-good-incredibox]
 keywords:
   - k: playful
     why: "A story game about curing patients by keeping their heartbeat in rhythm."
@@ -145,3 +145,4 @@ A rhythm game in which you cure hospital patients by pressing one button on the 
 - 2026-12-08 differentiators re-checked against new shelf peer Audiosurf 2 (batch 11), slug added to vs (Claude). Differentiator 4 reworded: Audiosurf 2 also runs on Linux via Steam, so "The only game on this shelf with a Linux version (via Steam)." → "Has a Linux version (via Steam), which most games on this shelf don't."
 - 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).

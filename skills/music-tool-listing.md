@@ -103,7 +103,7 @@ Set the **risk label** to `use at your own risk` for unsigned or unknown-develop
 - **Out of scope: single-host add-ons.** Never list anything that only works inside one specific product: its factory instruments and effects (Live's Operator, Wavetable, Roar…; Logic's Alchemy…), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries and other content tied to one player, presets and sample packs. Also out: hardware firmware.
   - **Test:** can someone use it without one particular product (standalone app, web tool, or plug-in in any standard host)? If not, it's an add-on.
   - **Instead:** list the host (Live, Max, Reaktor, Kontakt, VCV Rack) and add links on the host's listing to its add-on platforms and stores (e.g. Ableton Live → Max for Live, Packs, Extensions). Tell the curator what you skipped.
-  - Don't make exceptions on your own; only Gad can, and none currently stand.
+  - Don't make exceptions on your own; only Gad can. Standing exceptions: OFFSCRIPT Plugin Viewer (9 Dec 2026, see DECISIONS.md).
 - **Platforms:** macOS, Windows, Linux, iOS/iPadOS, Android, Web, VR.
 - **Formats:** VST3, VST2, AU, AUv3, AAX, CLAP, LV2, standalone, web app. Leave empty if not applicable.
 - **Price model:** free, paid (with price), freemium, subscription, open source.

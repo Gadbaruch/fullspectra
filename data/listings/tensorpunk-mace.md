@@ -27,7 +27,7 @@ keywords:
     why: "Generates one-shots and loops up to 11 seconds, synced to the host tempo with a beat grid for setting loop points."
 differentiators:
   - text: "Generates new one-shots and loops from typed prompts with Stable Audio Open, running locally on your GPU inside the DAW."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate]
   - text: "A 16-cell grid where each cell generates, plays and can be locked or regenerated on its own, then dragged onto the DAW timeline."
     vs: *peers
   - text: "Needs a capable machine: 16 GB of RAM at least, and Apple Silicon on Mac; a CPU-only fallback works slowly."
@@ -121,3 +121,4 @@ A generative sampler plugin. You describe a sound in words, set format, length, 
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "Generative Diffusion Sampler" and "our first generative instrument". Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).

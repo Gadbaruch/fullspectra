@@ -35,7 +35,7 @@ for (const i of items) {
 const usedInst = new Set(items.flatMap((i) => i.data.instrument));
 const instOptions = mode !== 'cards' ? INSTRUMENTS.filter((v) => usedInst.has(v)) : [];
 const devs = [...devMap].map(([slug, v]) => ({ slug, ...v })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
-const fmtOptions = FORMATS.filter((f) => f !== 'Library' || usedFmt.has('Library'));
+const fmtOptions = FORMATS.filter((f) => (f !== 'Library' && f !== 'Max for Live') || usedFmt.has(f));
 const showFormat = items.length === 0 || items.some((i) => i.data.formats.some((f) => f !== 'Library'));
 
 const pct = (i: number, n: number) => `${((i / (n - 1)) * 100).toFixed(3)}%`;

@@ -12,7 +12,7 @@ export const CURRENT_SCHEMA = 13;
 const PROD = process.env.FS_ENV === 'production';
 
 export const PLATFORMS = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web', 'VR'] as const;
-export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Library'] as const;
+export const FORMATS = ['VST3', 'AU', 'AAX', 'CLAP', 'AUv3', 'LV2', 'Standalone', 'Max for Live', 'Library'] as const;
 export const LEVELS = ['beginner', 'intermediate', 'advanced', 'expert'] as const;
 /** Cross-category tags (filter values). Some are also derived: see tagsOf() in lib/listings.ts. */
 export { TAGS } from './lib/filter-core';

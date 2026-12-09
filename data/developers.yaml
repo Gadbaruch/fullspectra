@@ -3490,3 +3490,19 @@ sonible:
   about: "Makes the smart: range of AI-assisted mixing plug-ins (EQ, compression, limiting, reverb, gating, de-essing)."
   checked: false
   source: https://www.sonible.com/smartlimit/
+zynaptiq:
+  name: Zynaptiq
+  site: https://www.zynaptiq.com/
+  kind: company
+  about: German maker of AI-driven and spectral audio processors, including UNFILTER, PITCHMAP, ADAPTIVERB and ORANGE VOCODER.
+  checked: false
+  source: https://www.zynaptiq.com/
+
+devious-machines:
+  name: Devious Machines
+  site: https://www.deviousmachines.com/
+  kind: indie
+  about: UK maker of creative effect plugins, including Duck, Texture, Infiltrator and Multiband X6.
+  checked: false
+  source: https://www.deviousmachines.com/
+

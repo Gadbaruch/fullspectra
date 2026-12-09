@@ -27,7 +27,7 @@ keywords:
     why: "The character's life plays out in clay animation, then its face opens up to show the vocal tract while it sings."
 differentiators:
   - text: "Models a voice rather than an instrument: lungs, vocal folds, tongue and lips are simulated, and it sings typed lyrics or plays from MIDI."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium]
+    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium, physical-audio-tetrad]
   - text: "Sounds are set by a character's simulated life (risk, stubbornness, curiosity, luck…) that leaves marks on body and voice, not by synth parameters."
     vs: *peers
   - text: "$14.99 one-time, with a clay-animation interface; its voice engine grew out of Jameson Hodge's open-source (MIT) Chimera."
@@ -94,3 +94,4 @@ A voice instrument plugin with clay characters. You pick a creature, set its per
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Synths › Physical modelling: tabs labs says "No samples. Every sound is simulated: lungs, vocal folds, tongue and lips." Images from sculptor.yoink.media, one a frame from its product video.
+- 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).

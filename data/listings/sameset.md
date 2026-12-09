@@ -32,7 +32,7 @@ keywords:
     why: "Built for bands, producer-and-singer pairs, classes and streams, with rooms of up to 10 editors and up to 100 viewers."
 differentiators:
   - text: "Works only with Ableton Live 12: it's a separate app, not a Live add-on, but it can only sync Live sets."
-    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Sends project changes (parameters, clips, notes, samples, tracks and devices) over the internet between computers, rather than routing audio or MIDI on one machine."
     vs: *peers
   - text: "Priced per host: collaborators and viewers join free, and the free plan covers two people for 2 hours a week."
@@ -105,3 +105,4 @@ A desktop app for working on one Ableton Live set together over the internet. Th
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Routing: SameSet describes connecting "copies of one Ableton Live project on different computers". Listed despite being Live-only, per Gad's decision the same day.
+- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

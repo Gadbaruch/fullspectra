@@ -1,0 +1,162 @@
+---
+// "+ Add a tool": a button in the header that opens one box: paste a link, done.
+// Posts to the flag relay's /add endpoint (workers/flags/src/add.js), which checks Cloudflare
+// Turnstile, rate limits and the link, then files it for the scout task. Turnstile loads only when
+// the box opens. `?add=<link>` on any page opens the box pre-filled (for share shortcuts), and
+// `?curator=<key>` stores Gad's curator key on his device so his links go first.
+import { FLAG_ENDPOINT, TURNSTILE_SITEKEY } from '../config';
+const endpoint = FLAG_ENDPOINT && TURNSTILE_SITEKEY ? `${FLAG_ENDPOINT.replace(/\/$/, '')}/add` : undefined;
+---
+{endpoint && (
+  <>
+    <button type="button" class="iconbtn" id="add-open" aria-haspopup="dialog" aria-label="Add a tool" title="Add a tool">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5 V13.5 M2.5 8 H13.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg>
+    </button>
+    <dialog class="add-dlg" id="add-dlg" aria-labelledby="add-title" data-endpoint={endpoint} data-sitekey={TURNSTILE_SITEKEY}>
+      <form class="add-form" id="add-form" novalidate>
+        <div class="add-head">
+          <h2 id="add-title">Add a tool</h2>
+          <button type="button" class="iconbtn" data-add-close aria-label="Close">
+            <svg width="13" height="13" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path></svg>
+          </button>
+        </div>
+        <p class="add-intro">Seen some music software we don't have? Paste the link.</p>
+        <input class="add-in" type="url" name="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="500" placeholder="https://…" aria-label="Link to the tool" />
+        <div class="add-hint" hidden>
+          <label for="add-hint-in">That's a social post, so we can't read it. What's the tool called, or who made it?</label>
+          <input class="add-in" id="add-hint-in" type="text" name="hint" maxlength="120" autocomplete="off" placeholder="e.g. Glitchbox by Ola Audio" />
+        </div>
+        <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+        <div class="add-ts" aria-live="polite"></div>
+        <button type="submit" class="btn2 add-go">Add</button>
+        <p class="add-msg" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+  </>
+)}
+
+<script>
+  const dlg = document.getElementById('add-dlg') as HTMLDialogElement | null;
+  if (dlg) {
+    const open = document.getElementById('add-open')!;
+    const form = document.getElementById('add-form') as HTMLFormElement;
+    const url = form.elements.namedItem('url') as HTMLInputElement;
+    const hintBox = form.querySelector('.add-hint') as HTMLElement;
+    const hint = form.elements.namedItem('hint') as HTMLInputElement;
+    const msg = form.querySelector('.add-msg') as HTMLElement;
+    const go = form.querySelector('.add-go') as HTMLButtonElement;
+    const tsBox = form.querySelector('.add-ts') as HTMLElement;
+    const SOCIAL = /(^|\.)(instagram\.com|tiktok\.com|facebook\.com|fb\.watch|threads\.net|threads\.com|x\.com|twitter\.com)$/i;
+    let token = '';
+    let needsTick = false;
+    let widget: string | undefined;
+    let tsLoading: Promise<void> | null = null;
+
+    // Gad's curator key: arrives once as ?curator=…, stays on this device only.
+    const params = new URLSearchParams(location.search);
+    const curator = params.get('curator');
+    if (curator && /^[a-f0-9]{32,64}$/.test(curator)) {
+      try { localStorage.setItem('fs-curator', curator); } catch {}
+    }
+    const shared = params.get('add');
+    if (curator || shared !== null) {
+      params.delete('curator'); params.delete('add');
+      history.replaceState(null, '', location.pathname + (params.size ? `?${params}` : '') + location.hash);
+    }
+
+    const say = (t: string, ok = false) => { msg.textContent = t; msg.classList.toggle('ok', ok); };
+    const isSocial = (v: string) => { try { return SOCIAL.test(new URL(/^https?:\/\//i.test(v) ? v : `https://${v}`).hostname); } catch { return false; } };
+    const syncHint = () => { const s = isSocial(url.value.trim()); hintBox.hidden = !s; hint.required = s; };
+
+    const loadTurnstile = () => (tsLoading ??= new Promise<void>((res, rej) => {
+      const s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      s.async = true; s.onload = () => res(); s.onerror = () => rej(new Error('turnstile'));
+      document.head.appendChild(s);
+    }));
+    const renderWidget = async () => {
+      try { await loadTurnstile(); } catch { say('The spam check didn’t load. Check your connection and try again.'); return; }
+      const ts = (window as any).turnstile;
+      if (!ts || widget !== undefined) return;
+      widget = ts.render(tsBox, {
+        sitekey: dlg.dataset.sitekey, size: 'flexible', appearance: 'interaction-only', action: 'add',
+        theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
+        callback: (t: string) => { token = t; needsTick = false; if (msg.dataset.wait) say(''); },
+        'before-interactive-callback': () => { needsTick = true; },
+        'expired-callback': () => { token = ''; },
+        'error-callback': () => { token = ''; },
+      });
+    };
+
+    const show = (prefill?: string) => {
+      if (prefill) url.value = prefill.slice(0, 500);
+      syncHint(); say('');
+      dlg.showModal();
+      (prefill ? (hintBox.hidden ? go : hint) : url).focus();
+      renderWidget();
+    };
+    open.addEventListener('click', () => show());
+    dlg.querySelector('[data-add-close]')!.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    url.addEventListener('input', syncHint);
+    if (shared) show(shared);
+
+    const ERR: Record<string, string> = {
+      empty: 'Paste a link first.', link: 'That doesn’t look like a web link.', short: 'Please paste the full link, not a short link.',
+      own: 'That’s already a Fullspectra page.', hint: 'Add the tool’s name or maker, so we can find it.',
+      rate: 'That’s a lot of links. Try again later.', busy: 'We’ve had a lot of links today. Try again tomorrow.',
+      bot: 'The spam check didn’t pass. Try again.',
+    };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const v = url.value.trim();
+      if (!v) { say(ERR.empty); url.focus(); return; }
+      if (!hintBox.hidden && !hint.value.trim()) { say(ERR.hint); hint.focus(); return; }
+      if (!token) {
+        say(needsTick ? 'Tick “Verify you are human” above, then press Add.' : 'One moment, checking you’re not a bot…');
+        msg.dataset.wait = '1';
+        for (let i = 0; i < 40 && !token && !needsTick; i++) await new Promise((r) => setTimeout(r, 250));
+        delete msg.dataset.wait;
+        if (!token) { say(needsTick ? 'Tick “Verify you are human” above, then press Add.' : ERR.bot); return; }
+      }
+      go.disabled = true; say('Sending…');
+      let key = '';
+      try { key = localStorage.getItem('fs-curator') ?? ''; } catch {}
+      try {
+        const r = await fetch(dlg.dataset.endpoint!, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url: v, hint: hint.value.trim(), token, key: key || undefined, botcheck: (form.elements.namedItem('botcheck') as HTMLInputElement).value }),
+        });
+        const d = await r.json().catch(() => ({}));
+        if (d.success) {
+          say(d.duplicate ? 'Got it. Someone already sent that one; it’s in the queue.' : 'Got it. If it fits, it’ll be on Fullspectra soon.', true);
+          url.value = ''; hint.value = ''; syncHint();
+        } else say(ERR[d.error] ?? 'Something went wrong. Try again in a moment.');
+      } catch { say('Couldn’t send. Check your connection and try again.'); }
+      token = '';
+      try { (window as any).turnstile?.reset(widget); } catch {}
+      go.disabled = false;
+    });
+  }
+</script>
+
+<style>
+  .add-dlg { width: min(460px, calc(100vw - 24px)); margin: 12vh auto auto; padding: 0; border: 0; border-radius: 14px; color: var(--text); background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-4), 0 20px 60px rgba(0, 0, 0, .45); }
+  .add-dlg::backdrop { background: var(--scrim); }
+  .add-form { padding: 18px 18px 16px; display: grid; gap: 12px; }
+  .add-head { display: flex; align-items: center; justify-content: space-between; }
+  .add-head h2 { margin: 0; font-size: 18px; font-weight: 300; }
+  .add-intro { margin: -4px 0 0; font-size: 14px; color: var(--text-2b); }
+  .add-in { width: 100%; box-sizing: border-box; height: 44px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; color: var(--text); font: 300 16px var(--font); background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); }
+  .add-in:focus-visible { box-shadow: inset 0 1px 2px var(--inset), 0 0 0 2px var(--border-4); }
+  .add-hint { display: grid; gap: 8px; }
+  .add-hint label { font-size: 13px; color: var(--text-2b); }
+  .add-hint[hidden] { display: none; }
+  .add-ts:empty { display: none; }
+  .add-go { height: 42px; justify-content: center; font-size: 14px; }
+  .add-go:disabled { opacity: .6; cursor: default; }
+  .add-msg { margin: 0; min-height: 1.2em; font-size: 13px; color: var(--text-2b); }
+  .add-msg:empty { display: none; }
+  .add-msg.ok { color: var(--text); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+</style>

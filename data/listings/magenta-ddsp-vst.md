@@ -22,7 +22,7 @@ last_update_note: "Released 8 Jun 2022 (Magenta blog); KVR lists version 1.1.0 (
 added: 2026-12-08
 differentiators:
   - text: Small neural models turn the pitch and loudness of MIDI notes or incoming audio into an instrument's timbre, as a synth and as an effect.
-    vs: &ex [alexander-zolotov-virtual-ans-3, audiothing-noises, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese]
+    vs: &ex [alexander-zolotov-virtual-ans-3, audiothing-noises, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate]
   - text: Free and open source under the Apache 2.0 licence, from Google's Magenta research team; the code was archived in October 2024.
     vs: *ex
   - text: You can train your own model from a few minutes of audio with a free web trainer and load it in the plug-in.
@@ -121,3 +121,4 @@ A free neural synthesizer and audio effect from Google's Magenta team, built on 
 - 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).

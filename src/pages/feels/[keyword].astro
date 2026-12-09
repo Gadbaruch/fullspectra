@@ -6,7 +6,7 @@ import ToolRow from '../../components/ToolRow.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
 import { categories, href } from '../../lib/taxonomy';
 import { keywordColor } from '../../lib/colors';
-import { getListings, keywordIndex, under, type Listing } from '../../lib/listings';
+import { getListings, keywordIndex, under, clipText, type Listing } from '../../lib/listings';
 
 export async function getStaticPaths() {
   const idx = keywordIndex(await getListings());
@@ -14,9 +14,13 @@ export async function getStaticPaths() {
 }
 const { keyword, items } = Astro.props as { keyword: string; items: Listing[] };
 const groups = categories.map((c) => ({ c, items: under(items, c) })).filter((g) => g.items.length);
-const intro = `${items.length} ${items.length === 1 ? 'tool' : 'tools'} that feel ${keyword}, grouped by what they are.`;
+const intro = `${items.length} ${items.length === 1 ? 'tool that feels' : 'tools that feel'} ${keyword}, grouped by what they are.`;
+const Keyword = keyword.charAt(0).toUpperCase() + keyword.slice(1);
+const names = groups.map((g) => g.c.name.toLowerCase());
+const cats = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0] ?? '';
+const metaDesc = clipText(`${Keyword} music software: ${items.length} ${items.length === 1 ? 'plugin or app that sounds and feels' : 'plugins and apps that sound and feel'} ${keyword}${cats ? ` in ${cats}` : ''}. Each with demos, prices and where to get it.`);
 ---
-<Base title={`${keyword} · Feels`} description={`Music software that feels ${keyword}: ${intro}`}>
+<Base title={`${Keyword} music software & plugins`} description={metaDesc}>
   <nav aria-label="Path" class="path mono"><a class="crumb" href="/">LIBRARY</a><span aria-hidden="true">/</span><a class="crumb" href="/feels/">FEELS</a><span aria-hidden="true">/</span></nav>
   <div class="head">
     <h1><span class="dot" style={`background:${keywordColor(keyword)}`}></span>{keyword}</h1>

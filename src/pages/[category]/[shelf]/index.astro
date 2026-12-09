@@ -14,10 +14,13 @@ const all = await getListings();
 const items = under(all, c, s);
 const ctx = { category: c, shelf: s };
 const intro = introFor(ctx);
+const n = items.length;
+const free = items.filter((e) => e.data.price_model === 'free' || e.data.price_model === 'open-source' || e.data.price_usd === 0).length;
+const metaDesc = `${n} ${n === 1 ? 'tool' : 'tools'}${free ? ` (${free} free)` : ''}, compared by sound, price and platform. ${intro}`;
 // Sub-shelf tiles: only those with at least one tool.
 const tiles = s.sub_shelves.map((x) => ({ x, n: under(all, c, s, x).length })).filter((t) => t.n > 0);
 ---
-<Base title={`${s.name} · ${c.name}`} description={intro} ctx={ctx}>
+<Base title={`${s.name} · ${c.name}`} description={metaDesc} ctx={ctx}>
   <PageHead ctx={ctx} title={s.name} intro={intro} />
   {tiles.length > 0 && (
     <div class="grid-tiles">

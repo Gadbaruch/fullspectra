@@ -872,7 +872,8 @@
               "name": "SpectraLayers Pro",
               "dev": "Steinberg"
             }
-          ]
+          ],
+          "intro": "Waveform and spectral editors for cutting, cleaning and finishing recordings: restore a take, edit single files down to the sample, or master an album."
         },
         {
           "slug": "mastering-assistants",

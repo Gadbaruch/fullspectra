@@ -6,12 +6,14 @@ import CategoryBar from '../components/CategoryBar.astro';
 import TreeRows from '../components/TreeRows.astro';
 import Footer from '../components/Footer.astro';
 import type { Resolved } from '../lib/taxonomy';
+import { clipText } from '../lib/listings';
 import { POSTHOG_KEY } from '../config';
 import Analytics from '../components/Analytics.astro';
 interface Props { title: string; description: string; ctx?: Resolved; showTree?: boolean; image?: string; jsonLd?: object; noindex?: boolean }
-const { title, description, ctx, showTree = true, image = '/og.png', jsonLd, noindex } = Astro.props;
+const { title, description: rawDescription, ctx, showTree = true, image = '/og.png', jsonLd, noindex } = Astro.props;
+const description = clipText(rawDescription);
 const ogImage = new URL(image, Astro.site);
-const fullTitle = title === 'Library' ? 'Fullspectra — All the music software, organised for humans.' : `${title} · Fullspectra`;
+const fullTitle = title === 'Library' ? 'Fullspectra — All the music software, organised for humans.' : title.length > 50 ? title : `${title} · Fullspectra`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>

@@ -27,7 +27,7 @@ keywords:
     why: "A small helper that sits on a track or the mix."
 differentiators:
   - text: "The only tool here that reports a musical key, using AI detection."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3]
+    vs: &peers [adptr-metric-ab, brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3, zplane-tonic-2, sonnox-listenhub]
   - text: "Sends the key to Waves' tuning and harmony plugins."
     vs: *peers
 tags: [ai]
@@ -118,3 +118,4 @@ Analyses a sample, track or full mix and reports its musical key, using Waves' A
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).

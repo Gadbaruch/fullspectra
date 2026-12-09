@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "Your DAW's own EQ, compressor and reverb cover the basics. Each tool here teaches one technique beyond them."
 how_picked: "Each pick stands for one technique: compressor character, parallel processing, dynamics on one frequency range, transient shaping, saturation, and delay as a sound-design tool."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Compression beyond the basics
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Parallel compression and parallel saturation in one plugin, with no bus routing: blend a crushed copy and a saturated copy under the dry sound."
       - tool: softube-vca-compressor
         why: "A model of a punchy 1970s VCA compressor, with a mix knob for parallel compression."
+      - tool: ik-multimedia-comprexxor
+        why: "A model of the Distressor: fixed-threshold ratio curves you drive into, from gentle levelling to obvious squash, plus switchable harmonics. Learn gain staging into a compressor."
   - heading: Dynamics on one frequency range
     picks:
       - tool: fabfilter-pro-mb
@@ -24,6 +26,8 @@ sections:
         why: "A dynamic EQ: each band moves only when its range gets louder or quieter than a threshold. Its mid/side cross-feed can lift the room sound only on snare hits."
       - tool: minimal-audio-fuse-compressor
         why: "Teaches multiband and upward compression with a display that shows what each band is doing."
+      - tool: audio-damage-evil-otto
+        why: "A free OTT-style compressor: three bands, each squashed from above and lifted from below at once. Hear what heavy multiband compression does to a sound."
   - heading: Transients and saturation
     picks:
       - tool: spl-transient-designer-plus
