@@ -14,7 +14,7 @@ import { priceIn } from '../../lib/currency';
 import { salesOf, saleUntil } from '../../lib/sales';
 import {
   sceneOf, sceneWhy,
-  getListings, summaryOf, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
+  getListings, summaryOf, clipText, toolTitle, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
 export async function getStaticPaths() {
@@ -103,7 +103,7 @@ const jsonLd = {
   ],
 };
 ---
-<Base title={d.name} description={summary.slice(0, 160)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
+<Base title={toolTitle(d.name, d.developer, (ctx.sub ?? ctx.shelf ?? ctx.category).name)} description={clipText(summary)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
   <a class="back" href={backUrl} data-back>← Back to {backLabel}</a>
 
   <div class="lst" data-pagefind-body>

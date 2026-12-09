@@ -20,7 +20,7 @@ const moreLists = homeLists.slice(TOP_LISTS);
 const thumbs = (l: (typeof lists)[number]) => l.items.filter((i) => i.data.images[0]).slice(0, 3).map((i) => i.data.images[0].src);
 const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
-<Base title="Library" description={intro} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
+<Base title="Library" description={`A curated guide to ${total} music software tools: DAWs, synths, effects, utilities, toys and AI models, sorted by what they are and how they sound.`} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
   {topLists.length > 0 && (
     <section class="top-lists" aria-labelledby="top-lists-h">

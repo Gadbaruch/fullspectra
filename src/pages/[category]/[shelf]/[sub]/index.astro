@@ -12,8 +12,11 @@ const { c, s, x } = Astro.props as { c: Category; s: Shelf; x: SubShelf };
 const all = await getListings();
 const ctx = { category: c, shelf: s, sub: x };
 const intro = introFor(ctx);
+const n = under(all, c, s, x).length;
+const free = under(all, c, s, x).filter((e) => e.data.price_model === 'free' || e.data.price_model === 'open-source' || e.data.price_usd === 0).length;
+const metaDesc = `${n} ${n === 1 ? 'tool' : 'tools'}${free ? ` (${free} free)` : ''}, compared by sound, price and platform. ${intro}`;
 ---
-<Base title={`${x.name} · ${s.name}`} description={intro} ctx={ctx}>
+<Base title={`${x.name} · ${s.name}`} description={metaDesc} ctx={ctx}>
   <PageHead ctx={ctx} title={x.name} intro={intro} />
   <ShelfList items={under(all, c, s, x)} category={c} />
 </Base>
