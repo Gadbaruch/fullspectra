@@ -31,11 +31,11 @@ keywords:
     why: "Samples are stacked at random for a bigger pad sound; Sound On Sound called it lush-sounding."
 differentiators:
   - text: "Doubles as a playable instrument: pads with scale hints, four loopers, and filter, dual delay and reverb effects."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
   - text: "Its five moods (light, dark, space, happy, sad) each switch both the scale and the sample set."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
   - text: "Sample-based sound from stacked recordings rather than synthesised tones."
-    vs: [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, mubert, nodebeat, scape, trope]
+    vs: [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

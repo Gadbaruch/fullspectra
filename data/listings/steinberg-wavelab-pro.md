@@ -20,7 +20,7 @@ last_update_note: "Version 13 adds Dolby Atmos mastering; 13.0.20 maintenance up
 added: 2026-12-08
 differentiators:
   - text: "Built for mastering: an Audio Montage for albums, a batch processor and DDP and loudness tools."
-    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, steinberg-spectralayers-pro]
+    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, twistedwave-audio-editor]
   - text: "Version 13 adds a Dolby Atmos mastering environment."
     vs: *peers
   - text: "Also sold as a cheaper Elements edition (€99.99) with a smaller feature set."

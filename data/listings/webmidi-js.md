@@ -21,7 +21,7 @@ last_update_note: "v3.3.1 (GitHub release and npm, 15 Sep 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Readable functions for sending and receiving MIDI in the browser."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webpd]
   - text: "Also works in Node.js."
     vs: *peers
 keywords:

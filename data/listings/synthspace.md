@@ -29,7 +29,7 @@ keywords:
     why: "An interactive lesson teaches modular synthesis basics, with context help for every module."
 differentiators:
   - text: "A modular synthesizer in VR: you patch 40+ Eurorack-style modules with cables and can scale them from 1:1 up to wall size."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, tribe-xr, virtuoso]
   - text: "Imports your own samples and records whole sessions or single signals; setups are shared with others by a share code."
     vs: *peers
   - text: "Its audio layer is published on GitHub so people can code their own modules."

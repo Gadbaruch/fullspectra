@@ -20,11 +20,11 @@ last_update_note: "Current version 1.1.2 (product page); its release date wasn't
 added: 2026-12-08
 differentiators:
   - text: "Removes a plugin by reading its original installer receipts and reversing them, while keeping files that other installed plugins still use."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, ujam-app]
   - text: "Does one job, uninstalling: it doesn't update, disable, back up or track licences for your plugins."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, ujam-app]
   - text: "Lets you open a plugin's installer package to find the presets, preferences and other hidden files it put on your Mac."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, ujam-app]
 keywords:
   - k: lightweight
     why: "A small single-purpose Mac app for removing plugins and their leftovers."

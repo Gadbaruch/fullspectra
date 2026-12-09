@@ -21,7 +21,7 @@ last_update_note: "@elemaudio/core 4.0.0 (8 Dec 2024); last commit on main Dec 2
 added: 2026-12-07
 differentiators:
   - text: "Describe sound as a function of app state, declaratively, and the graph updates itself."
-    vs: &peers [abcjs, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "The same code runs in the browser or natively, including in plugins."
     vs: *peers
 keywords:

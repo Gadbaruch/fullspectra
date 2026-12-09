@@ -28,7 +28,7 @@ keywords:
     why: "Its docs carry many step-by-step tutorials, from feature extraction to speech recognition."
 differentiators:
   - text: "Built on PyTorch, so its transforms run on the GPU and are differentiable inside a model you are training."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pedalboard, tonal]
+    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal]
   - text: "In a maintenance phase since 2.8: some features were removed in 2.9, and audio and video decoding and encoding moved to the separate TorchCodec library."
     vs: *peers
   - text: "Ships speech-oriented models and recipes, such as Wav2Vec2 recognition pipelines, CTC forced alignment and Conv-TasNet source separation."

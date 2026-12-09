@@ -28,11 +28,11 @@ keywords:
     why: "Plain C with no required dependencies since version 0.4.0; ffmpeg, libsndfile and FFTW are optional."
 differentiators:
   - text: "Written in C with no required dependencies, and its detectors work causally with low delay, so they can run inside live audio software."
-    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio, pretty-midi, pyo]
   - text: "Ships command-line tools (aubioonset, aubiopitch, aubiotrack, aubionotes, aubiocut) that turn a sound file into onsets, pitch, beats or note lists, or slice it."
-    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio, pretty-midi, pyo]
   - text: "Also comes as Pure Data objects, Vamp plugins and an openFrameworks addon (pd-aubio, vamp-aubio-plugins, ofxAubio), listed on its download page."
-    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio]
+    vs: [essentia, librosa, opensmile, pedalboard, tonal, madmom, crepe, music21, torchaudio, pretty-midi, pyo]
 industry_use: none found
 risk_label: none
 reality_confidence: high

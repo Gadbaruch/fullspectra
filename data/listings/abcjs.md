@@ -21,7 +21,7 @@ last_update_note: "6.7.3 on npm (18 Nov 2026)"
 added: 2026-12-08
 differentiators:
   - text: "Turns ABC text notation into engraved sheet music on a web page, with options for guitar tablature and chord grids."
-    vs: &peers [elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Plays the notation back in the browser with its own synth and chord accompaniment, and can export MIDI files."
     vs: *peers
   - text: "The only library on this shelf built around standard music notation rather than audio processing, playback or MIDI messages."

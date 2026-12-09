@@ -21,7 +21,7 @@ last_update_note: "v5.6.3 (GitHub release, 21 Apr 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Extracts audio features like loudness, spectral centroid and MFCCs."
-    vs: &peers [abcjs, elementary-audio, howler-js, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "For audio-reactive visuals and installations."
     vs: *peers
 keywords:

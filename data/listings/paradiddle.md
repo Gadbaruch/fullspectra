@@ -22,7 +22,7 @@ last_update_note: "Avenged Sevenfold song pack on Quest and Steam (developer blo
 added: 2026-12-08
 differentiators:
   - text: "A VR drum kit you build yourself from 50+ percussion instruments, from full kits to xylophone, marimba and timpani, placed and scaled anywhere."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, operator-xr-music-creation, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Each drum responds to where and how hard you hit it, with 100+ sample variations for most drums."
     vs: *peers
   - text: "Ten drumming lessons and a rhythm-game mode with 30 songs, leaderboards and paid artist song packs."

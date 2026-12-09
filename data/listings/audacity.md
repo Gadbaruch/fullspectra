@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [open-source, staple]
 differentiators:
   - text: "Free and open source since 2000, with ready-made installers at no cost."
-    vs: &peers [acon-digital-acoustica-8, ocenaudio, steinberg-spectralayers-pro, steinberg-wavelab-pro]
+    vs: &peers [acon-digital-acoustica-8, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor]
   - text: "Runs on Linux as well as Windows and macOS."
     vs: *peers
   - text: "Runs Nyquist plugins, effects written in a small scripting language that you can also write yourself."

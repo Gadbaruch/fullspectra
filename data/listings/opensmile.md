@@ -21,13 +21,13 @@ last_update_note: "openSMILE 3.0.2 (19 Oct 2023) added macOS ARM and ARM Linux b
 added: 2026-12-08
 differentiators:
   - text: "Its licence forbids use in any commercial product; audEERING sells a separate commercial licence."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Built for speech and emotion research as much as music, with standard feature sets such as eGeMAPS and ComParE alongside chroma and other music features."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Extracts features incrementally as audio arrives, from a live input through PortAudio, as well as in batch over large data sets."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Configured with text files that chain components, run from the SMILExtract command line or a C API with Python, .NET, Android and iOS wrappers."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
 keywords:
   - k: low-level
     why: "Exposes spectra, windowed frames and other intermediate data, written in C++ with a C API."

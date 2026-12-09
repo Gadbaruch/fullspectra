@@ -31,7 +31,7 @@ keywords:
     why: "Slow drifting nodes and a sleep timer make it a calm background piece."
 differentiators:
   - text: "Distance sets the sequence: a note node plays later the further it sits from its generator, and dragging nodes rewrites the pattern."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, scape, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, scape, trope]
   - text: "Sends node and keyboard notes as MIDI, each generator on its own channel, and streams audio to other apps through Audiobus."
     vs: *peers
   - text: "Free on iOS, with nodes that can be frozen into fixed beats or left to roam."

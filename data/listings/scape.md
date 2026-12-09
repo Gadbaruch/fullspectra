@@ -29,7 +29,7 @@ keywords:
     why: "Elements react to each other and change mood together as you add or remove them."
 differentiators:
   - text: "You build a scene from background textures and coloured shapes, each a musical element that reacts to the others and shifts mood with them."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, trope]
   - text: "Comes with 15 scapes by Eno and Chilvers, and saves yours to a gallery and playlists you can share by email."
     vs: *peers
   - text: "Runs on iPad only, and has had no update since October 2017."

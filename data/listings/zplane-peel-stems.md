@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Separates drums, bass, vocals and other in real time inside the DAW, with no rendering or uploads (about 245 ms latency)."
-    vs: &peers [izotope-photon, acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover]
+    vs: &peers [izotope-photon, acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, algoriddim-neural-mix-pro]
   - text: "Each stem can go to its own DAW track for separate effects, from a single plugin instance."
     vs: *peers
   - text: "Soundfield display and a Focus EQ to isolate a frequency range and stereo position on top of the stems."

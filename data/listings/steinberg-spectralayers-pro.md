@@ -20,7 +20,7 @@ last_update_note: "Version 13 reviewed by Sound On Sound in Aug 2026; yearly maj
 added: 2026-12-08
 differentiators:
   - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
-    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, steinberg-wavelab-pro]
+    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, rogue-amoeba-fission, steinberg-wavelab-pro, twistedwave-audio-editor]
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
     vs: *peers
   - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."

@@ -20,13 +20,13 @@ last_update_note: "Full release on Steam 14 Jan 2020; the last developer news po
 added: 2026-12-08
 differentiators:
   - text: "You design your own instruments by drawing and arranging playable shapes in space, each loaded with any SoundFont or sample of your own."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Records the motions as well as the notes of each loop, and replays them with a robot performer, so a song becomes a virtual band you can watch."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "Sends up to 64 channels of live MIDI to other music software and exports loops and songs as WAV."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
   - text: "No developer update since its 2020 full release (Dec 2026)."
-    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, synthspace, tribe-xr, virtuoso]
+    vs: [drops-rhythm-garden, electronauts, lyravr, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso]
 keywords:
   - k: immersive
     why: "A room-scale VR space where instruments surround you and you hit them with mallets and bows."

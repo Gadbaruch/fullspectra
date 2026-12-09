@@ -29,7 +29,7 @@ keywords:
     why: "Effects and VST plugins play a live preview while you adjust them, before anything is applied."
 differentiators:
   - text: "Several separate parts of a file can be selected at once and then played, edited or processed together."
-    vs: &peers [acon-digital-acoustica-8, audacity, steinberg-spectralayers-pro, steinberg-wavelab-pro]
+    vs: &peers [acon-digital-acoustica-8, audacity, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor]
   - text: "Free on Windows, macOS and Linux with no account, but closed source and funded by donations."
     vs: *peers
   - text: "Every effect, VST plugins included, plays a live preview while you turn its controls, with a mini waveform to pick the part you hear."

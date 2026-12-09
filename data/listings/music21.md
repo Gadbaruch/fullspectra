@@ -21,13 +21,13 @@ last_update_note: "10.5.2 on PyPI (28 Oct 2026); version 11 is in beta on GitHub
 added: 2026-12-08
 differentiators:
   - text: "Works on scores rather than audio: it reads notation files such as MusicXML and MIDI and analyses notes, chords, keys and Roman numerals."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Ships a built-in corpus of works, such as Bach chorales, that you can search and analyse without finding files first."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Made for musicology research and teaching, with a long User's Guide and tools for post-tonal and lyric analysis."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Can draw its results as notation or as graphs, such as pitch histograms and pitch-by-duration plots."
-    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, tonal, torchaudio]
+    vs: [aubio, crepe, essentia, librosa, madmom, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
 keywords:
   - k: high-level
     why: "Notes, chords, streams and keys are ready-made objects, so analysis questions take a few lines."

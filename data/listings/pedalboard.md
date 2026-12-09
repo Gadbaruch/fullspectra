@@ -21,7 +21,7 @@ last_update_note: "v0.9.26 (GitHub release, 7 Oct 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Processes audio with effect chains, including your own VST3 and AU plugins."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, tonal, torchaudio]
+    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pretty-midi, pyo, tonal, torchaudio]
   - text: "Built by Spotify on JUCE for batch and research work."
     vs: *peers
 keywords:

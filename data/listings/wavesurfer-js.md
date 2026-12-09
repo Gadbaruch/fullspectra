@@ -21,7 +21,7 @@ last_update_note: "8.1.1 (GitHub release, 24 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A ready-made waveform player for the browser: it plays the audio itself and draws an interactive, zoomable waveform."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, web-audio-modules, webmidi-js, webpd]
   - text: "Plugins for regions, spectrograms and recording."
     vs: *peers
 keywords:

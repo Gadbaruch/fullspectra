@@ -20,13 +20,13 @@ last_update_note: "Version 1.0 left Early Access on 6 Dec 2025 (Steam release da
 added: 2026-12-08
 differentiators:
   - text: "Played with one button: you hit space on the seventh beat of each bar while the game throws swing, polyrhythms and odd meters at you."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, trombone-champ, yousician]
   - text: "Has a Linux version (via Steam), which most games on this shelf don't."
-    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, yousician]
+    vs: [audiosurf-2, fract-osc, incredibox, maestro, melodics, oddada, rocksmith-plus, rytmos, trombone-champ, yousician]
 keywords:
   - k: playful
     why: "A story game about curing patients by keeping their heartbeat in rhythm."

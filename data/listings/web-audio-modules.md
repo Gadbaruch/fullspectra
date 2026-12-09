@@ -21,7 +21,7 @@ last_update_note: "wam-examples repo last pushed Nov 2025; SDK last pushed Jul 2
 added: 2026-12-07
 differentiators:
   - text: "A plugin standard for the web, often called 'VSTs for the web'."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, webmidi-js, webpd]
   - text: "Over 40 community plugins; write in JS or compile C/C++."
     vs: *peers
 keywords:

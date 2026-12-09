@@ -28,11 +28,11 @@ keywords:
     why: "Splits further than the usual four stems: lead vs backing vocals, electric vs acoustic guitar, piano, keys, winds and strings."
 differentiators:
   - text: "Separates electric from acoustic guitar and lead from backing vocals, alongside drums, bass, piano, keys, winds and strings."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "The same models are sold to record labels, publishers and film studios for sync, remastering and immersive mixes."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "Runs entirely in the browser, with an API and SDK from the same company for building it into other software."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
+    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
 industry_use: none found
 risk_label: none
 reality_confidence: medium

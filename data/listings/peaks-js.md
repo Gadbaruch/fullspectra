@@ -21,7 +21,7 @@ last_update_note: "4.0.0 on npm (30 Aug 2025); documentation edits on Codeberg i
 added: 2026-12-08
 differentiators:
   - text: "Shows a zoomable, scrollable waveform and a fixed-width overview of the whole file together, with mouse, touch and keyboard control."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Point and segment markers let users annotate audio, for example to mark music versus speech or clips to cut."
     vs: *peers
   - text: "Can load waveform data precomputed on a server with the BBC's audiowaveform tool, so long recordings needn't be decoded in the browser."

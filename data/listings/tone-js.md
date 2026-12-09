@@ -21,7 +21,7 @@ last_update_note: "15.1.22 (GitHub release, 12 Jul 2026); newer 15.5.x builds ap
 added: 2026-12-07
 differentiators:
   - text: "Musical building blocks over Web Audio: synths, a tempo-aware transport and sequences."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Behind Chrome Music Lab and many web music toys."
     vs: *peers
 keywords:

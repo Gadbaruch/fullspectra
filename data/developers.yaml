@@ -3183,3 +3183,75 @@ altered-labs:
   about: Maker of drum machine plugins and apps (9A9, 8A8, 6A6, CA-78) and VCV Rack modules.
   checked: false
   source: https://alteredlabs.net/products
+
+algoriddim:
+  name: Algoriddim
+  site: https://www.algoriddim.com/
+  kind: company
+  founded: 2006
+  about: "DJ software maker of djay and Neural Mix Pro; Apple Design Award winner in 2011, 2016 and 2024."
+  checked: false
+  source: https://www.algoriddim.com/about
+
+twistedwave-software:
+  name: TwistedWave Software
+  site: https://twistedwave.com/
+  kind: company
+  about: "Maker of the TwistedWave audio editors for Mac, iOS and the web."
+  checked: false
+  source: https://apps.apple.com/us/app/twistedwave-audio-editor/id401438496
+
+holy-wow-studios:
+  name: Holy Wow Studios
+  site: https://www.holywowstudios.com/
+  kind: indie
+  size: small
+  based: "New York, USA"
+  about: "Two-person game studio behind Trombone Champ."
+  checked: false
+  source: https://www.trombonechamp.com/
+
+wanadevstudio:
+  name: WanadevStudio
+  site: https://www.wanadevstudio.com/
+  kind: company
+  based: "Lyon, France"
+  about: "French VR studio behind Ragnarock."
+  checked: false
+  source: https://store.steampowered.com/app/1345820/Ragnarock/
+
+jean-michel-jarre:
+  name: Jean-Michel Jarre
+  site: https://jeanmicheljarre.com/
+  kind: indie
+  size: solo
+  about: "French electronic composer; EōN is his generative app, with an engine by BLEASS, sold by Aero Productions."
+  checked: false
+  source: https://apps.apple.com/us/app/id1477959945
+
+olivier-belanger:
+  name: Olivier Bélanger
+  site: https://github.com/belangeo
+  kind: open-source
+  size: solo
+  about: "Author of the pyo Python DSP library."
+  checked: false
+  source: https://raw.githubusercontent.com/belangeo/pyo/master/README.md
+
+colin-raffel:
+  name: Colin Raffel
+  site: http://colinraffel.com/
+  kind: research
+  size: solo
+  about: "Machine-learning researcher; created the pretty_midi library."
+  checked: false
+  source: https://craffel.github.io/pretty-midi/
+
+danigb:
+  name: danigb
+  site: https://github.com/danigb
+  kind: open-source
+  size: solo
+  about: "Author of the smplr and Tonal JavaScript music libraries."
+  checked: false
+  source: https://raw.githubusercontent.com/danigb/smplr/main/README.md

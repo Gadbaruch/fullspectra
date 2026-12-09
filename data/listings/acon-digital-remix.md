@@ -28,7 +28,7 @@ keywords:
     why: "AI models find the five stems for you; you only set each one's level and sensitivity."
 differentiators:
   - text: "Works only as a DAW insert plugin that separates the mix as it plays, with no standalone app, upload or account."
-    vs: &peers [audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems]
+    vs: &peers [audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "Each of its five stems has a level and a sensitivity control that can be automated, and in some hosts goes to its own output."
     vs: *peers
   - text: "Sold for a one-time $49, with no subscription or credits."

@@ -27,11 +27,11 @@ keywords:
     why: "Neon, TRON-inspired abstract worlds with an ambient electronic score."
 differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician]
+    vs: [incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ]
 industry_use: none found
 risk_label: none
 reality_confidence: high

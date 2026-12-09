@@ -21,7 +21,7 @@ last_update_note: "1.0.1 (GitHub release, 12 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "The Python library widely taught in music information retrieval."
-    vs: &peers [aubio, crepe, essentia, madmom, music21, opensmile, pedalboard, tonal, torchaudio]
+    vs: &peers [aubio, crepe, essentia, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Tempo, beats, chroma and ML features from a track."
     vs: *peers
 keywords:

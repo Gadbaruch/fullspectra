@@ -29,7 +29,7 @@ keywords:
     why: "A pointillist landscape of terrain and trees drawn from generative graphics techniques."
 differentiators:
   - text: "You explore a 3D landscape in the browser where trees and plants are instruments that join in as you walk past, so the piece is laid out in space, not time."
-    vs: &peers [bloom, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
+    vs: &peers [bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
   - text: "Uses no recorded samples: every sound is synthesised in code, mostly by physical modelling, with all harmony in just intonation."
     vs: *peers
   - text: "The same sounds were made into a fixed album, A Walk Through the Ambient Garden, and the code for both is published."

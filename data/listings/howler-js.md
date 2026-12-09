@@ -21,7 +21,7 @@ last_update_note: "v2.2.4 (GitHub release, 19 Sep 2023); repository commits unti
 added: 2026-12-07
 differentiators:
   - text: "Makes audio playback reliable across browsers, with sprites and spatial panning."
-    vs: &peers [abcjs, elementary-audio, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
+    vs: &peers [abcjs, elementary-audio, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Built for web apps and games rather than synthesis."
     vs: *peers
 keywords:

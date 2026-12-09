@@ -27,13 +27,13 @@ keywords:
     why: "Share a session's plugin list from Pro Tools, Logic or Cubase, or compare two machines."
 differentiators:
   - text: "Downloads and installs updates in a queued batch from inside the app, straight from each vendor's server (nearly 60 vendors)."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Checks installed AAX, AU, VST and CLAP plugins for updates across 357 vendors, and flags paid upgrades."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Keeps third-party licence keys in an encrypted vault on your own computer."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Builds a plugin list from a Pro Tools, Logic or Cubase session and compares plugin versions between two computers."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+    vs: [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
 industry_use: none found
 risk_label: none
 reality_confidence: high

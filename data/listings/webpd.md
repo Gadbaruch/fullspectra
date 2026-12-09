@@ -21,7 +21,7 @@ last_update_note: "npm 1.0.0-alpha.14 (19 Oct 2025); repo commits until Jul 2026
 added: 2026-12-07
 differentiators:
   - text: "Compiles Pure Data patches into JavaScript or WebAssembly."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
+    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
   - text: "Publish Pd pieces online without Pd installed."
     vs: *peers
 keywords:

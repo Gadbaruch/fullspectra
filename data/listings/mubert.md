@@ -21,7 +21,7 @@ last_update_note: "4.2.2 on the App Store (28 Dec 2023): bug fixes and small UX 
 added: 2026-12-08
 differentiators:
   - text: "Streams AI-generated music in 40+ channels chosen by mood or activity, such as focus, sleep, calm, sports and running tempos."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, generative-fm, moodscaper, nodebeat, scape, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, nodebeat, scape, trope]
   - text: "Learns from your likes and dislikes, and an intensity switch drops some instruments for a calmer stream."
     vs: *peers
   - text: "Lets you generate, save and share one-minute tracks for personal use, even with a free account."

@@ -32,7 +32,7 @@ keywords:
     why: "Premium and Ultimate edit and master multichannel audio up to 7.1.2 and 9.1.6."
 differentiators:
   - text: "Restoration Suite 3 listens to a few seconds of audio and builds a repair chain for the noise, hum, clicks and clipping it finds."
-    vs: &peers [audacity, ocenaudio, steinberg-spectralayers-pro, steinberg-wavelab-pro]
+    vs: &peers [audacity, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor]
   - text: "Includes Acon's Remix stem separation and, in Premium, a Drum Production Suite that splits and processes drum stems."
     vs: *peers
   - text: "An ARA2 plugin puts the whole clip editor inside Pro Tools and other ARA hosts, with an AAX transfer plugin as well."
