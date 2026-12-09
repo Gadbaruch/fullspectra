@@ -5189,6 +5189,1593 @@
    "status": "duplicate",
    "added": "2026-12-09",
    "reason": "already listed as acon-digital-remix"
+  },
+  {
+   "name": "ToneGrid",
+   "developer": "ToneGrid",
+   "url": "https://www.tonegrid.net/",
+   "why": "first release covered by Bedroom Producers Blog 2026-12-09 (free guitar rig: NAM captures, pedals, VST3 hosting)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Drift v3",
+   "developer": "Sinevibes",
+   "url": "https://www.sinevibes.com/drift/",
+   "why": "free release covered by Bedroom Producers Blog 2026-12-09 (chaotic modulation effect)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Tetrasonic",
+   "developer": "Instant Audio",
+   "url": "https://unitedplugins.com/Tetrasonic/",
+   "why": "first release covered by Sound on Sound 2026-12-09 (four-voice chorus/harmoniser, sold via United Plugins)",
+   "sources": [
+    "https://www.soundonsound.com/news/instant-audio-release-tetrasonic"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Sonification Tools 3",
+   "developer": "Manifest Audio",
+   "url": "https://manifest.audio/sonification-bundle",
+   "why": "v1.1 covered by Bedroom Producers Blog 2026-12-09 (data-to-music plugins Data Path/Synth/FX; list the plugins, not the M4L devices)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Lurssen Mastering Console",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Mastering); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/deal-get-ik-multimedia-lurssen-mastering-console-at-65-off/",
+    "https://www.musicradar.com/news/tech/ik-multimedias-lurssen-mastering-console-has-arrived-on-pc-and-mac-633431",
+    "https://www.soundonsound.com/news/ik-multimedia-releases-lurssen-mastering-console"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "LEVELS",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Metering); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/music-tech/recording/is-mixing-and-mastering-a-dying-art-research-shows-that-eight-in-ten-tracks-from-diy-musicians-exceed-spotifys-recommended-loudness-levels-and-clipping-was-found-in-more-than-half",
+    "https://www.soundonsound.com/reviews/mastering-mix-levels",
+    "https://www.musicradar.com/news/blackbox-standalone-mastering-plugin-could-be-the-ideal-solution-for-producers-of-all-levels"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Harvest",
+   "developer": "Harvest Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Music Theory Tools); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/artists/shows-festivals/stills-and-young-reunite-at-harvest-moon-charity-festival",
+    "https://www.gearnews.com/harvest-j-45-wild-customs/",
+    "https://www.musicradar.com/news/introducing-shamans-harvest-drummer-adam-zemanek"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "ZENOLOGY PRO",
+   "developer": "Roland",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.synthtopia.com/content/2023/07/27/roland-intros-zenology-pro-collection-featuring-virtual-versions-of-5-classic-synths/",
+    "https://www.soundonsound.com/news/roland-announce-zenology-pro-collection",
+    "https://www.musicradar.com/news/roland-zenology-pro-2"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Harmonia",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/review-cherry-audio-harmonia-synthesizer/",
+    "https://www.musicradar.com/reviews/cherry-audio-harmonia-review",
+    "https://www.musicradar.com/news/cherry-audio-harmonia"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Modus",
+   "developer": "Physical Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/physical-audio-modus-review",
+    "https://www.soundonsound.com/news/physical-audio-introduce-modus-soft-synth",
+    "https://www.synthtopia.com/content/2023/07/12/physical-audio-intros-modus-physical-modelling-synthesizer/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Lounge Lizard Session",
+   "developer": "Applied Acoustics Systems",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): CDM, Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/aas-release-lounge-lizard-session",
+    "https://www.synthtopia.com/content/2006/05/31/applied-acoustics-systems-intros-lounge-lizard-session-virtual-electric-piano/",
+    "https://cdm.link/free-plug-ins-in-magazines-lounge-lizard-session-in-keys-audio-damage-pulse-modulator-in-computer-music/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Factory",
+   "developer": "Sugar Bytes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/sugar-bytes-factory-641802",
+    "https://www.synthtopia.com/content/2016/06/07/sugar-bytes-intros-factory-synthesizer/",
+    "https://www.gearnews.com/sugar-bytes-factory-safari-ticket-wilderness-sound/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "KaoX",
+   "developer": "XILS Lab",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/xils-lab-kaox",
+    "https://www.synthtopia.com/content/2021/04/13/xils-announces-kaox-the-love-child-of-fm-analog-synthesis/",
+    "https://www.musicradar.com/news/xils-lab-kaox-takes-a-classic-fm-synth-and-mixes-things-up-with-a-little-extra-chaos"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Minimonsta2",
+   "developer": "GForce Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/gforce-software-minimonsta2",
+    "https://www.synthtopia.com/content/2023/03/02/gforce-software-minimonsta2-adds-vintage-option-bass-preserving-filter-more/",
+    "https://www.musicradar.com/news/gforce-minimonsta2-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Life",
+   "developer": "XLN Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/xln-audio-life-built-for-the-beat-generation/",
+    "https://www.musicradar.com/news/xln-audio-life-field-recorder",
+    "https://www.soundonsound.com/news/xln-audio-release-life-plug"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Wurlybird 140B",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/music-tech/plugins/cherry-audio-wurlybird-140b-review",
+    "https://www.synthtopia.com/content/2024/07/10/cherry-audio-intros-wurlybird-140b-electric-piano/",
+    "https://www.musicradar.com/news/cherry-audio-wurlybird-140b"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SKYE Dynamics",
+   "developer": "Signum Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Compressor); named by 3 outlet(s): Gearnews, Attack Magazine, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/signum-audio-skye-dynamics",
+    "https://www.attackmagazine.com/features/quizzes/were-giving-away-2-signum-audio-skye-dynamics-processor-licenses/",
+    "https://www.soundonsound.com/news/skye-dynamics-plug-signum-audio"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "FilterShaper XL",
+   "developer": "Cableguys",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 3 outlet(s): Attack Magazine, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/cableguys-filtershaper-xl-review",
+    "https://www.musicradar.com/news/cableguys-filtershaper-xl",
+    "https://www.soundonsound.com/news/cableguys-release-filtershaper-xl"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "DriveShaper 2",
+   "developer": "Cableguys",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Distortion); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/cableguys-driveshaper",
+    "https://www.soundonsound.com/news/cableguys-release-driveshaper",
+    "https://www.musicradar.com/news/heres-how-you-can-get-cableguys-delicious-driveshaper-distortion-plugin-for-free"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Spectre",
+   "developer": "Wavesfactory",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Enhancer); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/wavesfactory-spectre",
+    "https://www.musicradar.com/reviews/wavesfactory-spectre",
+    "https://www.gearnews.com/namm-2018-wavesfactory-announces-spectre-multi-band-enhancer/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Harmonics",
+   "developer": "Softube",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/softube-harmonics",
+    "https://www.soundonsound.com/news/softube-launch-harmonics-dynamic-distortion-plug",
+    "https://www.gearnews.com/softube-harmonics-five-distortions-in-one-with-intelligent-signal-analysis/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Al Schmitt",
+   "developer": "Leapwing Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 3 outlet(s): Gearnews, Attack Magazine, Sound on Sound",
+   "sources": [
+    "https://www.attackmagazine.com/technique/video-tutorials/5ways-to-use-leapwing-audio-al-schmitt/",
+    "https://www.soundonsound.com/reviews/leapwing-audio-al-schmitt",
+    "https://www.soundonsound.com/news/leapwing-release-al-schmitt-plug"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MetaTune",
+   "developer": "Slate Digital",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Vocal Processing); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/news/slate-digital-metatune",
+    "https://www.soundonsound.com/reviews/slate-digital-metatune",
+    "https://www.soundonsound.com/news/slate-metatune-now-available"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "UNVEIL",
+   "developer": "Zynaptiq",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Audio Restoration); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/deal-get-almost-60-off-the-zynaptiq-unveil-reverb-removal-plug-in/",
+    "https://www.soundonsound.com/news/zynaptiq-announce-unveil",
+    "https://www.soundonsound.com/reviews/zynaptiq-unveil"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "GroundControl",
+   "developer": "Ginger Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Utility); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/ginger-audio-groundcontrol-sphere-monitoring-software",
+    "https://www.gearnews.com/ginger-audio-groundcontrol-room-virtual-monitor-controller-and-audio-routing-for-macos/",
+    "https://www.gearnews.com/ginger-audio-groundcontrol-caster-audio-routing-mixing-streaming/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Chordjam",
+   "developer": "Audiomodern",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Music Theory Tools); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/audiomodern-chordjam-15-review",
+    "https://www.gearnews.com/audiomodern-chordjam-1-5-is-here-with-mpe-support/",
+    "https://www.synthtopia.com/content/2021/05/29/audiomodern-intros-chordjam-realtime-compositional-assistant/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Phoscyon 2",
+   "developer": "D16 Group",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/d16-phoscyon-2-review/",
+    "https://www.musicradar.com/reviews/d16-group-phoscyon-2",
+    "https://www.synthtopia.com/content/2022/09/05/d16-intros-the-definitive-303-emulation-phoscyon-2/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Jura",
+   "developer": "AIR Music Technology",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/air-music-technology-unveil-jura-soft-synth",
+    "https://www.synthtopia.com/content/2023/05/30/air-music-technology-intros-jura-the-synth-of-82/",
+    "https://www.musicradar.com/news/air-music-jura-juno-synth-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "DCO-106",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2020/10/02/cherry-audio-dco-106-a-virtual-roland-juno-106/",
+    "https://www.gearnews.com/cherry-audio-dco-106-roland-juno-106-plug-in-synthesizer-for-just-usd-25/",
+    "https://www.musicradar.com/news/cherry-audios-dco-106-synth-plugin-is-a-juiced-up-juno-106-that-wont-put-the-squeeze-on-your-wallet"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Eight Voice",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/cherry-audio-eight-voice-synth-of-thunder-voices-of-the-gods/",
+    "https://www.musicradar.com/news/cherry-audio-enters-the-oberheim-fray-with-another-vst-plugin-take-on-the-eight-voice-synth",
+    "https://www.synthtopia.com/content/2021/03/15/cherry-audio-releases-eight-voice-polyphonic-synth/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "modwave native",
+   "developer": "KORG",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2022/12/08/korg-modwave-native-now-available-for-mac-windows/",
+    "https://www.gearnews.com/korg-modwave-native-completes-the-native-trilogy/",
+    "https://www.musicradar.com/news/korg-modwave-native-synth-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Lowdown",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/cherry-audio-lowdown-vertically-challenged-synth-for-your-virtual-feet/",
+    "https://www.synthtopia.com/content/2022/05/27/cherry-audio-intros-lowdown-bass-synthesizer-a-virtual-taurus/",
+    "https://www.musicradar.com/news/cherry-audio-lowdown-bass-synth-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "VSM IV",
+   "developer": "GForce Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/music-tech/soft-synths/sounds-every-bit-like-a-vintage-string-machine-and-far-more-besides-gforce-software-vsm-iv-review",
+    "https://www.soundonsound.com/news/gforce-unleash-vsm-iv",
+    "https://www.gearnews.com/gforce-software-vsm-iv-virtual-string-machine/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Dreamsynth",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2022/03/19/cherry-audio-debuts-80s-inspired-dreamsynth/",
+    "https://www.gearnews.com/cherry-audio-dreamsynth-a-tribute-to-1980s-hybrid-analogue-digital-synths/",
+    "https://www.musicradar.com/news/cherry-audio-dreamsynth-80s-hybrid"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "VS - Visual Synthesizer 2",
+   "developer": "Imaginando",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): CDM, Synthtopia, Gearnews",
+   "sources": [
+    "https://cdm.link/vs-visual-synthesizer-responds-to-your-music-with-shader-and-layer-powers-mac-windows-ios/",
+    "https://www.gearnews.com/vs-visual-synthesizer-captivating-multi-layered-musically-responsive-visuals/",
+    "https://www.synthtopia.com/content/2021/06/16/imaginando-intros-midi-controllable-vs-visual-synthesizer/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Bassynth",
+   "developer": "Wave Alchemy",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/wave-alchemy-bassynth",
+    "https://www.musicradar.com/news/could-wave-alchemys-bassynth-be-the-last-word-in-low-end-sound-design",
+    "https://www.synthtopia.com/content/2019/09/04/wave-alchemy-introduces-bassynth/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TAL-NoiseMaker",
+   "developer": "TAL",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/how-to/fantastic-free-synths-tal-noisemaker",
+    "https://bedroomproducersblog.com/2021/06/29/tal-noisemaker/",
+    "https://www.synthtopia.com/content/2011/02/28/free-software-synth-tal-noisemaker-updated-with-new-effects-features-presets/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Continua",
+   "developer": "Audio Damage",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/audio-damage-continua",
+    "https://www.synthtopia.com/content/2020/01/08/audio-damage-releases-continua-a-morph-everything-virtual-instrument/",
+    "https://www.gearnews.com/audio-damage-continua-is-a-luscious-morphing-virtual-analog-polysynth/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Attracktive",
+   "developer": "Tracktion",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/tracktion-attracktive-free-plugin",
+    "https://www.synthtopia.com/content/2023/09/02/tracktion-intros-free-attracktive-player-instrument-for-linux-mac-windows/",
+    "https://bedroomproducersblog.com/2023/09/01/tracktion-attracktive/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Skaka",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-skaka",
+    "https://www.musicradar.com/news/klevgrand-shakes-things-up-with-the-skaka-percussion-plugin",
+    "https://www.gearnews.com/klevgrand-skaka-shaker-percussion-instrument-with-intelligent-grooves/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Oberheim DMX",
+   "developer": "GForce Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/music-tech/has-oberheim-running-through-its-samples-like-a-stick-of-rock-gforce-software-oberheim-dmx-review",
+    "https://www.gearnews.com/gforce-software-oberheim-dmx-a-classic-drum-machine-reborn/",
+    "https://www.soundonsound.com/news/gforce-unveil-oberheim-dmx"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SR-88",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2020/11/26/audiothing-sr-88-free/",
+    "https://www.musicradar.com/reviews/tech/audiothing-sr-88-641008",
+    "https://www.synthtopia.com/content/2016/06/15/audiothing-turns-80s-sound-master-memory-rhythm-sr-88-drum-machine-into-a-plugin/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Heartbeat",
+   "developer": "Softube",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/musikmesse-2015-softube-heartbeat-video",
+    "https://bedroomproducersblog.com/2016/05/27/softube-heartbeat-review/",
+    "https://www.synthtopia.com/content/2015/06/26/softube-intros-heartbeat-drum-synth-inspired-by-classic-drum-machines/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "LoFi Piano",
+   "developer": "Steinberg",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2021/12/10/steinberg-lofi-piano/",
+    "https://www.gearnews.com/steinberg-lofi-piano-a-free-gorgeously-clapped-out-piano-vsti/",
+    "https://www.musicradar.com/news/steinberg-free-lofi-piano-instrument"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Echorec",
+   "developer": "Pulsar Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/pulsar-echorec",
+    "https://www.musicradar.com/reviews/pulsar-echorec",
+    "https://www.gearnews.com/pulsar-echorec-is-this-the-best-binson-echorec-plug-in-yet/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Dual Delay X",
+   "developer": "UVI",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/uvi-release-dual-delay-x",
+    "https://www.musicradar.com/news/uvi-dual-delay-x-plugin",
+    "https://www.gearnews.com/uvi-dual-delay-x-plugin/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "PSP stompDelay",
+   "developer": "PSP Audioware",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/psp-stompdelay",
+    "https://www.musicradar.com/reviews/tech/psp-audioware-psp-stompdelay-639323",
+    "https://www.gearnews.com/psp-stompdelay-takes-infinite-tape-loop/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Modley",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/klevgrand-modley",
+    "https://www.synthtopia.com/content/2019/06/18/klevgrand-intros-modley-multi-fx-delay/",
+    "https://www.gearnews.com/klevgrand-modley-is-a-modular-delay-plug-in-with-lots-of-inserts/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Syntorus 2",
+   "developer": "D16 Group",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Chorus); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/d16-syntorus-2",
+    "https://www.gearnews.com/d16-syntorus-2-the-bbd-chorus-plug-in-gets-a-big-upgrade/",
+    "https://www.synthtopia.com/content/2010/01/07/d16-group-intros-syntorus-analog-chorus-effect/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Snapback",
+   "developer": "Cableguys",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Drum FX); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.synthtopia.com/content/2024/10/29/cableguys-and-bt-announce-snapback/",
+    "https://www.soundonsound.com/news/cableguys-snapback-delivers-effortless-drum-layering",
+    "https://www.musicradar.com/music-tech/plugins/cableguys-new-snapback-plugin-puts-a-secret-trick-of-pro-producers-at-your-fingertips"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Neoverb",
+   "developer": "iZotope",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/izotope-neoverb",
+    "https://www.synthtopia.com/content/2020/10/03/izotope-intros-ai-powered-neoverb-intelligent-reverb/",
+    "https://www.gearnews.com/izotope-neoverb-a-automated-reverb-plug-in-with-blending-eq-and-modulation/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Galactic Reverb",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2022/07/06/cherry-audio-intros-galactic-reverb/",
+    "https://www.gearnews.com/cherry-audio-galactic-reverb-lush-digital-spaces-with-modulation/",
+    "https://www.musicradar.com/news/cherry-audio-galactic-reverb-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "XenoVerb",
+   "developer": "Audiority",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2017/10/11/audiority-xenoverb-review/",
+    "https://www.musicradar.com/news/audiority-invites-you-to-get-creative-with-its-10-algorithm-xenoverb-plugin",
+    "https://www.synthtopia.com/content/2017/09/02/audiority-xenoverb-reverb-processor-for-mac-windows/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "FAME Studio Reverb",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/ik-multimedia-t-racks-fame-studio-reverb",
+    "https://www.musicradar.com/reviews/ik-multimedia-t-racks-fame-studio-reverb",
+    "https://www.gearnews.com/ik-multimedia-fame-studio-reverb/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Spacerek",
+   "developer": "D16 Group",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2020/11/04/d16-spacerek-review/",
+    "https://www.gearnews.com/d16-group-spacerek-workhorse-room-reverb-with-tons-of-possibilities/",
+    "https://www.musicradar.com/news/sick-of-complex-reverb-plugins-d16-thinks-that-spacerek-could-be-the-answer"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rift Filter Lite",
+   "developer": "Minimal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2021/05/07/rift-filter-lite/",
+    "https://www.musicradar.com/news/minimal-audios-next-gen-rift-filter-lite-looks-like-a-cracking-free-vst-plugin",
+    "https://www.gearnews.com/minimal-audio-rift-filter-lite-get-this-awesome-filter-plug-in-for-free/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TAL-Filter 2",
+   "developer": "TAL",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 3 outlet(s): CDM, Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://cdm.link/free-presets-free-filter-tal-filter-2-mean-a-new-trance-y-age-of-love-for-us-all/",
+    "https://www.gearnews.com/best-free-plug-ins-this-week-stupid-compressor-sweepdelay-and-tal-filter-2-3-0/",
+    "https://bedroomproducersblog.com/2021/05/11/tal-filter-3/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Nest",
+   "developer": "Sugar Bytes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Sequencer); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2021/10/06/sugar-bytes-intros-nest-rules-based-modular-sequencer-for-mac-windows/",
+    "https://www.gearnews.com/sugar-bytes-nest-logic-and-maths-based-software-midi-sequencer/",
+    "https://www.musicradar.com/news/sugar-bytes-nest-diy-midi-sequencer"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Wave Box",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Distortion); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/audiothing-wave-box",
+    "https://www.gearnews.com/audiothing-wave-box-no-distortion-gets-brutal-waveshaping/",
+    "https://www.synthtopia.com/content/2017/09/23/audiothing-intros-wave-box-dynamic-dual-waveshaper-effect/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rotary Mod",
+   "developer": "Eventide",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Modulator); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/eventide-rotary-mod-now-available",
+    "https://www.gearnews.com/eventide-rotary-mod-leslie-speaker-simulation-for-mac-and-windows/",
+    "https://www.musicradar.com/news/give-it-a-whirl-eventide-releases-rotary-mod-a-leslie-speaker-for-ios"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Fluid Pitch",
+   "developer": "Pitch Innovations",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Pitch Shifter); named by 3 outlet(s): Synthtopia, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.synthtopia.com/content/2021/05/02/fluid-pitch-midi-effect-lets-you-do-scale-locked-pitch-bends-mpe-upscaling-more/",
+    "https://www.soundonsound.com/news/fluid-pitch-adds-mpe-your-keyboard",
+    "https://www.musicradar.com/news/fluid-pitch-is-a-powerhouse-pitchbending-plugin-that-promises-3-superpowers-for-your-midi-keyboard"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "H910 Harmonizer",
+   "developer": "Eventide",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Pitch Shifter); named by 3 outlet(s): Synthtopia, Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/save-60-eventide-h910-harmonizer-plug",
+    "https://www.synthtopia.com/content/2016/07/12/eventide-h910-harmonizer-plugin/",
+    "https://www.gearnews.com/eventide-h910-harmonizer-plugin/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Fosfat",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Transient Shaper); named by 3 outlet(s): Gearnews, MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-fosfat",
+    "https://www.gearnews.com/klevgrand-fosfat-transient-processing-with-a-difference/",
+    "https://www.musicradar.com/news/klevgrand-fosfat-transient-plugin"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Bass Focus",
+   "developer": "Devious Machines",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Enhancer); named by 3 outlet(s): Gearnews, Attack Magazine, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/devious-machines-bass-focus/",
+    "https://www.attackmagazine.com/news/devious-machines-release-bass-focus/",
+    "https://www.soundonsound.com/news/devious-machines-unveil-bass-focus"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "FreeAMP",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 3 outlet(s): Synthtopia, Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/klevgrand-launches-free-edition-of-its-reamp-plugin-freeamp",
+    "https://www.synthtopia.com/content/2019/03/22/klevgrand-intros-freeamp-audio-gear-modeler/",
+    "https://bedroomproducersblog.com/2019/03/22/klevgrand-freeamp-vst/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Space Strip",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
+   "sources": [
+    "https://www.synthtopia.com/content/2016/09/12/audiothing-intros-space-strip-modular-multi-effect-channel-strip/",
+    "https://www.musicradar.com/news/tech/audiothing-launches-space-strip-a-modular-multi-effect-plugin-642253",
+    "https://www.gearnews.com/audiothing-release-space-strip-modular-multi-effects/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Audiolens",
+   "developer": "iZotope",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Referencing Tools); named by 3 outlet(s): Bedroom Producers Blog, Gearnews, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2023/05/17/izotope-audiolens-free/",
+    "https://www.gearnews.com/izotope-audiolens-reference-analyzer/",
+    "https://www.musicradar.com/news/izotope-free-audiolens-software"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Cloudmax",
+   "developer": "Karanyi Sounds",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/karanyi-cloudmax-3",
+    "https://bedroomproducersblog.com/2026/05/07/karanyi-sounds-cloudmax-3/",
+    "https://bedroomproducersblog.com/2025/11/28/karanyi-sounds-offers-cloudmax-breeze-black-edition-vocal-processor-plugin-for-free/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "HERCHILD 670",
+   "developer": "Heritage Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Compressor); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/heritage-audios-herchild-670-goes-virtual",
+    "https://www.soundonsound.com/reviews/heritage-audio-herchild-670n",
+    "https://www.gearnews.com/heritage-audio-herchild-next-gen-670n-studio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Cache",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): CDM, Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2025/11/26/sinevibes-cache-real-time-multi-effects-processor-lets-you-play-effects-via-midi/",
+    "https://cdm.link/sinevibes-cache-playable-breaks-machine/",
+    "https://cdm.link/sinevibes-cache-1-1-on-nts-3/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SX1000",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Gearnews",
+   "sources": [
+    "https://www.gearnews.com/audiothing-sx1000-synthesizer/",
+    "https://www.gearnews.com/audiothing-sx1000-synthesizer/",
+    "https://www.synthtopia.com/content/2025/02/01/audiothing-sx1000-recreates-vintage-analog-synth-as-plugin-for-ios-linux-mac-windows/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Elpiano",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-elpiano",
+    "https://www.synthtopia.com/content/2025/03/25/klevgrand-launches-elpiano-classic-keys-collection/",
+    "https://www.soundonsound.com/news/klevgrand-launch-elpiano"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Lo Fi",
+   "developer": "EastWest Sounds",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/music-tech/fx/eastwest-lo-fi-review",
+    "https://www.soundonsound.com/reviews/eastwest-lo-fi",
+    "https://www.soundonsound.com/news/eastwest-announce-lo-fi"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Iconica Sketch",
+   "developer": "Steinberg",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/steinberg-cubasis-37-iconica-sketch",
+    "https://www.soundonsound.com/news/steinberg-launch-cubasis-37-iconica-sketch-ios",
+    "https://www.synthtopia.com/content/2024/12/17/steinberg-iconica-sketch-puts-an-orchestra-in-your-pocket/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Poly Flanger",
+   "developer": "Minimal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Flanger); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/minimal-audio-poly-flanger",
+    "https://www.soundonsound.com/news/minimal-audio-release-poly-flanger",
+    "https://bedroomproducersblog.com/2026/02/18/minimal-audio-poly-flanger/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Walls",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-walls",
+    "https://www.synthtopia.com/content/2025/06/28/klevgrand-intros-walls-algorithmic-space-effect/",
+    "https://www.soundonsound.com/news/klevgrand-introduce-walls-reverb-plug"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Filter Ark",
+   "developer": "KORG",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 2 outlet(s): Synthtopia, Gearnews",
+   "sources": [
+    "https://www.gearnews.com/korg-filter-ark-review-synths-studio/",
+    "https://www.synthtopia.com/content/2026/01/15/korg-intros-filter-ark-for-mac-windows/",
+    "https://www.gearnews.com/korg-filter-ark-synth/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Finalist",
+   "developer": "Tim Exile",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): CDM, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/finalist-2-tim-exile",
+    "https://www.soundonsound.com/news/finalist-tim-exile",
+    "https://cdm.link/tim-exile-finalist/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Velvet",
+   "developer": "iZotope",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / De-Esser); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/izotope-velvet",
+    "https://www.soundonsound.com/news/izotope-unveil-velvet-smart-de-esser",
+    "https://www.gearnews.com/velvet-izotope-plugin-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MasterCheck 2",
+   "developer": "NUGEN Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Mastering); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/nugen-audio-mastercheck-2",
+    "https://www.soundonsound.com/news/mastercheck-2-nugen-audio",
+    "https://www.soundonsound.com/reviews/nugen-audio-mastercheck"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SSL X-Limit",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Limiter); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/06/17/ssl-x-limit-deal/",
+    "https://bedroomproducersblog.com/2025/12/19/ssl-x-limit-and-x-comp/",
+    "https://www.gearnews.com/save-up-to-75-with-ssl-x-limit-and-x-gate-plugin-deals/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "miniKORG 700S",
+   "developer": "KORG",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/music-tech/audio-interfaces/namm-2025-korg-teases-a-pair-of-concept-audio-interfaces-and-one-of-them-has-a-minikorg-700s-analogue-filter-in-it",
+    "https://www.musicradar.com/music-tech/synths/namm-2025-the-minikorg-700s-finally-lives-up-to-its-name-as-korg-releases-a-downsized-version-of-its-classic-70s-synth",
+    "https://www.synthtopia.com/content/2021/07/29/korg-collection-3-updated-with-minikorg-700s-prophecy-triton-extreme-virtual-instruments/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Minimoog",
+   "developer": "Universal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): CDM, Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/07/13/universal-audio-moog-minimoog/",
+    "https://bedroomproducersblog.com/2025/11/24/universal-audio-minimoog/",
+    "https://cdm.link/universal-binary-watch-arturia-minimoog-arturia-cs-80v-sampletank-plogue-bidule-more/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TUBESESSOR",
+   "developer": "Heritage Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Compressor); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/tubesessor-plug-heritage-audio",
+    "https://www.soundonsound.com/reviews/heritage-audio-tubesessor",
+    "https://www.gearnews.com/the-heritage-audio-tubesessor-a-spin-on-a-famous-tube-compressor/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Integer",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 2 outlet(s): CDM, Synthtopia",
+   "sources": [
+    "https://cdm.link/sinevibes-integer-for-korg/",
+    "https://www.synthtopia.com/content/2025/03/13/sinevibes-intros-integer-buffer-delay-plugin-for-korg-multi-engine-instruments/",
+    "https://cdm.link/sinevibes-integer-and-free-presets/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Strokes",
+   "developer": "Cong Burn",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Sequencer); named by 2 outlet(s): MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/cong-burn-strokes-v133",
+    "https://www.soundonsound.com/reviews/cong-burn-strokes",
+    "https://www.musicradar.com/news/cong-burn-strokes-midi-sequencing-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SSL Fusion Transformer",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/sale-alert-get-ssl-fusion-transformer-for-almost-90-percent-off/",
+    "https://www.gearnews.com/ssl-fusion-transformer-plug-in-get-some-british-iron/",
+    "https://www.musicradar.com/news/ssl-fusion-transformer-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "DS-2 Synthesizer",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Gearnews",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/04/02/cherry-audio-intros-crumar-ds-2-synthesizer-plugin/",
+    "https://www.gearnews.com/stylophone-cpm-ds-2-synthesizer/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Multiphonics CV-3",
+   "developer": "Applied Acoustics Systems",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): CDM, Synthtopia",
+   "sources": [
+    "https://cdm.link/aas-multiphonics-cv-3-review/",
+    "https://www.synthtopia.com/content/2025/02/04/applied-acoustics-systems-multiphonics-cv-3-modular-synthesizer-adds-polyphony-more/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "WirePluck",
+   "developer": "Rob Papen",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/rob-papen-introduce-wirepluck",
+    "https://www.synthtopia.com/content/2025/07/22/rob-papen-intros-new-synthesizer-wirepluck/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Anthem Analog Synthesizer",
+   "developer": "Universal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.synthtopia.com/content/2025/06/20/universal-audio-intros-anthem-analog-synthesizer/",
+    "https://www.soundonsound.com/news/universal-audio-launch-anthem-analog-synthesizer"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Prisma",
+   "developer": "UVI",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 2 outlet(s): Synthtopia, Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/10/08/uvi-prisma-free/",
+    "https://www.synthtopia.com/content/2025/09/01/uvi-prisma-producer-lab-now-available/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Dialekt",
+   "developer": "Sugar Bytes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Groovebox); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/music-tech/software-apps/create-unique-and-professional-tracks-in-seconds-sugar-bytes-dialekt-is-an-8-track-groovebox-that-can-create-instant-songs-in-a-variety-of-genres",
+    "https://www.gearnews.com/sugar-bytes-dialekt-synths/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "VRAC+",
+   "developer": "BEATSURFING",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/07/03/beatsurfing-vrac/",
+    "https://www.gearnews.com/vrac-beatsurfing-freeware-synths/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Pianology",
+   "developer": "Rhodes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/rhodes-introduce-pianology",
+    "https://www.gearnews.com/rhodes-pianology-studio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Evolve Nest Acoustics",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/05/28/excite-audio-evolve-nest-acoustics-lite/",
+    "https://www.soundonsound.com/news/evolve-nest-acoustics-excite-audio"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Evolve Air",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/03/04/excite-audio-evolve-air-lite/",
+    "https://www.soundonsound.com/news/evolve-air-excite-audio"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Rhodes Clav Pro",
+   "developer": "Rhodes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/rhodes-launch-rhodes-clav-pro",
+    "https://www.synthtopia.com/content/2026/07/30/rhodes-expands-software-lineup-with-clav-pro/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Predictor",
+   "developer": "Sampleson",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/05/08/get-sampleson-predictor/",
+    "https://www.soundonsound.com/news/sampleson-release-predictor"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "TAPEoPLEX",
+   "developer": "Heritage Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 2 outlet(s): MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/music-tech/a-tape-delay-plugin-that-finally-sounds-like-the-real-thing-heritage-audio-takes-on-the-legendary-echoplex-with-its-tapeoplex-plugin",
+    "https://www.soundonsound.com/news/heritage-audio-launch-tapeoplex-plug"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Tape Double Track",
+   "developer": "AIR Music Technology",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/11/27/air-music-tech-tape-double-track/",
+    "https://www.gearnews.com/tape-double-track-air-music-tech-freeware-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Multiply",
+   "developer": "Acon Digital",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Chorus); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/multiply-2-free-plug-acon-digital",
+    "https://bedroomproducersblog.com/2026/07/28/acon-digital-multiply-2/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "MG4+",
+   "developer": "Antelope Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/10/29/antelope-audio-mg4-free/",
+    "https://www.gearnews.com/mg4-freeware-plugin-antelope-audio-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "CARBON Q",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/10/06/mastering-the-mix-carbon-q/",
+    "https://www.gearnews.com/mastering-the-mix-carbon-q-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SYMPH EQ",
+   "developer": "Heritage Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/heritage-audios-new-symph-eq-is-a-stereo-asymptotic-analog-equalizer/",
+    "https://www.soundonsound.com/news/heritage-audio-release-symph-eq-plug"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Equalizers",
+   "developer": "Softube",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/softube-launch-equalizers-plug",
+    "https://www.gearnews.com/softube-equalizers-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Ocean Way Studios Deluxe",
+   "developer": "Universal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/universal-audio-ocean-way-studios-deluxe-studio/",
+    "https://www.soundonsound.com/news/universal-audio-launch-ocean-way-studios-deluxe"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "PSP Chamber",
+   "developer": "PSP Audioware",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/psp-chamber-epi-lite-rasp-free-plugins/",
+    "https://www.soundonsound.com/news/psp-chamber-easyverb-plug-ins-pspaudioware"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Filtomika",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/cherry-audio-release-filtomika-plug",
+    "https://www.synthtopia.com/content/2024/12/19/cherry-audio-releases-filtomika-plugin-module-collection/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "FLTRS",
+   "developer": "MNTRA Instruments",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Filter); named by 2 outlet(s): Bedroom Producers Blog, Attack Magazine",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/04/25/mntra-fltrs-le/",
+    "https://www.attackmagazine.com/technique/tutorials/how-to-use-mntra-fltrs/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "SSL 4K G",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Channel Strip); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/ssl-4k-g",
+    "https://www.gearnews.com/ssl-4k-g-channel-strip-studio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "dime[ms]",
+   "developer": "time off audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Stereo Width); named by 2 outlet(s): Attack Magazine, MusicRadar",
+   "sources": [
+    "https://www.attackmagazine.com/news/time-off-audio-introduces-mid-side-plugin-host-dime-ms/",
+    "https://www.musicradar.com/music-tech/no-complicated-signal-routing-no-phase-issues-no-stress-time-off-audios-dime-ms-makes-mid-side-easy"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "STEREOVAULT",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Stereo Width); named by 2 outlet(s): Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/music-tech/soft-synths/mastering-the-mix-stereovault-review",
+    "https://bedroomproducersblog.com/2026/05/06/mastering-the-mix-stereovault/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "WIDE",
+   "developer": "Zynaptiq",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Stereo Width); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/zynaptiq-loud-and-wide-studio/",
+    "https://www.soundonsound.com/news/zynaptiq-introduce-loud-wide"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "PSP Wobbler",
+   "developer": "PSP Audioware",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Modulator); named by 2 outlet(s): CDM, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/pspaudioware-launch-psp-wobbler",
+    "https://cdm.link/psp-wobbler-alan-parsons/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "ModPlay",
+   "developer": "FSK Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Modulator); named by 2 outlet(s): Bedroom Producers Blog, Sound on Sound",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/07/23/fsk-audio-modplay/",
+    "https://www.soundonsound.com/news/modplay-plug-fsk-audio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-09"
   }
  ]
 }
