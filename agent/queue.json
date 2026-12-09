@@ -1705,7 +1705,7 @@
    "score": 5,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "Announced Dec 2026, not released yet (u-he homepage says soon); list on release"
+   "reason": "Announced, not released (checked 9 Dec 2026: Bonedo announcement only, no price or date)"
   },
   {
    "name": "JD-800",
@@ -3711,8 +3711,9 @@
     "https://www.synthtopia.com/content/2026/12/08/photondsp-intros-3d-gammadelay-wideengine-interactive-3d-audio-plugins/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "photondsp-3d-wideengine"
   },
   {
    "name": "Amped Omni Free",
@@ -3723,8 +3724,9 @@
     "https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ml-sound-lab-amped-omni"
   },
   {
    "name": "djay Pro",
@@ -3735,8 +3737,9 @@
     "https://www.attackmagazine.com/news/algoriddims-djay-pro-6-maps-song-structure-on-device/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "algoriddim-djay-pro"
   },
   {
    "name": "LIMITER",
@@ -3764,8 +3767,9 @@
     "https://www.soundonsound.com/news/vibe-analog-machines-universal-audio"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "universal-audio-vibe-analog-machines"
   },
   {
    "name": "SyndtSphere",
@@ -3778,8 +3782,9 @@
     "https://bedroomproducersblog.com/2025/02/07/klevgrand-syndtsphere-2/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-syndtsphere"
   },
   {
    "name": "Pulse",
@@ -3806,8 +3811,9 @@
     "https://www.soundonsound.com/news/gforce-launch-official-prophet-5-soft-synth"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "gforce-prophet-5"
   },
   {
    "name": "Rumble",

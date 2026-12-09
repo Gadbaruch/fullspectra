@@ -20,7 +20,7 @@ last_update_note: "Version 2.8 on the product page"
 added: 2026-12-08
 differentiators:
   - text: "A binaural distance panner: drag a sound around and closer or further away, with early and late reflections for realism."
-    vs: &peers [brainworx-bx-stereomaker, cableguys-panshaper, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
+    vs: &peers [brainworx-bx-stereomaker, cableguys-panshaper, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine]
   - text: "Sparse algorithmic reverb, width and tilt controls, and an LFO for movement."
     vs: *peers
   - text: "Full edition adds a binaural delay for polyrhythmic ping-pong echoes."
@@ -90,3 +90,4 @@ A panner that places sound by distance and direction using binaural processing, 
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Stereo imaging: binaural placement.
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).

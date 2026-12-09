@@ -21,7 +21,7 @@ last_update_note: "v4.5.1 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Four-deck DJ software with per-deck stem separation."
-    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, audio-damage-enso]
+    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, audio-damage-enso, algoriddim-djay-pro]
   - text: "Timecode vinyl/CD control and Remix decks."
     vs: *peers
 keywords:
@@ -152,3 +152,4 @@ NI's four-deck DJ software. Version 4 adds stem separation (iZotope RX tech) so 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
