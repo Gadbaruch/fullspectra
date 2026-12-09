@@ -4,7 +4,7 @@ name: "Plugin Viewer"
 slug: offscript-plugin-viewer
 developer: OFFSCRIPT
 developer_note: "One-person developer run by Turan Baghmanov (Azerbaijan), per OFFSCRIPT's terms page; sales handled by Paddle as reseller"
-category: workstations/plugin-hosts
+category: utilities/routing
 platforms: [Windows]
 platforms_note: "Windows 10/11 · Ableton Live 11.3+ or 12 with Max for Live · 64-bit VST3 and VST2 plugins (VST2 on a best-effort basis) · a Mac version (macOS 11+, Live 11.2.7+) is being updated and not on sale on 9 Dec 2026; buyers get it when it returns"
 formats: [Max for Live]
@@ -20,10 +20,10 @@ last_update_note: "Site shows 'Out now'; terms updated 7 Dec 2026. No changelog 
 added: 2026-12-09
 differentiators:
   - text: "Runs as a Max for Live device, showing VST plugin interfaces right in Ableton Live's device view instead of floating windows."
-    vs: &peers [apple-mainstage, arctone-studio, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
-  - text: "Works only in Ableton Live; the other hosts here run standalone or as plugins in any DAW."
+    vs: &peers [waves-immersive-wrapper]
+  - text: "Works only in Ableton Live, on Windows for now."
     vs: *peers
-  - text: "At $10 one-time, the lowest-priced paid host on this shelf."
+  - text: "Hosts up to eight plugins side by side per device, effects or an instrument on a MIDI track."
     vs: *peers
 keywords:
   - k: lightweight
@@ -92,5 +92,6 @@ A Max for Live device that loads your VST3 and VST2 plugins inside Ableton Live'
 ## History
 - 2026-12-09 created and published by agent from link sent by Gad (found on Instagram)
 - 2026-12-09 first skipped as a single-host add-on (Max for Live device); Gad: "its a utility, we should have it". Listed as an exception to the add-on rule (see DECISIONS.md)
-- 2026-12-09 filed under workstations/plugin-hosts: developer describes it as hosting "Your VST plugins, inside Ableton Live", same job as Metaplugin and PatchWork on that shelf (Utilities has no plugin-host shelf)
+- 2026-12-09 first filed under workstations/plugin-hosts: developer describes it as hosting "Your VST plugins, inside Ableton Live", same job as Metaplugin and PatchWork on that shelf (Utilities has no plugin-host shelf)
 - 2026-12-09 new format value `Max for Live` added for it
+- 2026-12-09 moved to utilities/routing at Gad's request ("move it to utilities"); Routing chosen as it holds the other plugin wrapper (Waves Immersive Wrapper); Plugin managers is for installing and updating plugins. Differentiators rewritten against waves-immersive-wrapper; first shelf peer checked, so 'only' claims avoided.

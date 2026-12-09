@@ -22,7 +22,7 @@ last_update_note: "Gig Performer 5.4.2 (community announcement, around April 202
 added: 2026-12-07
 differentiators:
   - text: "Wire instruments, effects and hardware with virtual cables, then switch songs without gaps."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, offscript-plugin-viewer]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
   - text: "Pro and Essentials editions for bigger and simpler rigs."
     vs: *peers
 keywords:
@@ -113,3 +113,4 @@ A plugin host for playing live: you connect instruments, effects and hardware wi
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. Essentials $59 read on gigperformer.com/gig-performer-essentials 8 Dec 2026.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).

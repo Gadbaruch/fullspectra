@@ -20,7 +20,7 @@ last_update_note: "Not verified; DDMF lists current Apple Silicon and Linux supp
 added: 2026-12-07
 differentiators:
   - text: "Runs inside your DAW as a routing graph of plugins, with up to 16 instrument outputs."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, offscript-plugin-viewer]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio]
   - text: "Often used to run VST or AU plugins in Pro Tools, or VST in Logic."
     vs: *peers
 keywords:
@@ -87,3 +87,4 @@ A plugin that hosts other plugins: inside your DAW you build a routing graph of 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
+- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).

@@ -4,7 +4,7 @@ Newest first. Each entry: what, why, how to undo.
 
 ## 2026-12-09 — First exception to the add-on rule: OFFSCRIPT Plugin Viewer
 Gad: "its a utility, we should have it" about OFFSCRIPT Plugin Viewer, a Max for Live device that hosts VST plugins inside Live's device view.
-- **Listed** as `offscript-plugin-viewer` under Workstations › Plugin hosts (the shelf for tools that host other plugins; Utilities has none).
+- **Listed** as `offscript-plugin-viewer`, first under Workstations › Plugin hosts, then moved the same day to Utilities › Routing at Gad's request ("move it to utilities").
 - **New format value `Max for Live`** in `FORMATS` (content config + filter core). Like `Library`, the Format filter only offers it on shelves that have one.
 - **Scope:** an exception for this product only; the single-host rule stands for everything else (packs, factory devices, other M4L devices, Kontakt libraries). Further exceptions only from Gad.
 - *Undo:* delete the listing and its images, remove `Max for Live` from both `FORMATS` lists and the ShelfList filter line.
