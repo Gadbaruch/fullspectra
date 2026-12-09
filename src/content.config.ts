@@ -49,6 +49,7 @@ const listings = defineCollection({
       developer: z.string().min(1),
       developer_note: z.string().optional(),
       category: z.string(),
+      also_in: z.array(z.string()).default([]), // other shelves it also shows on (Gad's call); its home stays `category`
       platforms: z.array(z.enum(PLATFORMS)).min(1),
       platforms_note: z.string().optional(),
       formats: z.array(z.enum(FORMATS)).min(1),
@@ -123,6 +124,11 @@ const listings = defineCollection({
       }
       const pathErr = validateListingPath(d.category);
       if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
+      for (const [i, p] of d.also_in.entries()) {
+        const err = validateListingPath(p);
+        if (err) ctx.addIssue({ code: 'custom', path: ['also_in', i], message: err });
+        if (p === d.category) ctx.addIssue({ code: 'custom', path: ['also_in', i], message: 'also_in repeats the home category' });
+      }
       if (d.instrument.length && !d.category.startsWith('instruments/')) {
         ctx.addIssue({ code: 'custom', path: ['instrument'], message: '`instrument` is only for listings under Instruments' });
       }

@@ -240,3 +240,4 @@ Gad's notes after testing the branch.
   name when the link is a social post, since the agent doesn't read social platforms).
 - Gad asked for protection against bots and abuse: Turnstile, per-IP burst limit, daily caps per visitor
   and per site, link checks, honeypot, one issue per link (details in workers/flags/README.md).
+- **`also_in`: a listing can show on more shelves than its home** (Gad, 9 Dec 2026). Optional list of category paths (validated against the taxonomy). The tool shows and counts on those shelves too; its home `category` still sets breadcrumbs, back link, alternatives and differentiator peers. The listing page shows an "Also in" fact with links. No schema version bump: optional field, nothing to backfill. First use: PatchWorld (home Modular patching) also on Toys › VR & XR worlds, first there by rank 1. Moving it into Toys was rejected because the brief's Toys test says a tool you can make tracks with isn't a toy.

@@ -59,10 +59,11 @@ export function byKnown(a: Listing, b: Listing) {
   return ra - rb || a.data.name.localeCompare(b.data.name);
 }
 
-/** Listings filed at or below a taxonomy node. */
+/** Listings filed at or below a taxonomy node, including ones that are `also_in` it. */
 export function under(list: Listing[], c: Category, s?: Shelf, x?: SubShelf) {
   const prefix = [c.slug, s?.slug, x?.slug].filter(Boolean).join('/');
-  return list.filter((e) => e.data.category === prefix || e.data.category.startsWith(prefix + '/'));
+  const at = (p: string) => p === prefix || p.startsWith(prefix + '/');
+  return list.filter((e) => at(e.data.category) || e.data.also_in.some(at));
 }
 
 /** Top 3 for card image strips: ones with a product image first (a placeholder never leads), then featured, then most known. */
@@ -165,7 +166,7 @@ export function filterData(e: Listing) {
 export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
 
 export function totalCount(list: Listing[]) {
-  return categories.reduce((t, c) => t + under(list, c).length, 0);
+  return new Set(categories.flatMap((c) => under(list, c))).size; // a tool also_in another category counts once
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

@@ -5,6 +5,7 @@ slug: patchworld
 developer: PatchXR
 developer_note: Swiss-Danish studio
 category: workstations/modular-patching
+also_in: [toys/vr-xr-worlds]
 platforms: [VR]
 platforms_note: Meta Quest, Pico, Viveport, Steam PC VR; desktop mode via Steam (OS to confirm)
 formats: [Standalone]
@@ -153,3 +154,4 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
 - 2026-12-07 images added from the Steam store page
 - 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every modular-patching listing; the comparison sentence moved out of the Summary. schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-09 also shown on Toys › VR & XR worlds (Gad), first there by rank 1; home stays Modular patching.
