@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:18:43.211Z",
+  "updated": "2026-12-09T16:46:53.595Z",
   "listings": {
     "ableton-note": [
       {
@@ -7,7 +7,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1633243177",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -20,13 +20,89 @@
         }
       }
     ],
+    "alexander-zolotov-virtual-ans-3": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1465860248",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 5.99,
+            "current": 5.99
+          },
+          "EUR": {
+            "regular": 6.99,
+            "current": 6.99
+          }
+        }
+      }
+    ],
+    "algoriddim-djay-pro": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id450527929",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "algoriddim-neural-mix-pro": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1527105121",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "apesoft-ipulsaret": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id565880268",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
     "apple-garageband": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id682658836",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -43,7 +119,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id408709785",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -62,7 +138,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id634148309",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 199.99,
@@ -79,7 +155,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1615087040",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -98,7 +174,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id634159523",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -111,13 +187,144 @@
         }
       }
     ],
+    "audio-damage-axon-3": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6469712202",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 5.99,
+            "current": 5.99
+          },
+          "EUR": {
+            "regular": 6.99,
+            "current": 6.99
+          }
+        }
+      }
+    ],
+    "audio-damage-evil-otto": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6760843522",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "audio-damage-quanta-2": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6670520767",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 14.99,
+            "current": 14.99
+          },
+          "EUR": {
+            "regular": 17.99,
+            "current": 17.99
+          }
+        }
+      }
+    ],
     "audio-modeling-camelot": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1326331127",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 29.99,
+            "current": 29.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      }
+    ],
+    "audio-modeling-swam-saxophones": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1458109152",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 29.99,
+            "current": 29.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1458095196",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 29.99,
+            "current": 29.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      }
+    ],
+    "audio-modeling-swam-solo-brass": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1457864409",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 29.99,
+            "current": 29.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      }
+    ],
+    "audio-modeling-swam-solo-strings": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1458132239",
+        "platform": "iOS",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -136,7 +343,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6736359975",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -155,7 +362,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1592022030",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -174,7 +381,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6569241930",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -190,7 +397,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/atoms",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -209,7 +416,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6449602868",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -225,7 +432,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/ba-1",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -244,7 +451,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446279607",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -260,7 +467,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/comeback-kid-delay-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 69,
@@ -279,7 +486,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1609936795",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -295,7 +502,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/crystalline",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -313,7 +520,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/grainferno",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -332,7 +539,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6618145781",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -348,7 +555,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/humanoid",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -366,7 +573,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/hyperwarp",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -384,7 +591,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/i-heart-ny-parallel-compression-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 39,
@@ -403,7 +610,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1639903928",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -419,7 +626,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/ihny-2",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -438,7 +645,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1597777029",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -457,7 +664,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1604356083",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -475,7 +682,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/parallel-aggressor-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 69,
@@ -494,7 +701,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1659406720",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -512,7 +719,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/smooth-operator-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -530,7 +737,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/spaced-out-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -548,7 +755,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/subculture",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -567,7 +774,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446288776",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -583,7 +790,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/super-vhs-multi-fx-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 69,
@@ -602,7 +809,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446287957",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -618,7 +825,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/taip-plugin",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 99,
@@ -637,7 +844,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6752663225",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -653,7 +860,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/tekno",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -672,7 +879,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6753751150",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -688,7 +895,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/transit",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 129,
@@ -707,7 +914,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6738417201",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -720,13 +927,51 @@
         }
       }
     ],
+    "bandlab-mastering": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id968585775",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "beatmaker-3": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1060317024",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 24.99,
+            "current": 24.99
+          },
+          "EUR": {
+            "regular": 29.99,
+            "current": 29.99
+          }
+        }
+      }
+    ],
     "bloom": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id292792586",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -743,7 +988,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1438214016",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -756,13 +1001,32 @@
         }
       }
     ],
-    "chow-tape-model": [
+    "borderlands-granular": [
       {
         "source": "appstore",
         "store": "App Store",
-        "url": "https://apps.apple.com/app/id1557806564",
+        "url": "https://apps.apple.com/app/id561369733",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 19.99,
+            "current": 19.99
+          },
+          "EUR": {
+            "regular": 22.99,
+            "current": 22.99
+          }
+        }
+      }
+    ],
+    "brain-fm": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1110684238",
+        "platform": "iOS",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -775,13 +1039,125 @@
         }
       }
     ],
+    "bram-bos-ruismaker": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1122156899",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 5.99,
+            "current": 5.99
+          }
+        }
+      }
+    ],
+    "brian-eno-reflection": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1180524479",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 30.99,
+            "current": 30.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      }
+    ],
+    "chow-tape-model": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1557806564",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "decomposer-sitala": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1605657678",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
+    "deflemask": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1560048103",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 14.99,
+            "current": 14.99
+          },
+          "EUR": {
+            "regular": 17.99,
+            "current": 17.99
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1390797126",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 6.99,
+            "current": 6.99
+          },
+          "EUR": {
+            "regular": 7.99,
+            "current": 7.99
+          }
+        }
+      }
+    ],
     "drambo": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1469365718",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -794,13 +1170,68 @@
         }
       }
     ],
+    "endel": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1346247457",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "eon-jean-michel-jarre": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1477959945",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 8.99,
+            "current": 8.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1519021843",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 8.99,
+            "current": 8.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
     "eventide-mangledverb": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1463787067",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -819,7 +1250,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1094758623",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 11.99,
@@ -838,7 +1269,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6757433041",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -857,7 +1288,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468273683",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -876,7 +1307,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468277373",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -895,7 +1326,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468295823",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -914,7 +1345,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468280455",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -933,7 +1364,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6741810394",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -952,7 +1383,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6470926753",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -971,7 +1402,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1518975160",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -990,7 +1421,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1569170071",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -1009,7 +1440,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1671810470",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -1028,7 +1459,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1594574554",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -1041,13 +1472,32 @@
         }
       }
     ],
+    "fadr": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6783070206",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "fugue-machine-rubato": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6670253122",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1060,13 +1510,49 @@
         }
       }
     ],
-    "helio": [
+    "future-moments-audiomaster": [
       {
         "source": "appstore",
         "store": "App Store",
-        "url": "https://apps.apple.com/app/id6502380900",
+        "url": "https://apps.apple.com/app/id1091734833",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1245652090",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 99.99,
+            "current": 99.99
+          },
+          "EUR": {
+            "regular": 99.99,
+            "current": 99.99
+          }
+        }
+      }
+    ],
+    "gaudio-studio": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6673895619",
+        "platform": "iOS",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1079,13 +1565,70 @@
         }
       }
     ],
+    "helio": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6502380900",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "imaginando-frms": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1381392223",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 8.99,
+            "current": 8.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
+    "interval-studios-thicket-classic": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id364824621",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 1.99,
+            "current": 1.99
+          },
+          "EUR": {
+            "regular": 1.99,
+            "current": 1.99
+          }
+        }
+      }
+    ],
     "izotope-trash": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6475314304",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1104,7 +1647,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1125826534",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1117,13 +1660,51 @@
         }
       }
     ],
+    "jimaudio-groove-rider-2": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6480135731",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 34.99,
+            "current": 34.99
+          },
+          "EUR": {
+            "regular": 39.99,
+            "current": 39.99
+          }
+        }
+      }
+    ],
+    "klevgrand-syndtsphere": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1273945851",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 1.99,
+            "current": 1.99
+          },
+          "EUR": {
+            "regular": 1.99,
+            "current": 1.99
+          }
+        }
+      }
+    ],
     "koala-sampler": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1449584007",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1136,13 +1717,51 @@
         }
       }
     ],
+    "korg-gadget-3": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id791077159",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 19.99,
+            "current": 19.99
+          },
+          "EUR": {
+            "regular": 22.99,
+            "current": 22.99
+          }
+        }
+      }
+    ],
+    "korg-ikaossilator": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id452559831",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
     "korg-wavestation": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1118072618",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -1161,7 +1780,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1055636344",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -1174,13 +1793,87 @@
         }
       }
     ],
+    "lalal-ai": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6448799140",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "loopmasters-loopcloud": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6823106525",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "loopy-pro": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1492670451",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "melodics": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1474895145",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6504540940",
+        "platform": "iOS",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1199,7 +1892,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468259834",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -1212,13 +1905,13 @@
         }
       }
     ],
-    "n-track-studio": [
+    "mixvibes-remixlive": [
       {
         "source": "appstore",
         "store": "App Store",
-        "url": "https://apps.apple.com/app/id1130289718",
+        "url": "https://apps.apple.com/app/id1058801458",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1231,13 +1924,241 @@
         }
       }
     ],
+    "modartt-pianoteq": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1642344241",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "moises": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1515796612",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "moodscaper": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1088768073",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 1.99,
+            "current": 1.99
+          },
+          "EUR": {
+            "regular": 1.99,
+            "current": 1.99
+          }
+        }
+      }
+    ],
+    "moog-animoog-galaxy": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6471704891",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 29.99,
+            "current": 29.99
+          },
+          "EUR": {
+            "regular": 34.99,
+            "current": 34.99
+          }
+        }
+      }
+    ],
+    "mubert": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1154429580",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "n-track-studio": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1130289718",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "nodebeat": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1548397820",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "normalware-bebot": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id300309944",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 1.99,
+            "current": 1.99
+          },
+          "EUR": {
+            "regular": 1.99,
+            "current": 1.99
+          }
+        }
+      }
+    ],
+    "odio-spatial-soundscapes": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1556016869",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "okaynokay-seaquence": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1106270489",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "operator-xr-music-creation": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6747340770",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 3.99,
+            "current": 3.99
+          },
+          "EUR": {
+            "regular": 3.99,
+            "current": 3.99
+          }
+        }
+      }
+    ],
+    "patatap": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id880626868",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 1.99,
+            "current": 1.99
+          },
+          "EUR": {
+            "regular": 1.99,
+            "current": 1.99
+          }
+        }
+      }
+    ],
     "patterning-3": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1631913793",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1254,7 +2175,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6778567476",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1273,7 +2194,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1619014008",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1292,7 +2213,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6473122351",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1305,13 +2226,216 @@
         }
       }
     ],
+    "pluginfo": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1626412949",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 2.99,
+            "current": 2.99
+          },
+          "EUR": {
+            "regular": 2.99,
+            "current": 2.99
+          }
+        }
+      }
+    ],
+    "quantiloop": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1268082518",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1156213359",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 14.99,
+            "current": 14.99
+          },
+          "EUR": {
+            "regular": 17.99,
+            "current": 17.99
+          }
+        }
+      }
+    ],
+    "ragnarock": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6566189873",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "rocksmith-plus": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1571139807",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "rytmos": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1673697954",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "samplism": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1006401965",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1034950576",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 59.99,
+            "current": 59.99
+          },
+          "EUR": {
+            "regular": 69.99,
+            "current": 69.99
+          }
+        }
+      }
+    ],
+    "scape": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id506703636",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 11.99,
+            "current": 11.99
+          },
+          "EUR": {
+            "regular": 12.99,
+            "current": 12.99
+          }
+        }
+      }
+    ],
+    "so-far-so-good-incredibox": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1093131935",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 4.99,
+            "current": 4.99
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1437906083",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 4.99,
+            "current": 4.99
+          }
+        }
+      }
+    ],
     "steinberg-cubasis": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1207839273",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -1330,7 +2454,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id324462544",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -1343,13 +2467,106 @@
         }
       }
     ],
+    "tardigrain": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1344470087",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 5.99,
+            "current": 5.99
+          },
+          "EUR": {
+            "regular": 6.99,
+            "current": 6.99
+          }
+        }
+      }
+    ],
+    "trambustissimo-tacta-percussion": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6818252016",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 11.99,
+            "current": 11.99
+          }
+        }
+      }
+    ],
+    "trope": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id312164495",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 3.99,
+            "current": 3.99
+          },
+          "EUR": {
+            "regular": 3.99,
+            "current": 3.99
+          }
+        }
+      }
+    ],
+    "twistedwave-audio-editor": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id401438496",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      },
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id690359266",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "unfiltered-audio-bass-mint": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1638381373",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1368,7 +2585,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6743767101",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1387,7 +2604,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444068732",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1406,7 +2623,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444132258",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1425,7 +2642,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444164740",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1444,7 +2661,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444164617",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1457,13 +2674,32 @@
         }
       }
     ],
+    "voisona": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6478200421",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "waldorf-streichfett": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6746478754",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -1476,13 +2712,70 @@
         }
       }
     ],
+    "wooji-juice-hokusai-audio-editor": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id432079746",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "wotja": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1344821101",
         "platform": "iOS",
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "yatatoy-loopimal": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id964743113",
+        "platform": "iOS",
+        "checked": "2026-12-09",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 5.99,
+            "current": 5.99
+          }
+        }
+      }
+    ],
+    "yousician": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id959883039",
+        "platform": "iOS",
+        "checked": "2026-12-09",
         "prices": {
           "USD": {
             "regular": 0,
