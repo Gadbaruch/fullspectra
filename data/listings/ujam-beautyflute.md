@@ -21,7 +21,7 @@ added: 2026-12-09
 instrument: [woodwind]
 differentiators:
   - text: "A deliberately over-the-top flute: pick a model, an 'emoción' and an ambience and play."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, tekit-audio-recsoprano]
   - text: "Aimed at hooks and toplines rather than orchestral realism."
     vs: *peers
   - text: "Part of UJAM's light-hearted Beauty series."
@@ -80,3 +80,4 @@ A playful flute instrument for hooks and toplines. Choose a flute model, an emot
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Winds: a stylised flute instrument.
+- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

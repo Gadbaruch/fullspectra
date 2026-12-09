@@ -21,7 +21,7 @@ added: 2026-12-09
 instrument: [brass]
 differentiators:
   - text: "A sampled orchestral brass section: tubas, French horns, trombones and trumpets."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, tekit-audio-recsoprano]
   - text: "Sustain, legato and staccato articulations, with each section adjustable separately."
     vs: *peers
   - text: "Creative and FX pages from MSoundFactory for sound design beyond realism."
@@ -75,3 +75,4 @@ An orchestral brass section for MeldaProduction's MSoundFactory: tubas, horns, t
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Winds: a sampled orchestral brass section.
+- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

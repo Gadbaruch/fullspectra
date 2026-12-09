@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Turns MIDI, audio or live microphone input into a painting, with the same piece always giving the same base image."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, blob-opera, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, blob-opera, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
   - text: "Works in reverse: reads a photo or painting as a score and plays it in a composer style."
     vs: *peers
   - text: "24 painter-inspired styles; optional AI composes music from a text mood or a photo."
@@ -94,3 +94,4 @@ A music-visualisation toy that paints a picture as a song plays, from MIDI files
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Musical toys: a playful music-to-painting app.
 - 2026-12-08 differentiators re-checked against new shelf peers (blob-opera, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).

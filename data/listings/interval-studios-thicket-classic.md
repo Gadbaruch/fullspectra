@@ -20,7 +20,7 @@ last_update_note: "v2.52, 8 Oct 2015 (iOS 9 crash fix); 2.40 (Oct 2013) added Au
 added: 2026-12-09
 differentiators:
   - text: "Touch and gestures shape a web of moving lines and its sound at the same time, across five modes switched by tilting the device or swiping."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
   - text: "Has a child lock that hides the interface and menus, and video out for playing it on a projector or monitor."
     vs: *peers
   - text: "A paid ($1.99) iPhone and iPad app whose last update was in October 2015."
@@ -112,3 +112,4 @@ An audiovisual toy for iPhone and iPad: you touch, drag and tilt the screen, and
 
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Toys › Musical toys (confirmed by Gad): the App Store describes it as "part art piece, part toy, part wind chime". Facts from the US App Store page (description, version history, compatibility, price) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).

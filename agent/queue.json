@@ -6786,10 +6786,9 @@
     "https://1oogames.itch.io/lovely-composer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "1oogames-lovely-composer"
   },
   {
    "name": "WaveTracker",
@@ -6800,10 +6799,9 @@
     "https://squiggythings.itch.io/wavetracker"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "wavetracker"
   },
   {
    "name": "Pata Tracker",
@@ -6814,10 +6812,9 @@
     "https://pixwlk.itch.io/pata-tracker"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "pata-tracker"
   },
   {
    "name": "FamiStudio",
@@ -6828,10 +6825,9 @@
     "https://bleubleu.itch.io/famistudio"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "famistudio"
   },
   {
    "name": "Soraboy VST",
@@ -6842,10 +6838,9 @@
     "https://shadowsora211.itch.io/soraboy"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "soraboy"
   },
   {
    "name": "Emergence",
@@ -6856,10 +6851,9 @@
     "https://daniel-gergely.itch.io/emergence1"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "daniel-gergely-emergence"
   },
   {
    "name": "Nimble Kick",
@@ -6870,10 +6864,9 @@
     "https://nimble.itch.io/kick"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "nimble-kick"
   },
   {
    "name": "klattsch",
@@ -6884,10 +6877,9 @@
     "https://crashunited.itch.io/klattsch"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "crash-united-klattsch"
   },
   {
    "name": "Petaporon",
@@ -6898,10 +6890,9 @@
     "https://pixwlk.itch.io/petaporon"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "petaporon"
   },
   {
    "name": "funkloch",
@@ -6912,10 +6903,9 @@
     "https://crashunited.itch.io/funkloch"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "crash-united-funkloch"
   },
   {
    "name": "Ribs",
@@ -6926,10 +6916,9 @@
     "https://hvoyaaudio.itch.io/ribs"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "hvoya-audio-ribs"
   },
   {
    "name": "Horror Engine — Physical Horror Synth (Browser + Free VST3 / CLAP)",
@@ -6940,10 +6929,9 @@
     "https://snazzygaz.itch.io/horror-engine"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "horror-engine"
   },
   {
    "name": "rFXGen",
@@ -6954,10 +6942,9 @@
     "https://raylibtech.itch.io/rfxgen"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "raylib-rfxgen"
   },
   {
    "name": "DWAM – Drummer Without A Mother",
@@ -6968,10 +6955,9 @@
     "https://alsndrrst.itch.io/dwam-drummer-without-a-mother"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "dwam-drummer-without-a-mother"
   },
   {
    "name": "plynth",
@@ -6982,10 +6968,9 @@
     "https://plynth.itch.io/plynth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "plynth"
   },
   {
    "name": "Chips",
@@ -6996,10 +6981,9 @@
     "https://jeffreymdunn.itch.io/chips"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "audimancy-chips"
   },
   {
    "name": "ALMAMPlayer",
@@ -7010,10 +6994,9 @@
     "https://almam.itch.io/almamplayer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "almamplayer"
   },
   {
    "name": "Oxide Tracker",
@@ -7024,10 +7007,9 @@
     "https://paranoidcactus.itch.io/oxidetracker"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "oxide-tracker"
   },
   {
    "name": "Deimos",
@@ -7038,10 +7020,9 @@
     "https://tom-trnk.itch.io/deimos"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "tom-trnk-deimos"
   },
   {
    "name": "SLURP",
@@ -7052,10 +7033,9 @@
     "https://isivisi.itch.io/slurp"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "isivisi-slurp"
   },
   {
    "name": "Chiptune Anatomy Punk Console",
@@ -7066,10 +7046,9 @@
     "https://chiptune-anatomy.itch.io/chiptune-anatomy-punk-console"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "chiptune-anatomy-punk-console"
   },
   {
    "name": "ＣＲＯＤＲ",
@@ -7080,10 +7059,9 @@
     "https://heysnapshere.itch.io/crodr-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "crodr"
   },
   {
    "name": "Vesperplatte – Texture Synthesizer",
@@ -7094,10 +7072,9 @@
     "https://alsndrrst.itch.io/vesperplatte"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "vesperplatte"
   },
   {
    "name": "Repitch",
@@ -7108,10 +7085,9 @@
     "https://maxpollack.itch.io/repitch"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "max-pollack-repitch"
   },
   {
    "name": "MKPryzmat",
@@ -7122,10 +7098,9 @@
     "https://komorra.itch.io/mkpryzmat"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "komorra-mkpryzmat"
   },
   {
    "name": "FILTERKASTEN – Stereo Filter & Modulation [FREE DL]",
@@ -7136,10 +7111,9 @@
     "https://alsndrrst.itch.io/filterkasten"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "filterkasten"
   },
   {
    "name": "Skynr MIDI",
@@ -7150,10 +7124,9 @@
     "https://skynrlabs.itch.io/skynr-midi"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "skynr-midi"
   },
   {
    "name": "Misstortion 2",
@@ -7164,10 +7137,9 @@
     "https://nimble.itch.io/misstortion"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "nimble-misstortion-2"
   },
   {
    "name": "Dussek",
@@ -7178,10 +7150,9 @@
     "https://ccoors.itch.io/dussek"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "dussek"
   },
   {
    "name": "Vendaval",
@@ -7192,10 +7163,9 @@
     "https://caiojmini.itch.io/vendaval"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "vendaval"
   },
   {
    "name": "Melodrumatic",
@@ -7206,10 +7176,9 @@
     "https://usdivad.itch.io/melodrumatic"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "melodrumatic"
   },
   {
    "name": "Mika Micro",
@@ -7220,10 +7189,9 @@
     "https://tesselode.itch.io/mika-micro"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "mika-micro"
   },
   {
    "name": "Tetorica 2A03 Synth",
@@ -7234,10 +7202,9 @@
     "https://kyorohiro.itch.io/tetorica-2a03-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "itch.io page shows only the app icon, no product screenshot"
   },
   {
    "name": "Tetorica SID Synth",
@@ -7248,10 +7215,9 @@
     "https://kyorohiro.itch.io/tetorica-sid-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "itch.io page shows only the app icon, no product screenshot"
   },
   {
    "name": "Tetorica FM2612 Synth",
@@ -7262,10 +7228,9 @@
     "https://kyorohiro.itch.io/tetorica-fm2612"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "itch.io page shows only the app icon, no product screenshot"
   },
   {
    "name": "The Seeker: RESONATE",
@@ -7276,10 +7241,9 @@
     "https://c12hz.itch.io/the-seeker-resonate"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "the-seeker-resonate"
   },
   {
    "name": "Selene Full Edition",
@@ -7290,10 +7254,9 @@
     "https://auburnsounds.itch.io/selene"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "auburn-sounds-selene"
   },
   {
    "name": "Hand Link",
@@ -7304,10 +7267,9 @@
     "https://handlink.itch.io/hand-link"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "hand-link"
   },
   {
    "name": "Puck's Music Painter + Vocalizer",
@@ -7318,10 +7280,9 @@
     "https://puszke.itch.io/pucks-music-painter"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "pucks-music-painter"
   },
   {
    "name": "Kollatz",
@@ -7332,10 +7293,9 @@
     "https://auxdemux.itch.io/kollatz"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "auxdemux-kollatz"
   },
   {
    "name": "Cacophony",
@@ -7346,10 +7306,9 @@
     "https://subalterngames.itch.io/cacophony"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "cacophony"
   },
   {
    "name": "Melodizer",
@@ -7360,10 +7319,9 @@
     "https://damikyu.itch.io/melodizer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "melodizer"
   },
   {
    "name": "diffuse",
@@ -7374,10 +7332,9 @@
     "https://daniel-gergely.itch.io/diffuse"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "daniel-gergely-diffuse"
   },
   {
    "name": "Apricot",
@@ -7388,10 +7345,9 @@
     "https://nakst.itch.io/apricot"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "nakst-apricot"
   },
   {
    "name": "Cogg (Free Effects Plugin)",
@@ -7402,10 +7358,9 @@
     "https://plasma-hype.itch.io/cogg"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "plasmatic-cogg"
   },
   {
    "name": "Midinous",
@@ -7416,10 +7371,9 @@
     "https://jae-skadi.itch.io/midinous"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "midinous"
   },
   {
    "name": "SS PSX DAW: PS1 & PS2 Style DAW for Low Poly Games",
@@ -7430,10 +7384,9 @@
     "https://iconoclaststudios.itch.io/solid-sound-psx-plug-and-play-daw-for-low-poly-sound"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "solid-sound-psx"
   },
   {
    "name": "PocketDial",
@@ -7444,10 +7397,9 @@
     "https://usdivad.itch.io/pocketdial"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "pocketdial"
   },
   {
    "name": "Chip-O-Tronic (VST + CLAP)",
@@ -7458,10 +7410,9 @@
     "https://storedraumen-games.itch.io/chip-o-tronic"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "chip-o-tronic"
   },
   {
    "name": "Draum 1040 midi-sequencer",
@@ -7472,10 +7423,9 @@
     "https://storedraumen-games.itch.io/draum-1040-midi-sequencer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "draum-1040"
   },
   {
    "name": "Piano Trainer",
@@ -7486,10 +7436,9 @@
     "https://zaneh.itch.io/piano-trainer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "zaneh-piano-trainer"
   },
   {
    "name": "EUCLIDTRACK",
@@ -7500,10 +7449,9 @@
     "https://boorch.itch.io/euclidtrack"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "runs on a handheld (TrimUI Brick), not a supported platform"
   },
   {
    "name": "OneTrick CHONK",
@@ -7514,10 +7462,9 @@
     "https://punklabs.itch.io/ot-chonk"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "punk-labs-onetrick-chonk"
   },
   {
    "name": "MKSampleStorm",
@@ -7528,10 +7475,9 @@
     "https://komorra.itch.io/mksamplestorm"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "komorra-mksamplestorm"
   },
   {
    "name": "Goat Choir",
@@ -7542,10 +7488,9 @@
     "https://goat-choir.itch.io/goat-choir"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "goat-choir"
   },
   {
    "name": "v_GR1D",
@@ -7556,10 +7501,9 @@
     "https://auxdemux.itch.io/v-gr1d"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "auxdemux-v-gr1d"
   },
   {
    "name": "Fuzzboy",
@@ -7570,10 +7514,9 @@
     "https://direktdsp.itch.io/fuzzboy"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "direktdsp-fuzzboy"
   },
   {
    "name": "Wonktone",
@@ -7584,10 +7527,9 @@
     "https://oldays-studios.itch.io/wonktone"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "wonktone"
   },
   {
    "name": "Nu:Cat",
@@ -7598,10 +7540,9 @@
     "https://kitsunebi-games.itch.io/nucat"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "nu-cat"
   },
   {
    "name": "NanoTone Synth",
@@ -7612,10 +7553,9 @@
     "https://dylancassidy.itch.io/nanotone-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "nanotone-synth"
   },
   {
    "name": "Kiseleen",
@@ -7626,10 +7566,9 @@
     "https://auxdemux.itch.io/kiseleen"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "auxdemux-kiseleen"
   },
   {
    "name": "Sigilgraph Audio Workbench",
@@ -7640,10 +7579,9 @@
     "https://sigilworks.itch.io/sigilgraph-audio-workbench"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "sigilgraph"
   },
   {
    "name": "simpleSF2: free SoundFont player plugin",
@@ -7654,10 +7592,9 @@
     "https://simplesoundbank.itch.io/simplesf2"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "simplesf2"
   },
   {
    "name": "ArmonyMaker",
@@ -7668,10 +7605,9 @@
     "https://astasio.itch.io/armonymaker"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "armonymaker"
   },
   {
    "name": "Magnetic Strings VST3",
@@ -7682,10 +7618,9 @@
     "https://magory.itch.io/magnetic-strings"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "magory-magnetic-strings"
   },
   {
    "name": "Fell Analog Head",
@@ -7696,10 +7631,9 @@
     "https://fellhouseaudio.itch.io/fell-analog-head"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "fell-analog-head"
   },
   {
    "name": "OneTrick SIMIAN",
@@ -7710,10 +7644,9 @@
     "https://punklabs.itch.io/ot-simian"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "punk-labs-onetrick-simian"
   },
   {
    "name": "OneTrick CRYPTID",
@@ -7724,10 +7657,9 @@
     "https://punklabs.itch.io/ot-cryptid"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "punk-labs-onetrick-cryptid"
   },
   {
    "name": "OPNA FM Synth",
@@ -7738,10 +7670,9 @@
     "https://trp-i.itch.io/opna-fm-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "opna-fm-synth"
   },
   {
    "name": "RECsoprano",
@@ -7752,10 +7683,9 @@
     "https://tekitaudio.itch.io/recsoprano"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "tekit-audio-recsoprano"
   },
   {
    "name": "RACKliv FREE",
@@ -7766,10 +7696,9 @@
     "https://mzmusiclab.itch.io/racklivfree"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "rackliv-free"
   },
   {
    "name": "FXChainPlayer",
@@ -7780,10 +7709,9 @@
     "https://akustikrausch.itch.io/fxchainplayer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "fxchainplayer"
   },
   {
    "name": "Dolos - Wave-Morphing, Hyper-Distortion Plugin",
@@ -7794,10 +7722,9 @@
     "https://replicat.itch.io/dolos"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "replicat-dolos"
   },
   {
    "name": "imitone: mind to melody",
@@ -7808,10 +7735,9 @@
     "https://imitone.itch.io/imitone"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "imitone"
   },
   {
    "name": "SynthNes - An NES Synthesizer",
@@ -7822,10 +7748,9 @@
     "https://avicr.itch.io/synthnes"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "needs an NES with a flashcart; not a computer platform"
   },
   {
    "name": "RU-8 — drum machine (VST3 / AU)",
@@ -7836,10 +7761,9 @@
     "https://subverselab.itch.io/ru8"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "subverselab-ru-8"
   },
   {
    "name": "TRAM",
@@ -7850,10 +7774,9 @@
     "https://acidatm.itch.io/tram"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "tram-sequencer"
   },
   {
    "name": "Signls",
@@ -7864,10 +7787,9 @@
     "https://emprcl.itch.io/signls"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "signls"
   },
   {
    "name": "Neon Patcher",
@@ -7878,10 +7800,9 @@
     "https://cardamomflower.itch.io/neon-patcher"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "neon-patcher"
   },
   {
    "name": "Granulera",
@@ -7892,10 +7813,9 @@
     "https://caiojmini.itch.io/granulera"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "granulera"
   },
   {
    "name": "DubSiren",
@@ -7906,10 +7826,9 @@
     "https://tekitaudio.itch.io/dubsiren"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "tekit-audio-dubsiren"
   },
   {
    "name": "FDSynthesizer",
@@ -7920,10 +7839,9 @@
     "https://kamisakalab.itch.io/fdsynthesizer"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "kamisaka-lab-fdsynthesizer"
   },
   {
    "name": "KoiPond",
@@ -7934,10 +7852,9 @@
     "https://cardamomflower.itch.io/koipond"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "cardamomflower-koipond"
   },
   {
    "name": "Earware: Headphone Correction Plugin (VST/AU)",
@@ -7948,10 +7865,9 @@
     "https://ailascott.itch.io/earware-headphone-correction-vst-plugin"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "earware"
   },
   {
    "name": "OneTrick KEYS",
@@ -7962,10 +7878,9 @@
     "https://punklabs.itch.io/ot-keys"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "punk-labs-onetrick-keys"
   },
   {
    "name": "OneTrick URCHIN",
@@ -7976,10 +7891,9 @@
     "https://punklabs.itch.io/ot-urchin"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "punk-labs-onetrick-urchin"
   },
   {
    "name": "Lich",
@@ -7990,10 +7904,9 @@
     "https://aconitemusic.itch.io/lich"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "aconite-lich"
   },
   {
    "name": "Church",
@@ -8004,10 +7917,9 @@
     "https://jeffreymdunn.itch.io/church"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "audimancy-church"
   },
   {
    "name": "Maxwell",
@@ -8018,10 +7930,9 @@
     "https://bluefang.itch.io/maxwell"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "laser and VJ visuals tool, not music software"
   },
   {
    "name": "LoopDAW",
@@ -8032,10 +7943,9 @@
     "https://kosmocat.itch.io/loopdaw"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "loopdaw"
   },
   {
    "name": "RP-8",
@@ -8046,10 +7956,9 @@
     "https://luchak.itch.io/rp8"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "rp-8"
   },
   {
    "name": "Syntik DR",
@@ -8060,10 +7969,9 @@
     "https://tekitaudio.itch.io/syntik-dr"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "tekit-audio-syntik-dr"
   },
   {
    "name": "Cocoa Delay",
@@ -8074,10 +7982,9 @@
     "https://tesselode.itch.io/cocoa-delay"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "cocoa-delay"
   },
   {
    "name": "Concord 🍇 Web Synth",
@@ -8088,10 +7995,9 @@
     "https://68kheart.itch.io/concord-web-synth"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "early jam project; only a title image"
   },
   {
    "name": "Waporware Modular",
@@ -8102,10 +8008,9 @@
     "https://waporwave.itch.io/wwmodular"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "waporware-modular"
   },
   {
    "name": "A Generative Hurdy-Gurdy",
@@ -8116,10 +8021,9 @@
     "https://tambalaya.itch.io/a-generative-hurdy-gurdy"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "no product screenshot (only a photo of a real hurdy-gurdy)"
   },
   {
    "name": "Abundant Music",
@@ -8130,10 +8034,9 @@
     "https://krasse.itch.io/abundant-music"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "abundant-music"
   },
   {
    "name": "Pizzaboss",
@@ -8144,10 +8047,9 @@
     "https://pencilboxgames.itch.io/pizzaboss"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "pizzaboss"
   },
   {
    "name": "kord",
@@ -8158,10 +8060,9 @@
     "https://okaybenji.itch.io/kord"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "listed",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "slug": "kord"
   },
   {
    "name": "homophobe",
@@ -8172,10 +8073,9 @@
     "https://unfamiliartunes.itch.io/homophobe"
    ],
    "score": 3,
-   "status": "claimed",
+   "status": "skipped",
    "added": "2026-12-09",
-   "claimed_by": "itch-round-100",
-   "claimed_at": "2026-12-09T15:30:00+01:00"
+   "reason": "product name not suitable for the guide"
   },
   {
    "name": "Modus Sonum",

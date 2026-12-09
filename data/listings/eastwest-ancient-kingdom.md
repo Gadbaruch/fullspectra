@@ -21,7 +21,7 @@ last_update_note: "No content update found after the May 2025 release; it needs 
 added: 2026-12-09
 differentiators:
   - text: "Adds horns and brass next to the flutes and reeds: Viking lur, Viking war horn, goat horns and flugelhorn, plus Viking voice chants and a Lithuanian jaw harp."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: "Four FX mixes re-record the instruments through amplifiers, distortion, megaphones, tubes, metallic surfaces and rotating speakers, next to four normal mic mixes."
     vs: *peers
   - text: "Centres on Baltic folk winds such as the birbyne, skuduciai pipes and Labanoro duda bagpipe, alongside duduk, bansuri, fujara, hulusi, ney and shakuhachi."
@@ -133,3 +133,4 @@ A sample library of rare wind instruments from around the world, played by Lithu
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Chosen instead of Hollywood Fantasy Winds, which has no product page of its own (sold only inside Hollywood Fantasy Orchestra). Facts come from soundsonline.com (product page, read 9 Dec 2026), Sound On Sound (launch news and review) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

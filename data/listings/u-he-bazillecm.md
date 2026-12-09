@@ -21,7 +21,7 @@ last_update_note: "v1.0.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free synth on this shelf: a compact Bazille on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "A 16-step sequencer with morphable snapshots."
     vs: *peers
 keywords:
@@ -124,3 +124,4 @@ A compact, free version of Bazille, first made for Computer Music magazine reade
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

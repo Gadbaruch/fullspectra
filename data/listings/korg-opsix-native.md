@@ -31,7 +31,7 @@ keywords:
     why: "Reviewers single out its bells, percussive tones and electric pianos."
 differentiators:
   - text: "Runs the same engine as KORG's opsix hardware, and patches move between the two through the opsix Sound Librarian."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, gforce-halogen-fm, psorvia-fm, audio-damage-phosphor-3, nektar-bolt, sugar-bytes-aparillo]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, native-instruments-fm8, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, gforce-halogen-fm, psorvia-fm, audio-damage-phosphor-3, nektar-bolt, sugar-bytes-aparillo, isivisi-slurp, opna-fm-synth]
   - text: "A polyphonic motion sequencer stores a sequence with every program, with up to six notes and six parameter changes per step."
     vs: *peers
   - text: "An operator mixer gives each of the six operators a level fader, so you change the FM sound like a mixer."
@@ -145,3 +145,4 @@ The plugin version of KORG's opsix synth, with the same six-operator "Altered FM
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm, psorvia-fm) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sugar-bytes-aparillo` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

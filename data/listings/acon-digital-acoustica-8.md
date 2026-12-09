@@ -32,7 +32,7 @@ keywords:
     why: "Premium and Ultimate edit and master multichannel audio up to 7.1.2 and 9.1.6."
 differentiators:
   - text: "Restoration Suite 3 listens to a few seconds of audio and builds a repair chain for the noise, hum, clicks and clipping it finds."
-    vs: &peers [audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor]
+    vs: &peers [audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer]
   - text: "Includes Acon's Remix stem separation and, in Premium, a Drum Production Suite that splits and processes drum stems."
     vs: *peers
   - text: "An ARA2 plugin puts the whole clip editor inside Pro Tools and other ARA hosts, with an AAX transfer plugin as well."
@@ -145,3 +145,4 @@ Acon Digital's audio editor for recording, editing, restoring and mastering audi
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio editors: Acon's FAQ says "Acoustica is our digital audio editor for recording, editing, and restoring audio". Facts from acondigital.com/products/acoustica/ (editions, prices, system requirements, FAQ) and YouTube oEmbed; release date from launch coverage in search results.
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).

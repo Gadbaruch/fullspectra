@@ -20,11 +20,11 @@ last_update_note: "v1.6931 in Nov 2025 per a KVR search result (not read directl
 added: 2026-12-08
 differentiators:
   - text: Motion Recorders let you drag a control's outer ring to record a gesture, which then replays as modulation.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: Cycle Modulators step through set or random LFO-type shapes with each new grain, and effects are applied per grain.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: Factory and expansion sound packs stream from a built-in cloud browser, so they play without installers.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
 keywords:
   - k: evolving
     why: "Recorded control motions and loop-position modulation keep textures moving, from slow drones onward (Sound On Sound)."
@@ -117,3 +117,4 @@ A granular plug-in and standalone app that breaks any audio file into a stream o
 - 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

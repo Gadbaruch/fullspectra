@@ -21,7 +21,7 @@ last_update_note: "v1.1.3 (rev. 16518, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "A polyphonic modular with digital oscillators: phase distortion, FM and fractal resonance."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4]
+    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "A morphing sequencer and a spring reverb."
     vs: *peers
 keywords:
@@ -141,3 +141,4 @@ A large polyphonic modular synth with patch cables, digital oscillators (phase d
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

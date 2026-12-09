@@ -27,7 +27,7 @@ keywords:
     why: "Plugin bridges load formats and types not native to the current platform."
 differentiators:
   - text: "Free and open source, a key tool in Linux audio."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "Loads almost every plugin format, with a patchbay; also loads as an LV2 plugin."
     vs: *peers
 tags: [open-source]
@@ -99,3 +99,4 @@ A free, open-source plugin host that loads almost every plugin format, with a ra
 - 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

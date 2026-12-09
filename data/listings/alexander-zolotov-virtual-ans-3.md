@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [emulation]
 differentiators:
   - text: "Recreates the ANS, Evgeny Murzin's 1938–1958 Soviet photoelectronic synthesizer, on which music is drawn as a spectrogram played by banks of pure tones."
-    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate]
+    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren]
   - text: "Runs on iPhone and iPad as an AUv3 instrument and in Audiobus, and also on Android, Windows, macOS and Linux."
     vs: *peers
   - text: "Turns a WAV file or live microphone input into an editable sonogram and back, and plays PNG, JPEG or GIF pictures as sound."
@@ -147,3 +147,4 @@ A software simulator of the ANS, a Soviet photoelectronic synthesizer on which c
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Replaces Krotos Reformer Pro, whose site now redirects to a host not reachable here. Filed under Instruments › Experimental: the App Store page calls it a "graphics editor for drawing music and sound" and a "software simulator of the unique Russian synthesizer ANS"; tagged emulation. Facts from the US App Store page, CDM, Synthtopia and Rekkerd (search results) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).

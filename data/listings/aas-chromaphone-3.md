@@ -21,7 +21,7 @@ added: 2026-12-09
 instrument: [percussion, mallets]
 differentiators:
   - text: "A physically modelled percussion synth: a mallet or noise excites pairs of resonators (strings, plates, membranes, tubes, beams)."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, physical-audio-tetrad, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
+    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, physical-audio-tetrad, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Two layers with their own resonators, envelopes and effects; MPE support."
     vs: *peers
   - text: "Over 1,000 presets, from mallets and drums to pads and plucked tones."
@@ -95,3 +95,4 @@ A synth that models struck and resonating objects. A mallet or a burst of noise 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Physical modelling: modelled percussion and resonating objects.
 - 2026-12-09 differentiators re-checked against new shelf peers `aas-string-studio-vs-3`, `audio-modeling-swam-percussion-designer`, `madrona-labs-kaivo`, `rhizomatic-plasmonic`, `soule-dsp-resonarium`, `tabs-labs-sculptor` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

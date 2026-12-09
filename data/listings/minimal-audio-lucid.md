@@ -20,7 +20,7 @@ last_update_note: "Version 1.2.0 (Global Tune setting) on Minimal Audio's page; 
 added: 2026-12-08
 differentiators:
   - text: "Detects each grain's pitch and retunes it to your scale in real time, so granular textures stay in key."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Syncs time-stretching to the DAW grid or snaps to transients, so grains stay in time."
     vs: *peers
   - text: "Each grain gets its own filter, stereo placement and pitched delay, plus chord and arpeggio modes."
@@ -104,3 +104,4 @@ A granular effect from Minimal Audio that rebuilds any incoming sound grain by g
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

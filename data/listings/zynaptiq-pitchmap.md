@@ -20,7 +20,7 @@ last_update_note: "Still sold and updated; on sale Oct 2026"
 added: 2026-12-09
 differentiators:
   - text: "Changes the pitch of individual notes inside a full mix in real time: play new melodies or chords on a MIDI keyboard."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, crql-crumpets, klevgrand-altitude]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, crql-crumpets, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Pulls sounds apart with Zynaptiq's MAP de-mixing, then retunes, re-maps or suppresses them."
     vs: *peers
   - text: "Can also correct tuning and turn a live input into synth-like textures."
@@ -88,3 +88,4 @@ Changes the pitch of individual sounds inside a finished mix as it plays. Play a
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Pitch & vocal: polyphonic pitch mapping.
 - 2026-12-09 differentiators re-checked against new shelf peer `crql-crumpets` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "v1.3.0 (Magic wand, live Build editing) was the current downl
 added: 2026-12-09
 differentiators:
   - text: "Stacks up to 12 kinds of operation (retrigger, tunnel, cloud, tape stop, bitcrush…) on each clip, in order, each with its own chance and step pattern."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "Operations stay separate from slices, so one chain can be swapped onto another sample, and renders can be captured back in and sliced again."
     vs: *peers
   - text: "The only tool on this shelf with Linux builds (standalone and VST3)."
@@ -135,3 +135,4 @@ A sample slicer and mangler that runs as a standalone app or an instrument plug-
 - 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Samplers: developer and press describe it as a sample slicer and mangling instrument (AU/VST3 instrument plus standalone) that plays and rearranges imported audio.
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-ensemble-mallets) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

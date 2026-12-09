@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Roland's own model of the 1981 TR-606 Drumatix, the TB-303's companion drum machine."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Adds tuning, decay and level per sound, flams, sub-steps and pattern variations the original lacked."
     vs: *peers
   - text: "Built-in step sequencer that syncs to the DAW, with separate outputs and a link to the TR-06 hardware."
@@ -92,3 +92,4 @@ Roland's software model of the TR-606 Drumatix, the 1981 drum machine made as a 
 - 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

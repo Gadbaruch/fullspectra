@@ -21,11 +21,11 @@ last_update_note: Pico store shows an update on 2026-04-13; Steam Early Access l
 added: 2026-12-06
 differentiators:
   - text: The only patching environment on this shelf you play in VR, building with your hands in 3D space instead of on a screen.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher]
   - text: Built for multiplayer, so several people can patch and jam in the same world at the same time.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher]
   - text: A patch can be a whole world, with physics, games and reactive visuals alongside the sound.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma]
+    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher]
 tags: [funky-design]
 keywords:
   - k: modular
@@ -155,3 +155,4 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-07 images added from the Steam store page
 - 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every modular-patching listing; the comparison sentence moved out of the Summary. schema_version stays 1 until v2 steps 3–5 are done.
 - 2026-12-09 also shown on Toys › VR & XR worlds (Gad), first there by rank 1; home stays Modular patching.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

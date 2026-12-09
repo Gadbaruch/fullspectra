@@ -20,7 +20,7 @@ last_update_note: "Still sold and updated"
 added: 2026-12-09
 differentiators:
   - text: "A multi-tap delay where every tap gets its own time, gain, pan and two effect sends, drawn as bars."
-    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, klevgrand-parrot]
+    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, klevgrand-parrot, cocoa-delay]
   - text: "Swing, warp and transform tools reshape the tap pattern quickly."
     vs: *peers
   - text: "Modulation, diffusion, tape-style colour and a master filter."
@@ -99,3 +99,4 @@ A multi-tap delay where each echo can be set on its own: time, level, pan and tw
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a multi-tap delay.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

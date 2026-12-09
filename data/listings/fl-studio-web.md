@@ -26,7 +26,7 @@ keywords:
     why: "A slimmed-down FL Studio for quick sketches in the browser, with nothing to install."
 differentiators:
   - text: "Image-Line's browser FL Studio with interactive lessons built in."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Projects open later in desktop FL Studio."
     vs: *peers
 tags: []
@@ -125,3 +125,4 @@ Image-Line's browser version of FL Studio: the Channel Rack step sequencer, a pl
 - 2026-12-07 image from image-line.com/fl-studio-web; demos oEmbed-checked; mention dates read from the articles.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

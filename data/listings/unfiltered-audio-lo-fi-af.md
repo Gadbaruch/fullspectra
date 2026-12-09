@@ -29,7 +29,7 @@ keywords:
     why: "Bit crushing and tape saturation."
 differentiators:
   - text: "Four reorderable degradation modules, from broken-mic convolution to MP3 artefacts and CD skips."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch]
   - text: "Also runs as AUv3 on iOS."
     vs: *peers
 tags: [experimental]
@@ -142,3 +142,4 @@ A degradation multi-effect with four reorderable modules: convolution with broke
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).

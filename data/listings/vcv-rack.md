@@ -20,7 +20,7 @@ last_update_note: "v2.6.6, 4 Nov 2025 (official changelog on GitHub); Rack 2 lau
 added: 2026-12-07
 differentiators:
   - text: "A library of more than 2,000 Eurorack modules, many official ports of real hardware."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, sigilgraph, neon-patcher]
   - text: "Rack Pro adds a plugin version for your DAW."
     vs: *peers
 keywords:
@@ -185,3 +185,4 @@ A free virtual Eurorack studio: you pick modules from a library of more than 2,0
 - 2026-12-07 filed under workstations/modular-patching: "the virtual modular platform based on Eurorack synthesizers" (vcvrack.com/Rack); brief names VCV Rack as a visual patcher for this shelf
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

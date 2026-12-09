@@ -20,7 +20,7 @@ last_update_note: "Version 2.4.1 is current per Minimal Audio's product page in 
 added: 2026-12-08
 differentiators:
   - text: "Two spectral wavetable oscillators, a granular engine, a time-stretching sampler and a sub oscillator, mixed in one patch with FM/AM routing between sources."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "A built-in Stream browser that adds new presets, wavetables and samples every month."
     vs: *peers
   - text: "A Play view with two XY pads and four macros over each preset, and an effects rack built from Minimal Audio's own effect plugins."
@@ -165,3 +165,4 @@ A software synth that layers two wavetable oscillators with spectral warping, a 
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

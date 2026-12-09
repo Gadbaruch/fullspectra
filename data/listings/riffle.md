@@ -27,7 +27,7 @@ keywords:
     why: "Tracks are built by stacking licensed samples and takes, layer by layer."
 differentiators:
   - text: "An infinite canvas instead of a timeline: drop audio, lyrics, images and notes on a board."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "An assistant called sous chef offers ideas you can keep or discard."
     vs: *peers
 tags: []
@@ -107,3 +107,4 @@ A multiplayer music studio built as an infinite canvas in the browser. You drop 
 - 2026-12-07 image from riffle.studio; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

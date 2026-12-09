@@ -20,7 +20,7 @@ last_update_note: "v1.3.0, 22 Dec 2024 (GitHub releases); commits continue (Dec 
 added: 2026-12-07
 differentiators:
   - text: "Its creator calls it a DAW with less focus on a global timeline: patch sequencers, synths and hosted VSTs on a canvas."
-    vs: &peers [audulus, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "Python live coding built in."
     vs: *peers
 keywords:
@@ -146,3 +146,4 @@ A free, open-source modular environment that its creator describes as a DAW with
 - 2026-12-07 filed under workstations/modular-patching: "Bespoke is a software modular synthesizer… like a DAW in some ways" (bespokesynth.com)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

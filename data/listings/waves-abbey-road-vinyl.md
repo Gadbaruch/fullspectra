@@ -27,7 +27,7 @@ keywords:
     why: "Models Abbey Road's cutting and playback gear."
 differentiators:
   - text: "Models Abbey Road's vinyl cutting and playback chain, from lathe to needle."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch]
   - text: "Wear, crackle and noise of records."
     vs: *peers
 tags: [emulation]
@@ -120,3 +120,4 @@ A precise model of Abbey Road Studios' vinyl cutting and playback chain, from la
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).

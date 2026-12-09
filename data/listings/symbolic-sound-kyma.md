@@ -31,7 +31,7 @@ keywords:
     why: "It runs on its own dedicated sound computer rather than your laptop's processor."
 differentiators:
   - text: "The only environment on this shelf that computes sound on a dedicated audio processor sold by its maker, so it needs that hardware."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "Besides signal-flow patching, it has a Timeline for sounds that change over time and a Multigrid for switching and blending sounds live."
     vs: *peers
   - text: "Includes Capytalk, a reactive language for controller parameters, and Hidden Markov Models that generate new sequences from MIDI files."
@@ -155,3 +155,4 @@ A sound design environment made of software plus a dedicated sound computer. You
 
 ## History
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Modular & patching rather than Audio languages (see Missing): "Symbolic Sound makes Kyma — a hardware & software environment for creative sound design" and "Using the graphical signal flow editor, it's easy to create new sound processing and synthesis algorithms"
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

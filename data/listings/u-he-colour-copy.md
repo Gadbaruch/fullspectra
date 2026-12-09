@@ -30,7 +30,7 @@ keywords:
     why: "Fuzz colour and saturation control."
 differentiators:
   - text: "A BBD delay whose Colour control morphs between five tones."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "A panic button for runaway feedback; runs on Linux."
     vs: *peers
 tags: [emulation]
@@ -146,3 +146,4 @@ A virtual analogue delay modelled on classic bucket-brigade (BBD) units, with a 
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

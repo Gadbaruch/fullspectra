@@ -27,7 +27,7 @@ keywords:
     why: "Built for retro and game-style tunes."
 differentiators:
   - text: "Combines the features of most BeepBox mods in one editor."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, draum-1040, loopdaw]
   - text: "Community-made, with releases every few weeks."
     vs: *peers
 tags: [open-source]
@@ -102,3 +102,4 @@ A free, community-made mod of BeepBox that aims to combine the features of most 
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "Max 9.2 (Oct 2026, 80+ new features) and 9.2.1 bug-fix releas
 added: 2026-12-07
 differentiators:
   - text: "Jitter for video and Gen for low-level DSP alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "Max for Live runs the same patches inside Ableton Live."
     vs: *peers
 keywords:
@@ -186,3 +186,4 @@ A visual programming environment for building your own music software: connect o
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

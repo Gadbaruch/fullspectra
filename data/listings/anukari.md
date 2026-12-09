@@ -21,7 +21,7 @@ last_update_note: "Version 1.1 released 10 Nov 2026 (download page shows 1.1.4);
 added: 2026-12-08
 differentiators:
   - text: "You build each instrument yourself in a 3D editor from masses, springs, mallets, bows and virtual mics, and watch the structure move as it plays."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
+    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Also an effect: audio input can excite the structures, and 17 kinds of FX (reverb to vocoder) can be wired inside a preset."
     vs: *peers
   - text: "Runs on Linux as standalone, VST3 and LV2, as well as on macOS and Windows."
@@ -153,3 +153,4 @@ A synth and effect built on a real-time 3D physics simulation: you build an inst
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Version 2 of the 2008 Drumazon"
 added: 2026-12-09
 differentiators:
   - text: "A synthesised model of the 909's 11 voices, with extra tuning, decay and attack controls."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic, audiothing-latin-percussion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Two effect buses and a master section with a multiband compressor, distortion, reverb, delay and more."
     vs: *peers
   - text: "A pattern sequencer with articulations, plus separate outputs and trigger outs."
@@ -97,3 +97,4 @@ A synthesised take on the 909 drum machine, with all 11 sounds and more control 
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Drum synths: a synthesised 909-style drum machine.
 - 2026-12-09 differentiators re-checked against new shelf peers `audio-damage-axon-3`, `bram-bos-ruismaker`, `rob-papen-punch-bd`, `sonic-academy-kick-3`, `sonic-charge-microtonic` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

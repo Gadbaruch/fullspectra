@@ -20,7 +20,7 @@ last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
 differentiators:
   - text: "Runs in the browser and as iPhone and Android apps, with projects in the cloud."
-    vs: &peers [amped-studio, audiotool, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Up to 50 collaborators, inside a social platform for sharing and remixing."
     vs: *peers
 keywords:
@@ -97,3 +97,4 @@ A free music-making studio that runs in the browser and on iPhone and Android, w
 - 2026-12-07 image from bandlab.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "Arcade 2.16.1 (4 Aug 2026, Output Help Center release notes)"
 added: 2026-12-07
 differentiators:
   - text: "A subscription cloud library of loops and instruments, updated daily."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "Kits lock to your key and tempo; black keys add modifiers."
     vs: *peers
 keywords:
@@ -161,3 +161,4 @@ A subscription sampler plugin with a cloud library of royalty-free loops, one-sh
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

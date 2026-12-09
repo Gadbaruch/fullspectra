@@ -25,7 +25,7 @@ added: 2026-12-09
 tags: [emulation]
 differentiators:
   - text: "Physically modelled rather than sampled: it generates each note in real time, modelling the strings, the player's hand, the body, pickups and electronics."
-    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra]
+    vs: &peers [spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, magory-magnetic-strings]
   - text: "22 electric, fretless and upright basses in one instrument, played fingerstyle, with a pick or slapped; any electric bass can be switched to fretless or 5 or 6 strings."
     vs: *peers
   - text: "More than 1,500 built-in MIDI bass patterns, filtered by genre, song section, length and time signature."
@@ -167,3 +167,4 @@ A virtual bass player that builds each note with real-time modal synthesis inste
 - 2026-12-09 differentiators checked against all 8 live listings on the shelf.
 - 2026-12-09 free edition: url and first link go to the MODO BASS 2 CS page, where 'Free download' is shown.
 - 2026-12-09 differentiators re-checked against new shelf peers `aas-strum-gs-2`, `ample-guitar-m`, `audio-modeling-swam-solo-strings`, `orchestral-tools-berlin-strings`, `orchestral-tools-lyra` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

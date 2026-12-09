@@ -20,7 +20,7 @@ last_update_note: "v9.4.2 (official changelog, 4 Jun 2025): bug fixes"
 added: 2026-12-08
 differentiators:
   - text: "Runs on a Game Boy itself, from a flash cartridge, or in a Game Boy emulator, rather than as a desktop program."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
   - text: "Limited to the Game Boy's own 4-bit sound chip, with two pulse, one wave and one noise channel, plus sample playback and speech."
     vs: *peers
   - text: "Played entirely with the handheld's D-pad and buttons, so a whole song can be written on the Game Boy away from a computer."
@@ -152,3 +152,4 @@ A music tracker that runs on the Nintendo Game Boy. You write songs on the handh
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Trackers: the developer calls it "a Game Boy music sequencer" and it uses a tracker layout (song, chain, phrase).
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).

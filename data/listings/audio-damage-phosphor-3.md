@@ -20,7 +20,7 @@ last_update_note: "Phosphor 3 added MPE and microtuning (May 2020)"
 added: 2026-12-08
 differentiators:
   - text: "Additive synth modelled on the alphaSyntauri, an early-1980s synth that ran on an Apple II."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "Two voices per note, each with 16, 32 or 64 partials you draw as bars."
     vs: *peers
   - text: "Vintage modes for low-resolution wavetables, plus MPE and MTS-ESP microtuning."
@@ -92,3 +92,4 @@ An additive synth modelled on the alphaSyntauri, an early-1980s digital synth th
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM & additive: an additive synth.
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

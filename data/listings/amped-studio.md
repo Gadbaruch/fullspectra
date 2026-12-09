@@ -27,7 +27,7 @@ keywords:
     why: "An AI assistant generates compositions in a chosen style and tempo."
 differentiators:
   - text: "Supports VST3 plugins in the browser."
-    vs: &peers [audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "An AI assistant generates a starting composition in a chosen style."
     vs: *peers
 tags: [ai]
@@ -95,3 +95,4 @@ An online DAW that runs in the browser with virtual instruments, samples, audio-
 - 2026-12-07 image from ampedstudio.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

@@ -29,7 +29,7 @@ keywords:
     why: "Elements react to each other and change mood together as you add or remove them."
 differentiators:
   - text: "You build a scene from background textures and coloured shapes, each a musical element that reacts to the others and shifts mood with them."
-    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, trope]
+    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, trope, abundant-music]
   - text: "Comes with 15 scapes by Eno and Chilvers, and saves yours to a gallery and playlists you can share by email."
     vs: *peers
   - text: "Runs on iPad only, and has had no update since October 2017."
@@ -127,3 +127,4 @@ An iPad app by Brian Eno and Peter Chilvers that works as an album you can play 
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

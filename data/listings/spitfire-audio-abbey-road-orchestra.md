@@ -31,7 +31,7 @@ last_update_note: "sections released over time; no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Sold one section at a time, from first violins to flutes."
-    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, magory-magnetic-strings]
   - text: "Built for writing each part individually with detailed legatos."
     vs: *peers
 keywords:
@@ -143,3 +143,4 @@ A section-by-section orchestra recorded at Abbey Road Studios, sold one section 
 - 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad. Section prices read from the Abbey Road Orchestra collection page (en-eu) on 8 Dec 2026.
 - 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

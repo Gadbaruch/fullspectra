@@ -20,7 +20,7 @@ last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
 differentiators:
   - text: "Beat-making and podcasting in one browser studio."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, ultrabox, draum-1040, loopdaw]
   - text: "Widely used in schools for its online collaboration."
     vs: *peers
 keywords:
@@ -100,3 +100,4 @@ A browser-based studio for recording, beat-making and podcasting, with loops, vi
 - 2026-12-07 image from soundtrap.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

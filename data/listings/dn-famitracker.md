@@ -20,7 +20,7 @@ last_update_note: "Dn0.5.3 released 25 May 2026 (GitHub releases); unreleased ch
 added: 2026-12-09
 differentiators:
   - text: "Writes only for the NES/Famicom: the 2A03 chip plus the VRC6, VRC7, MMC5, FDS, N163 and Sunsoft 5B expansion chips."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
   - text: "Exports NSF, NSF 2.0 and NSFe files that play in NES music players and on real hardware, plus a WAV per channel."
     vs: *peers
   - text: "A maintained fork of 0CC-FamiTracker (itself derived from FamiTracker) that adds OPLL-as-VRC7, new effect commands and full text import and export."
@@ -117,3 +117,4 @@ A free, open-source tracker for writing NES and Famicom music. Songs are typed i
 
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Trackers: the README describes it as a fork of 0CC-FamiTracker, a tracker for the NES/Famicom 2A03 and expansion chips. Facts from the GitHub repo (README, releases, changelog), the official help site, search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).

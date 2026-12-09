@@ -19,7 +19,7 @@ last_update_note: "Cantabile 4 is current; the download page gives no build date
 added: 2026-12-07
 differentiators:
   - text: "A Windows-only live host with set lists, fast song switching and shared racks."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder]
+    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "A free Lite version."
     vs: *peers
 keywords:
@@ -97,3 +97,4 @@ A Windows plugin host for live musicians, from a free Lite version to Performer 
 - 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

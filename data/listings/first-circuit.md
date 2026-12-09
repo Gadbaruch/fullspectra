@@ -20,7 +20,7 @@ last_update_note: "Version 0.18.8 (Windows release, resizable interface) on 4 De
 added: 2026-12-08
 differentiators:
   - text: "A free eight-track sampler and step sequencer that runs inside your DAW or on its own."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3]
+    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, drambo, drumbit, koala-sampler, native-instruments-maschine, patterning-3, beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
   - text: "Step locks on every parameter, plus a granular mode and scenes."
     vs: *peers
   - text: "Patterns drag straight into the DAW as MIDI."
@@ -84,3 +84,4 @@ A free groovebox plugin from a one-person developer: eight sample tracks, a step
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Grooveboxes: a sampler and step sequencer.
 - 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).

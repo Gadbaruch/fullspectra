@@ -20,7 +20,7 @@ last_update_note: "Sold on Imaginando’s site in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A real-time granular effect with two grain engines placed on a pitch triangle."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Built-in delay and reverb on two sends, plus distortion and phaser slots."
     vs: *peers
   - text: "Buffer freeze holds a moment of sound and keeps granulating it."
@@ -90,3 +90,4 @@ A granular effect: it chops incoming audio into grains and scatters, pitches and
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Spectral & granular: a granular effect.
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

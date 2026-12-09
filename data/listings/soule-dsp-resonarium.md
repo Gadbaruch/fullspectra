@@ -28,11 +28,11 @@ keywords:
     why: "Many presets are made for MPE controllers, responding to pressure and timbre as you play."
 differentiators:
   - text: "Free and open source under the GPL."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Built on coupled string waveguides: four model banks excited by impulses, noise, a step sequence or a sampler."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Declared feature-complete: the developer fixes bugs but adds no new features."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad]
+    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
 tags: []
 industry_use: none found
 risk_label: use at your own risk
@@ -135,3 +135,4 @@ A free, open-source physical-modelling synthesizer built on coupled string waveg
 - 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

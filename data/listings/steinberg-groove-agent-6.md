@@ -28,11 +28,11 @@ keywords:
     why: "Kicks, snares and toms can be layered or swapped from 47 extra kit pieces, and drums tuned to the song's key."
 differentiators:
   - text: "Five sampled acoustic kits played by session drummers, with kicks, snares and toms that can be layered or replaced from 47 extra pieces."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "A Style Player and more than 1,000 MIDI grooves and patterns; Punch Kit presets add drummer-played intros, outros and groove variations."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Separate Acoustic, Beat and Percussion Agents, plus hardware mapping for playing it from an e-drum kit."
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
+    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
 tags: []
 industry_use: none found
 risk_label: none
@@ -123,3 +123,4 @@ Steinberg's drum instrument, organised as Agents: an Acoustic Agent with five sa
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A sampled Fazioli F228 recorded at Metropolis Studios, which Waves says was used on Adele's 'Hello'."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, modartt-pianoteq, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano]
+    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, modartt-pianoteq, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, dussek, punk-labs-onetrick-keys]
   - text: "Blendable mic positions in a compact instrument."
     vs: *peers
 keywords:
@@ -129,3 +129,4 @@ A sampled Fazioli F228 concert grand recorded at Metropolis Studios in London, t
 - 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

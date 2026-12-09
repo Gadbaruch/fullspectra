@@ -22,7 +22,7 @@ last_update_note: "V 2.5.4 (release notes page modified 1 Oct 2026); 2.5.3 on 31
 added: 2026-12-07
 differentiators:
   - text: "Combines a host with a set-list manager, score reader, backing-track player and MIDI router."
-    vs: &peers [apple-mainstage, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder]
+    vs: &peers [apple-mainstage, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "Runs on iPad as well as Mac and Windows."
     vs: *peers
 keywords:
@@ -108,3 +108,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

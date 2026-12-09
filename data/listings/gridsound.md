@@ -27,7 +27,7 @@ keywords:
     why: "The synth exposes wavetable editing, envelopes and LFOs with fine control."
 differentiators:
   - text: "Built directly on the Web Audio API by a two-person team, developed in the open since 2016."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "A wavetable synth, slicer and automation on a pattern timeline."
     vs: *peers
 tags: [open-source]
@@ -114,3 +114,4 @@ A free browser DAW made by a two-person team in France, built directly on the We
 - 2026-12-07 team from the wiki's about page; version and dates from the changelog; image from gridsound.com; demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

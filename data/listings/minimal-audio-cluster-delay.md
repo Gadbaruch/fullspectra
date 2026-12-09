@@ -20,7 +20,7 @@ last_update_note: "Version 1.5.1 (fixes a high-pitched ringing at higher sample 
 added: 2026-12-08
 differentiators:
   - text: "Up to eight taps whose levels, timing and stereo positions are shaped with Ramp, Spacing and Scatter and drawn live on a tap display."
-    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, arturia-delay-eternity, native-instruments-psyche-delay, native-instruments-replika, fabfilter-timeless, soundtoys-primaltap, native-instruments-replika-xt, psp-audioware-psp-285, valhalla-delay, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-freq-echo, brainworx-bx-pulsar, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, soundtoys-echoboy, waves-supertap, valhalla-ubermod, waves-rogue-bbd, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot]
+    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, arturia-delay-eternity, native-instruments-psyche-delay, native-instruments-replika, fabfilter-timeless, soundtoys-primaltap, native-instruments-replika-xt, psp-audioware-psp-285, valhalla-delay, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-freq-echo, brainworx-bx-pulsar, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, soundtoys-echoboy, waves-supertap, valhalla-ubermod, waves-rogue-bbd, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Six effects (diffusion, chorus, wobble, frequency shifter, phaser, flanger), each placed on the input, the output or inside the feedback loop."
     vs: *peers
   - text: "Stereo or mid/side delay modes, with Spread and Crossfeed controls for offset and ping-pong echoes."
@@ -141,3 +141,4 @@ A multi-tap delay that builds echo patterns from up to eight taps, shaped with R
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

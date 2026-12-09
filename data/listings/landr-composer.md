@@ -21,7 +21,7 @@ added: 2026-12-09
 tags: [ai, generative]
 differentiators:
   - text: "Writes chord, bass, melody and arpeggio parts that follow its chord progression, in up to four scenes that a song mode strings together."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2]
+    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls]
   - text: "Sold for $149 or included in LANDR Studio subscription plans, alongside LANDR's samples, mastering and distribution."
     vs: *peers
   - text: "Began as Orb Producer Pro by Orb Plugins and was renamed and extended after LANDR bought the company in 2024."
@@ -129,3 +129,4 @@ An AI-assisted MIDI composition plug-in that generates chord progressions and th
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › MIDI tools: LANDR calls it an "AI chord progression generator for creating melodies, basslines, and arpeggios"; tagged ai and generative. Facts from landr.com/plugins/landr-composer (features, system requirements, LANDR Studio), Sound On Sound, Rekkerd, MusicRadar, MusicTech and Gearnews (search results) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).

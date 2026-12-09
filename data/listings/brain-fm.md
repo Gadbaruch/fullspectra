@@ -31,7 +31,7 @@ keywords:
     why: "Relax, meditate and sleep modes sit alongside the focus ones."
 differentiators:
   - text: "Adds patented volume modulation to human-composed music, tuned to a brainwave range for focus, relaxation or sleep."
-    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
+    vs: &peers [ambient-garden, bloom, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope, abundant-music]
   - text: "You choose how strong that modulation is, with a high setting marketed for people with ADHD."
     vs: *peers
   - text: "Built around work sessions: activity modes such as Deep Work or Learning, plus count-up, countdown and Pomodoro-style timers."
@@ -126,3 +126,4 @@ A focus and sleep music app for phones, computers and the web. You choose a ment
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Generative pieces as an endless, self-playing music stream (see judgement call). Facts from brain.fm (home, pricing, science, about, download) and the US App Store page; demos checked with YouTube oEmbed; 1 official store image.
+- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

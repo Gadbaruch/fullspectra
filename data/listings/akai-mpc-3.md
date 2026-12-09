@@ -20,7 +20,7 @@ last_update_note: "MPC 3.10.1 (Gearnews, Oct 2026), the release that brought MPC
 added: 2026-12-08
 differentiators:
   - text: "The same MPC 3 software that runs on Akai's standalone MPC hardware, on Mac and Windows."
-    vs: &peers [ableton-note, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3]
+    vs: &peers [ableton-note, arturia-spark-2, audiomodern-playbeat-4, beatmaker-3, drambo, drumbit, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss]
   - text: "Runs as its own app or as a VST3, AU or AAX plugin inside another DAW."
     vs: *peers
   - text: "Up to 128 tracks with an arrange view alongside pad-based sequencing."
@@ -133,3 +133,4 @@ Akai's MPC software for Mac and Windows: a 128-track production environment buil
 - 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; still hold (Claude).
 - 2026-12-08 agent loop (scout): price_note notes the free MPC 3 Beats tier now has 16 tracks and needs a free inMusic account (Bedroom Producers Blog, 8 Dec 2026); mention added.
 - 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).

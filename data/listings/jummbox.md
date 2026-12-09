@@ -27,7 +27,7 @@ keywords:
     why: "Its synth voices and drums suit retro, game-style music, like BeepBox."
 differentiators:
   - text: "A BeepBox mod with more instruments, effects and modulation channels."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Keeps the song-in-the-link sharing."
     vs: *peers
 tags: [open-source]
@@ -110,3 +110,4 @@ A free browser tool for sketching and sharing instrumental tunes, built as a mod
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

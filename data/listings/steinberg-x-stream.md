@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Resynthesises any dropped-in sample as a spectrum, then stretches its playback to extreme lengths."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, tardigrain, tracktion-novum]
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, tardigrain, tracktion-novum, granulera]
   - text: "Blur smears the spectrum over time; Stack layers pitched copies at set intervals for chord-like sounds from a monophonic engine."
     vs: *peers
   - text: "Free, and runs inside Steinberg's free HALion Sonic player in any VST3, AU or AAX host."
@@ -112,3 +112,4 @@ A free spectral synthesizer from Steinberg: drop in a sample, loop or whole trac
 - 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

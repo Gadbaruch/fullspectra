@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the early-1980s LinnDrum sound with 100 refined samples, raw and processed kits."
-    vs: &peers [klevgrand-oneshot, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine]
+    vs: &peers [klevgrand-oneshot, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Twelve channels, each with up to three sounds and its own pitch, decay, filters and delay and reverb sends."
     vs: *peers
   - text: "Over 70 MIDI pattern files of classic grooves, plus a three-slot master effects chain."
@@ -109,3 +109,4 @@ GForce's take on the early-1980s Linn drum machine heard on records by Prince, M
 - 2026-12-08 differentiators re-checked against new shelf peers (decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

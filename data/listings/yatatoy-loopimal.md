@@ -29,7 +29,7 @@ keywords:
     why: "Sold in the Education category as a first step into sequencing for young kids."
 differentiators:
   - text: "Each tile sets both a sound and a dance move, so every loop is also an animation of the animal playing it."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, paintiano]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
   - text: "A paid iPhone and iPad app with no browser version, made for young children (App Store age rating 4+)."
     vs: *peers
   - text: "Several animals can loop together, building a small multitrack piece from tiles."
@@ -131,3 +131,4 @@ A looping music app for young children on iPhone and iPad. You drag coloured sha
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Musical toys: YATATOY calls it a "building kit of handcrafted animations and sounds" for kids, with "no goal"
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).

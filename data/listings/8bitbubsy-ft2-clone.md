@@ -21,7 +21,7 @@ last_update_note: "v2.30, 30 Nov 2026 (16-bits.org changelog); several releases 
 added: 2026-12-09
 differentiators:
   - text: "Recreates the MS-DOS FastTracker II screen for screen, with its XM replayer ported directly from the original FT2 source code."
-    vs: &peers [bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox]
+    vs: &peers [bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker]
   - text: "Its mixer offers cubic-spline and 8- or 16-point windowed-sinc interpolation, and it loads AIFF, FLAC, OGG, MP3 and SNES BRR samples."
     vs: *peers
   - text: "Released often: six versions, 2.25 to 2.30, came out between 2 October and 30 November 2026."
@@ -101,3 +101,4 @@ A free, open-source recreation of Fasttracker II, the classic MS-DOS tracker, fo
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Workstations › Trackers. Facts from 16-bits.org/ft2.php (downloads, platforms), the changelog, the GitHub README and LICENSE (via raw.githubusercontent.com).
 - 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).

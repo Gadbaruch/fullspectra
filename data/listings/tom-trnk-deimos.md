@@ -1,0 +1,79 @@
+---
+schema_version: 13
+name: "Deimos"
+slug: tom-trnk-deimos
+developer: Tom Trnk Audio
+developer_note: "Independent plugin developer"
+category: instruments/synths/analog-style
+platforms: [Windows, macOS, Linux]
+platforms_note: "Windows, macOS, Linux"
+formats: [VST3, AU, CLAP]
+price_usd: 0
+price_model: free
+price_note: "Free on itch.io"
+difficulty: intermediate
+difficulty_reason: "A classic two-oscillator layout with a flexible extra modulator."
+first_release: "2025-09"
+first_release_confidence: low
+last_update: "2025-09"
+last_update_note: "Available on itch.io in Dec 2026"
+added: 2026-12-09
+differentiators:
+  - text: "A free two-oscillator subtractive synth focused on sound quality and ease of use."
+    vs: &peers [aconite-lich, air-music-technology-iona, arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, audimancy-chips, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-atomika, cherry-audio-crumar-spirit, cherry-audio-elka-x, cherry-audio-memorymode-2, cherry-audio-miniverse, cherry-audio-novachord-solovox, cherry-audio-octave-cat, cherry-audio-pentaphonic, cherry-audio-pro-soloist, cherry-audio-quadra, cherry-audio-sh-max, cherry-audio-synthesizer-expander-module, cherry-audio-yellowjacket, chip-o-tronic, chiptune-anatomy-punk-console, d16-lush-2, fabfilter-one, fabfilter-twin, gforce-axxess, gforce-novation-bass-station, gforce-oberheim-matrix-12, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-sem, gforce-oberheim-tvs-pro, gforce-prophet-5, imaginando-tv3, isla-electronics-vanix, klevgrand-syndtsphere, korg-arp-odyssey, korg-microkorg, korg-mono-poly, korg-multi-poly-native, korg-polysix, korg-ps-3300, mika-micro, moog-mariana, native-instruments-superstarsaw, ob-xf, rob-papen-subboombass-2, roland-juno-106, roland-juno-60, roland-jupiter-4, roland-jupiter-8, roland-jx-3p, roland-sh-101, roland-system-1, roland-system-8, roland-tb-303, soraboy, steinberg-retrologue-2, sugar-bytes-unique, tal-pha, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, ujam-usynth-2080, ujam-vox-humana, waldorf-streichfett, waves-element-2, xils-lab-polykb-iii, xils-lab-polym, xils-lab-xils-505]
+  - text: "Filter with character modes and feedback paths, ring mod, chorus and nine mod slots."
+    vs: *peers
+  - text: "Polyphonic expression support and CLAP on all three systems."
+    vs: *peers
+keywords:
+  - k: warm
+    why: "Classic subtractive tone."
+  - k: hands-on
+    why: "One clear panel."
+  - k: transparent
+    why: "Clean, consistent engine."
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [claude]
+approved_on: 2026-12-09
+url: http://www.tomtrnkaudio.com/
+links:
+  - label: itch.io
+    url: https://tom-trnk.itch.io/deimos
+  - label: Developer
+    url: http://www.tomtrnkaudio.com/support
+images:
+  - src: /images/tools/tom-trnk-deimos/interface.webp
+    alt: "Deimos interface: oscillators, mixer, filter, amp and envelope sections in a dark grey panel"
+    source: "Image: Tom Trnk Audio (itch.io page)"
+    permission: "official page, https://tom-trnk.itch.io/deimos, downloaded 2026-12-09"
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+    - type: Subreddit
+      status: none-found
+  channels: []
+used_by: []
+---
+
+## Summary
+A free subtractive synth with two oscillators, a characterful filter, two envelopes, an LFO and a flexible extra modulator, all on one clear panel. Supports polyphonic expression and runs on Windows, Mac and Linux.
+
+<!-- Everything below is for curators and is never shown on the site. -->
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month estimated from itch.io upload order (no date shown on the page).
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: a free subtractive synth.

@@ -29,7 +29,7 @@ keywords:
     why: "Its Color control offers five characters, starting from warm saturation, and Bloom diffuses notes into soft grains."
 differentiators:
   - text: "Each note picks a sample from a shared pool of up to 256 one-shots and loops, unless you pin sounds to specific keys."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "SPROUT lets Color, Bloom, Spread and Tail switch in and out with every note, so repeated phrases change texture."
     vs: *peers
   - text: "A one-person plugin at $39.99, with samples shown as small pixel creatures rather than a list of zones."
@@ -113,3 +113,4 @@ A sample instrument that plays a pool of one-shots and loops from the keyboard. 
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Samplers: dowfi sells it as "One-shots and loops. One playable pool" and calls it a "randomized sampler".
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

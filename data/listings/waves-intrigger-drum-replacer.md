@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Replaces or layers recorded drum hits, handling ghost notes and bleed."
-    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine]
+    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "For fixing recorded drums rather than programming beats."
     vs: *peers
 keywords:
@@ -126,3 +126,4 @@ Intelligent drum replacement: click Learn, pick a sample and it replaces or laye
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

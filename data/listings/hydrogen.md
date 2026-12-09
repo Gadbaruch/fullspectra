@@ -20,7 +20,7 @@ last_update_note: "1.2.7 released 2 Oct 2026 (AppStream metainfo in the repo), d
 added: 2026-12-09
 differentiators:
   - text: "A standalone drum machine with its own pattern sequencer and song editor, so whole drum tracks are written inside it rather than in a DAW."
-    vs: &peers [decomposer-sitala, gforce-icondrum, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine]
+    vs: &peers [decomposer-sitala, gforce-icondrum, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Free and open source (GPLv2 or later), with builds for Linux, macOS and Windows."
     vs: *peers
   - text: "Can be driven over OSC as well as MIDI, for automation from other software."
@@ -119,3 +119,4 @@ A free, open-source drum machine for Linux, macOS and Windows. You load a sample
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Drums & percussion › Drum samplers: the README calls it "both a drum sequencer for pattern-based programming and a drum synth" that plays sample-based drumkits. Facts from the GitHub repo (README, AppStream metainfo), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

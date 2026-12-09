@@ -21,11 +21,11 @@ last_update_note: "Released 23 Oct 2026 (The Beat Community, DubSpot); no later 
 added: 2026-12-08
 differentiators:
   - text: Its factory banks are all tuned percussion (piano, vibraphone, marimba, glockenspiel and bells) as solo voices, full ensembles and ready-made sequences.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: A step sequencer per sample sets trigger, velocity, probability and timing, and modulates pitch, volume, filters and effects per step.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: White keys play 14 sample slots and black keys apply modifiers such as half-time, double-time, reverse and octave shifts.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
 keywords:
   - k: loop-based
     why: "Most presets are tempo-synced mallet loops, phrases and sequences rather than single notes."
@@ -121,3 +121,4 @@ A playable instrument built from tuned-percussion recordings: pianos, vibraphone
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-sample) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

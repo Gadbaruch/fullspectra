@@ -19,7 +19,7 @@ last_update_note: "1.2.0 stable on 8 Mar 2023 (official site); first public alph
 added: 2026-12-09
 differentiators:
   - text: "Runs plug-ins on another computer on the network and streams the audio, MIDI and the plug-in's own window back into the DAW."
-    vs: &peers [apple-mainstage, arctone-studio, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
+    vs: &peers [apple-mainstage, arctone-studio, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, rackliv-free]
   - text: "Each instance in the DAW can connect to a different server, so one project's plug-in load can be spread over several computers."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A free, open-source system for running audio plug-ins on another computer. A ser
 
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Plug-in hosts: its server "hosts" VST/AU plug-ins and streams them to a client plug-in over the network. Facts from audiogridder.com (home, plugin and server pages), the GitHub repo, search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

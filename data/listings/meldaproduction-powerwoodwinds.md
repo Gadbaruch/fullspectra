@@ -21,7 +21,7 @@ added: 2026-12-09
 instrument: [woodwind]
 differentiators:
   - text: "A sampled woodwind ensemble: bassoons, clarinets, oboes and flutes."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, tekit-audio-recsoprano]
   - text: "Sustain, legato and staccato, with stage spread, wind noise, humanize and harmony controls."
     vs: *peers
   - text: "Runs inside MSoundFactory, so it can be layered and reshaped."
@@ -75,3 +75,4 @@ A woodwind ensemble for MeldaProduction's MSoundFactory: bassoons, clarinets, ob
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Winds: a sampled woodwind ensemble.
+- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

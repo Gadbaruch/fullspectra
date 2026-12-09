@@ -21,7 +21,7 @@ last_update_note: "Ample Guitar v4.1 update on 18 Jun 2026 (official news page);
 added: 2026-12-09
 differentiators:
   - text: "A sampled steel-string acoustic guitar aiming for the sound of a Martin D-41, with separate fingerstyle, pick and strum sample sets."
-    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2]
+    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: "Its Tab Reader opens Guitar Pro files (GP3 to Guitar Pro 8) and plays the parts back with their fingering and techniques."
     vs: *peers
   - text: "The Riffer editor switches between piano roll and guitar tab views, and keeps notes on playable strings and fingerings."
@@ -123,3 +123,4 @@ A sampled acoustic guitar plug-in built to capture the sound of a Martin D-41, w
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Real instruments › Strings (guitar): Ample Sound says it aims "to bring a Martin D-41 Acoustic Guitar sound to your studio" with "Fingerstyle, Pick and Strum three sample libraries". Facts from amplesound.net (product page, purchase page, news page), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

@@ -3719,3 +3719,555 @@ synchro-arts:
   about: "UK maker of vocal alignment and tuning software (VocAlign, RePitch, Revoice Pro); now part of LANDR ('Synchro Arts by LANDR')."
   checked: false
   source: https://www.synchroarts.com/revoice-pro-5
+
+1oogames:
+  name: "1oogames"
+  site: https://1oogames.itch.io/
+  kind: indie
+  about: "Japanese indie developer of Lovely Composer"
+  checked: false
+  source: https://1oogames.itch.io/
+
+squiggythings:
+  name: "squiggythings"
+  site: https://squiggythings.itch.io/
+  kind: indie
+  about: "Developer of the open-source WaveTracker"
+  checked: false
+  source: https://squiggythings.itch.io/
+
+cedric-stoquer:
+  name: "Cedric Stoquer"
+  site: https://pixwlk.itch.io/
+  kind: indie
+  about: "French game and tool developer, maker of Pixelbox, Pata Tracker and Petaporon"
+  checked: false
+  source: https://pixwlk.itch.io/
+
+bleubleu:
+  name: "BleuBleu"
+  site: https://bleubleu.itch.io/
+  kind: indie
+  about: "Pseudonymous developer of the open-source FamiStudio"
+  checked: false
+  source: https://bleubleu.itch.io/
+
+shadowsora:
+  name: "shadowsora"
+  site: https://shadowsora211.itch.io/
+  kind: indie
+  about: "Independent developer of the Soraboy chiptune plugin"
+  checked: false
+  source: https://shadowsora211.itch.io/
+
+daniel-gergely:
+  name: "Daniel Gergely"
+  site: https://daniel-gergely.itch.io/
+  kind: indie
+  about: "Hungarian developer of granular plugins"
+  checked: false
+  source: https://daniel-gergely.itch.io/
+
+nimble-tools:
+  name: "Nimble Tools"
+  site: https://nimble.itch.io/
+  kind: indie
+  about: "Dutch maker of hardstyle-focused plugins, including Misstortion"
+  checked: false
+  source: https://nimble.itch.io/
+
+crash-united:
+  name: "Crash United"
+  site: https://crashunited.itch.io/
+  kind: indie
+  about: "Independent developer of klattsch and funkloch"
+  checked: false
+  source: https://crashunited.itch.io/
+
+hvoya-audio:
+  name: "hvoya audio"
+  site: https://hvoyaaudio.itch.io/
+  kind: indie
+  about: "Independent plugin developer behind Ribs"
+  checked: false
+  source: https://hvoyaaudio.itch.io/
+
+gaz:
+  name: "GAz"
+  site: https://snazzygaz.itch.io/
+  kind: indie
+  about: "Independent developer of Horror Engine"
+  checked: false
+  source: https://snazzygaz.itch.io/
+
+raylib-technologies:
+  name: "raylib technologies"
+  site: https://raylibtech.itch.io/
+  kind: indie
+  about: "Maker of the raylib game library and small tools built with it"
+  checked: false
+  source: https://raylibtech.itch.io/
+
+alsndrrst:
+  name: "alsndrrst"
+  site: https://alsndrrst.itch.io/
+  kind: indie
+  about: "German independent plugin developer"
+  checked: false
+  source: https://alsndrrst.itch.io/
+
+plynth:
+  name: "plynth"
+  site: https://plynth.itch.io/
+  kind: indie
+  about: "Independent developer of plynth"
+  checked: false
+  source: https://plynth.itch.io/
+
+audimancy:
+  name: "Audimancy"
+  site: https://jeffreymdunn.itch.io/
+  kind: indie
+  about: "Plugin developer Jeffrey M Dunn, publishing as Audimancy"
+  checked: false
+  source: https://jeffreymdunn.itch.io/
+
+almam:
+  name: "Almam"
+  site: https://almam.itch.io/
+  kind: indie
+  about: "Independent developer of ALMAMPlayer"
+  checked: false
+  source: https://almam.itch.io/
+
+paranoid-cactus:
+  name: "Paranoid Cactus"
+  site: https://paranoidcactus.itch.io/
+  kind: indie
+  about: "Independent game and tool developer"
+  checked: false
+  source: https://paranoidcactus.itch.io/
+
+tom-trnk-audio:
+  name: "Tom Trnk Audio"
+  site: https://tom-trnk.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://tom-trnk.itch.io/
+
+isivisi:
+  name: "isivisi"
+  site: https://isivisi.itch.io/
+  kind: indie
+  about: "Canadian developer of VCV Rack modules and plugins"
+  checked: false
+  source: https://isivisi.itch.io/
+
+chiptune-anatomy:
+  name: "Chiptune Anatomy"
+  site: https://chiptune-anatomy.itch.io/
+  kind: indie
+  about: "YouTube channel and developer that simulates classic sound circuits"
+  checked: false
+  source: https://chiptune-anatomy.itch.io/
+
+snaps:
+  name: "snaps"
+  site: https://heysnapshere.itch.io/
+  kind: indie
+  about: "Independent developer and game-jam maker"
+  checked: false
+  source: https://heysnapshere.itch.io/
+
+max-pollack:
+  name: "Max Pollack"
+  site: https://maxpollack.itch.io/
+  kind: indie
+  about: "Independent audio developer"
+  checked: false
+  source: https://maxpollack.itch.io/
+
+komorra:
+  name: "komorra"
+  site: https://komorra.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://komorra.itch.io/
+
+skynr-labs:
+  name: "Skynr Labs"
+  site: https://skynrlabs.itch.io/
+  kind: indie
+  about: "Small developer of audio-to-MIDI tools"
+  checked: false
+  source: https://skynrlabs.itch.io/
+
+ccoors:
+  name: "ccoors"
+  site: https://ccoors.itch.io/
+  kind: indie
+  about: "Independent open-source developer"
+  checked: false
+  source: https://ccoors.itch.io/
+
+caiojmini:
+  name: "caiojmini"
+  site: https://caiojmini.itch.io/
+  kind: indie
+  about: "Brazilian sound designer making Csound-based plugins"
+  checked: false
+  source: https://caiojmini.itch.io/
+
+david-su:
+  name: "David Su"
+  site: https://usdivad.itch.io/
+  kind: indie
+  about: "Musician and developer making small music tools"
+  checked: false
+  source: https://usdivad.itch.io/
+
+tesselode:
+  name: "tesselode"
+  site: https://tesselode.itch.io/
+  kind: indie
+  about: "Independent developer of games and small audio plugins"
+  checked: false
+  source: https://tesselode.itch.io/
+
+the-seeker:
+  name: "The Seeker"
+  site: https://c12hz.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://c12hz.itch.io/
+
+hand-link:
+  name: "Hand Link"
+  site: https://handlink.itch.io/
+  kind: indie
+  about: "Independent developer of Hand Link"
+  checked: false
+  source: https://handlink.itch.io/
+
+puck:
+  name: "Puck"
+  site: https://puszke.itch.io/
+  kind: indie
+  about: "Independent game and tool developer"
+  checked: false
+  source: https://puszke.itch.io/
+
+auxdemux:
+  name: "auxdemux"
+  site: https://auxdemux.itch.io/
+  kind: indie
+  about: "Independent developer of Android music apps (Kollatz, v_GR1D, Kiseleen)"
+  checked: false
+  source: https://auxdemux.itch.io/
+
+esther-alter:
+  name: "Esther Alter"
+  site: https://subalterngames.itch.io/
+  kind: indie
+  about: "Independent game and software developer (Subaltern Games)"
+  checked: false
+  source: https://subalterngames.itch.io/
+
+dami-quartz:
+  name: "Dami Quartz"
+  site: https://damikyu.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://damikyu.itch.io/
+
+nakst:
+  name: "nakst"
+  site: https://nakst.itch.io/
+  kind: indie
+  about: "Independent developer of free synth plugins (Apricot, Integrate, Fluctus)"
+  checked: false
+  source: https://nakst.itch.io/
+
+plasmatic:
+  name: "plasmatic"
+  site: https://plasma-hype.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://plasma-hype.itch.io/
+
+jae-ska-i:
+  name: "Jae Skaði"
+  site: https://jae-skadi.itch.io/
+  kind: indie
+  about: "Independent developer of Midinous"
+  checked: false
+  source: https://jae-skadi.itch.io/
+
+iconoclast-studios:
+  name: "Iconoclast Studios"
+  site: https://iconoclaststudios.itch.io/
+  kind: indie
+  about: "Independent developer of retro game-audio tools"
+  checked: false
+  source: https://iconoclaststudios.itch.io/
+
+storedraumen-games:
+  name: "Storedraumen Games"
+  site: https://storedraumen-games.itch.io/
+  kind: indie
+  about: "Independent developer of retro music tools"
+  checked: false
+  source: https://storedraumen-games.itch.io/
+
+zaneh:
+  name: "ZaneH"
+  site: https://zaneh.itch.io/
+  kind: indie
+  about: "Independent open-source developer"
+  checked: false
+  source: https://zaneh.itch.io/
+
+punk-labs:
+  name: "Punk Labs"
+  site: https://punklabs.itch.io/
+  kind: indie
+  about: "US developer of physically modelled OneTrick instruments"
+  checked: false
+  source: https://punklabs.itch.io/
+
+sebi-inc:
+  name: "Sebi Inc."
+  site: https://goat-choir.itch.io/
+  kind: indie
+  about: "Small studio behind Goat Choir"
+  checked: false
+  source: https://goat-choir.itch.io/
+
+direktdsp:
+  name: "DirektDSP"
+  site: https://direktdsp.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://direktdsp.itch.io/
+
+oldays-studios:
+  name: "Oldays Studios"
+  site: https://oldays-studios.itch.io/
+  kind: indie
+  about: "Independent game developer"
+  checked: false
+  source: https://oldays-studios.itch.io/
+
+kitsunebi-games:
+  name: "Kitsunebi Games"
+  site: https://kitsunebi-games.itch.io/
+  kind: indie
+  about: "Independent developer of games and novelty plugins"
+  checked: false
+  source: https://kitsunebi-games.itch.io/
+
+dylan-cassidy:
+  name: "Dylan Cassidy"
+  site: https://dylancassidy.itch.io/
+  kind: indie
+  about: "Independent developer of music and game tools"
+  checked: false
+  source: https://dylancassidy.itch.io/
+
+sigilworks:
+  name: "sigilworks"
+  site: https://sigilworks.itch.io/
+  kind: indie
+  about: "Independent developer of Sigilgraph"
+  checked: false
+  source: https://sigilworks.itch.io/
+
+simplesoundbank:
+  name: "simpleSoundbank"
+  site: https://simplesoundbank.itch.io/
+  kind: indie
+  about: "Small developer of SoundFont tools"
+  checked: false
+  source: https://simplesoundbank.itch.io/
+
+astasio:
+  name: "astasio"
+  site: https://astasio.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://astasio.itch.io/
+
+magory:
+  name: "Magory"
+  site: https://magory.itch.io/
+  kind: indie
+  about: "Polish developer of physically modelled instruments"
+  checked: false
+  source: https://magory.itch.io/
+
+fellhouseaudio:
+  name: "fellhouseaudio"
+  site: https://fellhouseaudio.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://fellhouseaudio.itch.io/
+
+trp:
+  name: "trp."
+  site: https://trp-i.itch.io/
+  kind: indie
+  about: "Independent Japanese developer"
+  checked: false
+  source: https://trp-i.itch.io/
+
+tek-it-audio:
+  name: "Tek'it Audio"
+  site: https://tekitaudio.itch.io/
+  kind: indie
+  about: "Romanian developer of small, characterful instrument and effect plugins"
+  checked: false
+  source: https://tekitaudio.itch.io/
+
+mz-musiclab:
+  name: "MZ MusicLab"
+  site: https://mzmusiclab.itch.io/
+  kind: indie
+  about: "Small developer of live-performance tools"
+  checked: false
+  source: https://mzmusiclab.itch.io/
+
+akustikrausch:
+  name: "Akustikrausch"
+  site: https://akustikrausch.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://akustikrausch.itch.io/
+
+replicat:
+  name: "Replicat"
+  site: https://replicat.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://replicat.itch.io/
+
+imitone:
+  name: "imitone"
+  site: https://imitone.itch.io/
+  kind: indie
+  about: "Independent developer of imitone"
+  checked: false
+  source: https://imitone.itch.io/
+
+subverselab:
+  name: "subverselab"
+  site: https://subverselab.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://subverselab.itch.io/
+
+adult-video:
+  name: "adult video"
+  site: https://acidatm.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://acidatm.itch.io/
+
+emprcl:
+  name: "emprcl"
+  site: https://emprcl.itch.io/
+  kind: indie
+  about: "Independent open-source developer"
+  checked: false
+  source: https://emprcl.itch.io/
+
+cardamomflower:
+  name: "CardamomFlower"
+  site: https://cardamomflower.itch.io/
+  kind: indie
+  about: "Independent developer of browser and plugin instruments"
+  checked: false
+  source: https://cardamomflower.itch.io/
+
+kamisaka-lab:
+  name: "Kamisaka Lab"
+  site: https://kamisakalab.itch.io/
+  kind: indie
+  about: "Independent Japanese plugin developer"
+  checked: false
+  source: https://kamisakalab.itch.io/
+
+aila-scott:
+  name: "Aila Scott"
+  site: https://ailascott.itch.io/
+  kind: indie
+  about: "Independent open-source developer"
+  checked: false
+  source: https://ailascott.itch.io/
+
+aconitemusic:
+  name: "AconiteMusic"
+  site: https://aconitemusic.itch.io/
+  kind: indie
+  about: "Independent plugin developer"
+  checked: false
+  source: https://aconitemusic.itch.io/
+
+kosmo-cat:
+  name: "Kosmo Cat"
+  site: https://kosmocat.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://kosmocat.itch.io/
+
+luchak:
+  name: "luchak"
+  site: https://luchak.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://luchak.itch.io/
+
+waporwave:
+  name: "waporwave"
+  site: https://waporwave.itch.io/
+  kind: indie
+  about: "Independent PICO-8 developer"
+  checked: false
+  source: https://waporwave.itch.io/
+
+per-nyblom:
+  name: "Per Nyblom"
+  site: https://krasse.itch.io/
+  kind: indie
+  about: "Swedish developer of Abundant Music"
+  checked: false
+  source: https://krasse.itch.io/
+
+pencil-box-games:
+  name: "Pencil Box Games"
+  site: https://pencilboxgames.itch.io/
+  kind: indie
+  about: "Small studio behind Pizzaboss"
+  checked: false
+  source: https://pencilboxgames.itch.io/
+
+benji-kay:
+  name: "Benji Kay"
+  site: https://okaybenji.itch.io/
+  kind: indie
+  about: "Independent developer"
+  checked: false
+  source: https://okaybenji.itch.io/

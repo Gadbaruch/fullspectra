@@ -20,7 +20,7 @@ last_update_note: "Released Dec 2025; reviewed by Sound On Sound in Apr 2026"
 added: 2026-12-09
 differentiators:
   - text: "Samples the incoming audio in a loop and replays slices of it through a step sequencer of up to 16 steps."
-    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, cocoa-delay]
   - text: "Per-step pitch, direction and effects, plus a humanizer for loose timing."
     vs: *peers
   - text: "Runs synced to the DAW or free-running for more generative patterns."
@@ -99,3 +99,4 @@ An audio repeater: Parrot keeps sampling what you feed it and plays fragments ba
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Delay: a sampling repeater and stutter effect.
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

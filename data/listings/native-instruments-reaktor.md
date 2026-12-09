@@ -21,7 +21,7 @@ last_update_note: "v6.5.0 (Apple Silicon, VST3), reported by KVR 18 Apr 2023; st
 added: 2026-12-07
 differentiators:
   - text: "Many NI instruments are Reaktor ensembles sold on their own."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "A large free User Library of community ensembles."
     vs: *peers
 keywords:
@@ -158,3 +158,4 @@ A modular DSP lab for building synths, samplers, effects and sequencers, either 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page has no free wording; Player page: "Free download". Main link moved to the free edition's page; the paid page kept as its own link.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

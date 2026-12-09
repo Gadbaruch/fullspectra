@@ -21,7 +21,7 @@ last_update_note: "range keeps growing (four new Originals in 2026; moved into S
 added: 2026-12-07
 differentiators:
   - text: "23 low-cost, single-instrument libraries."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "Run in Splice's free INSTRUMENT plug-in."
     vs: *peers
 keywords:
@@ -144,3 +144,4 @@ A range of 23 low-cost, single-instrument libraries (felt, upright and grand pia
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

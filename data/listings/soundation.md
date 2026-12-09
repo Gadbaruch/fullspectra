@@ -27,7 +27,7 @@ keywords:
     why: "Gennie generates audio samples from text prompts."
 differentiators:
   - text: "Gennie generates samples from text prompts."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "A simple sampler turns audio into playable instruments."
     vs: *peers
 tags: [ai]
@@ -91,3 +91,4 @@ A browser-based studio for making music alone or with others in real time, with 
 - 2026-12-07 images from soundation.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

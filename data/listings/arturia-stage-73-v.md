@@ -22,7 +22,7 @@ last_update_note: "v2.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "A physically modelled Rhodes Stage 73."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, modartt-pianoteq, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
+    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, modartt-pianoteq, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, dussek, punk-labs-onetrick-keys]
   - text: "An amp and pedal rig built in."
     vs: *peers
 keywords:
@@ -147,3 +147,4 @@ A physically modelled Rhodes Stage 73 electric piano with an amp and pedal rig. 
 - 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

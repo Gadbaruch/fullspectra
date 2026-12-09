@@ -29,7 +29,7 @@ keywords:
     why: "A pointillist landscape of terrain and trees drawn from generative graphics techniques."
 differentiators:
   - text: "You explore a 3D landscape in the browser where trees and plants are instruments that join in as you walk past, so the piece is laid out in space, not time."
-    vs: &peers [bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
+    vs: &peers [bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope, abundant-music]
   - text: "Uses no recorded samples: every sound is synthesised in code, mostly by physical modelling, with all harmony in just intonation."
     vs: *peers
   - text: "The same sounds were made into a fixed album, A Walk Through the Ambient Garden, and the code for both is published."
@@ -101,3 +101,4 @@ A browser piece by composer Pierre Cusa: an algorithmic landscape you walk throu
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

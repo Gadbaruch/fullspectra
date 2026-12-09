@@ -29,7 +29,7 @@ keywords:
     why: "A timeline with tracks, a mixer and devices, like a desktop DAW."
 differentiators:
   - text: "Everyone works live in the same session, with cursors on screen and chat."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "No files to save or send."
     vs: *peers
 tags: []
@@ -112,3 +112,4 @@ A "multiplayer DAW" in the browser: a timeline, mixer, synths and recording, whe
 - 2026-12-07 image from sesh.fm (cropped); demos oEmbed-checked.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

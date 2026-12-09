@@ -29,7 +29,7 @@ keywords:
     why: "Sync mode follows the DAW tempo with Loop or Fill phrases, and results are dragged out as WAV loops."
 differentiators:
   - text: "Blends two sample pools, Tonal for melodies and chords and Texture for drums, foley or noise, into one evolving texture."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "Captures Live mode into up to 10 takes, then regenerates just a selected region in Edit mode while keeping the rest."
     vs: *peers
   - text: "Six effects (Weirdness, Color, Spectral, Blur, Transform, Glitch) are shown as pixel objects rather than knobs, at $39.99."
@@ -117,3 +117,4 @@ A texture generator plugin. You load melodic material into a Tonal pool and drum
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Granular: dowfi describes it as turning "your samples into evolving textures" from two sample pools.
+- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

@@ -20,7 +20,7 @@ last_update_note: "iPad version released Dec 2018"
 added: 2026-12-09
 differentiators:
   - text: "A 16-voice FM synth built for slow, cinematic movement, with wavefolding, formant shifting and a spatialising filter."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, korg-opsix-native]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth, korg-opsix-native, isivisi-slurp, opna-fm-synth]
   - text: "A scale editor spreads the 16 voices into huge unison chords."
     vs: *peers
   - text: "The Orbiter morphs many settings at once; 500 presets."
@@ -95,3 +95,4 @@ An FM synth made for cinematic textures: two FM operators per voice, wavefolding
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under FM & additive: a cinematic FM synth.
 - 2026-12-09 differentiators re-checked against new shelf peer `korg-opsix-native` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

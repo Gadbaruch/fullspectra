@@ -19,7 +19,7 @@ last_update_note: "Web app, updated continuously; no dated changelog checked (ne
 added: 2026-12-07
 differentiators:
   - text: "Patch virtual synths, drum machines and effects with cables in the browser."
-    vs: &peers [amped-studio, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Free and ad-free, and you can build your own devices."
     vs: *peers
 keywords:
@@ -86,3 +86,4 @@ A free, ad-free music studio in the browser where you patch virtual synths, drum
 - 2026-12-07 image from audiotool.com; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

@@ -21,7 +21,7 @@ last_update_note: "Battery 4 launched 2013 (MusicRadar, Attack reviews); no newe
 added: 2026-12-07
 differentiators:
   - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
-    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine]
+    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
     vs: *peers
 keywords:
@@ -132,3 +132,4 @@ A drum sampler built around a grid of colour-coded cells: drop in samples or loa
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

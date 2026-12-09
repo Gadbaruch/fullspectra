@@ -20,7 +20,7 @@ last_update_note: "Version 2 (Nov 2026) adds Echo, Codec and Grains effects"
 added: 2026-12-09
 differentiators:
   - text: "Six modules (noise, wobble, distort, digital, space, magnitude) recreate the imperfections of old recording gear."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, goodhertz-lossy]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, goodhertz-lossy, crash-united-funkloch]
   - text: "A master Magnitude knob scales everything at once."
     vs: *peers
   - text: "Version 2 adds an Echo module and new Codec and Grains effects."
@@ -91,3 +91,4 @@ A lo-fi multi-effect that adds the flaws of old gear: noise, wobble, distortion,
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Lo-fi & degrade: vintage-gear character.
 - 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).

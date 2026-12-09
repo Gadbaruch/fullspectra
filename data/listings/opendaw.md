@@ -27,7 +27,7 @@ keywords:
     why: "A desktop-style timeline, mixer and automation in the browser."
 differentiators:
   - text: "No install, account or tracking, and it can be self-hosted."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
+    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Built with schools in mind; runs on iPad."
     vs: *peers
 tags: [open-source]
@@ -98,3 +98,4 @@ A free, open-source DAW that runs in any modern browser, including on iPad, with
 - 2026-12-07 images from opendaw.org; demos oEmbed-checked
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

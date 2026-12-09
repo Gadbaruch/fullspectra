@@ -27,7 +27,7 @@ keywords:
     why: "Shifts formants live on vocals, drums and loops, with an Auto mode and a MIDI mode."
 differentiators:
   - text: "Shifts formants in the cepstral domain, separating formant and harmonic content before shifting, with several ways to set the cutoff between them."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx-dereverb-pro, waves-clarity-vx-dereverb, waves-clarity-vx-pro, waves-clarity-vx, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune-lt, waves-tune-real-time, waves-tune, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx-dereverb-pro, waves-clarity-vx-dereverb, waves-clarity-vx-pro, waves-clarity-vx, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune-lt, waves-tune-real-time, waves-tune, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Separate formant shift for mid and side, plus a cepstral gate."
     vs: *peers
   - text: "One of two tools on this shelf that run on Linux, as VST3 and CLAP, at £13."
@@ -114,3 +114,4 @@ A formant-shifting plugin that works in the cepstrum. It separates a sound's for
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Pitch & vocal: CRQL sells it for "cepstral formant shifting". Image is a frame from the official product video on crql.works.
 - 2026-12-09 differentiators re-checked against new shelf peers `zynaptiq-orange-vocoder`, `zynaptiq-pitchmap` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

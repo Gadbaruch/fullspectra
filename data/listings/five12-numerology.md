@@ -27,7 +27,7 @@ last_update_note: "4.4 listed on KVR on 13 May 2022 (search result); the officia
 added: 2026-12-09
 differentiators:
   - text: "A song is built from stacks of step sequencers (mono, poly, drum, matrix, arpeggiator and chord) that each drive a hosted AU synth."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, helio, hooktheory-hookpad, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx]
   - text: "Sequencers have Generate and Evolve controls that write a new pattern or mutate the current one while it plays."
     vs: *peers
   - text: "Also runs inside Logic as an AU MIDI effect, so its sequencers can play Logic's own instruments."
@@ -141,3 +141,4 @@ A Mac music environment built around step sequencers. You stack sequencer module
 
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › New & experimental: Five12 describes it as "a Step Sequencer… many step sequencers… modular but structured", between a DAW and a modular environment. Facts from five12.com (product page, prices, requirements), search results (KVR, CDM, MusicRadar) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).

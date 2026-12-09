@@ -20,7 +20,7 @@ last_update_note: "Version 2 released Oct 2023; first Largo 2009"
 added: 2026-12-09
 differentiators:
   - text: "Three oscillators per voice with 68 wavetables from Waldorf's Microwave, Wave, Q and Blofeld."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, moog-animoog-galaxy]
+    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waves-codex-wavetable-synth, moog-animoog-galaxy, kamisaka-lab-fdsynthesizer]
   - text: "Up to four layers per sound, two filters including formant (vowel) types, and a 16-slot mod matrix."
     vs: *peers
   - text: "Rebuilt with a scalable interface; loads Largo 1 sounds."
@@ -95,3 +95,4 @@ Waldorf's software synth, rebuilt in 2023. Three oscillators per voice draw on w
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Wavetable: a Waldorf wavetable synth.
 - 2026-12-09 differentiators re-checked against new shelf peer `moog-animoog-galaxy` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

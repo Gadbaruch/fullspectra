@@ -20,7 +20,7 @@ last_update_note: "Demo installers are version 1.0.1"
 added: 2026-12-08
 differentiators:
   - text: "Shapes tone in the oscillator: Harmonics and Rolloff knobs go from sine to bright pulse chains, with no filter needed."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "LFOs reach 10 kHz, so they can do audio-rate FM and AM."
     vs: *peers
   - text: "500+ factory and artist patches and four built-in effects."
@@ -105,3 +105,4 @@ A soft synth that skips the filter: its Harmonics oscillators shape the overtone
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM & additive: harmonics generated in the oscillator, with audio-rate FM.
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

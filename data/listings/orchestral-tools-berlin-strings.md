@@ -22,7 +22,7 @@ last_update_note: "Sound On Sound reviewed the then-new Kontakt library in Augus
 added: 2026-12-08
 differentiators:
   - text: Five mid-sized sections (8 first violins, 6 seconds, 5 violas, 5 celli, 4 basses) recorded in their seats at Teldex, matched to the other Berlin Series libraries.
-    vs: &bs [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2]
+    vs: &bs [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: Has tempo-synced runs and 'blurred' fast articulations, recorded fast and slightly out of tune for quick passages.
     vs: *bs
   - text: Sold as a SINE edition, where single instruments and mic positions can be downloaded on their own, and as a Kontakt version.
@@ -104,3 +104,4 @@ The string section of Orchestral Tools' Berlin Series: first and second violins,
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; chosen over the other seed, VSL Synchron Strings Pro (both reachable). Filed under Real instruments › Strings: product page calls it "detailed and true-to-life string composition" with five "string sections". Facts from orchestraltools.com (product page, SINE and Kontakt specs, €699 price), search results (SOS review) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

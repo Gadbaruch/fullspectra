@@ -22,7 +22,7 @@ last_update_note: "Released 24 April 2026 with an intro offer until 6 May 2026 (
 added: 2026-12-09
 differentiators:
   - text: "Eleven plucked and hammered European folk and early-music instruments, such as a Gothic harp, psalterion, hammered dulcimer, folk zither and triple harp, instead of bowed sections."
-    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2]
+    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: "Sampled from multi-instrumentalist Richard Harvey's private collection, with a choice of fingertips, fingernails or hammers on the dulcimer, psalterion and lyre harp."
     vs: *peers
   - text: "Its triple harp is recorded as three separate instruments spread across the stereo field."
@@ -100,3 +100,4 @@ A collection of eleven plucked and hammered string instruments from the classica
 - 2026-12-09 independent video demo(s) added: The Sampleist (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

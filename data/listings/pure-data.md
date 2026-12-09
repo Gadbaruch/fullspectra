@@ -20,7 +20,7 @@ last_update_note: "Pd 0.57-0 is the current stable release on Miller Puckette's 
 added: 2026-12-07
 differentiators:
   - text: "The open-source visual language started by Miller Puckette in 1996."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "Vanilla Pd is small and runs almost anywhere."
     vs: *peers
 keywords:
@@ -152,3 +152,4 @@ The open-source visual programming language for sound and media, started by Mill
 - 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Pure Data
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

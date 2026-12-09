@@ -20,7 +20,7 @@ last_update_note: "Song Maker added Feb 2018 (Experiments with Google); later ch
 added: 2026-12-07
 differentiators:
   - text: "Browser experiments that make music ideas visible, from spectrograms to Song Maker."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
   - text: "For kids and classrooms."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A free set of browser experiments from Google that make music ideas easy to see 
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).

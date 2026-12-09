@@ -21,7 +21,7 @@ last_update_note: "Release year shown; the demo is version 1.1.3, whose date was
 added: 2026-12-08
 differentiators:
   - text: "Shows a stereo recording as a map of frequency against left-right position, and you select a sound by drawing a box around it."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, imaginando-grfx]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Solos, mutes or inverts the selection, and can send it to a second output so one part of a mix gets its own effects."
     vs: *peers
   - text: "Grew out of the Focus EQ in zplane's song-learning app deCoda, for pulling one instrument out of a finished mix."
@@ -109,3 +109,4 @@ A spectral and stereo isolation plugin from zplane. It draws a stereo recording 
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

@@ -31,9 +31,9 @@ keywords:
     why: "Abstract shapes and colour fields move with the music on screen."
 differentiators:
   - text: "You trace abstract shapes with a finger and the tone changes along the path, rather than tapping single notes."
-    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape]
+    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, abundant-music]
   - text: "Has a Listen mode that composes on its own and a Create mode where your traced shapes steer the piece, with a choice of moods."
-    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape]
+    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, abundant-music]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -127,3 +127,4 @@ A generative music app for iPhone and iPad by Brian Eno and Peter Chilvers. In L
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

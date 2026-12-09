@@ -20,7 +20,7 @@ last_update_note: "Export to Live, recording and new oscillators/filters (Ableto
 added: 2026-12-07
 differentiators:
   - text: "Teaches synthesis with a playable synth in every lesson."
-    vs: &peers [ableton-learning-music, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal]
+    vs: &peers [ableton-learning-music, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord]
   - text: "Sends patches to Live."
     vs: *peers
 keywords:
@@ -125,3 +125,4 @@ A free website from Ableton that teaches synthesis by doing: short interactive l
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).

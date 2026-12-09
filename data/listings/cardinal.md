@@ -20,7 +20,7 @@ last_update_note: "Release 26.02, 28 Feb 2026 (GitHub releases); first tagged re
 added: 2026-12-07
 differentiators:
   - text: "VCV Rack's engine as a conventional free plugin, including a browser version."
-    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
+    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher]
   - text: "1,382 modules built in and no external ones, so a project opens the same everywhere."
     vs: *peers
 keywords:
@@ -139,3 +139,4 @@ VCV Rack's open-source engine repackaged as a conventional free plugin: AU, CLAP
 - 2026-12-07 filed under workstations/modular-patching: VCV Rack-based patching environment ("A fully free and self-contained modular synthesizer based on the popular VCV Rack", cardinal.kx.studio)
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).

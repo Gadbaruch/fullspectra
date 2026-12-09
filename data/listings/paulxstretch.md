@@ -22,7 +22,7 @@ last_update_note: "Desktop v1.6.0 (2022-06-16, developer changelog and GitHub re
 added: 2026-12-08
 differentiators:
   - text: "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx]
+    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Built for extreme time-stretching: a few seconds of loaded or captured audio can become hours of slowly shifting sound."
     vs: *peers
   - text: "After the stretch, a chain of spectral stages (harmonics, tonal vs noise, frequency and pitch shift, a pitch-ratio mixer, filters) reshapes the result."
@@ -154,3 +154,4 @@ A free, open-source time-stretcher for extreme stretching. Load a file or captur
 - 2026-12-09 differentiator reworded after new shelf peers (crql-locd, crql-resynth): "The only free, open-source tool on this shelf, and the only one that also runs on Linux and iPhone or iPad" is no longer true (CRQL LOCD is also free; CRQL RESYNTH and LOCD also run on Linux); now "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad". Others still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

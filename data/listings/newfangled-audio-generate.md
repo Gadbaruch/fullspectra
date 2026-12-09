@@ -20,7 +20,7 @@ last_update_note: "Version 1.3 added wavefolders and Apple Silicon support"
 added: 2026-12-09
 differentiators:
   - text: "Eight chaotic generators (pendulums and other systems) fade each oscillator from a sine wave to total chaos."
-    vs: &peers [audiothing-noises, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth]
+    vs: &peers [audiothing-noises, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren]
   - text: "A wavefolder and a low-pass gate shape the result; virtual circuit-bending options."
     vs: *peers
   - text: "MPE support, a sequencer and effects; aimed at cinematic pads, textures and leads."
@@ -96,3 +96,4 @@ A polysynth whose oscillators are driven by chaotic systems such as double pendu
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Experimental: a chaos-driven synth.
 - 2026-12-09 differentiators re-checked against new shelf peers `alexander-zolotov-virtual-ans-3`, `magenta-ddsp-vst`, `neutone-morpho`, `semilla-ai`, `sonic-charge-synplant-2`, `tensorpunk-mace`, `tensorpunk-vaelis`, `u-and-i-software-metasynth` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).

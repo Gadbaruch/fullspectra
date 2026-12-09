@@ -22,7 +22,7 @@ last_update_note: "Hookpad 3, rebuilt as a web app and VST3/AU plug-in, is curre
 added: 2026-12-09
 differentiators:
   - text: "Chords and melody are written in scale degrees, colour-coded by their function in the key, so changing key keeps the song and moves every note."
-    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
+    vs: &peers [bosca-ceoil-blue, cognitone-synfire, dj-studio, five12-numerology, helio, ossia-score, output-creator, sound-particles, stargate-daw, suno-studio, wotja, zrythm, cacophony, solid-sound-psx]
   - text: "Searches TheoryTab's 80,000+ chord and melody analyses of real songs from inside the app, transposed to your key, as starting points."
     vs: *peers
   - text: "Runs in the browser and, on the Producer plan, as a VST3/AU plug-in synced to your DAW, with one licence and one project for both."
@@ -144,3 +144,4 @@ A songwriting sketchpad that runs in the browser and, on the Producer plan, as a
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Workstations › New & experimental: Hooktheory calls Hookpad 3 a "Songwriting App and VST3/AU Plugin for Your DAW" that "connects chords, melody, and arrangement in one musical workspace". Facts from hooktheory.com/hookpad-3 (features, plans, prices, system requirements, FAQ), the Hooktheory blog, Produce Like A Pro and MusicRadar (search results) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
