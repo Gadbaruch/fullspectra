@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "For parts that need to sound played and recorded, not programmed."
 how_picked: "Real players recorded in real rooms, or models of real instruments, with the articulations that make a part believable (legato, slides, ghost notes, breaths). Plus the sampler most of them run in, and a real room to put them in."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Start free
     picks:
@@ -36,8 +36,10 @@ sections:
         why: "Multi-sampled kits with velocity layers, round robins and humanize controls, plus a Motion engine for cymbal swells and brushes."
       - tool: toontrack-superior-drummer-3
         why: "Seven acoustic kits multi-miked at Galaxy Studios with George Massenburg, with bleed and room-mic controls, and Tracker to turn recorded drums into MIDI."
-      - tool: steven-slate-drums-ssd-5
-        why: "Record-ready rock and pop kits; a free version covers the basics."
+  - heading: Winds
+    picks:
+      - tool: audio-modeling-swam-saxophones
+        why: "Four saxophones modelled in real time, with growl, vibrato, breath and key noise on their own controls, set up for breath and wind controllers."
   - heading: Voices
     picks:
       - tool: spitfire-audio-mervyn-warren-choir

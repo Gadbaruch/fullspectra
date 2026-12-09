@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chopped breaks, heavy basses and a clean sub, at 170 BPM."
 how_picked: "One or two tools for each job a drum and bass track needs: slicing breaks, designing basses, distorting them without losing the sub, and making it all hit. Four are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Breaks
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "A tracker DAW with per-note commands for retriggers, stutters and slice edits. A long-time favourite in jungle and breakcore."
       - tool: xfer-nerve
         why: "A drum machine that slices loops, pulls the groove out of them and lets every pad run its own pattern length."
+      - tool: infinite-digits-nemabreak
+        why: "A break slicer and mangler: chop a loop, rearrange the slices and add stutters, tape stops and reverses per slice with chance and step patterns."
   - heading: Basses
     picks:
       - tool: vital

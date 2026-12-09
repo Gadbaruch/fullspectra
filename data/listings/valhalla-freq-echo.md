@@ -20,7 +20,7 @@ last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
 differentiators:
   - text: "One of two free delays on this shelf: a frequency shifter with an analog echo."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay]
   - text: "Barberpole phasing and endless rising or falling echoes."
     vs: *peers
 keywords:
@@ -137,3 +137,4 @@ Valhalla's first plugin and still free: a Bode-style frequency shifter combined 
 - 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).

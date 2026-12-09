@@ -2228,8 +2228,9 @@
     "https://www.synthtopia.com/content/2026/12/08/infinite-digits-intros-nemabreak-sample-slicer-and-mangling-instrument/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "infinite-digits-nemabreak"
   },
   {
    "name": "Loft Piano",
@@ -2997,8 +2998,9 @@
     "https://www.synthtopia.com/content/2026/12/08/momo-releases-midi-editor-for-roland-n-vision-synthesizer/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "skipped",
+   "added": "2026-12-08",
+   "reason": "Single-host add-on: an editor that only works with one hardware synth (Roland n/vision); hardware-specific software is out of scope (9 Dec 2026)"
   },
   {
    "name": "Vocal Reverb",
@@ -3180,9 +3182,10 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "slug": "audio-modeling-swam-saxophones"
   },
   {
    "name": "PowerWoodwinds",
@@ -3641,8 +3644,9 @@
     "https://www.gearnews.com/get-ik-multimedia-mixbox-with-over-70-effects-at-75-off/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "skipped",
+   "added": "2026-12-08",
+   "reason": "Discontinued: IK removed the product page (redirects to T-RackS collection) and store entry after Apr 2026; no official page (9 Dec 2026)"
   },
   {
    "name": "Paragon",
@@ -3681,8 +3685,9 @@
     "https://www.synthtopia.com/content/2026/12/08/isla-electronics-intros-vanix-a-software-recreation-of-the-yamaha-an1x/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "isla-electronics-vanix"
   },
   {
    "name": "3D GammaDelay",
@@ -3693,8 +3698,9 @@
     "https://www.synthtopia.com/content/2026/12/08/photondsp-intros-3d-gammadelay-wideengine-interactive-3d-audio-plugins/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "photondsp-3d-gammadelay"
   },
   {
    "name": "3D WideEngine",
@@ -3743,8 +3749,9 @@
     "https://www.soundonsound.com/reviews/bettermaker-mastering-limiter"
    ],
    "score": 6,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "mastering-the-mix-limiter"
   },
   {
    "name": "Vibe Analog Machines",

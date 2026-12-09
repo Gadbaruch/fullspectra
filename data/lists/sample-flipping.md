@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Take a record, a loop or a sound from your phone and turn it into something new."
 how_picked: "Tools for each step of a flip: pulling parts out of a mix, chopping them onto pads, bending time and pitch, and giving the result old-sampler grit. Two are free."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Pull it apart
     picks:
@@ -22,6 +22,8 @@ sections:
         why: "Pads, groups, patterns and scenes, with stem separation for sampling since version 3. Carl Craig calls it the next step on from his MPC (MusicRadar)."
       - tool: serato-sample
         why: "Finds the best parts of a song for you, syncs them to your tempo and key, and puts them on 32 pads."
+      - tool: infinite-digits-nemabreak
+        why: "Slice a loop, then stack retriggers, tape stops, reverses and bitcrush on each slice with their own odds and step patterns; capture the result and slice it again."
   - heading: Stretch and repitch
     picks:
       - tool: waves-cr8-creative-sampler

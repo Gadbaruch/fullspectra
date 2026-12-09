@@ -20,7 +20,7 @@ last_update_note: "No later version noted on the page"
 added: 2026-12-08
 differentiators:
   - text: "A stereo tape-style delay with a Disrupt sphere that morphs many settings at once for sudden or gradual changes."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, photondsp-3d-gammadelay]
   - text: "Disrupt can be moved by hand, by MIDI or by an audio follower, so delays change with the playing."
     vs: *peers
   - text: "Spring-back and quantise options for performance throws."
@@ -95,3 +95,4 @@ A stereo tape-style delay with a twist: the Disrupt sphere morphs a second set o
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Delay: a performance delay.
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).

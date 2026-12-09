@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For getting a master up to level while keeping the punch, the low end and the peaks under control."
 how_picked: "Meters first, so you know where you stand; then clipping and saturation that add level before the limiter; then limiters, including multiband and mid/side ones that treat parts of the mix separately."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Measure first
     picks:
@@ -32,6 +32,8 @@ sections:
         why: "Adaptive clipping and release aim to keep low end, punch and dynamics as it gets louder, with true-peak limiting and LUFS metering built in."
       - tool: brainworx-bx-limiter-true-peak
         why: "Built around true-peak limiting, so inter-sample peaks stay under the ceiling after conversion. Loudness, correlation and mid/side monitoring included."
+      - tool: mastering-the-mix-limiter
+        why: "Pick a destination such as Spotify or Club, click Analyze on the loudest section, and it suggests gain, attack, link and ceiling while meters show loudness and true peak."
   - heading: Limiting in parts
     picks:
       - tool: brainworx-bx-xl

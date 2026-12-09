@@ -20,7 +20,7 @@ last_update_note: "No recent version date found on the page"
 added: 2026-12-08
 differentiators:
   - text: "A 12-bit delay line run by a small programmable processor whose 'firmware' turns it into very different effects."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, roland-re-201-space-echo, sinevibes-skew-v2, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-sigmund-2, rob-papen-delsane]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, roland-re-201-space-echo, sinevibes-skew-v2, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay]
   - text: "Variable sample rate from 0 to 352 kHz, for pitch-dropping and aliasing on purpose."
     vs: *peers
   - text: "Firmware includes a speech synth (Reciter) and stutter and ping-pong machines."
@@ -100,3 +100,4 @@ A delay effect built like an imaginary 1980s digital box: a 12-bit delay buffer 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Delay: a programmable digital delay.
 - 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
