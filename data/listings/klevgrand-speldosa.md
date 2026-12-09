@@ -21,7 +21,7 @@ added: 2026-12-08
 instrument: [mallets]
 differentiators:
   - text: "The music box sound of Wintergatan's Martin Molin, sampled through an acoustic guitar body as a resonator."
-    vs: &peers [ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion, ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion]
+    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "Four models: Modern, Vintage, Antique and Eternal, which plays reversed."
     vs: *peers
   - text: "Two room simulations, an algorithmic reverb and a damper for shorter notes."
@@ -100,4 +100,4 @@ A music box instrument made with Martin Molin of Wintergatan, who sampled his mu
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Percussion: a sampled music box.
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `eastwest-hollywood-fantasy-percussion`, `eastwest-stormdrum-3`, `orchestral-tools-berlin-percussion`: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `eastwest-hollywood-fantasy-percussion`, `eastwest-stormdrum-3`, `orchestral-tools-berlin-percussion` and the rest of the shelf (khosso, Tom Holkenborg percussion, Gentle Vibes, VSL): still hold, `vs` updated (Claude).
