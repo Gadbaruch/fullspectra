@@ -32,6 +32,7 @@ keywords:
     why: "Audio is shown and edited as a spectrogram image."
   - k: experimental
     why: "Also used for freeform sound design by cutting sounds apart."
+tags: [ai]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -103,3 +104,4 @@ Steinberg's spectral audio editor: sound is shown as a spectrogram you can selec
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI unmixing plus spectral editing.
 - 2026-12-08 moved from utilities/stem-separation to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); still hold, `vs` updated (Claude).
+- 2026-12-09 tagged [ai] for its AI unmix and repair processes, matching Acoustica 8 on the same shelf (Claude).
