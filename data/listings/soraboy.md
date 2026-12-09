@@ -1,6 +1,6 @@
 ---
 schema_version: 13
-name: "Soraboy VST"
+name: "Soraboy"
 slug: soraboy
 developer: shadowsora
 developer_note: "Independent developer of the Soraboy chiptune plugin"

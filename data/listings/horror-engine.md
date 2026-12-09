@@ -1,6 +1,6 @@
 ---
 schema_version: 13
-name: "Horror Engine — Physical Horror Synth (Browser + Free VST3 / CLAP)"
+name: "Horror Engine"
 slug: horror-engine
 developer: GAz
 developer_note: "Independent developer of Horror Engine"
