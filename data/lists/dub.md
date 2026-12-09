@@ -22,6 +22,8 @@ sections:
         why: "A warm BBD delay with a Colour control and a panic button for when the feedback runs away."
       - tool: brainworx-bx-delay-2500
         why: "Delay-time changes can be automated without clicks, for pitch-warping throws, with a Mono Maker for the low end of the repeats."
+      - tool: roland-re-201-space-echo
+        why: "Roland's own model of the original tape echo and spring reverb, with tape wear, wow and flutter to push into runaway feedback. Roland Cloud Ultimate only."
   - heading: Springs
     picks:
       - tool: arturia-rev-spring-636
@@ -34,4 +36,6 @@ sections:
         why: "Resonant analog-style filters with LFO, envelope follower and a rhythm editor, and saturation so they break up like hardware. For sweeps across the whole mix."
       - tool: arturia-korg-ms-20-v
         why: "The MS-20 with its aggressive filters and patch bay: route an LFO to pitch and you have a siren to play into the echoes."
+      - tool: eventide-undulator
+        why: "The H3000 modulated tremolo with feedback and detuned echoes, for pulsing, swaying throws."
 ---

@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Uses Serato's DJ time-stretching and key detection to sync any sample to the project's tempo and key."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, excite-audio-bloom-ensemble-mallets]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Separates stems (vocals, melody, bass, drums) inside the plugin before you chop."
     vs: *peers
   - text: "Find Samples picks promising cue points automatically and maps them to up to 32 colour-coded pads."
@@ -107,3 +107,4 @@ A sampler plugin built on Serato's DJ technology. Load any audio, and it detects
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Samplers: a chop-and-play sampler plugin.
 - 2026-12-08 differentiators re-checked against new shelf peers (excite-audio-bloom-ensemble-mallets) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).

@@ -24,6 +24,8 @@ sections:
         why: "Breaks any track into grains and rebuilds it as clouds, stutters or pitched grain delays from one XY pad. The easiest way into granular."
       - tool: soundtoys-crystallizer
         why: "Reversed, pitch-shifted slices fed back into themselves, based on the Eventide H3000 'Crystal Echoes' sound. Icy, shimmering, a bit glitchy by design."
+      - tool: sonic-charge-permut8
+        why: "A 12-bit delay run by swappable 'firmware': stutters, sample-rate drops, bit games and even a speech synth."
   - heading: Pitch and spectrum
     picks:
       - tool: unfiltered-audio-specops

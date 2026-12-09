@@ -21,7 +21,7 @@ last_update_note: "No dated update found; first release per launch coverage (Mus
 added: 2026-12-07
 differentiators:
   - text: "A two-deck, beginner-focused DJ app on the Traktor Pro 4 engine."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-pro, quantiloop, sooperlooper]
+    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "AutoMix and Beatport previews; works with AlphaTheta FLX controllers."
     vs: *peers
 keywords:
@@ -123,3 +123,5 @@ A two-deck, beginner-focused version of Traktor Pro 4 built on the same engine. 
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).

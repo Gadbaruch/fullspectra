@@ -22,6 +22,8 @@ sections:
         why: "Add a band only where the problem is, drag it on the spectrum, and it compresses just that range. Mix engineers use it as a dynamic EQ on vocals and reverbs."
       - tool: brainworx-bx-dyneq
         why: "A dynamic EQ: each band moves only when its range gets louder or quieter than a threshold. Its mid/side cross-feed can lift the room sound only on snare hits."
+      - tool: minimal-audio-fuse-compressor
+        why: "Teaches multiband and upward compression with a display that shows what each band is doing."
   - heading: Transients and saturation
     picks:
       - tool: spl-transient-designer-plus

@@ -29,7 +29,7 @@ keywords:
     why: "Diffusion and long feedback turn echoes into ambience."
 differentiators:
   - text: "30 echo styles modelled on tape, oil cans and BBD pedals, plus a Style Editor for your own."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2]
+    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay]
   - text: "Groove, Feel and Accent push echoes ahead of or behind the beat."
     vs: *peers
 tags: [emulation]
@@ -164,3 +164,6 @@ An echo plug-in that wraps decades of delay hardware into one: 30 styles modelle
 - 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).

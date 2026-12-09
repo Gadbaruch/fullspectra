@@ -20,7 +20,7 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "Up to eight harmony voices from one vocal, following key or MIDI."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch]
+    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, soundtoys-little-alterboy, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, izotope-nectar-5, leapwing-ultravox-2, izotope-vocalsynth-2, synchro-arts-revoice-pro, minimal-audio-evoke, eventide-micropitch, tal-vocoder]
   - text: "Per-voice pitch, formant, panning, delay and filtering."
     vs: *peers
 keywords:
@@ -138,3 +138,4 @@ A vocal harmoniser that generates up to eight harmony voices from a single vocal
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).

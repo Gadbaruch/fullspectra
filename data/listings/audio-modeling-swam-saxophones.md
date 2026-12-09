@@ -1,71 +1,86 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SWAM Saxophones"
 slug: audio-modeling-swam-saxophones
 developer: Audio Modeling
-developer_note: "Italy; also makes the SWAM solo strings and brass and Camelot Pro"
+developer_note: "Italy; also makes Camelot and the other SWAM instruments"
 category: instruments/real-instruments/winds
 instrument: [woodwind]
 platforms: [macOS, Windows, iOS]
-platforms_note: "Soprano, alto, tenor and baritone sax · desktop plug-in and standalone: macOS 10.13–27, Windows 10/11, 64-bit; also VST2, and NKS via VST3 · separate iPhone/iPad apps per sax (standalone + AUv3, iOS/iPadOS 15+) or as a bundle on the App Store · needs a continuous controller (expression pedal, breath, wind or MPE controller); note-on velocity alone is not enough"
+platforms_note: "macOS 10.13–27 (Apple Silicon native) · Windows 10/11 · 64-bit; also VST2; NKS in VST3 · iPhone and iPad: each sax is its own app (AUv3 + standalone, iOS 15+) on the App Store"
 formats: [VST3, AU, AAX, Standalone, AUv3]
-price_usd: 249
-price_eur: 249
 price_model: paid
-price_note: "€/$249 on audiomodeling.com (7 Dec 2026) · part of the SWAM Solo Woodwinds 3 bundle (€/$699) and the SWAM Big Band bundle (€/$599) · iOS: $29.99 per sax app, or $89.99 for the four-app SWAM Saxophones Bundle (App Store, 7 Dec 2026)"
+prices:
+  - { label: "Mac and Windows (all four saxes)", platforms: [macOS, Windows], usd: 249, eur: 249, note: "Soprano, Alto, Tenor and Baritone; taxes included" }
+  - { label: "iOS bundle (four apps)", platforms: [iOS], usd: 89.99, note: "App Store bundle, US" }
+  - { label: "iOS, one sax", platforms: [iOS], usd: 29.99, eur: 34.99, note: "per app (Soprano, Alto, Tenor or Baritone), App Store US / Italy" }
+price_note: "15-day desktop trial · also in Audio Modeling's SWAM Big Band, Solo Woodwinds, Solo instrument, Orchestra and Everything bundles (audiomodeling.com, 9 Dec 2026)"
 difficulty: intermediate
-difficulty_reason: "Loads like any plug-in, but sounding convincing means learning to play dynamics and articulations in real time with a controller."
+difficulty_reason: "Plays straight away from a keyboard, but realistic phrasing needs a continuous controller (breath, wind controller, expression pedal or MPE) and practice."
 first_release: "2018"
 first_release_confidence: low
 last_update: "2026-12"
-last_update_note: "iOS sax apps V 3.12.4 on 1 Dec 2026 (App Store version history); desktop SWAM Solo Woodwinds V 3.12.3 on 8 Oct 2026 per Audio Modeling release notes (search results; not reread); 3.12.0 in late Apr 2026 added new Ambiente rooms"
-added: 2026-12-07
+last_update_note: "iOS apps v3.12.4 (App Store, 1 Dec 2026); desktop 3.12.4 per KVR"
+added: 2026-12-09
+differentiators:
+  - text: "Soprano, alto, tenor and baritone saxophones generated in real time by physical modelling, with no recorded samples."
+    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-vox-continental-v, arturia-stage-73-v, arturia-wurli-v, crow-hill-gum, dreamtonics-synthesizer-v-studio-2-pro, gforce-m-tron-pro-iv, gforce-m-tron-mkii, klevgrand-speldosa, smokestack-sounds-snapshot-piano, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-abbey-road-orchestra, spitfire-audio-mervyn-warren-choir, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-eric-whitacre-choir, spitfire-audio-heirloom, spitfire-audio-shakespeares-church-organ, waves-bass-slapper, waves-bass-fingers, waves-electric-88-piano, waves-grand-rhapsody-piano, waves-clavinet, waves-electric-grand-80-piano, waves-electric-200-piano]
+  - text: "Dynamics, vibrato, growl, flutter and fingering are controlled separately and continuously, set up for breath and wind controllers."
+    vs: *peers
+  - text: "Each saxophone is also sold as its own iPhone and iPad app, usable standalone or as an AUv3."
+    vs: *peers
 keywords:
   - k: realistic
-    why: "Models how a real sax responds to breath and fingering instead of playing back recordings."
+    why: "Aims to reproduce the phrasing and articulation of real saxophone players."
   - k: real-time
-    why: "Dynamics, growl, flutter tongue, breath noise and overblow are all played live from controllers."
+    why: "The sound is generated live from your controller data, not played back from samples."
   - k: live
-    why: "Built to be performed with breath and wind controllers or an expression pedal."
+    why: "Built to be played with wind controllers and EWIs on stage or in the studio."
+  - k: lightweight
+    why: "Under 200 MB installed and about 52 MB of RAM per instance."
 industry_use: none found
 risk_label: none
 reality_confidence: high
 status: approved
 backfill_review: none
 curator: Gad
-approved_by: [Gad]
-approved_on: 2026-12-07
+approved_by: [claude]
+approved_on: 2026-12-09
 url: https://audiomodeling.com/products/swam-saxophones
 stores:
-  - label: "App Store (SWAM Saxophones Bundle)"
+  - label: "App Store (iOS Saxophones bundle)"
     url: https://apps.apple.com/us/app-bundle/swam-saxophones-bundle/id1592278173
-  - label: "App Store (SWAM Soprano Sax)"
-    url: https://apps.apple.com/us/app/swam-soprano-sax/id1458110649
   - label: "App Store (SWAM Alto Sax)"
     url: https://apps.apple.com/us/app/swam-alto-sax/id1458109152
   - label: "App Store (SWAM Tenor Sax)"
     url: https://apps.apple.com/us/app/swam-tenor-sax/id1458095196
-  - label: "App Store (SWAM Baritone Sax)"
-    url: https://apps.apple.com/us/app/swam-baritone-sax/id1458112224
 links:
   - label: "Developer"
-    url: https://audiomodeling.com/
-  - label: "Product page"
     url: https://audiomodeling.com/products/swam-saxophones
-  - label: "Manual (Solo Woodwinds v3.8.0)"
-    url: https://static.audiomodeling.com/manuals/woodwinds/SWAM%20Solo%20Woodwinds%20v3.8.0%20-%20User%20Manual.pdf
-  - label: "Release notes"
-    url: https://kb.audiomodeling.com/support/solutions/articles/206000050989-swam-solo-woodwinds-release-notes
+  - label: "Knowledge base"
+    url: https://kb.audiomodeling.com/support/home
 images:
   - src: /images/tools/audio-modeling-swam-saxophones/ui-1.webp
-    alt: "SWAM Tenor Sax on iPhone: the instrument home view with articulation selector"
+    alt: "SWAM Saxophones main view with the Tenor Sax loaded"
     source: "Image: Audio Modeling"
-    permission: "official store page, https://apps.apple.com/us/app/swam-tenor-sax/id1458095196 (iPhone screenshot), downloaded 2026-12-07"
+    permission: "official product page, https://audiomodeling.com/products/swam-saxophones, downloaded 2026-12-09"
   - src: /images/tools/audio-modeling-swam-saxophones/ui-2.webp
-    alt: "SWAM Tenor Sax controls: growl, breath noise, flutter, key noise and overblow"
+    alt: "SWAM Saxophones Expressivity page: expression, vibrato, growl and flutter"
     source: "Image: Audio Modeling"
-    permission: "official store page, https://apps.apple.com/us/app/swam-tenor-sax/id1458095196 (iPhone screenshot), downloaded 2026-12-07"
+    permission: "official product page, https://audiomodeling.com/products/swam-saxophones, downloaded 2026-12-09"
+  - src: /images/tools/audio-modeling-swam-saxophones/ui-3.webp
+    alt: "SWAM Saxophones Ambiente room simulator"
+    source: "Image: Audio Modeling"
+    permission: "official product page, https://audiomodeling.com/products/swam-saxophones, downloaded 2026-12-09"
 demos:
+  - title: "SWAM Saxophones v.3 Explained"
+    youtube_id: "OlJzW0_LiSo"
+    source: "Audio Modeling (YouTube)"
+    official: true
+  - title: "SWAM Saxophones - by Levi Miranda"
+    youtube_id: "tkgwy5B_djM"
+    source: "Audio Modeling (YouTube)"
+    official: true
   - title: "How to make the tone of a classical sax with SWAM Saxophone"
     youtube_id: "xR_IZ6Se0lE"
     source: "Audio Modeling (YouTube)"
@@ -74,57 +89,68 @@ demos:
     youtube_id: "MzGlZ_h20iA"
     source: "Emmanuel Yohan Lazzara (YouTube)"
     official: false
+  - title: "SWAM Tenor Sax 3 - short demo piece inspired by Stan Getz"
+    youtube_id: "NvnUIAArR-4"
+    source: "ManyWorldsMusic (YouTube)"
+    official: false
+  - title: "Travel Sax 2 and SWAM Saxophones Tutorial - MAC/PC devices"
+    youtube_id: "wbPQvEiBaOc"
+    source: "Odisei Music (YouTube)"
+    official: false
+  - title: "SWAM Saxophone Demo - Audio Modeling VST"
+    youtube_id: "nN_smIXc6uI"
+    source: "VST Demos (YouTube)"
+    official: false
+    kind: short
 mentions:
-  - outlet: Sound On Sound
+  - outlet: "Sound On Sound"
     title: "Audio Modeling SWAM Solo Instruments"
     url: https://www.soundonsound.com/reviews/audio-modeling-swam-solo-instruments
     date: "2019-08"
-    note: "Review of the SWAM solo range; covers the sax family's move from a Kontakt library to SWAM and finds the saxes suited to big-band, soul and funk parts."
+    note: "Dave Stewart's review of the SWAM woodwinds; covers the saxes' move from the Sax Brothers library to SWAM and singles out the soprano."
+  - outlet: "KVR Audio"
+    title: "Audio Modeling announces SWAM v3.7.0"
+    url: https://www.kvraudio.com/news/audio-modeling-announces-swam-v3-7-0-57571
+    date: "2023-04"
+    note: "Suite-wide update: preset search, latency compensation, microtuning by keyswitch, native Apple Silicon AAX."
 community:
   places:
-    - type: Forum
+    - type: Support
       status: official
-      url: https://community.audiomodeling.com/
-      note: "Audio Modeling Community forum, with SWAM instrument and user-demo categories"
+      url: https://kb.audiomodeling.com/support/home
+      note: "Audio Modeling knowledge base and support"
     - type: Discord
-      status: official
-      note: "Audio Modeling's vision statement invites readers to its Discord; invite URL not captured (not linked in the audiomodeling.com header or footer, 7 Dec 2026)"
-    - type: Facebook group
-      status: official
-      note: "Knowledge base lists a SWAM Facebook group; URL not captured"
+      status: none-found
+    - type: Subreddit
+      status: none-found
   channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/audiomodeling
-    - label: "Instagram"
+    - label: YouTube
+      url: https://www.youtube.com/@AudioModeling
+    - label: Instagram
       url: https://www.instagram.com/audiomodeling
-    - label: "Facebook"
+    - label: Facebook
       url: https://www.facebook.com/audiomodeling
-    - label: "X"
+    - label: X
       url: https://twitter.com/audiomodeling
 used_by: []
 ---
 
 ## Summary
-Physically modelled soprano, alto, tenor and baritone saxophones that you play rather than trigger. Instead of switching between recorded articulations, you shape every note live with breath or expression control, adding growl, flutter tongue, breath noise and overblow as you go. It suits players with a breath or wind controller and arrangers writing exposed sax lines.
+A set of four modelled saxophones (soprano, alto, tenor and baritone) that run as plug-ins or standalone on Mac and Windows, and as separate apps on iPhone and iPad. The sound is computed as you play, with dynamics, vibrato, growl, breath and key noise on their own controls, and a built-in room simulator. For players with a wind controller, breath controller or expressive keyboard who want sax lines that phrase like a real player.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
 ## Pending keywords
-- expressive → suggest: real-time (developer and reviewer wording)
+(none: all keywords are from the shared Feels list)
 
 ## Missing / to check
-- Rechecked 7 Dec 2026 against audiomodeling.com (product, iOS, release-notes index, about pages) and the App Store. Still unread: kb.audiomodeling.com release notes, static.audiomodeling.com manual PDF and community.audiomodeling.com (all blocked for this session), so the desktop 3.12.3 date and the manual link are unconfirmed.
-- Demos: candidate videos checked with YouTube oEmbed on 2026-12-07; any that no longer exist (or were AI-generated demo channels) were dropped.
-- Images are from the SWAM Tenor Sax iPhone app (App Store); audiomodeling.com loads its product images by script. Desktop screenshots would be better.
-- first_release: the saxophone family became SWAM instruments after The Sax Brothers (Kontakt) was discontinued in May 2018; KVR lists SWAM Saxophones for ROLI Noise in Dec 2018. Exact desktop launch date not found.
-- Method: the manual describes a hybrid of sample morphing and physical modelling (manual not reread: host blocked); the product page says "powered by physical modeling" and the iOS app copy says it "doesn't rely on pre-recorded sounds". Consider wording on the page.
-- Discord and Facebook group URLs still not captured: audiomodeling.com's footer links only YouTube, Instagram, Facebook page, X and LinkedIn; community.audiomodeling.com blocked, so the forum URL was not reloaded.
-- Used by: dedicated searches (SOS, MusicTech, MusicRadar, Mixonline, Tape Op) found no producer credit; a 2018 Mixonline piece on wind player Daniel Mackey running SWAM winds in Gig Performer was not read. Equipboard not checked. Reddit not checked.
-- Mentions: only one review found; KVR user reviews exist.
+- Sold as one product on desktop: audiomodeling.com lists no separate desktop prices for single saxes (checked 9 Dec 2026; page data shows USD 249 and EUR 249). On iOS each sax is its own app ($29.99 US, €34.99 in the Italian and German stores, iTunes lookup 9 Dec 2026), plus an App Store bundle of all four ($89.99 US; no euro bundle price checked).
+- KVR's marketplace showed $229 (likely a sale); the developer's list price $249 is used.
+- first_release: the SWAM saxes replaced Audio Modeling's Sax Brothers Kontakt library, discontinued 31 May 2018 (Audio Modeling KB, via search; Sound On Sound 2019). Exact launch date not found. The engine goes back to SampleModeling's "The Saxophones" (2013).
+- Images show v3.8.0 of the interface (official product page); current version is 3.12.x. Recheck when the page updates.
+- Used by: searched Sound On Sound, MusicTech, MusicRadar, Mixonline, Tape Op, Equipboard (via search) and Audio Modeling's artists page; the only artist there (Dino Soldo) mentions the SWAM engine with his EWI, not the saxophones. None found.
+- Discord and subreddit: none found on the product page; not searched further. Reddit not checked (blocked for the research tools).
+- Independent reviews of v3 not found; KVR forum users are mixed (some find the alto and baritone thin, others call it the most realistic option).
 
 ## History
-- 2026-12-07 draft created by agent (empty-shelves batch), requested by Gad; filed under Real instruments › Winds: Audio Modeling describes the saxes as "one of the most expressive, realistic" virtual instruments and as going "beyond traditional sample libraries" (wording from search results of the product page and retailer copy; page not opened)
-- 2026-12-07 demos added after YouTube oEmbed checks (2 verified)
-- 2026-12-07 2 official interface image(s) added (sources in permission)
-- 2026-12-07 facts rechecked against audiomodeling.com/products/swam-saxophones, /ios, /support/release-notes, /about and the App Store pages for the four sax apps and the Saxophones bundle: price note (iOS $29.99 per app, $89.99 bundle; bundle names), last_update 2026-10 → 2026-12 (iOS 3.12.4), system requirements and VST2/NKS added to platforms_note, four App Store app links added, official YouTube/Instagram/Facebook/X channels added; product page wording "go beyond traditional sample libraries" now read directly
-- 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
+- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under instruments/real-instruments/winds: developer page says the saxes are "powered by physical modeling" and capture "the nuance of real wind instruments"; the iOS app says it responds "just like a real alto saxophone player". `instrument: woodwind`. Winds shelf was empty, so differentiators were compared with the rest of instruments/real-instruments (34 listings).

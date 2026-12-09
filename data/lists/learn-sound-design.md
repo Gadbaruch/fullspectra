@@ -22,6 +22,8 @@ sections:
         why: "Free: two oscillators, noise, a ring modulator, a twin filter and loopable envelopes on one panel. The next step after a single oscillator."
       - tool: cherry-audio-synthesizer-expander-module
         why: "Free model of Oberheim's SEM: two oscillators, one filter and two envelopes on one small panel."
+      - tool: nektar-bolt
+        why: "No filter: two knobs shape the harmonics in the oscillator, so you hear exactly how overtones build a tone."
   - heading: Follow the signal
     picks:
       - tool: korg-arp-2600

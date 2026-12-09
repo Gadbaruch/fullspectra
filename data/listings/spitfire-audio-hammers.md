@@ -20,7 +20,7 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Over 1,000 cinematic drum sounds made with Charlie Clouser."
-    vs: &peers [baby-audio-tekno, bfd-3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, native-instruments-battery, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, unfiltered-audio-battalion, vienna-symphonic-library-synchron-power-drums, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-addictive-drums-2]
+    vs: &peers [baby-audio-tekno, bfd-3, bfd-player, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, native-instruments-battery, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, unfiltered-audio-battalion, vienna-symphonic-library-synchron-power-drums, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-addictive-drums-2]
   - text: "Recorded in a Brutalist concrete space for sharp attack and controlled reverb."
     vs: *peers
 keywords:
@@ -115,3 +115,4 @@ Over 1,000 cinematic drum sounds across 50+ drums with Charlie Clouser (Saw, Nin
 - 2026-12-08 differentiators re-checked against new shelf peer `meldaproduction-mdrummer` (batch 11b): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers bfd-3, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2 (agent loop): both still hold.
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).

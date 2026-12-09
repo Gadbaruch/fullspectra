@@ -20,7 +20,7 @@ last_update_note: "Released Oct 2020 (Gearnews, Synthtopia); later version dates
 added: 2026-12-08
 differentiators:
   - text: "An XY pad drives the Harmolator, which shapes waveform harmonics; pad moves can be recorded and played back in time."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, psorvia-fm, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Additive mode morphs between four additive waves, which you can draw or analyse from a sample."
     vs: *peers
   - text: "Arpeggiator with extra rows for XY pad position, plus ratcheting."
@@ -105,3 +105,4 @@ An additive-style synth built around an XY pad. The pad drives the Harmolator, w
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).

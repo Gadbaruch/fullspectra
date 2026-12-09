@@ -21,7 +21,7 @@ last_update_note: "v1.4.6 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Six operators plus noise and filter operators in a free-routing matrix."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, dexed, gforce-halogen-fm, korg-opsix-native, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
+    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, nektar-bolt, psorvia-fm, rob-papen-blade-2, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Loads Yamaha DX patches; an Easy Edit page hides the maths."
     vs: *peers
 keywords:
@@ -133,3 +133,4 @@ A six-operator FM synth (plus noise and filter operators) in a free-routing matr
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).

@@ -27,7 +27,7 @@ keywords:
     why: "Models Abbey Road's cutting and playback gear."
 differentiators:
   - text: "Models Abbey Road's vinyl cutting and playback chain, from lathe to needle."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, izotope-vinyl]
   - text: "Wear, crackle and noise of records."
     vs: *peers
 tags: [emulation]
@@ -117,3 +117,4 @@ A precise model of Abbey Road Studios' vinyl cutting and playback chain, from la
 - 2026-12-07 filed under effects/lo-fi-degrade from Waves' official description (Waves lists it under 'Modeling')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).

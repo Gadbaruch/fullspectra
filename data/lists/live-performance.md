@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Software built for the stage: loopers, plugin hosts that switch songs without gaps, decks, and the tech that keeps everyone in time."
 how_picked: "Each tool is designed to be played in front of people, not just to record: fast switching, set lists, controller and pedal control, or live sync between players."
-updated: 2026-12-08
+updated: 2026-12-09
 sections:
   - heading: Loop and launch
     picks:
@@ -12,6 +12,8 @@ sections:
         why: "A live looper for iPhone and iPad where you design your own canvas of loops, buttons and faders, host AUv3s and play by touch, MIDI or foot pedal. Dub FX tours with it, per the developer."
       - tool: ableton-live
         why: "Its Session grid lets you launch and combine clips live, next to a classic timeline. Pairs closely with Ableton's Push and Move hardware."
+      - tool: audio-damage-enso
+        why: "A looper plugin built like pedal and tape loopers, with record and play heads at independent speeds and tape ageing on every pass."
   - heading: Host your sounds
     picks:
       - tool: deskew-gig-performer
@@ -28,6 +30,8 @@ sections:
     picks:
       - tool: native-instruments-traktor-pro
         why: "Four-deck DJ software with per-deck stem separation, so you can mute or effect drums, bass or vocals live. Carl Cox walked DJ TechTools through his Traktor rig."
+      - tool: algoriddim-djay-pro
+        why: "A free DJ app on desktop, phone, tablet and headset that splits stems live and, in version 6, marks each track's intro, drop and outro so cues and transitions line up."
       - tool: izotope-stutter-edit-2
         why: "Each MIDI key triggers a timed gesture of stutters, buffer repeats, filters and tape stops, in sync with the song. Edits you can play."
       - tool: korg-kaoss-pad

@@ -20,7 +20,7 @@ last_update_note: "Released late June 2026 (Attack Magazine, Gearnews, CDM revie
 added: 2026-12-08
 differentiators:
   - text: "Built only for kick drums: four generators layer samples with synthesis models of classic drum-machine kicks."
-    vs: &peers [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, unfiltered-audio-battalion]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "Adds a wavetable generator with position, phase and filter modulation for modern synthetic kicks."
     vs: *peers
   - text: "Four reorderable effects, mono bass and limiter stages, ten routing layouts, and drag-and-drop audio export."
@@ -116,3 +116,4 @@ A kick drum designer: three sample layers and a main generator that switches bet
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).

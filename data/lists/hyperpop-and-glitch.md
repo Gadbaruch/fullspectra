@@ -26,6 +26,8 @@ sections:
         why: "Four degradation modules, from broken-mic convolution to MP3 artefacts, bit crushing and CD skips. Digital damage on purpose."
       - tool: soundtoys-crystallizer
         why: "Slices audio, reverses and pitch-shifts the pieces and feeds them back into shimmering or glitchy textures, after the Eventide H3000's Crystal Echoes."
+      - tool: cableguys-timeshaper
+        why: "Draw a curve for playback time and get stutters, half-time, reverse and tape stops, per frequency band."
   - heading: Too loud
     picks:
       - tool: izotope-trash

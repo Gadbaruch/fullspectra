@@ -21,7 +21,7 @@ last_update_note: "v1.6.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models E-mu's Emulator II, with 8-bit sound and analog filters."
-    vs: &peers [arturia-cmi-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Load its classic library or your own samples."
     vs: *peers
 keywords:
@@ -134,3 +134,4 @@ A recreation of E-mu's Emulator II, the 1980s 8-bit sampler with analog filters 
 - 2026-12-07 approved by Gad ("approve the Arturia listings")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).

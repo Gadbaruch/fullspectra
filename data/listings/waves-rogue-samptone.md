@@ -27,7 +27,7 @@ keywords:
     why: "Six modelled vintage sampler circuits."
 differentiators:
   - text: "Six vintage sampler circuits, each with its own quirks."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, xfer-delta-modulator]
+    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, native-instruments-bite, native-instruments-tape-wobble, neold-warble, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, xfer-delta-modulator, izotope-vinyl]
   - text: "Part of Waves' Rogue series."
     vs: *peers
 tags: [emulation]
@@ -126,3 +126,4 @@ The sound of vintage digital samplers: six units, each modelled on a different c
 - 2026-12-07 filed under effects/lo-fi-degrade from Waves' official description (Waves lists it under 'Saturation & Distortion Plugins')
 - 2026-12-07 approved by Gad ("approve the Waves listings and push")
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).

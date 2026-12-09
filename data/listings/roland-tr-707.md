@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Uses the original 1985 TR-707 sample ROM with Analog Circuit Behavior modelling of the circuits around it."
-    vs: &peers [baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic]
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-group-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "All 15 original sounds and 64 original patterns, plus 43 new patterns and kits."
     vs: *peers
   - text: "Adds tuning, decay and sample-rate controls and a sequencer with flams, sub-steps and per-instrument shuffle."
@@ -100,3 +100,4 @@ Roland's software version of the TR-707, its 1985 digital drum machine. It plays
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: with the other Roland TR drum machine models.
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-group-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).

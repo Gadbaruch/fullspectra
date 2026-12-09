@@ -34,6 +34,8 @@ sections:
         why: "Just Chris Lord-Alge's slapback delay and plate reverb, set up for lead vocals. Two effects, nothing to get lost in."
       - tool: waves-doubler
         why: "Thickens and widens a vocal with delay, pitch modulation and detuning, without recording doubles. It spreads the ad libs on Rod Wave's 'Street Runner' (Sound On Sound)."
+      - tool: sonnox-voxdoubler
+        why: "Double makes a believable second take by varying timing and pitch; Widen spreads the vocal without a smeary chorus."
   - heading: Or all in one
     picks:
       - tool: izotope-nectar-5

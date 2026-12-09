@@ -20,7 +20,7 @@ last_update_note: "the separate LABS plug-in and LABS+ ended 31 Oct 2026 (Produc
 added: 2026-12-07
 differentiators:
   - text: "Free instruments, now inside Splice INSTRUMENT."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-originals, waves-cr8-creative-sampler]
+    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Dozens of soft pianos, strings, choirs and textures."
     vs: *peers
 keywords:
@@ -155,3 +155,4 @@ Spitfire’s free range of instruments, launched in 2018 with Soft Piano and Str
 - 2026-12-07 interface image added from Splice's official LABS page
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).

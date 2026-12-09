@@ -45,6 +45,16 @@ Claude Desktop (`claude_desktop_config.json`):
 
 Node 22.18 or newer is needed, because it runs the TypeScript directly.
 
+Live: `https://fullspectra-mcp.jamscreen.workers.dev/mcp` (Cloudflare account "jamscreen"; redeploy with `cd mcp && npx wrangler deploy`).
+
+## Official MCP Registry
+
+Listed as `org.fullspectra/fullspectra` from `server.json`. The namespace is proved by HTTP: `public/.well-known/mcp-registry-auth` holds the public key; the private key is on Gad's Mac (`~/.config/fullspectra/mcp-registry-key.hex`, never commit it). To publish a new version, bump `version` in `server.json`, then:
+
+```bash
+cd mcp && mcp-publisher login http --domain fullspectra.org --private-key-file ~/.config/fullspectra/mcp-registry-key.hex && mcp-publisher publish
+```
+
 ## Put it online (Cloudflare Workers, free tier: 100,000 requests a day)
 
 1. Create a free Cloudflare account. This is Gad's to do.

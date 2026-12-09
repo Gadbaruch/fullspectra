@@ -2733,6 +2733,7 @@ pytorch:
   about: "Open-source machine-learning framework project; maintains torchaudio as its audio library."
   checked: false
   source: https://docs.pytorch.org/audio/stable/index.html
+
 mubert-inc:
   name: Mubert Inc.
   site: https://mubert.com/
@@ -2741,6 +2742,7 @@ mubert-inc:
   about: "AI music company: Mubert Render, the Mubert API and the Mubert streaming app."
   checked: false
   source: https://mubert.com/
+
 suno:
   name: Suno
   site: https://suno.com/
@@ -2748,6 +2750,7 @@ suno:
   about: "AI music company behind the Suno song generator and Suno Studio, its browser DAW."
   checked: false
   source: https://suno.com/release-notes
+
 james-mccartney:
   name: James McCartney
   site: https://github.com/lfnoise
@@ -2756,6 +2759,7 @@ james-mccartney:
   about: "Creator of SuperCollider; published sapf (Sound As Pure Form) in 2025."
   checked: false
   source: https://github.com/lfnoise/sapf
+
 paul-rosen:
   name: Paul Rosen
   site: https://abcjs.net/
@@ -2764,6 +2768,7 @@ paul-rosen:
   about: "Leads abcjs with Gregory Dyke and other contributors (copyright 2009–2026)."
   checked: false
   source: https://www.npmjs.com/package/abcjs
+
 chris-needham:
   name: Chris Needham
   site: https://codeberg.org/chrisn
@@ -2772,6 +2777,7 @@ chris-needham:
   about: "Maintains Peaks.js, which began at BBC R&D and moved to Codeberg in 2025."
   checked: false
   source: https://codeberg.org/chrisn/peaks.js
+
 dylan-fitterer:
   name: Dylan Fitterer
   site: https://store.steampowered.com/app/235800/Audiosurf_2/
@@ -2780,6 +2786,7 @@ dylan-fitterer:
   about: "Self-published developer of Audiosurf, Audiosurf 2 and the VR game Audioshield."
   checked: false
   source: https://store.steampowered.com/app/235800/Audiosurf_2/
+
 emre-tanirgan:
   name: Emre Tanirgan
   site: https://paradiddleapp.com/
@@ -2788,6 +2795,7 @@ emre-tanirgan:
   about: "Lead developer of Paradiddle (Paradiddle Tanirgan Studios LLC); previously at Magic Leap and Disney Imagineering."
   checked: false
   source: https://paradiddleapp.com/press-kit/
+
 johan-kotlinski:
   name: Johan Kotlinski
   site: https://www.littlesounddj.com/lsd/index.php
@@ -2796,6 +2804,7 @@ johan-kotlinski:
   about: "Created LSDj around 2000; has also written software for Teenage Engineering's OP-1 and KO-II."
   checked: false
   source: https://www.musicradar.com/music-tech/its-rumoured-to-have-been-used-by-everyone-from-bjork-to-aphex-twin-the-history-of-making-music-with-video-games-consoles
+
 expert-sleepers:
   name: Expert Sleepers
   site: https://www.expert-sleepers.co.uk/
@@ -3103,3 +3112,74 @@ audio-helper-project:
   about: "Small Mac developer behind Samplism and the Simplism player; its App Store seller is Young Ho Lee."
   checked: false
   source: https://apps.apple.com/us/app/samplism/id1034950576
+
+cableguys:
+  name: Cableguys
+  site: https://www.cableguys.com/
+  kind: company
+  based: Berlin, Germany
+  about: Plugin maker behind ShaperBox, HalfTime and VolumeShaper.
+  checked: false
+  source: https://www.cableguys.com/timeshaper
+
+sonnox:
+  name: Sonnox
+  site: https://sonnox.com/
+  kind: company
+  based: Oxford, UK
+  about: Plugin company that grew out of the Sony Oxford console, maker of the Oxford EQ and Inflator.
+  checked: false
+  source: https://sonnox.com/products/voxdoubler
+
+nektar-technology:
+  name: Nektar Technology
+  site: https://nektartech.com/
+  kind: company
+  about: MIDI keyboard and controller maker (Panorama, Impact, LX) whose first software synth was Bolt.
+  checked: false
+  source: https://nektartech.com/bolt-harmonics-synthesizer-vst-au-2/
+
+auburn-sounds:
+  name: Auburn Sounds
+  site: https://www.auburnsounds.com/
+  kind: indie
+  based: France
+  size: small
+  about: Small French plugin maker behind Graillon, Lens, Couture and Panagement, with free editions of most tools.
+  checked: false
+  source: https://www.auburnsounds.com/
+
+heavyocity:
+  name: Heavyocity
+  site: https://heavyocity.com/
+  kind: company
+  based: New York, USA
+  about: Sound design company known for cinematic Kontakt instruments and the PUNISH effect.
+  checked: false
+  source: https://heavyocity.com/products/punish
+
+tonecraft-tokyo:
+  name: Tonecraft Tokyo
+  site: https://www.tonecraft.blue-x.tokyo/en/
+  kind: indie
+  based: Japan
+  about: Japanese maker of free plugins and apps, including the LOCUS WAVE synth.
+  checked: false
+  source: https://www.tonecraft.blue-x.tokyo/en/plugins/locus-wave
+
+trambustissimo:
+  name: Trambustissimo
+  site: https://apps.apple.com/us/app/tacta-percussion/id6818252016
+  kind: indie
+  size: solo
+  about: iOS music app studio of Alessandro Guardascione, maker of TACTA Percussion.
+  checked: false
+  source: https://apps.apple.com/us/app/tacta-percussion/id6818252016
+
+altered-labs:
+  name: Altered Labs
+  site: https://alteredlabs.net/
+  kind: indie
+  about: Maker of drum machine plugins and apps (9A9, 8A8, 6A6, CA-78) and VCV Rack modules.
+  checked: false
+  source: https://alteredlabs.net/products
