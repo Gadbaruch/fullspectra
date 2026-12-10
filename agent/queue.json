@@ -8973,6 +8973,78 @@
    "status": "listed",
    "added": "2026-12-09",
    "slug": "honeyeatbees-musical-instrument-simulator"
+  },
+  {
+   "name": "Sound Forge",
+   "developer": "Boris FX",
+   "url": "https://vegascreativesoftware.com/sound-forge/",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): Boris FX bought Sound Forge from MAGIX in 2026 and sells Sound Forge 2026 (Pro line); not listed. SOUND FORGE Audio Studio 14 on Steam was skipped as no longer sold.",
+   "sources": [
+    "https://vegascreativesoftware.com/sound-forge/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MPE Drift",
+   "developer": "Christophe Kalkau",
+   "url": "",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): CLAP/VST3/AU plug-in by the maker of MPE Keys (listed as mpe-keys); found during that listing's research.",
+   "sources": [
+    "https://store.steampowered.com/app/5216600/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MPE Insight",
+   "developer": "Christophe Kalkau",
+   "url": "",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): another tool by the maker of MPE Keys (listed as mpe-keys); check what it is before listing.",
+   "sources": [
+    "https://store.steampowered.com/app/5216600/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MuseScore Studio",
+   "developer": "MuseScore / Muse Group",
+   "url": "https://musescore.org/",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): notation editors are missing from the library; free, open source. Note: no Notation & scoring shelf yet (suggested to Gad); file by the brief until one exists.",
+   "sources": [
+    "https://musescore.org/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Dorico",
+   "developer": "Steinberg",
+   "url": "https://www.steinberg.net/dorico/",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): notation editors are missing from the library; developer already listed (Cubase, Nuendo).",
+   "sources": [
+    "https://www.steinberg.net/dorico/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sibelius",
+   "developer": "Avid",
+   "url": "https://www.avid.com/sibelius",
+   "why": "Steam round follow-up (Gad, 10 Dec 2026): notation editors are missing from the library; developer already listed (Pro Tools).",
+   "sources": [
+    "https://www.avid.com/sibelius"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-10"
   }
  ]
 }
