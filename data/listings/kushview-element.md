@@ -23,7 +23,7 @@ keywords:
     why: "Plugins, MIDI and audio are patched together as nodes in a graph."
   - k: minimal
     why: "A focused host without a timeline or extras."
-  - k: live-performance
+  - k: live
     why: "Used to host instruments and amp/effects chains live, controlled by MIDI."
 differentiators:
   - text: "Free and open source, with CLAP and LV2 support on Linux."
@@ -106,3 +106,4 @@ A free, open-source modular plugin host for Mac, Windows and Linux: you patch pl
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

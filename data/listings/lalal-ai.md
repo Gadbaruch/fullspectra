@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "LALAL.AI"
 slug: lalal-ai
 developer: LALAL.AI
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "iOS app v2.21.0 on 12 Nov 2026 (App Store); Speech Cleaner and Voice Dereverb plugins launched 29 Oct 2026 and a Stem Mixer added to the apps 16 Oct 2026 (LALAL.AI blog)"
 added: 2026-12-07
+differentiators:
+  - text: "Runs in the browser and as apps for Mac, Windows, Linux, iOS and Android, with one minute balance shared across them."
+    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, moises, steinberg-spectralayers, ultimate-vocal-remover, zplane-peel-stems]
+  - text: "Processes on the company's servers by default; on Pro the desktop app and VST3/AU plugins can work offline with the local Lyra model."
+    vs: *peers
+  - text: "The free Starter plan gives previews only: downloading results needs a Lite ($90/year) or Pro plan, with extra minute packs on top."
+    vs: *peers
 keywords:
   - k: automatic
     why: "Neural networks pull out vocals, drums, bass and up to ten stem types on their own."
@@ -152,3 +159,4 @@ An AI stem splitter that pulls vocals, drums, bass, guitars, piano, strings, win
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against lalal.ai (home, pricing, desktop-app, plugin, android-app, about, changelog, blog) and the App Store page: price_note from the official pricing (Starter preview-only, Lite $90/yr, Pro $180/yr or $19.99/mo); last_update 2026-07 → 2026-11 (iOS 2.21.0, new plugins Oct 2026; the July Lynx date was wrong, changelog has Lynx on 7 May 2026); platforms_note adds iOS 15+, Pro-only Lyra, plugin platforms; developer_note → OmniSale GmbH, Risch-Rotkreuz; App Store URL canonicalised; Google Play store, Pricing link, official subreddit and 5 social channels added; Android/Changelog links moved to www
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); price_model kept freemium (Gad accepted the default)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

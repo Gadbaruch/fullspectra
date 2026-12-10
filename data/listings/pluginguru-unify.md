@@ -27,7 +27,7 @@ keywords:
     why: "Layers instruments, MIDI effects and audio effects from many plugins into one patch."
   - k: generative
     why: "MIDI effects and arpeggiators create patterns from simple input."
-  - k: live-performance
+  - k: live
     why: "Big layered patches can be played and switched as a single instrument."
 industry_use: none found
 risk_label: none
@@ -89,3 +89,4 @@ A host that layers instruments, MIDI effects and audio effects from any of your 
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

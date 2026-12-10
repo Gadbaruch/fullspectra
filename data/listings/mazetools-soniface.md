@@ -157,6 +157,6 @@ An audiovisual instrument and composition space from the Mazetools series. Each 
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls Soniface "a tool to create electronic music and soundscapes" and a "connective audiovisual tool" with pattern-based composition. Facts from the Steam page, API and news, mazetools.com, the App Store lookup API, Synthtopia and YouTube oEmbed.
-</content>
 - 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

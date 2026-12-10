@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Loopback"
 slug: rogue-amoeba-loopback
 developer: Rogue Amoeba
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "2.5.1 (26 Oct 2026): Control Center source on macOS 27, updated ARK audio engine"
 added: 2026-12-07
+differentiators:
+  - text: "Builds virtual devices that combine sound from several apps, microphones and interfaces into one input, wired together on screen."
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, offscript-plugin-viewer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+  - text: "Maps channels freely, so several outputs can be merged into one multichannel device, for example to feed a speaker array."
+    vs: *peers
+  - text: "A one-time $99 Mac licence with a full trial that adds noise after 20 minutes on an active device; $134 bundled with Audio Hijack."
+    vs: *peers
 keywords:
   - k: modular
     why: "You build your own virtual audio devices by wiring any mix of apps, mics and interfaces to their channels."
@@ -137,3 +144,4 @@ A Mac utility for passing audio between apps and devices. You create virtual aud
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against rogueamoeba.com/loopback/, /loopback/buy.php, the Loopback release notes (loopback/releasenotes.php redirects there), the trial and legacy-download support articles, /company/ and /company/presskit/: platforms_note corrected (2.5.0 dropped the automatic macOS 11–14.4.1 variant; current build is for macOS 14.5 to 27); price_note adds trial limit (noise after 20 min) and $49 upgrade; first_release confirmed as 1.0.0 on 11 Jan 2016 (confidence medium → high); developer_note adds Boston; 7 official channels added (blog, Instagram, Facebook, Bluesky, Mastodon, Threads, Micro.blog). Confirmed: name, url, Mac only, $99, $134 Audio Hijack bundle, 2.5.1 on 26 Oct 2026, all link URLs load, "audio routing tool" wording (press kit).
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

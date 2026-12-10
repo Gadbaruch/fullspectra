@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SWAM Solo Woodwinds 3 Bundle"
 slug: audio-modeling-swam-solo-woodwinds-bundle
 developer: Audio Modeling
@@ -20,6 +20,13 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Release notes for SWAM Solo Woodwinds live on kb.audiomodeling.com (not reachable here); search results show V 3.12.1 on 14 May 2026, and the SWAM Saxophones listing records 3.12.3 on 8 Oct 2026 (also from search). Neither reread directly"
 added: 2026-12-07
+differentiators:
+  - text: "14 physically modelled woodwinds in one bundle: flutes, clarinets, double reeds and the four SWAM saxophones."
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, tekit-audio-recsoprano, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+  - text: "Vibrato, attacks and phrasing come from breath, expression or MPE control as you play, not from keyswitched articulations."
+    vs: *peers
+  - text: "About 52 MB of RAM per instance, with a 15-day trial for each instrument."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Audio Modeling models how each woodwind responds to breath, so an expressive line behaves like the acoustic instrument."
@@ -136,3 +143,4 @@ Audio Modeling's whole woodwind family in one bundle: flutes, clarinets, double 
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Winds: the bundle page says the instruments are "powered by physical modeling" with "natural articulation", and the Flutes page says they deliver "a playing experience that closely mirrors the behavior of an acoustic instrument". Facts from audiomodeling.com (bundle, Flutes, Clarinets, Double Reeds pages), YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

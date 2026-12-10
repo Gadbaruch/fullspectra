@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "RipX DAW"
 slug: hitnmix-ripx-daw
 developer: Hit'n'Mix
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v9.0.0 on 11 Nov 2026 (Hit'n'Mix changes page): better note extraction, new De-Esser and Distortion, Windows 10 minimum"
 added: 2026-12-07
+differentiators:
+  - text: "Goes past stems into individual notes that can be moved, retuned, copied or replaced, as if the audio were MIDI."
+    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, izotope-photon, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, zplane-peel-stems]
+  - text: "Records, loops and adds effects like a DAW, and links to other DAWs through its RipLink VST3/ARA 2 and Pro Tools AudioSuite plug-in."
+    vs: *peers
+  - text: "A separate iPhone and iPad app opens the same projects; the PRO edition adds harmonic editing, noise repair and RipScripts scripting."
+    vs: *peers
 keywords:
   - k: automatic
     why: "AI separates a mixed track into vocal, instrument and percussion layers, then into individual notes."
@@ -160,3 +167,4 @@ An AI-powered audio editor that breaks a finished song into vocal, instrument an
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; one listing for RipX DAW and RipX DAW PRO, filed under Stem separation: hitnmix.com describes it as going "far beyond stem separation" with note-level extraction. Facts from hitnmix.com (home, /ripx-daw/, /ripx-daw-pro/, /changes/, /company-info/, artist pages). Demos checked with YouTube oEmbed (6). 2 official interface images added.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

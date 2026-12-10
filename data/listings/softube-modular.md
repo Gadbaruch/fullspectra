@@ -16,8 +16,8 @@ difficulty: advanced
 difficulty_reason: "Presets help, but patching your own sounds means thinking like a Eurorack user."
 first_release: "2016-06"
 first_release_confidence: high
-last_update: "2020"
-last_update_note: "Latest dated module news found: 2020 (Statement Lead, Monoment Bass and Parallels as Modular modules). Current version number not found; product page lists macOS 27 support."
+last_update: "2026-08"
+last_update_note: "Softube's catalogue-wide version 2.6.41 (20 Aug 2026, Softube release notes); no Modular-specific changelog found"
 added: 2026-12-07
 keywords:
   - k: modular
@@ -32,7 +32,7 @@ differentiators:
   - text: "Works as an effect as well as an instrument."
     vs: *peers
 tags: [emulation]
-industry_use: staple
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -140,9 +140,8 @@ A Eurorack-style modular synth plugin made with Doepfer: seven component-modelle
 
 ## Missing / to check
 - Filed under Instruments › Synths › Modular synths: Softube calls it "a modular synthesizer plug-in" and sells it as a plugin; there is no standalone. Alternative: Workstations › Modular & patching, as it also hosts third-party module packs.
-- Last update: no changelog or version number found. Check Softube's release notes.
 - Formats from "AU, VST, VST3 and/or AAX compatible DAW host" on the product page.
-- Industry use set to staple by the 3-source rule, but one source is the developer's own endorsement and Timekeeper is a smaller name. Reviewer may prefer "used by notable artists".
+- Industry use lowered to "used by notable artists" (critic 2026-12-10): staple needs 3 independent sourced uses; Devine's is an endorsement on Softube's page.
 - Reddit, Equipboard not checked.
 - Module packs are add-ons for this host only: not listed separately.
 
@@ -158,3 +157,5 @@ A Eurorack-style modular synth plugin made with Doepfer: seven component-modelle
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: industry_use was staple with only two independent sources (Devine's line is a Softube endorsement); set to used by notable artists (Claude, audit)
+- 2026-12-10 critic: last_update 2020 was stale: Softube release notes show 2.6.41 (Aug 2026) (Claude, audit)

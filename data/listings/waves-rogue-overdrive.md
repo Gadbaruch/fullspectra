@@ -10,7 +10,7 @@ platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 1
 formats: [VST3, AU, AAX]
 price_usd: 69
 price_model: paid
-price_note: "List price $69 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+price_note: "List price $69 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in the Waves Ultimate subscription (7-day free trial) and the Mercury bundle, but not in Waves Essential (Essential has only Rogue Pre-Focus, Dimension and BBD, per Sonicstate's launch news). Launch price $34.99 until 6 Dec 2026. Waves shows US-dollar prices only; no official euro price."
 difficulty: beginner
 difficulty_reason: "Four circuits with simple controls."
 first_release: "2026-11"
@@ -135,3 +135,4 @@ Four hardware drive circuits, each with its own harmonic saturation, from warm a
 - 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 critic: price_note said it was in Waves Essential; per Sonicstate launch news only Pre-Focus, Dimension and BBD are, the whole Rogue bundle is in Ultimate and Mercury; corrected (Claude, audit)

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "ODDADA"
 slug: oddada
 developer: Sven Ahlgrimm
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2024-08"
 last_update_note: "Steam release 15 Aug 2024; later patch dates not found (Steam update history not read)"
 added: 2026-12-07
+differentiators:
+  - text: "A roguelike structure: levels and instruments are randomised, so every run builds a different track."
+    vs: &peers [10-second-mixtape, so-far-so-good-incredibox, yousician, trombone-champ, fract-osc, mukke-music-machine, maestro, rocksmith-plus, audiosurf-2, melodics, drool-thumper, rhythm-doctor, cosmic-dj, beat-games-beat-saber, rytmos, osu]
+  - text: "A tune-train carries your track between toy-like instrument gadgets, each with its own mechanic, adding a melody or harmony layer at each stop."
+    vs: *peers
+  - text: "Ends with arranging the layers into a song, printed to a customisable virtual cassette and exported as audio."
+    vs: *peers
 keywords:
   - k: playful
     why: "A 'low pressure tactile musical playground' of toy-like machines you drive a tune-train between."
@@ -132,3 +139,4 @@ A no-pressure music-making game where you steer a little tune-train through leve
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Music games: Steam calls it "a music maker with endless freedom to play" in which you "move your tune-train from level to level, crafting a musical track", and trailers call it a "music-making roguelike game". Facts from the Steam page, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.

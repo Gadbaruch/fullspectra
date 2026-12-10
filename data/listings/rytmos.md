@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Rytmos"
 slug: rytmos
 developer: Floppy Club
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2024-06"
 last_update_note: "App Store 1.98 (26 Jun 2024); 1.97 (3 Apr 2024) added a free expansion with three new solar systems and nine planets"
 added: 2026-12-07
+differentiators:
+  - text: "Solving maze puzzles on cube-shaped planets writes the music: each solved face adds a loop to the planet's piece."
+    vs: &peers [10-second-mixtape, so-far-so-good-incredibox, oddada, yousician, trombone-champ, fract-osc, mukke-music-machine, maestro, rocksmith-plus, audiosurf-2, melodics, drool-thumper, rhythm-doctor, cosmic-dj, beat-games-beat-saber, osu]
+  - text: "Each planet is a music style, from Ethiopian jazz and gamelan to 70s German electronics, with a short note on its history."
+    vs: *peers
+  - text: "Free to try on iOS and Android with a one-time $4.99 unlock; $14.99 on Steam and also on Nintendo Switch."
+    vs: *peers
 keywords:
   - k: playful
     why: "A puzzle game first: you draw paths through mazes on cube-shaped planets."
@@ -141,3 +148,4 @@ A puzzle game where solving mazes writes the music. You draw paths across cube-s
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Music games: Steam and App Store copy call it "a relaxing puzzle game, where you create music by solving maze puzzles". Facts from the App Store and Steam pages, Apple's Behind the Design article, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.

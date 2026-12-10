@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Loopcloud"
 slug: loopmasters-loopcloud
 developer: Loopmasters
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Loopcloud 8, released October 2026 (Sonic State, 23 Oct 2026): Inspire, Listen plug-in, mobile apps"
 added: 2026-12-07
+differentiators:
+  - text: "A subscription to millions of loops, one-shots and MIDI files; monthly points download sounds you keep, and your own folders are tagged in the same browser."
+    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
+  - text: "Edits sounds and adds effects before they go into the DAW, played in time and key with the track through the SYNC + SOUNDS plug-in."
+    vs: *peers
+  - text: "Version 8's Inspire builds a multi-layer loop idea from a genre, also in iOS and Android apps away from the computer."
+    vs: *peers
 keywords:
   - k: loop-based
     why: "Built around millions of loops and one-shots you audition in time and in key with your track."
@@ -133,3 +140,4 @@ A subscription sample service and browser: search millions of loops, one-shots a
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: loopcloud.com says it "organizes your entire existing sound library by key and tempo" alongside the cloud library. Facts from loopcloud.com (home, features, plans, plugin suite) and search results. Demos checked with YouTube oEmbed (6). 1 official interface image.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

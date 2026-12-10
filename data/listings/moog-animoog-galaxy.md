@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Animoog Galaxy"
 slug: moog-animoog-galaxy
 developer: Moog Music
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "1.2.0 (3 Mar 2025): Spatial Audio in immersive mode, resizable volume, fixes for visionOS 2 (App Store version history)"
 added: 2026-12-07
+differentiators:
+  - text: "The only synth on this shelf made for Apple Vision Pro: sounds appear as comets orbiting in your room or in an immersive galaxy."
+    vs: &peers [waves-codex-wavetable-synth, u-he-zebralette-3, u-he-zebracm, vital, arturia-sq80-v, minimal-audio-current, u-he-zebra-3, tonecraft-tokyo-locus-wave, arturia-prophet-vs-v, kamisaka-lab-fdsynthesizer, rob-papen-vecto, native-instruments-massive, korg-wavestation, waldorf-largo-2, u-he-hive-2, native-instruments-massive-xl, waldorf-blofeld-plugin]
+  - text: "Played with eye-and-pinch gestures, a floating keyboard, a step sequencer or a MIDI/MPE controller, and MIDI out drives other instruments."
+    vs: *peers
+  - text: "Built on Moog's Anisotropic Synth Engine from the Animoog apps, which moves through timbres on X, Y and Z axes."
+    vs: *peers
 keywords:
   - k: immersive
     why: "Built for Vision Pro: comets of sound orbit around you in your room or a full immersive space."
@@ -133,3 +140,4 @@ Moog's synthesizer for Apple Vision Pro, built on the Anisotropic Synth Engine f
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Wavetable (Toys test, see Missing): the App Store calls it "a multidimensional sonic, visual and spatial experience" and "a professional synthesizer with a sonically rich universe". Facts from the App Store page (description, version history, price, screenshots), moogmusic.com social links, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,4 @@
 import { describe, it, expect } from 'vitest';
-// @ts-expect-error plain JS worker module
 import { normaliseLink } from '../workers/flags/src/add.js';
 
 describe('+ Add a tool: link checks', () => {
@@ -21,7 +20,6 @@ describe('+ Add a tool: link checks', () => {
   });
 });
 
-// @ts-expect-error plain JS worker module
 import { handleAdd } from '../workers/flags/src/add.js';
 
 describe('+ Add a tool: relay', () => {

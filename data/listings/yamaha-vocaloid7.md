@@ -49,7 +49,11 @@ links:
     url: https://www.vocaloid.com/en/
   - label: "Specs and requirements"
     url: https://www.vocaloid.com/en/vocaloid7/specs/
-images: []
+images:
+  - src: /images/tools/yamaha-vocaloid7/ui-1.webp
+    alt: "VOCALOID7 Editor with track panel, voice style controls and piano roll with notes and pitch curves"
+    source: "Image: Yamaha"
+    permission: "official site, https://www.vocaloid.com/en/vocaloid7/ (rsc-net.vocaloid.com director_studiodisplay.png, cropped from a monitor mock-up to the screen), downloaded 2026-12-10"
 demos:
   - title: "VOCALOID7 - Imagine the culture. Imagine the future."
     youtube_id: "GJ92CbivkEY"
@@ -104,7 +108,7 @@ Yamaha's singing-voice editor: you enter notes and lyrics and a voicebank sings 
 ## Missing / to check
 - Substitution: the batch asked for VOCALOID6, but vocaloid.com says "With the release of the new VOCALOID7, sales of previous versions have been discontinued." Listed VOCALOID7 instead. Gad to confirm.
 - Mentions: none added. Synthtopia's launch article ("Yamaha Updates VOCALOID With More Expressive AI Singing, Five New Voicebanks", 14 Nov 2026) was only seen in search results; synthtopia.com isn't reachable, so its URL and text weren't read. No independent review found yet.
-- Images: product screenshots are hosted on rsc-net.vocaloid.com, which the proxy refused (403); www.vocaloid.com only served logos. No images.
+- Images: official VOCALOID7 Editor screenshot from vocaloid.com added 2026-12-10; it is small (622 px wide) and cropped from a monitor mock-up, so swap for a larger official screenshot when one appears.
 - Release dates (9 Oct 2026 announcement, 11 Nov 2026 release) come from search results, not a Yamaha page I read.
 - Formats: ARA2 isn't a filter value; recorded in platforms_note. AAX not listed on the specs page.
 - Voicebanks: VOCALOID3–6 voicebanks are compatible per vocaloid.com; extra VOCALOID7 voicebanks (Synthtopia mentions five) and their prices not checked.
@@ -115,3 +119,4 @@ Yamaha's singing-voice editor: you enter notes and lyrics and a voicebank sings 
 ## History
 - 2026-12-08 created and published by agent (batch 5), VOCALOID7 listed in place of the discontinued VOCALOID6; 6 demos checked with YouTube oEmbed; no images (host blocked)
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from vocaloid.com (Claude)

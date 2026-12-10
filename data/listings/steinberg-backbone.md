@@ -47,7 +47,15 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.steinberg.net/backbone/
-images: []
+images:
+  - src: /images/tools/steinberg-backbone/ui-1.webp
+    alt: "Backbone with DrumGAN and tonal layers, resynth, pitch, filter and amp sections, and the effects row"
+    source: "Image: Steinberg"
+    permission: "official site, https://www.steinberg.net/vst-instruments/backbone/ (ocl-steinberg-live.steinberg.net asset 163490), downloaded 2026-12-10"
+  - src: /images/tools/steinberg-backbone/ui-2.webp
+    alt: "Backbone layer editor with a tonal waveform, filter curve and effects"
+    source: "Image: Steinberg"
+    permission: "official site, https://www.steinberg.net/vst-instruments/backbone/ (ocl-steinberg-live.steinberg.net asset 163493), downloaded 2026-12-10"
 demos:
   - title: "Overview of Revolutionary Drum Design with Backbone | Drum Re-Syntheziser"
     youtube_id: "D5PD6an6dxU"
@@ -125,7 +133,7 @@ A drum designer from Steinberg for making single hits rather than whole kits. Yo
 
 ## Missing / to check
 - AI tag: set because Steinberg's page says DrumGAN is "powered by artificial intelligence (AI)" and generates samples with Generative Adversarial Networks; the core engine (layers, re-synthesis, Decompose) isn't AI.
-- Images: the product page's images are served from ocl-steinberg-live.steinberg.net, which this session can't reach; the official video thumbnails show presenters and title cards, not the interface. Add a screenshot from steinberg.net when that host is allowed.
+- Images: official interface screenshots from steinberg.net added 2026-12-10.
 - Price: current Steinberg shop price not read (loaded by script); launch prices from search results.
 - Standalone: the requirements mention "Rosetta 2 App, Native App" but no standalone app is named; formats kept to the VST3, AU and AAX the page lists.
 - Mentions: titles and summaries from search results; outlets not read directly.
@@ -137,3 +145,4 @@ A drum designer from Steinberg for making single hits rather than whole kits. Yo
 - 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from steinberg.net (Claude)

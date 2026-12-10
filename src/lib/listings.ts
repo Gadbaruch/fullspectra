@@ -22,7 +22,8 @@ export async function getListings(): Promise<Listing[]> {
     const d = e.data;
     if (seen.has(d.slug)) throw new Error(`listings: duplicate slug "${d.slug}" in ${e.id} and ${seen.get(d.slug)}`);
     seen.set(d.slug, e.id);
-    if (!d.fixture && d.schema_version < CURRENT_SCHEMA) warnings.push(`${e.id}: schema_version ${d.schema_version} < ${CURRENT_SCHEMA} (needs backfill)`);
+    // Rejected listings never show on the site, so they don't need backfilling.
+    if (!d.fixture && d.status !== 'rejected' && d.schema_version < CURRENT_SCHEMA) warnings.push(`${e.id}: schema_version ${d.schema_version} < ${CURRENT_SCHEMA} (needs backfill)`);
     const off = d.keywords.map((k) => k.k).filter((k) => !FEELS.includes(k));
     if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in the Feels list: ${off.join(', ')}`);
   }

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Quanta 2"
 slug: audio-damage-quanta-2
 developer: Audio Damage
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "2.2.2 on the App Store (28 Aug 2026): scrolling panel on iOS, waveform position indicator, faster preset browser; the product page lists 2.2.2 as the current version. 2.2.1 (12 Jun 2026) added audio input recording, sample trim and a 22-type filter menu, the update described on the Audio Damage blog (15 Jun 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "The only granular instrument on this shelf with a Linux build (CLAP, VST3, LV2), and it also runs on Mac, Windows and iPad."
+    vs: &peers [apesoft-ipulsaret, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, granulera, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+  - text: "Layers up to 100 grains per voice with two virtual analogue oscillators and noise."
+    vs: *peers
+  - text: "A perpetual licence with no DRM; the iPad version is a separate $14.99 App Store purchase."
+    vs: *peers
 keywords:
   - k: evolving
     why: "Up to 100 grains per voice with LFOs and envelopes keep textures moving."
@@ -132,3 +139,4 @@ A granular synthesizer that breaks any loaded sample into up to 100 grains per v
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against audiodamage.com (product page and .json, 2026 blog post, about, support, products list) and the US App Store page: last_update 2026-06 → 2026-08 (2.2.2, 28 Aug 2026; the June update was 2.2.1); price_note adds perpetual licence, demo terms, exact iPad price $14.99 and the $169 Synthesizer Suite; platforms_note says no desktop standalone and the iPad AUv3 also loads as an effect; official Discord, YouTube and Instagram added; formats, requirements, $129 cart price and developer founding confirmed
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); price_usd kept at 129 (Gad accepted the default)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -23,7 +23,7 @@ differentiators:
   - text: "Mac only and low-priced, with backing tracks."
     vs: *peers
 keywords:
-  - k: live-performance
+  - k: live
     why: "Turns a Mac into a live rig of instruments and effects, with set lists and patches."
   - k: hardware-like
     why: "Screen layouts map to the knobs, faders and keys of your controllers."
@@ -92,3 +92,4 @@ Apple's app for playing Logic's instruments and effects live on a Mac. You build
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

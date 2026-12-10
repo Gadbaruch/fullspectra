@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "KICK 3"
 slug: sonic-academy-kick-3
 developer: Sonic Academy
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "KICK 3.5 update, covered in Sonic Academy's 'KICK 3.5 Walkthrough' video (about late November 2026 by its age in search results); version details not checked"
 added: 2026-12-07
+differentiators:
+  - text: "Drop in a kick sample or a whole song and it isolates the kick and resynthesises its low end."
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, audiothing-latin-percussion, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-cryptid, punk-labs-onetrick-simian, punk-labs-onetrick-urchin, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-charge-microtonic, sugar-bytes-drumcomputer, tekit-audio-syntik-dr, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+  - text: "Builds a kick from separate click and sub layers, with pitch, level, harmonics and distortion drawn as node envelopes."
+    vs: *peers
+  - text: "Links to Sonic Academy's SideKick plug-in through Sonic LINK."
+    vs: *peers
 keywords:
   - k: detailed
     why: "Kick pitch, amplitude, harmonics and distortion are drawn as node envelopes across five click and sub layers."
@@ -136,3 +143,4 @@ A kick drum synthesiser plug-in. You build kicks from click and sub layers whose
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum synths: KVR lists it as a kick drum synthesizer plug-in and Sonic Academy's page title is "KICK 3 Drum VST Plugin". Developer site blocked by a bot check, so facts come from KVR, MusicTech, Attack, Gearnews and search results. Demos checked with YouTube oEmbed (8).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

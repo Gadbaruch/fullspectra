@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Microtonic"
 slug: sonic-charge-microtonic
 developer: Sonic Charge
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2022-11"
 last_update_note: "3.3.4 (7 Nov 2022, added VST3) per the user guide's change history; the current multi-installer is dated 2024.08.30 and the Jan 2024 skins pack targets 3.3.4"
 added: 2026-12-07
+differentiators:
+  - text: "Its synthesis engine was later built into Teenage Engineering's PO-32 Tonic hardware, which can exchange sounds with it."
+    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, audiothing-latin-percussion, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-cryptid, punk-labs-onetrick-simian, punk-labs-onetrick-urchin, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sugar-bytes-drumcomputer, tekit-audio-syntik-dr, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
+  - text: "Randomises and morphs between whole kits and between patterns to find new drum sounds."
+    vs: *peers
+  - text: "On sale since December 2003, with version 3.3.4 adding VST3 in 2022; a 3-week free trial before the $99 licence."
+    vs: *peers
 keywords:
   - k: hardware-like
     why: "A drum-machine workflow: eight synthesized channels driven by a built-in step pattern engine that syncs to the host."
@@ -154,3 +161,4 @@ An eight-channel drum synthesizer with its own pattern sequencer, where every hi
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against soniccharge.com/microtonic, /download, /forum and the Microtonic User Guide PDF: platforms_note adds the product page's Windows XP wording conflict; price_note "demo available" → "3-week free trial" + $279 bundle; last_update_note no longer claims 3.3.4 is in the 2024 installer; forum confirmed (Microtonic section); 5 official channels added from the site footer (YouTube, Instagram, Facebook, X, SoundCloud). Confirmed: name, developer, url, $99, macOS 10.13+, 64-bit, standalone Mac only, VST 2.4/VST3/AU, first release 1.0 on 9 Dec 2003, 3.3.4 on 7 Nov 2022, description wording.
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

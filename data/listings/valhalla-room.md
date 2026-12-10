@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Quick to get a natural room; separate early/late sections reward reverb knowledge."
 first_release: "2011-03"
 first_release_confidence: high
-last_update: "2025"
-last_update_note: "v2.0.5 (Tahoe-ready native builds); exact date unknown"
+last_update: "2024-03"
+last_update_note: "v2.0.5 (developer page, updated 15 Mar 2024); runs on macOS up to Tahoe"
 added: 2026-12-06
 differentiators:
   - text: "Twelve algorithms designed around how we hear space rather than a physical model."
@@ -164,3 +164,4 @@ A true-stereo algorithmic reverb with twelve algorithms, from tight ambiences an
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; last update 2025 → 2024-03 (developer page dates v2.0.5 to 15 Mar 2024); price, platforms and formats unchanged (Claude)

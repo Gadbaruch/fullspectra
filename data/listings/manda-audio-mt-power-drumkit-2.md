@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "MT Power DrumKit 2"
 slug: manda-audio-mt-power-drumkit-2
 developer: Manda Audio
@@ -19,6 +19,13 @@ first_release_confidence: low
 last_update: "2026-07"
 last_update_note: "v2.1.5.1, 23 Jul 2026 (powerdrumkit.com version history, Mac VST3); the download page already shows v2.1.5.3, undated"
 added: 2026-12-07
+differentiators:
+  - text: "The only drum kit on this shelf with a Linux build (native VST3), alongside Windows and macOS."
+    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
+  - text: "Free in full: a donation only removes the start screen shown by the free version."
+    vs: *peers
+  - text: "A single rock-leaning kit whose samples come pre-processed with compression and EQ, rather than a library of kits to choose from."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Manda Audio calls it 'an acoustic, realistic drum kit', sampled from grooves played by a studio drummer."
@@ -132,3 +139,4 @@ A free acoustic drum plugin with one rock-leaning kit whose samples come pre-pro
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad (batch 3, thin shelves). Filed under Drum kits: Manda Audio calls it "a free drum sampler offering the powerful, high-quality sounds of an acoustic, realistic drum kit". Facts from powerdrumkit.com (features, download, donate, version history, legal notice) and YouTube oEmbed for every demo; images checked visually.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

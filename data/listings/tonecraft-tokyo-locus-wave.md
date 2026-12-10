@@ -6,17 +6,17 @@ developer: Tonecraft Tokyo
 developer_note: "Japanese maker of free plugins and apps"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows]
-platforms_note: "Windows VST3 · macOS VST3 and AU (64-bit) · unsigned on Mac: needs a Terminal command to unblock"
+platforms_note: "Windows 10/11 64-bit, VST3 · macOS 11 or later (Apple Silicon and Intel), VST3 and AU · on Mac, macOS blocks it as damaged until you clear the quarantine flag with a Terminal command, after every install or update · your DAW must accept MIDI on the plugin"
 formats: [VST3, AU]
 price_usd: 0
 price_model: freemium
-price_note: "Free, with every synth feature · Pro version with 500 presets and 200 wavetables $25 ($15 until 12 Jan 2027) via Gumroad"
+price_note: "Free, with every synth feature, 100 presets and 32 wavetables · Pro version with 500 presets and 200 wavetables $25 ($15 until 12 Jan 2027) via Gumroad"
 difficulty: beginner
 difficulty_reason: "Pick a preset and play; the placement and modulation are drag-and-drop."
 first_release: "2026-11"
 first_release_confidence: high
 last_update: "2026-12"
-last_update_note: "Version 1.1.0 added WAVESCAPE (load your own WAVs and samples) and bulk preset import"
+last_update_note: "Version 1.1.0 (1 Dec 2026) added WAVESCAPE (load your own WAVs and samples) and bulk preset import"
 added: 2026-12-08
 differentiators:
   - text: "A wavetable synth that places each sound left to right and near to far, and keeps it moving while it plays."
@@ -92,3 +92,4 @@ A free wavetable synth that places each sound in space, left to right and near t
 - 2026-12-09 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: platforms_note lacked the OS minimums (macOS 11+, Apple Silicon and Intel; Windows 10/11) from the product page; added, plus the free edition's preset/wavetable counts (Claude, audit)

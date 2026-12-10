@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Endel"
 slug: endel
 developer: Endel
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "iOS 4.9.5, listed as 3 days old on the App Store on 7 Dec 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Adapts the soundscape in real time to time of day, weather, heart rate, movement and location."
+    vs: &peers [brain-fm, ambient-garden, bloom, trope, generative-fm, eon-jean-michel-jarre, scape, mubert, nodebeat, abundant-music, brian-eno-reflection, moodscaper]
+  - text: "Runs on iPhone, iPad, Mac, Apple Watch, Apple TV, Vision Pro, Android, Windows, the web and as an Alexa skill."
+    vs: *peers
+  - text: "A few classic soundscapes are free; Premium is a subscription or a $124.99 lifetime purchase, and Autoplay picks a mode for you."
+    vs: *peers
 keywords:
   - k: generative
     why: "Soundscapes are generated on the device and never repeat, from sound elements made by Endel's sound team."
@@ -174,5 +181,4 @@ An app that plays endless, personalised soundscapes for focus, relaxation and sl
 ## History
 - 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces on Gad's instruction: endless, self-generating soundscapes ("Soundscapes are endlessly generated on the device", endel.io FAQ), though Endel frames the product as wellness
 - 2026-12-07 endel.io home, about and technology pages and the App Store page (iPhone, Mac, Apple TV) read; 2 interface images from the App Store; demos checked with YouTube oEmbed (6 verified, 1 official)
-</content>
-</invoke>
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).

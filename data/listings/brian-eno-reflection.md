@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Reflection"
 slug: brian-eno-reflection
 developer: Brian Eno and Peter Chilvers
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "1.3.1 (29 Sep 2023): maintenance update, full screen on M1 Macs; 1.0 was released on 31 Dec 2016 (App Store version history)"
 added: 2026-12-07
+differentiators:
+  - text: "The generative edition of one Eno album, Reflection (2017): no controls beyond pause, a sleep timer and audio output."
+    vs: &peers [endel, brain-fm, ambient-garden, bloom, trope, generative-fm, eon-jean-michel-jarre, scape, mubert, nodebeat, abundant-music, moodscaper]
+  - text: "Its harmony shifts with the time of day, and seasonal versions of the piece came as free updates for owners."
+    vs: *peers
+  - text: "Runs on iPhone, iPad, Apple TV and Apple silicon Macs, as a one-off $30.99 purchase."
+    vs: *peers
 keywords:
   - k: generative
     why: "Plays an endless, ever-changing version of Eno's piece instead of a fixed recording."
@@ -121,5 +128,4 @@ The generative edition of Brian Eno's 2017 ambient album, made with Peter Chilve
 ## History
 - 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces: generativemusic.com quotes Eno calling it "endless music" that "unfold[s] differently all the time"; the App Store calls it the "deluxe generative edition" of the album
 - 2026-12-07 generativemusic.com and the App Store page read; 2 interface images from the App Store; demos checked with YouTube oEmbed (3 verified, 1 official)
-</content>
-</invoke>
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).

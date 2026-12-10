@@ -20,11 +20,11 @@ last_update_note: "Version 4.4, 12 Nov (App Store version history; year assumed 
 added: 2026-12-08
 differentiators:
   - text: "An iPhone and iPad app that also loads as an AUv3 plugin inside iOS music apps, with Audiobus and Inter-App Audio support."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Controls are 39 presets, three for each of 13 genres, plus a six-band EQ; there is no reference-track matching or loudness target."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Has presets for podcasts and voiceover alongside music, and adds reverb and delay to the master."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
 keywords:
   - k: automatic
     why: "Its algorithm sets level and tone on import; you only pick a preset."
@@ -123,3 +123,4 @@ A mastering app for iPhone and iPad. You import a song, podcast or voiceover, an
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

@@ -9,5 +9,6 @@ export default defineConfig({
   // Renamed listings: keep old links working.
   redirects: {
     '/tools/audio-modeling-camelot-pro': '/tools/audio-modeling-camelot/',
+    '/tools/landr-mastering-plugin-pro': '/tools/landr-mastering-plugin/',
   },
 });

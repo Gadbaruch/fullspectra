@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Borderlands Granular"
 slug: borderlands-granular
 developer: Chris Carlson
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "2.1.4 on the App Store (25 Nov 2026): fixes WAV import on iOS 27 and an aspect-ratio issue in IAA hosts, no new features; the developer says the next big version is planned for 2027. Last feature release was 2.1 (2 Feb 2020)"
 added: 2026-12-07
+differentiators:
+  - text: "You play by placing, dragging and flinging grain clouds across your samples, laid out as a landscape on screen."
+    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, dowfi-audio-loam, ebbandflow-lanes, granulera, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
+  - text: "iPad only, as a standalone app with no AUv3; it connects through Audiobus, Inter-App Audio and Ableton Link."
+    vs: *peers
+  - text: "Granulates live input and can record over its own output."
+    vs: *peers
 keywords:
   - k: visual
     why: "Audio files are laid out on screen and you see grain clouds moving over the waveforms."
@@ -151,3 +158,4 @@ A granular instrument for iPad where your samples become a landscape on screen a
 - 2026-12-07 3 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against borderlands-granular.com (/app/, changelog) and the US App Store page: url and links → https; last_update_note dated (25 Nov 2026) and the 2.1.4 fixes named; Apple Vision and Files app added to platforms_note; official Google Group forum and Instagram, X and Facebook channels added; price, first release (1.0, 16 Oct 2012), seller and iPadOS 15.0+ confirmed
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); awards not mentioned (Gad accepted the default)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

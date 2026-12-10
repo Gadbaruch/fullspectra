@@ -15,8 +15,8 @@ difficulty: beginner
 difficulty_reason: No experience needed; the engine keeps you in key and in time.
 first_release: "2017-06"
 first_release_confidence: medium
-last_update: "2026-07"
-last_update_note: iOS v2.58.5 (confidence medium)
+last_update: "2026-11"
+last_update_note: iOS v2.56.7 (App Store version history, 26 Nov 2026); Android last updated Jan 2024 (Google Play)
 added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
@@ -47,6 +47,8 @@ url: https://www.jambl.app/
 stores:
   - label: App Store
     url: https://apps.apple.com/app/id1125826534
+  - label: Google Play
+    url: https://play.google.com/store/apps/details?id=com.jambl.app
 links:
   - label: Developer
     url: https://www.jambl.app/
@@ -127,3 +129,4 @@ A mobile beat-making app where you tap and swipe to build loops from sound "jam-
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); rewrote "The only app on this shelf made for Android phones as well as iPhone.", the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (mixvibes-remixlive, batch 15B); Remixlive also runs on Android, so "One of two apps…" became "One of three apps…"; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against jambl.app, the US App Store and Google Play; last update 2026-07 → 2026-11 (iOS v2.56.7, 26 Nov 2026); added the Google Play link the developer site uses; App Store still Free with in-app purchases, subscription prices unchanged (Claude)

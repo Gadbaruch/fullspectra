@@ -16,7 +16,7 @@ difficulty_reason: "Each mode shows only its own controls; Ratio/Quad styles and
 first_release: "2019-04"
 first_release_confidence: high
 last_update: "2025-05"
-last_update_note: "v3.0.5 (KVR, 27 May 2025); v3.0 added Chrome Tape and Analog modes"
+last_update_note: "v3.0.5 (developer page, updated 20 May 2025); v3.0 added Chrome Tape and Analog modes"
 added: 2026-12-06
 differentiators:
   - text: "Tape, BBD, digital, pitch and reverse modes, plus originals like Ghost."
@@ -176,3 +176,4 @@ A delay covering tape echo (modelled on RE-201/301 behaviour), bucket brigade, e
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, platforms and formats unchanged; last update note now cites the developer page (v3.0.5, 20 May 2025, was KVR 27 May) (Claude)

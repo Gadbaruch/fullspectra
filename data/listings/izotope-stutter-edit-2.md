@@ -44,6 +44,11 @@ url: https://www.izotope.com/en/products/stutter-edit.html
 links:
   - label: Developer
     url: https://www.izotope.com/en/products/stutter-edit.html
+images:
+  - src: /images/tools/izotope-stutter-edit-2/ui-1.webp
+    alt: "Stutter Edit 2 editor with stutter and buffer rows, effect list and curve editor"
+    source: "Image: iZotope"
+    permission: "official site, https://www.izotope.com/en/products/stutter-edit.html (cdn/shop/files/stutter-edit-2-image-01_0a26297f-d2f7-4871-b15f-25c7a7d6fb68.png, cropped to the interface), downloaded 2026-12-10"
 demos:
   - title: "iZotope Stutter Edit 2 - Sonic LAB First Look"
     youtube_id: "LuYFnu4_Xrc"
@@ -98,7 +103,7 @@ A performance effect for stutters and glitches: each MIDI note triggers a gestur
 
 ## Missing / to check
 - izotope.com and native-instruments.com answered 429; facts come from launch coverage. Re-check on the site.
-- Images: none; add an official interface screenshot.
+- Images: official interface screenshot from iZotope's product page added 2026-12-10.
 - Price: $199 at launch; current price not checked.
 - Demos: no official iZotope video found.
 
@@ -118,3 +123,4 @@ A performance effect for stutters and glitches: each MIDI note triggers a gestur
 - 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

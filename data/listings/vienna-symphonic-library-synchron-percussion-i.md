@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Synchron Percussion I"
 slug: vienna-symphonic-library-synchron-percussion-i
 developer: Vienna Symphonic Library
@@ -20,6 +20,13 @@ first_release_confidence: high
 last_update: "2017-04"
 last_update_note: "No later update date found; KVR news (27 Apr 2017) and Best Service (25 Apr 2017) date the release"
 added: 2026-12-07
+differentiators:
+  - text: "The core orchestral section of VSL's three Synchron percussion collections: timpani, snare, bass drum, cymbals, tam-tams and keyboard percussion."
+    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+  - text: "Sixteen instruments, each sampled with several beaters and stroke types, plus bowed and scraped FX sounds."
+    vs: *peers
+  - text: "Sold as a Standard (€465) or Full Library (€840), or in six separate portions such as Timpani, Mallets or Bells."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Sixteen orchestral percussion instruments sampled in a scoring hall with up to 128 variations of each hit."
@@ -98,3 +105,4 @@ A complete orchestral percussion section from Vienna's Synchron Stage: Adams tim
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Percussion (orchestral percussion and mallets, not a drum kit): VSL says the instruments were "recorded in their full dynamic range with pristine precision" and that "the natural volume envelopes and the sonic character of the instruments remained untouched". Facts from vsl.co.at product and manual data, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

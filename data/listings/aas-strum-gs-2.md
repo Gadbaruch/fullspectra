@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Strum GS-2"
 slug: aas-strum-gs-2
 developer: Applied Acoustics Systems
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "v2.4.6, 19 Jan 2026 (AAS installers page): VST3 SDK update, NKS support, MIDI program change fixes"
 added: 2026-12-07
+differentiators:
+  - text: "Play a chord on the keyboard and it voices it the way a guitarist would on the fretboard, then strums or picks it."
+    vs: &peers [ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, magory-magnetic-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
+  - text: "Covers both acoustic and electric guitars in one instrument, with hundreds of rhythm loops to trigger."
+    vs: *peers
+  - text: "Physically modelled rather than sampled, so it uses under 256 MB of RAM and has no sample library to install."
+    vs: *peers
 keywords:
   - k: realistic
     why: "AAS says it reproduces both the sound of acoustic and electric guitars and the playing techniques of a guitarist."
@@ -134,3 +141,4 @@ A virtual guitar you play from a keyboard, covering both acoustic and electric g
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments → Strings with instrument [guitar] (Gad confirmed): AAS's press release says it "reproduces the sound of acoustic guitars and also the playing techniques of a guitar player", and the product page calls it "your new session guitarist". Facts from applied-acoustics.com (product, resources, 2015 press release). Demos checked with YouTube oEmbed (7). 2 official interface images.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.

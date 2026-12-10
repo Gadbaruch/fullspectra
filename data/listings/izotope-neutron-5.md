@@ -47,6 +47,15 @@ links:
     url: https://www.izotope.com/en/products/neutron.html
   - label: What's new in Neutron 5
     url: https://www.izotope.com/en/products/neutron/features
+images:
+  - src: /images/tools/izotope-neutron-5/ui-1.webp
+    alt: "Neutron 5 module chain with the Density module and multiband threshold display"
+    source: "Image: iZotope"
+    permission: "official site, https://www.izotope.com/en/products/neutron.html (cdn/shop/files/neutron-5-image-01_fda2523f-29e9-40c1-800f-b7ce3d5dee8c.png, cropped to the interface), downloaded 2026-12-10"
+  - src: /images/tools/izotope-neutron-5/ui-2.webp
+    alt: "Neutron 5 Mix Assistant view with Tone, Dynamics, Saturation and Width controls"
+    source: "Image: iZotope"
+    permission: "official site, https://www.izotope.com/en/products/neutron.html (cdn/shop/files/c6862c785125-Neutron-5-web-tour-06-assistant.png, cropped to the interface), downloaded 2026-12-10"
 demos:
   - title: "What's new in Neutron 5, intelligent mixing suite"
     youtube_id: "vsjZop8_Fq4"
@@ -106,7 +115,7 @@ A mixing plugin suite: one main plugin with modules for EQ, compression, transie
 
 ## Missing / to check
 - izotope.com and native-instruments.com answered 429 (too many requests); facts come from the NI press release, iZotope pages shown in search results, and reviews. Re-check on the site.
-- Images: none (developer pages couldn't be fetched); add an official interface screenshot.
+- Images: official interface screenshots from iZotope's product page added 2026-12-10.
 - Price: $249 from iZotope's shop in search results; NI and retailers list $299 regular with discounts. Check.
 - Shelf: Multi-FX (a channel strip suite). Alternative: Utilities › Mastering assistants.
 - Famous use not searched.
@@ -128,3 +137,4 @@ A mixing plugin suite: one main plugin with modules for EQ, compression, transie
 - 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

@@ -47,6 +47,15 @@ url: https://www.izotope.com/en/products/nectar.html
 links:
   - label: Developer
     url: https://www.izotope.com/en/products/nectar.html
+images:
+  - src: /images/tools/izotope-nectar-5/ui-1.webp
+    alt: "Nectar 5 overview page with stabilizer, EQ, de-esser, serial compressor, dimension, delay, reverb and pitch modules"
+    source: "Image: iZotope"
+    permission: "official site, https://www.izotope.com/en/products/nectar.html (cdn/shop/files/62f49501-512b-496e-8fa0-0d6565f69f50.png), downloaded 2026-12-10"
+  - src: /images/tools/izotope-nectar-5/ui-2.webp
+    alt: "Nectar 5 module chain with the Serial Compressor's FET, Opto and Limiter stages"
+    source: "Image: iZotope"
+    permission: "official site, https://www.izotope.com/en/products/nectar.html (cdn/shop/files/ea5cfc0e-a3e0-4fb1-9aff-476511329e70.png), downloaded 2026-12-10"
 demos:
   - title: "How to use iZotope Nectar 5 Moments"
     youtube_id: "6_PShLCszzE"
@@ -96,7 +105,7 @@ A vocal mixing suite: Vocal Assistant listens to a vocal and builds a chain of E
 
 ## Missing / to check
 - izotope.com and native-instruments.com answered 429 (too many requests); facts come from launch coverage and iZotope's YouTube. Re-check on the site.
-- Images: none (developer pages couldn't be fetched); add an official interface screenshot.
+- Images: official interface screenshots from iZotope's product page added 2026-12-10.
 - Formats: VST3, AU and AAX as for other iZotope plugins, plus ARA for Moments; confirm the spec page.
 - Shelf: Pitch & vocal. Alternative: Multi-FX (it's a full vocal chain, like Waves' vocal channel strips).
 - Famous use not searched.
@@ -112,3 +121,4 @@ A vocal mixing suite: Vocal Assistant listens to a vocal and builds a chain of E
 - 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Ultimate Vocal Remover"
 slug: ultimate-vocal-remover
 developer: Anjok07
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Last full release v5.6 (tagged Sep 2023; MDX23C support); patch UVR_Patch_10_6_23 and a beta DirectML build dated 15 Jan 2025 (UVR_1_15_25) are the latest downloads · the official site announces UVR6 for Windows on 11 Dec 2026, then Mac and Linux"
 added: 2026-12-07
+differentiators:
+  - text: "Free and open source (MIT), and runs on your own computer on Windows and macOS, or from source on Linux."
+    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, lalal-ai, moises, steinberg-spectralayers, zplane-peel-stems]
+  - text: "Bundles and downloads many separation models (MDX-Net, Demucs, VR architecture, MDX23C) that you can tune, chain and ensemble."
+    vs: *peers
+  - text: "GPU processing needs an Nvidia GTX 1060 6GB or better (a DirectML beta covers AMD and Intel on Windows); the Mac app isn't notarized."
+    vs: *peers
 keywords:
   - k: automatic
     why: "Drop in a song, pick a model, and it splits vocals and instruments on its own."
@@ -110,7 +117,7 @@ used_by: []
 ---
 
 ## Summary
-A free, open-source desktop app that splits finished songs into vocals, instruments and other stems using neural networks. Its draw is choice: it bundles and downloads many separation models (MDX-Net, Demucs, VR architecture, MDX23C) and lets you tune, chain and ensemble them on your own computer. It suits remixers, DJs and producers who want local, free separation and don't mind some trial and error.
+A free, open-source desktop app that splits finished songs into vocals, instruments and other stems using neural networks. It bundles and downloads many separation models (MDX-Net, Demucs, VR architecture, MDX23C) and lets you tune, chain and ensemble them on your own computer. It suits remixers, DJs and producers who want local, free separation and don't mind some trial and error.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -134,3 +141,4 @@ A free, open-source desktop app that splits finished songs into vocals, instrume
 - 2026-12-07 1 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against ultimatevocalremover.com, the GitHub README (raw) and the repo git history: first_release confidence low → high (first commit and v2.2.0-GUI tag 2020-07-20); last_update_note dated (v5.6 Sep 2023, DirectML beta 15 Jan 2025, UVR6 announced for 11 Dec 2026); platforms_note adds 64-bit, GPU minimum, DirectML build, non-notarized Mac app; developer_note adds that Anjok07 is now sole main developer; Donate link added
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); risk_label kept at none (Gad accepted the default; Mac build not notarized, see Missing)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved out of the Summary.

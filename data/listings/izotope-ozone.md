@@ -21,7 +21,7 @@ added: 2026-12-08
 tags: [ai, staple]
 differentiators:
   - text: "Master Assistant listens to a track and builds a starting chain toward a genre target or reference track."
-    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, landr-mastering-plugin, landr-mastering-plugin-pro, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, sonible-smart-limit, waves-online-mastering]
+    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, landr-mastering-plugin, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, sonible-smart-limit, waves-online-mastering]
   - text: "Ozone 12 adds Stem EQ, which equalises vocals, bass, drums and the rest separately inside a stereo master."
     vs: *peers
   - text: "Twenty modules in Advanced, including Unlimiter for restoring squashed dynamics and the IRC 5 maximizer."
@@ -94,3 +94,4 @@ iZotope's mastering suite: a chain of modules (EQ, dynamics, imaging, maximizer 
 - 2026-12-08 differentiators re-checked against new shelf peers (bandlab-mastering, emastered, future-moments-audiomaster, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (landr-mastering-plugin-pro); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

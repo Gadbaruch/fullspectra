@@ -26,7 +26,7 @@ differentiators:
   - text: "Runs on iPad as well as Mac and Windows."
     vs: *peers
 keywords:
-  - k: live-performance
+  - k: live
     why: "Set lists, scenes and score display for running a whole show."
   - k: hardware-like
     why: "Routes and controls hardware instruments alongside plugins."
@@ -109,3 +109,4 @@ A live-performance workstation that combines a plugin host, mixer, set-list mana
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

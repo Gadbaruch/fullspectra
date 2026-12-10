@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SynthVR"
 slug: synthvr
 developer: 42tones
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2021-02"
 last_update_note: "v1.0 released 31 Jan 2021 (Steam, itch devlog); v1.0.3 on 7 Feb 2021 is the latest itch.io devlog entry. Meta and Steam build dates not found. A free open alpha ran in 2020"
 added: 2026-12-07
+differentiators:
+  - text: "The only VR instrument on this shelf: you build a Eurorack-style system of 30+ modules floating around you and patch it with your hands."
+    vs: &peers [xils-lab-xils-4, arturia-korg-ms-20-v, arturia-modular-v, warsaw-wave-revolt, korg-ms-20, xils-lab-xils-3-le, u-he-zebra-legacy, softube-modular, arturia-synthi-v, gforce-map, native-instruments-absynth, arturia-buchla-easel-v, u-he-bazillecm, korg-arp-2600, u-he-ace, u-he-bazille, roland-system-100, arturia-arp-2600-v, komorra-mkpryzmat]
+  - text: "Runs standalone on Meta Quest headsets as well as on PC VR through Steam, with no DAW or computer plugin involved."
+    vs: *peers
+  - text: "Patches can be shared online, and you can browse other users' creations at random; multichannel recording captures what you make."
+    vs: *peers
 keywords:
   - k: modular
     why: "A Eurorack-style system of 30+ modules (oscillators, sequencers, effects, logic) you patch freely."
@@ -138,3 +145,4 @@ A Eurorack-style modular synthesizer built for virtual reality. You pull more th
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Modular synths (Toys test, see Missing): Steam and itch call it "a modular synthesizer environment built from the ground up for virtual reality", "based on the Eurorack standard". Facts from the Steam, Meta Horizon Store and itch.io pages, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 19 other live listings on the shelf. Facts from the listing's own summary and fields.

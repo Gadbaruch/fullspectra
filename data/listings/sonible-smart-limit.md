@@ -21,7 +21,7 @@ last_update_note: "Latest version 1.2.0 (official changelog, undated); the earli
 added: 2026-12-09
 differentiators:
   - text: "A single AI-assisted limiter rather than a full mastering chain: it learns limiter settings from a genre profile or a reference track."
-    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, waves-online-mastering, landr-mastering-plugin-pro]
+    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, waves-online-mastering]
   - text: "Instant Impact Prediction updates the loudness readings when you change a setting, without replaying the whole track."
     vs: *peers
   - text: "Interactive Quality Check hints point out when a track misses the loudness and dynamics targets of streaming platforms or broadcast standards."
@@ -120,3 +120,4 @@ A limiter plug-in for the end of a mix or master that sets itself up. You choose
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Utilities › Mastering assistants: sonible describes "AI-powered parametrization for confident limiting" that "guides you towards hitting the safe zone requirements of streaming platforms or loudness standards". Facts from sonible.com (product page, specs, changelog, currency-switched price), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

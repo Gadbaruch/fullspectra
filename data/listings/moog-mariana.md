@@ -46,6 +46,15 @@ links:
     url: https://software.moogmusic.com/store/mariana
   - label: Update history
     url: https://software.moogmusic.com/softwareUpdate/mariana
+images:
+  - src: /images/tools/moog-mariana/ui-1.webp
+    alt: "Mariana synth page with dual oscillator, sub oscillator, mixer and filters above the on-screen keyboard"
+    source: "Image: Moog Music"
+    permission: "official store, https://software.moogmusic.com/store/mariana (serve/assetimage/111/image), downloaded 2026-12-10"
+  - src: /images/tools/moog-mariana/ui-2.webp
+    alt: "Mariana control page with three LFOs, envelopes and random modulators"
+    source: "Image: Moog Music"
+    permission: "official store, https://software.moogmusic.com/store/mariana (serve/assetimage/112/image), downloaded 2026-12-10"
 demos:
   - title: "Introducing Mariana | A New Bass Synthesizer from Moog Music"
     youtube_id: "y0Opul0fPJo"
@@ -102,7 +111,7 @@ Moog's software bass synthesizer for desktop and iPad. Each of its two layers ha
 
 ## Missing / to check
 - Moog's store page renders with JavaScript; facts come from search results showing Moog's store and changelog pages, KVR and Sweetwater. Re-check there.
-- Images: none (the store page couldn't be read); add an official interface screenshot.
+- Images: official interface screenshots from Moog's software store added 2026-12-10.
 - Formats: AUv3 for the iPad version per Sweetwater; desktop VST3, AU (Mac) and AAX.
 - Moog Forum users report high CPU use in some DAWs (user reports, not official).
 - Famous use not searched.
@@ -131,3 +140,4 @@ Moog's software bass synthesizer for desktop and iPad. Each of its two layers ha
 - 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from software.moogmusic.com (Claude)

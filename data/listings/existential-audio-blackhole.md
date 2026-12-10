@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "BlackHole"
 slug: existential-audio-blackhole
 developer: Existential Audio
@@ -19,6 +19,13 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "v0.7.2 tag, 7 Oct 2026 (GitHub); repository commits continue into Nov 2026"
 added: 2026-12-07
+differentiators:
+  - text: "Free and open source (GPL-3.0), with an optional donation; projects that build on its code outside the GPL need a commercial licence."
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, jack-audio-connection-kit, offscript-plugin-viewer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+  - text: "A driver with no app of its own: its 2, 16 or 64 channel devices are set up in macOS's Audio MIDI Setup and can be installed with Homebrew."
+    vs: *peers
+  - text: "Recording and monitoring at the same time means building Multi-Output or Aggregate devices by hand in Audio MIDI Setup."
+    vs: *peers
 keywords:
   - k: transparent
     why: "Passes audio between apps untouched, with no added driver latency and 32-bit float throughout."
@@ -116,7 +123,7 @@ used_by: []
 ---
 
 ## Summary
-A free, open-source virtual audio driver for the Mac. It adds an audio device with 2, 16 or 64 channels that any app can play into and any other app can record from, so you can send a DAW into a video call or stream, record your browser, or link two music apps, with no added latency. There's no app to open: you set it up in macOS's Audio MIDI Setup. It suits Mac musicians, streamers, podcasters and teachers who want the free alternative to paid routing tools.
+A free, open-source virtual audio driver for the Mac. It adds an audio device with 2, 16 or 64 channels that any app can play into and any other app can record from, so you can send a DAW into a video call or stream, record your browser, or link two music apps, with no added latency. There's no app to open: you set it up in macOS's Audio MIDI Setup. It suits Mac musicians, streamers, podcasters and teachers.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -137,3 +144,4 @@ A free, open-source virtual audio driver for the Mac. It adds an audio device wi
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Routing: Existential Audio calls it "a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency" and titles the page "Route Audio Between Apps". Facts from existential.audio (/blackhole/, /support/, /windows/, home page), the GitHub README and LICENSE, and git tags. Demos checked with YouTube oEmbed (6).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved out of the Summary.

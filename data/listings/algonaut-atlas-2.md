@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Atlas 2"
 slug: algonaut-atlas-2
 developer: Algonaut
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2025-11"
 last_update_note: "2.6.x; KVR's version timeline dates 2.6.0 (adding AAX) to 10 Nov 2025; latest seen is 2.6.2 (Algonaut changelist, no date)"
 added: 2026-12-07
+differentiators:
+  - text: "Made for drum samples: AI places them on a map of similar sounds, and clicking around it fills a kit on pads."
+    vs: &peers [adsr-sample-manager, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
+  - text: "Has a built-in pattern sequencer, so the kit and its pattern go into the DAW as samples and MIDI."
+    vs: *peers
+  - text: "Runs on Linux as well as macOS and Windows, as a standalone app and plug-in, with one licence for three machines."
+    vs: *peers
 keywords:
   - k: visual
     why: "Your drum samples appear as dots on a map, with similar sounds grouped together, so you browse by looking and clicking."
@@ -137,3 +144,4 @@ A drum sample organiser and beat maker that uses AI to sort all your drum sample
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: algonaut.audio's headline is "Artificial intelligence sorts your samples" ("Let our AI find and organize all your drum sounds"). Facts from algonaut.audio (home, what's new, changelist, purchase) and search results. Demos checked with YouTube oEmbed (6). 1 official image (cropped).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

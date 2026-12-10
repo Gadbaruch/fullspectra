@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Sitala"
 slug: decomposer-sitala
 developer: Decomposer
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v2.1.3 released 3 Dec 2026 (decomposer.de): pitch snapping, self-contained REAPER projects, kit switching via MIDI"
 added: 2026-12-07
+differentiators:
+  - text: "The only drum sampler on this shelf with an iPhone and iPad version, as a standalone app and AUv3 plug-in."
+    vs: &peers [excite-audio-bloom-drum-machine, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, nimble-kick, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo]
+  - text: "A $20 licence for version 2, with the older version 1 still offered free."
+    vs: *peers
+  - text: "Sixteen pads with six knobs each; every sound is analysed so the same knobs adapt to it."
+    vs: *peers
 keywords:
   - k: minimal
     why: "Sixteen pads and six knobs: shape, compression, tuning, tone, volume and pan."
@@ -135,3 +142,4 @@ A simple 16-pad drum sampler: drag your own samples (or whole folders) onto the 
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum samplers: decomposer.de calls it "a drum plugin and standalone app" with "Sixteen pads ... Drag and drop". Priced at the current model ($20 for v2, v1 free) per Gad. Facts from decomposer.de/sitala/ and the App Store. Demos checked with YouTube oEmbed (5). 2 official interface images.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.

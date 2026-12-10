@@ -141,3 +141,4 @@ Valhalla's first plugin and still free: a Bode-style frequency shifter combined 
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; free download, v1.2.8, platforms and formats unchanged; no changes (Claude)

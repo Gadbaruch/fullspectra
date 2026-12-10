@@ -89,5 +89,5 @@ A Windows app that turns a text prompt into an original music track on your own 
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Instruments › Experimental: the developer calls it "your personal AI music engine"; generation by a neural model rather than conventional synthesis. Facts from the Steam page, API, AI disclosure and system requirements.
-</content>
 - 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

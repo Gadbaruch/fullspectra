@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SWAM Percussion Designer"
 slug: audio-modeling-swam-percussion-designer
 developer: Audio Modeling
@@ -19,6 +19,15 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Launched 30 Nov 2026 (Audio Modeling blog); the preset browser shows v1.0.1"
 added: 2026-12-07
+differentiators:
+  - text: "A percussion synth from the makers of the SWAM instruments: an exciter strikes tuned modal filters and a resonator network (Vibrational Modeling)."
+    vs: &peers [baby-audio-atoms, rhizomatic-plasmonic, horror-engine, anukari, physical-audio-preparation-2, physical-audio-tetrad, crodr, korg-prophecy, cardamomflower-koipond, expressive-e-noisy-2, aas-string-studio-vs-3, tabs-labs-sculptor, aas-chromaphone-3, punk-labs-onetrick-chonk, madrona-labs-kaivo, soule-dsp-resonarium, expressive-e-imagine]
+  - text: "New strikes interact with a body that is still ringing, so rolls, flams and buzzes build up as they do on a real drum."
+    vs: *peers
+  - text: "Seven macros and MIDI CC reshape the instrument's materials and body while you play."
+    vs: *peers
+  - text: "Early-adopter price of $/€149 until 6 Apr 2027, then $/€249, with a 15-day free trial."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Audio Modeling pitches it as reaching from realistic percussion to sounds that can't exist physically."
@@ -103,3 +112,4 @@ A percussion synthesizer from the makers of the SWAM instruments. Instead of sam
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Physical modelling: product page calls it "an innovative percussion synthesizer powered by Audio Modeling's Vibrational Modeling technology" and "a modal synthesis instrument", not a realism-first SWAM instrument. Facts from audiomodeling.com (product page and launch post), the YouTube demo page (early-adopter end date) and oEmbed.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

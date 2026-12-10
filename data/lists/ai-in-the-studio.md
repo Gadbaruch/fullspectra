@@ -14,7 +14,7 @@ sections:
         why: "Vocal Assistant builds a full vocal chain from what it hears. Moments transcribes the lyrics so you can put effects on single words in ARA hosts."
       - tool: izotope-ozone
         why: "Master Assistant listens and builds a starting mastering chain toward a genre or reference."
-      - tool: landr-mastering-plugin-pro
+      - tool: landr-mastering-plugin
         why: "LANDR's AI mastering inside the DAW: it scans the song, builds a master, and you pick a style and nudge it."
   - heading: Clean up a recording
     picks:

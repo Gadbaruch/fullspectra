@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Gentle Vibes"
 slug: somerville-sounds-gentle-vibes
 developer: Somerville Sounds
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "Plug-in re-release April 2025 (launch videos dated 17–19 Apr 2025); no later version history found. An earlier free Kontakt version of the same samples (2022 or before) is a different, retired product."
 added: 2026-12-07
+differentiators:
+  - text: "Pay what you want, including $0, as its own plug-in with no Kontakt needed."
+    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+  - text: "A marching vibraphone played very quietly with fleece, yarn and rubber mallets, each playable alone or blended."
+    vs: *peers
+  - text: "Tone filters, tape-style wow and flutter and a sustain control push it toward a soft, lo-fi sound."
+    vs: *peers
 keywords:
   - k: lo-fi
     why: "Somerville Sounds calls it a dreamy, lo-fi take on the vibraphone, with tape-style wow and flutter."
@@ -118,3 +125,4 @@ A free vibraphone from Somerville Sounds, made from a marching vibraphone played
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Real instruments › Percussion (instrument: mallets): a sampled acoustic vibraphone, "A vibraphone hit by fleece, yarn and rubber mallets" (somervillesounds.com/prototypes); see Missing for the "reimagines as lo-fi" wording. Facts from somervillesounds.com (/gentle-vibes/, /prototypes/, /help/, home page), Pianobook's pack page, YouTube oEmbed and video pages, and search results for BPB, gearnews and KVR.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -28,11 +28,11 @@ keywords:
     why: "Nothing to install: it runs in the browser."
 differentiators:
   - text: "Offers a mastering model licensed from and credited to a named engineer, Wez Clarke, who receives the extra revenue it earns."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Its engine is also sold white-label inside distributors' sites such as Ditto, Symphonic and recordJet."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit, landr-mastering-plugin-pro]
+    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, emastered, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -130,3 +130,4 @@ An online AI mastering service from Oslo. You upload a mix, its engine (trained 
 - 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

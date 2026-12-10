@@ -49,6 +49,11 @@ links:
     url: https://help.reasonstudios.com/hc/en-us/articles/25726087799314-ReCycle-2-5-released-and-it-s-FREE-for-everyone
   - label: Manual
     url: https://docs.reasonstudios.com/recycle
+images:
+  - src: /images/tools/reason-studios-recycle/ui-1.webp
+    alt: "ReCycle 2.5 window with slicing toolbar, envelope, transient and EQ rows and a drum loop waveform"
+    source: "Image: Reason Studios"
+    permission: "official docs, https://docs.reasonstudios.com/recycle/quick-tour-of-recycle (images/recycle/04-Tutorial.04.2.1.png), downloaded 2026-12-10"
 demos:
   - title: "ReCycle Quick Start"
     youtube_id: "_3By-THwHRw"
@@ -111,7 +116,7 @@ A loop slicer: ReCycle finds the transients in a drum or groove loop, cuts it in
 (none)
 
 ## Missing / to check
-- Images: none; Reason Studios' ReCycle page only shows Reason screenshots and the manual is rendered with JavaScript. Add an official ReCycle 2.5 screenshot.
+- Images: official ReCycle 2.5 screenshot from the Reason Studios operation manual added 2026-12-10 (the product page itself still shows only Reason devices).
 - Shelf: Sample management (it prepares loops for samplers). Alternative: Effects or Instruments › Samplers.
 - One third-party site says it still shows "BETA" while loading; Reason Studios calls it the full version.
 - Famous use not searched.
@@ -122,3 +127,4 @@ A loop slicer: ReCycle finds the transients in a drum or groove loop, cuts it in
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
+- 2026-12-10 audit: image from docs.reasonstudios.com (Claude)

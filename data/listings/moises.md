@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Moises"
 slug: moises
 developer: Moises Systems
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "iOS app v2.158.0 on 30 Nov 2026 (App Store); Moises Studio launched in 2026 (moises.ai/about); stem separation built into Fender Studio Pro 8.1 (June 2026)"
 added: 2026-12-07
+differentiators:
+  - text: "Built for practising songs: next to the stems it shows chords, changes speed and key, and adds a metronome to play along with."
+    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, lalal-ai, steinberg-spectralayers, ultimate-vocal-remover, zplane-peel-stems]
+  - text: "Separation runs in the cloud and needs a connection, including its VST3, AU and AAX Stems plugin, which is not real-time."
+    vs: *peers
+  - text: "A free plan covers vocals, drums and bass with limited monthly uploads; Premium and Pro subscriptions unlock the rest."
+    vs: *peers
 keywords:
   - k: automatic
     why: "AI splits a song into vocals, drums, bass, guitars, keys, strings and more on its own."
@@ -154,3 +161,4 @@ A musician's practice and production app that splits songs into stems with AI, t
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against moises.ai (home, about, built-with-artists, desktop app, Stems VST plugin, features) and the App Store page: last_update 2026-06 → 2026-11 (iOS 2.158.0 on 30 Nov 2026); price_note now App Store prices (Premium $5.99/mo or $39.99/yr, Pro $29.99/mo) and free-plan contents; platforms_note adds iPadOS 17+, Mac (Apple silicon) via iPad app, plugin limits; developer_note adds 2019 founding, founders and funding; Desktop app link added, links given trailing slashes (final URLs); 5 official social channels added, no forum or Discord found
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); company-linked artist quotes stay out of used_by (Gad accepted the default)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

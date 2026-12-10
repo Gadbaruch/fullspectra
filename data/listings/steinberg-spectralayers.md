@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SpectraLayers"
 slug: steinberg-spectralayers
 developer: Steinberg
@@ -18,6 +18,13 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "SpectraLayers 13 released 1 July 2026; maintenance updates up to 13.0.40 are listed on Steinberg's release notes page (no dates shown there)"
 added: 2026-12-07
+differentiators:
+  - text: "A spectral editor: sound is drawn as a picture you can select, cut and move by hand, as well as unmix with AI."
+    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, lalal-ai, moises, ultimate-vocal-remover, zplane-peel-stems]
+  - text: "Repairs noise, clicks, hum and bleed, and opens inside Cubase, Nuendo and other ARA 2 hosts, including on Windows on Arm."
+    vs: *peers
+  - text: "Sold in editions from Elements ($89.99) to Pro ($359.99) from one installer; only Pro has every unmix module."
+    vs: *peers
 keywords:
   - k: visual
     why: "Sound is shown and edited as a picture on a spectrogram, and you select and move parts of it by eye."
@@ -150,3 +157,4 @@ A spectral audio editor that shows sound as a picture you can select, cut and mo
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Stem separation: Steinberg's page describes automatic unmixing of tracks into stems as a core AI process ("Automatically unmix tracks into stems, and stems into component parts"). Facts from steinberg.net/spectralayers/, /compare-editions/ and /release-notes/13/; prices and history from search results. Demos checked with YouTube oEmbed (7).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

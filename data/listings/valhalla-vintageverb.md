@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "One Mode knob and a handful of sliders; easy to get a good space, deeper once you learn the 22 modes and colour eras."
 first_release: "2012-12"
 first_release_confidence: high
-last_update: "2025"
-last_update_note: "v4.0.5 (Chamber1979 and Hall1984 modes; Tahoe-ready native builds); exact date unknown"
+last_update: "2024-03"
+last_update_note: "v4.0.5 (developer page, updated 15 Mar 2024); Chamber1979 and Hall1984 modes arrived in 4.0.0 (Dec 2023); runs on macOS up to Tahoe"
 added: 2026-12-06
 keywords:
   - k: lush
@@ -179,3 +179,4 @@ An algorithmic reverb with 22 modes and three colour eras (1970s, 1980s, Now) mo
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; last update 2025 → 2024-03 (developer page dates v4.0.5 to 15 Mar 2024); price, platforms and formats unchanged (Claude)

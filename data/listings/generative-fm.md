@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Generative.fm"
 slug: generative-fm
 developer: Alex Bainter
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "Docs (2022) say outside contributions opened that year; the current player package is v0.14.1. Exact dates of later updates not found"
 added: 2026-12-07
+differentiators:
+  - text: "More than 50 generators, each a separately composed system, in one free browser player with no ads or account."
+    vs: &peers [endel, brain-fm, ambient-garden, bloom, trope, eon-jean-michel-jarre, scape, mubert, nodebeat, abundant-music, brian-eno-reflection, moodscaper]
+  - text: "Composed by a human, Alex Bainter, rather than an AI."
+    vs: *peers
+  - text: "Player and generators are open source under the MIT licence on GitHub, and outside contributions are welcome."
+    vs: *peers
 keywords:
   - k: generative
     why: "50+ hand-made generators that play music that never ends or repeats."
@@ -86,7 +93,7 @@ used_by: []
 ---
 
 ## Summary
-A free web player of endless ambient music: more than 50 generators, each a small composed system that keeps performing new, never-repeating music for as long as you listen. The music is written by a human, Alex Bainter, rather than an AI, and the whole platform is open source. It's for anyone who wants background music for focus, sleep or relaxing, and for the curious who want to read how generative pieces are built.
+A free web player of endless ambient music: more than 50 generators, each a small composed system that keeps performing new, never-repeating music for as long as you listen. The whole platform is open source. It's for anyone who wants background music for focus, sleep or relaxing, and for the curious who want to read how generative pieces are built.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -104,3 +111,4 @@ A free web player of endless ambient music: more than 50 generators, each a smal
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Generative pieces: the site offers "ambient music generators that never end or repeat", "composed by a human and infinitely performed by computers". Facts from generative.fm, play.generative.fm, docs.generative.fm, the GitHub READMEs and LICENSE files (raw), YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved from the Summary into differentiators.

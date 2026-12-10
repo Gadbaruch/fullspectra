@@ -53,7 +53,11 @@ stores:
 links:
   - label: "Developer"
     url: https://www.korg.com/us/products/software/opsix_native/index.php
-images: []
+images:
+  - src: /images/tools/korg-opsix-native/ui-1.webp
+    alt: "opsix native with six FM operators, algorithm view, filter, envelope, effects and virtual patch"
+    source: "Image: KORG"
+    permission: "official site, https://www.korg.com/us/products/software/opsix_native/index.php (cdn.korg.com/us/products/upload/2e9f0882c8a8012d49fe8ae9aedbe7d2_pc.png), downloaded 2026-12-10"
 demos:
   - title: "opsix native - A Full-Spectrum Sound Experience - now a native plug-in on Mac and Windows."
     youtube_id: "GZuIwbjhHaM"
@@ -130,7 +134,7 @@ The plugin version of KORG's opsix synth, with the same six-operator "Altered FM
 - randomise → suggest: new ("random"), or experimental
 
 ## Missing / to check
-- Images: none yet. Product images are on cdn.korg.com, which is not on this session's network allowlist. Next step: allow cdn.korg.com and take 1–3 interface shots from the product page.
+- Images: official interface screenshot from KORG's product page added 2026-12-10 (the other product-page images show the plugin on a laptop next to hardware).
 - The product page says "six operator modes" without naming them here; mode names not listed.
 - Korg Australia demo: a Korg distributor channel, not marked official.
 - Specs page (formats, system requirements) not found on korg.com; formats and the $199 price come from launch coverage and MusicTech (search results). Plugin Boutique lists macOS 10.14+ and Windows 10+; gearnews said macOS 10.13+ at launch.
@@ -146,3 +150,4 @@ The plugin version of KORG's opsix synth, with the same six-operator "Altered FM
 - 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `sugar-bytes-aparillo` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from korg.com (Claude)

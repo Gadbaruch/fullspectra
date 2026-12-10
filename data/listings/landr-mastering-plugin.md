@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "LANDR Mastering Plugin"
 slug: landr-mastering-plugin
 developer: LANDR
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "SE edition was on sale by late 2024 (store offers running to Jan 2025); KVR lists v1.1.54 with no date; exact date of the latest build not found"
 added: 2026-12-07
+differentiators:
+  - text: "Runs LANDR's AI mastering engine live on the DAW master bus, so you hear the master while you keep mixing, with no upload."
+    vs: &peers [sonible-smart-limit, masterchannel, ik-multimedia-master-match, future-moments-audiomaster, mastering-the-mix-faster-master, izotope-ozone, musik-hack-master-plan-2, emastered, waves-online-mastering, brainworx-bx-mastering-studio, matchering, bandlab-mastering]
+  - text: "Two editions: Pro with style, EQ, presence, de-esser, width and dynamics controls, and SE reduced to a loudness knob."
+    vs: *peers
+  - text: "A $299 perpetual licence, or included in LANDR Studio subscriptions (Pro in Studio Pro, SE in Studio Standard)."
+    vs: *peers
 keywords:
   - k: automatic
     why: "It analyses the track and builds the master for you; you only steer the result."
@@ -149,5 +156,6 @@ LANDR's AI mastering engine as a plug-in for your DAW. Put it on the master bus 
 ## History
 - 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Mastering assistants: LANDR calls it "AI mastering in your DAW" and the plug-in builds the master automatically
 - 2026-12-07 product page, pricing page and Sound On Sound / MusicRadar reviews read; 2 official images from the product page (cropped to the plug-in windows); demos checked with YouTube oEmbed (6 verified, 1 official)
-</content>
-</invoke>
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical). Note: `landr-mastering-plugin-pro` (added 9 Dec) covers the same product; see Missing.
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
+- 2026-12-10 audit: duplicate `landr-mastering-plugin-pro` (added 9 Dec) merged into this listing; its URL redirects here (Claude).

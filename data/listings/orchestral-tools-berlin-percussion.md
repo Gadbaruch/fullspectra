@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Berlin Percussion"
 slug: orchestral-tools-berlin-percussion
 developer: Orchestral Tools
@@ -20,6 +20,13 @@ first_release_confidence: medium
 last_update: "2021"
 last_update_note: "SINE edition, with Berlin Timpani and a Steinway B included, available by late 2021 (upgrade cut-off 17 Nov 2021 on the product page); exact SINE launch date and later updates not found"
 added: 2026-12-07
+differentiators:
+  - text: "Over 100 pitched and unpitched instruments, from timpani to a two-octave set of cowbells, recorded where the players sat in the orchestra at Teldex."
+    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, klevgrand-speldosa, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
+  - text: "The SINE edition adds the Berlin Timpani collection and a Steinway B grand piano."
+    vs: *peers
+  - text: "195 GB of samples, with single instruments and mic positions downloadable on their own in the SINE player."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Recorded in situ at Teldex Scoring Stage with natural volume balancing across all instruments."
@@ -108,3 +115,4 @@ The percussion section of Orchestral Tools' Berlin Series: over 100 pitched and 
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Percussion (orchestral percussion): Orchestral Tools describes "a full set of pitched and unpitched orchestral percussion", "sampled in situ for a balanced, natural sound out of the box" and "a true, authentic, and immediate representation of your composition". Facts from orchestraltools.com/berlin-percussion (incl. its product data: €399), YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

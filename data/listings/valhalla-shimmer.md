@@ -16,7 +16,7 @@ difficulty_reason: "Sliders are simple; dialling pitch-shift feedback without mu
 first_release: "2010-10"
 first_release_confidence: high
 last_update: "2025"
-last_update_note: "v1.3.0 per product page; exact date unknown"
+last_update_note: "v1.3.0 Mac / 1.2.2 Windows per product page; exact date unknown"
 added: 2026-12-06
 differentiators:
   - text: "Pitch shifting in the feedback path for the rising 'shimmer' effect."
@@ -151,3 +151,4 @@ Valhalla's first commercial plugin: an algorithmic reverb for very big sounds, w
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; added Windows version (1.2.2) to the last update note; price, platforms and formats unchanged (Claude)

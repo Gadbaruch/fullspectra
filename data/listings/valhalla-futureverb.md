@@ -16,7 +16,7 @@ difficulty_reason: "Reverb side is simple; the echo section's 12 modes and Echo/
 first_release: "2025-11"
 first_release_confidence: high
 last_update: "2025-11"
-last_update_note: "v1.0.2 (KVR, 25 Nov 2025)"
+last_update_note: "v1.0.2 (developer page, updated 22 Nov 2025)"
 added: 2026-12-06
 differentiators:
   - text: "Eight clean reverb modes plus an echo section of 12 modes that can sit before or after the reverb."
@@ -153,3 +153,4 @@ Valhalla's newest reverb, eight years in development: eight reverb modes aimed a
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, platforms and formats unchanged; last update note now cites the developer page (v1.0.2, 22 Nov 2025, was KVR 25 Nov) (Claude)

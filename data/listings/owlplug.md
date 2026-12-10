@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "OwlPlug"
 slug: owlplug
 developer: DropSnorz
@@ -19,6 +19,15 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "2.1.1 (9 Nov 2026): smaller minimum window, AU install fix, .tar.xz packages"
 added: 2026-12-07
+differentiators:
+  - text: "The only plugin manager on this shelf that runs on Linux, and it finds LV2 plugins as well as VST2, VST3 and AU."
+    vs: &peers [wide-blue-sound-audio-plugin-uninstaller, midifex-plugoff, softube-central, pluginhub, sonic-republic-pluginize, ujam-app, native-instruments-native-access, pluginfo, plugindex, plugpane]
+  - text: "Browses and installs free plugins from open community registries that any developer or distributor can publish to."
+    vs: *peers
+  - text: "Scans Ableton Live, Reaper and Studio One projects to list the plugins they need and which are missing."
+    vs: *peers
+  - text: "Free and open source (GPL-3.0), with no account, subscription or premium tier."
+    vs: *peers
 keywords:
   - k: automatic
     why: "Scans every standard plugin folder on first launch, with no manual registration."
@@ -113,3 +122,4 @@ A free, open-source plugin manager for Windows, macOS and Linux. It finds the VS
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Plugin managers: owlplug.com calls it "The Audio Plugin Manager" that "discovers and organizes your installed audio plugins, and lets you install new ones". Facts from owlplug.com (home, /download with 2.1.1 release notes), the GitHub README and LICENSE (raw.githubusercontent.com), and search results for KVR, MusicTech and Ecosyste.ms.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.

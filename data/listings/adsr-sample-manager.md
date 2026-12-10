@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "ADSR Sample Manager"
 slug: adsr-sample-manager
 developer: ADSR
@@ -18,6 +18,13 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "December 2026 update: redrawn interface, Sound Map view, hits and slices, smarter search, undo/redo, four languages (product page)"
 added: 2026-12-07
+differentiators:
+  - text: "The only sample manager on this shelf offered as a CLAP plugin, alongside VST3, AU, AAX and standalone, for a one-time $39.99."
+    vs: &peers [algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
+  - text: "Tags your own folders and Splice, Loopcloud and LANDR downloads by type, genre, label, key and tempo, and slices single hits out of loops."
+    vs: *peers
+  - text: "Sounds from ADSR's own store can be bought inside the plugin with credits, from 100 for $9 or a plan from $4.99 a month."
+    vs: *peers
 keywords:
   - k: automatic
     why: "Scans your drives and tags every file by sound type, genre, label, key and BPM, and can detect tempo from the audio."
@@ -146,3 +153,4 @@ A sample library manager that runs as a plugin in your DAW or as a standalone ap
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Sample management: ADSR's page title is "sample management software and plugin for Mac & Windows" and its FAQ calls it "a sample organizer, sample browser and sample finder in one plugin and app". Facts from the product page and the credits/plans page on adsrsounds.com. Demos checked with YouTube oEmbed (7).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

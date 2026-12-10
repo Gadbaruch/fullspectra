@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "SWAM Solo Brass"
 slug: audio-modeling-swam-solo-brass
 developer: Audio Modeling
@@ -20,6 +20,15 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "iOS brass apps V 3.12.4 on 1–2 Dec 2026, after 3.12.3 (8 Oct) and 3.12.2 (16 Sep) (App Store version history: Trumpet, Tenor Trombone, Flugelhorn); desktop release notes last read at V 3.12.1 on 14 May 2026 (search results); 3.12.0 in late Apr 2026 added new Ambiente rooms and support above 48 kHz"
 added: 2026-12-07
+differentiators:
+  - text: "Fifteen physically modelled solo brass instruments, from piccolo trumpet and flugelhorn to French horns, euphonium and tubas."
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, tekit-audio-recsoprano, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds]
+  - text: "Valve and slide modes, half-valve, growl and mutes are played live from a breath, wind, MPE or expression controller."
+    vs: *peers
+  - text: "Each instrument is also sold as an iPhone and iPad app (standalone and AUv3), from $29.99."
+    vs: *peers
+  - text: "Sold as one bundle (€/$599) or as three products: Trumpets, Trombones, and Horns and Tubas."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Models how brass responds to breath, lip tension, valves and slides; no samples."
@@ -159,3 +168,4 @@ Fifteen physically modelled solo brass instruments, from piccolo trumpet and flu
 - 2026-12-07 2 official interface image(s) added (sources in permission)
 - 2026-12-07 facts rechecked against audiomodeling.com/bundles/swam-solo-brass, /products/swam-trumpets, /products/swam-trombones, /products/swam-horns-and-tubas, /ios, /support/release-notes, /about and the App Store pages for SWAM Trumpet, Tenor Trombone, Flugelhorn and the Trumpets, Trombones, Horns & Tubas and Big Band bundles: price note ($401.33 sale gone; €/$747 separate total; iOS prices), last_update 2026-05 → 2026-12 (iOS 3.12.4), system requirements, VST2/NKS and controller requirement added to platforms_note, three App Store bundle links and Trumpets/Trombones product links added, official YouTube/Instagram/Facebook/X channels added; Trumpets page wording (responds "in real time to breath, lip tension, and valve interaction") now read directly
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

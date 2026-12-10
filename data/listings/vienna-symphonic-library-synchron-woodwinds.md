@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Synchron Woodwinds"
 slug: vienna-symphonic-library-synchron-woodwinds
 developer: Vienna Symphonic Library
@@ -20,6 +20,13 @@ first_release_confidence: medium
 last_update: "2025-03"
 last_update_note: "Free Flow View update (VSL video thumbnail dated 2025-03-17 on the product page); free lyrical and virtuosic legato patches added later in a free update (date not found)"
 added: 2026-12-07
+differentiators:
+  - text: "Thirteen solo woodwinds from piccolo to contrabassoon, plus three-player sections, a 13-player tutti and FX ensembles."
+    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, tekit-audio-recsoprano, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-world-winds]
+  - text: "Standard Library (€595, five mic positions) or Full Library (€850), which adds High Stereo and High Surround 3D mics."
+    vs: *peers
+  - text: "Crossgrade prices for owners of VSL's Big Bang Orchestra and Prime."
+    vs: *peers
 keywords:
   - k: realistic
     why: "Solo woodwinds and sections sampled on VSL's scoring stage, with true legato between notes."
@@ -108,3 +115,4 @@ Thirteen solo woodwinds, from piccolo to contrabassoon, plus three-player sectio
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Winds: VSL calls it "exceptional orchestral woodwinds, recorded at Synchron Stage Vienna" and its meta description "authentic orchestral scoring". Facts from vsl.co.at product and manual data (read through the site's own page API), YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

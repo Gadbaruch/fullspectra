@@ -6,7 +6,7 @@ developer: Valhalla DSP
 developer_note: "Seattle; founded 2009 by Sean and Kristin Costello"
 category: effects/reverb
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4."
+platforms_note: "macOS 10.9 to Golden Gate, Intel and Apple Silicon (M1 to M6) native · Windows 7/8/10/11, 64-bit · Also VST2.4."
 formats: [VST3, AU, AAX]
 price_usd: 0
 price_model: free
@@ -193,3 +193,4 @@ A free reverb and delay built for massive sounds: 23 modes (named after stars an
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; platforms note now says macOS up to Golden Gate and M6 (product page); free, v6.0.1 and formats unchanged (product page dates 6.0.1 to 25 Nov 2025, the blog post to 24 Nov 2026; kept the blog date) (Claude)

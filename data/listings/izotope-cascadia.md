@@ -10,13 +10,13 @@ platforms_note: "macOS 15 or later (Intel and Apple Silicon) · Windows 10 (22H2
 formats: [VST3, AU, AAX]
 price_usd: 49
 price_model: paid
-price_note: "$49 on iZotope's store · free trial"
+price_note: "$49 on iZotope's store · 10-day free trial · part of the Catalyst series, also sold as a bundle"
 difficulty: beginner
 difficulty_reason: "A handful of controls and 50+ presets."
 first_release: "2024-11"
 first_release_confidence: high
-last_update: "2025"
-last_update_note: "Released Nov 2024; reviewed Feb 2025"
+last_update: "2026-11"
+last_update_note: "Version 1.2.0 (19 Nov 2026): Boris FX licensing and branding, macOS Tahoe and Logic window fixes (iZotope release notes)"
 added: 2026-12-09
 differentiators:
   - text: "A tape-style delay with adaptive unmasking: it ducks the echoes where they would clash with the dry sound."
@@ -91,9 +91,13 @@ A tape-style delay that keeps its echoes from muddying the mix: it listens to th
 (none)
 
 ## Missing / to check
+- Image shows the pre-1.2 branding (Native Instruments logo top right); 1.2.0 updated the branding. Replace with a current screenshot when one is on izotope.com.
+- System requirements: 1.2.0 changed supported OS versions; platforms_note not re-read against the new list (izotope.com returned 429).
 - Nothing outstanding.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a tape-style delay with unmasking.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: last_update was 2025; iZotope's release notes show 1.1.0 (Jul 2025) and 1.2.0 (19 Nov 2026), set to 2026-11 (Claude, audit)
+- 2026-12-10 critic: price_note now says the trial is 10 days (Claude, audit)

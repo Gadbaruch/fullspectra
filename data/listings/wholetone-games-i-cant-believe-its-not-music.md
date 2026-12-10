@@ -89,5 +89,5 @@ A tiny Windows app that writes a MIDI file at the press of a button. You set the
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Utilities › MIDI tools: the store page calls it a tool that "can output MIDI files with songs". Facts from the Steam page and API only.
-</content>
 - 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

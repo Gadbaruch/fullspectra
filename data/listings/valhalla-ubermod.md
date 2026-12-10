@@ -134,3 +134,4 @@ A multitap delay and modulation plugin: up to 32 modulated delay taps, diffusion
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, v1.2.8 Mac / 1.1.6 Windows, platforms and formats unchanged; no changes (Claude)

@@ -13,7 +13,7 @@ price_model: paid
 price_note: "List price $79 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
 difficulty: advanced
 difficulty_reason: "Many interacting parameters."
-first_release: "2013"
+first_release: "2004"
 first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
@@ -28,8 +28,8 @@ keywords:
     why: "Twist, bend and mangle sound."
   - k: spacey
     why: "Delay loops and reverb."
-  - k: glitchy
-    why: "Frequency shift and modulation."
+  - k: evolving
+    why: "LFO-swept notches with filtered feedback that keep moving."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -98,6 +98,8 @@ A modulation effect beyond phasing and flanging: filters, delay loops, LFO modul
 (none: all keywords are from the category feels set)
 
 ## Missing / to check
+- First release: Enigma predates Waves v5.0 (8 Jul 2004, KVR news id 1981, tempo sync added); original launch year not found, 2004 is an upper bound.
+- Interface modernised in Waves V15 (Dec 2024, KVR); the image is the new interface.
 - First release: placeholder year: no archive capture of the product page; the plugin is probably older. Check the release year
 - Demos: no official Waves video matched; independent videos only.
 - Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
@@ -118,3 +120,5 @@ A modulation effect beyond phasing and flanging: filters, delay loops, LFO modul
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: first_release 2013 was wrong: KVR's Waves v5.0 news (8 Jul 2004) already lists Enigma getting tempo sync; set 2004 (low, it is older) (Claude, audit)
+- 2026-12-10 critic: Feel glitchy didn't fit (no stutter or buffer effects); replaced with evolving (Claude, audit)

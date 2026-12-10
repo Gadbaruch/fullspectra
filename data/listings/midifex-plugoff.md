@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Plugoff"
 slug: midifex-plugoff
 developer: Midifex
@@ -18,6 +18,15 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "1.4.0 (10 Nov 2026): plugin architecture column for Apple Silicon / Intel readiness, editing after offload, text size"
 added: 2026-12-07
+differentiators:
+  - text: "Offloads unused plugins, or formats your DAW doesn't need, to a vault folder or external drive, and restores them with one click."
+    vs: &peers [wide-blue-sound-audio-plugin-uninstaller, softube-central, pluginhub, sonic-republic-pluginize, ujam-app, native-instruments-native-access, pluginfo, owlplug, plugindex, plugpane]
+  - text: "Sorts Universal Audio plugins by licence, matched from one exported UAD profile."
+    vs: *peers
+  - text: "An Insights dashboard charts the library by manufacturer, format and category, with a duplicate finder and an Intel/Apple Silicon column."
+    vs: *peers
+  - text: "Free with every feature since 1.4.0 on Mac and Windows; you register with an email."
+    vs: *peers
 keywords:
   - k: automatic
     why: "Pick your DAW and it flags the plugin formats you can offload; UAD plugins are sorted by licence for you."
@@ -97,7 +106,7 @@ used_by: []
 ---
 
 ## Summary
-A free plugin manager for Mac and Windows that tidies your plugin library instead of installing new things. It scans every AU, VST, VST3 and AAX plugin, then moves the ones you don't use, or formats your DAW doesn't need, to a vault folder or external drive, where you can restore them with one click. It also sorts Universal Audio plugins by licence and shows which plugins are still Intel-only. It suits producers whose DAW plugin lists have grown out of control.
+A free plugin manager for Mac and Windows that tidies your plugin library. It scans every AU, VST, VST3 and AAX plugin, then moves the ones you don't use, or formats your DAW doesn't need, to a vault folder or external drive, where you can restore them with one click. It also sorts Universal Audio plugins by licence and shows which plugins are still Intel-only. It suits producers whose DAW plugin lists have grown out of control.
 
 <!-- Everything below is for curators and is never shown on the site. -->
 
@@ -116,3 +125,4 @@ A free plugin manager for Mac and Windows that tidies your plugin library instea
 
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Plugin managers: Midifex calls it a "DAW Plugin Manager" that "scans, organises, and offloads your audio plugins". Facts from midifex.com (/plugoff, /news, launch and 1.4.0 posts, /support/plugoff, /about), YouTube oEmbed, and search results for BPB, rekkerd and KVR.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved from the Summary into differentiators.

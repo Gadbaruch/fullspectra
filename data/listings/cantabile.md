@@ -23,7 +23,7 @@ differentiators:
   - text: "A free Lite version."
     vs: *peers
 keywords:
-  - k: live-performance
+  - k: live
     why: "Song and set-list management with fast song switching for the stage."
   - k: modular
     why: "Shared racks and free routing between plugins and MIDI devices."
@@ -98,3 +98,4 @@ A Windows plugin host for live musicians, from a free Lite version to Performer 
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

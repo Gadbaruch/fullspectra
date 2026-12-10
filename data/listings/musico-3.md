@@ -97,4 +97,4 @@ A free desktop studio for Windows and Linux that wraps the Strudel live-coding l
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Code › Live coding next to Strudel: the developer calls it "a Strudel-powered music studio" for live coding. Facts from the Steam page, API and AI disclosure, the developer page and the GitHub API.
-</content>
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

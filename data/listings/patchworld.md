@@ -7,17 +7,18 @@ developer_note: Swiss-Danish studio
 category: workstations/modular-patching
 also_in: [toys/vr-xr-worlds]
 platforms: [VR]
-platforms_note: Meta Quest, Pico, Viveport, Steam PC VR; desktop mode via Steam (OS to confirm)
+platforms_note: Meta Quest, Pico, Viveport, Steam PC VR (Early Access); desktop mode in beta via Steam (Windows 10, 64-bit)
 formats: [Standalone]
 price_usd: 29.99
+price_eur: 29.99
 price_model: paid
 price_note: Free demo · in-app purchases
 difficulty: intermediate
 difficulty_reason: Easy to jam in ready-made worlds; building your own patches and worlds takes real learning.
 first_release: "2022-07"
 first_release_confidence: high
-last_update: "2026-04"
-last_update_note: Pico store shows an update on 2026-04-13; Steam Early Access launched late 2026, so likely updated again since.
+last_update: "2026-11"
+last_update_note: Pico store v77.4.4 (2 Nov 2026); Meta Quest store shows v77.6.3 (undated); Steam Early Access launched 29 Oct 2026.
 added: 2026-12-06
 differentiators:
   - text: The only patching environment on this shelf you play in VR, building with your hands in 3D space instead of on a screen.
@@ -51,7 +52,7 @@ stores:
   - label: Steam
     url: https://store.steampowered.com/app/2235310/PatchWorld/
   - label: Meta Quest
-    url: https://www.meta.com/en-gb/experiences/patchworld-make-music-together-in-vr/3715150718552632/
+    url: https://www.meta.com/en-gb/experiences/patchworld/3715150718552632/
   - label: Pico
     url: https://store-global.picoxr.com/global/detail/1/7195596911028568070
 links:
@@ -157,3 +158,4 @@ A VR-first, no-code modular environment where you build instruments, loop and pe
 - 2026-12-09 also shown on Toys › VR & XR worlds (Gad), first there by rank 1; home stays Modular patching.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 audit: re-verified against patchxr.com, Steam, Meta Quest and Pico stores; last update 2026-04 → 2026-11 (Pico v77.4.4, 2 Nov 2026); added price_eur 29.99 (Meta and Pico stores); desktop mode is beta on Windows 10; Meta Quest link updated to its new address; $29.99 on Steam unchanged (Claude)

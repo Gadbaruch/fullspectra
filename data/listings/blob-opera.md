@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Blob Opera"
 slug: blob-opera
 developer: Google Arts & Culture
@@ -19,6 +19,13 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "The Google Arts & Culture page is dated 6 Dec 2022; a world-tour version with city backdrops came at Google I/O in May 2021. What changed in 2022 isn't stated"
 added: 2026-12-07
+differentiators:
+  - text: "Four cartoon blobs sing opera: drag one up or down for pitch, forwards or back for the vowel, and the others harmonise around you."
+    vs: &peers [petaporon, goat-choir, nanotone-synth, detilium-resonance, wejam, sound-blocks, groove-pizza, waporware-modular, danielx-paint-composer, typatone, detune-triangles, kord, mix-universe, patatap, chrome-music-lab, wonktone, part-time-monkey-ballad, pucks-music-painter, interval-studios-thicket-classic, ableton-learning-synths, yatatoy-loopimal, normalware-bebot, woodrow-the-old-piano, paintiano, picosynth, ableton-learning-music, okaynokay-seaquence, honeyeatbees-musical-instrument-simulator, dvdrum]
+  - text: "The voices come from a machine-learning model trained on 16 hours of a tenor, bass, mezzo-soprano and soprano, not from recordings."
+    vs: *peers
+  - text: "Free in the browser on Google Arts & Culture with no account, and the blobs can also perform songs on their own."
+    vs: *peers
 keywords:
   - k: playful
     why: "Four cartoon blobs on a stage that you drag around to make them sing."
@@ -127,3 +134,4 @@ A browser toy where four colourful blobs sing opera. Drag a blob up or down to c
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Musical toys: Google calls it an experiment "anyone can enjoy, regardless of musical skills" and a way to "play four opera voices in real time". Facts from artsandculture.google.com, experiments.withgoogle.com, two Google blog posts, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 29 other live listings on the shelf. Facts from the listing's own summary and fields.

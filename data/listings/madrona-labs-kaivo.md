@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "Kaivo"
 slug: madrona-labs-kaivo
 developer: Madrona Labs
@@ -18,6 +18,15 @@ first_release_confidence: high
 last_update: "2022-10"
 last_update_note: "Mac 1.9.5 / Windows 1.9.4 are the current downloads; the Apple Silicon update was covered in October 2022 (Synthtopia, KVR)"
 added: 2026-12-07
+differentiators:
+  - text: "A granulator plays your own samples into physical models of strings, chimes, springs and resonant bodies."
+    vs: &peers [audio-modeling-swam-percussion-designer, baby-audio-atoms, rhizomatic-plasmonic, horror-engine, anukari, physical-audio-preparation-2, physical-audio-tetrad, crodr, korg-prophecy, cardamomflower-koipond, expressive-e-noisy-2, aas-string-studio-vs-3, tabs-labs-sculptor, aas-chromaphone-3, punk-labs-onetrick-chonk, soule-dsp-resonarium, expressive-e-imagine]
+  - text: "Semi-modular: granulator, resonator, body and LFO modules are connected with patch cords on screen."
+    vs: *peers
+  - text: "Two-dimensional body models give wide, spatial sounds, pitched by Madrona for deep environments and filmic spaces."
+    vs: *peers
+  - text: "One $129 licence covers macOS and Windows; the free download runs as a demo with saving disabled."
+    vs: *peers
 keywords:
   - k: experimental
     why: "Madrona says it was designed to apply physical-modelling realism to abstract sounds as well as real instruments."
@@ -149,3 +158,4 @@ A semi-modular software synth that combines granular synthesis with physical mod
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Physical modelling: Madrona calls it "a semi-modular software synthesizer that combines ... granular synthesis and physical modeling", with FDTD resonator and body models. Facts from madronalabs.com (product, about) and search results. Demos checked with YouTube oEmbed (7). 1 official interface image.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

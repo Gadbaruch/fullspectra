@@ -28,7 +28,7 @@ keywords:
     why: "Route anything to anywhere with busses, sends and multichannel interfaces."
   - k: hardware-like
     why: "Laid out like a mixing desk, with channels, inserts and sends."
-  - k: live-performance
+  - k: live
     why: "Play hosted synths from controllers and sync with other apps via Ableton Link."
 industry_use: none found
 risk_label: none
@@ -96,3 +96,4 @@ The central hub of many iPad music setups: a mixer-style host where you load AUv
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

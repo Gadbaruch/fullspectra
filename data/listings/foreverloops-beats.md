@@ -122,6 +122,6 @@ A free Windows rhythm tool where loops are drawn as gears. You place audio sampl
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls it a "rhythm tool" for "beat-making and performances" with a gear-based sequencer. Facts from the Steam page, API and news, foreverloops.com, itch.io, Bonedo search results and YouTube oEmbed.
-</content>
 - 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

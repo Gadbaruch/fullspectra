@@ -1,5 +1,5 @@
 ---
-schema_version: 12
+schema_version: 13
 name: "JACK Audio Connection Kit"
 slug: jack-audio-connection-kit
 developer: JACK contributors
@@ -19,6 +19,13 @@ first_release_confidence: medium
 last_update: "2023-02"
 last_update_note: "JACK2 1.9.22 released 2 Feb 2023 (changelog on GitHub); 1.9.23 listed as work in progress"
 added: 2026-12-07
+differentiators:
+  - text: "The only routing tool on this shelf that runs on Linux, macOS and Windows, carrying both audio and MIDI between programs and the audio interface."
+    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, offscript-plugin-viewer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
+  - text: "A sound server with no interface of its own: you set sample rate, buffer and driver and patch apps by hand, usually in QjackCtl, Cadence or a DAW."
+    vs: *peers
+  - text: "Free and open source since 2002 (GPL server, LGPL library); on modern Linux desktops PipeWire can stand in as a JACK-compatible server."
+    vs: *peers
 keywords:
   - k: low-level
     why: "A sound server and API rather than an app: it sits between your audio interface and every program that uses it."
@@ -127,3 +134,4 @@ A sound server that lets audio and MIDI programs connect to each other and to yo
 
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Routing: jackaudio.org describes it as "a professional sound server API ... to provide real-time, low-latency connections for both audio and MIDI data between applications". Facts from jackaudio.org (home, downloads, community, FAQ) and the JACK2 changelog. Demos checked with YouTube oEmbed (4).
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

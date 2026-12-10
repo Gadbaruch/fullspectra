@@ -49,6 +49,11 @@ links:
     url: https://www.ikmultimedia.com/products/amplitube5/
   - label: Editions
     url: https://www.ikmultimedia.com/products/amplitube5/index.php?p=versions
+images:
+  - src: /images/tools/ik-multimedia-amplitube-5/ui-1.webp
+    alt: "AmpliTube 5 with cabinet and mic view, signal chain and Custom Shop gear browser"
+    source: "Image: IK Multimedia"
+    permission: "official video, AmpliTube 5 - Overview, https://www.youtube.com/watch?v=GiPGEtVOgRA (thumbnail, cropped to the interface), downloaded 2026-12-10"
 demos:
   - title: "AmpliTube 5 - Overview"
     youtube_id: "GiPGEtVOgRA"
@@ -108,7 +113,7 @@ A guitar and bass amp simulator that runs standalone or as a plugin: you build a
 
 ## Missing / to check
 - ikmultimedia.com disallows ClaudeBot in robots.txt, so it wasn't fetched; facts come from search results showing IK's pages and from reviews. Re-check there.
-- Images: none (the developer site couldn't be fetched); add an official interface screenshot.
+- Images: interface image taken from the thumbnail of IK's official overview video (cropped; 682 px wide); ikmultimedia.com disallows our crawler in robots.txt, so a press-kit or product-page screenshot is still to get.
 - Version: AmpliTube 5 is current (5.11.0); no AmpliTube 6 found as of Dec 2026.
 - First release: announced late 2020 and shipped around January 2021; exact month not confirmed.
 - Shelf: Multi-FX, like Guitar Rig. Peers chosen from the guitar-related Multi-FX listings.
@@ -134,3 +139,4 @@ A guitar and bass amp simulator that runs standalone or as a plugin: you build a
 - 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from IK Multimedia's official YouTube overview video (Claude)
