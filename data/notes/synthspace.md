@@ -18,3 +18,4 @@ For data/listings/synthspace.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under VR & XR worlds: Bright Light calls it "A VR modular synthesizer with 40+ modules" and Steam lists it as "VR Only". Facts from the Steam store page (English, US prices), the Steam news feed (update dates), brightlight.rocks and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16): still hold, `peers_checked` updated (Claude).

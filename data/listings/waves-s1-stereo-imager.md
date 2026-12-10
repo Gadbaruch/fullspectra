@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Adjusts width, rotation and balance of the stereo image."
   - text: "For tracks and full mixes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: transparent
     why: "Adjusts width without colouring."

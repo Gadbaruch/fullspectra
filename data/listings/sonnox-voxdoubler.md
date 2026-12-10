@@ -21,7 +21,7 @@ differentiators:
   - text: "Two plugins: Double makes a natural double-tracked vocal, Widen spreads it in stereo."
   - text: "Varies timing and pitch the way a second take would, instead of a plain chorus."
   - text: "Tone and depth controls to keep the double behind the lead."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: transparent
     why: "Natural-sounding doubles."

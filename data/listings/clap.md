@@ -31,6 +31,7 @@ differentiators:
   - text: "Includes polyphonic parameter modulation, timestamped event queues and a host-provided thread pool as standard extensions."
   - text: "Started by Alexandre Bique in 2014; Bitwig and u-he released 1.0 in June 2022, and hosts include Bitwig Studio, REAPER, FL Studio and Studio One."
   - text: "Its plugin binaries stay compatible across 1.x: a plugin built with CLAP 1.x loads in any host supporting another 1.y."
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

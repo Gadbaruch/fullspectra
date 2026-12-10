@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A functional language that compiles signal flow into C++, WebAssembly, Rust and more."
   - text: "A browser IDE where you hear code as you type."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Describes DSP sample by sample, compiled to efficient C++ or WebAssembly."

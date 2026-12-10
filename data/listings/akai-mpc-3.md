@@ -22,7 +22,7 @@ differentiators:
   - text: "The same MPC 3 software that runs on Akai's standalone MPC hardware, on Mac and Windows."
   - text: "Runs as its own app or as a VST3, AU or AAX plugin inside another DAW."
   - text: "Up to 128 tracks with an arrange view alongside pad-based sequencing."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Built around pads, sequences and sampled loops."

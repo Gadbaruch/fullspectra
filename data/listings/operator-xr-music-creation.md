@@ -31,7 +31,7 @@ differentiators:
   - text: "Runs on Apple Vision Pro, while the others on this shelf, apart from Odio, run on Meta Quest, SteamVR and PlayStation VR headsets."
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

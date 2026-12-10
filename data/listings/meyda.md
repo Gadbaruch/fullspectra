@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Extracts audio features like loudness, spectral centroid and MFCCs."
   - text: "For audio-reactive visuals and installations."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "Extracts loudness, spectral and timbre features live from a microphone or stream."

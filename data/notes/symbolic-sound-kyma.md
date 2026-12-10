@@ -20,3 +20,4 @@ For data/listings/symbolic-sound-kyma.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Modular & patching rather than Audio languages (see Missing): "Symbolic Sound makes Kyma — a hardware & software environment for creative sound design" and "Using the graphical signal flow editor, it's easy to create new sound processing and synthesis algorithms"
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).

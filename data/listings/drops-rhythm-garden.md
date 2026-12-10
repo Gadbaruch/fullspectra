@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Balls fall under gravity onto shapes you place, so the rhythm comes from where and when they hit."
   - text: "Its shape and sound sets were made with electronic musician Patrick Russell and composer Patrick Higgins."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: []
 industry_use: none found
 risk_label: none

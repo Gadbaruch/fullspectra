@@ -21,7 +21,7 @@ differentiators:
   - text: "Splits audio into 16 bands and delays left or right on each, using the Haas effect to place sound more naturally than panning."
   - text: "Per-band pan, mid-side width and gain modes, with a draw tool for the curve."
   - text: "Width and level meters per band; keeps good mono compatibility."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "Haas-based placement that works on headphones."

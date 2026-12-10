@@ -20,3 +20,4 @@ For data/listings/twistedwave-audio-editor.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); one reworded because a new peer shares the trait, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 differentiator reworded after GoldWave joined the shelf (its browser app GoldWave Infinity runs on iPhone and iPad): now says "native" (Claude).

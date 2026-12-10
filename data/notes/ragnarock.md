@@ -19,3 +19,4 @@ For data/listings/ragnarock.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under VR & XR worlds: Steam describes "Pound your drums to the sound of epic music" as a VR rhythm game with VR support for all major headsets. Picked to replace Synth Riders, whose site answers automated requests with a Cloudflare challenge.
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16): still hold, `peers_checked` updated (Claude).

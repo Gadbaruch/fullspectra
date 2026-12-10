@@ -21,7 +21,7 @@ differentiators:
   - text: "Draw panning curves for lows, mids and highs separately, synced to the beat or triggered by MIDI or audio."
   - text: "Blends normal panning with Haas panning, up to Doppler-like effects."
   - text: "Envelope followers pan harder as the sound gets louder; a vectorscope shows the stereo image."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: visual
     why: "Draw pan curves on a waveform."

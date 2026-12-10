@@ -14,3 +14,4 @@ For data/listings/audiomotion-analyzer.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Web audio libraries: the README calls it a "real-time audio spectrum analyzer built upon Web Audio and Canvas JavaScript APIs". Facts from audiomotion.dev, the README (via raw.githubusercontent.com) and the npm registry; demos checked with YouTube oEmbed; 1 image from the official repository.
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

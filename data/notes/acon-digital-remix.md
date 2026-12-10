@@ -17,3 +17,4 @@ For data/listings/acon-digital-remix.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Stem separation: Acon Digital calls it "the world's first real-time stem separation plug-in". Tagged [ai] ("Powered by cutting-edge AI"). Facts from acondigital.com (product page, launch blog post, company page) and search results; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).

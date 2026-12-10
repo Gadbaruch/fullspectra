@@ -23,7 +23,7 @@ differentiators:
   - text: "Limited to the Game Boy's own 4-bit sound chip, with two pulse, one wave and one noise channel, plus sample playback and speech."
   - text: "Played entirely with the handheld's D-pad and buttons, so a whole song can be written on the Game Boy away from a computer."
   - text: "Syncs to other Game Boys, analog gear and MIDI, with a separate build for the Arduinoboy MIDI adapter."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Made for the Game Boy's sound chip and central to the chiptune scene."

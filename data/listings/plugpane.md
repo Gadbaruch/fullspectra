@@ -29,7 +29,7 @@ differentiators:
   - text: "Opens Logic Pro, Pro Tools, Cubase, Ableton Live, Reaper and Studio One sessions to list the plugins they use and which are missing."
   - text: "Saves your whole collection, with tags and licence details, as a CSV snapshot, and imports iLok License Manager exports to restore them."
   - text: "After a 7-day trial, scanning and browsing stay free; a $9.99 one-time licence unlocks updates, tags and cleanup."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -17,3 +17,4 @@ For data/listings/odio-spatial-soundscapes.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under VR & XR worlds: the app has an Apple Vision Pro version that places sound objects in your room. Facts from odio.app, the US App Store page (iPhone, iPad and Vision views) and Apple Developer's "Behind the Design: Odio"; demos checked with YouTube oEmbed; 2 official store images.
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16): still hold, `peers_checked` updated (Claude).

@@ -15,3 +15,4 @@ For data/listings/torchaudio.md. Never shown on the site.
 
 ## History
 - 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Code › Audio & analysis libraries: docs call it "a library for audio and signal processing with PyTorch" and the README says it is "primarily a machine learning library". Facts from docs.pytorch.org (index and installation pages), the README and LICENSE on raw.githubusercontent.com, search results and YouTube oEmbed.
+- 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).

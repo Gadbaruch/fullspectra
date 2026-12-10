@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Python library widely taught in music information retrieval."
   - text: "Tempo, beats, chroma and ML features from a track."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: detailed
     why: "Tempo, beats, pitch, chroma, onsets and spectral features from any recording."

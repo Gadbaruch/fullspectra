@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A pocket sampler that also runs on Android."
   - text: "64 pads on three pages, and cheap to try."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lo-fi
     why: "Inspired by small hardware samplers like the SP-303 and Dr Sample; built-in bitcrush, vinyl and tape-style effects."

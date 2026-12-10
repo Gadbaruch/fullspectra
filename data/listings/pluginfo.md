@@ -22,7 +22,7 @@ differentiators:
   - text: "Shows the CPU architectures in every plugin, so you can see which run natively on Apple silicon and which need Rosetta."
   - text: "Only lists and reports: it doesn't install, update, disable or move plugins, but selects them in Finder for you to back up or delete."
   - text: "Copies full plugin details for a spreadsheet, or exports them as a .tsv file."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lightweight
     why: "A 3.6 MB app that refreshes itself as plugins are added or removed."

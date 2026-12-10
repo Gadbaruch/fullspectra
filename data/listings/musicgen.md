@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Generates short instrumental clips from text, and can follow a melody you give it."
   - text: "Model weights are non-commercial only."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Generates music from a text prompt, optionally steered by a hummed or played melody."

@@ -30,7 +30,7 @@ differentiators:
   - text: "Works only as a DAW insert plugin that separates the mix as it plays, with no standalone app, upload or account."
   - text: "Each of its five stems has a level and a sensitivity control that can be automated, and in some hosts goes to its own output."
   - text: "Sold for a one-time $49, with no subscription or credits."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -17,3 +17,4 @@ For data/listings/audioldm-2.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Facts from the GitHub README and LICENSE (via raw.githubusercontent.com), the Hugging Face model card and API (licence, checkpoints, dates, Space status), and the arXiv abstract page.
 - 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `inspiremusic` (batch 16): still hold, `peers_checked` updated (Claude).

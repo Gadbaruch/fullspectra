@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
   - text: "Trained on Creative Commons audio; a small version runs without a GPU."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Text-to-audio for drum loops, textures, foley and sound effects up to 47 seconds."

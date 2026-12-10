@@ -12,3 +12,4 @@ For data/listings/izotope-photon.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI stem separation.
 - 2026-12-08 differentiators re-checked against new shelf peers (acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).

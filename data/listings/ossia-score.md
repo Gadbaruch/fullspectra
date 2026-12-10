@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Sequences audio, video, lighting and control on one timeline that branches and waits for triggers."
   - text: "Made for interactive shows and installations."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

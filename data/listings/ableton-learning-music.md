@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A free browser course in beats, melodies, chords and song structure."
   - text: "Uses famous songs as worked examples."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: educational
     why: "Lessons on beats, melody, chords, bass and song structure."

@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Converts audio to MIDI, including chords and pitch bends."
   - text: "Try it in the browser, or use the Python library."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "A tiny model (under 17K parameters) that runs fast on an ordinary computer."

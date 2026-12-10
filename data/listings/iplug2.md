@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Also compiles to WebAssembly, so a plugin can run in a web page."
   - text: "Targets AUv3 and Web Audio Modules alongside desktop formats."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "Pitched as minimalistic code that targets many plugin APIs at once."

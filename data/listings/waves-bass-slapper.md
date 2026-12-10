@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built for slap bass alone, a sampled instrument rather than a general bass with a slap mode."
   - text: "Thumb slaps, pops and ghost notes mapped for keyboard playing."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Sampled slap and pop articulations of a real bass."

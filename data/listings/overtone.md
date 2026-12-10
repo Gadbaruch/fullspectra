@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Clojure library driving SuperCollider from a REPL."
   - text: "The project Sam Aaron worked on before Sonic Pi."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Made for live coding: you redefine synths and patterns from the REPL while they play."

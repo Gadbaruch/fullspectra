@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Recreates Abbey Road Studio 3's control room over headphones."
   - text: "Optional head tracking."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: transparent
     why: "Accurate room reference."

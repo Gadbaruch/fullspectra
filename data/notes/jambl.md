@@ -34,3 +34,4 @@ For data/listings/jambl.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer (mixvibes-remixlive, batch 15B); Remixlive also runs on Android, so "One of two apps…" became "One of three apps…"; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against jambl.app, the US App Store and Google Play; last update 2026-07 → 2026-11 (iOS v2.56.7, 26 Nov 2026); added the Google Play link the developer site uses; App Store still Free with in-app purchases, subscription prices unchanged (Claude)
+- 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).

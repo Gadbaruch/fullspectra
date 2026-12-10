@@ -33,7 +33,7 @@ differentiators:
   - text: "The paid plan offers 18 stem types, including kick, snare, piano, strings, winds and separate lead and backing vocals, for $10 a month."
   - text: "Its Stems Plugin has a Live Mode that separates what the DAW is playing in real time, plus Record and Upload modes."
   - text: "Builds remixes, mashups and DJ sets from the stems, and extracts melodies as MIDI."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

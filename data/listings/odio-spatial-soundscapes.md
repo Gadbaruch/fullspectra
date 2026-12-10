@@ -32,6 +32,7 @@ differentiators:
   - text: "Also runs on iPhone and iPad, where AirPods head tracking keeps the sounds fixed in the room as you turn."
   - text: "Composer lets you build your own spatial soundscapes from loops you import from a DAW or record in the app; the free tier includes one project."
   - text: "Free to download, with a Premium subscription or a lifetime purchase for the full catalogue of albums."
+peers_checked: 2026-12-10
 tags: []
 industry_use: none found
 risk_label: none

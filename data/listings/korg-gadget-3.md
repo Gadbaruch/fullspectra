@@ -22,7 +22,7 @@ differentiators:
   - text: Its 45 gadgets (synths, drum machines, samplers and audio and MIDI tools) also load as plug-ins in other DAWs, and many as AUv3 on iOS.
   - text: Projects move between iPad and Mac through iCloud and can be exported as Ableton Live projects; separate editions run on Nintendo Switch and VR headsets.
   - text: Genre Select starts a song from a 5×5 grid of ready-made phrases played by the gadgets.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hardware-like
     why: "Each gadget is a small synth or drum machine with its own hardware-style panel."

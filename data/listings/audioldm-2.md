@@ -24,6 +24,7 @@ differentiators:
   - text: "One model family generates sound effects, music and speech from text; its speech checkpoints take a transcript plus a description of the speaker."
   - text: "Both the code and the weights are CC BY-NC-SA 4.0, so neither may be used commercially."
   - text: "Besides generating from text, it can upsample and inpaint an existing recording (super-resolution inpainting mode)."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Generates audio from a text prompt, or similar audio from a guide clip."

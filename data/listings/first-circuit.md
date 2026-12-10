@@ -22,7 +22,7 @@ differentiators:
   - text: "A free eight-track sampler and step sequencer that runs inside your DAW or on its own."
   - text: "Step locks on every parameter, plus a granular mode and scenes."
   - text: "Patterns drag straight into the DAW as MIDI."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hands-on
     why: "Pads and a step grid on one screen."

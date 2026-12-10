@@ -17,3 +17,4 @@ For data/listings/dn-famitracker.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Trackers: the README describes it as a fork of 0CC-FamiTracker, a tracker for the NES/Famicom 2A03 and expansion chips. Facts from the GitHub repo (README, releases, changelog), the official help site, search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16): still hold, `peers_checked` updated (Claude).

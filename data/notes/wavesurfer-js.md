@@ -18,3 +18,4 @@ For data/listings/wavesurfer-js.md. Never shown on the site.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers abcjs and Peaks.js (batch 11), slugs added to vs (Claude). Differentiator 1 reworded because Peaks.js also draws zoomable waveforms: "Interactive, zoomable waveforms in the browser." → "A ready-made waveform player for the browser: it plays the audio itself and draws an interactive, zoomable waveform."
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

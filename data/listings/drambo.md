@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Each track is a rack of modules that snap together without cables."
   - text: "Runs as an AUv3 instrument, effect or MIDI effect."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Tracks are modular racks of 150+ modules, connected automatically without cables."

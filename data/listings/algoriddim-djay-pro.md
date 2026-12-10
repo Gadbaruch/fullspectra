@@ -26,6 +26,7 @@ differentiators:
   - text: "One app across Mac, Windows, iPhone, iPad, Android, Vision Pro and Meta Quest, with one PRO subscription covering desktop and mobile."
   - text: "A free core DJ app with an optional $6.99 monthly or $49.99 yearly PRO subscription, where the Traktor apps are one-time purchases."
   - text: "Mixes music videos and photos alongside audio, with output over HDMI or AirPlay."
+peers_checked: 2026-12-10
 tags: [ai]
 keywords:
   - k: live

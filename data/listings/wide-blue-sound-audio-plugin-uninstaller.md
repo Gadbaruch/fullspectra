@@ -22,7 +22,7 @@ differentiators:
   - text: "Removes a plugin by reading its original installer receipts and reversing them, while keeping files that other installed plugins still use."
   - text: "Does one job, uninstalling: it doesn't update, disable, back up or track licences for your plugins."
   - text: "Lets you open a plugin's installer package to find the presets, preferences and other hidden files it put on your Mac."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lightweight
     why: "A small single-purpose Mac app for removing plugins and their leftovers."

@@ -23,7 +23,7 @@ differentiators:
   - text: "Tracks can play in parallel or in serial, so each one can hold a verse, chorus and bridge to switch between."
   - text: "Controls the Singular Sound BeatBuddy drum pedal, syncing tempo and triggering its fills and transitions."
   - text: "Has a Dub Mode, inspired by Ed Sheeran's custom loop pedal, that turns off overdubbing so tracks start and stop with one tap."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Four loop tracks with endless overdub layers make up the whole performance."

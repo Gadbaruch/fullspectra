@@ -24,6 +24,7 @@ differentiators:
   - text: "Released as a family: the song model plus a 12.5 Hz music codec, a lyrics-transcription model and an audio–text matching model, HeartCLAP."
   - text: "Code and all model weights are Apache-2.0, with no non-commercial or revenue limits on the licence."
   - text: "A companion model, MuLaCover (Sep 2026), makes cover versions and remixes from reference audio or melody and chord MIDI, keeping or replacing the lyrics."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Generates whole songs with vocals from lyrics and style tags."

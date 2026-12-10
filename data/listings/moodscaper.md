@@ -33,7 +33,7 @@ differentiators:
   - text: "Doubles as a playable instrument: pads with scale hints, four loopers, and filter, dual delay and reverb effects."
   - text: "Its five moods (light, dark, space, happy, sad) each switch both the scale and the sample set."
   - text: "Sample-based sound from stacked recordings rather than synthesised tones."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

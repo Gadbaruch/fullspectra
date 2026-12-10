@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Designed so a piece can be shared as source code and played anywhere."
   - text: "Code can be translated into Rust."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "MInimal-Musical-medIUM: a small core where oscillators and filters are plain functions."

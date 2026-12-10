@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built for sample libraries: a streaming sampler, scripting and visual interface designer."
   - text: "A free route to the kind of instrument often built in Kontakt."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Samplers, synths, modulators and effects as ready modules, plus a WYSIWYG interface editor."

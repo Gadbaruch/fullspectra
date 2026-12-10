@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "An emotional chamber ensemble from Keaton Henson, with strings, woodwinds, piano and guitars."
   - text: "Recorded at London's Church Studios."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: warm
     why: "Intimate strings, woodwinds, piano and guitars."

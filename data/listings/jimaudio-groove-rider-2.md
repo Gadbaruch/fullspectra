@@ -22,7 +22,7 @@ differentiators:
   - text: Combines a 16×16 clip-launch grid with an on-screen crossfader and DJ-style EQ and a timeline song editor with automation.
   - text: Each part layers up to three built-in instruments, from a warping sampler and a wavetable synth that imports Serum-format tables to an SF2 player.
   - text: Plays modules from JimAudio's Poison-202 and Pure Acid apps without loading them as AUv3, and imports patterns from Groove Rider GR-16.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hardware-like
     why: "Pads, step entry and knob-per-function panels modelled on hardware grooveboxes."

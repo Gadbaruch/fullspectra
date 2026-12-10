@@ -24,7 +24,7 @@ differentiators:
   - text: Five mid-sized sections (8 first violins, 6 seconds, 5 violas, 5 celli, 4 basses) recorded in their seats at Teldex, matched to the other Berlin Series libraries.
   - text: Has tempo-synced runs and 'blurred' fast articulations, recorded fast and slightly out of tune for quick passages.
   - text: Sold as a SINE edition, where single instruments and mic positions can be downloaded on their own, and as a Kontakt version.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Sections recorded in situ with adaptive legato and up to 24 round-robin spiccatos."

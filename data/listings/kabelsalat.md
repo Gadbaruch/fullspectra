@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A live-codable modular synth: JavaScript chains become a signal graph."
   - text: "Synthesis from scratch rather than samples."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "You patch oscillators, filters and envelopes like cables on a modular synth, written as code."

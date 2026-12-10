@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A C-style language only for DSP, from the creator of JUCE."
   - text: "Hear changes instantly in VS Code or your DAW, then export to C++ or WebAssembly."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "A C-family language for sample-level DSP, compiled with LLVM."

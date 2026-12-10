@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A full DAW engine as a JUCE module: tracks, clips, time-stretching and recording."
   - text: "Behind Tracktion's Waveform and hardware like the LMN-3."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "A full timeline engine: tracks, clips, tempo and key curves, plugin hosting, recording and comping."

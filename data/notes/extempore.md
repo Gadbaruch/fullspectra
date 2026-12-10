@@ -18,3 +18,4 @@ For data/listings/extempore.md. Never shown on the site.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `topos` (batch 16): still hold, `peers_checked` updated (Claude).

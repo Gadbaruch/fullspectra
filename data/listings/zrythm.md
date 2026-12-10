@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Chord tools that suggest progressions from a scale, inside a DAW that hosts LV2, VST, AU and CLAP plug-ins."
   - text: "Free and open source, with LFO and envelope automation."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

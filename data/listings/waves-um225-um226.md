@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only upmixer on this shelf: stereo to 5.0 or 5.1."
   - text: "For music and soundtracks in surround."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: spacey
     why: "Turns stereo into surround."

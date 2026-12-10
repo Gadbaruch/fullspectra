@@ -22,7 +22,7 @@ differentiators:
   - text: "Imports presets from most installed plugins into one searchable browser, including a map that groups sounds by how they sound."
   - text: "Layers instruments and effects into patches with key and velocity zones, 32 macros and 41 modulators."
   - text: "Built for live use: set lists, gapless patch changes, crash recovery and retrospective audio and MIDI recording."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Set lists and gapless patch changes for the stage."

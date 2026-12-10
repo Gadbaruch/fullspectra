@@ -23,7 +23,7 @@ differentiators:
   - text: "Turns MIDI, audio or live microphone input into a painting, with the same piece always giving the same base image."
   - text: "Works in reverse: reads a photo or painting as a score and plays it in a composer style."
   - text: "24 painter-inspired styles; optional AI composes music from a text mood or a photo."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: audiovisual
     why: "Music becomes painting and pictures become music."

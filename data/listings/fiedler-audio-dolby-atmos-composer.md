@@ -22,6 +22,7 @@ differentiators:
   - text: "A full Dolby Atmos mixing and rendering setup that runs as plugins in any DAW."
   - text: "Tracks become beds or objects, monitored on speakers or binaurally on headphones."
   - text: "Exports a Dolby Atmos master file for delivery."
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "Dolby Atmos mixing."

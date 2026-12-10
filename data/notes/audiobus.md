@@ -1,0 +1,18 @@
+# Audiobus: curator notes
+
+For data/listings/audiobus.md. Never shown on the site.
+
+## Pending keywords
+- routing / hub → suggest: none (function)
+
+## Missing / to check
+- What the premium subscription unlocks versus the free tier isn't spelled out on the App Store page or audiob.us; check the in-app paywall when possible.
+- Grandfathering of earlier buyers is from Loopy Pro forum posts (search-result text), not an official statement.
+- Ownership: AudioKit's "older apps" page says Audiobus is owned by Space Mushrooms; the App Store seller is Audiobus Pty Ltd. The developers.yaml entry for A Tasty Pixel says Michael Tyson made the original Audiobus.
+- First release: Audiobus 1 launched in December 2012 (widely reported; the site's copyright line starts 2012). Day not confirmed. Medium confidence.
+- Mention dates for MusicRadar, ask.audio and MacStories not seen.
+- Community: no official Audiobus forum or Discord linked from audiob.us; the Loopy Pro forum is listed as unofficial.
+- Famous use: none found.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Plugin hosts: the App Store calls it "the ultimate hub that connects your music apps", and it hosts AUv3 units like AUM, already on the shelf. Facts from audiob.us and the App Store page (read 2026-12-10), plus AudioKit's older-apps page for ownership.

@@ -25,6 +25,7 @@ differentiators:
   - text: "Searches TheoryTab's 80,000+ chord and melody analyses of real songs from inside the app, transposed to your key, as starting points."
   - text: "Runs in the browser and, on the Producer plan, as a VST3/AU plug-in synced to your DAW, with one licence and one project for both."
   - text: "Sold outright ($99 or $149) or by yearly subscription, with the Aria AI assistant as a separate add-on."
+peers_checked: 2026-12-10
 keywords:
   - k: scale-locked
     why: "Every chord and melody note is entered relative to the chosen key and mode."

@@ -17,3 +17,4 @@ For data/listings/nodebeat.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Generative pieces: the App Store text says "Create your own music in a matter of minutes or listen to NodeBeat generate its own", and the site calls it a visual music app. Facts from nodebeat.com, the US App Store page and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).

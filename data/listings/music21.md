@@ -24,7 +24,7 @@ differentiators:
   - text: "Ships a built-in corpus of works, such as Bach chorales, that you can search and analyse without finding files first."
   - text: "Made for musicology research and teaching, with a long User's Guide and tools for post-tonal and lyric analysis."
   - text: "Can draw its results as notation or as graphs, such as pitch histograms and pitch-by-duration plots."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Notes, chords, streams and keys are ready-made objects, so analysis questions take a few lines."

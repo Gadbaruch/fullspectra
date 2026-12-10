@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Streams music continuously as you steer it, like a band you jam with."
   - text: "Comes with Mac apps and an AUv3 plugin."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "Streams music continuously, fast enough to steer while it plays."

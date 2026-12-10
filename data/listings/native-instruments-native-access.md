@@ -22,6 +22,7 @@ differentiators:
   - text: "Installs, activates and updates one maker's catalogue (Native Instruments, plus iZotope and partner products it sells), not plugins in general."
   - text: "A free standalone desktop app that runs outside your DAW and only works while online and signed in to a Native account."
   - text: "Library tab sorts your licences by type, genre and brand, with Repair, Forget and a chosen install folder for each kind of content."
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Install All and an Updates tab fetch and install products and their dependencies for you."

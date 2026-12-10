@@ -34,6 +34,7 @@ differentiators:
   - text: "You choose how strong that modulation is, with a high setting marketed for people with ADHD."
   - text: "Built around work sessions: activity modes such as Deep Work or Learning, plus count-up, countdown and Pomodoro-style timers."
   - text: "Subscription only after the free trial ($14.99 a month or $99.99 a year); there is no free tier."
+peers_checked: 2026-12-10
 tags: [ai]
 industry_use: none found
 risk_label: none

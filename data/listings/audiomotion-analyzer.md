@@ -32,6 +32,7 @@ differentiators:
   - text: "Draws a ready-made spectrum analyzer on a canvas, from LED bars to a radial view, instead of only returning analysis data."
   - text: "Offers ANSI or equal-tempered octave bands, Bark and Mel scales, and A, B, C, D and ITU-R 468 weighting filters."
   - text: "Licensed AGPL-3.0-or-later, a copyleft licence that also covers web apps that use it and are offered to users over a network."
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

@@ -26,7 +26,7 @@ keywords:
   - k: minimal
     why: "One waveform, a meter and a row of tools, with effects and export in simple list menus."
 differentiators:
-  - text: "Runs on iPhone and iPad; of the other editors on this shelf, only Hokusai also has an iPhone and iPad version."
+  - text: "A native iPhone and iPad app; of the other editors on this shelf, only Hokusai also has a native iPhone and iPad app."
   - text: "Hosts any AUv3 effect installed on the device, alongside its own reverb, delay, EQ, dynamics, limiter and ZTX time-stretch and pitch-shift."
   - text: "Records from the built-in or an external mic and from other apps through Audiobus, with no length limit but storage."
   - text: "Its Browser Access lets another computer on the same Wi-Fi play, download and upload files in a web browser."

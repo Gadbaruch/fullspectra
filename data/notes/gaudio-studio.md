@@ -17,3 +17,4 @@ For data/listings/gaudio-studio.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Stem separation: Gaudio calls it an "Online AI Vocal Remover & Stem Splitter". Facts from gaudiolab.com (Gaudio Studio home, Stem Splitter, pricing, app-launch post) and the App Store page; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).

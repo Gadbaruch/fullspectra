@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A ready-made waveform player for the browser: it plays the audio itself and draws an interactive, zoomable waveform."
   - text: "Plugins for regions, spectrograms and recording."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Ready-made waveform player with plugins for regions, markers and spectrograms."

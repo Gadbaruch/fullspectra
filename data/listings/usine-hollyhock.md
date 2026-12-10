@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Patches video, DMX lighting, lasers and sensors alongside audio and MIDI."
   - text: "Design your own control surfaces for live shows."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Patches, racks and a modular layer with 60+ ready-to-play modular racks."

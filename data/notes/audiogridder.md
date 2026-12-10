@@ -16,3 +16,4 @@ For data/listings/audiogridder.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Plug-in hosts: its server "hosts" VST/AU plug-ins and streams them to a client plug-in over the network. Facts from audiogridder.com (home, plugin and server pages), the GitHub repo, search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `audiobus` (batch 16): still hold, `peers_checked` updated (Claude).

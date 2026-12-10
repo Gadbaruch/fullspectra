@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Makes audio playback reliable across browsers, with sprites and spatial panning."
   - text: "Built for web apps and games rather than synthesis."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "One consistent API for playback, sprites, fades and spatial audio."

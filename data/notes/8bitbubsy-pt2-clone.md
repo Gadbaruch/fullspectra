@@ -1,0 +1,17 @@
+# ProTracker 2 clone (pt2-clone): curator notes
+
+For data/listings/8bitbubsy-pt2-clone.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- First release: no first public beta date found (GitHub not reachable here); 2010 is the start of the LICENSE copyright line ("2010-2026"). v1.00 (first stable) is dated 2 Dec 2019 in the changelog.
+- Screenshots are from v1.17 (README); the current v1.94 keeps the same ProTracker layout.
+- Mac build is unsigned: users right-click and Open, then allow it in Privacy & Security (16-bits.org).
+- Mentions: LinuxLinks and Le Bottin titles from search results; pages not read in full. No music-press review found.
+- Demos: no official video; the Wasp tutorials linked from 16-bits.org may be filmed on a real Amiga, not the clone (the commands are the same).
+- Famous use: none found.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Workstations › Trackers (the brief's trackers addendum names ProTracker). Facts from 16-bits.org/pt2.php, the changelog, the GitHub README and LICENSE (raw.githubusercontent.com), read 2026-12-10.

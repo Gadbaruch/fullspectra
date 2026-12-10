@@ -30,6 +30,7 @@ differentiators:
   - text: "Works on MIDI files rather than audio: it reads them into instruments and notes you can edit in Python and write back out as MIDI."
   - text: "Computes piano rolls, chroma and a tempo estimate straight from a MIDI file, as arrays ready for machine learning."
   - text: "Can render a MIDI file to audio itself, with simple sine waves or a soundfont through fluidsynth."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

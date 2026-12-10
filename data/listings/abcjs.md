@@ -22,9 +22,9 @@ added: 2026-12-08
 differentiators:
   - text: "Turns ABC text notation into engraved sheet music on a web page, with options for guitar tablature and chord grids."
   - text: "Plays the notation back in the browser with its own synth and chord accompaniment, and can export MIDI files."
-  - text: "The only library on this shelf built around standard music notation rather than audio processing, playback or MIDI messages."
+  - text: "Built around standard music notation written as ABC text, rather than audio processing, playback or MIDI messages."
   - text: "Can transpose a tune and return new ABC text in another key."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: visual
     why: "Its main output is readable sheet music drawn as SVG."

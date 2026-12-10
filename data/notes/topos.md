@@ -1,0 +1,18 @@
+# Topos: curator notes
+
+For data/listings/topos.md. Never shown on the site.
+
+## Pending keywords
+- algorave → suggest: new
+
+## Missing / to check
+- First release: 2023 from the earliest commits seen and press of the time; exact launch month not confirmed.
+- Last update: from topos.live's Last-Modified header (29 Mar 2024); the GitHub commit history couldn't be read. Re-check if the authors resume work.
+- "Maintenance mode" comes from Raphaël Forment's GitHub profile text (via search result); re-check if it changes.
+- Licence GPL-3.0 per the repo; confirm on the LICENSE file.
+- Image: one frame from the README's animated GIF; it may show an older version of the interface.
+- Demos: only one third-party video found that passes oEmbed; a second (_lPN1H0VP0U) failed.
+- Mentions: none found in music press.
+
+## History
+- 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Live coding (a browser live-coding environment). Facts from the GitHub README, topos.live, search results and YouTube oEmbed.

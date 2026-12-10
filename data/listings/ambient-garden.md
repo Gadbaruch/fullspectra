@@ -31,7 +31,7 @@ differentiators:
   - text: "You explore a 3D landscape in the browser where trees and plants are instruments that join in as you walk past, so the piece is laid out in space, not time."
   - text: "Uses no recorded samples: every sound is synthesised in code, mostly by physical modelling, with all harmony in just intonation."
   - text: "The same sounds were made into a fixed album, A Walk Through the Ambient Garden, and the code for both is published."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

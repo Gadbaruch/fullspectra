@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sound palette that adapts to what you've recorded."
   - text: "Uses human-made samples rather than prompt-based generation."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: playful
     why: "Output frames it around sound exploration and play."

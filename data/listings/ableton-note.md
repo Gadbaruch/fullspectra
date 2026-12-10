@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Ableton's iPhone sketchpad, with Capture turning what you played into loops."
   - text: "Ideas move to Live through Ableton Cloud."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Ideas become clips and scenes in a small Session View."

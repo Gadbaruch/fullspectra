@@ -39,6 +39,7 @@ differentiators:
   - text: "Shows plugins as images on shelves, in a full window, a Sidecar beside the DAW, a Mini panel or a Ring that circles the cursor."
   - text: "Pro adds a remote: browse and load plugins from an iPad or any browser on the same Wi-Fi, plus Stream Deck and SoundFlow control."
   - text: "Doesn't install or update plugins or keep licence keys; it only deletes a plugin when you press Delete, and then to the Trash."
+peers_checked: 2026-12-10
 tags: []
 industry_use: none found
 risk_label: none

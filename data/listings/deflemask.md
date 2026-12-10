@@ -24,6 +24,7 @@ differentiators:
   - text: "Its PareidoLink rooms let several people write one song together live over the internet, across desktop and mobile versions (beta since v2.0, June 2026)."
   - text: "A paid app on every platform ($14.99 on Steam and the Mac App Store, $6.99 on iOS), with the old legacy version kept as a free demo."
   - text: "Switches a song between consoles on the fly, so a NES tune can be ported to the Genesis, and builds playable ROMs for the original machines."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Writes music for the sound chips of the Genesis, Master System, Game Boy, NES, PC Engine, C64, Neo Geo, MSX2 and arcade boards."

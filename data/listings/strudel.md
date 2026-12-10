@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "TidalCycles' pattern language in JavaScript, running in a web page."
   - text: "Built-in samples and synths with nothing to install."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "A browser REPL built for performing: edit a pattern and it changes on the next cycle."

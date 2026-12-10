@@ -23,7 +23,7 @@ differentiators:
   - text: "13 AI models for music stems (up to six, now with guitar and piano), drum kit pieces, film stems and up to six speakers."
   - text: "All processing runs locally on the GPU, with no uploads; results play back from any point in seconds."
   - text: "Works standalone or as an ARA2 plugin inside a DAW, and handles video files as well as audio."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "AI models do the separation."

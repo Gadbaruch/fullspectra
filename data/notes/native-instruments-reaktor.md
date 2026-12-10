@@ -21,3 +21,4 @@ For data/listings/native-instruments-reaktor.md. Never shown on the site.
 - 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page has no free wording; Player page: "Free download". Main link moved to the free edition's page; the paid page kept as its own link.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).

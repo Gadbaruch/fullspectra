@@ -31,7 +31,7 @@ differentiators:
   - text: "Its beat, downbeat, tempo, onset, chord, key and piano-transcription tools run on pretrained neural networks, whose model files carry a non-commercial licence."
   - text: "Each algorithm also ships as a ready-to-run program, such as DBNBeatTracker, with single-file, batch and live-input modes."
   - text: "Includes evaluation code that scores beat, onset, chord, key, tempo and note results against reference annotations."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

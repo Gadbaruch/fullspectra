@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A minimal piano-roll sequencer with microtonal tuning support."
   - text: "Runs as a native app on iOS and Android as well as desktop."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

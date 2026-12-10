@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The most widely used C++ audio framework, for plugins and apps on desktop and mobile."
   - text: "Free under AGPLv3 or for small developers."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "C++ all the way down: audio callbacks, DSP and graphics."

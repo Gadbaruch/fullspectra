@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Each track is a ring on a circle; different ring lengths drift into polymeters."
   - text: "Probability and swing per loop."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: visual
     why: "Each drum track is a ring on a circle, so rhythms are something you see as well as hear."

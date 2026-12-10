@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Steinberg's official VST 3 toolkit, MIT-licensed since 3.8."
   - text: "Includes a validator and test host; no wrapper layer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "The plugin standard's own C++ interfaces, without a framework in between."

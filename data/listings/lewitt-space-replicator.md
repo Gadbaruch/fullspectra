@@ -22,6 +22,7 @@ differentiators:
   - text: "Makes headphones sound like monitors in real rooms, so mixes translate better."
   - text: "Rooms include LEWITT’s studio, a scoring stage, a car, a club and a living room."
   - text: "Headphone compensation and a personalised binaural profile."
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "Puts your headphones in a room."

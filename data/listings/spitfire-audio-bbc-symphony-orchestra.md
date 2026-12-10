@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A full symphony orchestra with a free Discover edition."
   - text: "Projects move between free, Core and Professional editions."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "A full symphony orchestra recorded at Maida Vale Studios."

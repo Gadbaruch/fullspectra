@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Build modules from nodes and the Lyte DSP language, on Mac, iPad and iPhone."
   - text: "Runs as an AUv3 plugin and syncs patches over iCloud."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Patch ready-made modules, or build your own from nodes."

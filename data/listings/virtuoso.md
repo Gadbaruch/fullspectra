@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Seven instruments invented for VR, such as a three-dimensional organ."
   - text: "A looper for layering and sharing what you play."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "Seven instruments designed for VR that you play with your hands around you."

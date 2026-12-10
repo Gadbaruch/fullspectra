@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Layers instruments and MIDI and audio effects into single playable patches."
   - text: "A large preset library and its own synths since version 2."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Layers instruments, MIDI effects and audio effects from many plugins into one patch."

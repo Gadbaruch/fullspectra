@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A library of more than 2,000 Eurorack modules, many official ports of real hardware."
   - text: "Rack Pro adds a plugin version for your DAW."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "A virtual Eurorack: modules in a rack, wired with patch cables."

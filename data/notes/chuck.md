@@ -16,3 +16,4 @@ For data/listings/chuck.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).

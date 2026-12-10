@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Builds a synthetic side signal with filters, so mono-to-stereo folds back to mono cleanly."
   - text: "Adds width without reverb or chorus."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: []
 industry_use: "none found"
 risk_label: none

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Synthesised and sampled drums with a pattern sequencer."
   - text: "Loads samples and REX loops."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hardware-like
     why: "Drum machine workflow with pads and patterns."

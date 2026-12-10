@@ -30,7 +30,7 @@ differentiators:
   - text: "Written in C with no required dependencies, and its detectors work causally with low delay, so they can run inside live audio software."
   - text: "Ships command-line tools (aubioonset, aubiopitch, aubiotrack, aubionotes, aubiocut) that turn a sound file into onsets, pitch, beats or note lists, or slice it."
   - text: "Also comes as Pure Data objects, Vamp plugins and an openFrameworks addon (pd-aubio, vamp-aubio-plugins, ofxAubio), listed on its download page."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

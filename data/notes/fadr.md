@@ -18,3 +18,4 @@ For data/listings/fadr.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Stem separation: the developer's Stems page is titled "Vocal Remover - Free Stem Splitter" and stems are its lead product. Facts from fadr.com (home, stems, stems-plugin, plus, docs, blog) and the App Store page; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).

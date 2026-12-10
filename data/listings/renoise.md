@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
   - text: "One licence, sold directly by Renoise, covers Windows, Mac and Linux."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: glitchy
     why: "A go-to for breakcore, jungle and glitch, with per-note commands for stutters, retriggers and slices."

@@ -18,9 +18,9 @@ last_update: "2021-06"
 last_update_note: "v1.230 new GUI with delay-line display (BPB, Jun 2021); freeware page now offers v1.24, date not stated"
 added: 2026-12-07
 differentiators:
-  - text: "The only free plugin here."
+  - text: "One of the few free plugins here."
   - text: "A chorus-style 'dimension' effect rather than mid/side tricks."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lush
     why: "Chorus-style doubling makes parts wide and thick."

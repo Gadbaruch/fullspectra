@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
   - text: "A built-in synth for making samples from scratch."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

@@ -29,6 +29,7 @@ differentiators:
   - text: "A song is built from stacks of step sequencers (mono, poly, drum, matrix, arpeggiator and chord) that each drive a hosted AU synth."
   - text: "Sequencers have Generate and Evolve controls that write a new pattern or mutate the current one while it plays."
   - text: "Also runs inside Logic as an AU MIDI effect, so its sequencers can play Logic's own instruments."
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Five12 calls it 'modular but structured': sequencer, modulator, CV and audio modules are patched together in stacks."

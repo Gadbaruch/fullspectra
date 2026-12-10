@@ -21,6 +21,7 @@ differentiators:
   - text: "Widens mono sounds up to 200% while staying fully mono-compatible: the widened signal stays in phase when summed."
   - text: "A low bypass keeps the bass centred."
   - text: "Made with Infected Mushroom; free."
+peers_checked: 2026-12-10
 keywords:
   - k: transparent
     why: "Width without phase problems in mono."

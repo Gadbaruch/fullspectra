@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 90-piece orchestra in Abbey Road's Studio One, grouped into ready-to-play ensembles."
   - text: "Later volumes add sections recorded in the same room."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lush
     why: "Full ensembles in Abbey Road Studio One."

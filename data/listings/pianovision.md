@@ -23,7 +23,7 @@ differentiators:
   - text: "Its learning engine splits a piece into snippets to practise, then fades the visual help so you rely on memory."
   - text: "Imports your own MIDI files, and can show scrolling sheet music beside the keyboard."
   - text: "A one-time Basic purchase, with an optional subscription for a catalogue of 10,000+ licensed popular songs."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: educational
     why: "A piano teacher in the headset, with lessons, exercises, chords and scales and per-hand statistics."

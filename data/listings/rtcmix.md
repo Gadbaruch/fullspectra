@@ -32,6 +32,7 @@ differentiators:
   - text: "Scores are scripts in Minc, a C-like language, or in Perl or Python, that call ready-made instruments such as WAVETABLE."
   - text: "The whole engine, scheduler included, embeds in C/C++ apps, in Max and Pd as the rtcmix~ object, and in Unity as uRTcmix."
   - text: "Descends from Paul Lansky's cmix (1985), made real-time at Columbia in 1995."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

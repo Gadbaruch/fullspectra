@@ -29,6 +29,7 @@ differentiators:
   - text: "Manages only Softube's own plug-ins and Flow subscription products, and activates them on iLok without the iLok License Manager."
   - text: "Shows the installed and the newest version of each Softube plug-in side by side, with Uninstall All and Update All actions."
   - text: "Downloaded from a signed-in Softube account page rather than a public link, and needs an iLok account linked to it."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

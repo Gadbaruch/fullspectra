@@ -23,7 +23,7 @@ differentiators:
   - text: "Saves songs in its own format with a tiny playback library for games and demos; the game Gravitus Minus uses it for music and effects."
   - text: "Imports Commodore 64 SID tunes made with Rob Hubbard's player, as well as ProTracker and FastTracker II modules."
   - text: "No new release since version 1.7.6 in July 2019 (Dec 2026)."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Made for C64-, NES- and Amiga-style chip music."

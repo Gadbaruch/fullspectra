@@ -23,7 +23,7 @@ differentiators:
   - text: "Each pad is a full sampler instrument with layers, modulation, slicing in Chop Lab, and Elastique time-stretch and pitch-shift."
   - text: "Has a Scene Mode for looping and launching clips live, next to the linear song arrangement."
   - text: "Records several inputs at once from a USB audio interface, and hosts AUv3 and Inter-App Audio instruments and effects."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hands-on
     why: "Pad performance tools (repeat, roll, swing, scales and chords, macros) and MIDI controller binding."

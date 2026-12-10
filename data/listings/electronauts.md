@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Remix real tracks from a floating stage, with stems as orbs and pads."
   - text: "You remix the included songs rather than write your own."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "You stand inside a stage of floating instruments and visuals in VR."

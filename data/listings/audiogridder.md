@@ -20,6 +20,7 @@ added: 2026-12-09
 differentiators:
   - text: "Runs plug-ins on another computer on the network and streams the audio, MIDI and the plug-in's own window back into the DAW."
   - text: "Each instance in the DAW can connect to a different server, so one project's plug-in load can be spread over several computers."
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "You set up servers, network buffers, channel routing and latency compensation yourself."

@@ -48,7 +48,15 @@ links:
     url: https://github.com/hydrogen-music/hydrogen
   - label: "Manual"
     url: http://hydrogen-music.org/documentation/manual/manual_en.html
-images: []
+images:
+  - src: /images/tools/hydrogen/ui-1.webp
+    alt: "Hydrogen 1.2.1 main window: song editor with patterns, the pattern grid for a GM rock kit, instrument panel and the mixer window"
+    source: "Image: Hydrogen developers"
+    permission: "official site, http://hydrogen-music.org/screenshots/ (main-window.png), downloaded 2026-12-10"
+  - src: /images/tools/hydrogen/ui-2.webp
+    alt: "Hydrogen sample editor: loop points, Rubberband time-stretch and pitch settings and a volume envelope"
+    source: "Image: Hydrogen developers"
+    permission: "official site, http://hydrogen-music.org/screenshots/ (sample-editor.png), downloaded 2026-12-10"
 demos:
   - title: "Tutorial - Hydrogen Drum Machine Tutorial Free Drum Machine for Windows, Mac, and Linux"
     youtube_id: "XfxH3VngRHI"

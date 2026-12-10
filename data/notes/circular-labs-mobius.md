@@ -26,3 +26,4 @@ For data/listings/circular-labs-mobius.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).

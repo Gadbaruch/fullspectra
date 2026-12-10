@@ -24,7 +24,7 @@ differentiators:
   - text: "Learns from your likes and dislikes, and an intensity switch drops some instruments for a calmer stream."
   - text: "Lets you generate, save and share one-minute tracks for personal use, even with a free account."
   - text: "Has had no app update since December 2023, and mubert.com no longer mentions the app."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Every stream is assembled on the fly by Mubert's algorithm from a large sample base, so it never plays a fixed track."

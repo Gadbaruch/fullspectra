@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Processes audio with effect chains, including your own VST3 and AU plugins."
   - text: "Built by Spotify on JUCE for batch and research work."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Chain built-in effects or your own VST3/AU plugins in a few lines of Python."

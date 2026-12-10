@@ -30,7 +30,7 @@ differentiators:
   - text: "Separates electric from acoustic guitar and lead from backing vocals, alongside drums, bass, piano, keys, winds and strings."
   - text: "The same models are sold to record labels, publishers and film studios for sync, remastering and immersive mixes."
   - text: "Runs entirely in the browser, with an API and SDK from the same company for building it into other software."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

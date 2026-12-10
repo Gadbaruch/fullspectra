@@ -30,6 +30,7 @@ differentiators:
   - text: "Fully declarative: you state how each output is computed and the compiler decides the order, with blocks that can return several outputs."
   - text: "Its compiler, Zampogna, is written in JavaScript and outputs C, C++, VST2, MATLAB, JavaScript, D or yaaaeapa code."
   - text: "Made as a research project by Orastron with the University of Udine; the language and compiler were presented at SMC 2022."
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

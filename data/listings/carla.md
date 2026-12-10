@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Free and open source, a key tool in Linux audio."
   - text: "Loads almost every plugin format, with a patchbay; also loads as an LV2 plugin."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

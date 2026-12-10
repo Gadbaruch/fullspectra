@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Multiband spreading from mono that stays mono-compatible."
   - text: "Also rebalances existing stereo images."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lush
     why: "Converts mono to wide stereo."

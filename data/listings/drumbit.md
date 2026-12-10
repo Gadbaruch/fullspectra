@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "The only browser groovebox here: free, with a 16-step grid."
   - text: "Share patterns in the drumbit Club."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: []
 industry_use: none found
 risk_label: none

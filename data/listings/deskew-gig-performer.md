@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "Wire instruments, effects and hardware with virtual cables, then switch songs without gaps."
   - text: "Pro and Essentials editions for bigger and simpler rigs."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Plugins and hardware are connected with virtual wires instead of fixed channel strips."

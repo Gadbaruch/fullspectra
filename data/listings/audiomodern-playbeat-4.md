@@ -25,7 +25,7 @@ differentiators:
   - text: "Runs as a plug-in and as a standalone app on both desktop and iPad: VST3, AU, AAX and standalone on desktop, AUv3 and standalone on iPad, with packs moving between them."
   - text: "Doubles as a MIDI generator: its eight sequencers can drive other plugins or hardware, with a MIDI FX version for Logic and AUv3 MIDI FX on iPad."
   - text: "SMART mode steers new grooves toward the feel and sounds of presets you tag."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Pattern, sound and kit generation is the core of it: press the button and it writes a new beat."

@@ -29,7 +29,7 @@ differentiators:
   - text: "Each letter key or tap fires one sound with its own animated shape, and you can switch colour palettes, each with a matching sound set, on the fly."
   - text: "The only toy on this shelf that runs both in the browser and as an offline iPhone, iPad and Mac app."
   - text: "The app can be played from a MIDI controller or a DAW, such as an OP-Z or Ableton Live, according to its release notes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

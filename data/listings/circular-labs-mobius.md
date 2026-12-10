@@ -32,7 +32,7 @@ differentiators:
   - text: "Free, and loads as a VST3 plug-in inside a DAW on both Windows and macOS."
   - text: "Runs eight synchronised stereo loop tracks in one instance, each with Echoplex-style functions."
   - text: "Its current version, 3.0, is a public beta with an unfinished manual."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

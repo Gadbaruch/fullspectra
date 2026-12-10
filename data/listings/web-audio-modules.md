@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A plugin standard for the web, often called 'VSTs for the web'."
   - text: "Over 40 community plugins; write in JS or compile C/C++."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "A plugin API: audio, MIDI and parameter plumbing for web plugins and hosts."

@@ -14,3 +14,4 @@ For data/listings/mixvibes-remixlive.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Live looping: Mixvibes presents it as a "creative live music app" (looper, sampler, arranger, sequencer, drum machine) built on "a fully synced 8x6 grid of loops". Facts from mixvibes.com, the US App Store page (price, versions, requirements), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).

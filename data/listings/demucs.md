@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Splits a mix into four or six stems with a hybrid Transformer model."
   - text: "Powers several free stem-splitting apps."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "One command splits a mixed track into drums, bass, vocals and other."

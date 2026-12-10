@@ -22,6 +22,7 @@ differentiators:
   - text: "Plays synth, bass, chord and drum sounds from one X–Y pad: across for pitch, up and down for tone, locked to one of 35 scales including Dorian, raga and pelog."
   - text: "Loops are recorded finger gestures in a five-part sequencer rather than recorded audio, and Mix Play swaps in or borrows parts from other loops while playing."
   - text: "App version of Korg's handheld Kaossilator synth; its last update was in November 2020."
+peers_checked: 2026-12-10
 keywords:
   - k: playful
     why: "Stroke, tap or rub the screen to play, with colourful visuals that follow your finger; no musical knowledge needed."

@@ -30,7 +30,7 @@ differentiators:
   - text: "Built on PyTorch, so its transforms run on the GPU and are differentiable inside a model you are training."
   - text: "In a maintenance phase since 2.8: some features were removed in 2.9, and audio and video decoding and encoding moved to the separate TorchCodec library."
   - text: "Ships speech-oriented models and recipes, such as Wav2Vec2 recognition pipelines, CTC forced alignment and Conv-TasNet source separation."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

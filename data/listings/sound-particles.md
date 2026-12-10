@@ -24,7 +24,7 @@ added: 2026-12-07
 differentiators:
   - text: "Spawns thousands of sound particles in 3D and records them with virtual mics."
   - text: "From film post, with output up to 7.1.4."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [ai]
 keywords:
   - k: immersive

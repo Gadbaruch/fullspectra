@@ -16,3 +16,4 @@ For data/listings/algoriddim-neural-mix-pro.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Stem separation: Algoriddim's page is headed "Music Source Separation: Extract beats, instruments, and vocals of any song". Facts from algoriddim.com and the Mac App Store.
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).

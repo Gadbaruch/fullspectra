@@ -29,3 +29,4 @@ For data/listings/patchworld.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-10 audit: re-verified against patchxr.com, Steam, Meta Quest and Pico stores; last update 2026-04 → 2026-11 (Pico v77.4.4, 2 Nov 2026); added price_eur 29.99 (Meta and Pico stores); desktop mode is beta on Windows 10; Meta Quest link updated to its new address; $29.99 on Steam unchanged (Claude)
+- 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).

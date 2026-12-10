@@ -21,3 +21,4 @@ For data/listings/ableton-learning-music.md. Never shown on the site.
 - 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against learningmusic.ableton.com; free in the browser with no sign-up, no dated update shown; no changes (Claude)
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16): still hold, `peers_checked` updated (Claude).

@@ -30,7 +30,7 @@ differentiators:
   - text: "Checks installed AAX, AU, VST and CLAP plugins for updates across 357 vendors, and flags paid upgrades."
   - text: "Keeps third-party licence keys in an encrypted vault on your own computer."
   - text: "Builds a plugin list from a Pro Tools, Logic or Cubase session and compares plugin versions between two computers."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

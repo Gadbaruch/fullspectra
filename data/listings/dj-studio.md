@@ -23,7 +23,7 @@ differentiators:
   - text: "Builds a DJ mix on a timeline instead of decks: every transition is a clip you can move, edit and replay."
   - text: "Orders a playlist by key and tempo automatically and, since v5, starts each transition on a phrase."
   - text: "Exports to audio, video with beat-synced visuals, or an Ableton Live set, and imports old MixMeister mixes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Auto-orders tracks and builds transitions."

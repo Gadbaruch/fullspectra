@@ -22,6 +22,7 @@ differentiators:
   - text: "Touch and gestures shape a web of moving lines and its sound at the same time, across five modes switched by tilting the device or swiping."
   - text: "Has a child lock that hides the interface and menus, and video out for playing it on a projector or monitor."
   - text: "A paid ($1.99) iPhone and iPad app whose last update was in October 2015."
+peers_checked: 2026-12-10
 keywords:
   - k: audiovisual
     why: "Every touch draws and moves a mass of lines while it plays the matching tones."

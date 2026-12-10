@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A beginner-friendly music box with over 300 instruments, rebuilt in Godot."
   - text: "Exports to WAV, MIDI or XM for game soundtracks."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

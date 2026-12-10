@@ -17,3 +17,4 @@ For data/listings/audiokit.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Plugin & app frameworks: the README calls it "an audio synthesis, processing, and analysis platform for iOS, macOS (including Catalyst), and tvOS", a library for building apps. Facts from the AudioKit and Cookbook READMEs, LICENSE and Package.swift (raw.githubusercontent.com) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `lv2` (batch 16): still hold, `peers_checked` updated (Claude).

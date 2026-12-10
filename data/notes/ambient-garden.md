@@ -20,3 +20,4 @@ For data/listings/ambient-garden.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).

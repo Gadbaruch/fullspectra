@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Design your own canvas of loops, one-shots, buttons and faders."
   - text: "Hosts AUv3 instruments and effects, played by touch, MIDI or foot pedal."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Built around recording, layering and launching loops on the fly."

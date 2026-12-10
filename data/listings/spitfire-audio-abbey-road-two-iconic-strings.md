@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A five-player string group from Abbey Road's Studio Two, recorded by Sam Okell."
   - text: "Modern and vintage mixes for pop and band records."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: vintage
     why: "Recorded through Abbey Road Studio Two’s historic signal path, with a vintage mix."

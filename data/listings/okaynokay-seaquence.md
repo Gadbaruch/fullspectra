@@ -22,7 +22,7 @@ differentiators:
   - text: Each synth voice is a swimming creature whose shape and swim pattern come from its own sound and sequence; only the eight nearest the view are heard.
   - text: Runs as an AUv3 instrument in other music apps, following the host's tempo and transport.
   - text: Shared sessions keep their remix history, so you can trace who changed a piece and where it came from.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: playful
     why: "You compose by dropping and editing colourful creatures that swim around a dish."

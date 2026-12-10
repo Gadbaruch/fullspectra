@@ -31,7 +31,7 @@ differentiators:
   - text: "Arranges music as a hierarchy of nested sections; tracks are only rolled out from that structure at the end."
   - text: "Generates phrases and harmonies with rule-based symbolic AI and Factories, not models trained on other people's music."
   - text: "Made for prototyping: you export the finished arrangement to a DAW as a DAWproject file, by drag and drop or as MIDI files for mixing."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

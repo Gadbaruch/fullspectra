@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Windows-only live host with set lists, fast song switching and shared racks."
   - text: "A free Lite version."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Song and set-list management with fast song switching for the stage."

@@ -24,7 +24,7 @@ differentiators:
   - text: "A chat bar can edit the arrangement, write MIDI parts and build custom effect plugins from a plain-language description."
   - text: "Runs only in the browser and only on a paid Premier plan, and can't load VST, AU or AAX plugins."
   - text: "Splits any imported audio into stems and can remove baked-in effects from a clip."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Its core move is generating new parts, takes and loops with Suno's models inside your project."

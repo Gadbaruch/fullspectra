@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Rust framework here, building VST3 and CLAP."
   - text: "In maintenance mode, with a community fork continuing."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "Aims to remove 'unnecessary ceremony' with a simple, stateful plugin API."

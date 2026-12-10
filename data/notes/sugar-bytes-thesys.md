@@ -1,0 +1,18 @@
+# Thesys: curator notes
+
+For data/listings/sugar-bytes-thesys.md. Never shown on the site.
+
+## Pending keywords
+- step sequencer → suggest: none (function, the shelf covers it)
+- randomizer / mutate → suggest: generative? (not central enough; left out)
+
+## Missing / to check
+- First release: MusicRadar's review is dated 12 Oct 2009; no Sugar Bytes launch date found, so year only (medium).
+- Desktop release date of 1.7.3 not shown on sugar-bytes.de ("What's new" lists versions without dates); last_update uses the iPad version date.
+- Euro price not seen (the site showed $99 from this session); SOS 2013 quoted €99 / $129.
+- Equipboard: not checked (host not reachable).
+- Reddit, Instagram and TikTok: nothing searched beyond the official accounts linked from the site.
+- Used by: one source (SOS interview, Dec 2011), so "used by notable artists"; no newer sourced use found.
+
+## History
+- 2026-12-09 created and published by agent (batch 16, thin shelves), requested by Gad; filed under MIDI tools: Sugar Bytes calls it a "Pitch Sequencer" with "vast MIDI out capabilities" and a "32-step MIDI Sequencer". Facts from sugar-bytes.de/thesys and the App Store page (read 2026-12-09); used_by from the SOS Alex da Kid interview (read).

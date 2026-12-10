@@ -17,3 +17,4 @@ For data/listings/photondsp-3d-wideengine.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue; filed under Stereo imaging: developer page title "Five-Band Stereo Imager VST3 for Windows" and description of shaping stereo width by frequency.
 - 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `nathan-blair-halo-3d-pan` (batch 16): still hold, `peers_checked` updated (Claude).

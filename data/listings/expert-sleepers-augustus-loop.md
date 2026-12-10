@@ -23,7 +23,7 @@ differentiators:
   - text: "An FX Loop setup lets you put any other plugin inside the delay's feedback path."
   - text: "Its interface and its MIDI and OSC control are fully scriptable, and scripts can drive several synced instances from one pedalboard."
   - text: "Sends MIDI clock so other apps can follow the loop, and can set the loop length from the host's tempo."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Tap-record a phrase, then overdub, multiply, fade and clear loops in a performance."

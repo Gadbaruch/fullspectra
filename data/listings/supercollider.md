@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A real-time audio server plus its own language and editor."
   - text: "Its server sits under TidalCycles, Sonic Pi and others."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Build synths from unit generators and control the audio server directly."

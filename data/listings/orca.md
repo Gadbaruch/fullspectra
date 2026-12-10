@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Every letter on a grid is an operator, forming sequencers you rewire while they run."
   - text: "Makes no sound itself: it sends MIDI, OSC or UDP; runs even on Android and norns."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: experimental
     why: "An esoteric programming language: sequencers are built from letters on a grid."

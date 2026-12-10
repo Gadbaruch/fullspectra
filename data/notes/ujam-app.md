@@ -17,3 +17,4 @@ For data/listings/ujam-app.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 12A, replacement for UA Connect), requested by Gad; filed under Plugin managers: UJAM calls it "a quick and easy way for you to install, authorize, and update all existing and new plug-ins". Facts from www.ujam.com/app/ and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16): still hold, `peers_checked` updated (Claude).

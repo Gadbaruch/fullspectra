@@ -32,6 +32,7 @@ differentiators:
   - text: "Online races of up to six players, with VR and flat-screen players in the same race, plus four-player local split-screen."
   - text: "Plays thousands of community-made custom songs (4,500+) alongside 46 licensed rock and metal tracks and paid song packs."
   - text: "Also playable without a headset, with a gamepad on a flat screen."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

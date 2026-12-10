@@ -34,6 +34,7 @@ differentiators:
   - text: "Sends node and keyboard notes as MIDI, each generator on its own channel, and streams audio to other apps through Audiobus."
   - text: "Free on iOS, with nodes that can be frozen into fixed beats or left to roam."
   - text: "No update since March 2021 (Dec 2026)."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

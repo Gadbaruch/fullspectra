@@ -24,7 +24,7 @@ differentiators:
   - text: "Does one job: estimates the pitch of a single voice or instrument with a neural network that reads the raw waveform."
   - text: "Offers five model sizes, from tiny to full, so you can trade accuracy for speed."
   - text: "Gives a confidence value for every 10 ms frame alongside the frequency, and can save the network's activation matrix as data or a plot."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Point it at a WAV file or folder and it writes a pitch curve with no settings needed."

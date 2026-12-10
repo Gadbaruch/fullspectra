@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Musical building blocks over Web Audio: synths, a tempo-aware transport and sequences."
   - text: "Behind Chrome Music Lab and many web music toys."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Synths, samplers, effects and a musical transport instead of raw audio nodes."

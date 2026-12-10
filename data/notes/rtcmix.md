@@ -17,3 +17,4 @@ For data/listings/rtcmix.md. Never shown on the site.
 - 2026-12-09 images added (third-party YouTube frame of RTcmixShell from Neil Thornock's video) (Claude).
 - 2026-12-09 independent video demo(s) added: Neil Thornock (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).

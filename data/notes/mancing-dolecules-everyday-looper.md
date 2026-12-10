@@ -1,0 +1,19 @@
+# Everyday Looper: curator notes
+
+For data/listings/mancing-dolecules-everyday-looper.md. Never shown on the site.
+
+## Pending keywords
+- video recording → suggest: none (function)
+
+## Missing / to check
+- Replaces AudioKit's L7 for this shelf: audiokitpro.com/l7/ is gone, AudioKit lists its looper under retired apps, and L7's last App Store update was in Oct 2020.
+- everydaylooper.com isn't on the allowed host list, so the developer site wasn't read; facts come from the App Store page (read 2026-12-10).
+- All demos show the original Everyday Looper (2009–2013 era, plus a 2021 tutorial), not the rebuilt 2.x app; replace them when videos of the new version appear.
+- First release: the developer says the first Everyday Looper launched in 2009; the rebuilt app (a new App Store entry) is version 2.0 from 12 Aug 2026. The original app's US App Store page now returns 404.
+- Last update: the App Store lists 2.1.2 as "Nov 23" without a year, after 2.0 on "Aug 12"; taken as 2026 because the App Store copyright reads 2026.
+- Lifetime plan: three lifetime prices are listed ($14.99, $19.99, $29.99); which one a buyer sees isn't explained.
+- Mentions: 2011 coverage of the original app by AppAdvice and The Mac Observer turned up in search, but both hosts are blocked, so they weren't read or listed.
+- Famous use: none found.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad, replacing AudioKit L7 (retired); filed under Live looping: an eight-track touch looper like Quantiloop and Loopy Pro on the shelf. Facts from the App Store page (read 2026-12-10).

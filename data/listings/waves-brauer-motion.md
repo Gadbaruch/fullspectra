@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A circular auto-panner for 3D-like spherical motion, designed with Michael Brauer."
   - text: "Two panners with sync and modulation."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: spacey
     why: "Circular, 3D-like movement."

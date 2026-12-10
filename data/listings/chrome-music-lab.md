@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Browser experiments that make music ideas visible, from spectrograms to Song Maker."
   - text: "For kids and classrooms."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: educational
     why: "Made to teach music through hands-on experiments; widely used by teachers."

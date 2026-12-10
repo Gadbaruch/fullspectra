@@ -18,3 +18,4 @@ For data/listings/sapf.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Audio languages: the README calls it "an interpreter for a language for creating and transforming sound".
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).

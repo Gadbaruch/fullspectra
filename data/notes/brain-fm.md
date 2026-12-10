@@ -18,3 +18,4 @@ For data/listings/brain-fm.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Generative pieces as an endless, self-playing music stream (see judgement call). Facts from brain.fm (home, pricing, science, about, download) and the US App Store page; demos checked with YouTube oEmbed; 1 official store image.
 - 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).

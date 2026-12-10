@@ -31,7 +31,7 @@ differentiators:
   - text: "Functions keep their own state in mem variables, so each call of a filter or oscillator is an independent instance."
   - text: "Turns equations into lookup tables and short WAV files into wavetables at compile time."
   - text: "Its developer writes the DSP of the Vult VCV Rack and Eurorack modules in it, and ships templates for Pure Data externals and the Teensy Audio Library."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

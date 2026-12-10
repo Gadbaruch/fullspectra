@@ -32,6 +32,7 @@ differentiators:
   - text: "Imports your own samples and records whole sessions or single signals; setups are shared with others by a share code."
   - text: "Its audio layer is published on GitHub so people can code their own modules."
   - text: "PC VR only through SteamVR, still in Early Access, with no developer update since November 2021 (Dec 2026)."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

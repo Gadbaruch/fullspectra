@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Composes on its own once you stop touching the screen."
   - text: "Each tap plays a note with a spreading circle that repeats and fades, so you seed the piece by touch."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "When left idle it keeps making new music and visuals, never the same twice."

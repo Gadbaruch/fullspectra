@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Hundreds of analysis algorithms plus pretrained models for mood and genre."
   - text: "C++ with Python bindings, and runs in the browser via Essentia.js."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: detailed
     why: "A large set of algorithms for spectral, rhythmic, tonal and high-level music descriptors."

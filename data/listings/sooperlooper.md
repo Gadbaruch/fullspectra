@@ -34,7 +34,7 @@ differentiators:
   - text: "Runs on Linux, and its source code is published under the GPL."
   - text: "Its looping engine runs separately from the window and takes OSC commands, so it can run headless from MIDI pedals or be controlled from another computer."
   - text: "Its loop functions follow the Echoplex Digital Pro hardware looper: overdub, multiply, insert, replace, substitute and reverse."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

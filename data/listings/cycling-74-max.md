@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Jitter for video and Gen for low-level DSP alongside audio and MIDI."
   - text: "Max for Live runs the same patches inside Ableton Live."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Objects for oscillators, signal math and data, plus Gen for sample-level code."

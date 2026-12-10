@@ -22,6 +22,7 @@ differentiators:
   - text: "Writes only for the NES/Famicom: the 2A03 chip plus the VRC6, VRC7, MMC5, FDS, N163 and Sunsoft 5B expansion chips."
   - text: "Exports NSF, NSF 2.0 and NSFe files that play in NES music players and on real hardware, plus a WAV per channel."
   - text: "A maintained fork of 0CC-FamiTracker (itself derived from FamiTracker) that adds OPLL-as-VRC7, new effect commands and full text import and export."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Made for NES/Famicom music, within the real chip's channel and sound limits."

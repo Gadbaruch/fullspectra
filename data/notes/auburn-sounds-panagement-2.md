@@ -13,3 +13,4 @@ For data/listings/auburn-sounds-panagement-2.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `nathan-blair-halo-3d-pan` (batch 16): still hold, `peers_checked` updated (Claude).

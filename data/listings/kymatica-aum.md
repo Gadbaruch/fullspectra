@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only iPad-only host on this shelf, for AUv3 instruments and effects."
   - text: "A mixer-style hub with Ableton Link sync and multitrack recording."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Route anything to anywhere with busses, sends and multichannel interfaces."

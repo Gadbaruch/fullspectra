@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "One of the oldest sound languages still in use, with 1,500+ building blocks."
   - text: "Runs on phones and embedded boards as well as desktops."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Instruments are written opcode by opcode, down to individual samples if needed."

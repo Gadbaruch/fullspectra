@@ -1,0 +1,20 @@
+# HALO 3D Pan: curator notes
+
+For data/listings/nathan-blair-halo-3d-pan.md. Never shown on the site.
+
+## Pending keywords
+- binaural / 3D panning → suggest: immersive (used)
+- headphones → suggest: none (function, not a Feel)
+
+## Missing / to check
+- Research limits: both Gumroad product pages (free and Pro) and the developer's Gumroad profile were read on 2026-12-10. Bedroom Producers Blog, Gearnews and KVR could not be opened from this session; mention text comes from search results.
+- first_release: from the Bedroom Producers Blog release post (15 Apr 2025); no version 1.0 date found on Gumroad (medium confidence).
+- last_update: the Gumroad page says "Update 2026: Halo 3D Pan Pro is out now" and lists 2.2 as the latest version, without a month.
+- Demos: only 3 found and oEmbed-checked (2026-12-10); no official developer video found (the Gumroad page embeds a video file, not YouTube). Aim was 4.
+- Famous use: the developer page claims a spot in Andrew Huang's "Top 10 Plugins of 2025"; the video wasn't found in search. Check and add if confirmed (it's a recommendation list, not production use).
+- Developer site: none beyond Gumroad; support by email.
+- Formats: "Standalone" applies to Pro on macOS only (noted in platforms_note).
+
+## History
+- 2026-12-10 created and published by agent (batch 16C), requested by Gad (sent the product link); filed under Stereo imaging: the developer calls it "a binaural panning plugin" for placing sound in 3D on headphones (the shelf covers stereo placement; binaural panners Panagement 2 and others already sit here)
+- 2026-12-10 3 demos added after YouTube oEmbed checks; 2 official interface images from the Gumroad product pages

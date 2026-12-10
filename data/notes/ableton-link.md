@@ -18,3 +18,4 @@ For data/listings/ableton-link.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against ableton.com/link and GitHub releases; latest Link-5.0b3 (26 Nov 2026), stable 4.1.1; no changes (Claude)
+- 2026-12-10 differentiators re-checked against new shelf peer `lv2` (batch 16): still hold, `peers_checked` updated (Claude).

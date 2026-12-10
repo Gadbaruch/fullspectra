@@ -27,6 +27,7 @@ differentiators:
   - text: "22 electric, fretless and upright basses in one instrument, played fingerstyle, with a pick or slapped; any electric bass can be switched to fretless or 5 or 6 strings."
   - text: "More than 1,500 built-in MIDI bass patterns, filtered by genre, song section, length and time signature."
   - text: "A free CS edition with one bass, the '60s P-Bass; the other basses can be added one at a time."
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "IK aims for real bass behaviour, modelling player, strings and electronics."

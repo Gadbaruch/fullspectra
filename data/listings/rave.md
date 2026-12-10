@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Learns a timbre from your recordings and turns any incoming sound into it, live."
   - text: "Runs in Max, Pure Data, DAWs and small embedded boards."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "Variational autoencoder built to stream audio live, fast enough for performance."

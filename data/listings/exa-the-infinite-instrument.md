@@ -23,7 +23,7 @@ differentiators:
   - text: "Records the motions as well as the notes of each loop, and replays them with a robot performer, so a song becomes a virtual band you can watch."
   - text: "Sends up to 64 channels of live MIDI to other music software and exports loops and songs as WAV."
   - text: "No developer update since its 2020 full release (Dec 2026)."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "A room-scale VR space where instruments surround you and you hit them with mallets and bows."

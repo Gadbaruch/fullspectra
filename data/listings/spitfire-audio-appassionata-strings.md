@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Recorded for soaring legato melodies with Spitfire's 'Impulse Legato'."
   - text: "A medium 8-6-6-6-4 band for melodic film scoring."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lush
     why: "Flowing, vibrato-rich melodic legatos."

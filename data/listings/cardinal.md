@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "VCV Rack's engine as a conventional free plugin, including a browser version."
   - text: "1,382 modules built in and no external ones, so a project opens the same everywhere."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "A full Eurorack-style rack, built from VCV Rack, running as a plugin."

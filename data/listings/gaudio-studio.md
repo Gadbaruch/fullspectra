@@ -22,7 +22,7 @@ differentiators:
   - text: "Sold by the minute of audio in prepaid packs after a 20-minute trial, with no subscription."
   - text: "You choose which stems to extract, and each split is charged by file length times the number of stems picked."
   - text: "Splits five named stems (vocals, drums, bass, electric guitar and piano) plus the rest, and also removes background noise from speech in audio and video."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [ai]
 keywords:
   - k: automatic

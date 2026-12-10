@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Composes generative music that never repeats exactly."
   - text: "The continuation of SSEYO Koan; also runs as a plugin."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Composes music live from rules, templates and chance; the developers' Koan is where the term generative music comes from."

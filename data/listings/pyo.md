@@ -32,6 +32,7 @@ differentiators:
   - text: "Synthesises and processes audio in real time from Python, with oscillators, filters, delays and granulators you patch together and change while they play."
   - text: "Sends and receives OSC and MIDI, so scripts can be played and controlled live from other software and controllers."
   - text: "Its engine can be embedded in Pure Data and powers other apps, such as Cecilia 5, Soundgrain and the PsychoPy experiment builder."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

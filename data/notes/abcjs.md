@@ -16,3 +16,5 @@ For data/listings/abcjs.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad, as the replacement for the sunsetting Superpowered Web Audio SDK; filed under Web audio libraries: the README calls it a "Javascript library for rendering standard music notation in a browser" that can also "generate MIDI files or play them directly in your browser".
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiator reworded after VexFlow joined the shelf (it also renders notation): no longer "the only" notation library (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

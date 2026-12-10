@@ -23,7 +23,7 @@ differentiators:
   - text: "A Forth-like postfix language where sound and control events are lazy, possibly infinite sequences."
   - text: "Borrows APL's automatic mapping, scanning and reduction, so a short line can work on whole sequences without loops."
   - text: "The only language on this shelf whose official build runs on macOS only, as an unsigned command-line interpreter."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "You build sound from oscillators, filters and sequences in code, word by word."

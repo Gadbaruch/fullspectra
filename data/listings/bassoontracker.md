@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Runs in the browser with no install, built around Amiga MOD and FastTracker XM files."
   - text: "Browse thousands of songs from the Mod Archive."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

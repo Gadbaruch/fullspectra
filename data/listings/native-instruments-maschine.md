@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built to be played from NI's Maschine controllers."
   - text: "Includes Massive, Monark and Reaktor Prism, with stem separation for sampling."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: hardware-like
     why: "Built around 16 pads, groups and patterns like an MPC-style beat machine."

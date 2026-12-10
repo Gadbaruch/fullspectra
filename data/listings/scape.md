@@ -31,7 +31,7 @@ differentiators:
   - text: "You build a scene from background textures and coloured shapes, each a musical element that reacts to the others and shifts mood with them."
   - text: "Comes with 15 scapes by Eno and Chilvers, and saves yours to a gallery and playlists you can share by email."
   - text: "Runs on iPad only, and has had no update since October 2017."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

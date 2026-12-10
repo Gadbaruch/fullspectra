@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Three widening styles modelled on the Eventide H3000 and AMS DMX 15-80S."
   - text: "A Focus knob keeps lows and mids in the centre."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: lush
     why: "Micro pitch shift plus time-varying delay for thick, wide doubles."

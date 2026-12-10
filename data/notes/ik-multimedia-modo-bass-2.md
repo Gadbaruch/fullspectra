@@ -20,3 +20,4 @@ For data/listings/ik-multimedia-modo-bass-2.md. Never shown on the site.
 - 2026-12-09 free edition: url and first link go to the MODO BASS 2 CS page, where 'Free download' is shown.
 - 2026-12-09 differentiators re-checked against new shelf peers `aas-strum-gs-2`, `ample-guitar-m`, `audio-modeling-swam-solo-strings`, `orchestral-tools-berlin-strings`, `orchestral-tools-lyra` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).

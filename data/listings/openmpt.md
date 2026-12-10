@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A Windows tracker based on ModPlug, with VST hosting and ASIO."
   - text: "Edits Impulse, FastTracker and ProTracker formats."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

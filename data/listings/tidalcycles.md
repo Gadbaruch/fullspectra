@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Haskell pattern language much of the algorave scene grew up on."
   - text: "The model Strudel and other 'Uzu' languages copy."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Patterns are rewritten mid-performance; a staple of algorave sets."

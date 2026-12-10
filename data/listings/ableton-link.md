@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Keeps apps and devices in time over a local network, and since 2026 shares audio."
   - text: "Built into Live and hundreds of apps; not a plugin framework."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "Keeps beat, tempo and phase in sync across a network as you play."

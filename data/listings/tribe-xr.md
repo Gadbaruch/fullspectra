@@ -23,7 +23,7 @@ differentiators:
   - text: "Runs daily live workshops with instructors, and lessons from the Pete Tong DJ Academy and pointblank Music School."
   - text: "Sold as a membership (monthly, yearly or lifetime) that also unlocks a desktop version for Windows and Mac."
   - text: "You mix your own music, loaded from Dropbox or streamed from Beatport, TIDAL, SoundCloud Go+ and Monstercat."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: educational
     why: "Built around guided lessons and live workshops for learning to DJ, from first steps to club gear."

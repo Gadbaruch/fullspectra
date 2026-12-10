@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Time is part of the code: you say exactly when things happen."
   - text: "Runs in the browser, Unity and TouchDesigner."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "'Strongly-timed': code says exactly when each sample-accurate event happens."

@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Writes a full song in one quick pass with latent diffusion."
   - text: "Style from words or a reference clip; weights Apache-2.0, VAE under Stability's licence."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Generates whole songs, vocals and accompaniment, from lyrics plus a text or audio style prompt."

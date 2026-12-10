@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Plays Logic's instruments and effects live, organised as concerts of patches."
   - text: "Mac only and low-priced, with backing tracks."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Turns a Mac into a live rig of instruments and effects, with set lists and patches."

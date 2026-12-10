@@ -22,6 +22,7 @@ differentiators:
   - text: "Five bands, each with its own pan, Haas delay and detune, and a switch to process the whole band or only its Side signal."
   - text: "An Advanced Spatial section mixes asymmetric harmonics, comb filtering, micro reflections and phase decorrelation from four simple controls."
   - text: "The only Windows-only tool on this shelf: a 64-bit VST3 with no macOS, AU or AAX build."
+peers_checked: 2026-12-10
 keywords:
   - k: spacey
     why: "Built to push sounds wide, from mono to a full stereo spread."

@@ -17,3 +17,4 @@ For data/listings/ciaramella.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Audio languages: ciaramella.dev calls it "a declarative language for audio DSP". Facts from ciaramella.dev, the Orastron blog post and about page, and the npm registry; demo checked with YouTube oEmbed; no images (code tool).
+- 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).

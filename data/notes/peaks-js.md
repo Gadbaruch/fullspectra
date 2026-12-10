@@ -16,3 +16,4 @@ For data/listings/peaks-js.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Web audio libraries: the README calls it "a client-side JavaScript component to display and interact with audio waveforms in the browser".
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

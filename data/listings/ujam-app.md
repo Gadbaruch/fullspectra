@@ -29,6 +29,7 @@ differentiators:
   - text: "Starts free, time-limited trials of any UJAM plug-in from the app, counts the days left, and activates a plug-in in place once it's bought."
   - text: "Manages only UJAM's own plug-ins, and some of them, such as Usynth and Virtual Pianist, need it installed to run."
   - text: "Can update every installed UJAM plug-in at once from an Updates filter, and uninstall them as well."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

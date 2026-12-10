@@ -21,7 +21,7 @@ differentiators:
   - text: "A looper plugin modelled on pedal loopers and tape loops: up to 10 minutes of stereo audio, synced or free."
   - text: "Play and record heads move independently, each from -4x to +4x, so you can overdub forwards while playing backwards."
   - text: "Four sectors, plus tape saturation, filters and chorus in the feedback path so loops age with every pass."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Built around recording and overdubbing loops."

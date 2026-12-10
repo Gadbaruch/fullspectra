@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Free and open source, with CLAP and LV2 support on Linux."
   - text: "Patch plugins, MIDI and audio as nodes in a graph."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

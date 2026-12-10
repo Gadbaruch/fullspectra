@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Writes an editable melody-and-chord plan first, then renders the song."
   - text: "Free for individual creators, including selling results, but companies need a commercial licence for the weights."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Full songs with vocals and accompaniment from lyrics and a style prompt."

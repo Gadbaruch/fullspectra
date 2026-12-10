@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Mixes a tracker grid with graphical editing of notes and effects."
   - text: "Built-in Pure Data and a modular mixer; pay-what-you-choose."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

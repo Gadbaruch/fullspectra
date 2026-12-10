@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A maintained fork of FoxDot for live coding in Python."
   - text: "Can drive REAPER, Ableton Live and MIDI gear as well as SuperCollider."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Players are started, changed and stopped from code during a performance."

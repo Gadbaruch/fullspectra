@@ -24,6 +24,7 @@ differentiators:
   - text: "Written to run on low-end machines: its stated minimum is a Raspberry Pi 4 or a 15-year-old dual-core laptop with 1 GB of RAM."
   - text: "Each mixer channel is a plugin you pick per track send, with a routing matrix for sidechains."
   - text: "No new release since 24.02.2 in January 2024."
+peers_checked: 2026-12-10
 keywords:
   - k: lightweight
     why: "Designed and tested for a Raspberry Pi 4 and old laptops, including heavy synth patches with many unison voices."

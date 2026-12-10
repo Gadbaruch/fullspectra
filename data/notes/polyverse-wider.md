@@ -12,3 +12,4 @@ For data/listings/polyverse-wider.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Stereo imaging: a mono-compatible widener.
 - 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `nathan-blair-halo-3d-pan` (batch 16): still hold, `peers_checked` updated (Claude).

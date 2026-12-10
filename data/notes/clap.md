@@ -16,3 +16,4 @@ For data/listings/clap.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 15A); filed under Plugin & app frameworks: it's the code developers build plugins and hosts against, like the VST3 SDK. Facts from cleveraudio.org (home, story, hosts and plug-ins, news), the free-audio/clap README, ChangeLog, LICENSE and git tags, and MusicRadar; demos checked with YouTube oEmbed; no images.
+- 2026-12-10 differentiators re-checked against new shelf peer `lv2` (batch 16): still hold, `peers_checked` updated (Claude).

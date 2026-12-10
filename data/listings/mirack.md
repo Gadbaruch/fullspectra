@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Eurorack-style rack tuned to run big patches on iPad and iPhone."
   - text: "Runs as an AUv3, with 700+ modules included."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "A Eurorack-style rack with 700+ included modules."

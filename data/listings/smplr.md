@@ -31,6 +31,7 @@ differentiators:
   - text: "Loads samples from public online repositories when an instrument starts, so an app needs no sample files of its own."
   - text: "Reads SoundFont2 (.sf2) files and SFZ-style presets directly in the browser."
   - text: "Includes a sequencer with tracks, patterns and a song mode, and renders offline to a WAV file."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

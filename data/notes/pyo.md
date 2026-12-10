@@ -15,3 +15,4 @@ For data/listings/pyo.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Audio & analysis libraries: README calls it "a Python module written in C to facilitate the creation of digital signal processing scripts". Facts from the GitHub repo (via raw) and PyPI.
+- 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).

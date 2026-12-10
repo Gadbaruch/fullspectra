@@ -5446,3 +5446,148 @@ benji-kay:
   about: "Independent developer"
   checked: false
   source: https://okaybenji.itch.io/
+
+ina-grm:
+  name: INA GRM
+  site: https://grm.tools/
+  kind: research
+  about: "Research and development team of INA grm, the electroacoustic music group of France's Institut national de l'audiovisuel; makes the GRM Tools plugins and Atelier."
+  checked: false
+  source: https://grm.tools/en/atelier.html
+
+nathan-blair:
+  name: Nathan Blair
+  site: https://nthn.gumroad.com/
+  kind: indie
+  about: "Plugin maker selling on Gumroad as nthn: HALO 3D Pan, Dawn Detune, Inverter, the Karp synthesizer and Max for Live devices."
+  checked: false
+  source: https://nthn.gumroad.com/
+
+dave-yarwood-and-contributors:
+  name: Dave Yarwood and contributors
+  site: https://alda.io/
+  kind: open-source
+  about: "Alda, a text-based music programming language started by Dave Yarwood."
+  checked: false
+  source: https://alda.io/
+
+savonet-team:
+  name: Savonet team
+  site: https://www.liquidsoap.info/
+  kind: open-source
+  about: "Liquidsoap, a scripting language for audio and video streaming."
+  checked: false
+  source: https://www.liquidsoap.info/
+
+lv2-developers-david-robillard-and-contributors:
+  name: LV2 developers (David Robillard and contributors)
+  site: https://lv2plug.in/
+  kind: open-source
+  about: "The open LV2 plugin standard, maintained by David Robillard with contributors."
+  checked: false
+  source: https://lv2plug.in/
+
+vexflow-contributors:
+  name: VexFlow contributors
+  site: https://www.vexflow.com/
+  kind: open-source
+  about: "VexFlow, a JavaScript library for rendering music notation and guitar tablature."
+  checked: false
+  source: https://www.vexflow.com/
+
+ole-martin-bj-rndalen-and-contributors:
+  name: Ole Martin Bjørndalen and contributors
+  site: https://mido.readthedocs.io/
+  kind: open-source
+  about: "Mido, a Python library for MIDI messages, ports and files."
+  checked: false
+  source: https://mido.readthedocs.io/
+
+funaudiollm-alibaba-tongyi-lab:
+  name: FunAudioLLM (Alibaba Tongyi Lab)
+  site: https://github.com/FunAudioLLM
+  kind: research
+  about: "Alibaba's open-source speech and audio model group, publisher of InspireMusic."
+  checked: false
+  source: https://github.com/FunAudioLLM/InspireMusic
+
+movemusic-llc:
+  name: MoveMusic LLC
+  site: https://www.meta.com/experiences/movemusic-control/6071412846205047/
+  kind: indie
+  about: "Makes MoveMusic Control, a VR MIDI controller for Meta Quest."
+  checked: false
+  source: https://www.meta.com/experiences/movemusic-control/6071412846205047/
+
+zachary-aghaizu:
+  name: Zachary Aghaizu
+  site: https://www.zacharyaghaizu.com
+  kind: indie
+  about: "Musician and developer of BOCLAA, an AR and VR music app."
+  checked: false
+  source: https://apps.apple.com/us/developer/zachary-aghaizu/id1531359377
+
+zack-urlocker:
+  name: Zack Urlocker
+  site: https://www.mzurlocker.com/zudio
+  kind: indie
+  about: "Developer of Zudio, a generative music app for iPhone, iPad and Mac."
+  checked: false
+  source: https://apps.apple.com/us/app/zudio-music/id6762574335
+
+goldwave-inc:
+  name: GoldWave Inc.
+  site: https://www.goldwave.com/
+  kind: company
+  about: "Small Canadian company near St. John's, Newfoundland; makes GoldWave and the VideoMeld video editor."
+  checked: false
+  source: https://www.goldwave.com/about.php
+
+plugin-alliance:
+  name: Plugin Alliance
+  site: https://www.plugin-alliance.com/
+  kind: company
+  about: "Plugin store and subscription for Brainworx and partner brands; part of the RCKFRC group with Manley, Apogee and Brainworx."
+  checked: false
+  source: https://www.plugin-alliance.com/
+
+stemroller:
+  name: StemRoller
+  site: https://www.stemroller.com/
+  kind: open-source
+  about: "Open-source project credited to 'StemRoller Developers'; a desktop front end for Meta's Demucs models."
+  checked: false
+  source: https://www.stemroller.com/
+
+audiobus:
+  name: Audiobus
+  site: https://audiob.us/
+  kind: company
+  about: "Audiobus Pty Ltd, the App Store seller of Audiobus."
+  checked: false
+  source: https://apps.apple.com/us/app/audiobus-3/id1129130361
+
+lost-robot:
+  name: Lost Robot
+  site: https://septabee.nekoweb.org/
+  kind: indie
+  about: "Developer and musician who built Septabee."
+  checked: false
+  source: https://septabee.nekoweb.org/
+
+mominstruments:
+  name: MoMinstruments
+  site: http://www.mominstruments.com/
+  kind: indie
+  about: "Oliver Greschke's label (App Store seller: Oliver Greschke, DE); makes Elastic Drums and the other Elastic apps."
+  checked: false
+  source: https://apps.apple.com/us/app/elastic-drums/id817419955
+
+mancing-dolecules:
+  name: Mancing Dolecules
+  site: https://everydaylooper.com
+  kind: indie
+  about: "App Store developer of Everyday Looper; the seller is Raphael Alexandre."
+  checked: false
+  source: https://apps.apple.com/us/app/everyday-looper-loop-station/id6746701451
+

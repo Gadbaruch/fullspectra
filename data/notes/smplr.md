@@ -17,3 +17,4 @@ For data/listings/smplr.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Web audio libraries: README calls it "a collection of sampled instruments for Web Audio API ready to be used with no setup required". Facts from the repo (via raw) and the npm registry.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

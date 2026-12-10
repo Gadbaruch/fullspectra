@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Music theory rather than audio: chord, scale, interval and voicing helpers for building apps."
   - text: "JavaScript and TypeScript."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "Notes, intervals, chords, scales, keys, voicings and progressions as simple functions."

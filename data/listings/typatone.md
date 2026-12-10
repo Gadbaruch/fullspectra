@@ -29,7 +29,7 @@ differentiators:
   - text: "You play it by writing: each letter is a note chosen from English letter frequencies, so a sentence, essay or poem becomes a melody."
   - text: "Six moods change the speed, filter and colour of every letter's note, and text can be pasted in from other apps."
   - text: "Finished pieces can be shared as messages and downloaded as audio, the download being a paid extra."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

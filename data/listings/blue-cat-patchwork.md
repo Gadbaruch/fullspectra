@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Builds serial and parallel plugin chains with macros, standalone or inside a DAW."
   - text: "Loads VST or AU plugins in hosts that don't support them, such as Pro Tools."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Up to 16 parallel chains of plugins with pre and post slots."

@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Readable functions for sending and receiving MIDI in the browser."
   - text: "Also works in Node.js."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: high-level
     why: "playNote, sendPitchBend and event listeners instead of raw MIDI bytes."

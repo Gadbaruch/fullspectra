@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The same expression drives an audio signal and a shader."
   - text: "Runs on its own page or inside the Estuary collaborative platform."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: audiovisual
     why: "One line of code can produce both sound and moving image."

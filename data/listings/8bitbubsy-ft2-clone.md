@@ -23,6 +23,7 @@ differentiators:
   - text: "Recreates the MS-DOS FastTracker II screen for screen, with its XM replayer ported directly from the original FT2 source code."
   - text: "Its mixer offers cubic-spline and 8- or 16-point windowed-sinc interpolation, and it loads AIFF, FLAC, OGG, MP3 and SNES BRR samples."
   - text: "Released often: six versions, 2.25 to 2.30, came out between 2 October and 30 November 2026."
+peers_checked: 2026-12-10
 keywords:
   - k: vintage
     why: "Looks and behaves like the 1990s DOS tracker, down to its fonts, buttons and key commands."

@@ -24,7 +24,7 @@ differentiators:
   - text: "Built for speech and emotion research as much as music, with standard feature sets such as eGeMAPS and ComParE alongside chroma and other music features."
   - text: "Extracts features incrementally as audio arrives, from a live input through PortAudio, as well as in batch over large data sets."
   - text: "Configured with text files that chain components, run from the SMILExtract command line or a C API with Python, .NET, Android and iOS wrappers."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Exposes spectra, windowed frames and other intermediate data, written in C++ with a C API."

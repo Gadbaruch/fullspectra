@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Wires its own modules together with your VST, AU and CLAP plugins in one patch."
   - text: "Handles multichannel files up to 64 channels."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Connect 'bidules' (modules) and plugins with cables; one output can feed many inputs."

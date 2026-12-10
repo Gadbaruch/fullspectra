@@ -32,7 +32,7 @@ differentiators:
   - text: "Includes five controller instruments, among them the DK9 drum kit, KB88 keyboard and Autoplayer 3000 for chords and arpeggios, recorded as loops."
   - text: "Imports, records and exports WAV audio, and ships with royalty-free Loopmasters samples."
   - text: "Still in Steam Early Access, with no developer update in more than 18 months (Dec 2026)."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

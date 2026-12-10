@@ -31,7 +31,7 @@ differentiators:
   - text: "Draws a one-bar drum loop as a circle of slices with one ring per drum, so a rhythm becomes a shape you can see."
   - text: "Change the number of slices to play in time signatures other than 4/4, and swing is drawn on the grid."
   - text: "Grooves can be exported as MIDI, or carried on into the Soundtrap browser DAW."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

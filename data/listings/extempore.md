@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Live-code the synths and effects themselves, down to the signal."
   - text: "Pairs Scheme with xtlang, which compiles to native code for real-time DSP."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Built for live coding: you redefine running code, down to the DSP, during a performance."

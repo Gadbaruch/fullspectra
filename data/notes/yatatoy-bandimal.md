@@ -1,0 +1,16 @@
+# BANDIMAL: curator notes
+
+For data/listings/yatatoy-bandimal.md. Never shown on the site.
+
+## Pending keywords
+- kids → suggest: educational
+
+## Missing / to check
+- Images: yatatoy.com's product images are hosted on uploads-ssl.webflow.com, which isn't on the allowed host list, so App Store screenshots were used; the press kit wasn't opened.
+- Mentions: MacRumors, TechCrunch and Aalto were blocked; titles and dates are from search results, not read. The App Store story was read.
+- Last update: the App Store lists 1.2.0 as "Nov 16" and 1.1.0 as "May 20" without a year; taken as 2026 since both follow the April 2021 release and the DRAWNIMAL rebuild they mention.
+- "Nine animals" is the App Store's count; the developer page doesn't give a number.
+- Famous use: none found.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Musical toys next to YATATOY's LOOPIMAL. Facts from the App Store page, Apple's developer story and yatatoy.com/bandimal (read 2026-12-10).

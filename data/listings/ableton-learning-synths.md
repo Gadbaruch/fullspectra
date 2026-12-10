@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Teaches synthesis with a playable synth in every lesson."
   - text: "Sends patches to Live."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: educational
     why: "Step-by-step lessons on oscillators, filters, envelopes and LFOs."

@@ -30,7 +30,7 @@ added: 2026-12-07
 differentiators:
   - text: "Sold one section at a time, from first violins to flutes."
   - text: "Built for writing each part individually with detailed legatos."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Section-by-section sampling with deep legatos."

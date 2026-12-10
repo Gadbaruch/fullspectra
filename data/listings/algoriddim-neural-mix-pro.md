@@ -33,6 +33,7 @@ differentiators:
   - text: "Its Loop Editor exports beat-matched loops of vocals, percussion or harmony, with an optional target BPM and key."
   - text: "Can quantise songs with drifting tempo to a fixed BPM on export, and batch-export whole playlists or folders."
   - text: "Mac only and runs locally, with a free download and a one-time $49.99 unlock in the App Store."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

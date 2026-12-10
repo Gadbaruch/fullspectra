@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled fingerstyle electric bass with keyswitched slides, ghost notes and mutes, mapped for keyboard playing."
   - text: "Real-sounding basslines from a keyboard."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Detailed multi-sampled fingerstyle electric bass."

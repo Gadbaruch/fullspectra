@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Describe sound as a function of app state, declaratively, and the graph updates itself."
   - text: "The same code runs in the browser or natively, including in plugins."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Build DSP from primitives (oscillators, filters, delays) sample by sample."

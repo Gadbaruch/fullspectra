@@ -23,6 +23,7 @@ differentiators:
   - text: "Eleven plucked and hammered European folk and early-music instruments, such as a Gothic harp, psalterion, hammered dulcimer, folk zither and triple harp, instead of bowed sections."
   - text: "Sampled from multi-instrumentalist Richard Harvey's private collection, with a choice of fingertips, fingernails or hammers on the dulcimer, psalterion and lyre harp."
   - text: "Its triple harp is recorded as three separate instruments spread across the stereo field."
+peers_checked: 2026-12-10
 keywords:
   - k: detailed
     why: "Several pluck styles per instrument, glissandi, tremolo, chords and ornaments, with release samples picked automatically."

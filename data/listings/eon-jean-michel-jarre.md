@@ -34,6 +34,7 @@ differentiators:
   - text: "Varies rhythm and tempo as well as melody and texture, drawing on a bank of beats Jarre recorded, so it isn't ambient drift alone."
   - text: "Pairs the music with generative visuals made by Sony CSL that never repeat either."
   - text: "Sold as separate one-time purchases for iPhone/iPad and Mac, and runs fully offline."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

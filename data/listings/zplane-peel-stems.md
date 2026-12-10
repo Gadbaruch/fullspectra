@@ -22,7 +22,7 @@ differentiators:
   - text: "Separates drums, bass, vocals and other in real time inside the DAW, with no rendering or uploads (about 245 ms latency)."
   - text: "Each stem can go to its own DAW track for separate effects, from a single plugin instance."
   - text: "Soundfield display and a Focus EQ to isolate a frequency range and stereo position on top of the stems."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: real-time
     why: "Separates stems live as the track plays."

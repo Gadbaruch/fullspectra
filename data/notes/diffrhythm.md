@@ -21,3 +21,4 @@ For data/listings/diffrhythm.md. Never shown on the site.
 - 2026-12-07 image recropped at Gad's request to the lyrics, prompt and Generate area so it reads at card size.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `inspiremusic` (batch 16): still hold, `peers_checked` updated (Claude).

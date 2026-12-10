@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Turns the Python interpreter into a live-coding instrument."
   - text: "Choose between several built-in pattern languages."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Turns the Python interpreter into an instrument for improvisation and algorave sets."

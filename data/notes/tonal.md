@@ -20,3 +20,4 @@ For data/listings/tonal.md. Never shown on the site.
 - 2026-12-08 differentiator 1 reworded after music21 (also theory, not audio) joined the shelf: now says the helpers are for building apps; checked against crepe and music21.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).

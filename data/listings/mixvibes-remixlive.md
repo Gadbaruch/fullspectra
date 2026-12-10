@@ -21,6 +21,7 @@ differentiators:
   - text: "Loops from genre sound packs sit on a grid of up to 48 pads (8 × 6), all kept in key and tempo with each other."
   - text: "Drum pads, a step sequencer and a song timeline sit next to the loop grid, so a jam can be turned into an arranged track."
   - text: "Splits imported songs into stems and lays the parts out on pads to remix."
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Everything starts from loops launched on a grid of pads."

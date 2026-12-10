@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four-deck DJ software with per-deck stem separation."
   - text: "Timecode vinyl/CD control and Remix decks."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Tight loops, beatjumps, hot cues and Remix decks for re-editing tracks live."

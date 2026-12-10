@@ -23,6 +23,7 @@ differentiators:
   - text: "A sampled steel-string acoustic guitar aiming for the sound of a Martin D-41, with separate fingerstyle, pick and strum sample sets."
   - text: "Its Tab Reader opens Guitar Pro files (GP3 to Guitar Pro 8) and plays the parts back with their fingering and techniques."
   - text: "The Riffer editor switches between piano roll and guitar tab views, and keeps notes on playable strings and fingerings."
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Nine sampled articulations, polyphonic legato, left-hand noises and adjustable body resonance."

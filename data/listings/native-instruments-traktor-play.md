@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A two-deck, beginner-focused DJ app on the Traktor Pro 4 engine."
   - text: "AutoMix and Beatport previews; works with AlphaTheta FLX controllers."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "A cut-down Traktor Pro 4 with only the essentials on screen."

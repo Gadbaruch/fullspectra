@@ -1,0 +1,17 @@
+# Elastic Drums: curator notes
+
+For data/listings/mominstruments-elastic-drums.md. Never shown on the site.
+
+## Pending keywords
+- drum synthesis → suggest: none (function)
+
+## Missing / to check
+- mominstruments.com redirects to elasticinstruments.com, which isn't on the allowed host list, so the developer site, press kit and official channels weren't read; facts come from the App Store page (read 2026-12-10) and the Sound On Sound review.
+- First release: the App Store's 10th-anniversary sounds (Jan 2025) point to about 2014; the iPhone version came before the iPad version (CDM, Aug 2015). Year not confirmed; low confidence.
+- Last update: the App Store lists 2.5.5 as "Oct 31" without a year, after 2.5.3 on 31 Jul 2025; taken as Oct 2026.
+- AUv3: not mentioned on the App Store page; listed as standalone with Audiobus and Inter-App Audio only.
+- Mention dates for the CDM iPhone article and Rekkerd v2.4 not seen; CDM and Rekkerd were blocked, titles from search results.
+- Community: no forum, Discord or official channels checked, because the developer site was out of reach.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Grooveboxes: a step-sequenced drum machine with mixer and effects, like Spark 2 and Patterning on the shelf. The App Store page used as the official source because the developer site redirects to a host that isn't allowed.

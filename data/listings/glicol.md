@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A graph-oriented language: chain nodes like synth modules and rewire them as they run."
   - text: "Written in Rust and compiled to WebAssembly; also a JS package and Rust library."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "A live coding language: nodes are reconnected while the audio runs."

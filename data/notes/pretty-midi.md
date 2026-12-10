@@ -17,3 +17,4 @@ For data/listings/pretty-midi.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Audio & analysis libraries: README says it "contains utility function/classes for handling MIDI data, so that it's in a format which is easy to modify and extract information from". Facts from the repo (via raw), docs and PyPI.
+- 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).

@@ -30,6 +30,7 @@ differentiators:
   - text: "Written in Swift for Apple platforms only (iOS, macOS, tvOS and visionOS), and added to an app as Swift packages from Xcode."
   - text: "Aimed at building iPhone, iPad and Mac apps, with ready nodes for synthesis, effects, sampling, sequencing and pitch tracking."
   - text: "Can be coded on an iPad in Swift Playgrounds, and ships a Cookbook app of one-screen recipes to copy from."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

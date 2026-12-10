@@ -31,7 +31,7 @@ differentiators:
   - text: "Each tile sets both a sound and a dance move, so every loop is also an animation of the animal playing it."
   - text: "A paid iPhone and iPad app with no browser version, made for young children (App Store age rating 4+)."
   - text: "Several animals can loop together, building a small multitrack piece from tiles."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

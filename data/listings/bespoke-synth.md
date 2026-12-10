@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Its creator calls it a DAW with less focus on a global timeline: patch sequencers, synths and hosted VSTs on a canvas."
   - text: "Python live coding built in."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Everything is a module on a canvas: sequencers, synths, samplers, effects, plugins."

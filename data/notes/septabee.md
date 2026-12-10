@@ -1,0 +1,19 @@
+# Septabee: curator notes
+
+For data/listings/septabee.md. Never shown on the site.
+
+## Pending keywords
+- microtonal → suggest: new (a real choice some users want or avoid)
+- node-based → suggest: modular (mapped)
+
+## Missing / to check
+- The official site is a WebGL canvas with all text drawn as pixels; facts come from the developer's videos (titles via oEmbed), the site's download list file (builds, platforms, date) and press coverage seen through search results (BPB, Sonicstate, CDM, We Rave You, NewsNix not reachable from this session).
+- Developer claims not verified: "crash immune", never loses data, 20,000 hours / five years (another outlet says two decades of nights and weekends).
+- Licence: "free but not open source" from search-result text.
+- Discord invite URL not captured.
+- risk_label "use at your own risk": an unsigned early-access build from a solo developer with no track record yet; downloads are hosted on downloads.septabee.com.
+- Mention notes for CDM and Sonicstate are from search-result titles only.
+- Filed in New & experimental (the brief's choice for this batch); it could also suit Modular & patching, since it is node-based. Kept here because it's presented as a DAW.
+
+## History
+- 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under New & experimental: press and the developer present it as a DAW with an unusual node-based design. Early-access status stated with the developer's own words.

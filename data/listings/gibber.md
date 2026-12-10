@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Live codes music and 3D ray-marched visuals together in JavaScript."
   - text: "Code annotations animate as patterns play."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Built for audiovisual live performance, including networked ensembles."

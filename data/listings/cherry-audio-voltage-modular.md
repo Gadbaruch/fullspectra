@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A built-in store for modules from Cherry Audio and third-party designers."
   - text: "Variations switch or morph between whole-patch states."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "A virtual modular platform: modules in cabinets, wired with cables, busses and variations."

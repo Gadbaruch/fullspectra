@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A small C++ framework popular in Linux audio."
   - text: "Exports LV2, VST, CLAP, LADSPA and DSSI, with a standalone JACK test mode."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "A small C++ API; the README says it aims to make plugin development easy."

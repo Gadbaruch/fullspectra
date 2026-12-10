@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Renders a full song with vocals in seconds on modest GPUs or Apple Silicon."
   - text: "Train a small LoRA on your own songs; MIT licensed."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Full songs with vocals from a style prompt and lyrics."

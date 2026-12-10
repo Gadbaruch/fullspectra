@@ -17,3 +17,4 @@ For data/listings/wide-blue-sound-audio-plugin-uninstaller.md. Never shown on th
 - 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16): still hold, `peers_checked` updated (Claude).

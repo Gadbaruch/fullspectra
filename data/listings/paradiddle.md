@@ -25,7 +25,7 @@ differentiators:
   - text: "Each drum responds to where and how hard you hit it, with 100+ sample variations for most drums."
   - text: "Ten drumming lessons and a rhythm-game mode with 30 songs, leaderboards and paid artist song packs."
   - text: "MIDI in and out, so e-drum pedals can trigger it and it can play drum samples in your DAW."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "You sit inside a VR room surrounded by drums you can reach and hit."

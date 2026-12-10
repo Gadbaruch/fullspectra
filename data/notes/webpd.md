@@ -19,3 +19,4 @@ For data/listings/webpd.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-08 flag (broken-link, issue #1, +1, detail asked to check all links and demos): checked every link on the live page (GitHub repo, GitHub Issues) and the image, all 200; repo not archived (last push Jul 2026), npm latest still 1.0.0-alpha.14; no demos listed. Nothing broken, nothing changed.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).

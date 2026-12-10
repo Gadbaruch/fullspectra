@@ -18,3 +18,4 @@ For data/listings/eon-jean-michel-jarre.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Generative pieces: the App Store calls it "infinite and ever evolutive music composed by electronic music pioneer Jean-Michel Jarre". Picked instead of Brain.fm (originally proposed), because Brain.fm's own site says its music is "composed by humans" with entrainment added, so it isn't a self-playing generative system.
 - 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).

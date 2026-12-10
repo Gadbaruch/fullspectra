@@ -15,3 +15,4 @@ For data/listings/heartmula.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Replaces Tencent SongGeneration (LeVo), whose GitHub files returned 404 from this session. Filed under Code › AI music models: a raw model family run from Python code and checkpoints. Facts from the GitHub README and LICENSE (via raw.githubusercontent.com), heartmula.github.io, arXiv 2601.10547 (abstract and HTML paper: authors, revision dates) and YouTube oEmbed.
+- 2026-12-10 differentiators re-checked against new shelf peer `inspiremusic` (batch 16): still hold, `peers_checked` updated (Claude).

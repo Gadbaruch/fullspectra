@@ -24,7 +24,7 @@ differentiators:
   - text: "Point and segment markers let users annotate audio, for example to mark music versus speech or clips to cut."
   - text: "Can load waveform data precomputed on a server with the BBC's audiowaveform tool, so long recordings needn't be decoded in the browser."
   - text: "Started at BBC R&D and now developed on Codeberg rather than GitHub."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: visual
     why: "Its whole job is drawing audio as interactive waveforms."

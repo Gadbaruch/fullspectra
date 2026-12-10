@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Reimplements Impulse Tracker's keyboard-driven DOS interface and aims to keep its 'finger feel', down to the screens and key commands."
   - text: "Builds are offered for Wii, Wii U, the original Xbox, OS/2 and Mac OS 9 as well as Windows, macOS and Linux."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -18,3 +18,4 @@ For data/listings/opensmile.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Audio & analysis libraries: the README calls it "a complete and open-source toolkit for audio analysis, processing and classification especially targeted at speech and music applications". Facts from the GitHub README, LICENSE and CHANGELOG (raw.githubusercontent.com), the docs (audeering.github.io/opensmile) and the opensmile-python changelog; demos checked with YouTube oEmbed.
 - 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).

@@ -16,3 +16,4 @@ For data/listings/ample-guitar-m.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Real instruments › Strings (guitar): Ample Sound says it aims "to bring a Martin D-41 Acoustic Guitar sound to your studio" with "Fingerstyle, Pick and Strum three sample libraries". Facts from amplesound.net (product page, purchase page, news page), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).

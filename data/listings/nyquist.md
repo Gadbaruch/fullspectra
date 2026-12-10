@@ -29,7 +29,7 @@ differentiators:
   - text: "Offers two syntaxes for the same language: Lisp (based on XLISP) and the more conventional SAL."
   - text: "Also runs inside Audacity, where the Nyquist Prompt and Nyquist plug-ins process or generate audio in the editor."
   - text: "Comes with NyquistIDE, an editor with built-in examples, and a textbook on algorithmic composition written around it."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 tags: [open-source]
 industry_use: none found
 risk_label: none

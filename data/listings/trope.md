@@ -32,7 +32,7 @@ keywords:
 differentiators:
   - text: "You trace abstract shapes with a finger and the tone changes along the path, rather than tapping single notes."
   - text: "Has a Listen mode that composes on its own and a Create mode where your traced shapes steer the piece, with a choice of moods."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

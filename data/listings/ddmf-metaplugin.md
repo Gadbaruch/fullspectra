@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Runs inside your DAW as a routing graph of plugins, with up to 16 instrument outputs."
   - text: "Often used to run VST or AU plugins in Pro Tools, or VST in Logic."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Plugins are wired together in a routing graph inside one instance."
