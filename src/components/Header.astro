@@ -103,4 +103,13 @@ const letter = (i: number) => `font-weight:${W[i]}` + (STROKE[i] ? `;-webkit-tex
     .search-form { order: 3; width: 100%; max-width: none; flex-basis: 100%; }
     .head-actions { flex-wrap: wrap; }
   }
+  /* Small phones: logo + currency + four icon buttons must still fit on one row (≥ 340px). */
+  @media (max-width: 430px) {
+    .head-inner { gap: 6px; }
+    .head-actions { gap: 0; }
+    .head-actions .iconbtn { width: 32px; height: 36px; }
+    .cur-switch { margin-right: 2px; }
+    .cur-switch button { width: 28px; }
+    .logo-link :global(.logo) { letter-spacing: 2px; }
+  }
 </style>
