@@ -2,7 +2,7 @@
 
 This doc is how listings stay consistent when the rules change. **Every time we add or change something about listings** (a new field, a new research step, a new rule, a category change, a keyword merge), it gets a new version here, with instructions for updating old listings. The `music-tool-listing` skill reads this doc on every run.
 
-**Current schema version: 13**
+**Current schema version: 14**
 
 ## How it works
 1. **Every listing carries `schema_version`** in its frontmatter. A listing with no `schema_version` counts as version 1.
@@ -250,7 +250,7 @@ What changed (decided by Gad):
   2. Compared with the listing's own shelf (same `category` path), never the whole library.
   3. No quality claims (best, most powerful, cleanest…), as with keywords. The build rejects common praise words.
   4. "The only…" / "unlike the others on this shelf…" only after reading every live listing on the shelf. Otherwise write it without the comparison, or "unlike most…".
-  5. `vs` lists the shelf peers (slugs) the claim was checked against. The build warns when a shelf gains a tool that isn't in `vs`: re-check the claim and add the slug.
+  5. ~~`vs` lists the shelf peers (slugs) the claim was checked against.~~ Replaced in v14 by `peers_checked` (a date).
 - **The Summary gets shorter**: what it is, how it works, who it's for. Comparison sentences ("unlike most beat apps…", "it's unusual because…") move into differentiators.
 - Required (at least 2) for listings at `schema_version: 13`; optional before that, so older listings stay valid.
 
@@ -285,6 +285,17 @@ What changed (Gad, after Dexed went live with no image because the developer pub
 
 Backfill: none required. Listings with no images may get one under this rule (mechanical: factual), noted in History.
 
+### v14 — 2026-12-10 — leaner listing files (layout only)
+Why (decided by Gad): changes across all listings cost far fewer tokens when each file holds only what is specific to that product.
+What changed:
+- **`vs` lists are gone.** A listing has `peers_checked: YYYY-MM-DD`, the day its differentiators were last checked against every live tool on its shelf. Left out, it is the listing's `added` date. The build warns when a shelf peer was `added` after that date. After re-checking, set `peers_checked` to today. (An old `vs` is still accepted and ignored; `npm run tidy` removes it.)
+- **Developer defaults in `data/developers.yaml`.** A developer entry can hold `note` (shown as the developer note), `platforms_note`, and `community: {places, channels}`. A listing leaves these out when they're the same as its developer's. It gives its own value only where the product differs, and that value wins. `platforms_note: ""` means "none" even when the developer has one. A change to a developer's channels, support link or note is one edit in `developers.yaml`.
+- **Curator notes live in `data/notes/<slug>.md`** (Pending keywords, Missing / to check, History, Backfill to review). The listing file is the frontmatter plus `## Summary` only. History lines go in the notes file.
+- **`npm run tidy`** (`scripts/listings/tidy.ts`) puts listings in this layout. It's safe to run any time, and `scripts/agent/publish.sh` runs it before every commit. `--developers` moves values that 2 or more of a developer's listings share into `developers.yaml`. `--check` reports without changing anything.
+
+Backfill steps for v13 → v14:
+1. `npm run tidy` (mechanical; done for every listing on 10 Dec 2026, which also set up the defaults for 91 developers with `--developers`). Listings below v13 got the layout too but keep their version until their own steps are done.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title
@@ -292,5 +303,5 @@ What changed:
 - ...
 Backfill steps for v(N-1) → vN:
 1. ...
-(mark each step as mechanical or judgement → Backfill to review)
+(mark each step as mechanical or judgement → Backfill to review; for mechanical ones, prefer adding a step to `scripts/listings/tidy.ts` or a one-off script over editing files by hand)
 ```

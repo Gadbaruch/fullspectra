@@ -241,3 +241,10 @@ Gad's notes after testing the branch.
 - Gad asked for protection against bots and abuse: Turnstile, per-IP burst limit, daily caps per visitor
   and per site, link checks, honeypot, one issue per link (details in workers/flags/README.md).
 - **`also_in`: a listing can show on more shelves than its home** (Gad, 9 Dec 2026). Optional list of category paths (validated against the taxonomy). The tool shows and counts on those shelves too; its home `category` still sets breadcrumbs, back link, alternatives and differentiator peers. The listing page shows an "Also in" fact with links. No schema version bump: optional field, nothing to backfill. First use: PatchWorld (home Modular patching) also on Toys › VR & XR worlds, first there by rank 1. Moving it into Toys was rejected because the brief's Toys test says a tool you can make tracks with isn't a toy.
+
+## 10 Dec 2026: Leaner listing files, schema v14 (Gad)
+- Goal: changes across all listings should cost far fewer tokens. Each listing file holds only what is specific to that product.
+- Differentiator `vs` peer lists are replaced by one date, `peers_checked` (default `added`). The build warns when a shelf peer was added after it.
+- `data/developers.yaml` holds per-developer defaults (`note`, `platforms_note`, `community` places and channels). Listings leave them out unless the product differs. Set up for 91 developers. 7 listings that had no developer note now show their developer's.
+- Curator notes (Pending keywords, Missing / to check, History) moved to `data/notes/<slug>.md`.
+- `npm run tidy` (`scripts/listings/tidy.ts`) keeps the layout. `publish.sh` runs it before every commit, so a session using an older skill still publishes the new layout. Listing files went from ~5 MB to ~3 MB; about 51k lines were removed.

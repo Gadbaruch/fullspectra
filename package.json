@@ -18,7 +18,8 @@
     "mcp:http": "node mcp/src/dev-http.ts",
     "usage": "node scripts/agent/usage.ts",
     "visits": "node scripts/agent/visits.ts",
-    "scorecard": "node scripts/agent/scorecard.ts"
+    "scorecard": "node scripts/agent/scorecard.ts",
+    "tidy": "node scripts/listings/tidy.ts"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",

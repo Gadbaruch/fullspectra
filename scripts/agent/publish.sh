@@ -4,6 +4,8 @@
 # Rebases onto origin/main and retries up to 3 times if someone pushed meanwhile.
 set -euo pipefail
 MSG="$1"
+# Keep listings in the v14 layout (notes in data/notes/, no vs lists, developer defaults deduped).
+node scripts/listings/tidy.ts --quiet
 git add -A
 if git diff --cached --quiet; then echo "Nothing to publish."; exit 0; fi
 git commit -qm "$MSG

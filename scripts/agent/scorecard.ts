@@ -4,6 +4,7 @@
 // Each number is a "more is better" share (0–100) or a count whose direction is noted.
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { parse } from 'yaml';
+import { devSlug } from '../../src/lib/filter-core.ts';
 
 const ROOT = new URL('../../', import.meta.url);
 const today = new Date().toISOString().slice(0, 10);
@@ -12,13 +13,18 @@ const json = async <T>(p: string, d: T): Promise<T> => { const s = await read(p)
 
 type L = Record<string, any> & { _body: string };
 const listings: L[] = [];
+const devs = (parse((await read('data/developers.yaml')) ?? '') ?? {}) as Record<string, any>;
 const dir = new URL('data/listings/', ROOT);
 for (const f of (await readdir(dir)).filter((f) => f.endsWith('.md'))) {
   const src = await readFile(new URL(f, dir), 'utf8');
   const [, fm = '', ...rest] = src.split(/^---\s*$/m);
   const d = parse(fm) ?? {};
   if (d.fixture || d.status !== 'approved') continue;
-  listings.push({ ...d, _body: rest.join('---') });
+  // v14: curator notes live in data/notes/<slug>.md; community links may come from the developer.
+  const notes = (await read(`data/notes/${d.slug}.md`)) ?? '';
+  const dev = devs[devSlug(String(d.developer ?? ''))]?.community ?? {};
+  const community = { ...d.community, places: d.community?.places ?? dev.places ?? [], channels: d.community?.channels ?? dev.channels ?? [] };
+  listings.push({ ...d, community, _body: rest.join('---') + '\n' + notes });
 }
 const N = listings.length || 1;
 const pct = (k: number) => Math.round((k / N) * 1000) / 10;

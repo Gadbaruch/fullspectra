@@ -11,7 +11,7 @@ Read, don't skim. Note each problem with a link to where you saw it.
 - **Loop reports:** `reports/loop/<date>.md` for the last 7 days: "skipped and why", QA fixes,
   "**For Gad**" lines, deploy failures, runs that hit the time budget.
 - **Corrections:** `git log --since=7.days --format='%h %s' origin/main` and the History lines
-  added this week (`git log -p --since=7.days -- data/listings | grep '^+.*History\|^+- 20'`). A
+  added this week (`git log -p --since=7.days -- data/notes | grep '^+.*History\|^+- 20'`). A
   History line that corrects a fact published earlier is a mistake that got through; tally them
   by kind (price, platforms, formats, image, link, keyword, differentiator, category, used-by,
   dates, free-edition link, other).

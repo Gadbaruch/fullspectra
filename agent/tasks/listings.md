@@ -18,9 +18,9 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
    no official page, cracked/leaked, no official link at all), mark it `skipped` with a one-line
    `reason` and move on. Already listed → `duplicate`.
 4. When a new listing joins a shelf, re-check every existing peer's differentiators against it
-   (skill: see `skills/music-tool-listing.md`): add the new slug to the peer's `vs` where the claim
-   still holds, rewrite the claim where it no longer does, and add a History line to each peer
-   touched. The build warns "not checked against new shelf peers: <slug>" until that's done;
+   (skill: see `skills/music-tool-listing.md`): rewrite a claim where it no longer holds, set the
+   peer's `peers_checked` to today, and add a History line to its notes file (`data/notes/<slug>.md`).
+   The build warns "not checked against new shelf peers: <slug>" until that's done;
    clear all such warnings for this run's listings before pushing, in the same commit.
 5. **Curated lists** (skill Step 6b): check every list in `data/lists/*.md` and add each new tool
    where it genuinely fits the list's premise and `how_picked` (one-line `why` from the listing's
@@ -32,8 +32,8 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
 ## Quality bar (a fast listing is still a careful listing)
 - **Differentiators (schema v13+):** 2–4 `differentiators`, each one sentence (≤ 200 chars) on
   something concrete that sets the tool apart from its shelf peers (feature, workflow, platform,
-  price model, sound), never a quality claim or praise word; list the peer slugs it was checked
-  against in `vs`. The Summary covers only what it is, how it works and who it's for. The build
+  price model, sound), never a quality claim or praise word. No `vs` lists (v14): the check
+  date is `peers_checked`, which defaults to `added`. The Summary covers only what it is, how it works and who it's for. The build
   fails on fewer than 2 differentiators or on praise words.
 - Every fact traceable to a page you read this run. Unknown → *Missing / to check*, not a guess.
 - Prices: list prices only (`price_usd`, optional `price_eur`), never sale prices.

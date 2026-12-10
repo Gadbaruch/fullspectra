@@ -6,7 +6,7 @@ import { validateListingPath } from './lib/taxonomy';
 import { INSTRUMENTS } from './lib/filter-core';
 
 /** Bump together with docs/listing-schema.md. */
-export const CURRENT_SCHEMA = 13;
+export const CURRENT_SCHEMA = 14;
 
 /** Fixtures are dev-only. `npm run build:prod` (FS_ENV=production) leaves them out entirely. */
 const PROD = process.env.FS_ENV === 'production';
@@ -27,6 +27,9 @@ const PRAISE = /\b(best|greatest|most powerful|high-quality|world-class|industry
 
 const yearMonth = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'use "YYYY" or "YYYY-MM"');
 const link = z.object({ label: z.string().min(1), url: z.url() });
+const place = z.object({ type: z.string(), status: z.enum(['official', 'unofficial', 'none-found']), url: z.url().optional(), note: z.string().optional() });
+export type Place = z.infer<typeof place>;
+export type Link = z.infer<typeof link>;
 // One way to buy the product: an edition (Intro, Suite…) or a platform build (Desktop, iPad…).
 // List prices only. `platforms` limits the row to those platforms (omit = every platform it runs on).
 const priceOption = z.object({
@@ -47,11 +50,11 @@ const listings = defineCollection({
       name: z.string().min(1),
       slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
       developer: z.string().min(1),
-      developer_note: z.string().optional(),
+      developer_note: z.string().optional(), // v14: leave out when it's the developer's `note` in developers.yaml
       category: z.string(),
       also_in: z.array(z.string()).default([]), // other shelves it also shows on (Gad's call); its home stays `category`
       platforms: z.array(z.enum(PLATFORMS)).min(1),
-      platforms_note: z.string().optional(),
+      platforms_note: z.string().optional(), // v14: leave out when it's the developer's; "" = none
       formats: z.array(z.enum(FORMATS)).min(1),
       price_usd: z.number().min(0).optional(), // set from `prices` when that is given
       price_eur: z.number().min(0).optional(), // official euro price, when the developer publishes one
@@ -70,11 +73,14 @@ const listings = defineCollection({
         .array(z.object({ k: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'keywords are lowercase-hyphenated'), why: z.string().min(1) }))
         .min(3)
         .max(6),
-      // v13: what sets it apart from the other tools on its shelf. `vs` = shelf peers it was checked against.
+      // v13: what sets it apart from the other tools on its shelf.
+      // `vs` (old peer lists) is still accepted but ignored: v14 records the check date in `peers_checked`.
       differentiators: z
-        .array(z.object({ text: z.string().min(1).max(200), vs: z.array(z.string()).default([]) }))
+        .array(z.object({ text: z.string().min(1).max(200), vs: z.array(z.string()).optional() }))
         .max(4)
         .default([]),
+      // v14: the day the differentiators were last checked against every tool on the shelf (default: `added`).
+      peers_checked: z.coerce.date().optional(),
       tags: z.array(z.enum(TAGS)).default([]), // explicit; some are also derived, see tagsOf()
       instrument: z.array(z.enum(INSTRUMENTS)).default([]), // v12: the real instrument(s) a tool is or reproduces; Instruments only
       industry_use: z.string(),
@@ -97,13 +103,10 @@ const listings = defineCollection({
         .array(z.object({ outlet: z.string(), title: z.string(), url: z.url(), date: z.string().optional(), lang: z.string().optional(), note: z.string() }))
         .max(5)
         .default([]),
+      // v14: `places` / `channels` left out = the developer's (developers.yaml); give them only where the product differs.
       community: z
-        .object({
-          places: z.array(z.object({ type: z.string(), status: z.enum(['official', 'unofficial', 'none-found']), url: z.url().optional(), note: z.string().optional() })).default([]),
-          channels: z.array(link).default([]),
-          sentiment: z.string().optional(),
-        })
-        .default({ places: [], channels: [] }),
+        .object({ places: z.array(place).optional(), channels: z.array(link).optional(), sentiment: z.string().optional() })
+        .default({}),
       used_by: z.array(z.object({ who: z.string(), what: z.string(), source_url: z.url() })).default([]),
       used_by_note: z.string().optional(),
       disclosure: z.string().optional(),
@@ -184,6 +187,10 @@ const developers = defineCollection({
     about: z.string().optional(),
     checked: z.boolean().default(false),
     source: z.url().optional(),
+    // v14 defaults for this developer's listings; a listing's own value wins.
+    note: z.string().optional(), // shown as the listing's developer note
+    platforms_note: z.string().optional(),
+    community: z.object({ places: z.array(place).optional(), channels: z.array(link).optional() }).optional(),
   }),
 });
 

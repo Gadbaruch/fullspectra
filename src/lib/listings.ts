@@ -1,10 +1,14 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, bothCurrencies, SYMBOL, type Currency } from './currency';
-import { CURRENT_SCHEMA } from '../content.config';
+import { CURRENT_SCHEMA, type Place, type Link } from '../content.config';
 import { devSlug, TAG_FEEL, THIS_YEAR } from './filter-core';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
-export type Listing = CollectionEntry<'listings'>;
+type Raw = CollectionEntry<'listings'>;
+/** A listing with its developer's defaults filled in (developer note, platforms note, community links). */
+export type Listing = Omit<Raw, 'data'> & {
+  data: Omit<Raw['data'], 'community'> & { community: { places: Place[]; channels: Link[]; sentiment?: string } };
+};
 
 let cache: Listing[] | null = null;
 let devCache = new Map<string, Developer>();
@@ -15,7 +19,21 @@ let warned = false;
 export async function getListings(): Promise<Listing[]> {
   // Cache only for builds; in dev, edited listings must show up on reload.
   if (cache && import.meta.env.PROD) return cache;
-  const all = await getCollection('listings');
+  const devs = new Map((await getCollection('developers')).map((e) => [e.id, e.data]));
+  // v14: fields a listing leaves out come from its developer's entry in developers.yaml.
+  const all: Listing[] = (await getCollection('listings')).map((e) => {
+    const dev = devs.get(devSlug(e.data.developer));
+    const c = e.data.community;
+    return {
+      ...e,
+      data: {
+        ...e.data,
+        developer_note: e.data.developer_note ?? dev?.note,
+        platforms_note: e.data.platforms_note || (e.data.platforms_note === '' ? undefined : dev?.platforms_note),
+        community: { places: c.places ?? dev?.community?.places ?? [], channels: c.channels ?? dev?.community?.channels ?? [], sentiment: c.sentiment },
+      },
+    };
+  });
   const warnings: string[] = [];
   const seen = new Map<string, string>();
   for (const e of all) {
@@ -27,19 +45,16 @@ export async function getListings(): Promise<Listing[]> {
     const off = d.keywords.map((k) => k.k).filter((k) => !FEELS.includes(k));
     if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in the Feels list: ${off.join(', ')}`);
   }
-  // Differentiators go stale when a shelf gains a tool: warn when a claim wasn't checked against a current peer.
+  // Differentiators go stale when a shelf gains a tool: warn when a peer went live after the last check.
   const live = all.filter((e) => e.data.status === 'approved' && !e.data.fixture);
-  const slugs = new Set(all.map((e) => e.data.slug));
   for (const e of live) {
-    const peers = live.filter((x) => x !== e && x.data.category === e.data.category).map((x) => x.data.slug);
-    for (const [i, df] of e.data.differentiators.entries()) {
-      if (!df.vs.length) continue;
-      const unknown = df.vs.filter((s) => !slugs.has(s));
-      if (unknown.length) warnings.push(`${e.id}: differentiator ${i + 1} checked against unknown slugs: ${unknown.join(', ')}`);
-      const unchecked = peers.filter((s) => !df.vs.includes(s));
-      if (unchecked.length) warnings.push(`${e.id}: differentiator ${i + 1} not checked against new shelf peers: ${unchecked.join(', ')}`);
-    }
+    if (!e.data.differentiators.length) continue;
+    const checked = (e.data.peers_checked ?? e.data.added).getTime();
+    const newer = live.filter((x) => x !== e && x.data.category === e.data.category && x.data.added.getTime() > checked).map((x) => x.data.slug);
+    if (newer.length) warnings.push(`${e.id}: differentiators not checked against new shelf peers: ${newer.join(', ')} (re-check, then set peers_checked)`);
   }
+  const untidy = all.filter((e) => e.data.differentiators.some((x) => x.vs) || e.body?.includes('for curators')).map((e) => e.id);
+  if (untidy.length) warnings.push(`${untidy.length} listing(s) in the old layout (vs lists or notes in the file): run npm run tidy (${untidy.slice(0, 5).join(', ')}…)`);
   if (warnings.length && !warned) console.warn(`\n[fullspectra] ${warnings.length} listing warning(s):\n  - ${warnings.join('\n  - ')}\n`);
   warned = true;
   devFirst = new Map();
@@ -47,7 +62,7 @@ export async function getListings(): Promise<Listing[]> {
     const k = devSlug(e.data.developer), y = Number(e.data.first_release.slice(0, 4));
     if (y && !(devFirst.get(k)! <= y)) devFirst.set(k, y);
   }
-  devCache = new Map((await getCollection('developers')).map((e) => [e.id, { ...e.data, slug: e.id }]));
+  devCache = new Map([...devs].map(([id, data]) => [id, { ...data, slug: id }]));
   cache = all.filter((e) => e.data.status === 'approved' || (import.meta.env.DEV && e.data.status === 'draft')).sort(byKnown);
   return cache;
 }

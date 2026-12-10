@@ -29,9 +29,9 @@ Whenever the user adds or changes something about listings (a new field, researc
 Triggered by "backfill", "update old listings", or the user accepting the Step 0 offer.
 1. Find every listing in `listings/` with `schema_version` lower than current. Skip `status: rejected` unless the change could reverse the rejection; mention those separately.
 2. For each, apply **only** the backfill steps for the versions it's missing, in order. Don't redo unaffected research, and don't touch approved content the new version doesn't cover.
-3. **Mechanical changes** (renamed fields, renamed categories, keywords merged into their canonical form, new factual data such as extra mentions or demo links) are applied directly. The listing stays approved.
+3. **Mechanical changes** (renamed fields, renamed categories, keywords merged into their canonical form, new factual data such as extra mentions or demo links) are applied directly. The listing stays approved. **Make them with a script, not by hand:** a renamed field, category or keyword across many listings is a short Node script over `data/listings/*.md` (parse with the `yaml` package, cut only the lines that change, as `scripts/listings/tidy.ts` does), not one model edit per file. When the change is permanent, add it as a step in `tidy.ts`.
 4. **Judgement changes** (new or changed keywords, difficulty level, category moves, new "used by" claims, new risk labels) go into a `## Backfill to review` section, with `backfill_review: pending` in the frontmatter. `status` stays approved so the live listing isn't pulled.
-5. Bump `schema_version`, add a History line ("<date> backfilled to vN: <short list>"), and save.
+5. Bump `schema_version`, add a History line to `data/notes/<slug>.md` ("<date> backfilled to vN: <short list>"), and save. For judgement steps, read only the fields the step needs (frontmatter + Summary), never the notes files, unless the step is about them.
 6. Show one compact batch summary: per listing, what was added automatically and what needs a decision. Accept replies like "approve all backfill" or "approve jambl; patchworld: difficulty advanced". On approval, move the reviewed items into the listing, remove the `Backfill to review` section, set `backfill_review: none`, and log who approved.
 7. For large backlogs, work in batches of about 10 and report progress.
 
@@ -67,6 +67,7 @@ Do the research yourself, roughly 10–20 lookups. Run independent searches in p
    - Take Discord invites from the developer's **current** site; invites in old press releases often expire. If two invites differ, note it.
    - Include an unofficial community only if it's clearly active and about the product (e.g. a large subreddit), labelled unofficial.
    - Write "none found" per type when nothing turns up. Don't join servers, log in or scrape.
+   - **Check the developer's entry in `data/developers.yaml` first (schema v14).** If it already has `community` (places and channels), `note` or `platforms_note`, the listing leaves those out and inherits them; check only that they're still right for this product. Give the listing its own `community.places` / `community.channels` only where the product has its own (a product Discord, say), and fix the developer entry when a shared value is out of date. For a developer's first listing, write them in the listing; `npm run tidy -- --developers` moves them to the developer once a second listing shares them.
 6. **Images:** take 1–4 current product images. **Check official origins first, in this order:** a press kit or explicit permission; the developer's own site (product page, press/media page), docs, GitHub repo or wiki, official videos and socials; official store pages (App Store, Steam, Meta…). **Only if none of those shows the current product** (since 8 Dec 2026, Gad), take one from anywhere public: retailer pages, KVR, reviews and articles, a frame from a demo video, or an image search result. Credit whoever published it (`source: "Image: KVR Audio"`), set `permission` to `third-party, no official image found` with the page URL and date, and say in *Missing / to check* which official places you checked. Download them to `public/images/tools/<slug>/`, check every image shows the product itself (the plugin or app interface, or the hardware; never cover artwork, logos, studio or room photos, portraits or banners; crop a composite to the interface and note it) and that the screenshot shows the current version, and record `source` (public credit) and `permission` (page URL, date, and official site / press kit / written permission / third-party, no official image found). Swap a third-party image for an official one when one appears. Remove on request.
 7. **Equipboard:** look for the product's Equipboard page; link it if found.
 8. **Famous use (dedicated search, never skip).** A "none found" from one general query is not enough; run every one of these, one query per product (a maker's whole catalogue can share the batch):
@@ -143,71 +144,69 @@ This is a status, not a keyword. It never counts as a quality word, and it never
 6. Keep **3–6 keywords**, ranked, each with a one-phrase reason.
 
 ## Step 6 — Write the listing
-**Differentiators (schema v13).** Before writing, read every live listing on the same shelf (same `category` path). Then write 2–4 one-sentence `differentiators`, each saying what sets this tool apart from those peers: a concrete feature, workflow, platform, price model or sound. Never a quality claim. Say "the only…" or "unlike the others here…" only when you've checked every peer; otherwise state the trait plainly. Put the checked peers' slugs in `vs`. A trait the whole shelf shares doesn't count. If the tool is the first on its shelf, compare with the closest shelf and say so in History. **Then re-check the peers:** a new tool on a shelf can make an existing listing's "the only…" claim untrue. Read each peer's differentiators against the new tool; where one still holds, add the new slug to that peer's `vs`, and where one no longer holds, rewrite it. Add a History line to each peer. The build warns "not checked against new shelf peers" until this is done.
+**Differentiators (schema v13).** Before writing, read every live listing on the same shelf (same `category` path). Then write 2–4 one-sentence `differentiators`, each saying what sets this tool apart from those peers: a concrete feature, workflow, platform, price model or sound. Never a quality claim. Say "the only…" or "unlike the others here…" only when you've checked every peer; otherwise state the trait plainly. A trait the whole shelf shares doesn't count. If the tool is the first on its shelf, compare with the closest shelf and say so in History. **Then re-check the peers:** a new tool on a shelf can make an existing listing's "the only…" claim untrue. Read each peer's differentiators against the new tool. Where one no longer holds, rewrite it. Set each peer's `peers_checked` to today (schema v14; there are no `vs` lists) and add a History line to its notes file. The build warns "not checked against new shelf peers" until this is done. A new listing's own check date is its `added`, so it needs no `peers_checked`.
 
 Write a summary in your own words. The summary says what it is, how it works and who it's for; comparisons belong in differentiators, not the summary. No more than one short quoted line (under 15 words) per source, and never copy reviews or posts.
 
-Save it with the Projects tool to `listings/<slug>.md` (slug = lowercase-hyphenated product name), using this template (and any newer fields the current schema version adds):
+Save it to `data/listings/<slug>.md` (slug = lowercase-hyphenated product name), using this template (and any newer fields the current schema version adds). **Two files since schema v14:** the listing holds the frontmatter and `## Summary` only; everything for curators (Pending keywords, Missing / to check, History) goes in `data/notes/<slug>.md`. `npm run tidy` (also run by `publish.sh`) fixes the layout if you get it wrong. When you only need a listing's facts, read the listing file; open its notes only when you need the research trail.
+
+`data/listings/<slug>.md` (the fields and their rules are in `src/content.config.ts`; the build fails on anything invalid):
 
 ```markdown
 ---
-name: <Product>
-developer: <Developer>
-slug: <slug>
 schema_version: <current>
-category: <Top > Sub>
-platforms: [..]
-formats: [..]
-price: <model and price or unknown>
-first_release: <YYYY-MM or unknown> (confidence: high/medium/low)
-last_update: <YYYY-MM or unknown>
-keywords: [k1, k2, k3]
+name: "<Product>"
+slug: <slug>
+developer: "<Developer, spelled as in developers.yaml>"
+category: <category>/<shelf>[/<sub-shelf>]
+platforms: [macOS, Windows]
+platforms_note: "<OS minimums, other formats, activation>"   # leave out if it's the developer's
+formats: [VST3, AU, AAX]
+price_usd: <list price>          # or `prices:` rows for editions / platform builds
+price_model: <free | paid | freemium | subscription | donation | open-source>
+price_note: "<where and when the price was read>"
+difficulty: <beginner | intermediate | advanced | expert>
+difficulty_reason: "<one line>"
+first_release: "<YYYY-MM>"
+first_release_confidence: <high | medium | low>
+last_update: "<YYYY-MM>"
+last_update_note: "<version and source>"
+added: <YYYY-MM-DD>
+keywords:
+  - k: <feel>
+    why: "<one phrase>"
 differentiators:
-  - text: <one sentence: what sets it apart on its shelf>
-    vs: [<peer-slug>, <peer-slug>]
-difficulty: <beginner | intermediate | advanced | expert> (<one-line reason>)
-industry_use: <staple | used by notable artists | none found>
-risk_label: <none | use at your own risk>
-reality_confidence: <high | medium | low>
+  - text: "<one sentence: what sets it apart on its shelf>"
+tags: []
+industry_use: "<staple | used by notable artists | none found>"
+risk_label: none
+reality_confidence: high
 status: approved
 backfill_review: none
-curator: <name>
+curator: Gad
 approved_by: [claude]
 approved_on: <YYYY-MM-DD>
-added: <YYYY-MM-DD>
 url: <developer link; for free/freemium, the page where the free version is visible>
+stores: []
+links: [{label: "Developer", url: <url>}]
+images: [{src: /images/tools/<slug>/ui.webp, alt: "...", source: "Image: <publisher>", permission: "<origin, URL, date>"}]
+demos: [{title: "...", youtube_id: "...", source: "<channel> (YouTube)", official: true}]
+mentions: [{outlet: "...", title: "...", url: <url>, date: "YYYY-MM", note: "<our one-line summary>"}]
+community:                        # leave places / channels out where they're the developer's
+  sentiment: "<Reddit sentiment in our words, if found>"
+used_by: []
 ---
 
 ## Summary
 2–3 sentences: what it is, how it works, who it's for. (What sets it apart goes in `differentiators`.)
+```
 
-## Keywords
-- k1 — why
-- k2 — why
+`data/notes/<slug>.md`:
 
-## Demos
-- <title> — <channel> — <URL> (best demo)
+```markdown
+# <Product>: curator notes
 
-## Mentions
-- <Source>, <date>: <title> — <URL> — <one-line summary in our words>
-
-## Community
-- Reddit: <overall sentiment in our words> — <thread URLs>
-- Instagram / TikTok: <official account, notable creator posts, or nothing found>
-
-## Community links
-- Discord (official/unofficial): <URL or none found> — <where the link came from>
-- Forum: <URL or none found>
-- Subreddit: <URL or none found>
-- Other (Facebook group, GitHub Discussions, Slack…): <URL or none found>
-- Official channels: <YouTube · Instagram · TikTok · X · …>
-
-## Used by
-- <Person> (<role>) — <song/album if stated> — <source title, date> — <URL>
-
-## Links
-- Developer: <URL>
-- Equipboard: <URL or none>
+For data/listings/<slug>.md. Never shown on the site.
 
 ## Pending keywords
 - <raw term> → suggest: <existing keyword | new>
@@ -218,6 +217,7 @@ url: <developer link; for free/freemium, the page where the free version is visi
 ## History
 - <date> created and published by agent from link sent by <curator>
 ```
+
 
 ## Step 6b — Lists: does it belong in one?
 _Since 8 Dec 2026 (Gad): every new listing is checked against the curated lists at /lists/._
