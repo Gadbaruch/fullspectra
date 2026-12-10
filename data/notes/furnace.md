@@ -1,0 +1,26 @@
+# Furnace: curator notes
+
+For data/listings/furnace.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release cadence: last tagged GitHub release is June 2025; check for newer builds before approval.
+- Discord or forum not checked.
+- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: a young open-source tracker focused on chip emulation
+- 2026-12-07 image from the official GitHub repository; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `detailed` from the listing's own text.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

@@ -1,12 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ShimmerVerb"
 slug: eventide-shimmerverb
 developer: Eventide
 developer_note: "New Jersey effects company behind the H910 and H3000 Harmonizers"
 category: effects/reverb
 platforms: [macOS, Windows, iOS]
-platforms_note: "Windows 10+ (AAX, VST2, VST3) · macOS 10.14+ Intel and Apple Silicon (AAX, AU, VST2, VST3) · iOS 11+ (AUv3 and standalone)"
 formats: [VST3, AU, AAX, AUv3, Standalone]
 price_usd: 99
 price_model: paid
@@ -20,11 +19,9 @@ last_update_note: "No later version noted on the page"
 added: 2026-12-08
 differentiators:
   - text: "A large reverb with two parallel pitch shifters in the feedback, for the 'shimmer' sound Eno and Lanois made with Eventide hardware."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, eventide-blackhole, eventide-mangledverb, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, polyverse-comet, rob-papen-rp-verb-2, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "Feedback can run to infinity, with a three-band crossover to pick which frequencies feed back."
-    vs: *peers
   - text: "Freeze, tempo-synced pre-delay and the H9-style Hotswitch to jump between two settings."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: spacey
     why: "Huge, pitch-shifted tails."
@@ -71,30 +68,9 @@ mentions:
     date: "2020-08"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A reverb with two pitch shifters in its feedback, for the rising 'shimmer' sound Brian Eno and Daniel Lanois built from Eventide hardware on U2's The Unforgettable Fire. Feedback can run to infinity, filtered in three bands. On desktop and iOS.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Reverb: a pitch-shifting shimmer reverb.
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

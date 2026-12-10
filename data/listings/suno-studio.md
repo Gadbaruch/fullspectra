@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Suno Studio"
 slug: suno-studio
 developer: Suno
@@ -21,13 +21,10 @@ last_update_note: "Studio 2.0 on 13 Aug 2026; latest Studio update in Suno's rel
 added: 2026-12-08
 differentiators:
   - text: "Generates new instrument stems or loops from a text prompt that match the key and tempo of the project already on its timeline."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, tinychip-workstation, wotja, zrythm]
   - text: "A chat bar can edit the arrangement, write MIDI parts and build custom effect plugins from a plain-language description."
-    vs: *peers
   - text: "Runs only in the browser and only on a paid Premier plan, and can't load VST, AU or AAX plugins."
-    vs: *peers
   - text: "Splits any imported audio into stems and can remove baked-in effects from a clip."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Its core move is generating new parts, takes and loops with Suno's models inside your project."
@@ -141,26 +138,3 @@ used_by: []
 
 ## Summary
 Suno's browser-based "generative audio workstation": a multitrack DAW where you can import audio or start from a Suno song, then generate new stems, loops and alternate takes that fit your project's key and tempo. Version 2.0 added MIDI tracks with a built-in synth, effects, automation, stem separation and a chat bar that edits the project and builds custom effects from a description. It is for Suno Premier subscribers who want to shape and finish AI-assisted songs and export audio, stems or MIDI to another DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- AI DAW / prompt-based → suggest: generative + high-level (done)
-
-## Missing / to check
-- Images: the official landing-page images (cdn-o.suno.com) and help-centre screenshots (usw2.frontkb-cdn.com) are blocked from this session; the two images are crops of official Suno video thumbnails. Swap for landing-page images when those hosts are reachable.
-- Is Studio desktop-only? MusicTech says it runs only on desktop; Suno's FAQ just says it's browser-based. Platforms set to Web.
-- Training data / licensing questions around Suno's models are outside this listing; MusicRadar reports Suno rebuilt its models with licensed music (not opened).
-- Famous use: none found. Reddit not searchable from this session.
-- First release 25 Sep 2025 ("Introducing Suno Studio" in Suno's release notes).
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under New & experimental: Suno calls it "a first-of-its-kind browser-based generative audio workstation" combining DAW editing with AI generation. Tagged ai.
-- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

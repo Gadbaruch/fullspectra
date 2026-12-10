@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Vital
 slug: vital
 developer: Vital Audio
@@ -21,9 +21,8 @@ last_update_note: "1.6.0 early access for Pro owners (Vital forum, 16 Apr 2026);
 added: 2026-12-07
 differentiators:
   - text: "Spectral warping bends a sound's harmonics directly."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "The full synth is free; turn samples or typed text into wavetables."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Spectral and phase warping, LFOs and stereo modulation keep sounds moving."
@@ -137,27 +136,3 @@ used_by:
 
 ## Summary
 A spectral-warping wavetable synth: besides the usual wavetable morphing, it bends a sound's harmonics directly, which turns simple waves into very different timbres. Everything animates on screen, modulation is drag-and-drop with a preview, and you can turn samples (or typed text) into wavetables. The full synth is free; paid tiers only add presets, wavetables and extras. For anyone who wants a deep, visual wavetable synth without paying for one.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Formats: vital.audio lists no formats. VST3/AU/CLAP/LV2 (plus VST2) come from KVR's product title seen in search; KVR blocked direct reads. Standalone not confirmed. Check the installer.
-- Slug: "vital" (no maker prefix; "vital-audio-vital" read badly). Rename if Gad prefers the prefix rule.
-- Licence: the GitHub source (last push May 2023) is an older version; forum users say current builds aren't published. Licence line says so.
-- Image is a frame from Vital's own demo video on vital.audio (the site has no still screenshots, only a logo).
-- Reddit not searched (blocked for research tools).
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Vital Audio), requested by Gad. Filed under Wavetable: vital.audio title "Spectral warping wavetable synth".
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

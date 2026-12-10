@@ -247,4 +247,4 @@ Gad's notes after testing the branch.
 - Differentiator `vs` peer lists are replaced by one date, `peers_checked` (default `added`). The build warns when a shelf peer was added after it.
 - `data/developers.yaml` holds per-developer defaults (`note`, `platforms_note`, `community` places and channels). Listings leave them out unless the product differs. Set up for 91 developers. 7 listings that had no developer note now show their developer's.
 - Curator notes (Pending keywords, Missing / to check, History) moved to `data/notes/<slug>.md`.
-- `npm run tidy` (`scripts/listings/tidy.ts`) keeps the layout. `publish.sh` runs it before every commit, so a session using an older skill still publishes the new layout. Listing files went from ~5 MB to ~3 MB; about 51k lines were removed.
+- `npm run tidy` (`scripts/listings/tidy.ts`) keeps the layout. `publish.sh` runs it before every commit, so a session using an older skill still publishes the new layout. Listing files went from 10.2 MB to 5.5 MB (2.8 MB of notes moved out; the rest was repetition). About 51k lines were removed.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SynthVR"
 slug: synthvr
 developer: 42tones
@@ -20,11 +20,9 @@ last_update_note: "v1.0 released 31 Jan 2021 (Steam, itch devlog); v1.0.3 on 7 F
 added: 2026-12-07
 differentiators:
   - text: "The only VR instrument on this shelf: you build a Eurorack-style system of 30+ modules floating around you and patch it with your hands."
-    vs: &peers [xils-lab-xils-4, arturia-korg-ms-20-v, arturia-modular-v, warsaw-wave-revolt, korg-ms-20, xils-lab-xils-3-le, u-he-zebra-legacy, softube-modular, arturia-synthi-v, gforce-map, native-instruments-absynth, arturia-buchla-easel-v, u-he-bazillecm, korg-arp-2600, u-he-ace, u-he-bazille, roland-system-100, arturia-arp-2600-v, komorra-mkpryzmat]
   - text: "Runs standalone on Meta Quest headsets as well as on PC VR through Steam, with no DAW or computer plugin involved."
-    vs: *peers
   - text: "Patches can be shared online, and you can browse other users' creations at random; multichannel recording captures what you make."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "A Eurorack-style system of 30+ modules (oscillators, sequencers, effects, logic) you patch freely."
@@ -129,20 +127,3 @@ used_by: []
 
 ## Summary
 A Eurorack-style modular synthesizer built for virtual reality. You pull more than 30 modules (oscillators, filters, sequencers, effects, logic) out of thin air, wire them with virtual cables and play the result around you, with control signals running at audio rate like real modular. Patches can be shared and browsed online, and multichannel recording captures what you make. It suits modular-curious players who want to patch big systems without buying hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- eurorack → suggest: hardware-like? (or leave in summary)
-
-## Missing / to check
-- Shelf: asked for VR & XR worlds, filed under Synths › Modular synths instead. The Toys test applies: it's a working modular synth with multichannel recording, so someone could make a track with it (PatchWorld, also VR, sits in Workstations › Modular & patching). Alternative: Toys › VR & XR worlds.
-- Developer site www.42tones.com is linked from Steam but was unreachable from this session (no response), so not read.
-- last_update: only the itch.io Quest build date (Feb 2021) was found; Steam's update history and the Meta version weren't read. Activity since 2021 is unclear; recheck that it's still maintained.
-- MIDI support not confirmed on any page read.
-- Mentions from search results and Steam links; none read here.
-- Used by: none found. Reddit and Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Modular synths (Toys test, see Missing): Steam and itch call it "a modular synthesizer environment built from the ground up for virtual reality", "based on the Eurorack standard". Facts from the Steam, Meta Horizon Store and itch.io pages, YouTube oEmbed and search results.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 19 other live listings on the shelf. Facts from the listing's own summary and fields.

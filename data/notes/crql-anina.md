@@ -1,0 +1,19 @@
+# ANINA: curator notes
+
+For data/listings/crql-anina.md. Never shown on the site.
+
+## Pending keywords
+- resonance suppression → suggest: new (function, not a Feel)
+
+## Missing / to check
+- Research limits: crql.works ANINA, downloads and help pages and Rekkerd's release post read on 2026-12-09. Other coverage (Bedroom Producers Blog 20 Feb 2026 and 4 Mar 2026 Trackspacer-alternatives round-up, Gearnews, KVR forum) seen only in search results without headlines, so not listed.
+- ANINA's page quotes AU5, Weaver Beats and Bedroom Producers Blog; testimonials, not "used by".
+- Release date of 1.1.1 not shown.
+- Filed under EQ & filter next to Smooth Operator and Curves Equator (resonance suppressors); Dynamics is the alternative.
+- Reddit not searchable from this session. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under EQ & filter: CRQL describes "spectral resonance suppression" and "spectral shaping", the same job as the resonance suppressors already on this shelf. Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peers `polyverse-supermodal`, `sinevibes-cluster`, `uvi-shade` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

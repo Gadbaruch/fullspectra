@@ -1,0 +1,18 @@
+# Glicol: curator notes
+
+For data/listings/glicol.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Only a logo is available as an official image (glicol.org renders in JS; no screenshots in README).
+- DUO record title not read (page returned no title to curl); confirm it's the thesis that includes Glicol.
+- Platforms: CLI and Rust crate imply macOS/Linux/Windows but no official binaries; kept to Web.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "graph-oriented live coding language".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

@@ -1,0 +1,15 @@
+# Phosphor 3: curator notes
+
+For data/listings/audio-damage-phosphor-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video found.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM & additive: an additive synth.
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

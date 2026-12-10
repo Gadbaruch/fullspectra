@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Loopcloud"
 slug: loopmasters-loopcloud
 developer: Loopmasters
@@ -20,11 +20,9 @@ last_update_note: "Loopcloud 8, released October 2026 (Sonic State, 23 Oct 2026)
 added: 2026-12-07
 differentiators:
   - text: "A subscription to millions of loops, one-shots and MIDI files; monthly points download sounds you keep, and your own folders are tagged in the same browser."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Edits sounds and adds effects before they go into the DAW, played in time and key with the track through the SYNC + SOUNDS plug-in."
-    vs: *peers
   - text: "Version 8's Inspire builds a multi-layer loop idea from a genre, also in iOS and Android apps away from the computer."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built around millions of loops and one-shots you audition in time and in key with your track."
@@ -121,23 +119,3 @@ used_by: []
 
 ## Summary
 A subscription sample service and browser: search millions of loops, one-shots and MIDI files, hear them in time and in key with your track, edit and add effects, then drag them into your DAW. It also scans and tags your own sample folders so everything is searchable in one place. Version 8 adds Inspire, which builds a multi-layer loop idea from a genre, plus mobile apps.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sample library / subscription → function, not a Feel
-
-## Missing / to check
-- Price model: subscription, so price_usd 0 per the schema rules. All prices from loopcloud.com plans page. A free plan isn't offered; trial only.
-- First release: launched April 2017 (BPB 2017-04-10), announced January 2017 (KVR). Medium confidence.
-- Tags: not tagged [ai] although Loopcloud uses analysis and "intelligent tools"; Loopmasters doesn't describe them as AI on the pages read. Judgement call.
-- Platforms: iOS and Android included because official companion apps exist (App Store and Google Play links on loopcloud.com); they browse and save sounds rather than make music.
-- Formats: plug-ins also come as VST2 (see platforms_note).
-- Mentions: MusicTech, Production Expert and Attack dates not seen; attackmagazine.com blocked by the proxy (known from search results).
-- Developer: Loopmasters Ltd (copyright line on loopcloud.com); location and size not checked.
-- Other social channels, Discord and Reddit not checked.
-- Famous use: none found.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: loopcloud.com says it "organizes your entire existing sound library by key and tempo" alongside the cloud library. Facts from loopcloud.com (home, features, plans, plugin suite) and search results. Demos checked with YouTube oEmbed (6). 1 official interface image.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FamiStudio"
 slug: famistudio
 developer: BleuBleu
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A NES music editor with a modern DAW-style piano roll instead of a tracker grid."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "Supports the NES expansion chips (VRC6, VRC7, FDS, MMC5, Namco 163, S5B, EPSM) and DPCM samples."
-    vs: *peers
   - text: "Exports WAV, NSF, ROM and sound-engine code for NES homebrew."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "Real NES sound."
@@ -75,15 +72,3 @@ used_by: []
 
 ## Summary
 A free NES music editor that works like a modern DAW: a piano roll with drag-and-drop notes, instruments and envelopes, but every sound is the real Nintendo chip and its expansions. It exports audio, NSF files and code for homebrew games.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: an NES music editor.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

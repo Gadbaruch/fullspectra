@@ -1,0 +1,14 @@
+# Skynr MIDI: curator notes
+
+For data/listings/skynr-midi.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month estimated from itch.io upload order (no date shown on the page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: audio-to-MIDI transcription.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

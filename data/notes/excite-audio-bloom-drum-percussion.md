@@ -1,0 +1,13 @@
+# Bloom Drum Percussion: curator notes
+
+For data/listings/excite-audio-bloom-drum-percussion.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price and release date not readable on Excite Audio’s page.
+- No official demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Percussion: sampled hand-percussion grooves.

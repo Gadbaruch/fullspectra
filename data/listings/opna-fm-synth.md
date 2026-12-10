@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "OPNA FM Synth"
 slug: opna-fm-synth
 developer: trp.
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Emulates the Yamaha YM2608 (OPNA) chip of 1980s Japanese computers, via the ymfm library."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, isivisi-slurp, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth]
   - text: "Reproduces the chip’s sample rates and output timing."
-    vs: *peers
   - text: "Minimal modern interface."
-    vs: *peers
 keywords:
   - k: vintage
     why: "PC-98-era FM."
@@ -68,14 +65,3 @@ used_by: []
 
 ## Summary
 A free plugin that emulates the YM2608 (OPNA), the FM sound chip of Japanese home computers like the PC-88 and PC-98, with accurate timing and grit.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under FM & additive: a YM2608 chip synth.

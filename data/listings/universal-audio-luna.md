@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LUNA"
 slug: universal-audio-luna
 developer: Universal Audio
-developer_note: "Scotts Valley, California; makes Apollo and Volt interfaces and UAD plug-ins"
 category: workstations/full-daws
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows · works with any audio interface, accelerated on Apollo and UAD hardware"
@@ -27,9 +26,8 @@ keywords:
     why: "LUNA Play is a stripped-down recorder that sets levels and presets for you."
 differentiators:
   - text: "Console and tape emulations built in, integrated with UA's Apollo and Volt interfaces."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform]
   - text: "LUNA Play sets levels and presets for you."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -104,24 +102,3 @@ used_by_note: "uaudio.com shows a wall of engineers and producers (Vance Powell,
 
 ## Summary
 Universal Audio's DAW, built for recording songs and bands, with built-in console and tape emulations and close integration with UA's Apollo and Volt interfaces. Version 3.0 adds LUNA Play, a quick recorder that sets levels and presets for you, plus stem separation, audio-to-MIDI and lyric and chord tools powered by Moises. LUNA Free covers the basics; LUNA Studio adds UAD plug-ins, ARA and the extensions.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Price: LUNA Studio was $99 during a holiday sale on 7 Dec 2026; launch reports gave $199. Confirm list price.
-- first_release: LUNA was announced in 2020 for Mac; Windows support came later (date not checked).
-- uadforum.com: linked from uaudio.com but its official status is unclear.
-- YouTube channel URL not read from uaudio.com; confirm. Other socials not checked. Reddit not checked.
-- tags: ai for the Moises-powered tools and stem separation; check if Gad wants it.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: UA calls it "our award-winning digital audio workstation for macOS and Windows"
-- 2026-12-07 images from uaudio.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

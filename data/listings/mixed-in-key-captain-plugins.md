@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Captain Plugins"
 slug: mixed-in-key-captain-plugins
 developer: Mixed In Key
@@ -19,11 +19,9 @@ last_update_note: "8.0.0.10287 on 12 Feb 2026 (Mixed In Key release notes)."
 added: 2026-12-08
 differentiators:
   - text: Five linked plug-ins (Chords, Melody, Deep for bass, Play and Beat) share one chord progression and stay in sync.
-    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: Includes 250 sounds, sampled and Phase Plant patches, so parts play without loading a separate instrument.
-    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: Magic Buttons generate variations of a chord, melody or bass part, which export as MIDI or audio.
-    vs: [landr-composer, xfer-cthulhu, stochas, fugue-machine-rubato, audiomodern-riffer, omg-instruments-bluearp, trackbout-ripchord, feelyoursound-chordpotion, scaler-music-scaler-3, w-a-production-instachord-2, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
+peers_checked: 2026-12-09
 keywords:
   - k: scale-locked
     why: "Everything is written in the key and scale you set."
@@ -102,26 +100,3 @@ used_by_note: "David Guetta, KSHMR, Kaskade and others quoted on mixedinkey.com 
 
 ## Summary
 A set of five MIDI plug-ins that write music together: Captain Chords builds a progression in your chosen key, and Melody, Deep (bass), Play and Beat write parts that follow it. Each plug-in has rhythm presets and Magic Buttons for variations, can play its built-in sounds or drive your own instruments, and exports MIDI or audio to your DAW. It's for producers and beatmakers who want harmony and melody ideas without knowing much theory.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-none
-
-## Missing / to check
-- Name: the brief said "Captain Plugins Epic" (version 7). Version 8 (Feb 2026) is sold as "Captain Plugins"; listed under the current name.
-- Price: the official price loads from shop.mixedinkey.com (not reachable); $99 is for version 7 Epic per Rekkerd via search. Confirm the version 8 price and any subscription option.
-- Formats: VST3/AU from KVR via search; AAX and standalone not confirmed. Workspaces, VST hosting and MIDI OUT are mentioned on the product page.
-- Image: the only usable official image still shows "Captain Chords Epic" branding (version 7 interface). A second official screenshot (Captain-Chords-Screenshot) was a near-duplicate and was dropped.
-- Used by: testimonials only; nothing independent sourced.
-
-## History
-- 2026-12-08 created and published by agent (batch 5); 5 demos checked with YouTube oEmbed; 1 official image
-- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Softube Modular"
 slug: softube-modular
 developer: Softube
@@ -28,9 +28,8 @@ keywords:
     why: "Softube pitches it as open-world experimentation, for sounds and effects alike."
 differentiators:
   - text: "Component-modelled Doepfer modules, with optional Buchla, Intellijel, 4ms and Mutable modules."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "Works as an effect as well as an instrument."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none
@@ -109,13 +108,6 @@ community:
       status: none-found
     - type: Forum
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/SoftubeStudios
-    - label: Instagram
-      url: https://www.instagram.com/softubestudios/
-    - label: Facebook
-      url: https://www.facebook.com/SoftubeStudios/
   sentiment: "Reviews praise the sound and the licensed modules; complaints are CPU load on big patches, a fixed window size and limited MIDI control."
 used_by:
   - who: "James Holden (producer, Border Community)"
@@ -132,30 +124,3 @@ used_by_note: "Richard Devine's line is an endorsement on Softube's own page."
 
 ## Summary
 A Eurorack-style modular synth plugin made with Doepfer: seven component-modelled Doepfer modules and about 50 utility modules come in the box, and premium modules from Buchla, Intellijel, 4ms and Mutable Instruments can be added. It works as an instrument or an effect inside your DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Instruments › Synths › Modular synths: Softube calls it "a modular synthesizer plug-in" and sells it as a plugin; there is no standalone. Alternative: Workstations › Modular & patching, as it also hosts third-party module packs.
-- Formats from "AU, VST, VST3 and/or AAX compatible DAW host" on the product page.
-- Industry use lowered to "used by notable artists" (critic 2026-12-10): staple needs 3 independent sourced uses; Devine's is an endorsement on Softube's page.
-- Reddit, Equipboard not checked.
-- Module packs are add-ons for this host only: not listed separately.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under instruments/synths/modular-synths: "Modular is a modular synthesizer plug-in, developed in partnership with Doepfer" (softube.com/modular), same shelf as Arturia Modular V
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).
-- 2026-12-10 critic: industry_use was staple with only two independent sources (Devine's line is a Softube endorsement); set to used by notable artists (Claude, audit)
-- 2026-12-10 critic: last_update 2020 was stale: Softube release notes show 2.6.41 (Aug 2026) (Claude, audit)

@@ -1,0 +1,29 @@
+# InPhase LT: curator notes
+
+For data/listings/waves-inphase-lt.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: filed under EQ & filter (phase-shift filters).
+- First release: available by 2012-07 (Sound On Sound review 'Waves InPhase'); launch news not found
+- Demos: no official Waves video matched; independent videos only.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/eq-filter from Waves' official description (Waves lists it under 'Effects')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-8200); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-spliteq-2); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

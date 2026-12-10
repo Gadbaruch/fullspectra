@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bloom"
 slug: bloom
 developer: Brian Eno and Peter Chilvers
@@ -20,9 +20,8 @@ last_update_note: "Bloom 3.2 on the App Store (19 Sep 2023); Bloom: 10 Worlds la
 added: 2026-12-07
 differentiators:
   - text: "Composes on its own once you stop touching the screen."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, ambient-garden, brain-fm, brian-eno-reflection, chrome-music-lab, electronauts, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope, virtuoso, abundant-music]
   - text: "Each tap plays a note with a spreading circle that repeats and fades, so you seed the piece by touch."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "When left idle it keeps making new music and visuals, never the same twice."
@@ -101,40 +100,9 @@ mentions:
     url: https://www.synthtopia.com/content/2008/10/08/brian-eno-releases-ambient-music-iphone-application/
     date: "2008-10"
     note: "Original release news."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@generativemusicapps
 used_by: []
 used_by_note: "Made by Brian Eno and Peter Chilvers themselves; no other sourced use found."
 ---
 
 ## Summary
 An endless music box for iPhone and iPad by Brian Eno and Peter Chilvers. Tap the screen and each touch plays a note and a spreading circle that repeats and fades; stop touching and the app starts composing on its own. The 2018 Bloom: 10 Worlds edition adds ten new sound worlds and runs on Android too.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- One listing covers Bloom and Bloom: 10 Worlds (same idea, same makers). Decide whether 10 Worlds needs its own listing. 10 Worlds hasn't been updated since Feb 2019 but is still sold on the App Store (iOS 11 or later) and Google Play as of 2026-12-07; not tested on a device.
-- Images come from the current Bloom App Store page (version 3.2).
-- Reddit not checked (blocked for the research tools); Instagram not checked. Equipboard: no page (searched 2026-12-07).
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Generative pieces: the developers call it "an endless music machine" that "plays itself"; built for play and listening rather than producing tracks
-- 2026-12-07 images from the App Store page; demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: Google Play link for Bloom: 10 Worlds (from generativemusic.com) and the generativemusicapps YouTube channel added
-- 2026-12-07 resolved more Missing items: 10 Worlds confirmed still on sale on both stores; images confirmed as the current store page; Equipboard checked (no page)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of toys (5 listings).
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

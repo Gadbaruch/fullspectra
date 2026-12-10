@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Cabbage
 slug: cabbage
 developer: Rory Walsh and contributors
@@ -21,9 +21,8 @@ last_update_note: "Cabbage 3.0.81-beta (4 Dec 2026, cabbageaudio.com)"
 added: 2026-12-07
 differentiators:
   - text: "Turns Csound code into plugins, with interfaces built in HTML, CSS and JavaScript."
-    vs: &peers [ableton-link, audiokit, clap, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Exports from inside VS Code."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: high-level
     why: "Write a Csound instrument, add a web UI, export a plugin, all without C++."
@@ -92,23 +91,3 @@ used_by_note: "None found."
 
 ## Summary
 A framework for turning Csound code into DAW plugins. You write the sound in Csound, build the interface with HTML, CSS and JavaScript, and export VST3, CLAP or AU plugins from inside VS Code. Version 3 (in beta) replaced the old standalone editor with this web-based workflow.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Cabbage 3 is labelled beta on its own site (3.0.81-beta) although the homepage says "out of alpha".
-- First release: Cabbage dates back to around 2008 (older Csound-based plugins); the current repo starts Oct 2016. Low confidence.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- No press mentions found (searches returned only HISE).
-- Overlap with Csound listing (Csound is the sound engine).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: cabbageaudio.com calls it "a framework for audio software development".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

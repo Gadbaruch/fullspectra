@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: OTT
 slug: xfer-ott
 developer: Xfer Records
-developer_note: "Steve Duda's company, makers of Serum"
 category: effects/dynamics
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon native since 1.31) · Windows 64-bit · Also VST2"
@@ -20,11 +19,9 @@ last_update_note: "v1.33 brought a new resizable UI and VST3 (BPB, May 2022); la
 added: 2026-12-07
 differentiators:
   - text: "One of four free plugins on this shelf."
-    vs: &peers [arturia-bus-peak, arturia-bus-transient, arturia-comp-diode-609, arturia-comp-fet-76, arturia-comp-tube-sta, arturia-comp-vca-65, baby-audio-beat-slammer, baby-audio-i-heart-ny, baby-audio-ihny-2, baby-audio-parallel-aggressor, brainworx-bx-clipper, brainworx-bx-glue, brainworx-bx-limiter-true-peak, brainworx-bx-townhouse-buss-compressor, brainworx-bx-xl, elysia-alpha-compressor, fabfilter-pro-c, fabfilter-pro-ds, fabfilter-pro-g, fabfilter-pro-l, fabfilter-pro-mb, native-instruments-solid-bus-comp, native-instruments-solid-dynamics, native-instruments-supercharger, native-instruments-supercharger-gt, native-instruments-transient-master, native-instruments-vc-160, native-instruments-vc-2a, native-instruments-vc-76, shadow-hills-mastering-compressor, soundtoys-devil-loc-deluxe, spl-iron, spl-transient-designer-plus, u-he-presswerk, unfiltered-audio-g8, unfiltered-audio-zip, vertigo-vsc-2, waves-abbey-road-rs124, waves-api-2500, waves-bass-rider, waves-bss-dpr-402, waves-c1-compressor, waves-c4-multiband-compressor, waves-c6-multiband-compressor, waves-cla-2a, waves-cla-3a, waves-cla-76, waves-dbx-160, waves-deesser, waves-emo-d5-dynamics, waves-h-comp-hybrid-compressor, waves-idx-intelligent-dynamics, waves-kramer-pie-compressor, waves-l1-ultramaximizer, waves-l2-ultramaximizer, waves-l3-16-multimaximizer, waves-l3-multimaximizer, waves-l4-ultramaximizer, waves-linear-phase-multiband-compressor, waves-magma-stressbox, waves-manny-marroquin-tone-shaper, waves-manny-marroquin-triple-d, waves-maxxvolume, waves-mv2, waves-oneknob-louder, waves-oneknob-pressure, waves-oneknob-pumper, waves-playlist-rider, waves-pse, waves-puigchild-compressor, waves-renaissance-axx, waves-renaissance-compressor, waves-renaissance-deesser, waves-renaissance-vox, waves-sibilance, waves-smack-attack, waves-spherix-immersive-compressor-limiter, waves-ssl-g-master-buss-compressor, waves-trans-x, waves-v-comp, waves-vocal-rider, pulsar-audio-1178, relab-176, softube-vca-compressor, minimal-audio-fuse-compressor, mastering-the-mix-limiter, audio-damage-evil-otto, ik-multimedia-comprexxor, zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2, techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000]
   - text: "Upward and downward compression on three bands at once, blended in with one Depth knob."
-    vs: *peers
   - text: "Based on a popular 'over the top' Ableton preset."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: aggressive
     why: "Recreates an 'over the top' upward and downward multiband setting: loud and in your face."
@@ -96,9 +93,6 @@ community:
       url: https://support.xferrecords.com
     - type: Discord
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@XferRecords
 used_by:
   - who: "Ian Kirkpatrick (producer, Dua Lipa 'Don't Start Now')"
     what: "Calls himself a fan; uses it in small doses to brighten things or remove mid-range (SOS Inside Track, May 2020)."
@@ -119,30 +113,3 @@ used_by:
 
 ## Summary
 A free three-band multiband compressor that pushes quiet detail up and loud peaks down at the same time, based on a popular "over the top" Ableton preset. One Depth knob blends it in, so it can go from a light lift to a crushed, hyped sound. A fixture of electronic and pop production on synths, drums, vocals and even the master.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
-
-## Missing / to check
-- Images: composited from the official installer's interface graphics (faceplate plus knobs at default values); the band meters and readouts are drawn by the plugin's code and are missing, so a real screenshot would be better.
-- Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
-- MusicRadar explainer and Attack round-up dates not recorded.
-- Reddit not searched (blocked for research tools).
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-07 interface image added from the official installer's interface graphics
-- 2026-12-07 image redone: knobs composited onto the faceplate from the installer's own graphics (Gad)
-- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto): "one of three free plugins" rewritten to four (Evil OTTO desktop is free); the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

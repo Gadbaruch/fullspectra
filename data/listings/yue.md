@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: YuE2
 slug: yue
 developer: M-A-P and HKUST, with partners
@@ -21,9 +21,8 @@ last_update_note: "yue2-v0.1.6 (GitHub release, Sep 2026); YuE2 weights on Huggi
 added: 2026-12-07
 differentiators:
   - text: "Writes an editable melody-and-chord plan first, then renders the song."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open]
   - text: "Free for individual creators, including selling results, but companies need a commercial licence for the weights."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Full songs with vocals and accompaniment from lyrics and a style prompt."
@@ -91,22 +90,3 @@ used_by_note: "None found."
 
 ## Summary
 An open song-generation model from the M-A-P research community and HKUST. Give it lyrics and a style and it first writes a melody-and-chord plan, then renders a full song with vocals and accompaniment; you can edit the plan, make covers or generate instrumentals. Individual creators can use it free and sell the results; companies need a licence.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-to-music → suggest: new
-
-## Missing / to check
-- Licence read from the GitHub README and MODEL_LICENSE (7 Dec 2026): code Apache 2.0, YuE2 weights CC BY-NC 4.0 with an "individual creator permission" (monetise outputs, no royalties); company use needs a commercial licence. The original YuE (Jan 2025) weights were Apache-2.0 and remain on Hugging Face.
-- Listing covers YuE2 (current); slug kept version-free. Name could be "YuE" with YuE2 noted instead.
-- TechCrunch blocks automated fetches; mention from search result; it covers YuE v1.
-- Training data not stated by the developers (per TechCrunch for v1).
-- Images: official logo (code-tool rule: no official interface screenshot found).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "frontier music generation with symbolic planning, zero-shot covers, and agentic music editing".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

@@ -1,0 +1,19 @@
+# Mazetools Mutant: curator notes
+
+For data/listings/mazetools-mutant.md. Never shown on the site.
+
+## Pending keywords
+- multiperspective → leave in summary
+
+## Missing / to check
+- Android: the developer site lists Mutant for Android; the Google Play page wasn't reachable from this session (developer link used).
+- Steam shows too few reviews to score; App Store rating 4.2 from 31 per search result (not opened).
+- Shelf: alternatives are Workstations › Grooveboxes (built-in synths, drum sequencers and sampler) or Toys › Musical toys.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer says Mutant "lets you make music in loops" and "stands for experimenting"; the hypercube workflow fits no standard workstation shelf. Facts from the Steam page, API and news, mazetools.com, the App Store lookup API, Gearnews and Synthtopia, and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-09 link check: the Google Play developer page returned 404, so it was removed; Android stays per the developer site (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

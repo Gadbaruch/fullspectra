@@ -1,0 +1,25 @@
+# eMastered: curator notes
+
+For data/listings/emastered.md. Never shown on the site.
+
+## Pending keywords
+- AI mastering → function, covered by the ai tag
+- reference matching → suggest: new (feature, probably not a Feel)
+
+## Missing / to check
+- Prices: see price_note; current USD prices not read (pricing page is script-rendered, help.emastered.com behind a Cloudflare check). The $9 figure is approximate.
+- Images: the home page hero is an abstract background, not the interface; no interface screenshot or press kit found on emastered.com (images on new-cdn.emastered.com not checked further).
+- Demo 1 is from the channel "eMastered Mastering" (@emasteredmastering7993); not confirmed as eMastered's own channel, so marked unofficial.
+- "Made by Grammy-winning engineers" is the developer's own claim; who they are (search results name Smith Carlson and founder/CEO Collin McLoughlin) was not confirmed on a page read here.
+- Official social channels not found in the readable page text.
+- Famous use: none found (MusicRadar, SOS searches; site testimonials not counted).
+- Reddit not searchable from this session.
+
+## History
+- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Mastering assistants: the site calls it "an online mastering engine … powered by AI". Tagged ai. Facts from emastered.com (home and pricing pages, readable text only), MusicRadar (1 Dec 2023 test) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "WORMHOLE"
 slug: zynaptiq-wormhole
 developer: Zynaptiq
-developer_note: "Maker of spectral and AI-driven audio tools such as UNFILTER, PITCHMAP and ADAPTIVERB"
 category: effects/multi-fx
 tags: [experimental]
 platforms: [macOS, Windows]
@@ -22,11 +21,9 @@ last_update_note: "Version 1.3.0 (15 Dec 2022: native Apple Silicon, VST3 fixes 
 added: 2026-12-08
 differentiators:
   - text: "Pitch shifting over ±4 octaves and frequency shifting over ±4 kHz in one stage, plus detune modes that push left and right in opposite directions."
-    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, darktype-bassify, devious-machines-infiltrator, eventide-physion-mk-ii, heavyocity-punish, ik-multimedia-amplitube-5, ik-multimedia-tonex, izotope-fxeq, izotope-neutron-5, izotope-stutter-edit-2, klevgrand-stark, korg-kaoss-pad, lindell-80-series, luma-audio-luma-fx, lunacy-beam, ml-sound-lab-amped-omni, native-instruments-guitar-rig, roland-jc-120, scaler-music-liquify, soundtoys-effect-rack, surge-xt-effects, two-notes-genome, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, universal-audio-paradise-guitar-studio, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel, xln-audio-db-30-drum-butter, ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console, daniel-gergely-diffuse]
   - text: "A spectral Warp stage that lands between ring modulation, frequency shifting and a resonator, steered by Depth, Poles and a Tilt trackball."
-    vs: *peers
   - text: "An FX Blend stage that can morph the dry and processed signals into one sound instead of crossfading them, with hall reverbs before and after it."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Spectral warping and extreme shifting turn voices and instruments into alien, robotic or metallic sounds."
@@ -122,13 +119,6 @@ mentions:
     date: "2017-04"
     note: "Release news from Musikmesse."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/zynaptiq
@@ -152,32 +142,3 @@ used_by:
 
 ## Summary
 A sound-design effect that chains a spectral Warp stage, a combined pitch and frequency shifter, two hall reverbs and a short delay, then joins the result with the dry signal by crossfading or by morphing the two into one sound. Warp and Shift can swap places, each stage has its own mix, and a randomiser and MIDI learn help explore. Made for film, game and TV sound designers and for producers who want alien voices, drones, detuned widening and shifted tails.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- otherworldly / alien / sci-fi (the developer's main pitch; nearest Feels are experimental and cinematic)
-- metallic (Sound On Sound on the Warp sound; nearest Feel: glassy, not used)
-
-## Missing / to check
-- Shelf: Zynaptiq calls it a "multi-effects powerhouse", Plugin Boutique files it under Effects / Multi-Effect and Rekkerd's launch headline says "multi-fx plugin", so it sits on Multi-FX. Its core is spectral (Warp "time-domain local spectrum inversion"), so Effects › Spectral & granular is the alternative; Pitch & vocal is a second one for the shifter.
-- Image: zynaptiq.com's own interface screenshot sits under /typo3temp/, which its robots.txt disallows, so it wasn't downloaded; the other product-page graphics (uploads/pics) show only the central dial artwork. The image is Plugin Boutique's product image (authorised reseller). It shows the main window without the delay and blend controls.
-- Price: Zynaptiq's buy page shows USD 149 / EUR 149 with a Black Friday price of 69 on 8 Dec 2026; 149 is taken as the list price (KVR also lists $149). At launch (April 2017) the regular price was USD 179 / EUR 199 per launch news.
-- Manual: Zynaptiq's downloads page links no manual (SOS mentions one shipping with the plugin).
-- Sample rates / latency not stated on the specifications page (launch news says 44.1–192 kHz).
-- Industry use: three sourced users, two of them from Zynaptiq's own testimonials page; only Petri Alanko is from an independent interview. Rated "used by notable artists" rather than staple, since staple needs three independent sources (coordinator decision, 2026-12-08).
-- Famous use: Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Equipboard searched together in one query; Equipboard item page not opened; Mix with the Masters / Pensado / Tape Notes not searched.
-- Reddit: not searchable with our tools (blocked); community sentiment not checked. Instagram / TikTok: not searched.
-- Musikmesse 2016 SOS video shows a pre-release preview; the product shipped in April 2017.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Zynaptiq's product page calls it "the new indispensable multi-effects powerhouse" and Plugin Boutique sells it under Effects / Multi-Effect (spectral & granular noted as the alternative).
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

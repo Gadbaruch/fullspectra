@@ -1,0 +1,19 @@
+# PEEL: curator notes
+
+For data/listings/zplane-peel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: zplane calls it a "spectral isolator EQ"; EQ & filter or Stem separation (where its sibling PEEL STEMS sits) are the alternatives. Filed by its core function, spectral and stereo selection.
+- Current list price on zplane's shop not confirmed (Black Friday sale running); €39 is the launch price. Plugin Boutique lists $40.
+- Last update date not found (demo is v1.1.3).
+- Famous use and Reddit not searched beyond the developer page and press.
+
+## History
+- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Spectral & granular: zplane's page calls it "flexible spectral and spatial isolation". Not a duplicate of PEEL STEMS: zplane sells both as separate products.
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

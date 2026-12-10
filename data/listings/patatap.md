@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Patatap"
 slug: patatap
 developer: Jono Brandel and Lullatone
@@ -27,11 +27,9 @@ keywords:
     why: "Each key or touch plays and animates instantly, so you can jam rhythms live."
 differentiators:
   - text: "Each letter key or tap fires one sound with its own animated shape, and you can switch colour palettes, each with a matching sound set, on the fly."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "The only toy on this shelf that runs both in the browser and as an offline iPhone, iPad and Mac app."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "The app can be played from a MIDI controller or a DAW, such as an OP-Z or Ableton Live, according to its release notes."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, typatone, yatatoy-loopimal, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -112,13 +110,6 @@ mentions:
     url: https://creativebloq.com/creativity/beautiful-website-visualizes-music-addictive-way-31411154
     note: "Short design-news item on the launch."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: "YouTube (Lullatone)"
       url: https://www.youtube.com/@lullatone
@@ -130,25 +121,3 @@ used_by_note: "None found."
 
 ## Summary
 A browser toy that turns your keyboard into an animated sound kit. Every letter key (or a tap on a phone or tablet) plays a short sound by the duo Lullatone and launches a matching burst of shapes, and you can switch between colour palettes that each bring their own set of sounds. It's for anyone who wants a few minutes of rhythm-tapping and colour, from small children to designers interested in visual music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- synesthesia / visual music → suggest: audiovisual (already used)
-
-## Missing / to check
-- Sound sets: the app has six sound sets per the developer's App Store review replies (a seventh, made with Red Bull Music, was withdrawn when its licence expired). Lullatone's post says you "switch between multiple color palettes and matching soundscapes on the fly"; which key does it wasn't checked (the site wasn't played in a browser).
-- Android: patatap.com's metadata links a Google Play app (com.jonobr1.Patatap); play.google.com is blocked from this session, so it isn't listed.
-- The site carries a flashing-images warning.
-- Mentions are from search results; none opened, so dates are missing. The CreativeApplications.Net and Vice titles are taken from their URLs (search showed no headline); check them.
-- Used by: none found (general search only; no music-tech outlet coverage of artist use).
-- Reddit not searched.
-
-## History
-- 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Musical toys: the developers call it "a portable animation and sound kit" and Lullatone "an interactive instrument"; it's built for play, not for producing tracks. Facts from patatap.com, lullatone.com (Patatap post, 26 Mar 2014), the App Store page, YouTube oEmbed and search results.
-- 2026-12-08 differentiator 2 reworded by agent after LOOPIMAL (an iOS-only app) joined the shelf: "Unlike the others, which run only in the browser" was no longer true; groove-pizza and yatatoy-loopimal added to vs
-- 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

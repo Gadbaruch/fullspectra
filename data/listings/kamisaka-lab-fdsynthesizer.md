@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FDSynthesizer"
 slug: kamisaka-lab-fdsynthesizer
 developer: Kamisaka Lab
@@ -20,11 +20,8 @@ last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
 differentiators:
   - text: "Emulates the Famicom Disk System expansion sound chip."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth]
   - text: "A 64-step wavetable combined with a 32-entry modulation table, as on the original."
-    vs: *peers
   - text: "Adds modern conveniences on top of the chip behaviour."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "FDS sound."
@@ -68,14 +65,3 @@ used_by: []
 
 ## Summary
 A plugin that emulates the Famicom Disk System's extra sound chip, known for its warbly wavetable tones. Draw the 64-step wave and modulation table, or build it from harmonics.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Wavetable: a Famicom Disk System chip synth.

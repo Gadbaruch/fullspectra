@@ -1,0 +1,14 @@
+# WEJAM: curator notes
+
+For data/listings/wejam.md. Never shown on the site.
+
+## Missing / to check
+- No independent reviews found in the targeted outlet searches; mentions empty.
+- Interaction Ideas portfolio says 2017, 6,000+ monthly users and 4.6+ stars; not independently checked.
+- Nintendo Switch is not a filter platform; noted in platforms_note.
+- Google Play page not opened (link taken from wejam.com).
+- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
+- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: wejam.com and the Interaction Ideas portfolio call it a 'multiplayer music app/game', and Steam says it 'is not a pro-audio tool' (no import, export or MIDI). Facts from the Steam API, wejam.com, interactionideas.com, the App Store page, YouTube oEmbed and search results.

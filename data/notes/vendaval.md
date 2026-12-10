@@ -1,0 +1,14 @@
+# Vendaval: curator notes
+
+For data/listings/vendaval.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month estimated from itch.io upload order (no date shown on the page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Experimental: a wind synth.
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

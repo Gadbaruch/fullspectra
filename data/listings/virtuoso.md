@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Virtuoso"
 slug: virtuoso
 developer: Really Interactive
@@ -20,9 +20,8 @@ last_update_note: "Steam Frame release (Steam news, 16 Nov 2026); Holiday Update
 added: 2026-12-07
 differentiators:
   - text: "Seven instruments invented for VR, such as a three-dimensional organ."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, korg-gadget-vr, vinyl-reality]
   - text: "A looper for layering and sharing what you play."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: immersive
     why: "Seven instruments designed for VR that you play with your hands around you."
@@ -114,26 +113,3 @@ used_by: []
 
 ## Summary
 A VR music sandbox with seven instruments invented for virtual reality: floating drum pads, a three-dimensional organ, a harp, a microphone with reverb. Play them with your hands, layer parts with the looper and share the result. Scales and tempo sync keep beginners sounding right, which makes it more a playground than a production tool.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Toys test: you can record and share loops, but reviewers describe it as a beginner/casual tool limited to its own instruments, so Toys › VR & XR worlds. Alternative: Workstations › Live & looping.
-- Steam price showed a $3.99 sale; list price $19.99 recorded.
-- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: no page (searched 2026-12-07).
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under VR & XR worlds: the developer calls it "your own virtual music stage" and a "VR musical sandbox"
-- 2026-12-07 images from the Steam store page; demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: developer confirmed as Really Interactive, Stockholm (launch press releases on Game Developer); last_update from Steam news (Steam Frame release, Nov 2026)
-- 2026-12-07 resolved more Missing items: Equipboard checked (no page)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

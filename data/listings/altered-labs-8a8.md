@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "8A8"
 slug: altered-labs-8a8
 developer: Altered Labs
-developer_note: "Small maker of drum machine plugins and apps and VCV Rack modules"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows, Linux, iOS]
-platforms_note: "Mac, Windows and Linux (VST3, AU, standalone) · iPhone and iPad (AUv3 and app) · VCV Rack module sold separately · 12 stereo outputs"
 formats: [Standalone, VST3, AU, AUv3]
 price_usd: 9
 price_model: paid
@@ -20,11 +18,9 @@ last_update_note: "Launched Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "A sixteen-voice drum machine with its own synthesis engine, inspired by the Roland TR-808, and seven kinds of drive on every voice."
-    vs: &peers [altered-labs-6a6, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "A long kick that goes from a tight thump to a room-filling boom, plus congas, claves, maracas and cowbell."
-    vs: *peers
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: warm
     why: "Long, round kick."
@@ -60,32 +56,9 @@ mentions:
     date: "2026-12"
     note: "Launch news for all four drum machines."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A synthesised drum machine inspired by the TR-808: sixteen voices with a long, booming kick, congas and cowbell, seven kinds of drive on every voice, slipping lanes and four skins. Runs on Mac, Windows, Linux and iOS.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-- Release date taken from the launch news (Dec 2026).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesised drum machine.
-- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

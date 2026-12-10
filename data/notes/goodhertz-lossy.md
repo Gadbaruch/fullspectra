@@ -1,0 +1,18 @@
+# Lossy: curator notes
+
+For data/listings/goodhertz-lossy.md. Never shown on the site.
+
+## Pending keywords
+- digital (not in the Feels list)
+
+## Missing / to check
+- Official screenshots live on manuals.goodhertz.com (not reachable here); current images are frames from Goodhertz's own video and show v3.7.3. Replace with a current official screenshot when possible.
+- Famous-use leads listed on the developer page, not independently read: Phoebe Bridgers (Punisher, "Savior Complex"), Lorde "Shapeshifter" (Tape Notes ep. 158), Loyle Carner (Tape Notes ep. 102), Lizzy McAlpine "Two Elevens", Jane Remover, Omar Apollo (producer Teo Halm), Olivia Rodrigo's Songline performance (mixer Jeremy SH Griffith), Charlie Puth, Bad Snacks. Check against the Tape Notes episodes before adding to used_by.
+- bonedo's review (search result) covers an early Mac-only version at $49. A MusicTech page couldn't be confirmed; not listed.
+- Exact first release date not found (2015 from the blog post date on the official page).
+
+## History
+- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Effects › Lo-fi & degrade: Goodhertz describes it as "Digital artifacts, on demand… the infinitely desirable sound of crappy mp3's". Facts from goodhertz.com (product page, downloads, FAQ), search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers `softube-dirty-tape`, `xln-audio-rc-20-retro-color` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

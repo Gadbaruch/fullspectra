@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BioTek 3"
 slug: tracktion-biotek-3
 developer: Tracktion
-developer_note: "Tracktion Corporation; also makes the Waveform DAW, instruments and the open-source Tracktion Engine"
 category: instruments/hybrid
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15+ (Apple Silicon and Intel) · Windows 10/11 64-bit · Linux VST3 (tested on Ubuntu)"
@@ -20,11 +19,8 @@ last_update_note: "Version 3 released Dec 2024"
 added: 2026-12-09
 differentiators:
   - text: "Blends synth oscillators with organic recordings from nature into evolving, living sounds."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, future-audio-workshop-sublab, gothic-instruments-dronar, kilohearts-phase-plant, klevgrand-tomofon, korg-m1, korg-trinity, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, native-instruments-form, roland-d-50, roland-jd-800, softube-parallels, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, the-usual-suspects-jade, tracktion-dawesome-myth, uvi-falcon, uvi-rumble, waves-ovox-vocal-resynthesis, xfer-serum-2, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "An Easy page and a visual XY pad that morphs between sounds."
-    vs: *peers
   - text: "A deep modulation matrix, filters and effects under the hood; runs on Linux too."
-    vs: *peers
 keywords:
   - k: evolving
     why: "Sounds that morph on the XY pad."
@@ -65,30 +61,9 @@ mentions:
     date: "2024-12"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A synth that mixes oscillators with organic sounds recorded in nature, made to create living, shifting tones. Version 3 adds an Easy page with the main controls and an XY pad to morph between sounds; the full editor has a deep modulation matrix and effects. Runs on Mac, Windows and Linux.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Hybrid: synthesis blended with organic recordings.
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

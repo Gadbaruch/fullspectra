@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DRAUM 1040"
 slug: draum-1040
 developer: Storedraumen Games
-developer_note: "Independent developer of retro music tools"
 category: workstations/browser-daws
 platforms: [Web, Windows, macOS, Linux]
 platforms_note: "HTML5, Windows, macOS, Linux"
@@ -20,11 +19,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A 16-track MIDI sequencer styled after 1980s Atari ST-era desktop software."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, loopdaw, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
   - text: "Web Audio synths plus Web MIDI in and out for hardware."
-    vs: *peers
   - text: "Exports Standard MIDI Files."
-    vs: *peers
 keywords:
   - k: vintage
     why: "Atari-era look."
@@ -55,27 +51,9 @@ demos:
     source: "Storedraumen Games (YouTube)"
     official: true
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A retro MIDI sequencer that runs in the browser, styled after 1980s desktop sequencers: sixteen tracks, built-in chip synths, Web MIDI for hardware, and MIDI file export.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Browser DAWs: a retro web MIDI sequencer.

@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PITCHMAP"
 slug: zynaptiq-pitchmap
 developer: Zynaptiq
-developer_note: "Maker of spectral and AI-driven audio tools such as UNFILTER, PITCHMAP and ADAPTIVERB"
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ · 64-bit only · AAX includes AudioSuite · PACE/iLok activation (machine or iLok 2)"
 formats: [VST3, AU, AAX]
 price_usd: 149
 price_model: paid
@@ -20,11 +18,8 @@ last_update_note: "Still sold and updated; on sale Oct 2026"
 added: 2026-12-09
 differentiators:
   - text: "Changes the pitch of individual notes inside a full mix in real time: play new melodies or chords on a MIDI keyboard."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, crql-crumpets, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Pulls sounds apart with Zynaptiq's MAP de-mixing, then retunes, re-maps or suppresses them."
-    vs: *peers
   - text: "Can also correct tuning and turn a live input into synth-like textures."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Rewrite the harmony of a finished mix."
@@ -61,31 +56,9 @@ mentions:
     date: "2024-01"
     note: "Review of the cheaper sibling."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 Changes the pitch of individual sounds inside a finished mix as it plays. Play a new melody or chords on a MIDI keyboard and the recording follows, or set a scale to correct tuning. It can also mute single notes or instruments in a mix and make synth-like textures from audio. It was the first plugin to do this in real time.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-- Image is 600 px wide (largest on the official page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Pitch & vocal: polyphonic pitch mapping.
-- 2026-12-09 differentiators re-checked against new shelf peer `crql-crumpets` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

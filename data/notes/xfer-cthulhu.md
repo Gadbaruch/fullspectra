@@ -1,0 +1,24 @@
+# Cthulhu: curator notes
+
+For data/listings/xfer-cthulhu.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats: Xfer's page says VST, AU or AAX hosts; VST3 is from KVR's product title (not on Xfer's page). Check in the installer.
+- MusicRadar review month not recorded (2013 from the search summary; not fetched).
+- Last update unknown.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under MIDI tools: Xfer calls it "The Chord and Arp Monster. VST MIDI-FX Plug-In".
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

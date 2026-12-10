@@ -1,12 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RE-201 Space Echo"
 slug: roland-re-201-space-echo
 developer: Roland
 developer_note: "Japanese instrument maker; Roland Cloud carries software versions of its classics"
 category: effects/delay
 platforms: [macOS, Windows]
-platforms_note: "macOS 12+ (Apple Silicon native) and Windows 11 · internet needed to authenticate · through Roland Cloud"
 formats: [VST3, AU, AAX]
 price_usd: 19.99
 price_model: subscription
@@ -20,11 +19,9 @@ last_update_note: "Launched on Roland Cloud in Jul 2024"
 added: 2026-12-08
 differentiators:
   - text: "Roland's own model of its 1974 tape echo, built from several vintage units including one from its factory archive."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Multi-head tape delay with the built-in spring reverb, usable together or apart."
-    vs: *peers
   - text: "Controls for tape condition, wow and flutter and motor torque, plus a stereo mode and tempo-synced tape-speed LFOs."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Models Roland's 1974 tape echo."
@@ -70,33 +67,9 @@ mentions:
     date: "2024-07"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 Roland's own software model of the RE-201 Space Echo, its 1974 tape echo with three playback heads and a spring reverb. It models tape condition, wow and flutter and motor behaviour, adds a stereo mode and tempo sync, and comes only with a Roland Cloud Ultimate membership.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Ultimate membership price assumed $19.99/month; please check.
-- No Lifetime Key option found.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Delay: a tape echo.
-- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Link"
 slug: ableton-link
 developer: Ableton
-developer_note: "Berlin; founded 1999. Makes Live, Push, Move and Note"
 category: code/plugin-app-frameworks
 platforms: [macOS, Windows, Linux, iOS, Android]
 platforms_note: "C++ library (header-only core) plus LinkKit for iOS · built into Live and hundreds of apps and devices"
@@ -21,9 +20,8 @@ last_update_note: "Link 5.0 beta 3 (GitHub, 26 Nov 2026); last stable 4.1.1 (19 
 added: 2026-12-07
 differentiators:
   - text: "Keeps apps and devices in time over a local network, and since 2026 shares audio."
-    vs: &peers [audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Built into Live and hundreds of apps; not a plugin framework."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: real-time
     why: "Keeps beat, tempo and phase in sync across a network as you play."
@@ -118,38 +116,8 @@ community:
       status: unofficial
       url: https://www.reddit.com/r/ableton/
       note: "r/ableton, large and active"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/ableton
-    - label: Instagram
-      url: https://www.instagram.com/ableton
-    - label: TikTok
-      url: https://www.tiktok.com/@ableton
-    - label: X
-      url: https://twitter.com/ableton
-    - label: Facebook
-      url: https://www.facebook.com/ableton
 used_by: []
 ---
 
 ## Summary
 Ableton's open-source technology for keeping apps and devices in time over a local network: beat, tempo, phase and optional start/stop, and since 2026 audio too (Link Audio). No setup or cables; anyone can change the tempo and the rest follow. Built into Live and hundreds of apps; developers add it with a C++ library.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Demos: 2 official Ableton and 4 independent videos (YouTube search, 2026-12-07; all checked with oEmbed). Shorts not searched. Sponsorship of independent videos not checked.
-- Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
-- Category: listed as the developer library (GitHub). For musicians it is a feature of the apps that support it; Utilities › Routing would be the user-facing alternative.
-- Link 5.0 is in beta (Nov 2026); stable is 4.1.1.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Plugin & app frameworks: a library others build into their apps (GitHub README, ableton.com "Build Link into your application")
-- 2026-12-07 approved by Gad ("Approve all 4")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: re-verified against ableton.com/link and GitHub releases; latest Link-5.0b3 (26 Nov 2026), stable 4.1.1; no changes (Claude)

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MPC 3"
 slug: akai-mpc-3
 developer: Akai Professional
@@ -20,11 +20,9 @@ last_update_note: "MPC 3.10.1 (Gearnews, Oct 2026), the release that brought MPC
 added: 2026-12-08
 differentiators:
   - text: "The same MPC 3 software that runs on Akai's standalone MPC hardware, on Mac and Windows."
-    vs: &peers [ableton-note, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Runs as its own app or as a VST3, AU or AAX plugin inside another DAW."
-    vs: *peers
   - text: "Up to 128 tracks with an arrange view alongside pad-based sequencing."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built around pads, sequences and sampled loops."
@@ -114,26 +112,3 @@ used_by_note: "Famous MPC users mostly mean the hardware; none found for the des
 
 ## Summary
 Akai's MPC software for Mac and Windows: a 128-track production environment built around the MPC's 16-pad sampling and sequencing, with an arrange view, instruments, effects and audio tracks. It runs as a desktop app or as a plugin inside another DAW, and drives Akai's MPC controllers. For beatmakers who want the MPC workflow on a computer, or alongside Akai's standalone MPC hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Akai's product pages render with JavaScript; facts come from the page description ("full-featured 128-track music production suite and digital audio workstation") and search results quoting the page ($199 MSRP, free with eligible hardware; Buy Now at $49.99 also shown, unclear which tier). Check the price on akaipro.com.
-- Images: the interface screenshot is from Akai's MPC 3 Desktop FAQ and shows a beta build; replace with a current release screenshot when Akai publishes one (the product page's own image is a studio photo, not allowed).
-- Shelf: filed with Maschine under Grooveboxes. Akai calls it a "digital audio workstation"; alternative: Full DAWs.
-- First release: MPC 3 launched July 2024 (beta on desktop); out of beta with 3.10.1.
-- Community: Akai forum, subreddit (r/mpcusers?) and official channels not checked. Reddit not checked.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Grooveboxes next to NI Maschine (pad-based beat production software paired with hardware).
-- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (beatmaker-3, jimaudio-groove-rider-2, korg-gadget-3) after merging main; still hold (Claude).
-- 2026-12-08 agent loop (scout): price_note notes the free MPC 3 Beats tier now has 16 tracks and needs a free inMusic account (Bedroom Producers Blog, 8 Dec 2026); mention added.
-- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

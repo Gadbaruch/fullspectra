@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Crystalline
 slug: baby-audio-crystalline
 developer: Baby Audio
-developer_note: "Independently owned; instruments and effects for desktop and iOS"
 category: effects/reverb
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2022-06"
@@ -21,11 +20,9 @@ last_update_note: "iOS v1.3.1 (App Store, 2 Sep 2023); desktop changelog not che
 added: 2026-12-07
 differentiators:
   - text: "Tempo-synced pre-delay and decay, a built-in ducker, and low-end and harshness taming."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, brainworx-bx-aura, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, polyverse-comet, eventide-mangledverb, eventide-blackhole, rob-papen-rp-verb-2, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "Spaces that ignore physics, such as huge rooms with short tails, plus freeze, shimmer and reverse."
-    vs: *peers
   - text: "Also runs on iPhone and iPad as an AUv3."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: transparent
     why: "Built for clean, pristine algorithmic reverb."
@@ -106,49 +103,8 @@ mentions:
     url: https://www.kvraudio.com/news/baby-audio-releases-crystalline---algorithmic-reverb-54524
     date: "2022"
     note: "Launch news."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://babyaud.io/knowledge-base
-      note: "Baby Audio knowledge base and support"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 ---
 
 ## Summary
 A modern algorithmic reverb aimed at clean, pristine spaces that sit in a mix: tempo-synced pre-delay and decay, a built-in ducker, low-end taming and harshness smoothing. Then freeze, shimmer, modulation and reverse for creative use, and spaces that ignore physics (huge rooms with short tails). For mixers who want a tidy reverb and producers who want it to bloom.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-mangledverb); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

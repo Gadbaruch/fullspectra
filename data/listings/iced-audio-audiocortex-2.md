@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "AudioCortex 2 Nova"
 slug: iced-audio-audiocortex-2
 developer: Iced Audio
@@ -20,13 +20,10 @@ last_update_note: "2.5 RC18 (release candidate) on icedaudio.com, Dec 2026; new 
 added: 2026-12-08
 differentiators:
   - text: "Finds sounds in your own library from a typed description, such as 'something dark and metallic', by matching how they sound rather than their file names."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Builds a studio around the library: a drum machine and synths, an arranger, two DJ decks, multitrack lanes and a patchable Nodes canvas."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "An optional assistant, Oscilla, operates the app for you on a local model or your own Claude, Gemini or OpenAI key; nothing in it generates audio."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Includes texture engines that stretch sounds up to 200 times or rebuild one sound from grains of another."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
+peers_checked: 2026-12-09
 tags: [ai]
 keywords:
   - k: visual
@@ -104,24 +101,3 @@ used_by_note: "The AudioFinder Classic page lists ambassadors such as The Glitch
 
 ## Summary
 A Mac sound-library app that listens to every file you own and lets you find sounds by what they sound like, by tag or by typing a description. Around the library it adds rooms for making things: instruments, an arranger, DJ decks, multitrack lanes, a patchable effects canvas and texture engines, with an optional assistant that can run these tools for you. It's the successor to Iced Audio's AudioFinder and suits Mac producers and sound designers with large sample folders.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sample browser / sound search → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Replacement: seed was AudioFinder (Iced Audio). AudioFinder is "no longer for sale" since 2026 and in maintenance mode (6.1.2, still downloadable for existing owners), so its successor from the same developer is listed instead.
-- Shelf: the developer leads with the library ("Your sound library finally understands sound") and KVR files it as a sample manager, but much of the app is a production environment (arranger, tracks, DJ). Kept in Sample management; reconsider if later versions lead with the studio side.
-- Release candidate, not yet 1.0; reality_confidence medium. Public beta start date not found (2026, low). Rekkerd says Apple silicon only; the developer's site says Intel is supported.
-- `ai` tag: it classifies sounds with machine learning (since the first AudioCortex in 2018) and has an LLM assistant; the developer stresses it never generates audio.
-- Demos: no working YouTube video found (older AudioCortex demo IDs from search no longer exist); the developer's own 60-second tour is a self-hosted video on icedaudio.com/watch/.
-- Famous use: none found for AudioCortex 2.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad, replacing AudioFinder (no longer sold); filed under Sample management: Iced Audio calls it a sound library that "finally understands sound" and the successor to its AudioFinder sample manager. Facts from icedaudio.com (home, AudioFinder Classic, promise page, notes feed); mentions from search results.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

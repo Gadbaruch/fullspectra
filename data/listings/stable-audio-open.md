@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Stable Audio Open
 slug: stable-audio-open
 developer: Stability AI
@@ -21,9 +21,8 @@ last_update_note: "Stable Audio Open Small model card updated Nov 2026; stable-a
 added: 2026-12-07
 differentiators:
   - text: "Generates sounds rather than songs: loops, foley and textures up to 47 seconds."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, yue]
   - text: "Trained on Creative Commons audio; a small version runs without a GPU."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Text-to-audio for drum loops, textures, foley and sound effects up to 47 seconds."
@@ -101,22 +100,3 @@ used_by_note: "None found."
 
 ## Summary
 Stability AI's open-weights text-to-audio model, aimed at sounds rather than songs: drum loops, textures, foley, ambiences and effects up to 47 seconds, which you can fine-tune on your own material. It was trained on Creative Commons audio from Freesound and the Free Music Archive. A smaller version runs on phones and laptops without a GPU.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-to-audio → suggest: new
-- sound-design → suggest: new
-
-## Missing / to check
-- Licence: Hugging Face cards list "stable-audio-community" (1.0) and "stability-ai-community" (Small) as licence names; the US$1M threshold is from stability.ai/license (read 7 Dec 2026). Model cards are gated so the full card text wasn't read. Launch coverage (2024) said the 1.0 terms were non-commercial; check whether the 1.0 card now uses the Community License.
-- Stable Audio 3.0 (May 2026, per TechCrunch) adds newer open-weight models; consider updating this listing or adding a separate one.
-- TechCrunch blocks automated fetches; titles and dates from search results.
-- Images: the developer's logo (Stability AI), at Gad's request; Stable Audio Open has no logo or interface image of its own.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 developer logo added at Gad's request (no product image exists)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Chipforge"
 slug: chipforge
 developer: John Augustino Spounias
@@ -20,13 +20,9 @@ last_update_note: "Steam release 11 Nov 2026 (build 4.5.x; the site shows 4.5.7,
 added: 2026-12-09
 differentiators:
   - text: "Generates grooves from 59 musical styles that you then edit note by note, and an Auto DJ mutates and blends styles while it plays."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Pairs the music with ten reactive visual scenes and exports music videos or records a live audiovisual set."
-    vs: *peers
   - text: "A synthetic singing voice track (VOX Forge) with pitched vowels and harmonics, next to six instrument tracks and a PipeWire sampler."
-    vs: *peers
   - text: "Optional AI composer driven by plain-language instructions, using your own provider API key; synthesis, generation and Auto DJ run locally without it."
-    vs: *peers
 tags: [ai, generative]
 keywords:
   - k: generative
@@ -81,22 +77,3 @@ used_by: []
 
 ## Summary
 A Linux synthesizer and generative music workstation that starts from one of 59 styles and builds a chiptune, bass-heavy or beat-driven groove you can then take apart. You edit melodies, basslines and drums, design sounds in the Forge editors, shape a synthetic singing voice, and record and chop samples, while reactive visuals play along. Performance memories and an Auto DJ that mutates and blends styles turn it into a live instrument, and it exports WAV, MIDI, stems, music videos and shareable project files. It's for Linux musicians who want a self-running groove machine they can steer and perform.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Risk label "use at your own risk": a one-person, brand-new (Nov 2026) app with no reviews, press or independent videos found, and itch.io search results label it AI-assisted (page returned 404 when fetched). Sold through Steam. Reconsider after it has a track record.
-- Platforms: Steam ticks Windows, but the Windows requirements list no OS and both the Steam text ("for Linux") and chipforge.lol describe Linux only. Listed as Linux; re-check.
-- chipforge.lol is out of date (still says price and release date are unannounced); Steam is the source for price and date.
-- AI tag: the AI composer is optional and uses external providers (your API key); core generation is rule-based and local.
-- No YouTube demos found (searches return unrelated results); Steam hosts two trailers that aren't on YouTube.
-- Alternative shelf: Toys › Generative pieces; filed in Workstations because it edits and exports full arrangements, stems and MIDI.
-- Used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: Steam calls it "a playable synthesizer and generative music workstation for Linux". Facts from the Steam store API, chipforge.lol and search results.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

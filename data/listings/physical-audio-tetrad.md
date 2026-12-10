@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Tetrad"
 slug: physical-audio-tetrad
 developer: Physical Audio
@@ -22,11 +22,8 @@ added: 2026-12-09
 tags: [experimental]
 differentiators:
   - text: "Four oscillators run through a 4×4 matrix mixer into four busses, each with amplitude modulation, a granulator and its own modelled metal plate."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "A software twin of Gadi Sassoon's sound sculpture of slashed metal plates; the four plates are placed by hand on a virtual sound stage."
-    vs: *peers
   - text: "A sidechain input can replace the oscillators with outside audio, and the four busses can leave on separate outputs."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Modelled from an art installation of slashed metal plates driven by sound."
@@ -144,22 +141,3 @@ used_by_note: "Gadi Sassoon co-developed Tetrad from his own installation, so he
 
 ## Summary
 A synth plugin modelled on Gadi Sassoon's sound sculpture, in which speakers drive slashed metal plates. Four oscillators (basic, chord, modal chord, free and flex modes, with FM) feed a 4×4 matrix mixer and four busses. Each bus passes through amplitude modulation, a granulator, a filter and finally a modelled metal plate, and you place the plates on a virtual sound stage. A sidechain input lets outside audio drive the chain, so it also works as an effect. For sound designers after metallic, resonant and shifting textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- metallic → suggest: new (central to the plate sound; no Feel covers it)
-
-## Missing / to check
-- macOS requirements differ: the developer page says Monterey to Tahoe; Sound On Sound and KVR say 10.13+. The developer page is used.
-- Version: KVR's news says v1.15, its product page 1.1.5; same release assumed.
-- MusicTech article date not read (page blocked fetch). Sonic State launch news seen in search only, not read.
-- No manual found on the product page (a KVR forum user also noted this).
-- No official forum or Discord found; Reddit nothing found.
-- Product page's plate-movement image (TetradMovPlate) shows the physical sculpture, not the plugin, so it isn't used.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Physical modelling: Physical Audio calls it a hybrid of physical modelling and granular synthesis whose quad chain ends in four modelled metal plates (the granulator is one processing stage; alternative would be Hybrid).
-- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers `aas-string-studio-vs-3`, `audio-modeling-swam-percussion-designer`, `madrona-labs-kaivo`, `rhizomatic-plasmonic`, `soule-dsp-resonarium`, `tabs-labs-sculptor` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

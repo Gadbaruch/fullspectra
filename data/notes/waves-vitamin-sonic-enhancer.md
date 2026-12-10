@@ -1,0 +1,29 @@
+# Vitamin Sonic Enhancer: curator notes
+
+For data/listings/waves-vitamin-sonic-enhancer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: harmonic enhancer, filed under Saturation & distortion.
+- First release: launch dated by Sound On Sound news: 'Waves want you to take their Vitamin'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: read 3 Sound On Sound Inside Track articles found by targeted search and kept 3 use(s) confirmed on the page; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/saturation-distortion from Waves' official description (Waves lists it under 'Harmonics')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

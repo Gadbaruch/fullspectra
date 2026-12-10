@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "iPulsaret"
 slug: apesoft-ipulsaret
 developer: apeSoft
@@ -27,11 +27,9 @@ keywords:
     why: "A snapshot pad morphs between stored settings, and sensors can modulate parameters as you move the device."
 differentiators:
   - text: "Five grain sources: a waveform, a Trainlet generator, a sample, live input and a Harmonic generator."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "Has microsound controls for grain envelope deformation, glisson pitch sweeps within grains and grainlet linkage."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "A snapshot pad morphs between stored presets, and parameters can follow the device's gyroscope and accelerometer."
-    vs: [audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
+peers_checked: 2026-12-09
 tags: []
 industry_use: none found
 risk_label: none
@@ -117,23 +115,3 @@ used_by: []
 
 ## Summary
 A granular synthesizer for iPhone and iPad (also usable on Apple Silicon Macs) built on microsound techniques. Grains come from a waveform, a pulse-train generator, a sample, live input or a harmonic source, and you shape each grain's envelope, pitch sweep and how parameters link, across 32 voices and a post-effects chain. A snapshot pad morphs between settings, and the device's motion sensors can steer parameters. It runs as an app or an AUv3 plug-in, and suits sound designers who want hands-on control of grains at a low level.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- microsound → not on the Feels list
-- granular → not on the Feels list (it's the shelf)
-
-## Missing / to check
-- The developer page (apesoft.it/ipulsaret) mostly shows user reviews; feature facts come from the App Store description.
-- First release: Synthtopia launch news of 10 Oct 2012 (search result; the article wasn't opened).
-- Mac: listed as compatible with Apple Silicon Macs, and the 3.6.3 notes fix macOS AUv3 issues; no separate Mac App Store build found.
-- Sentiment: App Store reviews are from 2018–2020; no recent forum thread checked.
-- Famous use: a 2018 Synthtopia article ("First Film Scored On An iPad") reportedly mentions it alongside iDensity (search result only). Not read, so not used.
-
-## History
-- 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Sample-based › Granular because the App Store calls it "real-time software capable of all time-domain varieties of granular synthesis", with granulation sources "Wave, Trainlet, Sample, Live and Harmonic". Facts come from the App Store page (description, version history), apesoft.it, Synthtopia (search results) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

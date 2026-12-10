@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Crescendo"
 slug: nch-crescendo
 developer: NCH Software
@@ -27,13 +27,9 @@ keywords:
     why: "A plain score editor: notes, rests, clefs and lyrics, with MIDI or VSTi playback rather than mixing and recording."
 differentiators:
   - text: "A sheet-music editor: you write on staves with clefs, accidentals, ties, slurs, lyrics and repeats, and print the score for players."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Writes guitar tablature with a fretboard chord panel, and drum notation from drum-kit templates."
-    vs: *peers
   - text: "Opens MusicXML and exports PDF, MIDI, MP3, WAV and images; a transcriber tool helps notate parts from a recording."
-    vs: *peers
   - text: "Free for non-commercial home use, with paid licences for commercial use, on Windows, Mac, iOS and Android."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -108,24 +104,3 @@ used_by: []
 
 ## Summary
 A music notation editor for writing sheet music, guitar tablature and drum notation. You place notes and rests on treble, bass, tenor or alto staves with the mouse, keyboard shortcuts, a virtual piano or a MIDI keyboard, add lyrics, dynamics, repeats and chord symbols, and brace staves together for ensemble scores. Playback uses MIDI or a VST instrument, and scores export as PDF, MIDI, audio or images, or go straight to the printer. It's for songwriters, teachers and arrangers who think in notation and want a simple score editor.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- notation / sheet music → suggest: new shelf or keyword? (no Feel fits; `linear` used)
-
-## Missing / to check
-- Shelf gap: there is no notation-editor shelf (MuseScore, Dorico, Sibelius aren't listed yet). Filed under New & experimental as the closest home for a non-DAW composition workstation (next to Hookpad and Synfire), but it's neither new nor experimental. Suggest a Workstations › Notation & scoring shelf for Gad.
-- Editions: Steam sells "Crescendo" at $79.99 (the Steam screenshots show "Crescendo Masters"); NCH's buy page lists $39.95 and $59.95 buttons plus $49.95 quarterly and $44.95 annual memberships without naming each edition. Edition names (free / standard / Masters) not confirmed, so no `prices` table.
-- The free version is for non-commercial home use; a Microsoft Store listing (search snippet) says some features in the free app are time-limited trials.
-- first_release: NCH's version log starts in Feb 2012 (not necessarily the first release). Not checked elsewhere.
-- MSPoweruser mention: headline and verdict from a search summary; the page wasn't read.
-- Mentions: no music-press review found in a general search; outlet search not run per group. Reddit and Equipboard not checked.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental (no notation shelf exists): NCH calls it "music notation software" to "compose, play and print beautiful sheet music". Facts from nch.com.au/notation (home, buy, versions, screenshots), the Steam store API and page, search results and YouTube oEmbed. Images from NCH's own screenshots page.
-- 2026-12-09 differentiators checked against all 16 live listings on the shelf plus the three added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

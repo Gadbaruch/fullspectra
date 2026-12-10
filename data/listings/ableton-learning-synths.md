@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Learning Synths"
 slug: ableton-learning-synths
 developer: Ableton
-developer_note: "Berlin; founded 1999. Makes Live, Push, Move and Note"
 category: toys/musical-toys
 platforms: [Web]
 platforms_note: "Any recent browser (Chrome, Firefox, Safari, Edge, Opera), phones and tablets included · can export patches to Live"
@@ -20,9 +19,8 @@ last_update_note: "Export to Live, recording and new oscillators/filters (Ableto
 added: 2026-12-07
 differentiators:
   - text: "Teaches synthesis with a playable synth in every lesson."
-    vs: &peers [ableton-learning-music, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Sends patches to Live."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "Step-by-step lessons on oscillators, filters, envelopes and LFOs."
@@ -76,56 +74,8 @@ mentions:
     url: https://musicradar.com/news/ableton-free-learning-synths-update
     date: "2022-04"
     note: "Update: record your sounds and export patches to Live."
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.com/invite/ableton
-      note: "Ableton server; invite from ableton.com (Extensions page), 7 Dec 2026"
-    - type: Forum
-      status: official
-      url: https://forum.ableton.com/
-      note: "Ableton forum"
-    - type: Subreddit
-      status: unofficial
-      url: https://www.reddit.com/r/ableton/
-      note: "r/ableton, large and active"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/ableton
-    - label: Instagram
-      url: https://www.instagram.com/ableton
-    - label: TikTok
-      url: https://www.tiktok.com/@ableton
-    - label: X
-      url: https://twitter.com/ableton
-    - label: Facebook
-      url: https://www.facebook.com/ableton
 used_by: []
 ---
 
 ## Summary
 A free website from Ableton that teaches synthesis by doing: short interactive lessons on oscillators, filters, envelopes and LFOs, each with a synth to play, plus an open playground. Runs in any browser, phones included, and can send patches to Live. For complete beginners and teachers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- hands-on → not in the Toys feels (Utilities has it); suggest adding to Toys or swap for another
-
-## Missing / to check
-- Demos: 0 official Ableton and 1 independent videos (YouTube search, 2026-12-07; all checked with oEmbed). Shorts not searched. Sponsorship of independent videos not checked.
-- Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
-- Category: a learning site with a real synth; filed under Musical toys for now. Proposed: a "Learning" shelf (see report).
-- Image: only the official artwork (og image); no UI screenshot found on ableton.com.
-- Only one independent demo video found (small channel).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser synth made for learning and play, not production
-- 2026-12-07 approved by Gad ("Approve all 4")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
-- 2026-12-10 audit: re-verified against learningsynths.ableton.com and the Ableton blog; free in the browser, Live Set export still in the Playground; no changes (Claude)

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Photosounder"
 slug: photosounder
 developer: Michel Rouzic
@@ -20,11 +20,8 @@ last_update_note: "Photosounder 1.12.1, 18 Jul 2026 (changelog). Version 1.0, 17
 added: 2026-12-09
 differentiators:
   - text: "Imports any JPEG, PNG or BMP picture and plays it as sound, and exports sounds as images to edit in a graphics program."
-    vs: &peers [acon-digital-acoustica-8, audacity, fxchainplayer, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor]
   - text: "Built for creating as much as cleaning: image tools on the spectrogram for sci-fi textures, extreme stretches and resynthesis, alongside noise and click removal."
-    vs: *peers
   - text: "A one-person, standalone app for $59 that has been updated since 2008."
-    vs: *peers
 keywords:
   - k: visual
     why: "Sound is shown and edited as an image: time across, pitch up, brightness for loudness."
@@ -124,17 +121,3 @@ used_by: []
 
 ## Summary
 An editor and synthesizer that turns sound into a picture and pictures into sound. A recording becomes a spectrogram (time across, pitch up, brightness for loudness) that you edit with image tools: paint, erase, blur, select and filter, then hear the result. Any image can be imported and synthesized, and audio and images go in and out as WAV, AIFF, PNG and other files. It's for sound designers after strange textures, musicians who want to make sound from images, and anyone who needs to cut a single noise out of a recording.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Filed under Audio editors because the developer leads with "image-sound editor" ("audio editor/synthesizer"). Alternative: Instruments › Experimental, next to MetaSynth and Virtual ANS, for its image-to-sound synthesis.
-- Older reviews quote EUR 25 non-commercial / EUR 99 commercial prices; the current site and Steam say $59.
-- Used by: searches in MusicRadar, Sound On Sound, MusicTech, Mix and Attack found nothing; a KVR forum thread about a Call of Duty trailer is not a primary source.
-- Reddit and Equipboard not checked.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Audio editors: the site title is "Image-sound editor & synthesizer" and Steam calls it "a spectral audio editor and synthesizer". Facts from photosounder.com, its changelog, the Steam API and YouTube oEmbed.

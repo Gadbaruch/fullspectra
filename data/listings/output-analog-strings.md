@@ -3,10 +3,8 @@ schema_version: 12
 name: "Analog Strings"
 slug: output-analog-strings
 developer: Output
-developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: instruments/hybrid
 platforms: [macOS, Windows]
-platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 199
 price_eur: 199
@@ -83,45 +81,8 @@ mentions:
     url: https://www.soundonsound.com/news/output-mangle-orchestra-analog-strings
     date: "2017-03"
     note: "Launch news: two sampled orchestras blended with synths and sound design."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.output.com/en/
-      note: "Output Help Center: manuals, system requirements, FAQ"
-    - type: Discord
-      status: none-found
-      note: "No Discord or forum link on output.com or the Help Center (7 Dec 2026)"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/outputsounds
-    - label: Instagram
-      url: https://www.instagram.com/output
-    - label: TikTok
-      url: https://www.tiktok.com/@output
-    - label: X
-      url: https://x.com/output
-    - label: Facebook
-      url: https://www.facebook.com/output
 used_by: []
 ---
 
 ## Summary
 A Kontakt strings instrument that blends a 60-piece and a 22-piece string orchestra and soloists (recorded in Budapest) with vintage string synths and odd sources like plucked piano and tape noise. Two layers, tape loopers, arps and four macros push it from lush beds to pulsing, degraded textures. For composers and producers who want strings that sound modern rather than realistic.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Category: orchestra plus synths; filed under Hybrid like Arturia Augmented STRINGS. Orchestral is the alternative.
-- Only one independent demo found.
-- Last update: no dated changelog for Output's Kontakt engines; year shown is the original release.
-- Formats are those of the free Kontakt Player host (VST3, AU, AAX, standalone); the library itself is not a separate plugin.
-- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('where beauty meets the machine': sampled orchestras plus legendary synths); same precedent as Arturia Augmented STRINGS
-- 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead

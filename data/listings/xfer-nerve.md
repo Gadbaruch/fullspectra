@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Nerve
 slug: xfer-nerve
 developer: Xfer Records
-developer_note: "Steve Duda's company, makers of Serum"
 category: instruments/drums-percussion/drum-samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ · Windows 7 SP1+ · Also VST2 · 8 stereo outputs · MIDI in and out"
@@ -20,9 +19,8 @@ last_update_note: "Unknown: Xfer publishes no changelog. Placeholder year = firs
 added: 2026-12-07
 differentiators:
   - text: "Slices loops with groove extraction, and resynthesises sounds offline with no CPU cost."
-    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Per-pad pattern lengths for polyrhythms."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Slices REX and WAV loops across a pad and pulls their groove onto other parts."
@@ -98,9 +96,6 @@ community:
       url: https://support.xferrecords.com
     - type: Discord
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@XferRecords
 used_by:
   - who: "GusGus (Icelandic electronic group)"
     what: "Moved to Nerve for beat programming with their own Eurorack-sampled percussion (MusicRadar / Computer Music, Aug 2019)."
@@ -109,24 +104,3 @@ used_by:
 
 ## Summary
 A drum machine plug-in for building beats from your own samples or its 2 GB factory library: a mouse-driven step sequencer, per-pad patterns and lengths for polyrhythms, loop slicing with groove extraction, and offline DSP that resynthesises sounds without CPU cost. A Repeater makes live fills, and MIDI out lets it sequence other instruments. For producers who build drums from samples and loops.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- loop-based is a Workstations feel; used here because Nerve is built around slicing loops.
-
-## Missing / to check
-- Shelf: Xfer calls it "beat manipulation and creation" with a built-in step sequencer. Filed under Drum samplers (loads and shapes your own sounds); Workstations › Grooveboxes is the alternative.
-- Formats: Xfer says "VSTi or AudioUnit"; VST2 is not a filter value, so only AU shows in filters. A Production Expert video mentions an AAX version; not on Xfer's page.
-- Screenshot is the long-standing UI on Xfer's page; current version unknown.
-- Release: official intro video 26 Feb 2010; MusicRadar review Jun 2010.
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Space Replicator"
 slug: lewitt-space-replicator
 developer: LEWITT
@@ -20,11 +20,8 @@ last_update_note: "Free version and standalone mode added Sep 2026"
 added: 2026-12-09
 differentiators:
   - text: "Makes headphones sound like monitors in real rooms, so mixes translate better."
-    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, cableguys-panshaper, fiedler-audio-dolby-atmos-composer, klevgrand-haaze-2, photondsp-3d-wideengine, polyverse-wider, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
   - text: "Rooms include LEWITT’s studio, a scoring stage, a car, a club and a living room."
-    vs: *peers
   - text: "Headphone compensation and a personalised binaural profile."
-    vs: *peers
 keywords:
   - k: immersive
     why: "Puts your headphones in a room."
@@ -74,14 +71,3 @@ used_by: []
 
 ## Summary
 Mix on headphones as if you were in a treated studio. Space Replicator places your headphones in measured rooms (LEWITT's own studio, a scoring stage, a car, a club, a kitchen) with headphone correction and a personal binaural profile, to check how a mix will translate. A free version has one room.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Full-version price and first release date not readable on LEWITT’s page.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Stereo imaging: headphone room simulation for mixing.

@@ -1,0 +1,15 @@
+# Corrosion v2: curator notes
+
+For data/listings/sinevibes-corrosion.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found (audio examples on the developer page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Saturation & distortion: a multi-algorithm distortion.
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

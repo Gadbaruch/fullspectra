@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Airspace"
 slug: modeaudio-airspace
 developer: ModeAudio
@@ -20,11 +20,8 @@ last_update_note: "Sold on ModeAudio’s site in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A stereo delay sandwiched between two convolution modules: Colour before it and Space after it."
-    vs: &peers [antares-vocal-reverb, arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, audiothing-fog-convolver-2, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, eventide-blackhole, eventide-mangledverb, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, fabfilter-pro-r, izotope-equinox, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, nugen-audio-paragon, polyverse-comet, relab-lx480-essentials, rob-papen-rp-verb-2, sinevibes-hollow, sinevibes-luminance, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, wave-alchemy-pulse, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, zynaptiq-adaptiverb, auburn-sounds-selene, audimancy-church]
   - text: "Over 450 impulse responses, from real rooms to objects and gear, and any IR can go in either slot."
-    vs: *peers
   - text: "Delay modulation with tempo-synced pitch shift and panning."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Odd IRs turn it into a sound-design tool."
@@ -79,15 +76,3 @@ used_by: []
 
 ## Summary
 A hybrid reverb and delay: a convolution 'Colour' stage shapes the tone, a modulated stereo delay sits in the middle, and a second convolution 'Space' stage puts it in a room. With over 450 impulse responses, including objects and odd sources, it works as a creative sound-design tool as much as a reverb.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Reverb: hybrid convolution reverb and delay.
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

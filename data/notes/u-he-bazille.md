@@ -1,0 +1,24 @@
+# Bazille: curator notes
+
+For data/listings/u-he-bazille.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Dollar price: u-he's site shows euros from Italy; the dollar figure assumes u-he's usual same-number pricing (confirmed only for Diva, Hive 2 and Zebra 3 via Sweetwater). Confirm from a US connection.
+- Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
+- No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
+- 2026-12-07 filed under instruments/synths/modular-synths from u-he's product description and shop section
+- 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

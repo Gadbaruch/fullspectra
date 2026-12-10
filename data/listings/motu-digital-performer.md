@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Digital Performer"
 slug: motu-digital-performer
 developer: MOTU
@@ -20,9 +20,8 @@ last_update_note: "Digital Performer 12 shipped mid-September 2026 (Sound On Sou
 added: 2026-12-07
 differentiators:
   - text: "Deep MIDI, notation and audio editing with a long history in film scoring."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "An Arrangement Strip for moving song sections; pairs with MOTU interfaces."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "Timeline, sequence and notation editors for detailed arranging."
@@ -89,23 +88,3 @@ used_by:
 
 ## Summary
 One of the longest-running DAWs, with deep MIDI, notation and audio editing and a long history in film and TV scoring. Version 12 adds Dolby Atmos mixing, AI stem separation and an Arrangement Strip for moving song sections around. It runs on Mac and Windows and pairs with MOTU's own audio interfaces.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- film-scoring: new; not in the Workstations feels set.
-
-## Missing / to check
-- Price and system requirements come from Sonic State's DP12 news via search (MOTU's buy/specs pages returned 404 to the research browser); confirm on motu.com.
-- first_release: Digital Performer's launch year (around 1990, after MOTU's Performer sequencer) not verified.
-- Second image: only the logo carousel was found; add a screenshot.
-- Independent demos and forum (MOTUnation is an unofficial forum; not checked). Reddit not checked.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: motu.com presents DP as a complete DAW for recording, editing, mixing and scoring
-- 2026-12-07 image from motu.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

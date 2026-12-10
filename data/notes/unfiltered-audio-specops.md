@@ -1,0 +1,23 @@
+# SpecOps: curator notes
+
+For data/listings/unfiltered-audio-specops.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Which Plugin Alliance subscription tiers include this plug-in was not checked.
+- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
+- 2026-12-07 filed under effects/spectral-granular: processing in the frequency domain (PA: 36 spectral effects)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

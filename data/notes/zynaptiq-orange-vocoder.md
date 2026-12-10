@@ -1,0 +1,17 @@
+# ORANGE VOCODER IV: curator notes
+
+For data/listings/zynaptiq-orange-vocoder.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+- Release month inferred from the upgrade window on the buy page (May 2023); check.
+- Price on the buy page matched the other Zynaptiq plugins; check.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Pitch & vocal: a vocoder.
+- 2026-12-09 differentiators re-checked against new shelf peer `crql-crumpets` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

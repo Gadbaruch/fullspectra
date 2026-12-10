@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hollywood Choirs"
 slug: eastwest-hollywood-choirs
 developer: EastWest
-developer_note: "Los Angeles sample-library company behind the Hollywood Orchestra series and the Opus player; produced by Doug Rogers and Nick Phoenix"
 category: instruments/real-instruments/voices
 instrument: [choir]
 platforms: [macOS, Windows]
@@ -21,9 +20,7 @@ last_update_note: "Released 2018 with WordBuilder 2 (reviews from May and Octobe
 added: 2026-12-09
 differentiators:
   - text: "A recorded choir, not an AI or synthesised voice, that still sings any typed word or phrase through its WordBuilder 2 phoneme editor."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Ships 781 pre-built phrases in English, German, Italian, Spanish and Latin that you can string together and rewrite."
-    vs: *peers
 keywords:
   - k: cinematic
     why: "EastWest built it for film and game scores, and MusicRadar calls it a choral library for movie and game composers."
@@ -90,42 +87,8 @@ mentions:
     title: "EastWest Hollywood Choirs Review"
     url: https://musictech.com/2018/05/eastwest-hollywood-choirs-review/
     note: "May 2018 review, scored 10/10 per EastWest's product page."
-community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@EWQLTutorials
-    - label: "Instagram"
-      url: https://www.instagram.com/eastwestsounds/
-    - label: "Facebook"
-      url: https://www.facebook.com/eastwestsound
-    - label: "X"
-      url: https://twitter.com/eastwestsounds
-    - label: "TikTok"
-      url: https://www.tiktok.com/@eastwestsounds
 used_by: []
 ---
 
 ## Summary
 A sampled cinematic choir from EastWest, produced by Doug Rogers and Nick Phoenix, with full male and female sections recorded through a 13-microphone array. Besides sustained vowels and consonants, it sings words: type a word or phrase into the built-in WordBuilder 2 engine and the choir performs it, or start from 781 ready-made phrases in English, German, Italian, Spanish and Latin and edit them phoneme by phoneme. The Diamond Edition has five mic mixes (Main, Close, Stage, Mid, Surround). It runs in EastWest's Opus player and is aimed at film, TV and game composers who need a large choir.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- epic → not on the Feels list (covered by cinematic)
-
-## Missing / to check
-- Price: soundsonline.com renders the single-product price with JavaScript. $199 is the list price shown by retailers on MusicRadar's review page; EastWest's own current price was not read. Whether the Gold edition is still sold separately is unclear (the product page only mentions Diamond).
-- First release: 2018 from review dates; Synthtopia announced it in December 2017 (search result only, page not read). Exact launch month not confirmed.
-- MusicTech's review page did not load this session; the 10/10 score is quoted from EastWest's product page.
-- Famous use: none found with a source. EastWest's page quotes reviewers and a demo cue scored for "The Fantastic Four: First Steps" (the video title doesn't say the film used the library), so nothing goes in `used_by`.
-- Did not compare against Spitfire's choirs for word-building features beyond their listings; Spitfire's choir pages were not read.
-
-## History
-- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Chosen instead of Plogue Chipspeech because plogue.com refused automated requests (HTTP 403). Facts come from soundsonline.com (product page, read 9 Dec 2026), MusicRadar (review page), search results (launch prices, MusicTech and Synthtopia) and YouTube oEmbed.

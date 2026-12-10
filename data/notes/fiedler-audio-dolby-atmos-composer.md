@@ -1,0 +1,12 @@
+# Dolby Atmos Composer: curator notes
+
+For data/listings/fiedler-audio-dolby-atmos-composer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video embedded on the page.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Stereo imaging: Dolby Atmos panning and rendering.

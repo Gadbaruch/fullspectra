@@ -1,0 +1,22 @@
+# Relab 176: curator notes
+
+For data/listings/relab-176.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press mention found; the queue's sources were about other Relab plugins. Add one.
+- No official demo video found.
+- Release date inferred from image upload dates (Aug 2025), medium confidence.
+- Which hardware unit is modelled is not named on the page; check.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Dynamics: a tube compressor.
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

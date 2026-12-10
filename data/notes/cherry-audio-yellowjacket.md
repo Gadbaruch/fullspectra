@@ -1,0 +1,14 @@
+# Yellowjacket: curator notes
+
+For data/listings/cherry-audio-yellowjacket.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video identified (the page links third-party videos).
+- CLAP support assumed; check.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: an EDP Wasp model.
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

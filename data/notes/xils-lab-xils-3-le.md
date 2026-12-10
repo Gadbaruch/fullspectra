@@ -1,0 +1,20 @@
+# XILS 3 LE: curator notes
+
+For data/listings/xils-lab-xils-3-le.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Queued as "XILS 3": XILS-lab's XILS 3 page now redirects to XILS 3 LE, so the LE is listed. Plugin Boutique still sells the full XILS 3; it could get its own listing if XILS-lab still supports it.
+- First release: version 1 of the LE predates the 2.0 release (Oct 2014); exact date not found.
+- Sound On Sound review date is from the discovery cache (web publish date). The review covers the full XILS 3 and says its sound generators are cleaner than the original's.
+- Famous use not searched.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a matrix-patched VCS3 recreation.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

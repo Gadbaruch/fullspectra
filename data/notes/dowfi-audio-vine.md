@@ -1,0 +1,17 @@
+# VINE: curator notes
+
+For data/listings/dowfi-audio-vine.md. Never shown on the site.
+
+## Pending keywords
+- randomized sampler → suggest: generative? (dowfi calls it "a generative sample instrument"; kept out of the Feels because notes are still played by hand)
+
+## Missing / to check
+- Research limits: dowfimusic.com home, VINE and LOAM pages read on 2026-12-09; dowfi's YouTube channel for dates.
+- First release from dowfi's 9 Sep 2026 video ("my first plugin… developed over the last six months"); exact launch date not shown.
+- No outlet coverage or independent video reviews found. The page's customer reviews are anonymised and not used.
+- funky-design tag: the creature-based interface; drop if it doesn't fit the tag's intent.
+- Discord: none linked on dowfimusic.com. Reddit not searchable from this session. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Samplers: dowfi sells it as "One-shots and loops. One playable pool" and calls it a "randomized sampler".
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

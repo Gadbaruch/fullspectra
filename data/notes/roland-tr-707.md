@@ -1,0 +1,17 @@
+# TR-707: curator notes
+
+For data/listings/roland-tr-707.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Nothing outstanding.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: with the other Roland TR drum machine models.
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

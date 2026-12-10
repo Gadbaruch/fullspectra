@@ -1,0 +1,32 @@
+# Neutron 5: curator notes
+
+For data/listings/izotope-neutron-5.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- izotope.com and native-instruments.com answered 429 (too many requests); facts come from the NI press release, iZotope pages shown in search results, and reviews. Re-check on the site.
+- Images: official interface screenshots from iZotope's product page added 2026-12-10.
+- Price: $249 from iZotope's shop in search results; NI and retailers list $299 regular with discounts. Check.
+- Shelf: Multi-FX (a channel strip suite). Alternative: Utilities › Mastering assistants.
+- Famous use not searched.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Multi-FX: iZotope calls it an "intelligent mixing suite" of channel modules.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-stutter-edit-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (devious-machines-infiltrator); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-kaoss-pad); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer ik-multimedia-tonex: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (two-notes-genome); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-physion-mk-ii, zynaptiq-wormhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

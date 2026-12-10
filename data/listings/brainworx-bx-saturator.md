@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "bx_saturator V2"
 slug: brainworx-bx-saturator
 developer: "Brainworx"
-developer_note: "German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)"
 category: effects/saturation-distortion
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
@@ -27,9 +26,8 @@ keywords:
     why: "Mid/side and multiband splitting keep the saturation targeted."
 differentiators:
   - text: "Saturates each frequency band and the mid and side separately."
-    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-subsynth, chow-tape-model, elysia-karacter, fabfilter-saturn, izotope-trash, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper, minimal-audio-rift, ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440, newfangled-audio-obliterate, universal-audio-vibe-analog-machines, eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma, antelope-audio-reel-to-reel, nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos, ohm-force-ohmicide-s]
   - text: "Brainworx says its crossover keeps mid and side in phase."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: []
 industry_use: "used by notable artists"
 risk_label: none
@@ -79,25 +77,6 @@ mentions:
     url: https://www.musicradar.com/reviews/tech/brainworx-bx_saturator-547631
     date: "2012-06"
     note: "Review of the first version."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (linked from plugin-alliance.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
-    - label: Instagram
-      url: https://www.instagram.com/pluginalliance/
-    - label: Facebook
-      url: https://www.facebook.com/pluginalliance
 used_by:
   - who: "Leandro 'Dro' Hidalgo (mixer, Stormzy 'Hide & Seek')"
     what: "On the All Music bus. (SOS Inside Track, Jan 2023)."
@@ -106,31 +85,3 @@ used_by:
 
 ## Summary
 A multiband mid/side saturator: the signal is split into bands and into mid and side, and each part can be saturated separately, from light warmth to heavy crunch. Brainworx says its crossover keeps mid and side in phase.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Version 1 reviewed by MusicRadar (Jun 2012) and SOS; V2 changelog starts 7 May 2014.
-- First release: 2012-06 from MusicRadar's review of version 1; V2 from 7 May 2014.
-- Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
-- Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
-- No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
-- 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

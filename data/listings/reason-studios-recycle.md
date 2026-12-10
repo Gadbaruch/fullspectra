@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ReCycle 2.5"
 slug: reason-studios-recycle
 developer: Reason Studios
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [staple]
 differentiators:
   - text: "Slices loops at their transients and saves them as REX files that play back at any tempo without time-stretching."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Works on one loop at a time, with its own transient shaper, EQ, envelope and tail stretch."
-    vs: *peers
   - text: "The loop-slicing tool from 1994, updated in 2025 for current Macs and PCs and given away free."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built for cutting drum and groove loops into playable slices."
@@ -109,22 +107,3 @@ used_by: []
 
 ## Summary
 A loop slicer: ReCycle finds the transients in a drum or groove loop, cuts it into slices and saves them as a REX file with the timing kept, so the loop follows any tempo without time-stretch artefacts and can be rearranged or requantised in a DAW or sampler. It has a transient shaper, EQ, envelope and tail stretch. First released in 1994 and free since its 2025 update. For producers who build tracks from sampled breaks and loops.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Images: official ReCycle 2.5 screenshot from the Reason Studios operation manual added 2026-12-10 (the product page itself still shows only Reason devices).
-- Shelf: Sample management (it prepares loops for samplers). Alternative: Effects or Instruments › Samplers.
-- One third-party site says it still shows "BETA" while loading; Reason Studios calls it the full version.
-- Famous use not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Sample management: it slices loops into REX files for other tools to play.
-- 2026-12-08 differentiators re-checked against new shelf peers (adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, soundly, splice-desktop, waves-cosmos-sample-finder) after merging main; still hold (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
-- 2026-12-10 audit: image from docs.reasonstudios.com (Claude)

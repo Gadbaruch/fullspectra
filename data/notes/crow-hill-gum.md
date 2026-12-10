@@ -1,0 +1,15 @@
+# GUM: curator notes
+
+For data/listings/crow-hill-gum.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf reflects the first bank (keyboards); revisit when other GM families arrive.
+- USD price not shown; € figure used.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: the launch bank is pianos, electric pianos and other keyboards.
+- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

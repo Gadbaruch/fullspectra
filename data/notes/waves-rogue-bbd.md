@@ -1,0 +1,27 @@
+# Rogue BBD: curator notes
+
+For data/listings/waves-rogue-bbd.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: launch dated by Sound On Sound news: 'Waves introduce Rogue Modules'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/delay from Waves' official description (Waves lists it under 'Delay')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

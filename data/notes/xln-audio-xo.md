@@ -1,0 +1,20 @@
+# XO: curator notes
+
+For data/listings/xln-audio-xo.md. Never shown on the site.
+
+## Pending keywords
+none
+
+## Missing / to check
+- First release 9 Apr 2019 is from search results (Gearnews, KVR news); MusicRadar's review is from July 2019.
+- Attack Magazine's review exists (search result) but the site isn't reachable; not added.
+- Used by: artist quotes on the product page only; nothing independent sourced.
+- Community: no official forum or Discord found.
+
+## History
+- 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 official images
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

@@ -1,0 +1,16 @@
+# PokeTrack: curator notes
+
+For data/listings/poketrack.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Formats: Standalone only; it hosts CLAP/WCLAP plugins but isn't one (same as other hosts such as Renoise).
+- Price model: open-source (zlib licence in the repo) although the Steam build costs $4.99; price_usd 0 because the free GitHub and browser builds are the same program.
+- Very new (Jun 2026), one developer, 21 GitHub stars; no press found. Searches for the name return a Pokémon GO tracker. Reality confidence medium.
+- First release: the GitHub release list shows 30 entries back to v0.6.0 (Jul 2026); earlier versions (the Jun 2026 videos mention v0.0.6) may be on a second page. first_release from the repo creation date and first videos.
+- Used by: none found; Reddit not reachable from search here.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › Trackers: the developer calls it a "cross-platform joystick-driven music-tracker". Facts from the Steam store API and news, konsumer.js.org/poketrack, the GitHub repo (README, LICENSE, releases), and YouTube RSS/oEmbed.

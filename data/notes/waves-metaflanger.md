@@ -1,0 +1,28 @@
+# MetaFlanger: curator notes
+
+For data/listings/waves-metaflanger.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: placeholder year: only known to exist by the July 2013 waves.com relaunch; the plugin is probably older. Check the release year
+- Demos: no official Waves video matched; independent videos only.
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: read 4 Sound On Sound Inside Track articles found by targeted search and kept 3 use(s) confirmed on the page; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/modulation from Waves' official description (Waves lists it under 'Effects')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

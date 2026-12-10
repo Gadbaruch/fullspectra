@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Atlas 2"
 slug: algonaut-atlas-2
 developer: Algonaut
@@ -20,11 +20,9 @@ last_update_note: "2.6.x; KVR's version timeline dates 2.6.0 (adding AAX) to 10 
 added: 2026-12-07
 differentiators:
   - text: "Made for drum samples: AI places them on a map of similar sounds, and clicking around it fills a kit on pads."
-    vs: &peers [adsr-sample-manager, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Has a built-in pattern sequencer, so the kit and its pattern go into the DAW as samples and MIDI."
-    vs: *peers
   - text: "Runs on Linux as well as macOS and Windows, as a standalone app and plug-in, with one licence for three machines."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Your drum samples appear as dots on a map, with similar sounds grouped together, so you browse by looking and clicking."
@@ -125,23 +123,3 @@ used_by_note: "algonaut.audio quotes Darude, Funkagenda and Carbinax praising At
 
 ## Summary
 A drum sample organiser and beat maker that uses AI to sort all your drum samples onto a map, with similar sounds grouped together, so you can browse a huge library by ear instead of by file name. Click around the map to build a kit on pads, program a pattern in the built-in sequencer, then drag the kit or MIDI into your DAW. Runs as a standalone app or plug-in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sample browsing / library organisation → function, not a Feel
-
-## Missing / to check
-- Image: algonaut.audio has no plain interface screenshot; the image is a cropped part of a promotional graphic (the Atlas screen inside a hardware mock-up), only 330×212 px. Replace with a larger official screenshot or press-kit image.
-- Developer base: Sound On Sound says New Zealand; SourceForge lists the US. Not resolved.
-- Price: $99 list with $49 sale price on algonaut.audio (2026-12-07).
-- First release: Atlas 2 around June 2021 (Sonic State 2021-06-18, BPB 2021-07-16); Atlas 1 in 2018. Medium confidence.
-- Formats: also VST2 (see platforms_note).
-- Mentions: SOS and MusicTech review dates not seen.
-- Testimonials: Darude, Funkagenda and Carbinax on algonaut.audio; industry_use left at "none found" because no independent source.
-- Category: it's also a drum sampler and sequencer (drums-percussion/drum-samplers would fit); filed under Sample management per the batch brief and because the sample map is its headline feature.
-- Discord, Reddit, Twitter (link on the site: twitter.com/matt_algonaut) not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: algonaut.audio's headline is "Artificial intelligence sorts your samples" ("Let our AI find and organize all your drum sounds"). Facts from algonaut.audio (home, what's new, changelist, purchase) and search results. Demos checked with YouTube oEmbed (6). 1 official image (cropped).
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

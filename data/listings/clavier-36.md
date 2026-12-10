@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "CLAVIER-36"
 slug: clavier-36
 developer: River Dillon
@@ -20,11 +20,8 @@ last_update_note: "Browser build files dated 13 Sep 2025, the day of its Show HN
 added: 2026-12-09
 differentiators:
   - text: "Programs on a 2D grid evolve by local rules like a cellular automaton, and can rewrite themselves while running."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3]
   - text: "Started as a rewrite of Orca but adds its own sampler and sine synth, so it makes sound by itself with sample-accurate timing."
-    vs: *peers
   - text: "Plays in the browser today; the desktop build adds MIDI output to drive external synths."
-    vs: *peers
 keywords:
   - k: generative
     why: "Patterns emerge from programs that evolve over time on their own."
@@ -95,19 +92,3 @@ used_by: []
 
 ## Summary
 A live programming language for generative music, laid out on a two-dimensional grid of letters and digits. Each character is an operator or a value, and the program evolves step by step under mostly local rules, like a cellular automaton, so patterns grow, interact and rewrite themselves while you edit. A built-in sampler with pitch and envelope controls and a sine synth play the result, and the desktop version also sends MIDI. It's for people who enjoy Orca-style esoteric sequencing and want something that sounds on its own.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- cellular automata → suggest: generative (used)
-
-## Missing / to check
-- Steam desktop version is "coming soon" (2026); only the limited browser version is usable now. Update platforms (Windows, macOS), price and formats when it ships.
-- Developer says patches made before version 1 will likely not load in later versions.
-- Licence of the code not stated (not open source as far as found).
-- Mentions: only Hacker News found; outlet searches returned nothing. Reddit not searchable here.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Code › Live coding next to Orca: the developer calls it "a live programming language for generative music". Listed although the Steam build isn't out because the free browser version is live. Facts from clavier36.com, the Steam API, Handmade Network, Hacker News search results and YouTube oEmbed.
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

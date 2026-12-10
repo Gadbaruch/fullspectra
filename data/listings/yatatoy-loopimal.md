@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LOOPIMAL"
 slug: yatatoy-loopimal
 developer: YATATOY
@@ -29,11 +29,9 @@ keywords:
     why: "Sold in the Education category as a first step into sequencing for young kids."
 differentiators:
   - text: "Each tile sets both a sound and a dance move, so every loop is also an animation of the animal playing it."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, patatap, typatone, paintiano, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "A paid iPhone and iPad app with no browser version, made for young children (App Store age rating 4+)."
-    vs: *peers
   - text: "Several animals can loop together, building a small multitrack piece from tiles."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -113,24 +111,3 @@ community:
 
 ## Summary
 A looping music app for young children on iPhone and iPad. You drag coloured shape tiles into a row under an animal, and the animal plays and dances the loop; add more animals to layer melodies and rhythms. It's a first look at sequencing for kids, with no goals or scores.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- kids → suggest: educational
-- animation → suggest: visual
-
-## Missing / to check
-- No update since 1.1.0 (Feb 2016); App Store copyright line reads 2025 and it is still sold. AppFollow (search result) showed "last update 24 Mar 2026", which conflicts with the App Store version history; kept the App Store date.
-- Images: only App Store screenshots are available; yatatoy.com has no product screenshots on its home page. Screenshots show the iPhone layout.
-- Mentions come from search results (pages not opened); Motionographer is the only one with a date seen.
-- "Several animals loop together" is from reviewer descriptions (six animals, multitrack); check against the app.
-- Famous use: none found. Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Musical toys: YATATOY calls it a "building kit of handcrafted animations and sounds" for kids, with "no goal"
-- 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

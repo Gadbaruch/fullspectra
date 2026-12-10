@@ -1,0 +1,20 @@
+# WaveLab Pro 13: curator notes
+
+For data/listings/steinberg-wavelab-pro.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release (1995) from memory; confirm.
+- USD price assumed equal to the € figure; check US retailers.
+- Release date of version 13 not confirmed.
+- Featured mastering engineers (Steinberg videos) could become sourced used-by entries.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Full DAWs: an audio editor and mastering suite (Audacity is filed here too).
+- 2026-12-08 moved from workstations/full-daws to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

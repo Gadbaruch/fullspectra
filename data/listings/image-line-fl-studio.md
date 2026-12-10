@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FL Studio"
 slug: image-line-fl-studio
 developer: Image-Line
@@ -24,9 +24,8 @@ last_update_note: "FL Studio 2026.2 (late Nov 2026: official 'What's new' video 
 added: 2026-12-07
 differentiators:
   - text: "Pattern-based: program in the Channel Rack and piano roll, then arrange patterns in a Playlist."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Free updates for life, and one license covers Windows and Mac."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Patterns from the Channel Rack are arranged as blocks in the Playlist."
@@ -137,25 +136,3 @@ used_by:
 
 ## Summary
 A pattern-based DAW: you program drums and melodies in the Channel Rack and piano roll, then arrange the patterns in a Playlist, with a mixer, audio recording, stem separation and a large set of native plugins depending on edition. Every license comes with free updates for life, and one license covers Windows and Mac. It's one of the main tools of hip-hop and electronic beat-making.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- beat-making → suggest: new keyword for Workstations (also fits grooveboxes); alternative: drop it and keep 2 feels + a third feel.
-
-## Missing / to check
-- price_usd: page title on image-line.com says "From $99"; EUR prices read on the pricing page (€99 is the lowest; other editions €169–€539, sale and list prices mixed on the page). Edition-by-edition list prices to confirm.
-- FL Studio can also run as a plugin inside other DAWs (VST/AU); not confirmed on the current site, so formats stay Standalone.
-- FL Studio Mobile (iOS/Android) is a separate product: candidate for its own listing.
-- Reddit (r/FL_Studio) and Instagram/TikTok not checked (Reddit blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Image-Line says the editions let you "record vocals and instruments ... and finish full songs"
-- 2026-12-07 images from image-line.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

@@ -1,0 +1,23 @@
+# FORM: curator notes
+
+For data/listings/native-instruments-form.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- native-instruments.com was read in a browser; NI's site rate-limits automated reads.
+- Formats are those of the Reaktor Player host (Standalone, VST3, AU, AAX).
+- No official demo video confirmed on the page; add one.
+- Number of sounds: page says 400+ presets in one place and 200+ in the specs.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: it turns samples into synth oscillators.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

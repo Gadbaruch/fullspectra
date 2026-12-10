@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Patterning 3"
 slug: patterning-3
 developer: Olympia Noise Co.
@@ -20,9 +20,8 @@ last_update_note: "3.3.1 on the App Store (2 Dec 2026); Patterning 3 came out Ma
 added: 2026-12-07
 differentiators:
   - text: "Each track is a ring on a circle; different ring lengths drift into polymeters."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Probability and swing per loop."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Each drum track is a ring on a circle, so rhythms are something you see as well as hear."
@@ -116,27 +115,3 @@ used_by: []
 
 ## Summary
 A drum machine where each track is a ring on a circle instead of a row on a grid. Give every ring its own length and the patterns drift against each other into polymeters; add probability, automation and swing per loop. It runs on iPad, iPhone and Apple Silicon Macs, standalone or as an AUv3 plugin, for anyone who wants rhythms that don't sit on the usual 16 steps.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images come from the free app's store page (same interface as Patterning 3).
-- Used by: none found (only a general search run). Reddit not checked (blocked for the research tools). Equipboard: page exists (Patterning 3) with no artists listed.
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Grooveboxes: the developer calls it a "circular drum machine" with song mode, sampler and effects
-- 2026-12-07 images from the App Store page (cropped below the captions); demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: the site's "Buy now $29.99" goes (via patterning.app) to the paid Patterning 3 app (id1631913793, iPad and Mac, May 2024), so price set to $29.99 paid and first_release to 2024-05; the free id6778567476 app added as a second store; Ben Kamen confirmed on his Bandcamp bio (Olympia, WA; teaches at Evergreen); Discord invite added
-- 2026-12-07 resolved more Missing items: Equipboard checked (no artists)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

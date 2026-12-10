@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: HyperWarp
 slug: baby-audio-hyperwarp
 developer: Baby Audio
-developer_note: "Independently owned; instruments and effects for desktop and iOS"
 category: effects/spectral-granular
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only"
@@ -21,9 +20,8 @@ last_update_note: "Launch version"
 added: 2026-12-07
 differentiators:
   - text: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine follows."
-    vs: &peers [arturia-efx-fragments, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Made for tape stops, half-time drops and glitch edits."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: glitchy
     why: "Stutters, half-time edits, tape stops and scratches from one graph."
@@ -92,49 +90,9 @@ mentions:
     url: https://www.musicradar.com/music-tech/plugins/use-any-input-as-raw-material-for-granular-sound-design-baby-audio-hyperwarp-wants-to-be-your-new-quick-fix-for-glitches-stutters-and-out-there-inspiration
     date: "2026-10"
     note: "Launch news."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://babyaud.io/knowledge-base
-      note: "Baby Audio knowledge base and support"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 used_by_note: "Released October 2026; too new for producer interviews yet."
 ---
 
 ## Summary
 A time-bending granular multi-effect: draw speed shifts, stutter steps and direction changes on a graph, and the granular engine chops the incoming audio into tiny snapshots and replays them to match. Seven effect profiles colour the result. For ear-candy edits, stutters, half-time drops, tape stops and glitchy motion in any track.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 8 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer paulxstretch (Claude): all still hold.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-locd, crql-resynth); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

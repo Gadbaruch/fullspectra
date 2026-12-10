@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hokusai Audio Editor"
 slug: wooji-juice-hokusai-audio-editor
 developer: Wooji Juice
@@ -27,13 +27,9 @@ keywords:
     why: "Edits happen on a timeline of up to 32 tracks, with markers you can split exports at."
 differentiators:
   - text: "One Hokusai 3 Pro subscription ($9.99 a year) unlocks the iPhone, iPad and native Apple silicon Mac apps, with Family Sharing."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, fxchainplayer, photosounder]
   - text: "Free to download: recording, cut, copy, paste, fades, normalise, reverse and basic synthesis need no purchase; Pro adds 50+ effects."
-    vs: *peers
   - text: "Undo and redo history survives closing the project or the app, and projects can sync between devices through iCloud Drive."
-    vs: *peers
   - text: "Records up to 8 channels at once and exports a project mixed, as separate stems, or split into files at your markers."
-    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -104,21 +100,3 @@ used_by: []
 
 ## Summary
 An audio editor and recorder for iPhone, iPad and Apple silicon Macs. You record or import audio, edit waveforms on a multitrack timeline by touch or mouse, apply effects such as noise reduction, EQ, time stretch and pitch shift, and export mixes, stems or marker-split files. It's for musicians, podcasters and journalists who edit on the go; the basic tools are free and Hokusai 3 Pro unlocks the rest.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- (none)
-
-## Missing / to check
-- Sentiment: based on the few App Store reviews shown on the store page, not a forum.
-- Mentions: Synthtopia "Hokusai Audio Editor For iOS Updated" (11 Jul 2016) seen only in search results (host blocked); no recent independent reviews found.
-- Which tools need Pro vs free in Hokusai 3 beyond the list on the product page (e.g. whether 32-track multitrack is free) not confirmed.
-- Blog URL https://www.wooji-juice.com/blog/ inferred from the post URLs; not opened as an index.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: Wooji Juice calls it an audio editor for recording, editing and effects. Facts from wooji-juice.com (product page, features, gallery, Hokusai 3 and 2011 launch posts) and the App Store page; demos checked with YouTube oEmbed; 3 official images.
-- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

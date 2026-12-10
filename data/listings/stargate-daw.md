@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Stargate DAW"
 slug: stargate-daw
 developer: Stargate DAW
@@ -21,13 +21,9 @@ last_update_note: "Latest release found is 24.02.2, dated 29 Jan 2024 (Softpedia
 added: 2026-12-09
 differentiators:
   - text: "Doesn't host third-party plug-ins by design: every instrument and effect is built in, so a project needs nothing else installed."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Written to run on low-end machines: its stated minimum is a Raspberry Pi 4 or a 15-year-old dual-core laptop with 1 GB of RAM."
-    vs: *peers
   - text: "Each mixer channel is a plugin you pick per track send, with a routing matrix for sidechains."
-    vs: *peers
   - text: "No new release since 24.02.2 in January 2024."
-    vs: *peers
 keywords:
   - k: lightweight
     why: "Designed and tested for a Raspberry Pi 4 and old laptops, including heavy synth patches with many unison voices."
@@ -89,26 +85,3 @@ used_by: []
 
 ## Summary
 A free, open-source DAW and plugin suite for Windows, macOS and Linux, aimed especially at electronic dance music. It combines a pattern-based sequencer, piano roll and audio items, a basic wave editor, a routing matrix with sidechaining, and its own synths, sampler and effects, with no third-party plugins needed. It's designed to run on modest hardware, down to a Raspberry Pi 4. It suits producers on low-cost or old computers and open-source users who want a self-contained studio with its own workflow.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Release dates: github.com not reachable here; 24.02.2 date (29 Jan 2024) and first appearance (late 2021 forum/KVR posts) come from search results. Whether development continues past early 2024 is unclear (main branch shows 24.07.1).
-- Developer name: the project has no company name; "Stargate DAW" used, as on KVR. The author's name wasn't confirmed.
-- Demos: no YouTube video found in search; none added. Screenshots may be from 2023 builds (one shows a Jan 21 date).
-- Mentions: titles from search results; pages not read in full.
-- Filing: a full DAW, filed under New & experimental (as requested) for its no-plugin, low-hardware design rather than under general DAWs.
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Facts from the GitHub README, docs/project_design_principles.md and src/meta.json (via raw.githubusercontent.com), and release facts via search results.
-- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

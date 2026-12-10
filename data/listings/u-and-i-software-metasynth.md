@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MetaSynth"
 slug: u-and-i-software-metasynth
 developer: U&I Software
@@ -20,11 +20,9 @@ last_update_note: "CTX 2.0 versions released in summer 2026 with minor updates i
 added: 2026-12-08
 differentiators:
   - text: A standalone app with no plug-in version that turns images into sound and sounds into editable images.
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: Seven rooms in one app, including an image sequencer, a sample editor and a 24-track Montage room for arranging and mixing.
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: Runs on macOS only; the Windows version was still in testing in November 2026.
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "You paint and transform images that become sound in the Image Synth and Image Filter."
@@ -120,27 +118,3 @@ used_by_note: "U&I's own page lists many more artists (Daft Punk, Hans Zimmer, C
 
 ## Summary
 A sound design and composition app built around images. In the Image Synth you paint or import a picture whose pixels play as notes, with any tuning; the Spectrum Synth turns a recording into editable harmonic lines, and the Image Filter uses images to filter audio over time. Effects, a sample editor, an image sequencer and a 24-track Montage room let you build a whole piece inside it. It's for sound designers, experimental musicians and educators who want to work with sound as pictures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Windows: uisoftware.com/store says "MetaSynth+Xx is here for Windows" with a 21-day trial, but the Windows Apps page ("release candidate 2 testing") and the 9 Nov 2026 post "17. Windows Milestone" say it is still being built. Listing says macOS only; add Windows when a release is confirmed.
-- Price: live price loads by script; $300 is implied by the Black Friday block in the store page's HTML (it may be inside a commented-out section). Recheck.
-- First release year not found (Wikipedia and KVR not reachable); "1999" is a latest-possible date from the Aphex Twin use.
-- Pendulum's Rob Swire mentions MetaSynth in SOS (June 2008) only in passing; not a use claim.
-- Edward Spiegel videos: he may be connected to U&I (needs checking); marked not official because they are on his own channel.
-- U&I's page contains testimonials from named artists and one attributed to an AI assistant; none used.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Instruments › Experimental: product page calls it a "Digital Audio Workstation and Sound Design Studio" where you "paint to control sound"; filed with sound-design instruments rather than workstations because its core is the Image Synth and Spectrum Synth. Facts from uisoftware.com (MetaSynth page, store, Windows Apps page, blog posts of 6 May, 31 Oct and 9 Nov 2026), Sound On Sound (Feb 2023 review; July 2000 Eric Persing interview) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

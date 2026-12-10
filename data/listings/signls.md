@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Signls"
 slug: signls
 developer: emprcl
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A non-linear, generative MIDI sequencer that runs in the terminal."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Signals travel across a grid, triggering notes as they hit nodes."
-    vs: *peers
   - text: "Made for composition and live performance."
-    vs: *peers
 keywords:
   - k: generative
     why: "Signals make patterns."
@@ -73,16 +70,3 @@ used_by: []
 
 ## Summary
 A generative sequencer in your terminal: place nodes on a grid and send signals bouncing between them to trigger MIDI notes on your synths.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: a terminal generative sequencer.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Audacity"
 slug: audacity
 developer: Audacity Team
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [open-source, staple]
 differentiators:
   - text: "Free and open source since 2000, with ready-made installers at no cost."
-    vs: &peers [acon-digital-acoustica-8, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Runs on Linux as well as Windows and macOS."
-    vs: *peers
   - text: "Runs Nyquist plugins, effects written in a small scripting language that you can also write yourself."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "A classic timeline of audio tracks and clips."
@@ -114,24 +112,3 @@ used_by:
 
 ## Summary
 A free, open-source audio editor and recorder for Windows, macOS and Linux. You record or import audio, cut, arrange and process it on a multitrack timeline with built-in and third-party effects, analyse it in a spectrogram, and export to most formats. Version 4 (2026) brought a new interface, workspaces for podcast, restoration and music work, trim and stretch handles, markers and regions. For anyone who records or edits audio, from first-timers to podcasters and musicians.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Images: the site's main-editor views are rendered in HTML or shown in studio photos (not allowed); the two images used are an effect window and the Home screen. Add a screenshot of the Audacity 4 editor.
-- Shelf: filed under Full DAWs; it's closer to an audio editor than a production DAW. No audio-editor shelf exists yet.
-- Release date of 4.0.2 not found; first release May 2000 is from common accounts (medium confidence).
-- MIDI: claim based on Audacity's audio focus; check its current note-track support.
-- Discord and subreddit not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Full DAWs: a multitrack recorder and editor; no audio-editor shelf exists.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-08 moved from workstations/full-daws to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); "The only editor here that runs on Linux…" reworded to "Runs on Linux as well as Windows and macOS." since ocenaudio also runs on Linux (and Acoustica has a Linux beta); `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Max 9"
 slug: cycling-74-max
 developer: "Cycling '74"
@@ -21,9 +21,8 @@ last_update_note: "Max 9.2 (Oct 2026, 80+ new features) and 9.2.1 bug-fix releas
 added: 2026-12-07
 differentiators:
   - text: "Jitter for video and Gen for low-level DSP alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Max for Live runs the same patches inside Ableton Live."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Objects for oscillators, signal math and data, plus Gen for sample-level code."
@@ -166,25 +165,3 @@ used_by_note: "The Jonny Greenwood interview is on Cycling '74's own site."
 
 ## Summary
 A visual programming environment for building your own music software: connect objects on a blank canvas to make synths, samplers, effects, sequencers, video pieces and interactive installations. It includes Jitter for video and graphics and Gen for low-level DSP; Max 9 added a code box, a JavaScript REPL and Ableton's DSP as objects. Max for Live runs the same patches inside Ableton Live.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: the skill names Max as a visual patcher for this shelf; Cycling '74 says "an infinitely flexible space to create your own interactive software". Code › Audio languages is the alternative.
-- First release: sources split between 1990 and 1991 for Opcode's commercial Max (Wikipedia 1990, SOS/Sweetwater 1991). Low confidence.
-- Subscription prices not confirmed (only the student plan, $90/year, was seen).
-- Developer entry: base city, size and the Ableton relationship not checked this session (left out).
-- Max for Live, RNBO, packages and patches are add-ons or companions that need Max/Live: linked, not listed.
-- Reddit (r/MaxMSP), Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Max
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

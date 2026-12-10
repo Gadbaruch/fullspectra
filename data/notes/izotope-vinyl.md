@@ -1,0 +1,16 @@
+# Vinyl: curator notes
+
+For data/listings/izotope-vinyl.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Original (pre-2016) release year not confirmed.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Lo-fi & degrade: vinyl noise and wear.
+- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

@@ -1,0 +1,25 @@
+# Vital: curator notes
+
+For data/listings/vital.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats: vital.audio lists no formats. VST3/AU/CLAP/LV2 (plus VST2) come from KVR's product title seen in search; KVR blocked direct reads. Standalone not confirmed. Check the installer.
+- Slug: "vital" (no maker prefix; "vital-audio-vital" read badly). Rename if Gad prefers the prefix rule.
+- Licence: the GitHub source (last push May 2023) is an older version; forum users say current builds aren't published. Licence line says so.
+- Image is a frame from Vital's own demo video on vital.audio (the site has no still screenshots, only a logo).
+- Reddit not searched (blocked for research tools).
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Vital Audio), requested by Gad. Filed under Wavetable: vital.audio title "Spectral warping wavetable synth".
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

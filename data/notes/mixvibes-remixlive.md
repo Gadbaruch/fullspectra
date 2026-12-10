@@ -1,0 +1,16 @@
+# Remixlive: curator notes
+
+For data/listings/mixvibes-remixlive.md. Never shown on the site.
+
+## Pending keywords
+- remix (not in the Feels list)
+
+## Missing / to check
+- Google Play listing not opened (the Play Store wasn't reachable); Android support is from the official page ("On iOS, MacOS & Android").
+- Whether a Windows version is still sold: the 2016 Windows release is covered by gearnews and Digital DJ Tips, but the official page now lists iOS, macOS and Android only.
+- Mention titles from search results (sites not reachable here); gearnews 'Remixlive for Windows' story not listed because its title wasn't confirmed.
+- The T78 quote on the App Store is a testimonial, not sourced use; no sourced famous use found.
+
+## History
+- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Live looping: Mixvibes presents it as a "creative live music app" (looper, sampler, arranger, sequencer, drum machine) built on "a fully synced 8x6 grid of loops". Facts from mixvibes.com, the US App Store page (price, versions, requirements), search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

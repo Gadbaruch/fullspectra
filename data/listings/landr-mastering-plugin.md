@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LANDR Mastering Plugin"
 slug: landr-mastering-plugin
 developer: LANDR
@@ -20,11 +20,9 @@ last_update_note: "SE edition was on sale by late 2024 (store offers running to 
 added: 2026-12-07
 differentiators:
   - text: "Runs LANDR's AI mastering engine live on the DAW master bus, so you hear the master while you keep mixing, with no upload."
-    vs: &peers [sonible-smart-limit, masterchannel, ik-multimedia-master-match, future-moments-audiomaster, mastering-the-mix-faster-master, izotope-ozone, musik-hack-master-plan-2, emastered, waves-online-mastering, brainworx-bx-mastering-studio, matchering, bandlab-mastering]
   - text: "Two editions: Pro with style, EQ, presence, de-esser, width and dynamics controls, and SE reduced to a loudness knob."
-    vs: *peers
   - text: "A $299 perpetual licence, or included in LANDR Studio subscriptions (Pro in Studio Pro, SE in Studio Standard)."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "It analyses the track and builds the master for you; you only steer the result."
@@ -108,13 +106,6 @@ mentions:
     date: "2023-10"
     note: "Launch news: LANDR's online mastering engine moved into a VST3/AU/AAX plug-in."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/channel/UCoYkWZ08y9HVu0KDpdxF8MA
@@ -139,23 +130,3 @@ used_by_note: "Both claims are testimonials on LANDR's own product page. LANDR a
 
 ## Summary
 LANDR's AI mastering engine as a plug-in for your DAW. Put it on the master bus and press Master: it analyses the track and builds a master you can then steer with a Warm, Balanced or Open style and a few controls for EQ, presence, de-essing, width, dynamics and loudness. It plays in real time, so you can keep mixing while you listen to the master. It's made for artists and producers who master their own music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Two editions in one listing: Pro (full controls, perpetual licence or LANDR Studio Pro) and SE (simplified, LANDR Studio Standard). The current perpetual price isn't shown on landr.com (the buy button goes to checkout), so $299 is the October 2023 launch price (MusicRadar, Mix). SE price not confirmed on landr.com.
-- last_update: no dated changelog found; "2024" is an estimate from when SE went on sale.
-- Mix and CDM mentions were seen in search results, not read. Mix review date not seen.
-- used_by: developer-page testimonials only; no independent source found. industry_use set to "used by notable artists" on that basis.
-- Community: no Discord, forum or subreddit linked from landr.com; official channels come from the product page footer.
-- Reddit not searchable from this session. Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Mastering assistants: LANDR calls it "AI mastering in your DAW" and the plug-in builds the master automatically
-- 2026-12-07 product page, pricing page and Sound On Sound / MusicRadar reviews read; 2 official images from the product page (cropped to the plug-in windows); demos checked with YouTube oEmbed (6 verified, 1 official)
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical). Note: `landr-mastering-plugin-pro` (added 9 Dec) covers the same product; see Missing.
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
-- 2026-12-10 audit: duplicate `landr-mastering-plugin-pro` (added 9 Dec) merged into this listing; its URL redirects here (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "WaveTracker"
 slug: wavetracker
 developer: squiggythings
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A free tracker built on drawn wavetables: sketch up to 100 waveforms and sequence them."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, poketrack]
   - text: "Instrument macros, sample import and a deep list of effect commands."
-    vs: *peers
   - text: "Built-in oscilloscope and piano-roll visualiser; exports WAV."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "Small wavetable sounds."
@@ -77,16 +74,3 @@ used_by: []
 
 ## Summary
 A free, open-source tracker for Windows where you make sounds by drawing waveforms. Draw up to 100 waves, shape them with macros and effect commands, add samples, and watch everything on a built-in oscilloscope.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Images on itch.io are small (400 px).
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a wavetable-drawing tracker.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

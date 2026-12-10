@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ADSR Sample Manager"
 slug: adsr-sample-manager
 developer: ADSR
@@ -20,11 +20,9 @@ last_update_note: "December 2026 update: redrawn interface, Sound Map view, hits
 added: 2026-12-07
 differentiators:
   - text: "The only sample manager on this shelf offered as a CLAP plugin, alongside VST3, AU, AAX and standalone, for a one-time $39.99."
-    vs: &peers [algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Tags your own folders and Splice, Loopcloud and LANDR downloads by type, genre, label, key and tempo, and slices single hits out of loops."
-    vs: *peers
   - text: "Sounds from ADSR's own store can be bought inside the plugin with credits, from 100 for $9 or a plan from $4.99 a month."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Scans your drives and tags every file by sound type, genre, label, key and BPM, and can detect tempo from the audio."
@@ -133,24 +131,3 @@ used_by: []
 
 ## Summary
 A sample library manager that runs as a plugin in your DAW or as a standalone app. Point it at your sample folders, including Splice, Loopcloud and LANDR downloads, and it tags everything by type, genre, label, key and tempo. You then search, hear loops in your project's key and tempo, slice out single hits and drag sounds into your track. The latest version adds a Sound Map that lays the whole library out visually. It suits producers whose sample folders have grown too big to browse by hand.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- organised / library → function, not a Feel
-
-## Missing / to check
-- Price change: it was free from 2018 until recently; the product page now says "Sample Manager is now a paid plugin: $39.99 once". The page showed a Black Friday banner, but the FAQ gives $39.99 as the price, so it's treated as the list price. Many mentions and demos (and their titles) still call it free.
-- Last update: the page describes the December 2026 update as available ("Own it? Free update"); version number not stated.
-- Demos show versions 1.x, before the December 2026 interface redesign; recheck for videos of the new version.
-- AI features: the page mentions auto-tagging and an optional connector for the Claude desktop app (Anthropic). No `ai` tag, because neither shapes the sound. Gad may want a disclosure line, since this listing was written by Claude and the product has a Claude integration.
-- The page also promotes ADSR Play (free Mac beta, separate product); not part of this listing.
-- Mentions: only MusicRadar was read; the BPB and Rekkerd titles and dates come from search results (those sites block this session). Rekkerd v1.5 date not seen.
-- KVR product page exists (https://www.kvraudio.com/product/adsr-sample-manager-by-adsr) but couldn't be opened (Cloudflare). Equipboard item page seen in search results (https://equipboard.com/items/adsr-sample-manager), not opened; no named users found.
-- Famous use: none found.
-- Reddit, Instagram and TikTok: not searched from this session.
-- adsrsounds.com refuses the plain "Mozilla/5.0" user agent (Cloudflare) but answers curl's default user agent; pages were read that way.
-
-## History
-- 2026-12-07 created and published by agent, requested by Gad; filed under Sample management: ADSR's page title is "sample management software and plugin for Mac & Windows" and its FAQ calls it "a sample organizer, sample browser and sample finder in one plugin and app". Facts from the product page and the credits/plans page on adsrsounds.com. Demos checked with YouTube oEmbed (7).
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

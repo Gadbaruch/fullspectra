@@ -1,0 +1,28 @@
+# BBC Symphony Orchestra Piano: curator notes
+
+For data/listings/spitfire-audio-bbc-symphony-orchestra-piano.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “faithfully captures the live concert sound of a pristine Steinway Model D grand”
+- v12 instrument: piano.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Discover edition mentioned on the product page; its price and availability not checked.
+- Demos: 2 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: concert grand; Core and Professional editions grouped. release month from the official YouTube launch video's publish date.
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “faithfully captures the live concert sound of a pristine Steinway Model D grand”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad. € prices read on spitfireaudio.com/en-eu 8 Dec 2026 (Core €89, Professional €179); the Core page says Discover is the lite version inside BBCSO Discover.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

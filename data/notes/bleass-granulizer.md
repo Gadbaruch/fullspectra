@@ -1,0 +1,15 @@
+# BLEASS Granulizer: curator notes
+
+For data/listings/bleass-granulizer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price from retailers; not shown on the developer page to our crawler.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Spectral & granular: a granular effect.
+- 2026-12-09 differentiators re-checked against new shelf peers `crql-locd`, `crql-resynth` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

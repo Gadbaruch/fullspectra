@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "djay Pro"
 slug: algoriddim-djay-pro
 developer: Algoriddim
@@ -23,13 +23,9 @@ last_update_note: "djay Pro 6 with TrackSense released 3 Dec 2026 for Mac and Wi
 added: 2026-12-09
 differentiators:
   - text: "TrackSense maps each track's song structure on the computer, labelling intros, verses, drops and outros as coloured sections that drive cues, phrase sync and Automix."
-    vs: &peers [audio-damage-enso, dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper, mixvibes-remixlive, tranzient]
   - text: "One app across Mac, Windows, iPhone, iPad, Android, Vision Pro and Meta Quest, with one PRO subscription covering desktop and mobile."
-    vs: *peers
   - text: "A free core DJ app with an optional $6.99 monthly or $49.99 yearly PRO subscription, where the Traktor apps are one-time purchases."
-    vs: *peers
   - text: "Mixes music videos and photos alongside audio, with output over HDMI or AirPlay."
-    vs: *peers
 tags: [ai]
 keywords:
   - k: live
@@ -161,26 +157,3 @@ used_by_note: "zplane licenses audio tech to DJ software makers, and the intervi
 
 ## Summary
 Algoriddim's DJ app for desktop, mobile and headsets: load tracks from your own files or from Apple Music, TIDAL, SoundCloud, Beatport and Spotify, and mix on two or four decks, or in a simpler Starter Mode. Neural Mix splits beats, instruments and vocals in real time, and in version 6 TrackSense maps each song's sections so cues, phrase-synced transitions and Automix line up with the music. The core app is free; a PRO subscription unlocks the full feature set, for anyone from first-time DJs to people playing out with controllers or turntables.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- audiovisual (video mixing) → existing feel, left out: a side feature, not what the tool is.
-
-## Missing / to check
-- **Taxonomy:** no DJ shelf exists; filed under Workstations › Live & looping like Traktor Pro 4 and Traktor Play.
-- **Peer re-check not done** (brief limited edits to this file): Traktor Pro 4 says "Four-deck DJ software with per-deck stem separation" and Traktor Play "A two-deck, beginner-focused DJ app"; both now also describe djay. Add `algoriddim-djay-pro` to every peer's `vs` and reword the Traktor differentiators if needed.
-- **Price:** $6.99 / €6.99 monthly and $49.99 / €49.99 yearly from KVR and Attack Magazine launch news (3 and 8 Dec 2026) and the US App Store in-app list; algoriddim.com shows no prices. The App Store also lists a $29.99 "Full Access to PRO" item, purpose unknown (perhaps a 6-month plan or a region). Meta Quest one-time price not found.
-- `url` is algoriddim.com/djay-pro ("Download for free on mobile and desktop"); the free tier's exact feature list is on a page not read.
-- Platform `VR` covers Meta Quest (and Vision Pro); Vision Pro feature parity not checked.
-- First release: djay Pro for Mac, 18 Dec 2014 (iClarified, MacRumors, 9to5Mac); the original djay for Mac dates to about 2006 (exact date not found).
-- Microsoft Store and Google Play URLs not confirmed (algoriddim.com links go through /store/ redirects); only the Apple App Store is listed as a store.
-- Used by: Equipboard lists DJ Ravine and Preditah from YouTube videos (not read). A Notebookcheck article says DJ Puffy (Red Bull 3Style world champion) also left Serato for djay Pro 6, but it returned 403; not added. Sound On Sound, MusicTech and MusicRadar searches found no artist use.
-- Reddit, Instagram, TikTok: not checked beyond search results.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under workstations/live-looping: Algoriddim calls it "DJ software for Mac" and a DJ app; existing DJ apps (Traktor Pro 4, Traktor Play) sit on this shelf since there is no DJ shelf.
-- 2026-12-09 review: dropped a Nick Spinelli "used by" that rested only on a video title not watched (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

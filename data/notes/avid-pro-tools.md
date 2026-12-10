@@ -1,0 +1,21 @@
+# Pro Tools: curator notes
+
+For data/listings/avid-pro-tools.md. Never shown on the site.
+
+## Pending keywords
+- post-production → suggest: new keyword for Workstations (shared with Nuendo).
+
+## Missing / to check
+- avid.com showed EUR prices only (an offer was running 30 Nov–8 Dec 2026; list prices used). US list prices not read.
+- Avid's user forum (DUC, duc.avid.com) returns 403 to the research tools and isn't linked from the Pro Tools page; add it after a manual check. Channels are Avid's company accounts (site footer).
+- first_release "1991" (Pro Tools by Digidesign) from general knowledge; medium confidence.
+- Intro limits (track count etc.) not read.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: avid.com calls it a "Professional DAW for Recording, Editing, and Mixing"
+- 2026-12-07 images from avid.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

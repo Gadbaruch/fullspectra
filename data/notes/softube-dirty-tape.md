@@ -1,0 +1,15 @@
+# Dirty Tape: curator notes
+
+For data/listings/softube-dirty-tape.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Nothing outstanding.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Lo-fi & degrade: worn tape.
+- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

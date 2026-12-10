@@ -1,0 +1,19 @@
+# SYSTEM-100 Software Synthesizer: curator notes
+
+For data/listings/roland-system-100.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release Aug 2015 as a PLUG-OUT for SYSTEM-1 (Synthtopia); a Sound On Sound news item on the PLUG-OUT exists but its date is unclear. When the routing matrix and effects arrived is not known.
+- No official demo video found on the product page; add one.
+- Lifetime Key price from US retailers ($129); not on Roland's page.
+- Windows minimum differs by regional page (Windows 10 or 11).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular: Roland's model of a semi-modular synth with a patch matrix.
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

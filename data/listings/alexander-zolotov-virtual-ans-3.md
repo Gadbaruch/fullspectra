@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Virtual ANS 3"
 slug: alexander-zolotov-virtual-ans-3
 developer: Alexander Zolotov (WarmPlace)
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [emulation]
 differentiators:
   - text: "Recreates the ANS, Evgeny Murzin's 1938–1958 Soviet photoelectronic synthesizer, on which music is drawn as a spectrogram played by banks of pure tones."
-    vs: &peers [audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "Runs on iPhone and iPad as an AUv3 instrument and in Audiobus, and also on Android, Windows, macOS and Linux."
-    vs: *peers
   - text: "Turns a WAV file or live microphone input into an editable sonogram and back, and plays PNG, JPEG or GIF pictures as sound."
-    vs: *peers
 keywords:
   - k: visual
     why: "You paint the sound itself: pitch runs up the screen, time across it, and brushes set the tones."
@@ -130,23 +127,3 @@ used_by: []
 
 ## Summary
 A software simulator of the ANS, a Soviet photoelectronic synthesizer on which composers drew music as a spectrogram. You paint on a sonogram with brushes (pitch up the screen, time across it) and an unlimited bank of pure tone generators plays it back; you can also load pictures or turn recordings into images and edit them. Version 3 adds MIDI control and a polyphonic synth mode. It's for sound designers and experimental composers who want drawn, spectral and microtonal sound.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- spectral / microtonal → suggest: new (method words, probably not Feels)
-
-## Missing / to check
-- warmplace.ru (homepage, changelog, desktop and Android downloads) was not reachable from this session; the URLs come from the App Store description. Desktop and Android prices and the current version number outside iOS are unchecked; the desktop versions were free in 2019 (Rekkerd, CDM).
-- First release: the earliest dated coverage found is Synthtopia, Sep 2013; Rekkerd's older "Image To Sound Converter" post suggests earlier versions (date not seen).
-- Famous use: the original ANS was used by Artemiev, Schnittke and Kreichi and in Tarkovsky films (App Store text), but that's the hardware, not this app. No sourced use of Virtual ANS found.
-- Mentions: summaries from search results; pages not read in full.
-- Reddit, Instagram and TikTok: nothing specific found.
-
-## History
-- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Replaces Krotos Reformer Pro, whose site now redirects to a host not reachable here. Filed under Instruments › Experimental: the App Store page calls it a "graphics editor for drawing music and sound" and a "software simulator of the unique Russian synthesizer ANS"; tagged emulation. Facts from the US App Store page, CDM, Synthtopia and Rekkerd (search results) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

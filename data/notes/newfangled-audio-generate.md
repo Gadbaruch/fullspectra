@@ -1,0 +1,17 @@
+# Generate: curator notes
+
+For data/listings/newfangled-audio-generate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch month not confirmed (reviewed Sep 2020).
+- Regular price taken from retailers; the developer page shows sale prices.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Experimental: a chaos-driven synth.
+- 2026-12-09 differentiators re-checked against new shelf peers `alexander-zolotov-virtual-ans-3`, `magenta-ddsp-vst`, `neutone-morpho`, `semilla-ai`, `sonic-charge-synplant-2`, `tensorpunk-mace`, `tensorpunk-vaelis`, `u-and-i-software-metasynth` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

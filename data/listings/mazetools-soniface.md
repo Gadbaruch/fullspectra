@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Mazetools Soniface"
 slug: mazetools-soniface
 developer: Ectoplastic
@@ -24,13 +24,9 @@ last_update_note: "Soniface Pro on the App Store from 20 May 2017; Lab Edition o
 added: 2026-12-09
 differentiators:
   - text: "Drives up to three separate visual outputs from the same scenes as the music, for VJing and audiovisual performance."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Body movement controls sound through a webcam, Kinect or Leap Motion, as well as multitouch."
-    vs: *peers
   - text: "The desktop Lab Edition places sound objects in a surround field up to 7.1 and records internally up to 7.1."
-    vs: *peers
   - text: "Its Gridsynth draws drones and melodies as geometric visuals, beside a rhythm sequencer and a granular soundscape sampler."
-    vs: *peers
 keywords:
   - k: audiovisual
     why: "Every scene pairs sound with generated geometric visuals."
@@ -141,22 +137,3 @@ used_by: []
 
 ## Summary
 An audiovisual instrument and composition space from the Mazetools series. Each scene combines a Gridsynth for drones and melodies, a rhythm sequencer for basses and drums, and a spatial granular sampler that can take the microphone, all drawn as geometric visuals you play by multitouch, keyboard or body movement through a webcam or Kinect. Pattern mode strings scenes into songs or sets, with MIDI in and out, master effects and Ableton Link. The desktop Lab Edition adds surround output up to 7.1 and up to three video outputs, for performers, VJs and installation artists.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- soundscaping → suggest: spacey or leave in summary
-- motion control → hands-on (used)
-
-## Missing / to check
-- Listed as the Soniface family (free and Pro on iOS, Lab Edition on desktop) rather than the Steam Lab Edition alone. Android: the developer site links its Google Play developer page; no Soniface Play listing confirmed from this session, so Android is left out of platforms.
-- Synthtopia credits Jakob Gruhl and Ectoplastic Lab as developers; Steam credits Stephan Kloss and Ectoplastic UG.
-- CDM newswire date not read.
-- The free iOS app is described by the developer as the simple design for mobile; feature differences from Pro not checked in detail.
-- Used by: none found; not expected (demo performances are by the developers).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls Soniface "a tool to create electronic music and soundscapes" and a "connective audiovisual tool" with pattern-based composition. Facts from the Steam page, API and news, mazetools.com, the App Store lookup API, Synthtopia and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

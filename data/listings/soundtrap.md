@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Soundtrap"
 slug: soundtrap
 developer: Soundtrap
@@ -20,9 +20,8 @@ last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
 differentiators:
   - text: "Beat-making and podcasting in one browser studio."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, ultrabox, draum-1040, loopdaw]
   - text: "Widely used in schools for its online collaboration."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: collaborative
     why: "Make music online with others, on any device, in the same project."
@@ -82,22 +81,3 @@ used_by: []
 
 ## Summary
 A browser-based studio for recording, beat-making and podcasting, with loops, virtual instruments and vocal effects. Several people can work on the same project online, which has made it popular in schools. A free plan covers the basics; paid plans add more sounds, plug-in support and podcast tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- beat-making: already pending from FL Studio.
-
-## Missing / to check
-- Plan-to-price mapping: totals were read from the pricing page in EUR (€117.99, €168.42, €168.42, €204.09/yr) and matched to plans in page order; confirm, and add USD.
-- first_release: founded around 2013; not verified. Ownership history (Spotify era) not checked.
-- Image is small (640 px).
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: soundtrap.com describes an online studio to "create & record easily"
-- 2026-12-07 image from soundtrap.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

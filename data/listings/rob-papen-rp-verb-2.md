@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RP-VERB 2"
 slug: rob-papen-rp-verb-2
 developer: Rob Papen
@@ -20,11 +20,9 @@ last_update_note: "No later version noted on the page"
 added: 2026-12-08
 differentiators:
   - text: "A Reverser section that flips the reverb tail, synced to tempo or triggered by the input."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, eventide-blackhole, eventide-mangledverb, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, polyverse-comet, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "Ten reverb models plus early reflections, ensemble chorus, distortion and EQ in one chain."
-    vs: *peers
   - text: "Envelope follower, envelope and LFO can modulate the reverb."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: warm
     why: "Dense, dark reverb models."
@@ -70,31 +68,9 @@ mentions:
     date: "2017-08"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 An algorithmic reverb with ten models, early reflections, a chorus ensemble, distortion and EQ, plus a Reverser that flips the reverb tail in time with your track. An envelope follower, envelope and LFO can modulate it, and RP-Delay comes included.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video on the product page (a YouTube playlist exists).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Reverb: an algorithmic reverb with reverse effects.
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

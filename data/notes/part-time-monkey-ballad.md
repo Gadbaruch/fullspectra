@@ -1,0 +1,14 @@
+# Ballad: curator notes
+
+For data/listings/part-time-monkey-ballad.md. Never shown on the site.
+
+## Missing / to check
+- No YouTube demos found (searches returned unrelated results); Steam has its own trailer only.
+- No reviews found; mentions empty.
+- Release date: Steam API says 1 Oct 2026, gg.deals says 2 Oct 2026.
+- Part Time Monkey otherwise makes games (Jono, Dirtnap, Warena); developer background not researched.
+- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
+- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam and parttimemonkey.com call it 'a toy box for melodies'; the rhythm mode is one of several ways to play, so not Music games. Facts from the Steam API, parttimemonkey.com, Steam page HTML (Discord link) and search results.

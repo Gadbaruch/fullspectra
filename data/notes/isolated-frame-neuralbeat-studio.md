@@ -1,0 +1,19 @@
+# NeuralBeat Studio: curator notes
+
+For data/listings/isolated-frame-neuralbeat-studio.md. Never shown on the site.
+
+## Pending keywords
+- retro, game audio → suggest: chiptune (used)
+
+## Missing / to check
+- AI models: only described as the developer's own "Custom Local Neural Models" (Transformer for music, neural speech synthesis) in the Steam AI disclosure; no model names, licences or training data published. Ask the developer if a flag comes in.
+- Developer site lists a Deluxe Edition and a code-based bundle price; only the base Steam price is used here. itch.io and Microsoft Store pages not opened.
+- Mentions: none found in outlet searches. Reddit not searchable from this session.
+- Shelf: could be read as a game-audio utility; filed with Suno Studio as an AI-assisted workstation because it includes a sequencer, piano roll and mixer.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls it an "AI-powered creative audio suite" with a "DAW-style Creative Suite". Facts from the Steam page, API and AI disclosure, the developer site, Steam news and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

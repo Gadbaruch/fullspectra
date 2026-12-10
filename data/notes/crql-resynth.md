@@ -1,0 +1,20 @@
+# RESYNTH: curator notes
+
+For data/listings/crql-resynth.md. Never shown on the site.
+
+## Pending keywords
+- resynthesis / additive → suggest: new (method, probably not a Feel)
+
+## Missing / to check
+- Research limits: crql.works product, downloads, help, policies and about pages read on 2026-12-09; CRQL's YouTube channel feed read for dates.
+- Mentions: no outlet coverage found yet (released mid-November 2026); KVR blocked from this session.
+- Release date of 1.0.1 not shown; last_update set to the launch month.
+- No Reddit search possible from this session.
+- Famous use: none found (searches on Sound On Sound, MusicRadar, MusicTech found nothing for this product).
+- Not to be confused with Tim Hox's "Resynth" (Patreon, not checked) or other products called ReSynth.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Spectral & granular: CRQL calls it "an additive resynthesis EFFECT" that "re-constructs input audio with a wavetable-powered oscillator bank". Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peer `bleass-granulizer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

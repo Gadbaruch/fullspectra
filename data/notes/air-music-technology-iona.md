@@ -1,0 +1,20 @@
+# Iona: curator notes
+
+For data/listings/air-music-technology-iona.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: $149 list per AIR's launch announcement (Synthtopia, Sound On Sound) and KVR; AIR's product page shows no price to us (add-to-cart only, site-wide sale banner on 9 Dec 2026). No euro list price found (Bonedo quoted a €59 street price at launch).
+- System requirements from AIR's page; disk space figures on the page were jumbled, not recorded.
+- No manual link found on the product page.
+- Reddit not searchable from our tools; community sentiment not recorded. Bonedo and some Plugin Boutique reviews note it is monophonic only.
+- Famous use: Sound On Sound, MusicTech, MusicRadar, Attack, Mix and Equipboard searched; Equipboard's Iona page names no artists. None found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Analog-style synths: AIR calls it "a faithful recreation" of the analogue Roland SH-101 monosynth (Synthtopia launch post), a virtual instrument for DAWs and MPC.
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

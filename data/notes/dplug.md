@@ -1,0 +1,19 @@
+# Dplug: curator notes
+
+For data/listings/dplug.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Licence: README says licences differ per sub-package; not summarised further. Check before approving.
+- No demos (YouTube search for "dplug" returns unrelated music) and no press mentions found. Thin listing.
+- Which plugin makers use it ("Made with Dplug" on dplug.org) not read in detail; the examples image shows third-party plugins, so it may need Gad's OK as a card image.
+- First release: repo created Nov 2013. Low confidence.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: dplug.org calls it an "opensource lightweight audio framework" to make plug-ins.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

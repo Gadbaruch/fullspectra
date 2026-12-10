@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DrumComputer"
 slug: sugar-bytes-drumcomputer
 developer: Sugar Bytes
-developer_note: "Berlin maker of creative plugins such as Effectrix, Turnado and Cyclop"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows, iOS]
 platforms_note: "Mac and Windows plugin and standalone · iPad version (AUv3 and standalone) sold separately"
@@ -20,11 +19,9 @@ last_update_note: "Current in Dec 2026, with a new Claude extension for text-pro
 added: 2026-12-08
 differentiators:
   - text: "Eight synth engines, each layering a resonator, a wavetable or analog oscillator and a resynth/sampler."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Intelligent randomisers and a MakeKit button for new kits, plus Remix and auto-fill controls."
-    vs: *peers
   - text: "Sequencer with probability, rolls, swing and humanise; everything exports as MIDI by drag and drop."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: glitchy
     why: "Remix and fill tools that break patterns up."
@@ -74,33 +71,9 @@ mentions:
     date: "2021-03"
     note: "Review of the iPad version."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A synthetic drum machine with eight sound engines, each combining a resonator, an oscillator and a resynth or sampler layer, plus filter, compressor, overdrive and room and hall sends. Randomisers and a MakeKit button generate new kits, and the sequencer adds probability, rolls, auto fills and a Remix control. Patterns export as MIDI.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Plugin formats on desktop (AAX?) not confirmed on the page.
-- First release year (2020) from review dates; confirm.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesis drum machine.
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

@@ -1,0 +1,23 @@
+# Punch 2: curator notes
+
+For data/listings/rob-papen-punch-2.md. Never shown on the site.
+
+## Pending keywords
+- punchy → suggest: none (close to a quality word)
+- versatile → suggest: none (not on the Feels list)
+
+## Missing / to check
+- Latest version number and date: KVR's product page shows 1.0.7 with old system requirements, likely stale; Rob Papen's site gives no version.
+- MusicTech review (403 to fetch tools): date and verdict not read.
+- REX import is Windows only per Rob Papen's features page.
+- Reddit not searched (blocked for the search tool); Instagram / TikTok: nothing found.
+- Famous use: Equipboard (Punch 2 page empty; Armin van Buuren and Rod Abernethy are on the original Punch only), Sound On Sound, MusicRadar, Mix, Tape Op searched; nothing sourced for Punch 2. Mix with the Masters / Pensado's Place not searched separately.
+
+## History
+- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Drum synths: Rob Papen's page title calls it a "virtual drum synthesizer" and its features page a "24-PAD Drum synthesizer"; each pad can also be sample- or slice-based, so Drum samplers is the alternative.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

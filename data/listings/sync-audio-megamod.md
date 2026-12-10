@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MegaMod"
 slug: sync-audio-megamod
 developer: Sync Audio
@@ -20,11 +20,8 @@ last_update_note: "Version 1.0 released in 2026 after 0.8 (envelope follower) an
 added: 2026-12-09
 differentiators:
   - text: "Hosts any other plugin and gives it LFOs, envelopes, an envelope follower and macros."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool]
   - text: "Macros can morph whole EQ curves or blend between presets of the hosted plugin."
-    vs: *peers
   - text: "The window resizes to fit the plugin it wraps."
-    vs: *peers
 keywords:
   - k: modular
     why: "Route modulators to any parameter."
@@ -79,14 +76,3 @@ used_by: []
 
 ## Summary
 A free wrapper that adds modulation to any plugin. Load an EQ, synth or effect inside MegaMod and assign LFOs, envelopes, an envelope follower, randomisers or macros to its controls, so static plugins move over time or morph between settings.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modulation: a modulation host for other plugins.

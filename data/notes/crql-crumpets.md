@@ -1,0 +1,17 @@
+# CRUMPETS: curator notes
+
+For data/listings/crql-crumpets.md. Never shown on the site.
+
+## Pending keywords
+- formant shifting → suggest: new (function, not a Feel)
+
+## Missing / to check
+- Research limits: crql.works CRUMPETS, downloads and help pages and Rekkerd's release post read on 2026-12-09.
+- 1.0.2's release date not shown.
+- Reddit not searchable from this session. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Pitch & vocal: CRQL sells it for "cepstral formant shifting". Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peers `zynaptiq-orange-vocoder`, `zynaptiq-pitchmap` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

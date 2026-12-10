@@ -1,0 +1,13 @@
+# SH-MAX: curator notes
+
+For data/listings/cherry-audio-sh-max.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- CLAP support assumed from Cherry Audio’s usual formats; check.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: an SH-series synth model.
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

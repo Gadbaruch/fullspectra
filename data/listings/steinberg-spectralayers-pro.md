@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SpectraLayers Pro"
 slug: steinberg-spectralayers-pro
 developer: Steinberg
@@ -20,11 +20,9 @@ last_update_note: "Version 13 reviewed by Sound On Sound in Aug 2026; yearly maj
 added: 2026-12-08
 differentiators:
   - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
-    vs: *peers
   - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "Edits at the level of single frequencies and transients."
@@ -71,13 +69,6 @@ mentions:
     date: "2024-09"
     note: "Review of version 11."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by:
   - who: "Dane A. Davis"
@@ -88,23 +79,3 @@ used_by_note: "The Dane A. Davis quote is a testimonial on Steinberg's own page.
 
 ## Summary
 Steinberg's spectral audio editor: sound is shown as a spectrogram you can select, cut and move by hand, down to single harmonics or noises. AI processes unmix songs into stems, split stems into parts, and remove noise, hum and clicks. It runs standalone or inside a DAW through ARA2, and is used both for audio repair and for freeform sound design.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- steinberg.net blocks automated reading (403); it was read in a browser.
-- No official demo video id found on the page; add one.
-- First release (2012, by Divide Frame, later bought by Sony, then Steinberg) from memory, medium confidence; check.
-- Filed under Stem separation; it is also a spectral repair editor.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: AI unmixing plus spectral editing.
-- 2026-12-08 moved from utilities/stem-separation to the new Utilities › Audio editors shelf (Gad); differentiators rewritten against the new shelf peers (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (acon-digital-acoustica-8, ocenaudio); still hold, `vs` updated (Claude).
-- 2026-12-09 tagged [ai] for its AI unmix and repair processes, matching Acoustica 8 on the same shelf (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

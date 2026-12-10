@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bloom Drum Machine"
 slug: excite-audio-bloom-drum-machine
 developer: Excite Audio
-developer_note: "UK maker of the Bloom, Lifeline and Motion plugin series"
 category: instruments/drums-percussion/drum-samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows · plugin and standalone · a Lite version is sold separately"
@@ -20,11 +19,8 @@ last_update_note: "Sold on Excite Audio’s site in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Samples of classic hardware drum machines combined into ready-made beats."
-    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, nimble-kick]
   - text: "Four macros per preset reshape the groove; patterns play from single keys."
-    vs: *peers
   - text: "Edit pages with a step sequencer (velocity, probability) and bitcrush, reverb and dynamics."
-    vs: *peers
 keywords:
   - k: vintage
     why: "Classic drum-machine sounds."
@@ -56,28 +52,9 @@ mentions:
     date: "2024-12"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 Beats built from sampled classic drum machines. Each preset is a groove you trigger from a key and bend with four macros; edit pages give a step sequencer and effects for building your own.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No official demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum samplers: sampled vintage drum-machine grooves.
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

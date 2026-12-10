@@ -1,0 +1,22 @@
+# Nerve: curator notes
+
+For data/listings/xfer-nerve.md. Never shown on the site.
+
+## Pending keywords
+- loop-based is a Workstations feel; used here because Nerve is built around slicing loops.
+
+## Missing / to check
+- Shelf: Xfer calls it "beat manipulation and creation" with a built-in step sequencer. Filed under Drum samplers (loads and shapes your own sounds); Workstations › Grooveboxes is the alternative.
+- Formats: Xfer says "VSTi or AudioUnit"; VST2 is not a filter value, so only AU shows in filters. A Production Expert video mentions an AAX version; not on Xfer's page.
+- Screenshot is the long-standing UI on Xfer's page; current version unknown.
+- Release: official intro video 26 Feb 2010; MusicRadar review Jun 2010.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Drum samplers: Xfer's description (create beats from your own sounds, pads, sample editing).
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

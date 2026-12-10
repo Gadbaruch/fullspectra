@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Physion Mk II"
 slug: eventide-physion-mk-ii
 developer: Eventide
@@ -20,13 +20,10 @@ last_update_note: "KVR lists version 1.3.8 as current in December 2026, without 
 added: 2026-12-08
 differentiators:
   - text: "Unlike the others here, it splits a sound into transient and tonal layers (Eventide's patented Structural Split) and gives each layer its own effect."
-    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, darktype-bassify, devious-machines-infiltrator, heavyocity-punish, ik-multimedia-amplitube-5, ik-multimedia-tonex, izotope-fxeq, izotope-neutron-5, izotope-stutter-edit-2, klevgrand-stark, korg-kaoss-pad, lindell-80-series, luma-audio-luma-fx, lunacy-beam, ml-sound-lab-amped-omni, native-instruments-guitar-rig, roland-jc-120, scaler-music-liquify, soundtoys-effect-rack, surge-xt-effects, two-notes-genome, u-he-uhbik-2, unfiltered-audio-byome, unfiltered-audio-triad, universal-audio-paradise-guitar-studio, waves-abbey-road-tg-mastering-chain, waves-abbey-road-tg12345, waves-audiotrack, waves-butch-vig-vocals, waves-cla-bass, waves-cla-drums, waves-cla-echosphere, waves-cla-effects, waves-cla-epic, waves-cla-guitars, waves-cla-mixdown, waves-cla-mixhub, waves-cla-unplugged, waves-cla-vocals, waves-eddie-kramer-bass-channel, waves-eddie-kramer-drum-channel, waves-eddie-kramer-effects-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-greg-wells-mixcentric, waves-greg-wells-pianocentric, waves-greg-wells-voicecentric, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-cymbals-percussion, waves-jjp-drums, waves-jjp-guitars, waves-jjp-strings-keys, waves-jjp-vocals, waves-kramer-hls-channel, waves-lofi-space, waves-magma-tube-channel-strip, waves-maserati-acg, waves-maserati-b72, waves-maserati-drm, waves-maserati-grp, waves-maserati-gti, waves-maserati-vx1, waves-renaissance-channel, waves-scheps-omni-channel, waves-scheps-parallel-particles, waves-space-rider, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-ssl-g-channel, xln-audio-db-30-drum-butter, zynaptiq-wormhole, ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console, daniel-gergely-diffuse]
   - text: "Seven transient effects and eight tonal effects, including a polyphonic SIFT pitch shifter and reverse delays with Crystals and ping-pong modes."
-    vs: *peers
   - text: "Smoothing, Transient Decay, Focus and a source-type menu set where the split falls, shown on a scrolling two-layer waveform."
-    vs: *peers
   - text: "Separate output levels for the transient and tonal layers, plus a sidechain input for the dynamics effects."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Built for sound design: reverse delays, pitch shifting and reverbs on just the attack or just the body of a sound."
@@ -145,30 +142,3 @@ used_by: []
 
 ## Summary
 A multi-effect that splits incoming audio into its transient part (the attack) and its tonal part (the sustained sound), puts one effect on each, then mixes them back together. Transient effects include delays, dynamics, phaser, reverb and gate; tonal effects include a polyphonic pitch shifter, chorus, tremolo, EQ, reverb and reverse delay. For producers and sound designers who want to treat the hit and the ring of a sound differently, on guitars, keys, drums or vocals.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- transient-shaping (central to the product; not on the Feels list)
-- sound-design (Eventide and reviewers pitch it for sound design; not on the Feels list)
-
-## Missing / to check
-- Category: Eventide calls it a "Transient/Tonal Multi-Effects Plugin" and Plugin Boutique sells it under Effects > Multi-Effect, so it's filed under Multi-FX. Alternative: Spectral & granular (the split is a spectral process and Crystals is granular-style), but that isn't how Eventide or stores describe it.
-- Price: $149 list on Eventide's page (sale $74.50 shown on the buy buttons that day, not used). The regular price at launch in 2022 was $179 (KVR, Sound On Sound). Euro price not shown.
-- last_update: KVR shows version 1.3.8 without a date; Eventide's page shows no version.
-- Famous use: none found for Mk II. Mixonline (Jan 2022) says Luke Steele (Empire of the Sun) used Eventide's Physion mainly for reverb on "Listen to the Water", but that predates Mk II (Sept 2022), so it refers to the discontinued original Physion and isn't used here. Equipboard has a Mk II page; no primary-sourced claim checked.
-- Original Physion (Mk I, 2016 per Synthtopia) is discontinued (KVR); no separate listing.
-- Production Expert "First Look" exists but wasn't read.
-- Reddit not reachable for our search tool; Instagram and TikTok not checked.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Eventide's page title calls it a "Transient/Tonal Multi-Effects Plugin" and the tagline "A New Dimension in Multi-FX"; Plugin Boutique files it under Effects > Multi-Effect.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

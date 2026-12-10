@@ -1,0 +1,26 @@
+# Flair: curator notes
+
+For data/listings/native-instruments-flair.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Filed under Modulation.
+- Sold only in the Effects Series – Mod Pack on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
+- Release year from launch coverage and NI's walkthrough videos (2018, medium).
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under effects/modulation: NI description ("flanger")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

@@ -1,0 +1,19 @@
+# XILS 4: curator notes
+
+For data/listings/xils-lab-xils-4.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- MusicRadar review date: not shown in search results (the review URL is from 2014).
+- VST2 also offered (VST 2.4) but not a schema format.
+- Famous use not searched. XILS-lab's page links a story on Tim Blake's Crystal Machine; check whether it cites XILS 4 use.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a matrix-patched recreation of a twin-VCS3 modular.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

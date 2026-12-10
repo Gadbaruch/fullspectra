@@ -1,0 +1,20 @@
+# Kabelsalat: curator notes
+
+For data/listings/kabelsalat.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
+- Demos: both videos are by users; descriptions (per search results) say they use Kabelsalat. "eddyflux" may be Felix Roos's own artist name; not confirmed, so marked unofficial.
+- No press mentions found outside the ICLC paper (searched CDM, Synthtopia and others).
+- First release: GitHub repo started Jun 2024 (now moved to Codeberg). Medium confidence.
+- Reality confidence medium: young project, version 0.4.
+
+## History
+- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "an experimental live-codable modular synthesizer", repo description "live coding audio graphs".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

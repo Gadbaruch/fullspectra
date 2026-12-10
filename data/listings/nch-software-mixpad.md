@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MixPad"
 slug: nch-software-mixpad
 developer: NCH Software
@@ -27,13 +27,9 @@ keywords:
     why: "A Beat Maker drum grid with genre patterns and a royalty-free sound and music library to build from."
 differentiators:
   - text: "Free to use for non-commercial projects; commercial use needs the paid Master's Edition or a quarterly plan."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Part of NCH Software's suite: its toolbar hands audio to other NCH apps such as the WavePad editor."
-    vs: *peers
   - text: "Includes a Beat Maker drum grid, a MIDI editor and a royalty-free sound-effect and music library."
-    vs: *peers
   - text: "Uploads mixes straight to SoundCloud, YouTube, Dropbox or Google Drive, or burns them to CD."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -105,20 +101,3 @@ used_by: []
 
 ## Summary
 A multitrack recording and mixing program from NCH Software, the makers of WavePad. You record one or several tracks at once or drag in audio files in almost any format, then trim, split and fade clips, add effects such as EQ, compression, reverb and pitch correction, and mix an unlimited number of tracks. A Beat Maker, a MIDI editor, VST instrument and effect support and a royalty-free sound library cover the music side. It's for home recordists, podcasters and beginners who want a straightforward multitrack mixer; it's free for non-commercial use.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Master's Edition and quarterly-plan prices on NCH's own store (secure.nch.com.au) are rendered in the browser and weren't read; search snippets showed $139 list / $99 sale, apparently in AUD. Steam's $149.99 is used in price_note.
-- First release year: a "MixPad 2012" reseller sell sheet exists on nch.com.au and an Ecoustics item announces version 2.0 (undated), so it predates 2012; exact year not found.
-- Platforms: macOS, iPad and Android are from nch.com.au and the App Store; the Steam edition is Windows only.
-- Mentions: no dedicated review found in the targeted outlet search (TechRadar's WavePad review mentions MixPad in passing; Audiofanzine has user reviews and a 2015-era discount news item). Reddit not checked.
-- Images are the screenshots on NCH's own screenshots page; they may show an older 10.x interface than v14 (Steam screenshots look the same).
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: NCH calls it "multi-track recording and mixing software" with unlimited tracks, MIDI, VST hosting and a beat maker. Facts from nch.com.au (product, versions and screenshots pages), the Steam store API and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RP-8"
 slug: rp-8
 developer: luchak
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A groovebox inspired by Propellerhead’s ReBirth RB-338: two synths, a drum machine and effects."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Song-mode sequencer to make whole tracks."
-    vs: *peers
   - text: "Lo-fi 8-bit, 5.5 kHz audio, made in PICO-8."
-    vs: *peers
 keywords:
   - k: lo-fi
     why: "8-bit, 5.5 kHz."
@@ -71,17 +68,3 @@ used_by: []
 
 ## Summary
 A tiny acid groovebox in the spirit of ReBirth: two paraphonic synths, a drum machine, effects and a song sequencer, all running at a crunchy 8 bits inside the PICO-8 fantasy console.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Grooveboxes: a lo-fi ReBirth-style groovebox.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

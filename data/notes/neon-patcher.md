@@ -1,0 +1,14 @@
+# Neon Patcher: curator notes
+
+For data/listings/neon-patcher.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month estimated from itch.io upload order (no date shown on the page).
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modular patching: a browser modular synth.
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

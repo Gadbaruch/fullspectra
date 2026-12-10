@@ -1,0 +1,17 @@
+# MicroPitch: curator notes
+
+For data/listings/eventide-micropitch.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release year (2020) from SOS's review timing; confirm.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Pitch and vocal: a pitch shifter used for doubling.
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

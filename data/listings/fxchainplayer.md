@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FXChainPlayer"
 slug: fxchainplayer
 developer: Akustikrausch
@@ -20,11 +20,8 @@ last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
 differentiators:
   - text: "A desktop audio player for nearly every format, including DSD, tracker modules and C64 SID files."
-    vs: &peers [acon-digital-acoustica-8, audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, photosounder]
   - text: "A real-time VST3/AU effect chain in the playback engine, and bounce to file."
-    vs: *peers
   - text: "A dual-deck DJ mode."
-    vs: *peers
 keywords:
   - k: real-time
     why: "Effects while it plays."
@@ -68,15 +65,3 @@ used_by: []
 
 ## Summary
 A music player that plays almost anything, from FLAC and DSD to tracker modules and chiptune files, and runs it through your own plugins in real time. Bake the chain into a file or mix two decks.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Audio editors: a player with a plugin chain.
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

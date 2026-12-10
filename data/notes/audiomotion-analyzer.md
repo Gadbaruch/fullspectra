@@ -1,0 +1,16 @@
+# audioMotion-analyzer: curator notes
+
+For data/listings/audiomotion-analyzer.md. Never shown on the site.
+
+## Pending keywords
+- spectrum analyzer / visualiser → function, not a Feel
+
+## Missing / to check
+- Demos: the "audioMotion" YouTube channel shows the audioMotion player, which is built on this library; the channel is probably the developer's but that wasn't confirmed, so its videos are marked unofficial. Only three demos found.
+- Image: one frame of the animated demo image in the repository; the online demo could give a larger screenshot.
+- Mentions: none found.
+- Famous use: none found.
+- Reddit not searchable from this session.
+
+## History
+- 2026-12-09 created and published by agent (batch 15A); filed under Web audio libraries: the README calls it a "real-time audio spectrum analyzer built upon Web Audio and Canvas JavaScript APIs". Facts from audiomotion.dev, the README (via raw.githubusercontent.com) and the npm registry; demos checked with YouTube oEmbed; 1 image from the official repository.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Phonon"
 slug: polyfreq-phonon
 developer: PolyFreq
@@ -20,11 +20,9 @@ last_update_note: "v1.0.0 launched in May 2026 (MATRIXSYNTH 5 May 2026, Superboo
 added: 2026-12-08
 differentiators:
   - text: Controls grain density separately from grain rate, and its grain window runs from soft curves to a rectangle for synchronous 'graintable' tones.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: A Metadata modulator turns the sample's RMS level into a modulation source, one of nine modulator types in 12 slots that can run at audio or grain rate.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: Presets embed their samples and hold eight snapshots, with undo and redo between them.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "Sub-sample grain scheduling and up to 256 grains per voice, built for precise rather than random control."
@@ -109,23 +107,3 @@ used_by: []
 
 ## Summary
 A granular synthesizer plug-in and standalone app that turns any loaded sample into a playable instrument. Its engine schedules grains with sub-sample precision (up to 256 per voice, eight voices), detects the sample's root note, and ranges from classic random grain clouds to tuned, synchronous tones, time-stretching and rhythmic, tempo-synced grain patterns. A drag-and-drop modulation matrix, drive, filter, reverb and a limiter finish the sound. It's for sound designers and producers who want close control over every grain.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- precise → suggest: detailed
-
-## Missing / to check
-- Price: the product page shows no price (the shop runs on polyfreq.moonbase.sh, not checked); $89 / €76 / £68 full price from KVR news via search results.
-- Current version: page says v1.0.0 is available; the screenshot and guide are labelled v1.0.2. No changelog found.
-- The developer's own page quotes Robin Fox (audio-visual artist) on Phonon; a developer-site testimonial, not "used by".
-- The Autodafe video was sponsored by PolyFreq (per search results); kept as not official.
-- KVR forum thread was found via search results, not read (kvraudio.com blocked).
-- No sourced famous use found.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Sample-based › Granular: PolyFreq calls it a "precision granular laboratory" with a "granular engine" that turns "any sound into a playable, expressive synth". Facts from polyfreq.com (product, About and News pages), search results (price, release coverage) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

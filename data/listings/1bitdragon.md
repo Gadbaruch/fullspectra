@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "1BITDRAGON"
 slug: 1bitdragon
 developer: 1BITDRAGON
@@ -20,11 +20,8 @@ last_update_note: "Version 5.0, 21 Aug 2026 (itch.io devlog, Steam news). First 
 added: 2026-12-09
 differentiators:
   - text: "Notes are doodled as shapes on a grid locked to a scale or chord per column, with 210 accompaniment and 48 arpeggiator patterns playing around them."
-    vs: &peers [abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Made for game music: exports loops that repeat without a gap, plus each track separately, as WAV, FLAC, MP3 or MIDI, royalty-free."
-    vs: *peers
   - text: "Twelve instrument tracks and five drum tracks with 1,200+ sounds, a built-in Dragon Synth and WAV import, and a Euclidean rhythm generator."
-    vs: *peers
 keywords:
   - k: scale-locked
     why: "Each column follows a chosen scale or chord (pentatonic, minor, major, Dorian and more), so drawn notes stay in key."
@@ -143,20 +140,3 @@ used_by: []
 
 ## Summary
 A music maker for game developers. You draw notes as shapes on a grid that's locked to a scale or a chord per column, pick from 1,200+ sounds or the built-in Dragon Synth, and let accompaniment, arpeggiator and Euclidean rhythm patterns fill out the track. Songs are built from blocks, with 15 automatable effects, and export as seamless loops, separate tracks or MIDI. It's for indie game makers and beginners who want royalty-free soundtrack music without learning a DAW or theory.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Toys test: you can realistically make and ship full game soundtracks with it (exports, effects, automation), so a tool shelf, not Toys. Filed under New & experimental, next to Bosca Ceoil Blue; alternative: Grooveboxes.
-- Steam review score not read (only the recommendation count, 298).
-- Developer name: the site and stores say only "1BITDRAGON"; Nicolas Morin is named in KVR, Gearnews and Rekkerd coverage.
-- Price history: KVR launch price $20 minimum (2020), Rekkerd's 5.0 news says $29.99 minimum; now $34.99 on both stores.
-- Used by: none found (SOS, MusicTech, MusicRadar, Mix, Attack, Equipboard searched; nothing). Reddit not reachable from search here; Instagram/TikTok: official TikTok only.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: Steam and the site describe it as music creation software for game music where you "doodle some shapes on the grid", not a tracker, DAW or groovebox. Facts from the Steam store API and news, 1bitdragon.com, the itch.io page and devlogs, KVR, Gearnews, Rekkerd, GameFromScratch and YouTube oEmbed/RSS.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

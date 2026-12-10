@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Co-Producer"
 slug: output-co-producer
 developer: Output
-developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: utilities/sample-management
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (13+ recommended; Apple Silicon native) · Windows 10+ (display scaling 100%) · 64-bit only · needs a constant internet connection · goes on the master bus · Safari or Edge must be installed"
@@ -27,9 +26,8 @@ keywords:
     why: "About 200 MB to install; samples are fetched as you pick them."
 differentiators:
   - text: "Listens to your session and suggests samples that fit its key and rhythm."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Re-imagine generates variations of a sample."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -110,50 +108,8 @@ mentions:
     url: https://musictech.com/features/opinion-analysis/output-co-producer-the-future-of-sample-based-music-production/
     date: "2025-04"
     note: "Opinion piece on AI-assisted sample finding."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.output.com/en/
-      note: "Output Help Center: manuals, system requirements, FAQ"
-    - type: Discord
-      status: none-found
-      note: "No Discord or forum link on output.com or the Help Center (7 Dec 2026)"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/outputsounds
-    - label: Instagram
-      url: https://www.instagram.com/output
-    - label: TikTok
-      url: https://www.tiktok.com/@output
-    - label: X
-      url: https://x.com/output
-    - label: Facebook
-      url: https://www.facebook.com/output
 used_by: []
 ---
 
 ## Summary
 A plugin for the master bus that listens to your session, works out its key, rhythm and harmony, and suggests royalty-free samples from Output's library that fit, already synced to tempo. Drag a pick straight into the DAW, or use Re-imagine to generate new variations of a sample. Output says the analysis doesn't train on your audio and Re-imagine uses ethically sourced training data. For producers who spend too long scrolling sample libraries.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Category: no shelf for sample discovery/recommendation; filed under Sample management (closest). Taxonomy proposal in the batch report.
-- Tag ai: Output says it uses LLMs and audio analysis to match samples, and generative AI for Re-imagine.
-- First release: MusicRadar launch article 25 Mar 2025; Sound On Sound ran a preview story in Dec 2023 (beta).
-- Re-imagine is trained on Output's catalogue and some Creative Commons content (Output FAQ); no public licence list.
-- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under utilities/sample-management: Output's description ('finds samples that fit your track') — a sample finder, not an instrument or effect
-- 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

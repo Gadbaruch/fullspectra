@@ -1,0 +1,20 @@
+# Punctual: curator notes
+
+For data/listings/punctual.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
+- Official YouTube channel: videos are posted by "David Ogborn"; channel URL not captured.
+- Discord link is a bit.ly short link to the Estuary server; not followed.
+- The repository says outside code contributions aren't accepted (use and discussion are welcome).
+- Press mentions: none found outside academic papers.
+
+## History
+- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

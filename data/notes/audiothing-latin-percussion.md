@@ -1,0 +1,14 @@
+# Latin Percussion: curator notes
+
+For data/listings/audiothing-latin-percussion.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price hidden during a sale; $25 assumed.
+- Image is small (380 px).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum synths: a synthesized Latin percussion machine (synthesized, so not under real-instrument percussion).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

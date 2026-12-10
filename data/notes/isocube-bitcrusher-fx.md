@@ -1,0 +1,15 @@
+# BITCRUSHER-FX: curator notes
+
+For data/listings/isocube-bitcrusher-fx.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Risk label: unsigned single .exe from a small developer with no site beyond itch.io and Steam.
+- Only accepts 16-bit, 44.1 kHz WAV files.
+- No YouTube videos, press mentions or Reddit threads found. Used by: none found.
+- The itch.io minimum price (€12.88) is much higher than Steam's $3.99; both as read on 9 Dec 2026.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Lo-fi & degrade: the developer calls it "a bitcrusher with effects" for "giving audio grit", digital breakup and aliasing. Facts from the Steam API and the itch.io page.

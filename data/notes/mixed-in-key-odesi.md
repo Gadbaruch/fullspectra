@@ -1,0 +1,21 @@
+# Odesi: curator notes
+
+For data/listings/mixed-in-key-odesi.md. Never shown on the site.
+
+## Pending keywords
+- sketchpad / idea generator → suggest: high-level (used)
+
+## Missing / to check
+- Alive check (brief: "check it is still sold/alive"): odesi.mixedinkey.com still sells it at $49 with a buy button and money-back guarantee, the Mixed In Key FAQ page for Odesi is live (© 2026) and lists it under Products, and Steam still sells it at $49.99. But no update notes after May 2016 were found, the site copy dates from 2016–17, and Bonedo says it needs an internet connection. Not confirmed that it still runs on current macOS/Windows 11; listed because the developer still sells and supports it (FAQ). If it turns out not to run, reject as dead.
+- Mixed In Key's site describes it as Windows and Mac; Steam lists Windows only. Apple Silicon support unknown.
+- The odesi.mixedinkey.com site is plain http.
+- DJ Mag mention: title from the Steam link and search result; page not read, date unknown.
+- Reddit and Equipboard not checked. Morgan Page is quoted on the developer's site praising it; that's an endorsement quote, not a sourced "used by", so not added.
+- Shelf: Mixed In Key calls it a "music sketchpad" and a standalone app (FAQ: not a plug-in), so New & experimental next to Hookpad and Synfire. Alternative: Utilities › MIDI tools, where Captain Plugins sits.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental: Mixed In Key calls Odesi a "sketchpad for music producers, songwriters and DJs" and its FAQ says it is a standalone app, not a DAW plug-in. Facts from odesi.mixedinkey.com, mixedinkey.com/faq/odesi, the Steam store API, page and news, Digital DJ Tips, gearnews and Bonedo (read), and YouTube oEmbed.
+- 2026-12-09 differentiators checked against all 16 live listings on the shelf plus the three added in the same Steam round (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

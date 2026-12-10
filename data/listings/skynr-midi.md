@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Skynr MIDI"
 slug: skynr-midi
 developer: Skynr Labs
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [ai]
 differentiators:
   - text: "Converts audio stems to MIDI: drums onto the right drum notes, bass and vocals as melody, other parts as chords."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Detects ghost notes and swing; saves chord charts and sheet music."
-    vs: *peers
   - text: "Batch-converts folders of stems."
-    vs: *peers
 keywords:
   - k: automatic
     why: "Transcribes for you."
@@ -71,16 +68,3 @@ used_by: []
 
 ## Summary
 A desktop tool that listens to audio stems and writes them out as MIDI: drum hits land on the right notes, bass and vocal lines become melodies, and chordal parts become chords. Drag the result into any DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: audio-to-MIDI transcription.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

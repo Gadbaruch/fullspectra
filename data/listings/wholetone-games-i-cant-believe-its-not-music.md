@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "I Can't Believe It's Not Music!"
 slug: wholetone-games-i-cant-believe-its-not-music
 developer: Wholetone Games
@@ -20,11 +20,8 @@ last_update_note: "Steam release 22 Apr 2020; no Steam news or later updates fou
 added: 2026-12-09
 differentiators:
   - text: "A one-button random MIDI song maker with two parts, a bass line (walking or random) and a treble line, each on a General MIDI instrument."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, koding-nights-mugen, tranczmeq-melody-explorer, oz-chord-player, mpe-keys]
   - text: "Songs run from 16 to 11,000 bars at 20–300 BPM, so a single file can last from seconds to over 36 hours."
-    vs: *peers
   - text: "Sold for under a dollar, with a built-in MIDI player to audition the result."
-    vs: *peers
 keywords:
   - k: automatic
     why: "A proprietary algorithm writes the whole file from one click."
@@ -75,19 +72,3 @@ used_by: []
 
 ## Summary
 A tiny Windows app that writes a MIDI file at the press of a button. You set the number of bars and the tempo, choose a walking or random bass line and pick bass and treble instruments from the General MIDI set; it saves the result as a .mid file you can play in its own player or open in any DAW. It's a joke-flavoured novelty for anyone curious what one-click "composition" sounds like, or who wants random raw MIDI to edit.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- No developer website, socials, press or videos found ("Visit Wholetone Games" button in the app, target unknown). Web search for the title returned nothing relevant; YouTube not found. Steam trailer exists but isn't on YouTube.
-- Steam shows too few reviews to score. Not updated since 2020; still on sale.
-- Shelf: could equally be a toy (Toys › Generative pieces); filed as a MIDI tool because its output is a MIDI file for other software.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Utilities › MIDI tools: the store page calls it a tool that "can output MIDI files with songs". Facts from the Steam page and API only.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

@@ -1,0 +1,14 @@
+# Instant Phaser Mk II: curator notes
+
+For data/listings/eventide-instant-phaser-mk-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Nothing outstanding.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Modulation: a phaser.
+- 2026-12-09 differentiators re-checked against new shelf peer `crql-uzu` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

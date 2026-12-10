@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Voltage Modular"
 slug: cherry-audio-voltage-modular
 developer: Cherry Audio
@@ -19,9 +19,8 @@ last_update_note: "v2.9.5, 13 Jan 2025 (Cherry Audio version history); Voltage M
 added: 2026-12-07
 differentiators:
   - text: "A built-in store for modules from Cherry Audio and third-party designers."
-    vs: &peers [audulus, bespoke-synth, cardinal, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Variations switch or morph between whole-patch states."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "A virtual modular platform: modules in cabinets, wired with cables, busses and variations."
@@ -110,39 +109,9 @@ community:
       note: "Cherry Audio forums, linked in the site menu"
     - type: Discord
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/cherryaudiovst
-    - label: Instagram
-      url: https://www.instagram.com/cherryaudiovst
-    - label: Facebook
-      url: https://www.facebook.com/cherryaudiovst
-    - label: X
-      url: https://www.twitter.com/cherryaudiovst
   sentiment: "Reviews like the module depth and value; recurring complaints are the graphics, early sequencing gaps and preset quality."
 used_by: []
 ---
 
 ## Summary
 A virtual modular synth platform that runs standalone or as a plugin, with a free starter set (Nucleus) and a built-in store for buying more modules from Cherry Audio and third-party designers. Version 2 added unlimited cables per jack, busses that cut cable clutter, and Variations for switching or morphing between whole-patch states.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: Cherry Audio calls it a "software modular platform" with a module store and SDK (CDM: "a full synth platform, open to developers"). Alternative: Instruments › Synths › Modular synths ("virtual modular synthesizer").
-- Formats from the 2018 KVR launch news (AU, VST2, VST3, AAX, standalone); not rechecked on the current page.
-- Only one interface image on the product page (promo with a yellow frame); find a plain screenshot.
-- Used by: none found. CDM mentions David Abravanel's album *Janus* using Voltage sounds (not read; he is a CDM writer).
-- Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: "the most feature-rich, sonically flexible software modular platform" with an in-app module store (cherryaudio.com)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: product page names Nucleus but never says it is free; Nucleus store page: "FREE". Main link moved to the free edition's page; the paid page kept as its own link.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

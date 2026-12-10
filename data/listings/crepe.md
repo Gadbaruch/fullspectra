@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "CREPE"
 slug: crepe
 developer: MARL (NYU)
@@ -22,11 +22,9 @@ last_update_note: "0.0.16 on PyPI (19 Aug 2024)"
 added: 2026-12-08
 differentiators:
   - text: "Does one job: estimates the pitch of a single voice or instrument with a neural network that reads the raw waveform."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Offers five model sizes, from tiny to full, so you can trade accuracy for speed."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Gives a confidence value for every 10 ms frame alongside the frequency, and can save the network's activation matrix as data or a plot."
-    vs: [aubio, essentia, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Point it at a WAV file or folder and it writes a pitch curve with no settings needed."
@@ -87,22 +85,3 @@ used_by: []
 
 ## Summary
 A pitch tracker for monophonic audio, from NYU's Music and Audio Research Lab. A convolutional neural network reads the raw waveform and returns a fundamental frequency and a confidence value every 10 ms, from Python or a one-line command that writes a CSV. It's for researchers and developers who need accurate pitch curves from singing or solo instruments, for example for transcription, tuning or analysis tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- pitch tracking / f0 estimation → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Shelf: a library with a bundled pre-trained model. Filed under Audio & analysis libraries (like madmom) rather than AI music models, because you call it as a pitch-analysis library; licence shown anyway.
-- No image: the README's activation plot and accuracy chart sit on user-images.githubusercontent.com, which isn't reachable from this session; no official screenshot elsewhere.
-- Only one demo found, and it uses the ml5.js port of the CREPE model in the browser rather than this Python package. No official video.
-- Python versions: the README badge says 3.6/3.7; PyPI's latest release is from Aug 2024. Current Python support not checked.
-- Related ports (torchcrepe for PyTorch, crepe-mlx) are separate projects, not listed.
-- Famous use: none found (research citations only).
-- Mention notes for the arXiv papers come from search-result summaries; only the README was read in full.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Audio & analysis libraries: the README calls it "a monophonic pitch tracker" used from Python or the command line. Facts from the README (raw.githubusercontent.com) and the PyPI JSON; demo checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

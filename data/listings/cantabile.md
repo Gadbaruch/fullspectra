@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Cantabile"
 slug: cantabile
 developer: Topten Software
@@ -19,9 +19,8 @@ last_update_note: "Cantabile 4 is current; the download page gives no build date
 added: 2026-12-07
 differentiators:
   - text: "A Windows-only live host with set lists, fast song switching and shared racks."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "A free Lite version."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Song and set-list management with fast song switching for the stage."
@@ -73,29 +72,3 @@ used_by: []
 
 ## Summary
 A Windows plugin host for live musicians, from a free Lite version to Performer with set lists, fast song switching, shared racks and control of external gear. You load VST instruments and effects, route them freely and recall whole setups per song. It's made by a small independent developer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- live-performance: new (see Gig Performer).
-
-## Missing / to check
-- Paid edition prices not read (no price on the compare page).
-- Developer details (person, country) not checked.
-- last_update unknown; first_release not verified.
-- Demos: the official walkthrough is for Cantabile 3.
-- Used by: none found.
-- Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
-- Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: cantabilesoftware.com: "Software for Performing Musicians"
-- 2026-12-07 image from cantabilesoftware.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
-- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

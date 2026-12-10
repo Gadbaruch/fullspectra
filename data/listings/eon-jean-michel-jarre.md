@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "EōN"
 slug: eon-jean-michel-jarre
 developer: Jean-Michel Jarre
@@ -31,13 +31,9 @@ keywords:
     why: "It plays on its own; there are no controls to steer the music."
 differentiators:
   - text: "An endless piece by one composer, Jean-Michel Jarre, built from his recorded material, rather than a system you play or steer."
-    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, generative-fm, moodscaper, mubert, nodebeat, scape, trope, abundant-music]
   - text: "Varies rhythm and tempo as well as melody and texture, drawing on a bank of beats Jarre recorded, so it isn't ambient drift alone."
-    vs: *peers
   - text: "Pairs the music with generative visuals made by Sony CSL that never repeat either."
-    vs: *peers
   - text: "Sold as separate one-time purchases for iPhone/iPad and Mac, and runs fully offline."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -128,22 +124,3 @@ community:
 
 ## Summary
 An app that plays an endless, ever-changing piece of music by Jean-Michel Jarre, with generative visuals to match. Open it and an engine recombines beats, melodies, chords and textures Jarre recorded into music that never plays the same way twice, for as long as you leave it running. It's for listeners who want Jarre's sound as a never-ending album, at home or offline.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- infinite album → suggest: generative (used)
-
-## Missing / to check
-- Research limits: jeanmicheljarre.com is not reachable from this session; facts come from the two US App Store pages (read 2026-12-09) and search results. url points to the iOS App Store page.
-- developer: listed as Jean-Michel Jarre (App Store developer name); seller is Aero Productions and the engine is by BLEASS. A developers.yaml entry under jean-michel-jarre is needed.
-- The iOS app has had no update since June 2022; the Mac app was updated in July 2026.
-- Android version was announced at launch (2020) but its availability wasn't confirmed.
-- Images: the App Store screenshots are the app's visuals; they include a small EōN watermark that is part of the app's display.
-- Demos: no official video found from Jarre's channel; five third-party videos checked with oEmbed.
-- Famous use: not applicable (a composer's own work); none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Generative pieces: the App Store calls it "infinite and ever evolutive music composed by electronic music pioneer Jean-Michel Jarre". Picked instead of Brain.fm (originally proposed), because Brain.fm's own site says its music is "composed by humans" with entrainment added, so it isn't a self-playing generative system.
-- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

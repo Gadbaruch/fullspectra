@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "loopMIDI"
 slug: tobias-erichsen-loopmidi
 developer: Tobias Erichsen
@@ -27,11 +27,8 @@ keywords:
     why: "MIDI passes live from one program to another, e.g. a sequencer driving a synth app."
 differentiators:
   - text: "Carries MIDI unchanged rather than audio: each virtual port it creates shows up as a MIDI input and output in every Windows app."
-    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Ports are created and named from a tray app and exist only while it runs, for the signed-in user."
-    vs: *peers
   - text: "Free for private, non-commercial use only; commercial use needs the author's permission."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -92,22 +89,3 @@ community:
 
 ## Summary
 A free Windows utility that creates virtual MIDI ports, so one program can send MIDI to another as if they were connected by a cable. You name and add ports in a small window; they then appear as MIDI inputs and outputs in your DAW, sequencers, controllers and creative-coding tools. It suits Windows musicians linking apps such as a generative tool and a DAW, or one keyboard to several programs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- virtual MIDI cable → function, not a Feel
-
-## Missing / to check
-- first_release: the site's copyright starts in 2010 and a KVR forum post from February 2011 (search text) reports it working; exact first version date unknown. Multi-client support came in August 2012 (developer blog).
-- Windows 11: the developer page still says "Windows 7 up to Windows 10"; a Steinberg forum thread (March 2026, search text) reports a Windows 11 problem that was solved. Microsoft's Windows MIDI Services now includes its own loopback endpoints (microsoft.github.io/MIDI, search text), an alternative to check.
-- Mentions: no dedicated reviews found. A Sound On Sound PC Notes column (soundonsound.com/techniques/pc-notes-16) appeared in search but its title and content weren't seen, so it isn't listed. Ableton help article not opened.
-- Famous use: none found.
-- Equipboard: not checked.
-
-## History
-- 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Routing: the developer calls it a "virtual loopback MIDI cable" to "interconnect applications on Windows"; first MIDI tool on the shelf. Facts from tobias-erichsen.de (loopMIDI, software, about pages, loopMIDI tag archive) and YouTube oEmbed.
-- 2026-12-09 images added (third-party YouTube frame from theretouchcontrolTV's installation tutorial) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

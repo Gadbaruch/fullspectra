@@ -1,0 +1,21 @@
+# TAL-Drum: curator notes
+
+For data/listings/tal-software-tal-drum.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- No standalone version listed on the product page.
+- The product page's review tab cites soundbytesmag.net; not read (only the gearnews link was followed via search).
+- No sourced famous use found.
+- Factory kits: TAL credits Goldbaby, emptyvessel, Solidtrax and Saif Sameer.
+- Screenshots may predate the v4.0.2 colour mode added in Nov 2026.
+
+## History
+- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: TAL describes "sample, pad, and mapping drag and drop" with 64 pads and "a unique lo-fi resampler". Facts from tal-software.com (product page, requirements and changelog), search results (KVR release date) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): Hydrogen also runs on Linux but is a standalone app, so "Unlike the others on this shelf" became "Unlike the other plug-ins on this shelf"; the rest still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

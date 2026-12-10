@@ -1,0 +1,20 @@
+# howler.js: curator notes
+
+For data/listings/howler-js.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Scope: playback library, not a music-making tool. Kept because it was named in the brief and is a common building block for web music players; Gad may prefer to drop it.
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
+- No press mentions found.
+- Last release 2023; maintenance pace slow.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it an "audio library for the modern web".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

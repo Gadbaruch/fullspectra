@@ -1,0 +1,19 @@
+# Craft Forge SYNTH: curator notes
+
+For data/listings/craft-forge-synth.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Shelf: Steam calls it "a comprehensive audio and MIDI sequencer that combines a powerful synthesis engine with a visual multitrack timeline"; filed under New & experimental as a young, simple take on a DAW built around generators. Alternative: Full DAWs. Steam also tags it Casual and Game Development.
+- Platforms: Steam's own data says Windows only; Steambase/GG.deals list Mac and Linux. Kept Windows.
+- No developer website, YouTube video or independent coverage found (searches for "Craft Forge SYNTH" return only store pages). `url` is the Steam page.
+- Steam hosts an "Official Overview" video; no YouTube copy found.
+- The app also imports ABC notation and plain-text files (Steam).
+- Reality confidence medium: free download live on Steam, but Early Access, no developer site and no independent mentions.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental (see Missing). Facts from the Steam store API and page and store aggregators (Steambase, GG.deals) via search results; images are Steam screenshots 1, 4 and 3.
+- 2026-12-09 differentiators checked against all 27 live listings on the shelf (Claude).

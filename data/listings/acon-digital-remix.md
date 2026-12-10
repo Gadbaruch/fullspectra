@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Remix"
 slug: acon-digital-remix
 developer: Acon Digital
@@ -28,11 +28,9 @@ keywords:
     why: "AI models find the five stems for you; you only set each one's level and sensitivity."
 differentiators:
   - text: "Works only as a DAW insert plugin that separates the mix as it plays, with no standalone app, upload or account."
-    vs: &peers [audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "Each of its five stems has a level and a sensitivity control that can be automated, and in some hosts goes to its own output."
-    vs: *peers
   - text: "Sold for a one-time $49, with no subscription or credits."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -108,21 +106,3 @@ used_by_note: "The product page quotes re-recording mixer Josh Berger, engineer 
 
 ## Summary
 A plugin that splits a mixed track into five stems (vocals, piano, bass, drums and other) while it plays in your DAW or video editor. Each stem has a fader and a sensitivity control, so you can turn the vocal down, mute the drums or solo the bass, and automate it over time; in some hosts each stem can go to its own track. Separation uses AI models from HANCE. It's for producers, mixers and post-production editors who need to rebalance or sample finished audio without leaving the session.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- stem separation → function, not a Feel
-
-## Missing / to check
-- Images: the product images are served from cms.acondigital.com, which isn't reachable from this session (allow that host to add the official screenshots, e.g. five_individual_stems_*.png and sensitivity_control_*.png from the product page).
-- Last update: no version history page found on acondigital.com; 1.0.5 is the latest version number seen (KVR, via search). Check the support/downloads area.
-- HANCE licensing detail is from KVR's launch news (search results).
-- Mentions: none of the review pages were opened (hosts not reachable); notes from search summaries. The product page itself quotes SOS (Nov 2023), Tape Op (Nov/Dec 2023), Music Marketing (Sep 2023) and Magnetic (Feb 2024).
-- Famous use: developer testimonials only; no independent source found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Stem separation: Acon Digital calls it "the world's first real-time stem separation plug-in". Tagged [ai] ("Powered by cutting-edge AI"). Facts from acondigital.com (product page, launch blog post, company page) and search results; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).

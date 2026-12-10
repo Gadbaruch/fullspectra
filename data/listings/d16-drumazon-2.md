@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Drumazon 2"
 slug: d16-drumazon-2
 developer: D16 Group
-developer_note: "Polish plugin maker known for Roland-inspired instruments and effects"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows]
-platforms_note: "Windows (64-bit) and macOS (Intel and Apple Silicon) · VST, VST3, AU and AAX · free time-limited demo"
 formats: [VST3, AU, AAX]
 price_usd: 119
 price_model: paid
@@ -20,11 +18,8 @@ last_update_note: "Version 2 of the 2008 Drumazon"
 added: 2026-12-09
 differentiators:
   - text: "A synthesised model of the 909's 11 voices, with extra tuning, decay and attack controls."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, baby-audio-tekno, d16-group-punchbox-2, rob-papen-punch-2, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audio-damage-axon-3, bram-bos-ruismaker, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Two effect buses and a master section with a multiband compressor, distortion, reverb, delay and more."
-    vs: *peers
   - text: "A pattern sequencer with articulations, plus separate outputs and trigger outs."
-    vs: *peers
 keywords:
   - k: hardware-like
     why: "Laid out like the drum machine it models."
@@ -70,31 +65,9 @@ mentions:
     date: "2023-09"
     note: "Announcement."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A synthesised take on the 909 drum machine, with all 11 sounds and more control over each, two effect buses and a master section, a pattern sequencer and trigger outs. Version 2 of D16's long-running Drumazon.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-- Release month inferred from news (announced Sep 2023, reviewed Nov 2023).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Drum synths: a synthesised 909-style drum machine.
-- 2026-12-09 differentiators re-checked against new shelf peers `audio-damage-axon-3`, `bram-bos-ruismaker`, `rob-papen-punch-bd`, `sonic-academy-kick-3`, `sonic-charge-microtonic` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

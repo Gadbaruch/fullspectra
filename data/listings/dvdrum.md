@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DvDrum"
 slug: dvdrum
 developer: DarkTiger Developments
@@ -30,13 +30,9 @@ keywords:
     why: "The developer stresses fast input handling so hits sound the moment you play them."
 differentiators:
   - text: "You build your own drum kit piece by piece from 800+ built-in sounds and 900 images, and Steam Workshop adds over 3,000 shared kits, sounds and tracks."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Plays from the computer keyboard, a gamepad, MIDI controllers, game drum kits and USB foot pedals at the same time, each mapped per drum part."
-    vs: *peers
   - text: "Comes with drumless backing tracks graded easy to hard, or plays along with a track you load, and records or streams the performance."
-    vs: *peers
   - text: "A mixer sets pan, pitch and sound mode for every drum part, with MIDI velocity dynamics."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -107,20 +103,3 @@ used_by: []
 
 ## Summary
 A Windows drum simulator where you assemble a kit from hundreds of drum sounds and images, map every part to whatever you have (computer keys, gamepad, MIDI controller, a game drum kit or USB pedals) and play it, alone or along with drumless backing tracks or your own songs. A mixer sets pan, pitch and velocity response per drum, and you can record or stream what you play. It's for people learning drums or wanting a drum kit to play on a computer, not for producing drum tracks in a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sandbox → covered by hands-on and the summary
-
-## Missing / to check
-- Toys test: the developer calls it a "Sandbox Drum Simulator" with "gameplay"; it's standalone only, with no plugin or MIDI out, and a Steam curator notes it isn't usable in a DAW, so Musical toys. Alternatives: Instruments › Drums & percussion › Drum kits (it plays sampled real drums from MIDI kits) or Toys › Music games (drumless tracks graded by skill level, though no scoring is mentioned).
-- Steam screenshots show version 4.3.1; the current version is 4.8.2 (2026), whose listed changes are to the audio (EQ, panning, mixer previews); whether the interface changed wasn't checked.
-- An older free edition (4.3.1) is offered on ModDB, per search results; not on the developer's site, so not linked and price_model stays paid.
-- Steam lists Windows only; Steambase lists Mac and Linux too. Followed Steam.
-- Mentions: the Steam page quotes GamerShell and Soft32 scores; those reviews weren't read. No coverage found in KVR, MusicRadar, Gearnews, Synthtopia or PC Gamer. Reddit couldn't be searched from this session. Equipboard not checked.
-- Used by: none found; the full famous-use search was not run.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: the developer calls it a "Sandbox Drum Simulator" offering "a realistic and funny drummer experience", sold on Steam as a casual/simulation game. Facts from dvdrumgame.com, the Steam store API and Steam news, ModDB/IndieDB search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

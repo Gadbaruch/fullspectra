@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Animoog Galaxy"
 slug: moog-animoog-galaxy
 developer: Moog Music
@@ -20,11 +20,9 @@ last_update_note: "1.2.0 (3 Mar 2025): Spatial Audio in immersive mode, resizabl
 added: 2026-12-07
 differentiators:
   - text: "The only synth on this shelf made for Apple Vision Pro: sounds appear as comets orbiting in your room or in an immersive galaxy."
-    vs: &peers [waves-codex-wavetable-synth, u-he-zebralette-3, u-he-zebracm, vital, arturia-sq80-v, minimal-audio-current, u-he-zebra-3, tonecraft-tokyo-locus-wave, arturia-prophet-vs-v, kamisaka-lab-fdsynthesizer, rob-papen-vecto, native-instruments-massive, korg-wavestation, waldorf-largo-2, u-he-hive-2, native-instruments-massive-xl, waldorf-blofeld-plugin]
   - text: "Played with eye-and-pinch gestures, a floating keyboard, a step sequencer or a MIDI/MPE controller, and MIDI out drives other instruments."
-    vs: *peers
   - text: "Built on Moog's Anisotropic Synth Engine from the Animoog apps, which moves through timbres on X, Y and Z axes."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: immersive
     why: "Built for Vision Pro: comets of sound orbit around you in your room or a full immersive space."
@@ -123,21 +121,3 @@ used_by: []
 
 ## Summary
 Moog's synthesizer for Apple Vision Pro, built on the Anisotropic Synth Engine from its Animoog apps. Sounds appear as comets orbiting in your room or an immersive galaxy, and you play and shape them with eye-and-pinch gestures, a floating keyboard, a step sequencer, or a MIDI/MPE controller; MIDI out lets it play other instruments too. The side panels hold a full synth for deeper sound design. It's for Vision Pro owners who want an expressive spatial instrument, from ambient play to sound design.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- spatial → suggest: immersive
-
-## Missing / to check
-- Shelf: asked for VR & XR worlds, filed under Synths instead. The Toys test applies: it's a full synth with MIDI/MPE in and out, a recorder and a mod matrix, and Moog sells it as "a professional synthesizer" as well as a "lifestyle companion", so someone could make a track with it. Alternative: Toys › VR & XR worlds (one-line change if Gad prefers).
-- Sub-shelf: Wavetable is the closest fit. The Anisotropic engine moves through tables of timbres on X/Y/Z axes, but Moog doesn't call it wavetable. Alternative: Instruments › Experimental.
-- Moog's own page (software.moogmusic.com) isn't reachable here, and moogmusic.com has no Animoog Galaxy page, so `url` is the App Store. software.moogmusic.com/synthesizers comes from a search result.
-- No official Moog demo video found; Geert Bevin's session is from Moog's software director, but on his personal channel, so marked not official.
-- Moog Forum link from a search result, not opened.
-- Mentions from search results (cdm.link, synthtopia.com, midi.org not reachable here; MusicRadar reachable but not read).
-- Used by: none found (searched SOS, MusicTech, MusicRadar). Reddit and Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Wavetable (Toys test, see Missing): the App Store calls it "a multidimensional sonic, visual and spatial experience" and "a professional synthesizer with a sonically rich universe". Facts from the App Store page (description, version history, price, screenshots), moogmusic.com social links, YouTube oEmbed and search results.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

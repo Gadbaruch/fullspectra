@@ -1,0 +1,23 @@
+# UltraVox 2: curator notes
+
+For data/listings/leapwing-ultravox-2.md. Never shown on the site.
+
+## Pending keywords
+- set-and-forget → automatic
+
+## Missing / to check
+- USD list price: Gearnews (v1 launch), SOS review, Sweetwater and KVR give $79; Rekkerd's v2 news says 69 USD/EUR. Leapwing's store showed €69 regular (€34 sale) from Italy; the USD price on Leapwing's own store wasn't seen.
+- Formats: developer page lists AAX Native, VST3, AU; Sound On Sound's v2 news mentions VST2. Kept VST3/AU/AAX per the developer.
+- Reddit not searchable from this run (domain blocked to the search tool); sentiment not recorded.
+- Famous use: Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard (no artist entries) searched; none found. Produce Like A Pro video is an interview with Leapwing, not a usage claim.
+- Shelf: Pitch & vocal (developer calls it a "Vocal Plugin" / vocal processor). Alternative: Multi-FX or Dynamics.
+
+## History
+- 2026-12-08 created and published by Claude from the agent queue (scout); filed under Pitch & vocal: developer describes it as a vocal processor ("Vocal Plugin") for recording, production and mixing.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

@@ -1,0 +1,29 @@
+# Spitfire Originals: curator notes
+
+For data/listings/spitfire-audio-originals.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/orchestral → instruments/sample-based/samplers.
+- Reason: the old Orchestral shelf is gone.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Grouping: one listing for 23 products (like LABS); Gad to decide whether some (e.g. pianos) deserve their own listing.
+- Category: mixed instruments; filed orchestral as most titles are cinematic orchestral sounds (see taxonomy proposal).
+- First release: Cinematic Soft Piano ‘OUT NOW’ video Jul 2020; the range may have started earlier in 2020. Check.
+- Engine: product page says Originals now need Splice INSTRUMENT; existing owners’ older installs not checked.
+- Demos: 4 official Spitfire Audio and 3 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): shop range ‘Orig!nals’ spans Pianos & Keys, Orchestras, Choir, Drums. Engine: Splice INSTRUMENT per Felt Piano product page.
+- 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

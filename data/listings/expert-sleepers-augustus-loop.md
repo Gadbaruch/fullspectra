@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Augustus Loop"
 slug: expert-sleepers-augustus-loop
 developer: Expert Sleepers
@@ -20,13 +20,10 @@ last_update_note: "Latest dated news: all Expert Sleepers plug-ins updated for m
 added: 2026-12-08
 differentiators:
   - text: "Built as a tape delay with up to an hour of delay time, so changing tape speed, direction or head gap reshapes the loop as it plays."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "An FX Loop setup lets you put any other plugin inside the delay's feedback path."
-    vs: *peers
   - text: "Its interface and its MIDI and OSC control are fully scriptable, and scripts can drive several synced instances from one pedalboard."
-    vs: *peers
   - text: "Sends MIDI clock so other apps can follow the loop, and can set the loop length from the host's tempo."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Tap-record a phrase, then overdub, multiply, fade and clear loops in a performance."
@@ -116,23 +113,3 @@ used_by: []
 
 ## Summary
 A looper plug-in built as a tape delay. Its virtual tape can hold up to an hour, and you can change its speed, reverse or stop it while recording, tap-record the first phrase to set the loop length, and add filtering, saturation and tape wear in the feedback path. It loads in a DAW or live host on Mac and Windows and suits live loopers who want a tape-echo character, MIDI or OSC foot control and scripting.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- tape delay → suggest: vintage (done)
-
-## Missing / to check
-- Still sold: the product page (2026) offers Buy Now, a demo and a 7-day trial, so not discontinued; kept as asked.
-- Price: the FastSpring store (expertsleepers.onfastspring.com) is blocked from this session; $49 comes from v2-era news (KVR 2008, rekkerd 2010). Confirm today's price.
-- Formats: the page says "VST" without a version; not listed in formats (VST3 not confirmed).
-- Last update: release dates for 2.5.7 (Mac) and 2.5.1 (Windows) weren't shown; the newest dated news is the 2021 Monterey update. Apple silicon support: a 2022 KVR forum reply says it's native; not confirmed officially.
-- First release: v1 betas were discussed on the Looper's Delight mailing list in December 2004 (search results); the exact first release isn't stated.
-- Demos: only two videos found, both third-party; the gearwire walkthrough is old (v1 or early v2).
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Live looping: Expert Sleepers describes it as a tape delay "with some extra features to facilitate its use as a looping device" and links to Looper's Delight.
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

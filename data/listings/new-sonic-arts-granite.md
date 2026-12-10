@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Granite"
 slug: new-sonic-arts-granite
 developer: New Sonic Arts
@@ -20,11 +20,9 @@ last_update_note: "v1.6931 in Nov 2025 per a KVR search result (not read directl
 added: 2026-12-08
 differentiators:
   - text: Motion Recorders let you drag a control's outer ring to record a gesture, which then replays as modulation.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: Cycle Modulators step through set or random LFO-type shapes with each new grain, and effects are applied per grain.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: Factory and expansion sound packs stream from a built-in cloud browser, so they play without installers.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Recorded control motions and loop-position modulation keep textures moving, from slow drones onward (Sound On Sound)."
@@ -98,23 +96,3 @@ used_by: []
 
 ## Summary
 A granular plug-in and standalone app that breaks any audio file into a stream of short grains and replays them as drones, textures or rhythmic glitches. You shape grains with pitch, density, speed and per-grain effects, then bring patches to life by dragging a control's outer ring to record its movement, while Cycle Modulators vary every new grain. It's for sound designers and composers making atmospheres for film, games and ambient music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Price: only GBP on the site; dollar figure approximate (≈1.27 $/£).
-- Version history: product page shows 1.4–1.5 only; v1.69xx dates from KVR and YouTube search results. VST3 arrived in a 1.69xx update (YouTube description, search result).
-- First release 2011 from the SOS Plug-in Folder (May 2011), which reviewed it as already out on Windows; exact month not found.
-- Composer quotes on the product page (Sascha Dikiciyan on Tron Evolution and Mass Effect 3, Rod Abernethy) are developer testimonials, not counted as used by; an independent source would be needed.
-- Keys magazine (Dec 2018) review quoted on the product page not read at source. Rekkerd update posts seen in search only.
-- No official YouTube channel found.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Sample-based › Granular: the page title is "Granite - Granular Synthesis VST / AudioUnit Plugin" and it calls itself "The Granular Texture Generator". Facts from newsonicarts.com (product page), Sound On Sound (May 2011), search results for version dates, and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

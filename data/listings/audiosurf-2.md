@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Audiosurf 2"
 slug: audiosurf-2
 developer: Dylan Fitterer
@@ -20,13 +20,10 @@ last_update_note: "Latest official update found: '10 New Songs Added' (SteamDB, 
 added: 2026-12-08
 differentiators:
   - text: "Builds every ride from a song you choose, often from your own music files, so the track's shape, speed and mood follow that song."
-    vs: &peers [fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Hundreds of player-made modes and skins on Steam Workshop, and every official mode ships with its script source to start from."
-    vs: *peers
   - text: "Includes puzzle modes and a spike-dodging Ninja mode as well as the block-collecting Mono mode, with leaderboards per song."
-    vs: *peers
   - text: "Runs on Windows, macOS and Linux via Steam, with a free demo."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: audiovisual
     why: "Each song becomes a moving, colour-changing visual track you ride through."
@@ -120,26 +117,3 @@ used_by: []
 
 ## Summary
 A music game where you ride a track built from a song you pick, from your own files or a built-in list. The course's curves, speed and intensity follow the music, and you collect or dodge blocks in modes such as Mono, Ninja and puzzle modes, chasing leaderboard scores per song. It is for anyone who wants to play along to their music rather than make it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- rhythm game / procedural → suggest: automatic (done)
-
-## Missing / to check
-- Queue: "Audiosurf 2" was added to agent/queue.json on main (status queued) after Phase 1; listed here at Gad's request. Mark it done in the queue.
-- Official site audiosurf2.com (linked from Steam) didn't load from this session; the Steam page is used as url.
-- Early Access date: "2013-10" from PC Gamer's "coming to Steam Early Access next month" headline (date not read); check.
-- Last update: Steam update history and SteamDB aren't reachable; 2018-10 is from a SteamDB search result. Treat the game as finished rather than in active development.
-- macOS: Steam dropped 32-bit games in Feb 2024 and the requirements say "32 or 64-bit"; whether the current Mac build still runs wasn't checked.
-- Images are official Steam screenshots; their age isn't stated.
-- IGN, PC Gamer and Game Developer pages couldn't be opened; notes from search results and the Steam page quote.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Music games: a game whose levels are built from the player's music (Steam: "the music game for your entire music collection").
-- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

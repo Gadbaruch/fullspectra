@@ -1,0 +1,29 @@
+# Rev LX-24: curator notes
+
+For data/listings/arturia-rev-lx-24.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
+- Discord and subreddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/reverb from the Arturia FX Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 independent mentions added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-mangledverb); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

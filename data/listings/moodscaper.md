@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "moodscaper"
 slug: moodscaper
 developer: Rob Jackson
@@ -31,11 +31,9 @@ keywords:
     why: "Samples are stacked at random for a bigger pad sound; Sound On Sound called it lush-sounding."
 differentiators:
   - text: "Doubles as a playable instrument: pads with scale hints, four loopers, and filter, dual delay and reverb effects."
-    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope, abundant-music]
   - text: "Its five moods (light, dark, space, happy, sad) each switch both the scale and the sample set."
-    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope, abundant-music]
   - text: "Sample-based sound from stacked recordings rather than synthesised tones."
-    vs: [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, mubert, nodebeat, scape, trope, abundant-music]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -102,24 +100,3 @@ used_by_note: "None found."
 
 ## Summary
 A generative ambient music app for iPhone and iPad. Tap automatic play and it improvises slow, atmospheric music from stacked samples in one of five moods, with a sleep timer; or play its pads yourself and record phrases into four loopers while it accompanies you. It's for people who want calm background music for study, work or sleep, and for iPad musicians after quick ambient pads.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Developer site: the App Store points to www.moodscaper.com for the manual, demos, support and free extra instruments, but on 2026-12-08 moodscaper.com redirected to a domain-sale page (hugedomains.com). The url is therefore the App Store page. Check whether the developer has a new site.
-- Filing: the App Store calls it a generative music app and also "an easy to use instrument for creating epic-sounding pads". Filed under Generative pieces because the main mode is automatic play; Instruments › Experimental would also fit.
-- The App Store lists IAA support (Inter-App Audio, which Apple has deprecated); no AUv3 version seen.
-- First release: 2016 from the App Store copyright line and the Sound On Sound review (August 2016) (medium).
-- Mentions come from search results; soundonsound.com and cdm.link were not opened from this session.
-- Famous use: Sound On Sound, MusicRadar, CDM, Synthtopia and Equipboard searched; none found.
-- Reddit, Instagram and TikTok not checked.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Generative pieces: the App Store describes it as "a generative music app" where you "tap automatic play" and it produces ambient music. Facts from the US App Store page; demos checked with YouTube oEmbed (the official one is from the developer's channel).
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

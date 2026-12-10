@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DJ.Studio"
 slug: dj-studio
 developer: DJ.Studio
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Builds a DJ mix on a timeline instead of decks: every transition is a clip you can move, edit and replay."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Orders a playlist by key and tempo automatically and, since v5, starts each transition on a phrase."
-    vs: *peers
   - text: "Exports to audio, video with beat-synced visuals, or an Ableton Live set, and imports old MixMeister mixes."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Auto-orders tracks and builds transitions."
@@ -77,26 +75,3 @@ used_by: []
 
 ## Summary
 A desktop workstation for building DJ mixes, mashups and radio shows on a timeline rather than performing them live on decks. It reads DJ libraries, orders a playlist by key and tempo, and lays out transitions you can edit clip by clip. Version 5 starts transitions on musical phrases. Higher plans add stem separation, effects, VST support and video export.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release year not confirmed (2022 assumed, low confidence).
-- The queue's source was about an unrelated Marshall 'Studio Edition'; no press mention of DJ.Studio was read. Add one.
-- USD prices shown here are DJ.Studio's own $ figures from the pricing page FAQ and plan list; confirm the Studio plan price in USD.
-- Shelf: Live looping holds Traktor; this went under New & experimental because it is an offline mix editor, not a performance app.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under New & experimental: a timeline workstation for DJ mixes.
-- 2026-12-08 differentiators re-checked against new shelf peers (cognitone-synfire, suno-studio) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

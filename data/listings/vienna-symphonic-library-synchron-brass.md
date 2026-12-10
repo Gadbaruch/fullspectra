@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synchron Brass"
 slug: vienna-symphonic-library-synchron-brass
 developer: Vienna Symphonic Library
-developer_note: "Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna"
 category: instruments/real-instruments/winds
 instrument: [brass]
 platforms: [macOS, Windows]
@@ -22,11 +21,9 @@ last_update_note: "Released July 2021 (KVR news, from search results); the produ
 added: 2026-12-08
 differentiators:
   - text: Includes a 28-player tutti patch (6 trumpets, 12 horns, 9 trombones and bass tuba) and a 12-horn ensemble next to eight solo players.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: Its Timbre Adjust filter changes loudness and tone within one velocity layer instead of crossfading between recorded layers.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: A low brass ensemble of bass trombones and tubas has recorded six-player clusters, with a crossfade between regular notes and clusters.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Solo players and sections recorded in depth, with dynamics balanced for smooth velocity crossfades."
@@ -100,31 +97,8 @@ community:
     - type: Forum
       status: none-found
       note: "Not checked this batch"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@ViennaSymphonicLibrary
 used_by: []
 ---
 
 ## Summary
 An orchestral brass library recorded in the main hall of Synchron Stage Vienna: solo trumpets, horns, tenor and bass trombone, cimbasso and bass tuba, plus trumpet, horn, trombone and low brass sections and a 28-player tutti. Each instrument has many articulations (several legato types, swells, flutter tonguing, rips, trills, fast repetitions), and it plays in VSL's free Synchron Player with quick Flow presets or detailed Precision presets and up to nine microphone positions. It's for composers writing film, game and concert scores.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Release date (July 2021) and the 2021 prices come from search results of KVR and Sound On Sound; the review itself was not read in full here.
-- Last update: no update history found; the free Lyrical Legato Horns expansion has no date on the page.
-- No US dollar price seen; price_usd mirrors the euro price.
-- No sourced famous use. The product page quotes composers (e.g. Marti Noguer, Ante Rozman, Kara Talve) as testimonials; developer-site testimonials are not "used by".
-- Synchron Special Brass (2025) is a separate product with no listing.
-- While here: cdn2.vsl.co.at now loads, and VSL's page data can be read from https://www.vsl.co.at/api/pages/products/synchron/<product> and prices from the shop API; the Synchron Percussion II listing's missing images could be filled the same way.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Real instruments › Winds (brass): VSL says its team balanced and matched dynamic levels for "a life-like virtual instrument". Facts from vsl.co.at (product page and instrument documentation via VSL's page API, prices from VSL's shop API), search results (release date, SOS review) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `orchestral-tools-berlin-woodwind-ensembles` (batch 11b): still true, peer added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

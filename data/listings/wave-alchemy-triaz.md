@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Triaz"
 slug: wave-alchemy-triaz
 developer: Wave Alchemy
@@ -20,13 +20,10 @@ last_update_note: "Version 1.2 update video on Wave Alchemy's YouTube channel, p
 added: 2026-12-08
 differentiators:
   - text: Each of its 12 channels layers up to three samples, blended on an XY pad that the Motion Sequencer can move step by step.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: Every channel has its own step length, rate and swing, with per-step pitch, chance, repeat and timing-offset lanes.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: Ends in a built-in mastering chain (mid/side EQ, bus compressor, maximiser and clipper), with an SP-1200-style crusher on each channel.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: Drum and pattern randomizers build new kits from your own sample folders and new grooves by genre.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "The Drum Randomizer fills all 36 sample layers in one click, and pattern generation writes grooves by genre."
@@ -112,24 +109,3 @@ used_by: []
 
 ## Summary
 A drum production plug-in that combines a sampler, sequencer and mix tools. Each of 12 channels layers up to three samples from its 15,000-sample library or your own imports, which it tags and sorts automatically, and a polyrhythmic sequencer adds per-step pitch, chance, repeats, offset and parameter motion. Randomizers suggest kits and patterns, and beats leave as audio, stems or MIDI. It suits producers who build beats inside the DAW across many genres.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Price: only pounds shown on the developer page; dollar figure is an approximate conversion, euro price unknown.
-- Formats: the page says AU, VST3 and AAX; a standalone build is listed only in MusicRadar's specs (search result), not confirmed.
-- Release history: Kontakt version 2022 (KVR news title via search results), native version early 2024 (KVR forum posts via search results); exact dates not read.
-- Filed under Drum samplers because loading, layering and shaping your own drum samples is central; Drum kits (ready-to-play kits) would also fit given its 700 presets.
-- Mention titles come from search results; the reviews were not read in full.
-- Used by: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: developer page says you can "drag & drop samples onto any layer or mixer channel" and "import entire sample packs". Facts from wavealchemy.co.uk (product page, screenshots, £ price), search results (release history, reviews) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

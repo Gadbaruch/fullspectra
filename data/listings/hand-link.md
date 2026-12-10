@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hand Link"
 slug: hand-link
 developer: Hand Link
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Turns a webcam into a MIDI controller: pinch, move or rotate your hand to send CC."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Touch a finger to your thumb to play notes or chords."
-    vs: *peers
   - text: "Both hands at once; no extra hardware."
-    vs: *peers
 keywords:
   - k: hands-on
     why: "Play with your hands in the air."
@@ -68,16 +65,3 @@ used_by: []
 
 ## Summary
 Turns your webcam into a MIDI controller. Pinch, move and rotate your hands to send MIDI CC to any parameter, or tap fingers to your thumb to trigger notes and chords, without extra hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: webcam hand-tracking controller.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

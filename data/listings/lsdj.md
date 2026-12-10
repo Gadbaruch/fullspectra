@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LSDj (Little Sound Dj)"
 slug: lsdj
 developer: Johan Kotlinski
@@ -20,13 +20,10 @@ last_update_note: "v9.4.2 (official changelog, 4 Jun 2025): bug fixes"
 added: 2026-12-08
 differentiators:
   - text: "Runs on a Game Boy itself, from a flash cartridge, or in a Game Boy emulator, rather than as a desktop program."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Limited to the Game Boy's own 4-bit sound chip, with two pulse, one wave and one noise channel, plus sample playback and speech."
-    vs: *peers
   - text: "Played entirely with the handheld's D-pad and buttons, so a whole song can be written on the Game Boy away from a computer."
-    vs: *peers
   - text: "Syncs to other Game Boys, analog gear and MIDI, with a separate build for the Arduinoboy MIDI adapter."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: chiptune
     why: "Made for the Game Boy's sound chip and central to the chiptune scene."
@@ -135,22 +132,3 @@ used_by_note: "MusicRadar repeats rumours of use by Björk, Aphex Twin and Kraft
 
 ## Summary
 A music tracker that runs on the Nintendo Game Boy. You write songs on the handheld's buttons across song, chain and phrase screens, using the Game Boy's four sound channels plus samples, a wave synth and speech. It runs on original hardware from a flash cartridge or in a Game Boy emulator, and is for chiptune musicians and anyone who wants Game Boy sound from the source.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Platforms: the platform list has no "Game Boy"; Windows, macOS and Linux stand for emulators (BGB through Wine on Mac/Linux, SameBoy). Original hardware and handheld emulators are in platforms_note.
-- First release "around 2000": MusicRadar (Nov 2024) quotes Kotlinski about the 25th anniversary "next year"; exact date not found.
-- Chipzel: the video is on her own channel; Synthtopia (search result) also says she started out on LSDj.
-- Synthtopia and CDM pages couldn't be opened; notes from search results.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Trackers: the developer calls it "a Game Boy music sequencer" and it uses a tracker layout (song, chain, phrase).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

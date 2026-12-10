@@ -1,0 +1,23 @@
+# Tape Machine 99: curator notes
+
+For data/listings/ik-multimedia-tape-machine-99.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- IK's product page refused automated fetches (HTTP 403/429) during research; it was later read in a browser on 2026-12-08 for the EU price and the official interface image only. Current version, bundle list and product copy still come from Plugin Boutique, KVR, MusicRadar and Sound On Sound: re-check against IK's page.
+- Speeds 7.5/15 ips read from IK's interface screenshot and MusicRadar's review; Plugin Boutique's text says 15/30 ips (shared copy for all four).
+- Last update date not found (KVR: version 6.3.2).
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op; nothing sourced. Equipboard not checked.
+- Community: IK's forum and Reddit threads not checked.
+
+## History
+- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Saturation & distortion: Plugin Boutique files it under Tape Emulation and IK describes it as a model of the Revox PR99 MkII tape machine for analogue tape saturation; existing tape emulations (Kramer Master Tape, J37, Satin, ChowTape) are on this shelf.
+- 2026-12-08 image swapped for IK's own interface render from its product page, EU list price added (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

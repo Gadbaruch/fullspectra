@@ -1,0 +1,15 @@
+# Forbidden Planet: curator notes
+
+For data/listings/eastwest-forbidden-planet.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price not readable on EastWest’s page; $199 assumed.
+- No official demo video found on the page.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Hybrid: a sample-based cinematic synth.
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

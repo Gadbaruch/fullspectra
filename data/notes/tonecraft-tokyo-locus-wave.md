@@ -1,0 +1,16 @@
+# LOCUS WAVE: curator notes
+
+For data/listings/tonecraft-tokyo-locus-wave.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Only a small interface image (from the product thumbnail).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Wavetable: a free wavetable synth.
+- 2026-12-09 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: platforms_note lacked the OS minimums (macOS 11+, Apple Silicon and Intel; Windows 10/11) from the product page; added, plus the free edition's preset/wavetable counts (Claude, audit)

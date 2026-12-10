@@ -1,0 +1,28 @@
+# VC 76: curator notes
+
+For data/listings/native-instruments-vc-76.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Filed under Dynamics. Tagged emulation: Urei 1176 per SOS review; NI describes the type only.
+- Made with Softube: the plug-in carries the Softube logo and NI says the compressors were 'NATIVE INSTRUMENTS and Softube present'.
+- Sold only in the Vintage Compressors bundle on NI's store; price is the pack's. Image is this plug-in's panel from the pack page.
+- First release 2011 (low): from MusicRadar news numbering and NI video dates; not checked.
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under effects/dynamics: NI description (compressor type) and SOS review (model)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Paradiddle"
 slug: paradiddle
 developer: Emre Tanirgan
@@ -22,13 +22,10 @@ last_update_note: "Avenged Sevenfold song pack on Quest and Steam (developer blo
 added: 2026-12-08
 differentiators:
   - text: "A VR drum kit you build yourself from 50+ percussion instruments, from full kits to xylophone, marimba and timpani, placed and scaled anywhere."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Each drum responds to where and how hard you hit it, with 100+ sample variations for most drums."
-    vs: *peers
   - text: "Ten drumming lessons and a rhythm-game mode with 30 songs, leaderboards and paid artist song packs."
-    vs: *peers
   - text: "MIDI in and out, so e-drum pedals can trigger it and it can play drum samples in your DAW."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: immersive
     why: "You sit inside a VR room surrounded by drums you can reach and hit."
@@ -143,22 +140,3 @@ used_by: []
 
 ## Summary
 A virtual-reality drum kit for Meta Quest and PC VR. You build your own kit from more than 50 drums and percussion instruments, play them with the controllers as sticks, and learn with beginner lessons, a rhythm-game mode, imported songs and sheet music. MIDI and pedal support let drummers use real pedals or send hits to a DAW; it is for learners and drummers who want to practise without noise or space.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- drum practice → suggest: educational (done)
-
-## Missing / to check
-- Queue: "Paradiddle" was added to agent/queue.json on main (status queued) after Phase 1; listed here at Gad's request. Mark it done in the queue.
-- Filed under VR & XR worlds rather than Music games: it's a playable VR instrument and practice space; its rhythm-game mode is one part of it.
-- Quest price $19.99 is from the press kit (date not stated); the Meta store page couldn't be opened. Steam price $24.99 / €24.99 from Steam and the press kit (Steam showed a −25% daily deal on 2026-12-08).
-- Pico: listed in the press kit; no Pico store link found.
-- Road to VR, UploadVR and MIXED pages couldn't be opened; notes from search results.
-- Famous use: none found (the official channel's covers are by community drummers).
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under VR & XR worlds: the developer calls it "a realistic, responsive drum kit built for VR".
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

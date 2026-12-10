@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "VocalSynth 2"
 slug: izotope-vocalsynth-2
 developer: iZotope
@@ -20,11 +20,9 @@ last_update_note: "Version 2.0 released 23 May 2018; version 2.8.0 released 19 N
 added: 2026-12-08
 differentiators:
   - text: "Five blendable voice engines in one plugin: Vocoder, Talkbox, Compuvox (bitcrushed robot voice), Polyvox (doubles and harmonies) and Biovox, a vocal-tract model for nasality, vowels and formants."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Three ways to drive it: Auto with built-in pitch correction, MIDI to play notes and chords from a keyboard, or Sidechain to use any routed audio as the carrier."
-    vs: *peers
   - text: "Seven reorderable stompbox effects follow the engines, including Shred, a tempo-synced chopper with a step sequencer, plus Ring Mod, Transform and Distort."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Sold as an effects playground for layering and morphing voices into new timbres."
@@ -116,13 +114,6 @@ mentions:
     date: "2026-02"
     note: "Deal post with a rundown of the five modules, seven effects and three modes."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/@iZotopeOfficial
@@ -150,27 +141,3 @@ used_by_note: "Entries marked 'iZotope product page' are testimonials published 
 
 ## Summary
 A creative vocal effects plugin with five engines you blend together: a vocoder, a talkbox, Compuvox for bitcrushed robot voices, Polyvox for doubles and harmonies, and Biovox, which models the vocal tract to shift vowels, nasality and breath. Their output runs through seven reorderable stompbox effects. It can follow the voice with built-in pitch correction, be played from a MIDI keyboard, or take another track as its carrier, and it works on instruments as well as vocals. For producers and sound designers after electronic, robotic or harmonised voices.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- robotic → suggest: new (no Feel covers robot voices; `glitchy` and `cold` are the nearest)
-- vocoder / talkbox → not Feels (they describe what it is, already in the summary)
-
-## Missing / to check
-- Formats: the product page's "at a glance" says AAX, AU, VST2 and VST3, but its system requirements list AAX, AU and VST3 only; the release notes say VST2 instances only run in hosts under Rosetta on Apple silicon. Listed as VST3, AU, AAX.
-- EUR list price not checked (izotope.com region pricing not read); SOS gave £179 in 2018.
-- Reddit not searched (blocked for the search tool); community sentiment not recorded.
-- Equipboard page not checked.
-- GRiZ and Steve Levine quotes say "VocalSynth" and may refer to version 1.
-- The product page showed a $29 Cyber Sale price on 2026-12-08; the list price $199 is used.
-
-## History
-- 2026-12-08 created and published by Claude from the agent queue (scout); filed under Pitch & vocal: iZotope's product page category "Vocal processing — creative effects" and its description as a vocal synthesizer plugin.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

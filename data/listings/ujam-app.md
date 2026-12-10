@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "UJAM App"
 slug: ujam-app
 developer: UJAM
@@ -27,11 +27,8 @@ keywords:
     why: "Downloading, installing, activating and updating happen with one button, with no installers or licence files to handle."
 differentiators:
   - text: "Starts free, time-limited trials of any UJAM plug-in from the app, counts the days left, and activates a plug-in in place once it's bought."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Manages only UJAM's own plug-ins, and some of them, such as Usynth and Virtual Pianist, need it installed to run."
-    vs: *peers
   - text: "Can update every installed UJAM plug-in at once from an Updates filter, and uninstall them as well."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -86,21 +83,3 @@ community:
 
 ## Summary
 UJAM's free app for getting its plug-ins onto your computer. You sign in, and it lists every UJAM instrument and effect, with buttons to download, install, activate, update, uninstall or start a free trial. It's for anyone who owns or wants to try UJAM plug-ins on Mac or Windows.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- installer / licence manager → function, not a Feel
-
-## Missing / to check
-- Replacement pick for UA Connect (Cloudflare-blocked); chosen because ujam.com/app loads and it's a maker's own manager like Native Access on this shelf. Not a single-host add-on: it's a standalone app.
-- first_release: unknown. Support article IDs suggest the FAQ dates from about 2021, and Plugin Boutique's guide shows an early Windows installer "UJAM Setup 0.3.1"; no launch date found. Low confidence.
-- The Rosetta note on the App page ("Supported on Intel Macs & Apple Silicon Macs (Rosetta required)") conflicts with the separate macOS ARM64 download; recheck.
-- Changelog and FAQ (support.ujam.com) not reachable from this session; facts come from the App page.
-- No independent reviews or news found (search returned UJAM's own pages, Trustpilot and one KVR forum post). Mentions left empty.
-- Community: the App page footer links no socials for the app; UJAM's general channels weren't added.
-- Famous use: not applicable; none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 12A, replacement for UA Connect), requested by Gad; filed under Plugin managers: UJAM calls it "a quick and easy way for you to install, authorize, and update all existing and new plug-ins". Facts from www.ujam.com/app/ and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

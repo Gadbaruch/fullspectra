@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Pro-R 2"
 slug: fabfilter-pro-r
 developer: FabFilter
-developer_note: "Amsterdam; founded 2002 by Frederik Slijkerman and Floris Klinkert"
 category: effects/reverb
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid
 prices:
@@ -22,11 +20,9 @@ last_update_note: "v2.06 (installer dated April 2026); Pro-R 2 launched 2 Nov 20
 added: 2026-12-07
 differentiators:
   - text: "Musical controls instead of acoustics jargon: one Space knob, plus a Decay Rate EQ for how long each frequency rings."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, polyverse-comet, eventide-mangledverb, eventide-blackhole, rob-papen-rp-verb-2, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "Handles surround up to Dolby Atmos and imports impulse responses."
-    vs: *peers
   - text: "Also runs as AUv3 on iPad and as CLAP."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: transparent
     why: "The Clean style and Character control can give a natural, uncoloured decay."
@@ -98,28 +94,6 @@ mentions:
     title: "FabFilter Pro-R review"
     url: https://www.musicradar.com/reviews/tech/fabfilter-pro-r-646592
     note: "Review of the first version (2016)."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://www.fabfilter.com/forum
-      note: "FabFilter user forum, linked from the site header"
-    - type: Support
-      status: official
-      url: https://www.fabfilter.com/support
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/fabfilter
-    - label: Instagram
-      url: https://www.instagram.com/fabfilter_plugins
-    - label: Facebook
-      url: https://www.facebook.com/fabfilter
-    - label: Bluesky
-      url: https://bsky.app/profile/fabfilter.com
 used_by:
   - who: "The National"
     what: "Use Pro-R on their records and describe it as warm and natural (FabFilter artist page)."
@@ -141,30 +115,3 @@ used_by_note: "Entries marked 'FabFilter artist page' come from testimonials pub
 
 ## Summary
 An algorithmic reverb built around musical controls instead of room-acoustics jargon: one Space knob from small room to huge hall, decay, brightness, distance and character, plus a Decay Rate EQ that sets how long each frequency rings. Version 2 adds Vintage and Plate algorithms, built-in ducking and auto-gating, impulse-response import and surround up to Dolby Atmos. Suited to natural rooms in a mix as much as to big ambient tails.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
-- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
-- Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
-- Images: one official press-kit screenshot; product-page feature shots could be added.
-- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Reverb: fabfilter.com lists it as "Pro-R 2 reverb" under Mixing and mastering
-- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
-- 2026-12-07 approved by Gad
-- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-mangledverb); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

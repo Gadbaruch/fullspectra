@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Learning Music"
 slug: ableton-learning-music
 developer: Ableton
-developer_note: "Berlin; founded 1999. Makes Live, Push, Move and Note"
 category: toys/musical-toys
 platforms: [Web]
 platforms_note: "Any browser with Web Audio (Chrome, Safari, Firefox, Edge) · mouse or computer keyboard"
@@ -20,9 +19,8 @@ last_update_note: "No dated update found after launch"
 added: 2026-12-07
 differentiators:
   - text: "A free browser course in beats, melodies, chords and song structure."
-    vs: &peers [ableton-learning-synths, blob-opera, chrome-music-lab, groove-pizza, interval-studios-thicket-classic, normalware-bebot, okaynokay-seaquence, paintiano, patatap, typatone, yatatoy-loopimal, petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Uses famous songs as worked examples."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "Lessons on beats, melody, chords, bass and song structure."
@@ -82,55 +80,8 @@ mentions:
     url: https://mixmag.net/read/learn-music-production-basics-with-abletons-new-interactive-website-tech
     date: "2017-05"
     note: "Launch news."
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.com/invite/ableton
-      note: "Ableton server; invite from ableton.com (Extensions page), 7 Dec 2026"
-    - type: Forum
-      status: official
-      url: https://forum.ableton.com/
-      note: "Ableton forum"
-    - type: Subreddit
-      status: unofficial
-      url: https://www.reddit.com/r/ableton/
-      note: "r/ableton, large and active"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/ableton
-    - label: Instagram
-      url: https://www.instagram.com/ableton
-    - label: TikTok
-      url: https://www.tiktok.com/@ableton
-    - label: X
-      url: https://twitter.com/ableton
-    - label: Facebook
-      url: https://www.facebook.com/ableton
 used_by: []
 ---
 
 ## Summary
 Ableton's free browser course in music making: interactive lessons on beats, melodies, chords, basslines and song structure, with loop grids and step sequencers to play with and famous songs as worked examples. Ends in an open playground. For people who have never made music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- loop-based → not in the Toys feels (Workstations has it); suggest adding to Toys or swap
-
-## Missing / to check
-- Demos: 0 official Ableton and 3 independent videos (YouTube search, 2026-12-07; all checked with oEmbed). Shorts not searched. Sponsorship of independent videos not checked.
-- Used by: searched 2026-12-07 (Sound On Sound Inside Track, MusicTech "Plug-ins I Actually Use", MusicRadar, Attack, Tape Op via search). No sourced use found for this product.
-- Category: a course with playable grids; filed under Musical toys for now. Proposed: a "Learning" shelf (see report).
-- Demos are small channels (1k–7k views).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Ableton, everything except Live), requested by Gad; filed under Musical toys: free browser lessons with playable grids, made for learning
-- 2026-12-07 approved by Gad ("Approve all 4")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (paintiano); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
-- 2026-12-10 audit: re-verified against learningmusic.ableton.com; free in the browser with no sign-up, no dated update shown; no changes (Claude)

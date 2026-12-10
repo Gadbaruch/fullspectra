@@ -1,0 +1,28 @@
+# Zrythm: curator notes
+
+For data/listings/zrythm.md. Never shown on the site.
+
+## Pending keywords
+- experimental: used here for its alpha/young status; check the intended meaning.
+
+## Missing / to check
+- Licence: README shows the AGPL-3.0 badge; GitHub reports "Other". Confirm.
+- Shelf: Zrythm is a sample product of New & experimental in the taxonomy, though it is a conventional DAW.
+- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
+- Used by: none found. Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: the taxonomy names it as a sample product of this shelf; zrythm.org calls it "a highly automated and intuitive digital audio workstation"
+- 2026-12-07 image from zrythm.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

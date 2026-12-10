@@ -1,0 +1,17 @@
+# CLAVIER-36: curator notes
+
+For data/listings/clavier-36.md. Never shown on the site.
+
+## Pending keywords
+- cellular automata → suggest: generative (used)
+
+## Missing / to check
+- Steam desktop version is "coming soon" (2026); only the limited browser version is usable now. Update platforms (Windows, macOS), price and formats when it ships.
+- Developer says patches made before version 1 will likely not load in later versions.
+- Licence of the code not stated (not open source as far as found).
+- Mentions: only Hacker News found; outlet searches returned nothing. Reddit not searchable here.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Code › Live coding next to Orca: the developer calls it "a live programming language for generative music". Listed although the Steam build isn't out because the free browser version is live. Facts from clavier36.com, the Steam API, Handmade Network, Hacker News search results and YouTube oEmbed.
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

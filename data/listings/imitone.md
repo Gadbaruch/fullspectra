@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "imitone"
 slug: imitone
 developer: imitone
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Turns singing, humming or whistling into MIDI notes in real time."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Captures pitch and expression to play any instrument."
-    vs: *peers
   - text: "Works with free music software; no extra hardware beyond a microphone."
-    vs: *peers
 keywords:
   - k: real-time
     why: "Voice to MIDI live."
@@ -72,16 +69,3 @@ used_by: []
 
 ## Summary
 Turns your voice into an instrument: sing, hum or whistle and imitone detects the notes and expression, sending them as MIDI to play any synth.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: voice to MIDI.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

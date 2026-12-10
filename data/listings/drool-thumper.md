@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Thumper"
 slug: drool-thumper
 developer: Drool
@@ -20,11 +20,8 @@ last_update_note: "Ports to Stadia and mobile around 2020"
 added: 2026-12-09
 differentiators:
   - text: "A 'rhythm violence' game: steer a metal beetle down a track, hitting turns and pads on the beat."
-    vs: &peers [audiosurf-2, beat-games-beat-saber, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Dark, heavy industrial soundtrack and visuals, with boss fights."
-    vs: *peers
   - text: "Playable flat or in VR."
-    vs: *peers
 keywords:
   - k: dark
     why: "Heavy, ominous mood."
@@ -68,15 +65,3 @@ used_by: []
 
 ## Summary
 A rhythm game with a dark edge, which its makers call 'rhythm violence'. You pilot a beetle along a track at terrifying speed, hitting turns and obstacles on the beat of a heavy, percussive soundtrack, ending in fights with a giant head.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Image is the trailer thumbnail with the title; a plain screenshot would be better.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Music games: a rhythm action game.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

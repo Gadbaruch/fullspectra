@@ -1,0 +1,17 @@
+# Ohmicide[S]: curator notes
+
+For data/listings/ohm-force-ohmicide-s.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Ohm Force product page and Shopify data were rate-limited from this session; features from Gearnews and KVR, price from the ohmforce.com home page (€99). No official USD price read (KVR shows $119).
+- Formats per KVR: VST, VST3, AU, AAX (VST2 isn't a filter value). CLAP not listed. Trial/demo not checked.
+- Steam still sells the original 2014 Ohmicide (Windows 64-bit VST) at $124.99, while ohmforce.com calls the legacy plugin discontinued; listed as the current product with Steam as a store for the old edition, per the brief.
+- Ohm Force also made an Ohmicide Eurorack module (discontinued, per the site); not part of this listing.
+- Used by: Skrillex's quote is about the original Ohmicide. Equipboard has an Ohmicide page (not read). The Trent Reznor quote on Ohm Force's site is about Quad Frohmage, not Ohmicide.
+- Reddit not checked.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam's Ohmicide (app 279280) is the 2014 edition of the legacy plugin; listed under the current product, Ohmicide[S]. Filed under Saturation & distortion: Ohm Force describes Ohmicide as multi-band distortion. Facts from ohmforce.com home page, Gearnews, KVR, MusicRadar, the Steam API and YouTube oEmbed.

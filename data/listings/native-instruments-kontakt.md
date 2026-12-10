@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Kontakt 8"
 slug: native-instruments-kontakt
 developer: Native Instruments
-developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
 category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · 64-bit only · Apple Silicon native · installed and activated through Native Access (internet needed for activation)"
@@ -21,9 +20,8 @@ last_update_note: "v8.14.1 listed in NI's macOS 27 compatibility table (read 7 D
 added: 2026-12-07
 differentiators:
   - text: "The platform most commercial sample libraries are built for."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "The free Player runs libraries; the full version adds scripting to build your own."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Host for most deep-sampled orchestral, piano and guitar libraries, NI's and third parties'."
@@ -113,24 +111,6 @@ mentions:
     url: https://rekkerd.org/native-instruments-launches-kontakt-8-with-new-creative-tools-leap-framework-more/
     date: "2024-09"
     note: "Launch news: Tools, Leap and the new synth oscillators."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://community.native-instruments.com/
-      note: "NI online community, linked in the native-instruments.com footer"
-    - type: Support
-      status: official
-      url: https://support.native-instruments.com/
-    - type: Discord
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/NativeInstruments/featured
-    - label: Instagram
-      url: https://www.instagram.com/nativeinstruments
-    - label: Facebook
-      url: https://www.facebook.com/NativeInstruments
 used_by:
   - who: "Tommee Profitt (producer, NF 'The Search')"
     what: "Layers four string libraries, all played in Kontakt, for the cinematic strings. (SOS Inside Track, Oct 2019)."
@@ -146,27 +126,3 @@ used_by_note: "All three describe earlier Kontakt versions (5–7); Kontakt 8 is
 
 ## Summary
 NI's sampler and the platform most commercial sample libraries are built for. The free Kontakt Player runs NI and licensed third-party instruments; the full version adds editing, mapping and scripting so you can build your own. NI's own libraries (Play Series, Session Strings, Action Strings and others) run in it, as do most third-party ones. Version 8 adds playing aids (chords, phrases, scales, humanize), the Leap loop engine and real-time wavetable, FM and ring-mod oscillators.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Instruments feels set)
-
-## Missing / to check
-- Filed under Sample-based › Samplers: NI's store breadcrumb is "Sampler". It is also a platform that hosts other people's instruments; no "platforms" shelf exists (see taxonomy proposals in the batch report).
-- First release 2002 from Wikipedia's Native Instruments history (Kontakt and Battery launched in 2002); not checked against a 2002 review.
-- Store pages list formats only as "Stand-alone, VST3, AU, AAX" (macOS) and "Stand-alone, VST3, AAX" (Windows).
-- Used-by: SOS Inside Track (read at source). Many more Inside Track pieces mention Kontakt; kept the three clearest. Equipboard and Reddit not checked (Reddit blocked for the research tools).
-- NI-made Kontakt libraries are not listed separately (brief: sample and preset packs are out of scope); this listing stands for all of them.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
-- 2026-12-07 filed under instruments/sample-based/samplers: NI store breadcrumb "Sampler" and description ("virtual instrument platform", "sampling platform")
-- 2026-12-07 link to Output's Kontakt libraries added (those listings rejected as single-host add-ons), requested by Gad
-- 2026-12-07 link to Spitfire Audio's Kontakt libraries added (51 Kontakt-only Spitfire drafts dropped on the Spitfire branch as single-host add-ons); Spitfire has no Kontakt-only page, so it links to the home page
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

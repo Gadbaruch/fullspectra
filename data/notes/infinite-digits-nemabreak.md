@@ -1,0 +1,22 @@
+# NEMABREAK: curator notes
+
+For data/listings/infinite-digits-nemabreak.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Release date: no dated changelog. Developer page reviews start 30 Nov 2026, rekkerd's news is 1 Dec 2026, and a "NEMABREAK x MUTEMATH" video on video.infinitedigits.co is dated 19 Nov 2026. first_release set to 2026-11 (medium).
+- The "NEMABREAK x MUTEMATH" video page has no description of who appears or how; not used as "used by". Check the video itself if a source ever describes it.
+- Euro price: only $19 USD shown on nemabreak.com/buy (Shopify checkout); no euro list price found.
+- Minimum OS versions are not published (the changelog mentions a Windows 10 LTSC 2019 install fix).
+- MusicTech's article blocks fetch tools (403); title and URL from search results and the developer page's own link; date not confirmed.
+- Synthtopia and Bedroom Producers Blog differ slightly on details: Synthtopia gives no OS list; BPB and the downloads page confirm Linux standalone and VST3.
+- Used-by search: Synthtopia, BPB, rekkerd, MusicTech, KVR and general web search; nothing sourced. Reddit is blocked for the research tools. No independent YouTube demos found yet.
+- Shelf: the developer calls it a "breakbeat slicer and sample mangler" sold as an instrument plug-in; filed under Samplers. Its operations are effects-like, but it plays and rearranges your own audio as an instrument.
+
+## History
+- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Samplers: developer and press describe it as a sample slicer and mangling instrument (AU/VST3 instrument plus standalone) that plays and rearranges imported audio.
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-ensemble-mallets) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

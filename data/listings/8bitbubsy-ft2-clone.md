@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Fasttracker II clone (ft2-clone)"
 slug: 8bitbubsy-ft2-clone
 developer: 8bitbubsy
@@ -21,11 +21,8 @@ last_update_note: "v2.30, 30 Nov 2026 (16-bits.org changelog); several releases 
 added: 2026-12-09
 differentiators:
   - text: "Recreates the MS-DOS FastTracker II screen for screen, with its XM replayer ported directly from the original FT2 source code."
-    vs: &peers [bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Its mixer offers cubic-spline and 8- or 16-point windowed-sinc interpolation, and it loads AIFF, FLAC, OGG, MP3 and SNES BRR samples."
-    vs: *peers
   - text: "Released often: six versions, 2.25 to 2.30, came out between 2 October and 30 November 2026."
-    vs: *peers
 keywords:
   - k: vintage
     why: "Looks and behaves like the 1990s DOS tracker, down to its fonts, buttons and key commands."
@@ -84,22 +81,3 @@ used_by: []
 
 ## Summary
 A free, open-source recreation of Fasttracker II, the classic MS-DOS tracker, for Windows, macOS and Linux. You write music in the classic way: notes, instruments and effects typed into vertical patterns, with instrument and sample editors and XM, MOD and S3M module support. The playback engine is ported from the original FT2 source for accurate XM playback, and it adds modern touches such as better interpolation, more sample formats, drag and drop and a Trim tool. It's for tracker musicians and demoscene fans who learned on FT2 or want its exact workflow today.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Demos: no YouTube video about the clone found in search; none added.
-- First release: the first public beta date was not found (github.com not reachable here); 2016 is from the licence's copyright line ("2016-2026"). v1.00 (first stable) is dated 25 Sep 2019.
-- Screenshots are from v1.07 (README); the current v2.30 interface is the same FT2 layout, but small details may differ.
-- LinuxLinks mention: title and summary from search results; page not read in full.
-- Mac build is unsigned: users must right-click and Open, then allow it in Privacy & Security (16-bits.org).
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Workstations › Trackers. Facts from 16-bits.org/ft2.php (downloads, platforms), the changelog, the GitHub README and LICENSE (via raw.githubusercontent.com).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

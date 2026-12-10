@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "W495"
 slug: pulsar-audio-w495
 developer: Pulsar Audio
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "A component-level model of the Neumann w495, a three-band EQ long used for cutting vinyl masters."
-    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, crql-anina, eventide-spliteq-2, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, minimal-audio-morph-eq, native-instruments-solid-eq, polyverse-filterverse, polyverse-supermodal, pulsar-audio-8200, sinevibes-cluster, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, uvi-shade, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter, wavesfactory-trackspacer, filterkasten, earware]
   - text: "Broad curves that stay musical when pushed hard, with band saturation and the output transformers modelled."
-    vs: *peers
   - text: "Adds an on-screen curve editor, spectrum analyser and per-band Mid/Side routing the hardware never had."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Model of a 1970s Neumann mastering EQ."
@@ -67,13 +65,6 @@ mentions:
     date: "2023-09"
     note: "Launch offer."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "Mastering engineers named for the original Neumann w495 aren't counted for the plugin."
@@ -81,21 +72,3 @@ used_by_note: "Mastering engineers named for the original Neumann w495 aren't co
 
 ## Summary
 Pulsar Audio's component-level model of the Neumann w495, a three-band EQ widely used for cutting vinyl masters from the 1970s to the 1990s. Its broad curves stay musical when pushed, and band saturation and the output transformers are modelled. Pulsar adds a curve editor, spectrum analyser and per-band Mid/Side routing, for single tracks or whole mixes.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No official demo video found on the page (a trailer is embedded but its id was not found).
-- USD price not shown; € price used. Check.
-- '90% of vinyl records' claim on Pulsar's page not used (developer claim).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under EQ & filter: a model of a mastering EQ.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

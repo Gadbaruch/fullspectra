@@ -1,0 +1,28 @@
+# Pro-R 2: curator notes
+
+For data/listings/fabfilter-pro-r.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
+- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
+- Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
+- Images: one official press-kit screenshot; product-page feature shots could be added.
+- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Reverb: fabfilter.com lists it as "Pro-R 2 reverb" under Mixing and mastering
+- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 37 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (polyverse-comet); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-mangledverb); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: howler.js
 slug: howler-js
 developer: James Simpson and contributors
@@ -21,9 +21,8 @@ last_update_note: "v2.2.4 (GitHub release, 19 Sep 2023); repository commits unti
 added: 2026-12-07
 differentiators:
   - text: "Makes audio playback reliable across browsers, with sprites and spatial panning."
-    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Built for web apps and games rather than synthesis."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: high-level
     why: "One consistent API for playback, sprites, fades and spatial audio."
@@ -81,22 +80,3 @@ used_by_note: "None found."
 
 ## Summary
 A small JavaScript library that makes playing audio on the web reliable across browsers. It handles loading, caching, looping, fades, audio sprites and 3D spatial panning with one simple API, falling back to HTML5 audio where Web Audio isn't available. Built for web apps and games rather than synthesis.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Scope: playback library, not a music-making tool. Kept because it was named in the brief and is a common building block for web music players; Gad may prefer to drop it.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- No press mentions found.
-- Last release 2023; maintenance pace slow.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the developer calls it an "audio library for the modern web".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

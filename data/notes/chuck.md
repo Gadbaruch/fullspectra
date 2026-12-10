@@ -1,0 +1,18 @@
+# ChucK: curator notes
+
+For data/listings/chuck.md. Never shown on the site.
+
+## Pending keywords
+- strongly-timed → suggest: real-time (already used)
+
+## Missing / to check
+- Images: only the logo; the site has no UI screenshot.
+- Mentions are old (Synthtopia 2008/09). Newer coverage not found.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer calls it "a programming language for real-time sound synthesis and music creation".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

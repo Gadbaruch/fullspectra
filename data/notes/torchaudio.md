@@ -1,0 +1,17 @@
+# torchaudio: curator notes
+
+For data/listings/torchaudio.md. Never shown on the site.
+
+## Pending keywords
+- machine-learning → not on the Feels list
+
+## Missing / to check
+- Images: none; the repo has only a logo (logos aren't allowed) and the docs show no interface.
+- First release: LICENSE copyright 2017; a release-tracker page (via search) calls v0.2.0 the "first official release". Exact date not read; low confidence.
+- Last update: 2.11 release date not read (github.com not reachable; PyPI not checked).
+- Maintenance phase: details are in GitHub issue #3902 (not readable from this session); summary here comes from the README and docs note.
+- Platforms: Windows build instructions exist in the docs; whether every pip wheel variant is published for Windows and macOS wasn't checked.
+- Famous use: none found.
+
+## History
+- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Code › Audio & analysis libraries: docs call it "a library for audio and signal processing with PyTorch" and the README says it is "primarily a machine learning library". Facts from docs.pytorch.org (index and installation pages), the README and LICENSE on raw.githubusercontent.com, search results and YouTube oEmbed.

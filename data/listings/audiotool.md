@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Audiotool"
 slug: audiotool
 developer: Audiotool
@@ -19,9 +19,8 @@ last_update_note: "Web app, updated continuously; no dated changelog checked (ne
 added: 2026-12-07
 differentiators:
   - text: "Patch virtual synths, drum machines and effects with cables in the browser."
-    vs: &peers [amped-studio, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Free and ad-free, and you can build your own devices."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: collaborative
     why: "A multiplayer studio: remix, collaborate and publish with the community."
@@ -69,21 +68,3 @@ used_by: []
 
 ## Summary
 A free, ad-free music studio in the browser where you patch virtual synths, drum machines and effects together and arrange them on a timeline. It's built as a multiplayer platform: you can collaborate live, remix others' tracks, publish to the community and even build your own devices.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- first_release: Audiotool dates to the late 2000s; not verified.
-- Community and social links not recorded.
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: audiotool.com: "Make Music. Together. Free. No ads. A full studio in your browser."
-- 2026-12-07 image from audiotool.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

@@ -3,10 +3,8 @@ schema_version: 12
 name: "Rev"
 slug: output-rev
 developer: Output
-developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: instruments/hybrid
 platforms: [macOS, Windows]
-platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 199
 price_eur: 199
@@ -87,45 +85,8 @@ mentions:
     url: https://www.synthtopia.com/content/2013/11/12/output-launches-new-company-new-rev-collection-for-kontakt/
     date: "2013-11"
     note: "Launch news: Output's first product, four engines, $199."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.output.com/en/
-      note: "Output Help Center: manuals, system requirements, FAQ"
-    - type: Discord
-      status: none-found
-      note: "No Discord or forum link on output.com or the Help Center (7 Dec 2026)"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/outputsounds
-    - label: Instagram
-      url: https://www.instagram.com/output
-    - label: TikTok
-      url: https://www.tiktok.com/@output
-    - label: X
-      url: https://x.com/output
-    - label: Facebook
-      url: https://www.facebook.com/output
 used_by: []
 ---
 
 ## Summary
 Output's first product: a Kontakt instrument built entirely on reversed sounds, with four engines (Instruments, Timed Instruments, Loops and Rises) across 14 GB of synths, organic instruments and layered sources. Rises and swells lock to your tempo and key. For producers and composers who use reverse effects as a sound, not a trick.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Category: reversed synth and acoustic sources with sound-design layers; filed under Hybrid. Samplers is the alternative.
-- Rev Loops engine is part of Rev; Rev X-Loops is a separate product with its own listing.
-- Last update: no dated changelog for Output's Kontakt engines; year shown is the original release.
-- Formats are those of the free Kontakt Player host (VST3, AU, AAX, standalone); the library itself is not a separate plugin.
-- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('a world of sound design… based on reverse elements', synths plus organic instruments)
-- 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead

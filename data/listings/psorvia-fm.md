@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PSOrvia FM"
 slug: psorvia-fm
 developer: Petit Souris
@@ -20,11 +20,9 @@ last_update_note: "Version 1.0.4 current in Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "Six-operator FM with 32 algorithms shown as a coloured graph, each operator with its own envelope."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "Designed for learning: a learning mode, step-by-step FM lessons on the site and a map of every preset to drive through."
-    vs: *peers
   - text: "MPE, an arpeggiator with chord help and a step sequencer, plus 1,153 sounds and 29 interface languages."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "Learning mode and FM lessons."
@@ -77,19 +75,3 @@ used_by: []
 
 ## Summary
 A free six-operator FM synth built to make FM approachable. It shows its 32 algorithms as a coloured graph, includes a learning mode and links to short lessons on the site, and ships with 1,153 sounds you can explore on a map. MPE, an arpeggiator with chord help and a step sequencer come built in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found yet.
-- Exact release date not found (Synthtopia news 7 Dec 2026).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM and additive: a six-operator FM synth.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

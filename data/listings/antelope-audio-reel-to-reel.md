@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Reel-To-Reel"
 slug: antelope-audio-reel-to-reel
 developer: Antelope Audio
@@ -20,11 +20,8 @@ last_update_note: "Sold on Antelope’s site in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Models a reel-to-reel tape machine: four tape types, two speeds, bias and wow and flutter."
-    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, chow-tape-model, elysia-karacter, eventide-crushstation, fabfilter-saturn, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440, ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, izotope-plasma, izotope-trash, kiive-tape-face, minimal-audio-rift, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, newfangled-audio-obliterate, output-thermal, sinevibes-corrosion, softube-tape, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, universal-audio-vibe-analog-machines, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper, nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos, ohm-force-ohmicide-s]
   - text: "Runs natively in a DAW or with no latency on Antelope’s Synergy Core interfaces while recording."
-    vs: *peers
   - text: "Optional tape hiss and VU metering for printing tape colour on the way in."
-    vs: *peers
 keywords:
   - k: vintage
     why: "Tape-machine colour."
@@ -68,17 +65,3 @@ used_by: []
 
 ## Summary
 A tape saturation plugin modelled on a reel-to-reel machine. Choose among four tape types and two speeds, set bias, wow and flutter and hiss, and drive the input for more colour. Owners of Antelope's Synergy Core interfaces can also run it with no latency while tracking.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release year inferred from the image dates on Antelope’s site.
-- Image is a wide strip; a fuller screenshot would help.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Saturation & distortion: a tape machine model.
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

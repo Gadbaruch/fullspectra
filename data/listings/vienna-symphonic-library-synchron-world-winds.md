@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synchron World Winds"
 slug: vienna-symphonic-library-synchron-world-winds
 developer: Vienna Symphonic Library
-developer_note: "Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna"
 category: instruments/real-instruments/winds
 instrument: [woodwind]
 platforms: [macOS, Windows]
@@ -22,11 +21,8 @@ last_update_note: "VSL changelog: Flow Mode added 28 Sep 2026; bansuri range fix
 added: 2026-12-09
 differentiators:
   - text: "Nine folk woodwind families instead of orchestral ones, including dizis, gajdica, koncovka and zurna next to tin whistles, bansuris, duduks, hulusi and shakuhachi: 18 instruments."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: "Includes playing styles from each tradition, such as bansuri kana bends, dizi gamaka slides, koncovka overtone patterns and recorded repetitions at 120–160 BPM."
-    vs: *peers
   - text: "Each instrument family is also sold on its own, from €55 for the gajdica or zurna to €215 for six tin whistles."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Sampled instruments played by Veronika Vitazkova of the Vienna Synchron Orchestra, recorded on Synchron Stage Vienna."
@@ -83,34 +79,8 @@ mentions:
     title: "Vienna Symphonic Library releases \"Synchron World Winds\" collection of ethnic woodwind instruments"
     url: https://kvraudio.com/news/vienna-symphonic-library-releases-synchron-world-winds-collection-of-ethnic-woodwind-instruments-56028
     note: "Launch news listing the nine instruments and the launch prices."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://forum.vsl.co.at/
-      note: "Vienna Symphonic Library Forum"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@ViennaSymphonicLibrary
 used_by: []
 ---
 
 ## Summary
 A collection of nine woodwinds from folk and classical traditions outside the orchestra, recorded on Synchron Stage Vienna: six Irish tin whistles, three Indian bansuris, two Chinese dizis, two Armenian duduks, the Croatian gajdica, Chinese hulusi, Slovak koncovka, Japanese shakuhachi and Turkish zurna. All were played by Veronika Vitazkova, with short, long and legato notes, vibrato choices and the ornaments of each instrument. It plays in VSL's free Synchron Player and suits film, game and media composers who want solo colours beyond the orchestral woodwinds.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- KVR news title from search results; the page was not read (KVR not reachable here).
-- Only official demos: no independent video review found in search.
-- Name: VSL's own copy calls these "ethnic" or "exotic" woodwinds; the summary names countries of origin instead.
-- Used by: none found; the product page quotes composer Jeff Russo, which is a developer testimonial, not "used by".
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Winds next to Synchron Woodwinds. Facts from VSL's page API for /products/synchron/world-winds (text, articulation lists, screenshots), the live product page (prices, 9 Dec 2026), VSL's changelog, Rekkerd launch news (5 Oct 2022) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ORANGE VOCODER IV"
 slug: zynaptiq-orange-vocoder
 developer: Zynaptiq
-developer_note: "Maker of spectral and AI-driven audio tools such as UNFILTER, PITCHMAP and ADAPTIVERB"
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ · 64-bit only · AAX includes AudioSuite · PACE/iLok activation (machine or iLok 2) · VST2 rather than VST3"
@@ -20,11 +19,8 @@ last_update_note: "Version IV, successor to the Prosoniq Orange Vocoder"
 added: 2026-12-09
 differentiators:
   - text: "24 vocoder algorithms, from analog models to speech, LPC, wavelet and ICA methods, with formant shifting."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-pitchmap, crql-crumpets, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "A 64-voice synth to use as the carrier, with a preset generator."
-    vs: *peers
   - text: "MIDI pitch quantiser, freeze, effects and a semi-modular routing page."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Robot voices, creatures and mutated grooves."
@@ -69,32 +65,9 @@ mentions:
     date: "2023-10"
     note: "News of the smaller sibling."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A vocoder with 24 algorithms, from classic analog-style banks to speech-modelling and wavelet methods, plus a built-in 64-voice synth to play through it. A pitch quantiser, freeze and effects sit in a semi-modular layout shown as a signal-flow diagram. For vocoded vocals, robot and creature voices, and odd textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-- Release month inferred from the upgrade window on the buy page (May 2023); check.
-- Price on the buy page matched the other Zynaptiq plugins; check.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Pitch & vocal: a vocoder.
-- 2026-12-09 differentiators re-checked against new shelf peer `crql-crumpets` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

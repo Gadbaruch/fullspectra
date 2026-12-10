@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Melody Explorer"
 slug: tranczmeq-melody-explorer
 developer: TranczMeq
@@ -29,11 +29,8 @@ keywords:
     why: "Shows chord degrees and note names on every key across 46 scales, from modes to Hirajoshi."
 differentiators:
   - text: "Turns the computer keyboard into a scale-mapped instrument: pick a triad in a scale and each row lays out root, third, fifth and tension notes."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Hotkey chord modifiers (sus, b9, #11, 13 and more) change the voicing as you play, with alternative chromatic and piano layouts on Shift and Alt."
-    vs: *peers
   - text: "A standalone Windows app that plays the system's General MIDI synth or sends MIDI to a DAW; no plug-in."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -80,20 +77,3 @@ used_by: []
 
 ## Summary
 A Windows app that turns the computer keyboard into a scale-aware instrument. You choose a root and one of 46 scales, pick a chord from the scale's triads, and the keys are remapped so rows run root, third, fifth and tension notes; hotkeys add sus, flat-nine, sharp-eleven and other modifiers while the screen names the chord. It plays the system's General MIDI synth or sends MIDI to a DAW or software synth. It's for beginners, game developers and composers sketching chord changes on a laptop without a MIDI controller.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- QWERTY / no hardware → suggest: hands-on (used)
-
-## Missing / to check
-- Shelf: the developer calls it "a standalone music creation and performance tool" that "sends robust MIDI outputs directly to any DAW"; filed under MIDI tools as a chord and scale helper. Alternative: Toys › Musical toys (it's aimed at casual hobbyists too).
-- The screenshots show an MPE checkbox and a MIDI channel field; MPE output not described in the text.
-- Early Access, 1 tutorial video, no reviews, no press, no developer site: reality confidence medium.
-- The Steam demo is a separate app (store.steampowered.com/app/4947600, per search result); not linked.
-- Reddit, Equipboard not checked; used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under MIDI tools: Steam describes "a standalone music creation and performance tool designed specifically for QWERTY keyboards" that maps keys by scale and sends MIDI to a DAW. Facts from the Steam store API and page, the developer's YouTube tutorial (oEmbed) and search results.
-- 2026-12-09 differentiators checked against all 25 live listings on the shelf plus the two added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).

@@ -1,0 +1,24 @@
+# VANIX: curator notes
+
+For data/listings/isla-electronics-vanix.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: the official store shows only £79 (GBP; checked in the browser on 9 Dec 2026, no currency switcher). There is no GBP field, so price_eur 79 is Bonedo's reported euro figure (possibly a GBP misreport) and price_usd 92 is the site's EUR→USD estimate formula applied to it, not a published dollar price. Replace both with official USD/EUR if Isla publishes them, or decide how GBP-only prices should be stored.
+- Synthtopia (8 Dec 2026) still called it "coming soon" with pricing TBA, but the developer page says "VANIX is available to buy" and Gearnews, SonicState and Rekkerd report it as out. Filed as released.
+- No demo version per the developer FAQ; one forum comment claimed a free demo exists. Developer FAQ followed.
+- Rekkerd reports a £64 price for ASYX owners ("ANYX" in the article, likely a typo); the product page only mentions a £15 sign-in discount for earlier ASYX buyers.
+- No official VANIX demo videos yet (the developer's YouTube playlist on the page showed 0 videos); demos are independent.
+- No manual or changelog link found on the product page.
+- Used-by search: Sound On Sound, MusicTech, MusicRadar, Mixonline and Equipboard returned nothing for VANIX (released days ago). Reddit and Gearspace couldn't be read by the research tools.
+- Gearnews notes Isla plans to bring the VANIX engine to its Caladan hardware synth.
+
+## History
+- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Instruments > Synths > Analog-style: developer page calls it "The AN1x, recreated as a plugin", a software synthesizer, and describes the AN1x as analogue physical modelling.
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

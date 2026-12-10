@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "KORG Gadget 3"
 slug: korg-gadget-3
 developer: KORG
@@ -20,11 +20,9 @@ last_update_note: "iOS 6.3.7 on 16 Nov 2026 (App Store version history); Gadget 
 added: 2026-12-08
 differentiators:
   - text: Its 45 gadgets (synths, drum machines, samplers and audio and MIDI tools) also load as plug-ins in other DAWs, and many as AUv3 on iOS.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: Projects move between iPad and Mac through iCloud and can be exported as Ableton Live projects; separate editions run on Nintendo Switch and VR headsets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: Genre Select starts a song from a 5×5 grid of ready-made phrases played by the gadgets.
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
+peers_checked: 2026-12-09
 keywords:
   - k: hardware-like
     why: "Each gadget is a small synth or drum machine with its own hardware-style panel."
@@ -106,33 +104,8 @@ community:
   places:
     - type: Forum
       status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@KorgOfficial
 used_by: []
 ---
 
 ## Summary
 A music production app built from more than 40 small instruments called gadgets: synths, drum machines, samplers, a rhythm-guitar machine and audio and MIDI tools, each with its own panel. You build songs from patterns and scenes on iPad, iPhone or Mac, start from genre templates if you like, and mix with insert effects; on desktop the gadgets also work as plug-ins in other DAWs, and on iOS many run as AUv3. It's for beginners and mobile producers who want a complete, playful beat-making setup.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Shelf: filed under Grooveboxes as requested; reviewers call it a "DAW-groovebox hybrid", so Mobile & web DAWs or similar would also fit.
-- Mac app and plug-in prices ($249 / $149) are from 2024 launch coverage via search results; KORG's US page shows no price.
-- First release: Gadget for iPad launched in early 2014 (search results; App Store "Best of 2014"); exact month not confirmed at source.
-- Images are iPhone screenshots plus a collage of gadget panels; iPad and Mac screenshots exist on korg.com but in photographed lifestyle shots.
-- Famous use leads, not read at source: Synthtopia (Oct 2018) on Tony Longworth scoring the film Inhumanity on an iPad with Gadget; a Loopy Pro forum post on Carbonates on Mars' album Parallax; Equipboard entries for Dub Phizix and emma essex. All concern earlier Gadget versions.
-- Windows has the plug-ins only; the full app is iOS and Mac.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Workstations › Grooveboxes: KORG calls it "all-in-one music production software and plug-in suite featuring over 40 small synthesizers/drum machines". Facts from korg.com (product and specifications pages), the US App Store page (price, version history, screenshots), search results (launch, reviews) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

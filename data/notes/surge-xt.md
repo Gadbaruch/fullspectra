@@ -1,0 +1,30 @@
+# Surge XT: curator notes
+
+For data/listings/surge-xt.md. Never shown on the site.
+
+## Pending keywords
+- versatile → suggest: new (12 oscillator algorithms, two scenes)
+
+## Missing / to check
+- Shelf: the team calls it a "subtractive hybrid" synth with many methods, but it doesn't play samples (only audio input). Filed under Instruments › Hybrid; the shelf is defined as "samples and synthesis", so this stretches it. See taxonomy proposal in the report.
+- First release: XT 1.0 on 18 Jan 2022 (KVR). Surge itself dates from Vember Audio's commercial release (mid-2000s, not checked) and was open-sourced Sep 2018.
+- Main image shows the synth inside a DAW on a monitor (the cleanest official screenshot without award badges).
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Hybrid: official page "Synthesis method: Subtractive hybrid"; GitHub "hybrid synthesizer".
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-m1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

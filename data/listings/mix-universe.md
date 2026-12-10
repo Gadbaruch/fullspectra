@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Mix Universe"
 slug: mix-universe
 developer: "Chris Zukowski"
@@ -29,11 +29,8 @@ keywords:
     why: "The developer calls it a 'musical sandbox game' designed with beginners in mind."
 differentiators:
   - text: "A 3D world you walk through as an astronaut, painting down sound nodes that connect to their neighbours and play as one mix around you."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Mixes are uploaded to a shared universe (via mod.io) where you can play other players' work; online co-op came in 2026."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Each node's notes, scale and effects (filters, LFO, bit crush, reverb, delay) can be edited after it is randomly generated."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -107,15 +104,3 @@ used_by: []
 
 ## Summary
 A musical sandbox game in 3D: you play a Mixonaut who paints sound nodes onto the ground, where they connect to each other and play as a looping mix with its own visuals. Nodes draw on built-in libraries (piano, drums, synths, space strings and more) and take effects by drag and drop, and every randomly generated note can be edited. Finished mixes can be shared to a universe of other players' mixes. It's for beginners and gamers who want to build music by placing things in a world rather than on a timeline.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- Early Access; the developer says it is not a DAW and not meant for live performance (per the Steam page in search results).
-- Royalty-free instruments may be used commercially, per Steam; audio export not confirmed.
-- No independent reviews found; mentions empty.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam and mixuniverse.net call it 'a musical sandbox game'. Facts from the Steam API and news, mixuniverse.net, YouTube oEmbed and search results.

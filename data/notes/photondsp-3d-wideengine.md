@@ -1,0 +1,19 @@
+# 3D WideEngine: curator notes
+
+For data/listings/photondsp-3d-wideengine.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Price: photondsp.com shows $49 (9 Dec 2026); KVR Marketplace lists $50 (with a 60%-off launch sale to 11 Dec 2026). The developer's price is used. No euro price published. The 2D WideEngine launched at $125 (rekkerd, Sept 2026) and was listed at $150 on KVR.
+- Activations: KVR says up to three active installations; photondsp.com doesn't state a number.
+- First release: WideEngine launched as a 2D plug-in in Sept 2026 (KVR news 68593, rekkerd 28 Sept 2026); the 3D version followed on 4 Dec 2026. Treated as the same product line; confirm if PhotonDSP sees them as separate products.
+- Demos: only one official video found; no independent demos or reviews yet.
+- Used-by search: nothing found (new product; no SOS/MusicTech/MusicRadar/Mix/Tape Op/Attack/Equipboard hits). Reddit couldn't be searched; Instagram and TikTok: nothing found.
+- No social accounts beyond YouTube are linked from photondsp.com.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Stereo imaging: developer page title "Five-Band Stereo Imager VST3 for Windows" and description of shaping stereo width by frequency.
+- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

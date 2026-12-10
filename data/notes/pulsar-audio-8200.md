@@ -1,0 +1,24 @@
+# Pulsar 8200: curator notes
+
+For data/listings/pulsar-audio-8200.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month from Pulsar's product-page uploads (April 2023) and the Production Expert release article; exact date not confirmed.
+- Current version and date not found.
+- USD price not shown on Pulsar's site (euro shop); price_usd assumes the same $149 as the 1178. Check.
+- Famous use: one Sound On Sound search found nothing. Pulsar's page quotes Craig Bauer praising the plugin; it doesn't say he uses it on a named record, so it isn't listed.
+- Community channels beyond YouTube not checked; Reddit not checked.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under EQ & filter: Pulsar lists it under Equalizers and calls it an "Analog Parallel Equalizer".
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-spliteq-2); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

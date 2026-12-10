@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "VINE"
 slug: dowfi-audio-vine
 developer: Dowfi Audio
@@ -29,11 +29,8 @@ keywords:
     why: "Its Color control offers five characters, starting from warm saturation, and Bloom diffuses notes into soft grains."
 differentiators:
   - text: "Each note picks a sample from a shared pool of up to 256 one-shots and loops, unless you pin sounds to specific keys."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "SPROUT lets Color, Bloom, Spread and Tail switch in and out with every note, so repeated phrases change texture."
-    vs: *peers
   - text: "A one-person plugin at $39.99, with samples shown as small pixel creatures rather than a list of zones."
-    vs: *peers
 tags: [funky-design]
 industry_use: none found
 risk_label: none
@@ -75,42 +72,7 @@ demos:
     source: "dowfi (YouTube)"
     official: true
 mentions: []
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@DowfiAudio
-    - label: Instagram
-      url: https://www.instagram.com/dowfiaudio/
-    - label: TikTok
-      url: https://www.tiktok.com/@dowfiaudio
-    - label: SoundCloud
-      url: https://soundcloud.com/dowfimusic
-    - label: Patreon
-      url: https://www.patreon.com/cw/Dowfi
 ---
 
 ## Summary
 A sample instrument that plays a pool of one-shots and loops from the keyboard. Each note chooses a sound from the active pool (or from sounds you assign to that key), pitched to the note or kept at its original pitch, and five controls (Color, Mutate, Bloom, Spread, Tail) shape it, with SPROUT switching them on and off per note; a sample editor sets regions, reverse and stretch. It's for producers who want shifting textures and background details from their own samples.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- randomized sampler → suggest: generative? (dowfi calls it "a generative sample instrument"; kept out of the Feels because notes are still played by hand)
-
-## Missing / to check
-- Research limits: dowfimusic.com home, VINE and LOAM pages read on 2026-12-09; dowfi's YouTube channel for dates.
-- First release from dowfi's 9 Sep 2026 video ("my first plugin… developed over the last six months"); exact launch date not shown.
-- No outlet coverage or independent video reviews found. The page's customer reviews are anonymised and not used.
-- funky-design tag: the creature-based interface; drop if it doesn't fit the tag's intent.
-- Discord: none linked on dowfimusic.com. Reddit not searchable from this session. Famous use: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Samplers: dowfi sells it as "One-shots and loops. One playable pool" and calls it a "randomized sampler".
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

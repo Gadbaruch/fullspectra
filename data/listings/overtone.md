@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Overtone
 slug: overtone
 developer: Overtone contributors
@@ -21,9 +21,8 @@ last_update_note: "Last commit Oct 2025; latest tagged release v0.16.3331 (Nov 2
 added: 2026-12-07
 differentiators:
   - text: "A Clojure library driving SuperCollider from a REPL."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "The project Sam Aaron worked on before Sonic Pi."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Made for live coding: you redefine synths and patterns from the REPL while they play."
@@ -95,20 +94,3 @@ used_by_note: "None found."
 
 ## Summary
 A Clojure library for making music with code: it talks to the SuperCollider sound engine and adds musical building blocks (scales, chords, a metronome, MIDI and OSC). You define synths and sequences from a REPL and change them while they play. It's the project Sam Aaron worked on before Sonic Pi, aimed at programmers who like Lisp.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Image is the logo (code-tool exception): the official site's other images are performance photos, not the tool. No official editor screenshot found.
-- Activity is slow: last release Nov 2024, last commit Oct 2025. Still usable; check again at next refresh.
-- CDM article date not captured (2013–2014 era).
-- Recent independent mentions: none found; YouTube demos are mostly 2014–2019 talks.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

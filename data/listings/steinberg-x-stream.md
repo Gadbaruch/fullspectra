@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "X-Stream"
 slug: steinberg-x-stream
 developer: Steinberg
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Resynthesises any dropped-in sample as a spectrum, then stretches its playback to extreme lengths."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, tardigrain, tracktion-novum, granulera]
   - text: "Blur smears the spectrum over time; Stack layers pitched copies at set intervals for chord-like sounds from a monophonic engine."
-    vs: *peers
   - text: "Free, and runs inside Steinberg's free HALion Sonic player in any VST3, AU or AAX host."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Stretched samples turn into slowly shifting drones and textures."
@@ -94,22 +92,3 @@ used_by: []
 
 ## Summary
 A free spectral synthesizer from Steinberg: drop in a sample, loop or whole track and it is rebuilt as a spectrum you can stretch to extreme lengths, blur over time and stack into chord-like layers, then shape with a spectral filter, a normal filter, LFOs and effects. It is monophonic and runs inside Steinberg's free HALion Sonic player. For ambient producers and sound designers making drones and textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Shelf: Granular (it rebuilds recorded audio, spectrally rather than from grains). Alternative: Instruments › Hybrid.
-- Demo: the official video found is the install guide for free HALion instruments; add an X-Stream sound demo.
-- Steinberg's page renders with JavaScript; read in a browser on 2026-12-08.
-- Famous use not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Granular: it rebuilds recorded audio as a stretched spectrum.
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

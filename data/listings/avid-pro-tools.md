@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Pro Tools"
 slug: avid-pro-tools
 developer: Avid
@@ -21,11 +21,9 @@ last_update_note: "Pro Tools 2026.11 (12 Nov 2026): Pro Tools Extensions, AI ste
 added: 2026-12-07
 differentiators:
   - text: "Long the default in commercial studios and film and TV post."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Video, timecode and Avid control-surface integration in higher tiers."
-    vs: *peers
   - text: "A free Intro version; paid tiers mostly by subscription."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "Built around recording, comping and editing audio on a timeline."
@@ -121,23 +119,3 @@ used_by:
 
 ## Summary
 Avid's DAW for recording, editing and mixing, long the default in commercial studios and film and TV post. It focuses on fast audio editing and mixing, with video and timecode, Dolby Atmos and Avid control-surface integration in the higher tiers; 2026.11 adds AI stem separation, MPE and Extensions. There's a free Intro version, and paid tiers are mostly sold as subscriptions.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- post-production → suggest: new keyword for Workstations (shared with Nuendo).
-
-## Missing / to check
-- avid.com showed EUR prices only (an offer was running 30 Nov–8 Dec 2026; list prices used). US list prices not read.
-- Avid's user forum (DUC, duc.avid.com) returns 403 to the research tools and isn't linked from the Pro Tools page; add it after a manual check. Channels are Avid's company accounts (site footer).
-- first_release "1991" (Pro Tools by Digidesign) from general knowledge; medium confidence.
-- Intro limits (track count etc.) not read.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: avid.com calls it a "Professional DAW for Recording, Editing, and Mixing"
-- 2026-12-07 images from avid.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "torchaudio"
 slug: torchaudio
 developer: PyTorch
@@ -28,11 +28,9 @@ keywords:
     why: "Its docs carry many step-by-step tutorials, from feature extraction to speech recognition."
 differentiators:
   - text: "Built on PyTorch, so its transforms run on the GPU and are differentiable inside a model you are training."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal]
   - text: "In a maintenance phase since 2.8: some features were removed in 2.9, and audio and video decoding and encoding moved to the separate TorchCodec library."
-    vs: *peers
   - text: "Ships speech-oriented models and recipes, such as Wav2Vec2 recognition pipelines, CTC forced alignment and Conv-TasNet source separation."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -92,19 +90,3 @@ used_by_note: "None found."
 
 ## Summary
 PyTorch's audio library: load audio as tensors, then resample, compute spectrograms, mel and MFCC features, augment data, and run speech models such as Wav2Vec2, CTC decoders and forced alignment, all as PyTorch operations that run on the GPU. It is mainly a toolkit for preparing audio for machine learning rather than a general signal-processing library. Since version 2.8 it has been in a maintenance phase, with some features removed in 2.9 and file decoding moved to TorchCodec. It's for researchers and developers training audio and speech models in PyTorch.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- machine-learning → not on the Feels list
-
-## Missing / to check
-- Images: none; the repo has only a logo (logos aren't allowed) and the docs show no interface.
-- First release: LICENSE copyright 2017; a release-tracker page (via search) calls v0.2.0 the "first official release". Exact date not read; low confidence.
-- Last update: 2.11 release date not read (github.com not reachable; PyPI not checked).
-- Maintenance phase: details are in GitHub issue #3902 (not readable from this session); summary here comes from the README and docs note.
-- Platforms: Windows build instructions exist in the docs; whether every pip wheel variant is published for Windows and macOS wasn't checked.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Code › Audio & analysis libraries: docs call it "a library for audio and signal processing with PyTorch" and the README says it is "primarily a machine learning library". Facts from docs.pytorch.org (index and installation pages), the README and LICENSE on raw.githubusercontent.com, search results and YouTube oEmbed.

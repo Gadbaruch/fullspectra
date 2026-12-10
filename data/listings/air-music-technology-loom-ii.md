@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Loom II"
 slug: air-music-technology-loom-ii
 developer: AIR Music Technology
@@ -20,11 +20,9 @@ last_update_note: "v2.2.0 is the version AIR's support pages list for macOS 26 a
 added: 2026-12-08
 differentiators:
   - text: "Builds sound from up to 512 sine partials per voice, shaped by up to 10 of 34 spectral modules per patch, each with its own spectrum display."
-    vs: &peers [arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "A Morph Pad moves between up to four variations of one patch, free-form, tempo-synced or run like an envelope (X-Axis mode)."
-    vs: *peers
   - text: "A Spectral Noise section replaces or thickens the partials with noise, and two sub-harmonic partials sit below the spectrum."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "The Morph Pad keeps a patch moving between its variations."
@@ -97,49 +95,9 @@ mentions:
     url: https://www.synthtopia.com/content/2017/10/12/air-music-technology-releases-loom-ii-modular-additive-synth/
     date: "2017-10"
     note: "Release news."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/AIRmusictech
-    - label: Instagram
-      url: https://www.instagram.com/airmusicplugins
-    - label: Facebook
-      url: https://www.facebook.com/AIRmusictech/
-    - label: X
-      url: https://x.com/airmusictech
 used_by: []
 used_by_note: "Equipboard lists Plaid (Andy Turner) saying they worked a lot with 'a synth called Loom' (Inverted Audio interview); it doesn't say Loom II, so it isn't listed."
 ---
 
 ## Summary
 A modular additive synth from AIR Music Technology. Each voice is built from up to 512 sine partials, shaped by a chain of up to 10 modules (34 to choose from) that detune, repeat, filter, thin out or distort the spectrum, with spectral noise, three LFOs, four envelopes and built-in distortion, chorus, phaser and reverb. A Morph Pad moves between variations of a patch, and 850+ presets by Richard Devine and Mark Ovenden cover pads, textures, basses, leads and keys.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: AIR's own product page shows no price (just Add to cart). $99 list per the KVR marketplace and MusicRadar's review; KVR showed $29 and Plugin Boutique €31.51 (from €100.65) as sales. Launch list price was $149.99 (KVR news, 2017).
-- Formats: AIR's page names VST3 in its 2024 update notes; KVR and AIR's macOS 26 support page list VST2, VST3, AU and AAX.
-- Version date: 2.2.0 date not confirmed (AIR macOS 26 support page, c. Sept 2025); the product page download is 2.1.1 (2024).
-- Original Loom (v1) release date not checked.
-- Reviews: KVR user reviews mention crashes, GUI scaling and activation trouble (mostly 2018–2021). Ask.Audio review exists (https://ask.audio/articles/review-air-music-tech-loom-ii) but returned 403; not read.
-- Famous use: Plaid/Andy Turner mention "Loom" (per Equipboard, Inverted Audio), not confirmed as Loom II; primary source not read.
-- No official AIR video of Loom II found; Plugin Boutique's videos are a retailer's walkthroughs.
-- Community places not searched beyond the developer site.
-
-## History
-- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under FM & additive: AIR calls it a modular additive synthesizer built from up to 512 harmonic partials ("pushing the boundaries of additive synthesis"), and KVR files it as Synth (Additive).
-- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

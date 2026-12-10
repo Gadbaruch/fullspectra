@@ -1,0 +1,28 @@
+# FilterFreak: curator notes
+
+For data/listings/soundtoys-filterfreak.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Product page quotes (Tom Elmhirst, Jay Gordon) are Soundtoys marketing, not used.
+- Release date: oldest KVR news is the Native Effects V3 release, 9 Mar 2007; FilterFreak dates from the earlier Pro Tools TDM era, launch date not confirmed.
+- No euro price: soundtoys.com lists dollars only.
+- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
+- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
+- 2026-12-07 filed under effects/eq-filter: soundtoys.com product page subtitle and description ("Resonant Analog Filter")
+- 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-8200); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-spliteq-2); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

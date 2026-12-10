@@ -1,0 +1,32 @@
+# LABS: curator notes
+
+For data/listings/spitfire-audio-labs.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/orchestral → instruments/sample-based/samplers.
+- Reason: the old Orchestral shelf is gone.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Status change: LABS as a separate plug-in ended 31 Oct 2026; Gad decided (7 Dec 2026) to keep the listing as LABS, noting that it now installs in Splice INSTRUMENT.
+- Images: one interface image from Splice's official LABS page (LABS now plays inside the Splice Instrument plugin).
+- Discontinued legacy packs (e.g. LABS Wurli) cannot be imported into INSTRUMENT (Splice FAQ).
+- Category: mixed instruments; filed orchestral provisionally (see taxonomy proposal).
+- Notable instruments not individually verified in INSTRUMENT: Soft Piano, Strings, Frozen Strings, Choir, Drums, etc.
+- Demos: 2 official Spitfire Audio and 5 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under orchestral (provisional): mixed free collection of mostly cinematic and acoustic sounds. Engine: Splice INSTRUMENT per splice.com/instrument/labs-instrument.
+- 2026-12-07 Gad: keep the listing as LABS (not Splice INSTRUMENT)
+- 2026-12-07 v12 backfill: moved to instruments/sample-based/samplers; the old Orchestral shelf is gone
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-07 interface image added from Splice's official LABS page
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

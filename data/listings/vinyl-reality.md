@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Vinyl Reality"
 slug: vinyl-reality
 developer: EntroPi Games
@@ -21,13 +21,9 @@ last_update_note: "Steam Early Access from Nov 2017; version 1.0 left Early Acce
 added: 2026-12-09
 differentiators:
   - text: "A vinyl-only DJ setup: two turntables modelled on the SL-1200 series and a two-channel mixer with EQ, filter, gain and headphone cue, played with your own music files."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr]
   - text: "Imports tracks and playlists from a Rekordbox collection and presses them onto virtual records whose grooves follow the track's structure."
-    vs: *peers
   - text: "Records mixes to 32-bit WAV and streams them with four spectator cameras; Spout routing swaps live video with OBS, Resolume or TouchDesigner."
-    vs: *peers
   - text: "A one-time purchase with community-made stages on mod.io and a Unity SDK for building your own."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Every knob, fader and platter is recreated to move like the real thing, so skills carry over to real decks."
@@ -131,19 +127,3 @@ used_by: []
 
 ## Summary
 A vinyl DJ simulator for PC VR headsets. You load your own music onto virtual records, then cue, beatmatch and mix them on two turntables and a two-channel mixer with your hands, in a club, a rave or a quiet practice room. Mixes can be recorded or streamed; it is for DJs and learners who want to practise vinyl mixing without decks.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- The developer's site (vinyl-reality.com) did not resolve on 9 Dec 2026, so `url` is the Steam page and images are Steam screenshots. Swap back if the site returns.
-- Vinyl Reality Lite (Quest): the Meta page didn't show a price; a store tracker shows €14.99 and marks it discontinued, while the developer's 2023 video title calls it free. Not added as a price row until confirmed.
-- Discord: the only invite found (Steam announcement, 2018) has expired; Meta store listing mentions a Vinyl Reality Discord, so look for a current invite.
-- Reddit could not be searched (blocked for our search tool); Instagram / TikTok: nothing found.
-- Famous use: none found (searched Sound On Sound, MusicRadar, MusicTech, Attack, Synthtopia and Equipboard).
-- Filed with Tribe XR in VR & XR worlds, not with the DJ apps in Live & looping: it's a VR practice and performance space for vinyl mixing.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under VR & XR worlds: the developer calls it a "simulation of DJing with vinyl in VR", like its shelf peer Tribe XR.

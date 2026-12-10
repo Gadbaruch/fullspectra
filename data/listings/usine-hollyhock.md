@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Usine Hollyhock"
 slug: usine-hollyhock
 developer: BrainModular
@@ -21,9 +21,8 @@ last_update_note: "HH7 7.1 build 261203 (Dec 2026) is offered as a beta with a p
 added: 2026-12-07
 differentiators:
   - text: "Patches video, DMX lighting, lasers and sensors alongside audio and MIDI."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Design your own control surfaces for live shows."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Patches, racks and a modular layer with 60+ ready-to-play modular racks."
@@ -122,25 +121,3 @@ used_by: []
 
 ## Summary
 A modular environment for live performance and interactive installations: patch audio, MIDI, hosted plugins, video, DMX lighting, lasers, OSC and sensors together, design your own control surfaces, and sequence it all on a grid timeline. It comes with hundreds of ready-made patches and a free version, with paid tiers for bigger rigs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: BrainModular calls it "the ultimate Digital Workstation… also a modular environment" and "Modular software for MAC & PC". Alternative: Workstations › Live & looping.
-- Version is confusing on the site: header says "Usine Hollyhock 6", HH7 is a beta with a public activation key. Recheck at review.
-- First release March 2006 comes from one Audiofanzine review.
-- Formats: standalone; whether Usine itself also runs as a plugin was not checked.
-- The site's own project photos show installations, not the interface; images come from the HH7 manual instead.
-- YouTube channel @sensomusic is the uploader of BrainModular's videos (oEmbed); not linked from the site.
-- Used by: none found. Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: "Modular software for MAC & PC. Build your own digital environment for live performances or interactive installations" (brainmodular.com)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

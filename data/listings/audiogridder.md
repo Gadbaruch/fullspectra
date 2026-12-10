@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "AudioGridder"
 slug: audiogridder
 developer: Andreas Pohl
@@ -19,9 +19,7 @@ last_update_note: "1.2.0 stable on 8 Mar 2023 (official site); first public alph
 added: 2026-12-09
 differentiators:
   - text: "Runs plug-ins on another computer on the network and streams the audio, MIDI and the plug-in's own window back into the DAW."
-    vs: &peers [apple-mainstage, arctone-studio, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, rackliv-free]
   - text: "Each instance in the DAW can connect to a different server, so one project's plug-in load can be spread over several computers."
-    vs: *peers
 keywords:
   - k: low-level
     why: "You set up servers, network buffers, channel routing and latency compensation yourself."
@@ -109,20 +107,3 @@ used_by: []
 
 ## Summary
 A free, open-source system for running audio plug-ins on another computer. A server app on one Mac or PC hosts VST and AU plug-ins; a client plug-in in your DAW sends audio and MIDI to it over the network, gets the processed audio back, and shows the remote plug-in's window or a generic editor. It handles latency compensation, sidechains, multichannel instruments and effects, and can sandbox plug-ins or chains in their own processes. It suits producers and engineers whose main computer runs out of CPU, or who want to use plug-ins from a second machine or another plug-in format.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- networked (not in the Feels list)
-
-## Missing / to check
-- Images on the official site show a 1.1-era build; current stable is 1.2.0.
-- No release since March 2023; activity on the repo after that not checked.
-- Linux server is marked experimental; exact Linux client formats not confirmed.
-- VST2 is supported on both sides but isn't an allowed format value.
-- SOS article content not read in full. Bedroom Producers Blog (7 May 2020, sponsored post) and gearnews coverage exist but titles weren't confirmed; not listed.
-- No sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Plug-in hosts: its server "hosts" VST/AU plug-ins and streams them to a client plug-in over the network. Facts from audiogridder.com (home, plugin and server pages), the GitHub repo, search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

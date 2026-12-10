@@ -1,0 +1,23 @@
+# Acoustica 8: curator notes
+
+For data/listings/acon-digital-acoustica-8.md. Never shown on the site.
+
+## Pending keywords
+- restoration / repair → function, not a Feel
+- post-production → suggest: new (use-case, probably not a Feel)
+
+## Missing / to check
+- Tag `ai`: version 8's DeNoise 3, DeHum 3 and Remix use machine learning, and Acon markets the release around it. SpectraLayers Pro (same shelf, also AI-based tools) has no `ai` tag; one of the two should be aligned.
+- Euro prices not shown on the product page (VAT included in USD prices).
+- first_release: G2 (search text) gives 2000; Acon says Acoustica "has been in continuous development for twenty-five years". Exact first version date unknown.
+- Testimonials on the product page (Brian Bracken, Mark Willsher, Alan Branch) are developer testimonials, not sourced "used by"; industry_use stays "none found".
+- Mentions read from search results; tapeop.com, soundonsound.com, musicradar.com, production-expert.com and rekkerd.org were not opened; Production Expert's feature articles left out because their titles weren't visible in search results from this session. Dates from the product page quotes (Tape Op Nov 2026, Production Expert Sept 2026) and the launch date.
+- Community: only YouTube, Facebook and Instagram are linked from acondigital.com; no forum or Discord found.
+- Linux beta page link (http) taken from the product page; not opened.
+- Equipboard: not checked.
+
+## History
+- 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio editors: Acon's FAQ says "Acoustica is our digital audio editor for recording, editing, and restoring audio". Facts from acondigital.com/products/acoustica/ (editions, prices, system requirements, FAQ) and YouTube oEmbed; release date from launch coverage in search results.
+- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

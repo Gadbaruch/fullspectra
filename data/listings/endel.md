@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Endel"
 slug: endel
 developer: Endel
@@ -20,11 +20,9 @@ last_update_note: "iOS 4.9.5, listed as 3 days old on the App Store on 7 Dec 202
 added: 2026-12-07
 differentiators:
   - text: "Adapts the soundscape in real time to time of day, weather, heart rate, movement and location."
-    vs: &peers [brain-fm, ambient-garden, bloom, trope, generative-fm, eon-jean-michel-jarre, scape, mubert, nodebeat, abundant-music, brian-eno-reflection, moodscaper]
   - text: "Runs on iPhone, iPad, Mac, Apple Watch, Apple TV, Vision Pro, Android, Windows, the web and as an Alexa skill."
-    vs: *peers
   - text: "A few classic soundscapes are free; Premium is a subscription or a $124.99 lifetime purchase, and Autoplay picks a mode for you."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Soundscapes are generated on the device and never repeat, from sound elements made by Endel's sound team."
@@ -159,26 +157,3 @@ used_by_note: "These are artist collaborations released inside Endel, not produc
 
 ## Summary
 An app that plays endless, personalised soundscapes for focus, relaxation and sleep. Endel generates the sound on your device from parts made by its sound team and adjusts it in real time to the time of day, weather, your heart rate and your movement, with a generative visual for each soundscape. There's nothing to play: you pick a mode, or let Autoplay choose. It suits people who want adaptive ambient sound in the background more than anything to compose with.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- functional / wellness / focus / sleep → suggest: new (use-case, probably not a Feel)
-- adaptive / personalized → suggest: real-time
-
-## Missing / to check
-- **Wellness framing (filed under Generative pieces as Gad asked):** Endel presents itself as a "sound wellness company" with "personalized soundscapes to help you focus, relax, and sleep. Backed by neuroscience." The App Store files it under Health & Fitness. It is a functional listening app more than a toy for play or exploration; it sits on this shelf because it is a self-playing generative system. Gad to confirm the shelf.
-- Endel's health and productivity claims (focus and sleep studies) are the developer's, not checked by us; the summary doesn't repeat them.
-- `ai` tag: Endel says its patented engine "uses AI to generate personalized soundscapes" (endel.io/about) with an "AI-powered node system" (endel.io/technology).
-- Google Play link (package com.endel.endel) comes from search results; play.google.com is blocked from this session, so it was not opened.
-- first_release: 2018 per TechCrunch and Wikipedia (search results); exact month not found.
-- Price tiers vary by region and offer; the App Store lists several 12-month prices ($34.99–$119.99). Free tier content not checked in detail.
-- Platforms: Apple Vision Pro and Apple Watch versions are in platforms_note only (no exact filter value).
-- used_by: Grimes and Richie Hawtin are sourced from Endel's own App Store description; James Blake from MusicRadar. industry_use set to "used by notable artists", not "staple", because these are paid collaborations, not tool use (judgement).
-- TechCrunch, Apple Newsroom and Music Ally mentions were seen in search results, not read.
-- Reddit not searchable from this session. Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces on Gad's instruction: endless, self-generating soundscapes ("Soundscapes are endlessly generated on the device", endel.io FAQ), though Endel frames the product as wellness
-- 2026-12-07 endel.io home, about and technology pages and the App Store page (iPhone, Mac, Apple TV) read; 2 interface images from the App Store; demos checked with YouTube oEmbed (6 verified, 1 official)
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).

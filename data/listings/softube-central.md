@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Softube Central"
 slug: softube-central
 developer: Softube
@@ -27,11 +27,8 @@ keywords:
     why: "Does one job, for one maker: getting Softube products installed and licensed."
 differentiators:
   - text: "Manages only Softube's own plug-ins and Flow subscription products, and activates them on iLok without the iLok License Manager."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, plugpane, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Shows the installed and the newest version of each Softube plug-in side by side, with Uninstall All and Update All actions."
-    vs: *peers
   - text: "Downloaded from a signed-in Softube account page rather than a public link, and needs an iLok account linked to it."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -77,32 +74,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/SoftubeStudios
-    - label: Instagram
-      url: https://www.instagram.com/softubestudios/
-    - label: Facebook
-      url: https://www.facebook.com/SoftubeStudios/
   sentiment: "Forum threads mostly discuss setup problems (helper install failures, update loops, licences landing on the computer instead of an iLok key); Softube lists the update loop and missing iLok-dongle support as known issues."
 ---
 
 ## Summary
 Softube's free app for installing and activating its plug-ins. You sign in with your Softube account, and it lists the plug-ins you own with their installed and latest versions, so you can install, update, activate or uninstall them from one window. It's for anyone who owns Softube plug-ins or a Flow subscription.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- installer / licence manager → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Research limits: Softube Central & Installers, the install support article and the known-issues page on softube.com read 2026-12-09. Softube publishes no release notes or launch date for Central itself; first_release 2020 is a guess from a Cakewalk forum thread of Dec 2020 ("Run SC to update!") seen in search results, so confidence low.
-- Known issues (Softube's page): iLok dongle activation not yet supported in Central (use iLok License Manager); "Uninstall All" has no per-product progress; no auto-deactivation on uninstall.
-- Demos: only one video found (Plugin Boutique's install walkthrough), checked with oEmbed; no official Softube video about Central. Recheck SoftubeStudios channel.
-- Mentions: no review of Central itself found. Production Expert's 2026 comparison and the KVR thread known only from search results (KVR is Cloudflare-blocked).
-- Image is a small official composite (879 × 550) cropped to the app window, so it's only 565 px wide; swap for a larger one if Softube publishes it.
-- Famous use: not applicable to an installer; none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Plugin managers: Softube calls it "the best way to install and activate your plug-ins". Facts from softube.com support pages and search results.
-- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

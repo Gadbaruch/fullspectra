@@ -1,0 +1,24 @@
+# Mervyn Warren Choir: curator notes
+
+For data/listings/spitfire-audio-mervyn-warren-choir.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/vocals-choirs → instruments/real-instruments/voices.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
+- v12 instrument: choir.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: 3 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); developer wording: “this library also includes a full Body Percussion Kit of handclaps, fingersnaps and stomps as well as vocal expressions such as whispers, inhales and exhales for added realism and emotion”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

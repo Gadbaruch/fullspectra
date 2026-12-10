@@ -1,0 +1,20 @@
+# Evoke: curator notes
+
+For data/listings/minimal-audio-evoke.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- minimal.audio blocks automated reading (403); it was read in a browser.
+- USD price not shown (€ only); $129 assumed. Check.
+- Bedroom Producers Blog coverage not reachable (security check); not used.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Pitch & vocal: a vocal resynthesis effect.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

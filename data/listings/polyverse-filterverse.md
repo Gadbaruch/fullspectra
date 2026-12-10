@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Filterverse"
 slug: polyverse-filterverse
 developer: Polyverse
-developer_note: "Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse"
 category: effects/eq-filter
 platforms: [macOS, Windows]
 platforms_note: "64-bit Windows and macOS 10.13+ (Intel and Apple Silicon)"
@@ -20,13 +19,10 @@ last_update_note: "v1.2 in July 2025; KVR lists 1.2.1 (date not found)"
 added: 2026-12-08
 differentiators:
   - text: "Three filter slots in serial or parallel, each loading one of 30+ types, from synth-style filters to combs, vowels, a reverb, a granular delay and an amp cab."
-    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, crql-anina, eventide-spliteq-2, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, minimal-audio-morph-eq, native-instruments-solid-eq, polyverse-supermodal, pulsar-audio-8200, pulsar-audio-w495, sinevibes-cluster, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, uvi-shade, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter, wavesfactory-trackspacer, filterkasten, earware]
   - text: "Eight modulators at once, including a pitch detector, MIDI/CV input and an audio-rate oscillator; modulators can modulate each other."
-    vs: *peers
   - text: "Pan, phase and mid-side controls on each filter slot."
-    vs: *peers
   - text: "Presets can be switched from MIDI notes, like keyswitches, or with MIDI CC 119."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Filters like Robo Comb, Ripples, Double-Slit, Vowel and Strings go well beyond tone shaping."
@@ -103,13 +99,6 @@ mentions:
     date: "2024-03"
     note: "Public beta news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/polyversemusic
@@ -131,24 +120,3 @@ used_by_note: "Only secondary evidence (Equipboard) so far; primary sources to c
 
 ## Summary
 A multi-filter plug-in from Polyverse with three slots that run in series or parallel, each loading one of more than 30 filter types, from saturating synth-style and clean filters to combs, vowels, phasers and a few non-filters (reverb, decimator, amp cab, granular delay). Up to eight modulators, including a sequencer, envelope follower, pitch detector, randomiser, MIDI/CV input and an audio-rate oscillator, drive any control and each other. It is aimed at producers and sound designers who want moving, rhythmic or strange filtering on synths, drums, pads and vocals.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Used by is from Equipboard only; watch Virtual Riot's video (https://www.youtube.com/watch?v=PKUcd6wvzsk) and Curbi's (https://www.youtube.com/watch?v=P502vAMrvoU) to confirm primary use. BPB says presets came from Infected Mushroom, Mr. Bill and John Lehmkuhl; preset design is not listed as use.
-- VST2 also supported. Filter count varies by source (25 at launch, 26 in SOS, 30 on the current page); preset count given as both 500+ and 1000+.
-- First release = paid public beta (Mar 2024, KVR); v1.0 Nov 2024 (SOS, Synthtopia). Date of 1.2.1 not found.
-- Images are official GUI illustrations (composites); a plain screenshot would be better.
-- No Discord, forum or subreddit link found on the developer page.
-
-## History
-- 2026-12-08 created and published by Claude from the scout queue; filed under effects/eq-filter: developer calls it "a groundbreaking audio filter plug-in" (a multi-filter effect).
-- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Berlin Strings"
 slug: orchestral-tools-berlin-strings
 developer: Orchestral Tools
@@ -22,11 +22,9 @@ last_update_note: "Sound On Sound reviewed the then-new Kontakt library in Augus
 added: 2026-12-08
 differentiators:
   - text: Five mid-sized sections (8 first violins, 6 seconds, 5 violas, 5 celli, 4 basses) recorded in their seats at Teldex, matched to the other Berlin Series libraries.
-    vs: &bs [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: Has tempo-synced runs and 'blurred' fast articulations, recorded fast and slightly out of tune for quick passages.
-    vs: *bs
   - text: Sold as a SINE edition, where single instruments and mic positions can be downloaded on their own, and as a Kontakt version.
-    vs: *bs
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Sections recorded in situ with adaptive legato and up to 24 round-robin spiccatos."
@@ -73,35 +71,8 @@ mentions:
     url: https://www.soundonsound.com/reviews/orchestral-tools-berlin-strings
     date: "2014-08"
     note: "Dave Stewart's review of the original Kontakt release, then Orchestral Tools' largest library at 254 GB."
-community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@Orchestral-Tools
 used_by: []
 ---
 
 ## Summary
 The string section of Orchestral Tools' Berlin Series: first and second violins, violas, celli and basses in mid-sized sections, recorded where they sit in the orchestra at Teldex Scoring Stage in Berlin. Legato adapts to how fast you play, long notes come with soft, immediate or accented attacks, and there are tempo-synced runs and up to 24 round-robin spiccatos. It runs in the free SINE player (a Kontakt version also exists) and suits composers writing orchestral and film music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: none. The product page shows only studio and player photos and artwork, no SINE interface (same gap as the other Orchestral Tools listings).
-- Release and update dates: SOS review (Aug 2014) and a YouTube upload age; SINE edition date not read.
-- Price: euro price read on the page; US price not seen.
-- SOS review details from search results; not read in full.
-- Used by: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; chosen over the other seed, VSL Synchron Strings Pro (both reachable). Filed under Real instruments › Strings: product page calls it "detailed and true-to-life string composition" with five "string sections". Facts from orchestraltools.com (product page, SINE and Kontakt specs, €699 price), search results (SOS review) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

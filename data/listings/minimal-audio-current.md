@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Current"
 slug: minimal-audio-current
 developer: Minimal Audio
-developer_note: "Los Angeles plugin maker behind Current, Rift and Morph EQ"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.9+ (native Apple silicon) · Windows 10+ · 64-bit · also VST2 · standalone app since version 2.4.0 · internet connection needed for activation"
@@ -20,11 +19,9 @@ last_update_note: "Version 2.4.1 is current per Minimal Audio's product page in 
 added: 2026-12-08
 differentiators:
   - text: "Two spectral wavetable oscillators, a granular engine, a time-stretching sampler and a sub oscillator, mixed in one patch with FM/AM routing between sources."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "A built-in Stream browser that adds new presets, wavetables and samples every month."
-    vs: *peers
   - text: "A Play view with two XY pads and four macros over each preset, and an effects rack built from Minimal Audio's own effect plugins."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "A granular engine and nine modulators keep sounds moving over time."
@@ -128,41 +125,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@MinimalAudio
-    - label: Instagram
-      url: https://www.instagram.com/minimal.audio/
-    - label: Facebook
-      url: https://www.facebook.com/minimalaudioco
-    - label: X
-      url: https://x.com/Minimal_Audio
 used_by: []
 ---
 
 ## Summary
 A software synth that layers two wavetable oscillators with spectral warping, a granular engine, a time-stretching sampler and a sub oscillator, shaped by two morphing filters, nine modulators and a rack of effects. A Play view puts each preset under two XY pads and four macros, and a built-in Stream browser pulls in new presets, wavetables and samples each month. For electronic producers who want one instrument for basses, leads, pads and textures, from preset tweaking to deep sound design.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- hybrid (wavetable, granular and sampler engines in one synth; not on the Feels list)
-- granular (suggest mapping to evolving)
-
-## Missing / to check
-- minimal.audio sits behind a Cloudflare bot check (403 to our fetcher); product facts (list price $199, version 2.4.1, standalone app in 2.4.0, All Access $15/month and 14 months to own, 7-day trial, manual URL, social links, "wavetable synthesis & sound design platform" description) were read from the Wayback Machine copy of the official product page dated 18 Nov 2026. The marketing copy on that page renders via script and wasn't readable; feature details come from Sound On Sound, MusicRadar, CDM and Rekkerd. The Play view image downloaded directly from minimal.audio's asset path.
-- System requirements and formats (macOS 10.9+, Windows 10+, AAX/AU/VST2/VST3) are from Plugin Boutique and Sound On Sound, not read on the developer's page.
-- Euro price not read on the developer's page (CDM and MusicRadar quote €199).
-- last_update: the 2.4.1 release date wasn't found.
-- The Plugin Boutique effects-view image shows the 2.x interface (Wave Shifter) but may predate 2.4.
-- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Attack, Mix and Equipboard (the Current 2.0 item page names no artists); none found.
-- Reddit, Instagram, TikTok: not searched in depth this run.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Wavetable: Minimal Audio's product page describes it as "a powerful wavetable synthesis & sound design platform", and Attack Magazine reviewed it as a wavetable soft synth (Sound On Sound calls it an über-synth with wavetable, granular and sampler sources, so Hybrid synth would be the alternative if such a shelf existed).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

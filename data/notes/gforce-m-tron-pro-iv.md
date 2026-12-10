@@ -1,0 +1,14 @@
+# M-Tron Pro IV: curator notes
+
+For data/listings/gforce-m-tron-pro-iv.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price in USD assumed from the € figure.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: a tape-replay keyboard instrument (same shelf as M-Tron MkII).
+- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

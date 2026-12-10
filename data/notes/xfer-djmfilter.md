@@ -1,0 +1,28 @@
+# DJMFilter: curator notes
+
+For data/listings/xfer-djmfilter.md. Never shown on the site.
+
+## Pending keywords
+- minimal and lightweight are Utilities/Workstations feels; suggest allowing them in Effects.
+
+## Missing / to check
+- First release and last update unknown; "2016" is the age of the earliest KVR forum threads seen in search (not read). Low confidence: please confirm or reject.
+- Images: the interface graphic from the official installer (no screenshot or manual published).
+- No reviews or mentions found.
+- The freeware page spells it "DFMFilter" in one line; product is DJMFilter.
+- Consider whether a one-knob freebie this thin is worth listing.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under EQ & filter: it is a DJ-style HP/LP filter.
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image added from the official installer's interface graphics
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-8200); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-spliteq-2); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiator reworded after new shelf peers (crql-anina): "The only free plugin on this shelf" is no longer true (CRQL ANINA is also free); now "One of two free plugins on this shelf". Others still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

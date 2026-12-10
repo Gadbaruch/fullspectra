@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MT Power DrumKit 2"
 slug: manda-audio-mt-power-drumkit-2
 developer: Manda Audio
@@ -21,11 +21,9 @@ last_update_note: "v2.1.5.1, 23 Jul 2026 (powerdrumkit.com version history, Mac 
 added: 2026-12-07
 differentiators:
   - text: "The only drum kit on this shelf with a Linux build (native VST3), alongside Windows and macOS."
-    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "Free in full: a donation only removes the start screen shown by the free version."
-    vs: *peers
   - text: "A single rock-leaning kit whose samples come pre-processed with compression and EQ, rather than a library of kits to choose from."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Manda Audio calls it 'an acoustic, realistic drum kit', sampled from grooves played by a studio drummer."
@@ -121,22 +119,3 @@ used_by_note: "No sourced use found (searched 7 Dec 2026). Equipboard lists it f
 
 ## Summary
 A free acoustic drum plugin with one rock-leaning kit whose samples come pre-processed with compression and EQ so they sit in a pop, rock or metal mix straight away. It includes thousands of grooves and fills you chain in a built-in composer and drag into your DAW, a mixer with a compressor per channel, multiple outputs and e-drum support. It runs on Windows, Mac and Linux. It suits beginners and home producers who need believable drums for free.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- pre-processed / mix-ready → not on the Feels list
-
-## Missing / to check
-- First release: "January 2012, priced at $39" comes from a search-result summary (source page not read; Bedroom Producers Blog and rekkerd.org return 403 to this session). Confidence low. It went free around Oct 2014 (BPB URL date).
-- Mentions: both seen only as search results (pages return 403); rekkerd.org date unknown. MusicTech and Production Expert coverage seen in search only (hosts not reachable).
-- No official YouTube channel found; the site's own feature video ID wasn't in the page HTML (loaded by script).
-- Version history is per OS and format; the 23 Jul 2026 date is from the Mac VST3 list. v2.1.5.3 on the download page has no date.
-- AU and AAX: AU on Mac; AAX on Mac and Windows; Linux is VST3 only.
-- Reddit: not searchable from this session.
-- Filed in Drum kits (sampled acoustic kit). `instrument: [percussion]` set as a judgement call.
-- Conflict of interest: none found.
-
-## History
-- 2026-12-07 created and published by agent, requested by Gad (batch 3, thin shelves). Filed under Drum kits: Manda Audio calls it "a free drum sampler offering the powerful, high-quality sounds of an acoustic, realistic drum kit". Facts from powerdrumkit.com (features, download, donate, version history, legal notice) and YouTube oEmbed for every demo; images checked visually.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.

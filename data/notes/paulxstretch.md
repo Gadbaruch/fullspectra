@@ -1,0 +1,23 @@
+# PaulXStretch: curator notes
+
+For data/listings/paulxstretch.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Feels list)
+
+## Missing / to check
+- Bonobo (Migration, 2017) used PaulStretch, the original standalone app, before this plugin existed (Feb 2018), so he is not listed under Used by. Other interviews found (Ash Walker, Halina Rice, Oliver Patrice Weder, Piers Baron, Christina Vantzou, Sub Focus; Noisia and Mr. Bill per Equipboard) name "PaulStretch" without saying which version; not read or not attributable to PaulXStretch.
+- Tutara Peak is a lesser-known producer; whether one interview counts as 'used by notable artists' is a curator call. His quote names PaulStretch but says "plugin form" and "Ratio pitchshifting", which matches PaulXStretch's Ratios stage.
+- The developer page's FEATURES block repeats SonoBus copy (multi-user networking, Opus codec); ignored. Its X and Facebook links point to Sonosaurus's other apps, so no official channels are listed.
+- Licence: GPLv3 source per the developer page; the README says the AAX and App Store builds use JUCE's commercial licence and no FFTW.
+- No release since 2022; the GitHub repo was last pushed 2022-11-28.
+- Reddit not searched (not reachable from the search tool).
+
+## History
+- 2026-12-08 created and published by agent (Claude) as a test run of the v13 listing skill, requested by Gad; filed under effects/spectral-granular: the developer calls it extreme time-stretching built on spectral (FFT) processing, and KVR lists it as a "Spectral Timestretch Looper Plugin". Differentiators checked against all 9 other live listings on the shelf.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiator reworded after new shelf peers (crql-locd, crql-resynth): "The only free, open-source tool on this shelf, and the only one that also runs on Linux and iPhone or iPad" is no longer true (CRQL LOCD is also free; CRQL RESYNTH and LOCD also run on Linux); now "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad". Others still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

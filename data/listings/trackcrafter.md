@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "TrackCrafter"
 slug: trackcrafter
 developer: Face One Productions
@@ -28,11 +28,8 @@ keywords:
     why: "A small Windows app with a 4 GB RAM minimum and everything built in."
 differentiators:
   - text: "Opens on a Hardware page: an on-screen keyboard and 16-pad station with MIDI auto-detect, manual mapping and controller calibration."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, tracktion-waveform, universal-audio-luna]
   - text: "A built-in player auditions MP3 and WAV files and imports a whole file or just a selected section to slice onto the pads."
-    vs: *peers
   - text: "A $3.99 Windows app with built-in synths, drum machines and effects; the Steam page mentions no plug-in hosting."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -82,21 +79,3 @@ used_by: []
 
 ## Summary
 A compact music-making workspace for Windows that brings instruments, sampling, recording and mixing into one window. You play built-in synths and drum machines from an on-screen keyboard and pads, your computer keyboard or a MIDI controller, build patterns and arrange them into a song, chop MP3 or WAV samples onto pads, record audio, balance tracks with effects and export the mix as WAV. It's for beginners and hobbyists who want to get from an idea to a finished track cheaply.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Shelf: the developer describes "one music-making workspace" that takes "an idea through to a finished track" (instruments, recording, sampling, mixing, arrangement), so Full DAWs. Alternative: Grooveboxes (pads and patterns lead the interface) or New & experimental.
-- No developer website found (Steam lists none; searches for "TrackCrafter" "Face One" find only Steam). `url` is the Steam page.
-- Plug-in hosting not mentioned on Steam; check the app.
-- Demos: Steam hosts an "Announcement Trailer", but no YouTube copy was found.
-- Discord invite URL not found; the button is inside the app.
-- Reddit, Equipboard and outlet search returned nothing. Used by: none found; not expected.
-- Reality confidence medium: released and on sale on Steam, but no developer site and no independent coverage.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: Steam describes it as bringing "instruments, recording, sampling, and mixing into one music-making workspace". Facts from the Steam store API and page; images are Steam screenshots 1, 4, 5 and 2.
-- 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).

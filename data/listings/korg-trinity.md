@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "TRINITY"
 slug: korg-trinity
 developer: KORG
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "KORG's own recreation of its 1995 TRINITY workstation (ACCESS engine), supervised by the original developers."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, future-audio-workshop-sublab, kilohearts-phase-plant, korg-m1, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, native-instruments-form, roland-d-50, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Includes all four original expansion libraries and the TR-Rack sounds: over 2,000 programs and combinations."
-    vs: *peers
   - text: "Eight-part multitimbral with eight insert and two master effects, modelled D/A converters, and an EASY mode."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Model of a 1995 KORG workstation."
@@ -76,35 +74,9 @@ mentions:
     date: "2025-10"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 KORG's software recreation of the TRINITY, its 1995 workstation with a touchscreen and hi-fi 48 kHz PCM sound that led to the TRITON, OASYS and KRONOS. The ACCESS engine and the hardware's D/A converters are modelled under the original developers' supervision, and all four expansion libraries plus the TR-Rack sounds are included: over 2,000 programs and combinations.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD price ($149) from launch press coverage; check KORG's store.
-- MusicRadar headline shortened (the full headline opens with a quote).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: a PCM workstation (same shelf as the KORG M1).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

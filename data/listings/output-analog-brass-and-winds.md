@@ -3,10 +3,8 @@ schema_version: 12
 name: "Analog Brass & Winds"
 slug: output-analog-brass-and-winds
 developer: Output
-developer_note: "Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments"
 category: instruments/hybrid
 platforms: [macOS, Windows]
-platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 199
 price_eur: 199
@@ -87,45 +85,8 @@ mentions:
     url: https://musictech.com/news/output-release-analog-brass-winds/
     date: "2018-02"
     note: "Launch news: 500+ presets, 28 GB library."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.output.com/en/
-      note: "Output Help Center: manuals, system requirements, FAQ"
-    - type: Discord
-      status: none-found
-      note: "No Discord or forum link on output.com or the Help Center (7 Dec 2026)"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/outputsounds
-    - label: Instagram
-      url: https://www.instagram.com/output
-    - label: TikTok
-      url: https://www.tiktok.com/@output
-    - label: X
-      url: https://x.com/output
-    - label: Facebook
-      url: https://www.facebook.com/output
 used_by: []
 ---
 
 ## Summary
 A Kontakt instrument that fuses an 18-piece brass section, an 18-piece wind section and soloists (recorded in Budapest) with synths chosen for brassy, breathy tones and unusual sources. Same engine as Analog Strings: two layers, tape loopers, arps, Flux sequencing and four macros. For composers and producers after big braams, synth brass and airy textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Category: brass and winds plus synths; filed under Hybrid like Arturia Augmented BRASS/WOODWINDS. Orchestral is the alternative.
-- SOS review summary not read in full (page reachable; date from magazine issue).
-- Last update: no dated changelog for Output's Kontakt engines; year shown is the original release.
-- Formats are those of the free Kontakt Player host (VST3, AU, AAX, standalone); the library itself is not a separate plugin.
-- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('supercharging orchestral sounds with legendary synths'); same precedent as Arturia Augmented BRASS
-- 2026-12-07 approved by Gad ("approve the Output listings")
-- 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead

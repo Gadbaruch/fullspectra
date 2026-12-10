@@ -1,0 +1,24 @@
+# Numerology: curator notes
+
+For data/listings/five12-numerology.md. Never shown on the site.
+
+## Pending keywords
+- step-sequencer (not in the Feels list)
+
+## Missing / to check
+- First release year: 2008 is from search results (Synthtopia coverage of an early version); not confirmed on the official site.
+- Date of the current build (4.4 build 228; the home page says 223) not shown.
+- Numerology 5 is "in progress" with no date.
+- VST2 plug-in mode isn't an allowed format value; formats list Standalone and AU (AU MIDI effect in Logic).
+- Which features are Pro-only: only partly listed (OSC, multiple outputs, delay compensation).
+- Rekkerd and Synthtopia coverage seen in search but not confirmed; not used.
+- No sourced famous use found.
+
+## History
+- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › New & experimental: Five12 describes it as "a Step Sequencer… many step sequencers… modular but structured", between a DAW and a modular environment. Facts from five12.com (product page, prices, requirements), search results (KVR, CDM, MusicRadar) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

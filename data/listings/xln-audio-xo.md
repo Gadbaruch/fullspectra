@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "XO"
 slug: xln-audio-xo
 developer: XLN Audio
@@ -19,11 +19,9 @@ last_update_note: "1.8.10 on 7 Aug 2026 (XLN release notes)."
 added: 2026-12-08
 differentiators:
   - text: Scans all your drum samples and lays them out on a map by sound similarity, so you browse by clicking near a sound you like.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: Its sequencer shapes a beat's feel with an Accentuator, groove templates and Nudge timing controls.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: Comes with 8,700+ one-shots and 240+ beat presets, and exports beats as audio stems or MIDI.
-    vs: [decomposer-sitala, native-instruments-battery, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Samples appear as dots on a coloured map grouped by how they sound."
@@ -103,22 +101,3 @@ used_by_note: "Quotes from Mike Dean, Charlie Puth, T-Minus, Kenny Beats, Andrew
 
 ## Summary
 A drum sampler and beat maker that scans every drum sample on your computer and places them on a map by how they sound, so similar kicks, snares and hats sit together. You build beats in an eight-lane sequencer, try neighbouring sounds on the map, and shape the groove with accents and swing, then export audio or MIDI. It suits beatmakers and producers with large sample folders who want to find and try sounds fast.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-none
-
-## Missing / to check
-- First release 9 Apr 2019 is from search results (Gearnews, KVR news); MusicRadar's review is from July 2019.
-- Attack Magazine's review exists (search result) but the site isn't reachable; not added.
-- Used by: artist quotes on the product page only; nothing independent sourced.
-- Community: no official forum or Discord found.
-
-## History
-- 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 official images
-- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

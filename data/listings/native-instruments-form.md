@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FORM"
 slug: native-instruments-form
 developer: Native Instruments
@@ -20,13 +20,10 @@ last_update_note: "Version 1.1 (new features and presets) Mar 2017 (Synthtopia, 
 added: 2026-12-08
 differentiators:
   - text: "Uses any dropped-in sample as its oscillator, scanned at a speed and direction you set."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, kilohearts-phase-plant, korg-m1, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, roland-d-50, korg-trinity, future-audio-workshop-sublab, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Motion curves redraw how playback moves through the sample, from presets or a curve editor."
-    vs: *peers
   - text: "Pitch and formant are set apart from playback speed, with an added additive oscillator, wave deformation and FM."
-    vs: *peers
   - text: "Performance slots store parameter snapshots for any sample; Multi mode plays several across voices."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Scanning playback keeps samples moving."
@@ -96,25 +93,3 @@ used_by: []
 
 ## Summary
 A sample-based synth from Native Instruments that uses any sample as its oscillator. You set how playback scans through the sample and redraw its motion with curves, while pitch and formant stay independent of speed. An additive oscillator, wave deformation, FM, a filter, modulation and effects shape the result. Performance snapshots apply to any sample. Runs in the free Reaktor Player.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- native-instruments.com was read in a browser; NI's site rate-limits automated reads.
-- Formats are those of the Reaktor Player host (Standalone, VST3, AU, AAX).
-- No official demo video confirmed on the page; add one.
-- Number of sounds: page says 400+ presets in one place and 200+ in the specs.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: it turns samples into synth oscillators.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

@@ -1,0 +1,18 @@
+# Overtone: curator notes
+
+For data/listings/overtone.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Image is the logo (code-tool exception): the official site's other images are performance photos, not the tool. No official editor screenshot found.
+- Activity is slow: last release Nov 2024, last commit Oct 2025. Still usable; check again at next refresh.
+- CDM article date not captured (2013–2014 era).
+- Recent independent mentions: none found; YouTube demos are mostly 2014–2019 talks.
+
+## History
+- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "Collaborative Programmable Music"; the site and CDM present it as a live-coding toolkit.
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Incredibox"
 slug: so-far-so-good-incredibox
 developer: So Far So Good
@@ -22,13 +22,9 @@ last_update_note: "iOS app 2.2.4 (10 Dec 2025, bug fixes); 2.2.3 (Nov 2025) refr
 added: 2026-12-09
 differentiators:
   - text: "Builds a song by dragging sound icons onto seven beatboxer characters, each looping one a cappella part: beats, effects, melodies or voices."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano, audiosurf-2, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Nine versions, each a different musical style; finding the right sound combinations unlocks animated bonus clips."
-    vs: *peers
   - text: "One version is free in the browser; a one-time $4.99 app adds every version, fan-made Incredimods, MP3 export and no ads."
-    vs: *peers
   - text: "Mixes can be shared by link and voted onto a public Top 50 chart."
-    vs: *peers
 keywords:
   - k: playful
     why: "A music game built around a crew of cartoon beatboxers."
@@ -150,36 +146,3 @@ used_by: []
 
 ## Summary
 A music game from the French studio So Far So Good: drag sound icons onto a row of cartoon beatboxers and each one starts looping a beat, effect, melody or voice part, so a song builds up as you dress the crew. Each of the nine versions is a different style with its own sounds and unlockable animated bonuses, and mixes can be recorded, shared and voted onto a Top 50. One version plays free in the browser; the paid app has them all. Made for kids, classrooms and anyone who wants to play with music without any experience.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Keywords
-- playful — a music game with a crew of beatboxers
-- loop-based — each character loops one part
-- educational — schools edition; AASL Best App for Teaching & Learning 2018
-- audiovisual — outfits change with sounds; animated bonus clips
-- social — share links and the Top 50 chart
-
-## Pending keywords
-(none: all from the Feels list)
-
-## Used by
-- none found. The M&M's "Bite-Size Beats" ad campaign (2017, with Jessie J) and AXE "Mix For Peace" (2014) were brand partnerships per Wikipedia, not sourced artist use; not listed.
-
-## Missing / to check
-- Reddit sentiment not checked: reddit.com isn't reachable with our research tools. r/Incredibox may exist; unverified.
-- Google Play page didn't load for fact-checking; Android price $4.99 comes from the developer's press page.
-- Euro price: €4.99 seen on Steam; App Store / Play euro prices not checked.
-- Which version the free web demo currently plays wasn't stated on the demo page (FAQ: "the latest version" on the website; press page: one version free).
-- No Sound On Sound, MusicRadar, MusicTech, Synthtopia, CDM, Gearnews or KVR coverage found in targeted searches; mentions are from general press.
-- Famous use: targeted searches (Sound On Sound, MusicRadar, MusicTech, Gearnews, Synthtopia, CDM, KVR) returned nothing; none found.
-- Steam lists an "Incredibox Tracks" DLC (€3.99); what it adds wasn't checked.
-
-## History
-- 2026-12-09 created and published by agent loop (listings run)
-- 2026-12-09 filed under Toys › Music games: Steam describes it as "a music game", the press page as "part game, part tool"; built for play, not finished tracks.
-- 2026-12-09 Music games shelf was empty, so differentiators were compared with the closest shelf, Toys › Musical toys (ableton-learning-music, ableton-learning-synths, chrome-music-lab, paintiano).
-- 2026-12-09 images: two V9 screenshots from the official press kit, which allows reuse with credit.
-- 2026-12-09 differentiators re-checked against new shelf peers `audiosurf-2`, `fract-osc`, `maestro`, `melodics`, `oddada`, `osu`, `rhythm-doctor`, `rocksmith-plus`, `rytmos`, `trombone-champ`, `yousician` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

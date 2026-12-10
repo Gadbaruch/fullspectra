@@ -1,0 +1,27 @@
+# Battalion: curator notes
+
+For data/listings/unfiltered-audio-battalion.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Placement: drum-synths; workstations/grooveboxes is an alternative because of the sequencer.
+- Which Plugin Alliance subscription tiers include this plug-in was not checked.
+- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
+- 2026-12-07 filed under instruments/drums-percussion/drum-synths: drums generated from synthesis (plus samples)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

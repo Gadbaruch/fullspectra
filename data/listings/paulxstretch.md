@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PaulXStretch"
 slug: paulxstretch
 developer: Sonosaurus
@@ -22,11 +22,9 @@ last_update_note: "Desktop v1.6.0 (2022-06-16, developer changelog and GitHub re
 added: 2026-12-08
 differentiators:
   - text: "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, minimal-audio-lucid, output-portal, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Built for extreme time-stretching: a few seconds of loaded or captured audio can become hours of slowly shifting sound."
-    vs: *peers
   - text: "After the stretch, a chain of spectral stages (harmonics, tonal vs noise, frequency and pitch shift, a pitch-ratio mixer, filters) reshapes the result."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Smears any source into long, slowly changing textures."
@@ -133,25 +131,3 @@ used_by:
 
 ## Summary
 A free, open-source time-stretcher for extreme stretching. Load a file or capture incoming audio, pick a range, and it stretches it many times over, then a chain of spectral stages reshapes the result. It runs as a standalone app or a plugin on desktop and iPhone or iPad. For ambient musicians and sound designers making drones, pads and long textures from any source.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Feels list)
-
-## Missing / to check
-- Bonobo (Migration, 2017) used PaulStretch, the original standalone app, before this plugin existed (Feb 2018), so he is not listed under Used by. Other interviews found (Ash Walker, Halina Rice, Oliver Patrice Weder, Piers Baron, Christina Vantzou, Sub Focus; Noisia and Mr. Bill per Equipboard) name "PaulStretch" without saying which version; not read or not attributable to PaulXStretch.
-- Tutara Peak is a lesser-known producer; whether one interview counts as 'used by notable artists' is a curator call. His quote names PaulStretch but says "plugin form" and "Ratio pitchshifting", which matches PaulXStretch's Ratios stage.
-- The developer page's FEATURES block repeats SonoBus copy (multi-user networking, Opus codec); ignored. Its X and Facebook links point to Sonosaurus's other apps, so no official channels are listed.
-- Licence: GPLv3 source per the developer page; the README says the AAX and App Store builds use JUCE's commercial licence and no FFTW.
-- No release since 2022; the GitHub repo was last pushed 2022-11-28.
-- Reddit not searched (not reachable from the search tool).
-
-## History
-- 2026-12-08 created and published by agent (Claude) as a test run of the v13 listing skill, requested by Gad; filed under effects/spectral-granular: the developer calls it extreme time-stretching built on spectral (FFT) processing, and KVR lists it as a "Spectral Timestretch Looper Plugin". Differentiators checked against all 9 other live listings on the shelf.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-lucid); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (zplane-peel); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiator reworded after new shelf peers (crql-locd, crql-resynth): "The only free, open-source tool on this shelf, and the only one that also runs on Linux and iPhone or iPad" is no longer true (CRQL LOCD is also free; CRQL RESYNTH and LOCD also run on Linux); now "The only open-source tool on this shelf, and the only one that runs on both Linux and iPhone or iPad". Others still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

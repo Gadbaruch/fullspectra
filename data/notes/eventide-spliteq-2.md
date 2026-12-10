@@ -1,0 +1,25 @@
+# SplitEQ 2: curator notes
+
+For data/listings/eventide-spliteq-2.md. Never shown on the site.
+
+## Pending keywords
+- transient-shaping (not on the feels list; central to the product)
+
+## Missing / to check
+- Version: Eventide sells SplitEQ 2 as its own product (separate page, separate KVR entry, crossgrade price), so this is a new listing; the original SplitEQ page (2021, 8-band, no dynamics) still exists with a "new version available" banner but no price or buy button. No separate listing for version 1.
+- Price: $199 list; $99 intro until 3 January 2027 (not used). Euro price not shown. Upgrade price for SplitEQ 1 owners: YouTube comments mention $79; not confirmed on Eventide's site.
+- Band count: Eventide says six dynamic bands; Sound On Sound and KVR mention panning on eight bands. Exact total band count not confirmed, so differentiators avoid it.
+- No CLAP or standalone mentioned on Eventide's page.
+- Famous use: quick search only, none found.
+- Reviews of version 2 (Sound On Sound, MusicRadar) not found yet; both reviewed the original SplitEQ.
+- Reddit, Instagram and TikTok not checked.
+
+## History
+- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under EQ & filter: Eventide describes it as a transient and tonal dynamic EQ for mixing and mastering.
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

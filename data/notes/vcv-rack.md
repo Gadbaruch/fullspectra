@@ -1,0 +1,24 @@
+# VCV Rack 2: curator notes
+
+For data/listings/vcv-rack.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Feels list)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching: VCV calls it a "virtual modular platform" and the brief names VCV Rack as a visual patcher for this shelf.
+- First release: a 2018 review (RA) says it came out "this past September" (2017); exact day not confirmed.
+- Licence: Wikipedia says GPL-3.0 plus proprietary graphics; GitHub's licence field is "NOASSERTION". Check LICENSE.md before showing a licence.
+- VCV+ price "from $19/month" taken from the Rack page text; not checked in the shop.
+- Formats: Pro also has VST2 (not a site filter value).
+- Reddit (r/vcvrack) and Equipboard not checked. Instagram/TikTok: official Instagram only.
+- Used by: Lars Huismann's notability is modest; keep or drop at review.
+- Single-host add-ons (VCV Library modules, VCV Host) are linked, not listed.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: "the virtual modular platform based on Eurorack synthesizers" (vcvrack.com/Rack); brief names VCV Rack as a visual patcher for this shelf
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

@@ -1,0 +1,19 @@
+# Halogen FM: curator notes
+
+For data/listings/gforce-halogen-fm.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price not shown on GForce's store (€ only); $119.99 assumed. Check.
+- The Japanese FM synth it is modelled on is not named by GForce.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under FM & additive: a four-operator FM synth.
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

@@ -1,0 +1,26 @@
+# MicroShift: curator notes
+
+For data/listings/soundtoys-microshift.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Shelf: Stereo & imaging. Soundtoys describes it as a "classic stereo widening trick" (pitch shift plus delay). Modulation was the fallback before the shelf existed.
+- Stu White's use is of Little MicroShift (included).
+- Release date: KVR news "SoundToys releases MicroShift", 19 Feb 2014 (Little MicroShift came first, in 2013, per search summary).
+- No euro price: soundtoys.com lists dollars only.
+- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
+- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
+- 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Make It Wide: classic stereo widening trick")
+- 2026-12-07 approved by Gad
+- 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

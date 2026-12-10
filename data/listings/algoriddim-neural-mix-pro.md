@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Neural Mix Pro"
 slug: algoriddim-neural-mix-pro
 developer: Algoriddim
@@ -30,13 +30,9 @@ keywords:
     why: "Shows each stem as its own frequency-coloured waveform, side by side."
 differentiators:
   - text: "A DJ-style player as well as a splitter: it changes tempo (up to ±75%) and key (±1 octave) while you mute or solo stems live."
-    vs: &peers [acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, zplane-peel-stems]
   - text: "Its Loop Editor exports beat-matched loops of vocals, percussion or harmony, with an optional target BPM and key."
-    vs: *peers
   - text: "Can quantise songs with drifting tempo to a fixed BPM on export, and batch-export whole playlists or folders."
-    vs: *peers
   - text: "Mac only and runs locally, with a free download and a one-time $49.99 unlock in the App Store."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -130,20 +126,3 @@ community:
 
 ## Summary
 A Mac music player and editor that splits songs into stems with machine learning. You load a track from Music or Finder, and it separates vocals, harmonic parts, bass and drums in real time, so you can mute or solo them, loop sections and change tempo or key, then export acapellas, instrumentals, single stems or loops as WAV or AAC. It's for DJs, producers and musicians who sample, remix or play along with songs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- stems / source separation → suggest: new (function; not a Feel)
-
-## Missing / to check
-- Research limits: algoriddim.com product, release notes and about pages and the US Mac App Store page read 2026-12-09. cdn.algoriddim.com (product-page images) is not reachable, so images come from the App Store.
-- Images: the App Store screenshots may show the version 1 interface (they aren't dated); recheck against 2.x when possible.
-- No update since 2.0.2 (Aug 2024); the App Store copyright reads 2020–2024. Still sold and linked from algoriddim.com.
-- 4-stem mode (vocals, harmonic, bass, drums) arrived in 1.1 (Jul 2021); the App Store description still lists the three-way vocals/harmonic/drums split in places.
-- YouTube channel URL is the oEmbed author URL for the official video ("djay: The #1 DJ App").
-- Famous use: the App Store page quotes DJ Jazzy Jeff, Pete Rock, Bernard "Harv" Harvey and Steffen Harning of Milk & Sugar; these are developer testimonials, not independent sources, so used_by and industry_use stay empty. A dedicated search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op) found nothing independent.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Stem separation: Algoriddim's page is headed "Music Source Separation: Extract beats, instruments, and vocals of any song". Facts from algoriddim.com and the Mac App Store.

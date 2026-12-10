@@ -1,0 +1,24 @@
+# Stargate DAW: curator notes
+
+For data/listings/stargate-daw.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Release dates: github.com not reachable here; 24.02.2 date (29 Jan 2024) and first appearance (late 2021 forum/KVR posts) come from search results. Whether development continues past early 2024 is unclear (main branch shows 24.07.1).
+- Developer name: the project has no company name; "Stargate DAW" used, as on KVR. The author's name wasn't confirmed.
+- Demos: no YouTube video found in search; none added. Screenshots may be from 2023 builds (one shows a Jan 21 date).
+- Mentions: titles from search results; pages not read in full.
+- Filing: a full DAW, filed under New & experimental (as requested) for its no-plugin, low-hardware design rather than under general DAWs.
+
+## History
+- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Facts from the GitHub README, docs/project_design_principles.md and src/meta.json (via raw.githubusercontent.com), and release facts via search results.
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

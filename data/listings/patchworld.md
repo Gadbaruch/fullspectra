@@ -22,11 +22,9 @@ last_update_note: Pico store v77.4.4 (2 Nov 2026); Meta Quest store shows v77.6.
 added: 2026-12-06
 differentiators:
   - text: The only patching environment on this shelf you play in VR, building with your hands in 3D space instead of on a screen.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: Built for multiplayer, so several people can patch and jam in the same world at the same time.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: A patch can be a whole world, with physics, games and reactive visuals alongside the sound.
-    vs: [audulus, bespoke-synth, cardinal, cycling-74-max, cherry-audio-voltage-modular, mirack, native-instruments-reaktor, plogue-bidule, pure-data, plugdata, usine-hollyhock, vcv-rack, symbolic-sound-kyma, sigilgraph, neon-patcher, silicon-droid-hexen]
+peers_checked: 2026-12-09
 tags: [funky-design]
 keywords:
   - k: modular
@@ -129,33 +127,3 @@ featured: true
 
 ## Summary
 A VR-first, no-code modular environment where you build instruments, loop and perform music, and make reactive audiovisual worlds, alone or with others in multiplayer. It connects out to Ableton Live, MIDI, OSC and Ableton Link. It's for experimental producers, live A/V performers, educators and anyone curious about music in VR or mixed reality.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(no master keyword list yet; approved together with the listing, to be added to the master list when it's created)
-- modular, collaborative (synonyms: multiplayer, social), immersive (synonyms: spatial, VR), audiovisual, playful
-
-## Missing / to check (open after approval)
-- Desktop mode: which OS?
-- Exact Steam Early Access date and current version.
-- Demo videos (official + independent).
-- PatchWorld Wiki: store pages mention it; find its URL.
-- Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
-- Images: three Steam store screenshots; the PatchXR press kit could replace them.
-
-## History
-- 2026-12-06 draft created by agent from a request by Gad
-- 2026-12-06 approved by Gad; difficulty field added (intermediate)
-- 2026-12-06 schema v3 rename applied early (mechanical): category "DAWs & Environments" → "Workstations". schema_version stays 1 until v2 steps 3–5 are done.
-- 2026-12-06 schema v5 check: not a Code item, no change.
-- 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site and store pages.
-- 2026-12-06 schema v7 check: not in Instruments, no change.
-- 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/modular-patching; disclosure line made public (conflict: Gad is credited as a major contributor, xrmust.com). schema_version stays 1 until v2 steps 3–5 are done.
-- 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
-- 2026-12-07 images added from the Steam store page
-- 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every modular-patching listing; the comparison sentence moved out of the Summary. schema_version stays 1 until v2 steps 3–5 are done.
-- 2026-12-09 also shown on Toys › VR & XR worlds (Gad), first there by rank 1; home stays Modular patching.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-10 audit: re-verified against patchxr.com, Steam, Meta Quest and Pico stores; last update 2026-04 → 2026-11 (Pico v77.4.4, 2 Nov 2026); added price_eur 29.99 (Meta and Pico stores); desktop mode is beta on Windows 10; Meta Quest link updated to its new address; $29.99 on Steam unchanged (Claude)

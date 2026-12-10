@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "openSMILE"
 slug: opensmile
 developer: audEERING
@@ -21,13 +21,10 @@ last_update_note: "openSMILE 3.0.2 (19 Oct 2023) added macOS ARM and ARM Linux b
 added: 2026-12-08
 differentiators:
   - text: "Its licence forbids use in any commercial product; audEERING sells a separate commercial licence."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Built for speech and emotion research as much as music, with standard feature sets such as eGeMAPS and ComParE alongside chroma and other music features."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Extracts features incrementally as audio arrives, from a live input through PortAudio, as well as in batch over large data sets."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Configured with text files that chain components, run from the SMILExtract command line or a C API with Python, .NET, Android and iOS wrappers."
-    vs: [aubio, crepe, essentia, librosa, madmom, music21, pedalboard, pretty-midi, pyo, tonal, torchaudio]
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Exposes spectra, windowed frames and other intermediate data, written in C++ with a C API."
@@ -94,22 +91,3 @@ used_by: []
 
 ## Summary
 A C++ toolkit for extracting features from audio, such as pitch, loudness, MFCCs, chroma and voice-quality measures, for signal processing and machine learning. You chain components in a configuration file and run it on files or live input from the command line, or call it from C, Python and other languages. It's for researchers and developers working on speech, emotion and music analysis; the open-source version can't be used in commercial products.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- feature extraction → suggest: new (function, probably not a Feel)
-- emotion recognition → suggest: new (function)
-
-## Missing / to check
-- Chosen over the Vamp plugin SDK (Gad, 8 Dec 2026), with the non-commercial licence shown prominently (`licence`, price_note, first differentiator).
-- price_model is `free` rather than `open-source`: the code is public but the licence bars commercial use, which isn't an open-source licence (Wikipedia calls it source-available).
-- Music focus: the docs name chord recognition, beat tracking and onset detection, and the name means "Speech and Music Interpretation by Large-space Extraction", but most current use is in speech and emotion. Kept on this shelf by its own description.
-- Images: no interface. The official logo in the repo is an SVG and wasn't converted (SVG rendering not allowed in this session); images left empty until a PNG logo or official screenshot is found.
-- The homepage opensmile.audeering.com doesn't answer; GitHub releases page not reachable (dates from CHANGELOG.md on raw.githubusercontent.com).
-- Only two demo videos found, both third-party tutorials leaning on speech features; no official videos found.
-- Famous use: none found (research citations aren't "used by").
-
-## History
-- 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Audio & analysis libraries: the README calls it "a complete and open-source toolkit for audio analysis, processing and classification especially targeted at speech and music applications". Facts from the GitHub README, LICENSE and CHANGELOG (raw.githubusercontent.com), the docs (audeering.github.io/opensmile) and the opensmile-python changelog; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

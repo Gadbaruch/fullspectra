@@ -1,0 +1,25 @@
+# Thermal: curator notes
+
+For data/listings/output-thermal.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Last update: no dated changelog. Current v1.2.1 per Help Center; 2022 is a lower bound inferred from the M2 mention on the product page, not a published date.
+- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under effects/saturation-distortion: Output calls it an 'Interactive Distortion Plugin' (product page, shop section 'Output FX Plugins')
+- 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

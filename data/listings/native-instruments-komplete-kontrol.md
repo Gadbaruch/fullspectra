@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Komplete Kontrol"
 slug: native-instruments-komplete-kontrol
 developer: Native Instruments
-developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
 category: workstations/plugin-hosts
 platforms: [macOS, Windows]
 platforms_note: "Standalone and plug-in; AU on macOS only · also VST2 · free download through Native Access · works with any MIDI controller, deepest with NI's Kontrol keyboards"
@@ -21,9 +20,8 @@ last_update_note: "v3.5.5 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Free, and gathers NI and 750+ third-party NKS plugins into one tagged library."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "Pre-maps sounds to controller knobs, with Smart Play scales and chords."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: hardware-like
     why: "Maps every NKS instrument and effect to knobs and screens on a controller."
@@ -79,50 +77,8 @@ mentions:
     title: "Native Instruments Komplete Kontrol S88 & V1.5 Software Review"
     url: https://musictech.com/reviews/native-instruments-komplete-kontrol-s88-v1-5-software-review/
     note: "Early review: NKS opened the software and keyboards to third-party plug-ins."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://community.native-instruments.com/
-      note: "NI online community, linked in the native-instruments.com footer"
-    - type: Support
-      status: official
-      url: https://support.native-instruments.com/
-    - type: Discord
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/NativeInstruments/featured
-    - label: Instagram
-      url: https://www.instagram.com/nativeinstruments
-    - label: Facebook
-      url: https://www.facebook.com/NativeInstruments
 used_by: []
 ---
 
 ## Summary
 A free host and browser that gathers NI instruments, effects, loops and samples, plus 750+ third-party plug-ins in NI's NKS format, into one tag-based library. It pre-maps every NKS sound to your controller's knobs and screens, and adds Smart Play scales, chords and arpeggios. Runs standalone or inside any DAW, with or without NI hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Filed under Workstations › Plugin hosts: NI describes it as a free plug-in that hosts and organises all your instruments and effects. It mostly exists to drive NI's Kontrol keyboards; alternative is Utilities (no matching shelf).
-- First release 2014 (low confidence): launched with the first Komplete Kontrol S-Series keyboards; not checked at a dated source.
-- Formats from the Komplete Kontrol 3 manual and the old NI specifications page (search result summaries, not opened).
-- Store page shows an older "Introducing Komplete Kontrol 2.1" video and copy; current version is 3.x.
-- No dedicated review of the software alone found; Reddit not checked.
-- Used-by: none found (expected for a browser/host).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
-- 2026-12-07 filed under workstations/plugin-hosts: NI description ("free plug-in that organizes all your sounds", hosts KOMPLETE and 750+ NKS plug-ins)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
-- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

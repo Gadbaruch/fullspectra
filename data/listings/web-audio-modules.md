@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Web Audio Modules (WAM 2.0)
 slug: web-audio-modules
 developer: Web Audio Modules community
@@ -21,9 +21,8 @@ last_update_note: "wam-examples repo last pushed Nov 2025; SDK last pushed Jul 2
 added: 2026-12-07
 differentiators:
   - text: "A plugin standard for the web, often called 'VSTs for the web'."
-    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, webmidi-js, webpd]
   - text: "Over 40 community plugins; write in JS or compile C/C++."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "A plugin API: audio, MIDI and parameter plumbing for web plugins and hosts."
@@ -85,23 +84,3 @@ used_by_note: "None found."
 
 ## Summary
 A standard for audio plugins on the web, often described as "VSTs for the web". WAM 2.0 defines how plugins and host apps exchange audio, MIDI and parameters in the browser, with an SDK, examples and over 40 community plugins; developers can write in JavaScript or compile C/C++ to WebAssembly.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- Licence: SDK and API repos show no licence on GitHub; examples are MIT. Check before approving.
-- Activity slowing (SDK last push Jul 2024); site copyright 2024. reality_confidence medium.
-- It's a standard plus SDK rather than a single library; shelf fits loosely.
-- No press mentions found (only an old KVR forum thread).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site says "Audio plugins for the modern web"; listed in the taxonomy sample for this shelf.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

@@ -1,0 +1,13 @@
+# GRFX: curator notes
+
+For data/listings/imaginando-grfx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Nothing outstanding.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Spectral & granular: a granular effect.
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

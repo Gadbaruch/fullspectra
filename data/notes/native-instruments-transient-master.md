@@ -1,0 +1,27 @@
+# Transient Master: curator notes
+
+For data/listings/native-instruments-transient-master.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Filed under Dynamics.
+- 'Based on a studio favorite' (NI): likely the SPL Transient Designer; not tagged emulation since NI doesn't name it.
+- First release 2012 (low): from NI's video date.
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under effects/dynamics: NI description ("dynamics effect" that enhances attack)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

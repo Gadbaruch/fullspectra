@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "smplr"
 slug: smplr
 developer: danigb
@@ -28,13 +28,9 @@ keywords:
     why: "No server or setup: the samples stream from online repositories when an instrument loads."
 differentiators:
   - text: "Ships ready-to-play sampled instruments: a Steinway grand, electric pianos, drum machines, Mellotron, mallets, a double bass and General MIDI soundfonts."
-    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, peaks-js, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Loads samples from public online repositories when an instrument starts, so an app needs no sample files of its own."
-    vs: *peers
   - text: "Reads SoundFont2 (.sf2) files and SFZ-style presets directly in the browser."
-    vs: *peers
   - text: "Includes a sequencer with tracks, patterns and a song mode, and renders offline to a WAV file."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -69,21 +65,3 @@ community:
 
 ## Summary
 A JavaScript library of sampled instruments for the Web Audio API. You create an instrument, such as a grand piano, a drum machine or a General MIDI soundfont, and play or schedule notes on it, with volume, pan, reverb, MIDI CC and a built-in sequencer; the samples are fetched from public online repositories, so there's no sample hosting to set up. It's for web developers building music apps, games and teaching tools that need real instrument sounds.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sampler → suggest: new (function; not a Feel)
-
-## Missing / to check
-- Research limits: github.com and npmjs.com (Cloudflare) not readable; README, CHANGELOG and package.json read through raw.githubusercontent.com and the npm registry JSON on 2026-12-09. The demo site (danigb.github.io/smplr) is a JavaScript app with no readable text.
-- first_release: npm shows 0.1.0 on 9 Dec 2015, then nothing until 0.3.0 in March 2023; the 2015 package may have been an early version of a different design, so confidence medium.
-- Images: the demo site renders in the browser only, and no screenshot or video was found. No image.
-- Demos: no video about smplr found.
-- Mentions: no articles or forum threads found.
-- Famous use: none found.
-- developer_note: "created the Tonal library" comes from the Tonal listing (GitHub user danigb); full name not confirmed.
-
-## History
-- 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Web audio libraries: README calls it "a collection of sampled instruments for Web Audio API ready to be used with no setup required". Facts from the repo (via raw) and the npm registry.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

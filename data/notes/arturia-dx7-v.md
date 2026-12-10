@@ -1,0 +1,28 @@
+# DX7 V: curator notes
+
+For data/listings/arturia-dx7-v.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: fm.
+
+## Missing / to check
+- Demos: 3 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
+- Leads (not used): Paul Godfrey (Morcheeba) quote on the product page; Equipboard lists Tyler Joseph, A. G. Cook and Vegyn (sources not checked); Toro y Moi used a hardware DX7, not DX7 V. Arturia's own stories and quotes are marketing.
+- Discord and subreddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/fm-additive from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

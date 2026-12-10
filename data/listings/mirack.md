@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "miRack"
 slug: mirack
 developer: mifki
@@ -20,9 +20,8 @@ last_update_note: "v4.56, 4 Dec 2026 (App Store); Mac version added May 2020"
 added: 2026-12-07
 differentiators:
   - text: "A Eurorack-style rack tuned to run big patches on iPad and iPhone."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Runs as an AUv3, with 700+ modules included."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "A Eurorack-style rack with 700+ included modules."
@@ -115,23 +114,3 @@ used_by: []
 
 ## Summary
 A Eurorack-style modular for iPad, iPhone and Mac, grown from VCV Rack's code, with more than 700 modules from many developers included. It runs standalone or as an AUv3 (AU and VST3 on the Mac), connects to hardware over MIDI and multichannel audio, and is tuned to run big patches on mobile.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching, like VCV Rack. The developer's line is "Eurorack-style modular synthesizer, fx, and playground"; alternative: Instruments › Synths › Modular synths.
-- 2020 news says the Mac version was a free download; the App Store now lists one $14.99 app with the same ID. Check whether the Mac version is still free.
-- Formats: Mac AU and VST3 from mirack.app; AUv3 on iOS.
-- Licensing history (2019): reported in KVR threads and gearnews; worth a reviewer look, but VCV's Andrew Belt was quoted as calling it resolved.
-- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: "Eurorack-style modular synthesizer, fx, and playground for iOS and macOS" (mirack.app), a VCV Rack fork
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

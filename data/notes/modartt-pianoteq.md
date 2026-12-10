@@ -1,0 +1,24 @@
+# Pianoteq 9: curator notes
+
+For data/listings/modartt-pianoteq.md. Never shown on the site.
+
+## Pending keywords
+- physical modelling → suggest: new (technology)
+- tweakable / customisable → not on the Feels list
+
+## Missing / to check
+- instrument: set to piano, electric-piano and other-keys (harpsichords and historical keyboards). Packs also cover harps, classical guitar, vibraphones, marimba and steelpans; mallets and plucked-strings left out because they are optional add-ons, not part of every edition.
+- Tagged realistic as a realism-first instrument (Real instruments shelf). Arturia Piano V and Stage 73 V on this shelf are also physically modelled, so physical modelling is not used as a differentiator on its own.
+- iOS: the App Store app is still named "Pianoteq 8"; whether it runs version 9 was not checked.
+- forum.modartt.com is not reachable from this session (proxy); the link was not opened.
+- first_release 2006: Sound On Sound (April 2026) says the engine "dates back a remarkable 20 years"; exact first release date not read.
+- Linux on ARM (e.g. Raspberry Pi) is mentioned in search results only, so it's not stated here.
+- Images: the Modartt press kit is password-protected, so images come from the product page; ui-1 was cropped to remove a hand touching the iPad.
+- Artist quotes on modartt.com are testimonials and not counted as used_by.
+- Reddit not searchable from this session.
+
+## History
+- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Real instruments › Keys as decided by the coordinator: Modartt calls it "an award-winning virtual piano and instrument suite" using physical modelling. Facts from modartt.com (product, instruments, changes and buy pages), the App Store, Sound On Sound (review April 2026, news 16 Oct 2025, Inside Track October 2015) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer (aas-lounge-lizard-ep-5) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, smokestack-sounds-snapshot-piano) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

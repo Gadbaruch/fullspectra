@@ -1,0 +1,23 @@
+# Battery 4: curator notes
+
+For data/listings/native-instruments-battery.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Instruments feels set)
+
+## Missing / to check
+- Filed under Drum samplers: NI calls it a drum sampler.
+- First release 2002 (Wikipedia, medium).
+- No official NI YouTube walkthrough found for Battery 4.
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under instruments/drums-percussion/drum-samplers: NI description ("drum sampler")
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

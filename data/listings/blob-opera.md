@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Blob Opera"
 slug: blob-opera
 developer: Google Arts & Culture
@@ -21,11 +21,9 @@ last_update_note: "The Google Arts & Culture page is dated 6 Dec 2022; a world-t
 added: 2026-12-07
 differentiators:
   - text: "Four cartoon blobs sing opera: drag one up or down for pitch, forwards or back for the vowel, and the others harmonise around you."
-    vs: &peers [petaporon, goat-choir, nanotone-synth, detilium-resonance, wejam, sound-blocks, groove-pizza, waporware-modular, danielx-paint-composer, typatone, detune-triangles, kord, mix-universe, patatap, chrome-music-lab, wonktone, part-time-monkey-ballad, pucks-music-painter, interval-studios-thicket-classic, ableton-learning-synths, yatatoy-loopimal, normalware-bebot, woodrow-the-old-piano, paintiano, picosynth, ableton-learning-music, okaynokay-seaquence, honeyeatbees-musical-instrument-simulator, dvdrum]
   - text: "The voices come from a machine-learning model trained on 16 hours of a tenor, bass, mezzo-soprano and soprano, not from recordings."
-    vs: *peers
   - text: "Free in the browser on Google Arts & Culture with no account, and the blobs can also perform songs on their own."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: playful
     why: "Four cartoon blobs on a stage that you drag around to make them sing."
@@ -118,20 +116,3 @@ used_by: []
 
 ## Summary
 A browser toy where four colourful blobs sing opera. Drag a blob up or down to change its pitch, forwards or back to change the vowel, and the others harmonise around you in real time; they can also perform songs on their own. The voices aren't recordings: they're a machine-learning model's idea of opera singing, trained on 16 hours from a tenor, bass, mezzo-soprano and soprano. It's for anyone, at any age, who wants to play with harmony and the human voice for a few minutes.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal / voice → suggest: new (the Feels list has no voice word)
-
-## Missing / to check
-- Developer field: Google Arts & Culture is the publisher; the artist is David Li. developers.yaml has no Google Arts & Culture entry (see report). Alternative: "David Li with Google Arts & Culture".
-- AI tag: the model (trained on four singers) generates the voices and a second model harmonises, so `ai`. No model licence applies (not a released model; the experiment is a closed web app).
-- Images are the official page images of the experiment (the blobs are the interface); no separate in-app screenshot with controls was found.
-- last_update: 2022 page date vs 2021 world-tour update; unclear what changed in 2022.
-- Mentions from search results (Classic FM, It's Nice That, Billboard not read); the two Google blog posts were read.
-- Used by: none found; not expected. Reddit and Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Musical toys: Google calls it an experiment "anyone can enjoy, regardless of musical skills" and a way to "play four opera voices in real time". Facts from artsandculture.google.com, experiments.withgoogle.com, two Google blog posts, YouTube oEmbed and search results.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 29 other live listings on the shelf. Facts from the listing's own summary and fields.

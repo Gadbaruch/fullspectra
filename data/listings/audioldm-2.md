@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "AudioLDM 2"
 slug: audioldm-2
 developer: "CVSSP, University of Surrey"
@@ -22,11 +22,8 @@ last_update_note: "Last code change-log entry: 27 Aug 2023 (48 kHz and improved 
 added: 2026-12-09
 differentiators:
   - text: "One model family generates sound effects, music and speech from text; its speech checkpoints take a transcript plus a description of the speaker."
-    vs: &peers [ace-step, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Both the code and the weights are CC BY-NC-SA 4.0, so neither may be used commercially."
-    vs: *peers
   - text: "Besides generating from text, it can upsample and inpaint an existing recording (super-resolution inpainting mode)."
-    vs: *peers
 keywords:
   - k: generative
     why: "Generates audio from a text prompt, or similar audio from a guide clip."
@@ -78,21 +75,3 @@ used_by: []
 
 ## Summary
 An open research model that generates audio from a text description: sound effects, music and, with dedicated checkpoints, speech. It's a latent diffusion model; the official checkpoints include a general text-to-audio model (in base and large sizes), a music-only model trained on 665k hours, and a 48 kHz model for higher-fidelity output. You run it from Python, the command line or a local web app, or through Hugging Face Diffusers, and it can also take an existing clip as a guide or fill and upsample one. It's for researchers and tinkerers exploring text-to-audio, not for commercial releases.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: none; the README has no screenshots and there's no official app interface (the Gradio app and Hugging Face Space weren't captured). An official image could be a screenshot of the Space once it runs again.
-- Demos: no YouTube video found in search; the official audio samples page (audioldm.github.io) was not reachable here.
-- Hugging Face demo Space (haoheliu/audioldm2-text2audio-text2music) reported RUNTIME_ERROR via the HF API on 9 Dec 2026; not linked.
-- Developer: listed under CVSSP (the Hugging Face organisation that hosts the weights); the paper's author list also includes people with other affiliations, which weren't read.
-- "Trained on 665k hours" for the music checkpoint comes from the model card's "Training Data / h" column.
-- OpenVINO mention: title from search results; page not read in full.
-- Used by: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Facts from the GitHub README and LICENSE (via raw.githubusercontent.com), the Hugging Face model card and API (licence, checkpoints, dates, Space status), and the arXiv abstract page.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

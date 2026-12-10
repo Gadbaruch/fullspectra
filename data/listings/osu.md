@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "osu!"
 slug: osu
 developer: ppy Pty Ltd
@@ -29,13 +29,9 @@ keywords:
     why: "Played with mouse, tablet, keyboard or touch, depending on the mode."
 differentiators:
   - text: "Free with nothing to buy for gameplay; optional osu!supporter tags fund the servers and licensed music."
-    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its song library is beatmaps made and ranked by players, with licensed tracks from its Featured Artist programme."
-    vs: *peers
   - text: "Four modes share the beatmaps: osu! (aim and click), taiko (drum), catch and the piano-style mania; lazer adds custom rulesets."
-    vs: *peers
   - text: "The current client, osu!lazer, is open source under the MIT licence and runs on Windows, macOS, Linux, Android and iOS."
-    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -106,22 +102,3 @@ used_by: []
 
 ## Summary
 A free rhythm game for computers and phones. You hit circles, follow sliders and spin spinners in time with songs, or play the drum, catch and key-based modes, on beatmaps that players make, rank and share. It's for anyone who wants a skill-based music game with a huge, player-made song library, from first-timers to tournament players.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- (none)
-
-## Missing / to check
-- iOS: available through TestFlight per the lazer README, not the App Store; the platforms list includes iOS on that basis.
-- Images: the wiki gameplay screenshots look like the older osu!(stable) client; a current lazer screenshot would be better. The taiko image was skipped because it shows mascot art.
-- Mentions: none read (game press sites not checked from this session).
-- Registered players (38,631,485) from the osu! homepage on 2026-12-09.
-- Famous use: none found (not relevant for a game).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 15A); filed under Music games: osu! calls itself a "free-to-win rhythm game". Facts from osu.ppy.sh (home, download, support, wiki pages on game modes, history and lazer) and the ppy/osu README; demos checked with YouTube oEmbed; 2 official images.
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

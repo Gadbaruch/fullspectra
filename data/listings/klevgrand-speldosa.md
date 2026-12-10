@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Speldosa"
 slug: klevgrand-speldosa
 developer: Klevgrand
-developer_note: "Swedish maker of playful, design-led plugins and iOS apps"
 category: instruments/real-instruments/percussion
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon native) and Windows 7 SP1+ · 64-bit AU, VST3 or AAX host · iPhone and iPad version on the App Store"
@@ -21,11 +20,9 @@ added: 2026-12-08
 instrument: [mallets]
 differentiators:
   - text: "The music box sound of Wintergatan's Martin Molin, sampled through an acoustic guitar body as a resonator."
-    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "Four models: Modern, Vintage, Antique and Eternal, which plays reversed."
-    vs: *peers
   - text: "Two room simulations, an algorithmic reverb and a damper for shorter notes."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: playful
     why: "A music box you play from the keyboard."
@@ -71,13 +68,6 @@ mentions:
     date: "2023-03"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by:
   - who: "Wintergatan (Martin Molin)"
@@ -88,16 +78,3 @@ used_by_note: "Statement by the musician who recorded the samples, published by 
 
 ## Summary
 A music box instrument made with Martin Molin of Wintergatan, who sampled his music box through an acoustic guitar body. Four models (Modern, Vintage, Antique and a reversed Eternal), two rooms, a reverb and a damper. It runs as a plugin and on iPhone and iPad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Percussion: a sampled music box.
-- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `eastwest-hollywood-fantasy-percussion`, `eastwest-stormdrum-3`, `orchestral-tools-berlin-percussion` and the rest of the shelf (khosso, Tom Holkenborg percussion, Gentle Vibes, VSL): still hold, `vs` updated (Claude).

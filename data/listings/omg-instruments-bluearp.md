@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BlueARP"
 slug: omg-instruments-bluearp
 developer: OMG Instruments
@@ -29,11 +29,9 @@ keywords:
     why: "Recognises the chord you hold and can force output to a scale derived from it."
 differentiators:
   - text: "Four modes in one plugin: arpeggiator, fixed arp, drum sequencer and guitar strum with picking patterns."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Chains link patterns into longer ones, and chain variations switch them by chord, velocity and other conditions."
-    vs: *peers
   - text: "Free with no paid tier, and also sold as a hand-made hardware unit, BlueARP DM, with the same engine."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -109,26 +107,3 @@ community:
 
 ## Summary
 A free pattern arpeggiator and step sequencer plugin that outputs MIDI to any synth. You program patterns of up to 64 steps in a matrix, choosing which held key, octave and scale step each step plays, then chain patterns and let chord changes switch between them; extra modes cover drum patterns and guitar strumming. It's for electronic producers, especially trance and synth players, who want detailed control over arpeggios and basslines.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- trance arps → suggest: none (genre)
-- step sequencer → suggest: new (function)
-
-## Missing / to check
-- Formats: VST2, VST3 and AU MIDI-FX per the downloads page; the overview page says "VST, VST3 and AU" and elsewhere "VST plugin 64-bit, AU MIDI-FX". VST2 isn't a filter value. The AU is a MIDI-FX for Logic Pro.
-- The downloads page says the Mac VST3 needs "OS X 11.13 or later" (probably a typo for 10.13).
-- Mentions: few press articles; mostly KVR and BPB (search results).
-- Famous use: none found. Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 7, thin shelves); filed under MIDI tools: "a programmable pattern arpeggiator with a step-sequencer approach" that generates MIDI (developer overview)
-- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

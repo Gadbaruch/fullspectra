@@ -1,0 +1,18 @@
+# Melody Explorer: curator notes
+
+For data/listings/tranczmeq-melody-explorer.md. Never shown on the site.
+
+## Pending keywords
+- QWERTY / no hardware → suggest: hands-on (used)
+
+## Missing / to check
+- Shelf: the developer calls it "a standalone music creation and performance tool" that "sends robust MIDI outputs directly to any DAW"; filed under MIDI tools as a chord and scale helper. Alternative: Toys › Musical toys (it's aimed at casual hobbyists too).
+- The screenshots show an MPE checkbox and a MIDI channel field; MPE output not described in the text.
+- Early Access, 1 tutorial video, no reviews, no press, no developer site: reality confidence medium.
+- The Steam demo is a separate app (store.steampowered.com/app/4947600, per search result); not linked.
+- Reddit, Equipboard not checked; used by: none found.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under MIDI tools: Steam describes "a standalone music creation and performance tool designed specifically for QWERTY keyboards" that maps keys by scale and sends MIDI to a DAW. Facts from the Steam store API and page, the developer's YouTube tutorial (oEmbed) and search results.
+- 2026-12-09 differentiators checked against all 25 live listings on the shelf plus the two added in the same Steam round (Claude).
+- 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).

@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SQ80 V"
 slug: arturia-sq80-v
 developer: Arturia
-developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows]
-platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 149
 price_eur: 149
@@ -21,9 +19,8 @@ last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Ensoniq SQ-80: sampled waves through analog filters."
-    vs: &peers [arturia-prophet-vs-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "15 modern effects added."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Models the late-1980s Ensoniq."
@@ -92,53 +89,8 @@ mentions:
     url: https://www.gearnews.com/arturia-sq-80-v-first-look-review-a-modern-salute-to-8-bit-ensoniq-grit/
     date: "2021"
     note: "First look: crunchy 8-bit sound, 16 voices."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://www.arturia.com/support
-      note: "Arturia support, FAQ and manuals"
-    - type: Community
-      status: official
-      url: https://www.arturia.com/community
-      note: "Arturia community hub"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/Arturiaweb
-    - label: Instagram
-      url: https://www.instagram.com/arturia_official
-    - label: TikTok
-      url: https://www.tiktok.com/@arturia_official
-    - label: Facebook
-      url: https://www.facebook.com/arturia.instruments
 used_by: []
 ---
 
 ## Summary
 A recreation of the Ensoniq SQ-80, a late-1980s digital synth with sampled waves through analog filters. Thousands of waveform combinations and 15 modern effects. For organic-meets-digital textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
-- Leads (not used): John Nathaniel story on arturia.com. Arturia's own stories and quotes are marketing.
-- Discord and subreddit not checked.
-- Category: digital waveforms (including looping 'transwaves'); filed under wavetable as the closest shelf.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/wavetable from the Arturia V Collection grouping and the product page
-- 2026-12-07 used-by research added by agent, requested by Gad
-- 2026-12-07 independent demos added by agent, requested by Gad
-- 2026-12-07 approved by Gad ("approve the Arturia listings")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

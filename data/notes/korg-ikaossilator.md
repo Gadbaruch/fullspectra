@@ -1,0 +1,20 @@
+# iKaossilator: curator notes
+
+For data/listings/korg-ikaossilator.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Release date: October 2011 from the Synthtopia review date (search results); MusicRadar says it appeared on the App Store "this very day" but the date was not read.
+- Still sold but unmaintained since Nov 2020; the App Store still lists iOS 9.3 as the minimum. Current-iOS compatibility not tested.
+- Korg's own page shows an expired sale price ($19.99 → $9.99); the App Store price is used.
+- SoundCloud loop sharing is still described on the App Store; whether it still works was not checked.
+- Mentions: titles from search results; pages not read in full.
+- Filing: an X–Y synth with a loop sequencer; filed under Live looping, as requested. It loops played MIDI-style phrases rather than recorded audio (except imported loops), noted in differentiators.
+
+## History
+- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Not a duplicate of korg-kaoss-pad (a different product). Facts from the App Store page (description, version history, price, requirements, screenshots), korg.com (features, scales, news) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

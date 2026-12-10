@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ohmicide[S]"
 slug: ohm-force-ohmicide-s
 developer: Ohm Force
@@ -22,11 +22,8 @@ last_update_note: "Version 1.0.1 (KVR); update date not found. Ohmicide[S] launc
 added: 2026-12-09
 differentiators:
   - text: "Multiband distortion with up to five bands, each with its own distortion, dynamics, gate, filter and feedback generator."
-    vs: &peers [ampeg-svt-vr, antelope-audio-reel-to-reel, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, chow-tape-model, direktdsp-fuzzboy, elysia-karacter, eventide-crushstation, fabfilter-saturn, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440, ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, izotope-plasma, izotope-trash, kiive-tape-face, minimal-audio-rift, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, newfangled-audio-obliterate, nimble-misstortion-2, output-thermal, plasmatic-cogg, replicat-dolos, sinevibes-corrosion, softube-tape, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, universal-audio-vibe-analog-machines, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper]
   - text: "37 distortion algorithms in three modes: Standard, the more analogue-sounding XXX, and the deliberately broken ODD."
-    vs: *peers
   - text: "Serial, parallel or split routing, with a modulation section of LFOs, step sequencers, envelopes and an envelope follower."
-    vs: *peers
 keywords:
   - k: aggressive
     why: "Built as a 'sound killer' for heavy bass, drums and guitars."
@@ -121,19 +118,3 @@ used_by_note: "Ohm Force's home page also quotes Skrillex on Ohmicide."
 
 ## Summary
 A multiband distortion plugin: it splits the sound into up to five bands and gives each one its own distortion (37 algorithms in three modes), upward compressor and expander, noise gate, filter and feedback generator, with serial, parallel or split routing between them. A modulation section of LFOs, step sequencers and envelope followers can move any control, and 108 presets come with four macro knobs each. It's for producers who want everything from subtle per-band grit to wrecked basses and drums.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Ohm Force product page and Shopify data were rate-limited from this session; features from Gearnews and KVR, price from the ohmforce.com home page (€99). No official USD price read (KVR shows $119).
-- Formats per KVR: VST, VST3, AU, AAX (VST2 isn't a filter value). CLAP not listed. Trial/demo not checked.
-- Steam still sells the original 2014 Ohmicide (Windows 64-bit VST) at $124.99, while ohmforce.com calls the legacy plugin discontinued; listed as the current product with Steam as a store for the old edition, per the brief.
-- Ohm Force also made an Ohmicide Eurorack module (discontinued, per the site); not part of this listing.
-- Used by: Skrillex's quote is about the original Ohmicide. Equipboard has an Ohmicide page (not read). The Trent Reznor quote on Ohm Force's site is about Quad Frohmage, not Ohmicide.
-- Reddit not checked.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam's Ohmicide (app 279280) is the 2014 edition of the legacy plugin; listed under the current product, Ohmicide[S]. Filed under Saturation & distortion: Ohm Force describes Ohmicide as multi-band distortion. Facts from ohmforce.com home page, Gearnews, KVR, MusicRadar, the Steam API and YouTube oEmbed.

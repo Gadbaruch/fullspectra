@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MUKKE: Music Machine"
 slug: mukke-music-machine
 developer: "APETENSE Interactive"
@@ -27,11 +27,8 @@ keywords:
     why: "The developer describes it as fooling about on 'the old keyboard in your grandparents' basement'."
 differentiators:
   - text: "A story game: you play Micky, back in Mukke City in 1978 and trying to finish an EP in his flat, with characters dropping by."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "Loops are built by combining sounds on a spinning vinyl record, the game's loop machine, which you record into songs."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "New instruments and music tools unlock as you play, and the record player can be restyled to suit your music."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -95,16 +92,3 @@ used_by: []
 
 ## Summary
 A narrative music game set in 1978: you play Micky, who has come back to Mukke City and holes up in his flat to make an EP. The music side is a loop machine shaped like a record player, where you combine sounds on a spinning vinyl, record songs and unlock new instruments and tools as the story moves on. It's for players who want to make beats from scratch inside a story rather than in a studio app.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- Developer site apetense.com did not resolve (9 Dec 2026), so url is the Steam page; itch.io page is a Windows technical playtest.
-- Setting wording differs: Steam says 'Mukke City, Potti district, 1978' (Plattenbau), itch.io says an 80s West-Berlin-inspired city; summary follows Steam.
-- Mentions: only the A MAZE. entry (from search results, not read).
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Music games: APETENSE calls it 'a story-driven music RPG' and 'a mixture of music creation tool and narrative game'. Facts from the Steam API and news, apetense.itch.io, YouTube oEmbed and search results.
-- 2026-12-09 link check: the A MAZE. 2025 award page did not resolve, so the mention was removed (Claude).

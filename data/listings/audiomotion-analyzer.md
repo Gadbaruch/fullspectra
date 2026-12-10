@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "audioMotion-analyzer"
 slug: audiomotion-analyzer
 developer: Henrique Vianna
@@ -30,11 +30,8 @@ keywords:
     why: "A zero-dependency module of about 30 kB minified."
 differentiators:
   - text: "Draws a ready-made spectrum analyzer on a canvas, from LED bars to a radial view, instead of only returning analysis data."
-    vs: &peers [abcjs, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Offers ANSI or equal-tempered octave bands, Bark and Mel scales, and A, B, C, D and ITU-R 468 weighting filters."
-    vs: *peers
   - text: "Licensed AGPL-3.0-or-later, a copyleft licence that also covers web apps that use it and are offered to users over a network."
-    vs: *peers
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -93,18 +90,3 @@ used_by: []
 
 ## Summary
 A JavaScript library that draws a real-time audio spectrum analyzer in the browser. You connect it to an audio element, stream or microphone, and it renders bars, LED meters, a radial view and other styles on a canvas, with octave bands, perceptual scales, weighting filters and colour gradients you can configure. It's for web developers building music players, audio-reactive pages or measurement tools who want a ready-made visualiser rather than raw analysis data.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- spectrum analyzer / visualiser → function, not a Feel
-
-## Missing / to check
-- Demos: the "audioMotion" YouTube channel shows the audioMotion player, which is built on this library; the channel is probably the developer's but that wasn't confirmed, so its videos are marked unofficial. Only three demos found.
-- Image: one frame of the animated demo image in the repository; the online demo could give a larger screenshot.
-- Mentions: none found.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 15A); filed under Web audio libraries: the README calls it a "real-time audio spectrum analyzer built upon Web Audio and Canvas JavaScript APIs". Facts from audiomotion.dev, the README (via raw.githubusercontent.com) and the npm registry; demos checked with YouTube oEmbed; 1 image from the official repository.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "OZ Chord Player"
 slug: oz-chord-player
 developer: ChuckDoo
@@ -27,11 +27,8 @@ keywords:
     why: "A small Windows app with six built-in sounds, no setup or other software needed."
 differentiators:
   - text: "Shows every chord type in all twelve keys as buttons on one screen; ticking note names highlights the chords that contain them."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Plays chords with its own piano, guitar, string and brass sounds, including guitar-style voicings and arpeggios."
-    vs: *peers
   - text: "Chords dragged onto a short timeline play back at your tempo and export as a MIDI file."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -74,18 +71,3 @@ used_by: []
 
 ## Summary
 A simple Windows tool for hearing and finding chords. Every chord type in every key sits on one screen as a button; press one and it plays on a piano, acoustic or electric guitar, strings or brass, while a keyboard shows its notes. You can search for chords that contain the notes of your melody, focus on the diatonic chords of a major key, switch inversions, guitar voicings and arpeggios, then line chords up on a timeline and export them as MIDI. It's for people starting to write songs who want to try chords without an instrument.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- chord finder → suggest: educational (used)
-
-## Missing / to check
-- Shelf: the developer calls it "a very simple tool for playing chords" for composing computer music; filed under MIDI tools as a chord helper (MIDI export). Alternative: Toys › Musical toys.
-- No developer site, no videos (Steam hosts five trailers; none found on YouTube), no press. Reality confidence medium: on sale since 2022, 8 reviews, last update Dec 2022.
-- Reddit, Equipboard not checked; used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under MIDI tools: Steam calls it "a very simple tool for playing chords" to find chords for a melody, with MIDI export. Facts from the Steam store API, page and news.
-- 2026-12-09 differentiators checked against all 25 live listings on the shelf plus the two added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).

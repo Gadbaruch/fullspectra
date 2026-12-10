@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DB-30 Drum Butter"
 slug: xln-audio-db-30-drum-butter
 developer: XLN Audio
-developer_note: "Swedish maker of drum and production plug-ins (Addictive Drums, XO, Life, RC-20 Retro Color, Addictive Keys)"
 category: effects/multi-fx
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ 64-bit, Windows 10/11 64-bit · internet connection needed to install · VST3, AU, AAX (64-bit) · XLN lists tested hosts incl. Live 10+, Logic Pro 10+, Pro Tools 11+, FL Studio 20+, Cubase 10+, Reaper 5+, Reason 9.5+"
@@ -21,13 +20,9 @@ last_update_note: "Released 31 March 2026 (KVR, Attack Magazine); no later versi
 added: 2026-12-09
 differentiators:
   - text: "Six drum-tuned modules (Boom Shack, Shift, Space, Compress, Saturate, More) side by side, reorderable, with one Magnitude slider scaling them all."
-    vs: &peers [apogee-clearmountain-domain, arturia-bus-force, arturia-efx-ambient, arturia-mix-drums, baby-audio-magic-dice, baby-audio-spaced-out, baby-audio-transit-2, brainworx-bx-console-ssl-4000-e, brainworx-bx-masterdesk, brainworx-bx-tonebox, devious-machines-infiltrator, eventide-physion-mk-ii, ik-multimedia-tonex, heavyocity-punish, izotope-fxeq, ik-multimedia-amplitube-5, izotope-neutron-5, klevgrand-stark, izotope-stutter-edit-2, luma-audio-luma-fx, korg-kaoss-pad, lindell-80-series, lunacy-beam, ml-sound-lab-amped-omni, native-instruments-guitar-rig, roland-jc-120, scaler-music-liquify, soundtoys-effect-rack, surge-xt-effects, two-notes-genome, u-he-uhbik-2, unfiltered-audio-byome, universal-audio-paradise-guitar-studio, unfiltered-audio-triad, waves-abbey-road-tg12345, waves-abbey-road-tg-mastering-chain, waves-cla-drums, waves-audiotrack, waves-cla-echosphere, waves-cla-unplugged, waves-cla-mixdown, waves-butch-vig-vocals, waves-cla-vocals, waves-cla-effects, waves-cla-bass, waves-cla-mixhub, waves-cla-epic, waves-eddie-kramer-drum-channel, waves-eddie-kramer-guitar-channel, waves-eddie-kramer-vocal-channel, waves-eddie-kramer-bass-channel, waves-greg-wells-voicecentric, waves-greg-wells-mixcentric, waves-eddie-kramer-effects-channel, waves-greg-wells-pianocentric, waves-jjp-drums, waves-jjp-guitars, waves-infected-mushroom-pusher, waves-jjp-bass, waves-jjp-strings-keys, waves-kramer-hls-channel, waves-lofi-space, waves-jjp-cymbals-percussion, waves-magma-tube-channel-strip, waves-jjp-vocals, waves-maserati-drm, waves-maserati-vx1, waves-maserati-grp, waves-maserati-acg, waves-maserati-gti, waves-maserati-b72, waves-scheps-parallel-particles, waves-ssl-e-channel, waves-ssl-ev2-channel, waves-renaissance-channel, waves-space-rider, waves-ssl-g-channel, waves-scheps-omni-channel, zynaptiq-wormhole, waves-cla-guitars, darktype-bassify, ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console, daniel-gergely-diffuse]
   - text: "Target sliders push Shift, Saturate and More toward the transients or the sustain, and Boom adds a pitched low-end layer with an Acid mode."
-    vs: *peers
   - text: "Shack layers noise and texture onto snares and hats, and Shift bends frequency and formant separately on drums."
-    vs: *peers
   - text: "Sold outright or as Rent-to-Own over 13 months."
-    vs: *peers
 keywords:
   - k: gritty
     why: "Six saturation modes, a noise layer and a multi-stage clipper aimed at drums."
@@ -131,37 +126,9 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/XLNaudio
-    - label: Instagram
-      url: https://www.instagram.com/xlnaudio/
-    - label: Facebook
-      url: https://www.facebook.com/xlnaudio.music
-    - label: X
-      url: https://x.com/xlnaudio
   sentiment: "Video reviewers enjoy how fast it is to use; in the KVR launch thread some were keen while others felt it overlaps with drum tools they already own and would rather see an XO update."
 used_by_note: "Product-page quotes from Parisi, Tommy Rush, DJ Jazzy Jeff, Philo Tsoungui and Freddy Sheed praise the plugin but don't name a release, so they aren't counted."
 ---
 
 ## Summary
 A drum-processing multi-effect from XLN Audio, built like its RC-20 Retro Color. Six modules sit in columns, each with one main knob and a detail page: Boom Shack for low-end weight and noise, Shift for frequency and formant, Space for reverb, Compress, Saturate and More for loudness and clipping, plus a master section with EQ, air, attack/sustain shaping and a clipper. A Magnitude slider scales the whole chain, and 260+ presets cover kicks, snares, loops and drum buses. For producers who want quick, characterful drums without building a chain by hand.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD list price ($129) is from KVR, Attack Magazine and MusicRadar; XLN's page showed euros only to us (€129 list, €64.50 sale on 9 Dec 2026).
-- MusicTech review date and score not read (page blocked fetch).
-- Trial length not stated on the product page.
-- Version history: no DB-30 entry read on XLN's release notes page; last_update assumed = launch.
-- Reddit not searchable with our tools; no subreddit or Discord found.
-- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mixonline, Attack, Equipboard; nothing sourced.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Multi-FX: XLN, KVR ("Multi FX Plugin") and Rekkerd describe it as a multi-effect for drums with six effect modules in one plugin.
-- 2026-12-09 differentiators re-checked against new shelf peer `darktype-bassify` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

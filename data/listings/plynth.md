@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "plynth"
 slug: plynth
 developer: plynth
@@ -20,11 +20,8 @@ last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
 differentiators:
   - text: "A tracker designed for the Steam Deck’s gamepad, in the line of LSDJ and the Dirtywave M8."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "16 tracks, three FX lanes per row and 24 synth engines on the open-source Plaits voice."
-    vs: *peers
   - text: "WAV sampling, wavetables and insert effects."
-    vs: *peers
 keywords:
   - k: hands-on
     why: "Played on a gamepad."
@@ -65,15 +62,3 @@ used_by: []
 
 ## Summary
 A tracker for the Steam Deck, built around the gamepad like LSDJ or the Dirtywave M8. Sixteen tracks, Plaits-based synth engines, sampling and effects, with a tutorial to get you started.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a gamepad tracker for the Steam Deck.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

@@ -1,0 +1,15 @@
+# v_GR1D: curator notes
+
+For data/listings/auxdemux-v-gr1d.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Grooveboxes: a terrain-based drum machine for Android.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

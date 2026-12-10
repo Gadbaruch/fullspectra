@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Resonarium"
 slug: soule-dsp-resonarium
 developer: Gabriel Soule
@@ -28,11 +28,9 @@ keywords:
     why: "Many presets are made for MPE controllers, responding to pressure and timbre as you play."
 differentiators:
   - text: "Free and open source under the GPL."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Built on coupled string waveguides: four model banks excited by impulses, noise, a step sequence or a sampler."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Declared feature-complete: the developer fixes bugs but adds no new features."
-    vs: [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
+peers_checked: 2026-12-09
 tags: []
 industry_use: none found
 risk_label: use at your own risk
@@ -112,27 +110,3 @@ used_by: []
 
 ## Summary
 A free, open-source physical-modelling synthesizer built on coupled string waveguides. Exciters (impulses, noise, a step sequence or a sampler) feed four banks of waveguide models, then envelopes, LFOs, an MSEG and an effects chain shape the result, with MPE pressure and timbre often built into the presets. It comes as an instrument and as an effect for processing audio. It suits sound designers who enjoy exploring unpredictable, abstract resonances; the developer warns users to keep volumes safe.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- resonant → not on the Feels list
-- metallic → not on the Feels list
-
-## Missing / to check
-- Risk label `use at your own risk`: the Windows binaries are unsigned (Defender may flag them), and the README warns about sudden loud output. Judgement call.
-- Formats: the README covers VST3 and standalone builds (instrument and effect); AU comes from KVR and press (search results). github.com is unreachable from this session, so the release assets weren't checked.
-- Linux: Synth Anatomy's URL mentions Linux, but the README only covers macOS and Windows. Linux is left out of `platforms`.
-- Licence: the README says "a GPL license"; GPL-3.0 per the repository licence (search result). Recheck the LICENSE file.
-- First release: June 2025 from the BPB and Synth Anatomy dates; development ran 2023–2024.
-- Demos: the two eluoss videos are embedded on the developer's samples page, but it isn't confirmed that eluoss is the developer, so they're marked unofficial.
-- A "low-background" fork of the pre-LLM code exists (github.com/gabrielsoule/low-background-resonarium); not listed separately.
-- Mention titles come from search results and URL slugs; those pages weren't opened.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Synths › Physical modelling because the README calls it "a MPE-compatible physical modeling synthesizer, based on coupled string waveguide models", designed for "abstract sound design". Facts come from the README (raw.githubusercontent.com), the CCRMA samples page, BPB, Synth Anatomy, gearnews and MusicRadar (search results), and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

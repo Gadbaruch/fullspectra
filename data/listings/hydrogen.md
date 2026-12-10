@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hydrogen"
 slug: hydrogen
 developer: Hydrogen developers
@@ -20,11 +20,8 @@ last_update_note: "1.2.7 released 2 Oct 2026 (AppStream metainfo in the repo), d
 added: 2026-12-09
 differentiators:
   - text: "A standalone drum machine with its own pattern sequencer and song editor, so whole drum tracks are written inside it rather than in a DAW."
-    vs: &peers [decomposer-sitala, gforce-icondrum, klevgrand-oneshot, native-instruments-battery, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Free and open source (GPLv2 or later), with builds for Linux, macOS and Windows."
-    vs: *peers
   - text: "Can be driven over OSC as well as MIDI, for automation from other software."
-    vs: *peers
 keywords:
   - k: hardware-like
     why: "Works like a classic pattern-based drum machine: program patterns on a grid, then chain them into a song."
@@ -102,21 +99,3 @@ used_by: []
 
 ## Summary
 A free, open-source drum machine for Linux, macOS and Windows. You load a sample-based drumkit, program beats on a pattern grid, then chain patterns into a full song in its song editor; instrument, sample and note properties can be edited in depth, and samples can be time-stretched and pitch-shifted. The README promises "loads of drumkits to choose from", extra kits can be installed, and it can be driven by MIDI or OSC. It suits home musicians, Linux users and live players who want a classic pattern drum machine on a computer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- No images: the official screenshots are on hydrogen-music.org, which couldn't be fetched here (HTTPS certificate mismatch; plain HTTP not reachable through the proxy), and the GitHub repo has no screenshot. Add an official main-window screenshot (http://hydrogen-music.org/images/screenshots/main-window.png) when reachable.
-- First release about 2001: from search results (Wikipedia), not read; low confidence.
-- Mentions are from search results, not read in full; a CDM post on the first Mac OS X port and a LinuxMusicians 1.0.0 thread exist but titles/dates weren't confirmed.
-- Whether drumkits can be downloaded from inside the app (a sound library feature) is not confirmed on a page read; check against the manual.
-- Hydrogen 2.0 announced as upcoming; no date.
-- No sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Drums & percussion › Drum samplers: the README calls it "both a drum sequencer for pattern-based programming and a drum synth" that plays sample-based drumkits. Facts from the GitHub repo (README, AppStream metainfo), search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

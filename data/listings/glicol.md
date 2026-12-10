@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Glicol
 slug: glicol
 developer: Qichao Lan (chaosprint) and contributors
@@ -21,9 +21,8 @@ last_update_note: "Commits on 7 Dec 2026 (GitHub); last tagged version v0.13.5 (
 added: 2026-12-07
 differentiators:
   - text: "A graph-oriented language: chain nodes like synth modules and rewire them as they run."
-    vs: &peers [extempore, gibber, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Written in Rust and compiled to WebAssembly; also a JS package and Rust library."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "A live coding language: nodes are reconnected while the audio runs."
@@ -102,20 +101,3 @@ used_by_note: "None found."
 
 ## Summary
 A "graph-oriented" live coding language: you chain nodes like synth modules (oscillator into filter into delay) and rewire them while the sound runs. Language and audio engine are written in Rust and compiled to WebAssembly, so the main version runs in the browser, and the same engine is available as a JavaScript package and a Rust library.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Only a logo is available as an official image (glicol.org renders in JS; no screenshots in README).
-- DUO record title not read (page returned no title to curl); confirm it's the thesis that includes Glicol.
-- Platforms: CLI and Rust crate imply macOS/Linux/Windows but no official binaries; kept to Web.
-- Reddit not searched.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "graph-oriented live coding language".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

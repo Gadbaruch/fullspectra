@@ -1,0 +1,17 @@
+# Hexen - Modular Synthesizer: curator notes
+
+For data/listings/silicon-droid-hexen.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Developer site silicondroid.com did not answer from this session; links taken from Steam and Google Play.
+- Google Play in-app purchase prices not read (the listing says all modules and the tape module are in the free version).
+- Steam user reviews: only a handful at the time; count not read (Steam review API rate-limited).
+- Reddit and Instagram/TikTok not checked (reddit.com blocked for search here). Used by: none found; not expected for an indie app.
+- Equipboard: not checked.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Modular & patching: Steam calls it a "Virtual 3D Eurorack-style modular synthesizer" with 50+ modules, an environment like VCV Rack rather than a single fixed synth. Facts from the Steam API, Google Play, Steam news, MatrixSynth and YouTube oEmbed.
+- 2026-12-09 link check: silicondroid.com and its manual PDF did not answer, so `url` is the Steam page and those links were removed (Claude).

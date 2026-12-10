@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Faust
 slug: faust
 developer: GRAME-CNCM
@@ -21,9 +21,8 @@ last_update_note: "2.95.5 (GitHub release, 28 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A functional language that compiles signal flow into C++, WebAssembly, Rust and more."
-    vs: &peers [chuck, ciaramella, cmajor, csound, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "A browser IDE where you hear code as you type."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Describes DSP sample by sample, compiled to efficient C++ or WebAssembly."
@@ -119,20 +118,3 @@ used_by_note: "No artist credits found. Faust is used inside other products (see
 
 ## Summary
 A functional language for writing synths and effects: you describe the signal flow in a few lines and the compiler turns it into fast C++, WebAssembly, Rust and more, wrapped as a plugin, app, web page or embedded firmware. It comes from GRAME's research lab, has a large standard library (filters, reverbs, physical models) and a browser IDE where you can hear code as you type.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- First release year not confirmed (compiler copyright starts 2003; 2002 is the commonly cited date). Low confidence.
-- Overlap with Plugin & app frameworks: Faust also exports plugins. Filed under Audio languages per the developer's own "Functional Programming Language for Real Time Signal Processing".
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: faust.grame.fr calls it "a functional programming language for sound synthesis and audio processing".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

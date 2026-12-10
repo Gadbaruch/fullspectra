@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synplant 2"
 slug: sonic-charge-synplant-2
 developer: Sonic Charge
@@ -31,11 +31,9 @@ keywords:
     why: "The main screen is a plant whose branches you drag around to hear new sounds."
 differentiators:
   - text: "Genopatch builds a synth patch from an imported audio clip, using AI to search for settings that match it."
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "Patches are made by growing and mutating seeds on a plant-like interface rather than with knobs or presets alone."
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "A synthesizer engine rather than a sample library, so every patch can be reopened and edited in the DNA Editor."
-    vs: [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
+peers_checked: 2026-12-09
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -136,28 +134,3 @@ used_by:
 
 ## Summary
 A software synth where you grow sounds instead of programming them. Each patch is a seed: drag its branches to hear related variations, breed new ones, or open the DNA Editor for conventional envelope, oscillator and filter controls. Version 2 adds Genopatch, which listens to an imported audio clip and uses AI, locally, to grow patches that get closer and closer to it. It's for sound designers and producers who want to explore sounds by ear, or turn a recording into a playable synth patch.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- organic → not on the Feels list (Sound On Sound: the sound "can certainly get 'organic'")
-- sound cloning / resynthesis → suggest: new (feature)
-
-## Missing / to check
-- Filed under Experimental (a stranger method of sound generation plus an AI resynthesis feature), not Synths › FM or Virtual analogue, which describe its engine. Sonic Charge's own tutorial calls it "a virtual analog synthesizer, not a sampler" (search result). Proposed for this shelf in batch 6 and confirmed by the coordinator; Virtual analogue is the alternative.
-- first_release 2008 is low confidence: Rekkerd (search result, 2023) says the first Synplant came "roughly 15 years ago"; not confirmed from a dated page.
-- VST2 is offered too (not a filter value).
-- Used by: also reported for Ninajirachi (MusicTech gear article, search result; page not reachable) and James Blake mentions it as an example (MusicRadar, not a confirmed use). Brian Eno, Flume and Orbital are linked to Synplant 1 in older review text (search result) and Flume has a patch pack among the supplementary patches; none counted.
-- MusicRadar review score not recorded.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Experimental: Sonic Charge says Synplant "takes a genetic twist on sound design by moving beyond traditional knob-twisting", and Genopatch "crafts synth patches from audio recordings, using AI". Tagged ai (Genopatch). Facts from soniccharge.com (product and download pages), Sound On Sound (Sept 2024), MusicRadar (review 8 Dec 2023; MPH interview 23 Nov 2025) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

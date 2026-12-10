@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "CRODR"
 slug: crodr
 developer: snaps
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "One oscillator drives a physics-simulated spring-and-mass system."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, cardamomflower-koipond, expressive-e-imagine, expressive-e-noisy-2, horror-engine, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, punk-labs-onetrick-chonk, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: "Spring stiffness, damping, time scale and velocity shape the wobble."
-    vs: *peers
   - text: "Made for the Ludum Dare 36 game jam."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Sound through a simulated spring."
@@ -68,15 +65,3 @@ used_by: []
 
 ## Summary
 A strange little free synth made for a game jam: a single oscillator is fed through a simulated spring and mass, so notes bounce and wobble depending on stiffness and damping.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Made for a 2016 game jam; likely no longer updated.
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Physical modelling: an oscillator through a simulated spring.

@@ -1,0 +1,13 @@
+# Triangles: curator notes
+
+For data/listings/detune-triangles.md. Never shown on the site.
+
+## Missing / to check
+- A release summary (search result) says DETUNE is led by Nobuyoshi Sano and the app was built solo with an AI assistant; not verified, not used.
+- AppBank mention from search results (not read); it gives JPY prices (Steam ¥1,350, iOS ¥1,500).
+- Toys test: a self-playing piece; alternative shelf Generative pieces.
+- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
+- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: DETUNE calls it 'a creative sound toy'. Facts from the Steam API and news, detune.co.jp, the US App Store page, YouTube oEmbed and search results.

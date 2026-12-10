@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Enso"
 slug: audio-damage-enso
 developer: Audio Damage
-developer_note: "US plugin company known for characterful effects and synths"
 category: workstations/live-looping
 platforms: [macOS, Windows, Linux, iOS]
 platforms_note: "macOS, Windows and Linux (VST3, AU, AAX, CLAP) · iPhone and iPad AUv3 · no DRM"
@@ -20,11 +19,9 @@ last_update_note: "Version 1.4.0 shown in the interface"
 added: 2026-12-08
 differentiators:
   - text: "A looper plugin modelled on pedal loopers and tape loops: up to 10 minutes of stereo audio, synced or free."
-    vs: &peers [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, algoriddim-djay-pro, circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper, mixvibes-remixlive, tranzient]
   - text: "Play and record heads move independently, each from -4x to +4x, so you can overdub forwards while playing backwards."
-    vs: *peers
   - text: "Four sectors, plus tape saturation, filters and chorus in the feedback path so loops age with every pass."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built around recording and overdubbing loops."
@@ -70,32 +67,9 @@ mentions:
     date: "2019-03"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A looper plugin built like pedal loopers and tape loops: press once to record, again to loop. Play and record heads run at independent speeds from -4x to +4x, four sectors hold separate loops, and tape-style effects in the feedback age the loop with every pass. On desktop and iOS.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD price not shown to EU visitors; $79 assumed, please check.
-- No demo video found.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Live looping: a looper plugin.
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

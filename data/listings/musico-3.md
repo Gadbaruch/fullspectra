@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MusiCo:3 | Code for Music"
 slug: musico-3
 developer: irgendjemand
@@ -21,11 +21,8 @@ last_update_note: "First GitHub release v0.1.1 on 3 Oct 2026; Steam release v0.2
 added: 2026-12-09
 differentiators:
   - text: "A desktop app built around Strudel's pattern language, with a piano roll and a 'Sound Math' curve editor that each write editable code."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, clavier-36]
   - text: "Built-in step-by-step lessons and a categorised snippet library you preview before adding to a project."
-    vs: *peers
   - text: "A themable retro-terminal workspace with ASCII companions, CRT effects and a plugin manager for themes, views and music packs."
-    vs: *peers
 keywords:
   - k: live
     why: "Edit a pattern while it plays and hear the change."
@@ -82,19 +79,3 @@ used_by: []
 
 ## Summary
 A free desktop studio for Windows and Linux that wraps the Strudel live-coding language in a retro terminal interface. You write patterns in a code editor with autocomplete and press RUN, edit them while they play, draw melodies in a piano roll or shape bass and envelopes with drawn "Sound Math" curves, and each tool turns its result into code you can keep editing. It records the output to WAV or FLAC. It's for beginners who want to learn music coding with lessons and snippets, and for Strudel users who prefer a desktop app.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- retro terminal → leave in summary
-
-## Missing / to check
-- Risk label: a two-month-old solo project (GitHub repo created Oct 2026, 1 star) whose Steam AI disclosure says generative AI was used to make pre-generated content, writing, artwork and music material. Revisit once it has a track record.
-- Developer page (iloveje.ws) still said "not released yet, wishlist" on 9 Dec 2026, so `url` is the Steam page where the free download is visible.
-- Uses Strudel (AGPL) under the hood; external sample sources need internet.
-- No YouTube videos (searches returned only Strudel tutorials). Mentions: none found.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Code › Live coding next to Strudel: the developer calls it "a Strudel-powered music studio" for live coding. Facts from the Steam page, API and AI disclosure, the developer page and the GitHub API.
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

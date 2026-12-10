@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Halogen FM"
 slug: gforce-halogen-fm
 developer: GForce Software
-developer_note: "UK maker of officially licensed Oberheim, Sequential and Mellotron-style instruments"
 category: instruments/synths/fm-additive
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15+ (Intel or Apple Silicon) · Windows 8+ · 8 GB RAM · also VST2 · AU on Mac only · 14-day trial"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 119.99
 price_model: paid
@@ -20,11 +18,9 @@ last_update_note: "Released June 2025 (CDM, Gearnews, MusicRadar); later version
 added: 2026-12-08
 differentiators:
   - text: "Four-operator FM modelled on a lesser-known Japanese FM synth, with its own tonal character."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "A Spark button generates new patches, with a per-parameter chance setting for how much changes."
-    vs: *peers
   - text: "Five macro knobs (Timbre, Modulation, two envelopes, FX) for shaping sounds without FM programming; poly aftertouch and pitch bend."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: glassy
     why: "FM bells, keys and glassy textures."
@@ -75,34 +71,9 @@ mentions:
     date: "2025-06"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A four-operator FM synth from GForce built to make FM easy. A Spark button generates new patches, with a chance setting per parameter, and five macro knobs shape timbre, modulation, envelopes and effects without programming. The engine is modelled on a lesser-known Japanese FM synth, and full operator control is there underneath, with a bespoke reverb and 320+ patches.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD price not shown on GForce's store (€ only); $119.99 assumed. Check.
-- The Japanese FM synth it is modelled on is not named by GForce.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under FM & additive: a four-operator FM synth.
-- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

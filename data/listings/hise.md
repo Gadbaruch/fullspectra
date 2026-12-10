@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: HISE
 slug: hise
 developer: Christoph Hart
@@ -21,9 +21,8 @@ last_update_note: "v4.9.7 (GitHub release, 25 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Built for sample libraries: a streaming sampler, scripting and visual interface designer."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "A free route to the kind of instrument often built in Kontakt."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: high-level
     why: "Samplers, synths, modulators and effects as ready modules, plus a WYSIWYG interface editor."
@@ -117,20 +116,3 @@ used_by_note: "Used by many indie sample-library developers (site testimonials),
 
 ## Summary
 An open-source toolkit for building virtual instruments and effects, especially sample libraries. It bundles a streaming sampler, synths, modulators and effects as building blocks, a JavaScript-style scripting language, a node-based DSP editor and a visual interface designer, then compiles the result into VST, AU or AAX plugins. A free alternative route to the kind of instrument people often build in Kontakt.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sample-based → suggest: new (its core focus)
-
-## Missing / to check
-- hise.audio now redirects to hise.dev; site's licensing section and commercial price not read.
-- KVR news pages blocked to curl; titles from search results, dates unknown.
-- First release: KVR shows v0.99 builds around 2016; repo created Aug 2016.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the developer calls it "the open source toolkit for building virtual instruments and audio effects".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

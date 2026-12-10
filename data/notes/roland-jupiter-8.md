@@ -1,0 +1,22 @@
+# JUPITER-8: curator notes
+
+For data/listings/roland-jupiter-8.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Queue sources cover the hardware and a Boutique model, not this plugin; no plugin mentions gathered.
+- First release (2019) and v2 date from memory; confirm.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Analog-style: a model of a classic analog polysynth.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

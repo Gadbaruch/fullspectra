@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Nectar 5"
 slug: izotope-nectar-5
 developer: iZotope
-developer_note: "Audio software maker (Ozone, Neutron, Nectar); part of Native Instruments"
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows plugin suite · Moments needs an ARA host and isn't available on Intel Macs"
@@ -23,11 +22,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Moments transcribes the lyrics so you can put throws, doubling or harmonies on single words (in ARA hosts)."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Vocal Assistant listens to a vocal and builds a full processing chain, guided by style, key and mood in Custom Flow."
-    vs: *peers
   - text: "A whole vocal chain in one plugin: EQ, compressors, de-esser, pitch, dimension, delay and reverb."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Vocal Assistant designs the chain from the audio."
@@ -81,44 +78,8 @@ mentions:
     url: https://sonicstate.com/news/2026/11/25/izotope-launches-nectar-5-/
     date: "2026-11"
     note: "Release news with launch prices."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@izotopeinc
 used_by: []
 ---
 
 ## Summary
 A vocal mixing suite: Vocal Assistant listens to a vocal and builds a chain of EQ, compression, de-essing, pitch correction, dimension, delay and reverb, which you adjust from one overview page or module by module. Version 5 adds a serial compressor, Vocal Unmask, and Moments, an ARA plugin that transcribes lyrics so effects can go on single words. For producers and engineers mixing vocals.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- izotope.com and native-instruments.com answered 429 (too many requests); facts come from launch coverage and iZotope's YouTube. Re-check on the site.
-- Images: official interface screenshots from iZotope's product page added 2026-12-10.
-- Formats: VST3, AU and AAX as for other iZotope plugins, plus ARA for Moments; confirm the spec page.
-- Shelf: Pitch & vocal. Alternative: Multi-FX (it's a full vocal chain, like Waves' vocal channel strips).
-- Famous use not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Pitch & vocal: a vocal processing suite.
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: image from izotope.com (Claude)

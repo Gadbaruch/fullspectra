@@ -1,0 +1,25 @@
+# Falcon 2027: curator notes
+
+For data/listings/uvi-falcon.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Falcon launched in 2015 (from memory of UVI's history; medium confidence). Check.
+- Image: the site shows collages of preset pages; add a screenshot of the main editor.
+- Artists shown on the page (Dash Berlin, Richard Devine, The Glitch Mob and others) weren't read as quotes, so `used_by` is empty.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: UVI calls it a "creative hybrid instrument" of sampling and synthesis.
+- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

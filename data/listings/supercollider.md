@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: SuperCollider
 slug: supercollider
 developer: SuperCollider community
@@ -21,9 +21,8 @@ last_update_note: "3.14.1 (GitHub release, 24 Nov 2025); development continues o
 added: 2026-12-07
 differentiators:
   - text: "A real-time audio server plus its own language and editor."
-    vs: &peers [chuck, ciaramella, cmajor, csound, faust, mimium, nyquist, rtcmix, sapf, vult]
   - text: "Its server sits under TidalCycles, Sonic Pi and others."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Build synths from unit generators and control the audio server directly."
@@ -141,23 +140,3 @@ used_by_note: "Read at source. The album booklet of Up credits 'Supercollider pr
 
 ## Summary
 A free platform for sound synthesis and algorithmic composition: a real-time audio server, its own programming language and an editor with built-in help. You design synths from small building blocks and control them with code, live or in fixed pieces, and many other tools (TidalCycles, Sonic Pi, Strudel's optional engine) use its audio server under the hood. Deep, old and still actively developed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- Subreddit r/supercollider exists per common knowledge; URL not opened (Reddit not fetched). Verify or drop.
-- Sound On Sound article dates not shown in fetched HTML (both early 2000s; Vespertine 2001, Up 2002).
-- Overlap: also the sound engine for several live-coding tools; filed under Audio languages per the developer's "platform for audio synthesis" wording and the taxonomy sample.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: the developer describes "an interpreted programming language" plus audio server for "audio synthesis and algorithmic composition".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

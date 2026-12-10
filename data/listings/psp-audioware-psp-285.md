@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PSP 285"
 slug: psp-audioware-psp-285
 developer: PSPaudioware
@@ -20,11 +20,9 @@ last_update_note: "Current version date not found"
 added: 2026-12-08
 differentiators:
   - text: "Delay lines that change their sample rate, the method of PSP's older 84 and 85 delays, for tape-like pitch and filter effects."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Semi-modular routing of 17 filter types, a drive stage and a spring, plate or room reverb around two delay lines."
-    vs: *peers
   - text: "Delay gating limits how many echoes sound, and wet-signal ducking clears them while the source plays."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "PSP calls it a semi-modular delay with flexible routing."
@@ -95,25 +93,3 @@ used_by_note: "PSP's page quotes producer/engineer Robert L. Smith praising it; 
 
 ## Summary
 A semi-modular stereo delay built on PSP's 84 and 85 delays, whose delay lines change sample rate to get tape-like pitch and tone effects. Up to 10 seconds per channel, cross-feedback, gating and ducking sit alongside an LFO and envelope follower, 17 filter types, drive and a multi-algorithm reverb. From slapback and tape echo to rhythmic and pitch-shifted delays, with almost 400 presets.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month: the product image is dated late December 2022 and MusicRadar's launch news is from 3 Jan 2023. Exact date not confirmed.
-- Current version and date not found.
-- Famous use not searched beyond the developer page.
-- Community and official channels not checked.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Delay: PSP calls it "the ultimate creative semi-modular delay machine".
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

@@ -1,0 +1,17 @@
+# Enso: curator notes
+
+For data/listings/audio-damage-enso.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price not shown to EU visitors; $79 assumed, please check.
+- No demo video found.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Live looping: a looper plugin.
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (circular-labs-mobius, expert-sleepers-augustus-loop, korg-ikaossilator, quantiloop, sooperlooper) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

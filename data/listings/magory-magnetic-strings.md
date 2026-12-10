@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Magnetic Strings"
 slug: magory-magnetic-strings
 developer: Magory
@@ -21,11 +21,8 @@ added: 2026-12-09
 instrument: [bowed-strings]
 differentiators:
   - text: "Physically modelled strings: violin, viola, cello and bass as soloists, sections and ensembles."
-    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Also harp, viola d’amore, octobass, electric strings and extended bowing effects."
-    vs: *peers
   - text: "No samples: each note is a modelled bow or finger on a string."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Modelled bowing."
@@ -66,14 +63,3 @@ used_by: []
 
 ## Summary
 A string orchestra built from physics instead of samples: bowed and plucked violins, violas, cellos and basses as soloists or sections, plus rarer instruments and extended techniques for scores.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Strings: modelled solo and orchestral strings.

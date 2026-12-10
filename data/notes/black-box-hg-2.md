@@ -1,0 +1,29 @@
+# HG-2: curator notes
+
+For data/listings/black-box-hg-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- HG-2MS (mid/side version) folded in.
+- Black Box Analog Design's own social channels not checked; Plugin Alliance channels listed instead.
+- url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
+- Which Plugin Alliance subscription tiers include this plug-in was not checked.
+- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Black Box Analog Design, partner brands), requested by Gad
+- 2026-12-07 filed under effects/saturation-distortion: plugin-alliance.com lists it under character and saturation
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

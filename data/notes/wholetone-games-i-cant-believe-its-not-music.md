@@ -1,0 +1,17 @@
+# I Can't Believe It's Not Music!: curator notes
+
+For data/listings/wholetone-games-i-cant-believe-its-not-music.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- No developer website, socials, press or videos found ("Visit Wholetone Games" button in the app, target unknown). Web search for the title returned nothing relevant; YouTube not found. Steam trailer exists but isn't on YouTube.
+- Steam shows too few reviews to score. Not updated since 2020; still on sale.
+- Shelf: could equally be a toy (Toys › Generative pieces); filed as a MIDI tool because its output is a MIDI file for other software.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Utilities › MIDI tools: the store page calls it a tool that "can output MIDI files with songs". Facts from the Steam page and API only.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

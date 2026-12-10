@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Voicemeeter"
 slug: vb-audio-voicemeeter
 developer: VB-Audio
@@ -23,11 +23,8 @@ last_update_note: "Standard 1.1.3.0, Banana 2.1.3.0, Potato 3.1.3.0 (Sep 2026): 
 added: 2026-12-09
 differentiators:
   - text: "A standalone Windows mixing console with its own virtual audio devices and virtual ASIO drivers, so apps, mics and a DAW can be mixed and routed to any output."
-    vs: &peers [waves-immersive-wrapper, offscript-plugin-viewer, audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable]
   - text: "Comes in three editions (Standard, Banana, Potato) from 3 to 8 inputs and 2 to 8 buses, each free to use as donationware with a pay-what-you-want licence."
-    vs: *peers
   - text: "Has built-in strip EQ, compressor and gate, a recorder/player, and in Potato reverb and delay, plus VBAN to send audio over a local network."
-    vs: *peers
 keywords:
   - k: real-time
     why: "Mixes and routes live audio from devices and apps as it plays."
@@ -153,36 +150,3 @@ used_by: []
 
 ## Summary
 A virtual mixing console for Windows. It installs virtual audio devices and virtual ASIO drivers, so you can mix microphones, audio interfaces, apps and a DAW on input strips and send them to any combination of outputs and buses, with EQ, dynamics and a recorder on board. Three editions grow from 3 inputs (Standard) to 5 (Banana) and 8 inputs with 8 buses and effects (Potato). For streamers, podcasters and producers who need to get audio between apps, interfaces and calls on a PC.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Keywords
-- real-time — live mixing and routing of device and app audio
-- live — streaming, calls and broadcast
-- hands-on — fader-and-button console
-- detailed — many buses, virtual ASIO and insert routing
-
-## Community
-- Reddit: not fetched (reddit.com blocked for search tools); r/VoiceMeeter linked from vb-audio.com. Sentiment above comes from Sound On Sound forum threads (latency complaints vs. low latency on Potato; used to aggregate interfaces and route into Zoom).
-- Instagram / TikTok: official Instagram @vbaudiosoftware (linked from site); nothing else checked.
-
-## Links
-- Developer: https://vb-audio.com/Voicemeeter/index.htm
-- Equipboard: https://equipboard.com/items/vb-audio-voicemeeter-potato (no artist usage listed)
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- First release: KVR news on ASIO support dates it to early 2014; Wikipedia's infobox reportedly says Aug 2013 (seen only in a search summary, not read). Set to 2014, low confidence.
-- Prices: shop shows USD by default; a euro option exists but wasn't fetched (robots.txt disallows currency switching URLs). KVR lists Standard at 0–25 €. Tier prices read from the shop page data (P1–P5); recheck if the shop changes.
-- Images are official but date from the 2015 (Banana) and 2014 (Standard) web pages; the UI looks the same in current builds but newer screenshots (e.g. Windows Audio Map) would be better.
-- Used by: none found (Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack search; Equipboard Potato page empty).
-- Rogue Amoeba Loopback (macOS) is being added to this shelf concurrently; add `rogue-amoeba-loopback` to `vs` once it's live.
-- developers.yaml may have no VB-Audio entry yet.
-
-## History
-- 2026-12-09 created and published by agent loop (listings run)
-- 2026-12-09 filed under utilities/routing: VB-Audio describes it as an "Audio Mixer Application endowed with Virtual Audio Device used as Virtual I/O" for mixing and routing audio between devices and apps; matches the shelf description "Audio and MIDI routing between apps and devices". One listing for all three editions, priced per edition.
-- 2026-12-09 differentiators checked against all live shelf peers (waves-immersive-wrapper, offscript-plugin-viewer).
-- 2026-12-09 differentiators re-checked against new shelf peers `audinate-dante-virtual-soundcard`, `bome-midi-translator-pro`, `existential-audio-blackhole`, `jack-audio-connection-kit`, `pipewire`, `rogue-amoeba-audio-hijack`, `rogue-amoeba-loopback`, `rogue-amoeba-soundsource`, `sameset`, `tobias-erichsen-loopmidi`, `vb-audio-vb-cable` after merging main: still hold, `vs` updated (Claude).

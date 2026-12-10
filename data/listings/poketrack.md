@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PokeTrack"
 slug: poketrack
 developer: David Konsumer
@@ -21,11 +21,8 @@ last_update_note: "v0.7.20, 25 Nov 2026 (GitHub release). Repo created 5 Jun 202
 added: 2026-12-09
 differentiators:
   - text: "Built for joystick input first: most actions are one button plus a direction, so a whole song can be tracked on a gamepad or handheld."
-    vs: &peers [1oogames-lovely-composer, 8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker]
   - text: "Loads its own WCLAP and CLAP plugins, which can be written in any language that compiles to WebAssembly, including Pure Data."
-    vs: *peers
   - text: "Open source (zlib), with free builds for desktop and ARM handhelds, a browser version with a touch gamepad, and a $4.99 Steam edition."
-    vs: *peers
 keywords:
   - k: low-level
     why: "Notes, velocities, instruments and effect values are typed into hex pattern columns."
@@ -105,18 +102,3 @@ used_by: []
 
 ## Summary
 A music tracker made to be played with a gamepad. Songs are written in pattern columns of notes, velocities, instruments and effects, moving around with the stick and changing values with button combinations, or with the keyboard. Instruments chain built-in synth and effect units, SF2/SFZ sample instruments and CLAP or WebAssembly plugins, and the look can be re-skinned with themes, including converted LGPT ones. It's for chiptune and tracker fans who want to write music on a Steam Deck or a Linux handheld as well as on a desktop or in a browser.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Formats: Standalone only; it hosts CLAP/WCLAP plugins but isn't one (same as other hosts such as Renoise).
-- Price model: open-source (zlib licence in the repo) although the Steam build costs $4.99; price_usd 0 because the free GitHub and browser builds are the same program.
-- Very new (Jun 2026), one developer, 21 GitHub stars; no press found. Searches for the name return a Pokémon GO tracker. Reality confidence medium.
-- First release: the GitHub release list shows 30 entries back to v0.6.0 (Jul 2026); earlier versions (the Jun 2026 videos mention v0.0.6) may be on a second page. first_release from the repo creation date and first videos.
-- Used by: none found; Reddit not reachable from search here.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › Trackers: the developer calls it a "cross-platform joystick-driven music-tracker". Facts from the Steam store API and news, konsumer.js.org/poketrack, the GitHub repo (README, LICENSE, releases), and YouTube RSS/oEmbed.

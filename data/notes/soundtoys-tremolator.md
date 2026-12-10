@@ -1,0 +1,27 @@
+# Tremolator: curator notes
+
+For data/listings/soundtoys-tremolator.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- St Vincent use: Riordan attributes the Tremolator to "Jack or Annie" (Jack Antonoff / Annie Clark); kept under the mixer's name with that note.
+- Release date: oldest KVR news is the Native Effects V3 release, 9 Mar 2007; existed earlier as a TDM plug-in, launch date not confirmed.
+- No euro price: soundtoys.com lists dollars only.
+- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
+- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
+- 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Tremolo and Auto-Gate")
+- 2026-12-07 approved by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

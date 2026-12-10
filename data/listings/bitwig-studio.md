@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bitwig Studio"
 slug: bitwig-studio
 developer: Bitwig
@@ -23,11 +23,9 @@ last_update_note: "Bitwig Studio 6.1.10 is the current download (bitwig.com, 7 D
 added: 2026-12-07
 differentiators:
   - text: "Built around modulation: modulators can drive almost any parameter."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "The Grid lets you patch your own instruments and effects."
-    vs: *peers
   - text: "Runs on Linux and supports CLAP."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "The Grid is a built-in modular environment, and modulators can be added to almost any parameter."
@@ -143,27 +141,3 @@ used_by_note: "All entries are developer-published artist pages; no independent 
 
 ## Summary
 A DAW with both a clip launcher and an arranger, built around modulation: modulators can drive almost any parameter, and The Grid lets you patch your own instruments and effects from modules. It runs on Linux as well as Mac and Windows and supports CLAP plug-ins. It's a favourite of sound designers and electronic producers who like to build their own tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- price_usd: US prices from MusicRadar's v6 review ($99/$199/$399); bitwig.com showed EUR only from Europe (a winter sale was running; list prices used).
-- "12 months of updates" is Bitwig's long-standing upgrade-plan model; not re-read on the current buy page. Confirm.
-- Release date of 6.1 and 6.1.10.
-- Used by: developer artist pages only; run an independent search before approval.
-- Reddit (r/Bitwig) and Instagram/TikTok not checked; there's an unofficial Bitwig Discord in search results, not verified.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: taxonomy names it as a sample product of this shelf; bitwig.com presents it as a full production DAW
-- 2026-12-07 images from bitwig.com; demos oEmbed-checked; used-by from Bitwig artist pages (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 agent loop (scout): 6.2 public beta noted in last_update_note (bitwig.com banner, MusicRadar and Gearnews, 8 Dec 2026); MusicRadar 6.2 mention added. Release version unchanged (6.2 is beta).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

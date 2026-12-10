@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PocketDial"
 slug: pocketdial
 developer: David Su
-developer_note: "Musician and developer making small music tools"
 category: utilities/midi-tools
 platforms: [Windows, macOS, Linux]
-platforms_note: "Windows, macOS, Linux"
 formats: [VST3, AU]
 price_usd: 0
 price_model: open-source
@@ -21,11 +19,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A real-time, non-destructive MIDI quantiser."
-    vs: &peers [almamplayer, armonymaker, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Dial in odd grids like quintuplets and septuplets for lo-fi pockets."
-    vs: *peers
   - text: "Open source."
-    vs: *peers
 keywords:
   - k: real-time
     why: "Quantises as you play."
@@ -58,29 +53,9 @@ demos:
     source: "David Su (YouTube)"
     official: true
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A free plugin that quantises MIDI as it plays without changing the original notes, so you can dial in grooves on odd grids like quintuplets and septuplets.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: a real-time MIDI quantiser.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

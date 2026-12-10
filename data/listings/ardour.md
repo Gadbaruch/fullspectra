@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ardour"
 slug: ardour
 developer: Ardour community
@@ -27,9 +27,8 @@ keywords:
     why: "Any-to-any routing between tracks, busses, plug-ins and hardware, plus Lua scripting."
 differentiators:
   - text: "Free and open source, and the main full DAW on Linux."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Routes anything to anything; build it yourself or pay a little for installers."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -110,23 +109,3 @@ used_by: []
 
 ## Summary
 A free, open-source DAW for recording, editing and mixing audio and MIDI, with a cue grid for clip launching next to a classic timeline. It runs on Linux, macOS and Windows, routes anything to anything and hosts most plug-in formats. It's the main full DAW on Linux; you can build it yourself for free or pay a small amount for ready-made installers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Price of the pre-built installers (ardour.org's purchase page not read); the download page confirms builds are paid and source builds are free.
-- first_release: Ardour's first public versions date to the mid-2000s; exact 1.0 date not verified.
-- Used by: no cited source found in this pass.
-- Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ardour.org describes it as a complete record, edit and mix application
-- 2026-12-07 images from ardour.org; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

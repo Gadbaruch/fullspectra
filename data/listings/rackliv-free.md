@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RACKliv FREE"
 slug: rackliv-free
 developer: MZ MusicLab
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A free plugin host for playing virtual instruments live without a DAW."
-    vs: &peers [apple-mainstage, arctone-studio, audio-modeling-camelot, audiogridder, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify]
   - text: "Layers and keyboard splits with MIDI controller support."
-    vs: *peers
   - text: "For keyboard players and live performance."
-    vs: *peers
 keywords:
   - k: live
     why: "Made for stage use."
@@ -68,14 +65,3 @@ used_by: []
 
 ## Summary
 A free host for playing plugin instruments live: load instruments, layer them or split the keyboard, and play from a MIDI controller without a full DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Plugin hosts: a free live plugin host.

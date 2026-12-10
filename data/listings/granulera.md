@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Granulera"
 slug: granulera
 developer: caiojmini
-developer_note: "Brazilian sound designer making Csound-based plugins"
 category: instruments/sample-based/granular
 platforms: [Windows, macOS]
-platforms_note: "Windows, macOS"
 formats: [VST3, AU]
 price_usd: 0
 price_model: donation
@@ -20,11 +18,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A three-oscillator granular synth for random, unpredictable textures."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum]
   - text: "Grain windowing, randomisation and modulation per oscillator."
-    vs: *peers
   - text: "Built in Csound."
-    vs: *peers
 keywords:
   - k: chaotic
     why: "Random textures."
@@ -55,27 +50,9 @@ demos:
     source: "caiojmini (YouTube)"
     official: true
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A free granular synth with three oscillators made for random, ever-shifting textures, with controls for grain shape, randomisation, modulation, filtering and effects.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Granular: an aleatoric granular synth.

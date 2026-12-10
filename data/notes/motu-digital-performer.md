@@ -1,0 +1,21 @@
+# Digital Performer: curator notes
+
+For data/listings/motu-digital-performer.md. Never shown on the site.
+
+## Pending keywords
+- film-scoring: new; not in the Workstations feels set.
+
+## Missing / to check
+- Price and system requirements come from Sonic State's DP12 news via search (MOTU's buy/specs pages returned 404 to the research browser); confirm on motu.com.
+- first_release: Digital Performer's launch year (around 1990, after MOTU's Performer sequencer) not verified.
+- Second image: only the logo carousel was found; add a screenshot.
+- Independent demos and forum (MOTUnation is an unofficial forum; not checked). Reddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: motu.com presents DP as a complete DAW for recording, editing, mixing and scoring
+- 2026-12-07 image from motu.com; demos oEmbed-checked; used-by from SOS Inside Track (page read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

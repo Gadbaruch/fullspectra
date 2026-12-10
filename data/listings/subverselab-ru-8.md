@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RU-8"
 slug: subverselab-ru-8
 developer: subverselab
@@ -20,11 +20,8 @@ last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
 differentiators:
   - text: "A drum machine designed to play rather than program: the groove runs as soon as you press play."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio]
   - text: "Kits change the sound, sets change the rhythm, with A/B patterns and fills."
-    vs: *peers
   - text: "Synthesized pads and MIDI drag-out."
-    vs: *peers
 keywords:
   - k: hands-on
     why: "Play, don’t program."
@@ -70,17 +67,3 @@ used_by: []
 
 ## Summary
 A synthesized drum machine where the groove is already running when you press play. Swap kits to change the sound, sets to change the rhythm, add fills, and drag the MIDI out.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Grooveboxes: a play-first drum machine.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

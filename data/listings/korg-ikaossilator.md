@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "iKaossilator"
 slug: korg-ikaossilator
 developer: KORG
@@ -20,11 +20,8 @@ last_update_note: "v3.1.7, 1 Nov 2020 ('Improved iOS 14 compatibility'), the lat
 added: 2026-12-09
 differentiators:
   - text: "Plays synth, bass, chord and drum sounds from one X–Y pad: across for pitch, up and down for tone, locked to one of 35 scales including Dorian, raga and pelog."
-    vs: &peers [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Loops are recorded finger gestures in a five-part sequencer rather than recorded audio, and Mix Play swaps in or borrows parts from other loops while playing."
-    vs: *peers
   - text: "App version of Korg's handheld Kaossilator synth; its last update was in November 2020."
-    vs: *peers
 keywords:
   - k: playful
     why: "Stroke, tap or rub the screen to play, with colourful visuals that follow your finger; no musical knowledge needed."
@@ -101,22 +98,3 @@ used_by: []
 
 ## Summary
 An iPhone and iPad version of Korg's palm-sized Kaossilator synthesizer. You play its 150 sounds (synth leads and basses, chords, effects and drum patterns) by stroking, tapping or rubbing an X–Y pad, with scale and key settings so every note fits. A five-part loop sequencer layers what you play into a track, with 50 starter loops; you can switch and remix loops live, import audio loops and export your performance as audio. It's for beginners, DJs and anyone who wants to jam dance-music loops with one finger.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Release date: October 2011 from the Synthtopia review date (search results); MusicRadar says it appeared on the App Store "this very day" but the date was not read.
-- Still sold but unmaintained since Nov 2020; the App Store still lists iOS 9.3 as the minimum. Current-iOS compatibility not tested.
-- Korg's own page shows an expired sale price ($19.99 → $9.99); the App Store price is used.
-- SoundCloud loop sharing is still described on the App Store; whether it still works was not checked.
-- Mentions: titles from search results; pages not read in full.
-- Filing: an X–Y synth with a loop sequencer; filed under Live looping, as requested. It loops played MIDI-style phrases rather than recorded audio (except imported loops), noted in differentiators.
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Not a duplicate of korg-kaoss-pad (a different product). Facts from the App Store page (description, version history, price, requirements, screenshots), korg.com (features, scales, news) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

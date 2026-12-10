@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MilkyTracker"
 slug: milkytracker
 developer: MilkyTracker team
@@ -26,9 +26,8 @@ keywords:
     why: "A compact, keyboard-driven interface with everything on one screen."
 differentiators:
   - text: "Modelled on FastTracker II, running on many older platforms too."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "A built-in synth for making samples from scratch."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -75,29 +74,3 @@ used_by: []
 
 ## Summary
 A free, open-source tracker modelled on FastTracker II, running on Windows, Mac, Linux and many older platforms. Version 1.05 added a cleaner interface, a built-in synth for making samples from scratch, and new sample effects aimed at jungle and breakbeat producers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- Licence: COPYING says GPL v3 for MilkyTracker, New-BSD for the Milkyplay library.
-- first_release: not verified.
-- Demo 0k6FcFmQGPg is from a MilkyTracker developer's channel (leondustar); check whether it counts as official.
-- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: milkytracker.org presents it as an open-source tracker
-- 2026-12-07 image from milkytracker.org; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
-- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `vintage` from the listing's own text.
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

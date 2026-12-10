@@ -1,0 +1,28 @@
+# Softube Modular: curator notes
+
+For data/listings/softube-modular.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Instruments › Synths › Modular synths: Softube calls it "a modular synthesizer plug-in" and sells it as a plugin; there is no standalone. Alternative: Workstations › Modular & patching, as it also hosts third-party module packs.
+- Formats from "AU, VST, VST3 and/or AAX compatible DAW host" on the product page.
+- Industry use lowered to "used by notable artists" (critic 2026-12-10): staple needs 3 independent sourced uses; Devine's is an endorsement on Softube's page.
+- Reddit, Equipboard not checked.
+- Module packs are add-ons for this host only: not listed separately.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under instruments/synths/modular-synths: "Modular is a modular synthesizer plug-in, developed in partnership with Doepfer" (softube.com/modular), same shelf as Arturia Modular V
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).
+- 2026-12-10 critic: industry_use was staple with only two independent sources (Devine's line is a Softube endorsement); set to used by notable artists (Claude, audit)
+- 2026-12-10 critic: last_update 2020 was stale: Softube release notes show 2.6.41 (Aug 2026) (Claude, audit)

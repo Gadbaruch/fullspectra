@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Strum GS-2"
 slug: aas-strum-gs-2
 developer: Applied Acoustics Systems
@@ -21,11 +21,9 @@ last_update_note: "v2.4.6, 19 Jan 2026 (AAS installers page): VST3 SDK update, N
 added: 2026-12-07
 differentiators:
   - text: "Play a chord on the keyboard and it voices it the way a guitarist would on the fretboard, then strums or picks it."
-    vs: &peers [ample-guitar-m, audio-modeling-swam-solo-strings, ik-multimedia-modo-bass-2, magory-magnetic-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper]
   - text: "Covers both acoustic and electric guitars in one instrument, with hundreds of rhythm loops to trigger."
-    vs: *peers
   - text: "Physically modelled rather than sampled, so it uses under 256 MB of RAM and has no sample library to install."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "AAS says it reproduces both the sound of acoustic and electric guitars and the playing techniques of a guitarist."
@@ -112,9 +110,6 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@AASphysicalmodeling
   sentiment: "Coverage presents it as a quick way to get strummed guitar parts from a keyboard; the 2015 MusicRadar review rated it 4/5."
 used_by: []
 used_by_note: "AAS's 'Head 2 Head' interview says Yves Frulla uses it live in MainStage; that's a developer interview, so it's not listed."
@@ -122,23 +117,3 @@ used_by_note: "AAS's 'Head 2 Head' interview says Yves Frulla uses it live in Ma
 
 ## Summary
 A virtual guitar you play from a keyboard, covering both acoustic and electric guitars. Play a chord and it voices it the way a guitarist would on the fretboard, then strum or pick it, or trigger one of hundreds of rhythm loops. It's built with physical modelling rather than samples, so it is small and quick to load. It suits songwriters and producers who need a rhythm guitar part without a guitarist.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- strumming / chord voicing → function, not a Feel
-
-## Missing / to check
-- Price: $199 list on applied-acoustics.com with a holiday sale at $99 (2026-12-07). The 2015 press release gave $199 suggested retail too.
-- First release: the press release is dated 24 March 2015; the installers page lists v2.0.0 from March 2015.
-- Presets: 253 (103 acoustic, 150 electric) and 707 loops, from the product page.
-- Sentiment: little recent discussion found; based on the 2015 coverage only.
-- Mentions: only three found; MusicRadar date is the year only. Computer Music video counted as a demo, not a mention.
-- Tags: not tagged [emulation]: it models guitars, not a piece of music hardware. "realistic" is backed by AAS's own claim, not a reviewer.
-- Formats: VST2 too (see platforms_note).
-- Community: no forum or Discord found; social channels other than YouTube not checked.
-- Famous use: none from an independent source.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments → Strings with instrument [guitar] (Gad confirmed): AAS's press release says it "reproduces the sound of acoustic guitars and also the playing techniques of a guitar player", and the product page calls it "your new session guitarist". Facts from applied-acoustics.com (product, resources, 2015 press release). Demos checked with YouTube oEmbed (7). 2 official interface images.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.

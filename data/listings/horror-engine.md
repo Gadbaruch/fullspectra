@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Horror Engine"
 slug: horror-engine
 developer: GAz
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "Nine physical models of horror instruments (bowed metal, glass, spring tank, hurdy-gurdy wheel) on one resonant box."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, cardamomflower-koipond, crodr, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, punk-labs-onetrick-chonk, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: "No samples: everything is modelled in real time."
-    vs: *peers
   - text: "Plays in the browser, or as a free Windows plugin called Séance."
-    vs: *peers
 keywords:
   - k: dark
     why: "Horror sound design."
@@ -73,14 +70,3 @@ used_by: []
 
 ## Summary
 A playable horror sound machine inspired by instruments like the Apprehension Engine: nine modelled sources, from bowed metal to springs and glass, all resonating through one virtual box. Drag across a spirit-board surface to play.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Physical modelling: modelled horror instruments.

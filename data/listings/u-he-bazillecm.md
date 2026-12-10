@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: BazilleCM
 slug: u-he-bazillecm
 developer: u-he
@@ -21,9 +21,8 @@ last_update_note: "v1.0.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
   - text: "The only free synth on this shelf: a compact Bazille on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "A 16-step sequencer with morphable snapshots."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Patchable PD, FM and fractal-resonance oscillators."
@@ -74,54 +73,8 @@ mentions:
     url: https://www.musicradar.com/news/tech/free-pc-mac-synthesiser-plugin-u-he-bazille-cm-639350
     date: "2016"
     note: "Computer Music's announcement of the magazine edition."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://www.kvraudio.com/forum/viewforum.php?f=31
-      note: "u-he's own support forum, hosted on KVR Audio"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/uheplugins/
-    - label: Instagram
-      url: https://www.instagram.com/uheplugins/
-    - label: Facebook
-      url: https://www.facebook.com/uheplugins
-    - label: SoundCloud
-      url: https://www.soundcloud.com/uheplugins/
-    - label: Bluesky
-      url: https://bsky.app/profile/uheplugins.bsky.social
-    - label: Mastodon
-      url: https://mastodon.social/@uheplugins
 used_by: []
 ---
 
 ## Summary
 A compact, free version of Bazille, first made for Computer Music magazine readers: two digital oscillators with FM, phase distortion and fractal resonance, an analogue-style multimode filter and a 16-step sequencer with morphable snapshots, patched with cables on a single page. For anyone curious about modular patching without paying for the full Bazille.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- u-he hosts the installer with the magazine publisher's permission 'until their online platform is established', so availability may change. A u-he forum overview says Linux builds come via the magazine; the u-he page lists Linux too. Beatzille (the Beat magazine edition) is only available from Beat, so not listed.
-- Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
-- No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
-- 2026-12-07 filed under instruments/synths/modular-synths from u-he's product description and shop section
-- 2026-12-07 approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

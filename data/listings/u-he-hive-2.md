@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Hive 2
 slug: u-he-hive-2
 developer: u-he
-developer_note: "Heckmann Audio GmbH (Berlin), founded by Urs Heckmann; synths, effects and Eurorack modules"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows, Linux]
-platforms_note: "macOS 10.10+ (Apple Silicon native) · Windows 7+ · Linux (u-he calls its Linux builds beta) · Plugin only: needs a DAW or host · Windows also 32-bit VST3"
 formats: [VST3, AU, AAX, CLAP]
 price_usd: 149
 price_eur: 149
@@ -21,9 +19,8 @@ last_update_note: "v2.1.2 (rev. 16520, 27 Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Three synth engines and 2D wavetables, built for quick patch-making."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "CPU-friendly, with XY pads and a step sequencer."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lush
     why: "Two oscillators with up to 16× unison."
@@ -96,29 +93,6 @@ mentions:
     title: "Hive 2 by u-he - Reviews"
     url: https://www.kvraudio.com/product/hive-2-by-u-he/reviews/7571
     note: "User reviews: filters and modulation praised; interface divides opinion."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://www.kvraudio.com/forum/viewforum.php?f=31
-      note: "u-he's own support forum, hosted on KVR Audio"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/uheplugins/
-    - label: Instagram
-      url: https://www.instagram.com/uheplugins/
-    - label: Facebook
-      url: https://www.facebook.com/uheplugins
-    - label: SoundCloud
-      url: https://www.soundcloud.com/uheplugins/
-    - label: Bluesky
-      url: https://bsky.app/profile/uheplugins.bsky.social
-    - label: Mastodon
-      url: https://mastodon.social/@uheplugins
 used_by:
   - who: "Eldad Guetta (music co-producer, La La Land)"
     what: "Names Hive (version 1 at the time) among the u-he synths in the film-music setup (SOS Inside Track, Apr 2017)."
@@ -127,27 +101,3 @@ used_by:
 
 ## Summary
 A CPU-friendly synth with standard waveforms or 2D wavetables, three synth engines, drag-and-drop modulation, XY pads, an arpeggiator and step sequencer, and seven re-orderable effects. Built for quick patch-making without sacrificing depth. For producers who want a fast, modern synth for leads, basses and pads.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- First release: Hive 2.0 per KVR news, 29 May 2019 (Hive 1 earlier; upgrade was €20). Shelf: 2D wavetables plus standard waveforms; Wavetable chosen.
-- Dollar price: u-he's site shows euros from Italy; the dollar figure assumes u-he's usual same-number pricing (confirmed only for Diva, Hive 2 and Zebra 3 via Sweetwater). Confirm from a US connection.
-- Used-by search covered SOS (Inside Track), MusicTech 'Plugins I Actually Use', MusicRadar interviews and Mixonline; every claim kept was read on the source page. Equipboard and Reddit not checked.
-- No Discord or subreddit linked from u-he's site; the official forum lives on KVR.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Baby Audio → u-he, chosen to fill the thin Synths shelves), requested by Gad
-- 2026-12-07 filed under instruments/synths/wavetable from u-he's product description and shop section
-- 2026-12-07 approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

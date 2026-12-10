@@ -1,0 +1,20 @@
+# Comprexxor: curator notes
+
+For data/listings/ik-multimedia-comprexxor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price: IK's EU page shows €99.99 excl. VAT with no strikethrough (2026-12-09, during IK's Black Friday / Christmas promos); $99.99 from Plugin Boutique and KVR (KVR still calls it the intro price). Launch regular price was $129.99 / €129.99: re-check IK's US store.
+- IK's page lists AU, VST3 and AAX; Plugin Boutique and KVR also list VST2. VST2 left out, following IK.
+- Last update date not found (KVR: version 6.3.2).
+- Reddit couldn't be searched (blocked to the research tools); sentiment comes from Gearspace threads.
+- Famous use: searched Sound On Sound (only a 2022 giveaway news item), MusicTech, Mix, Tape Op, Equipboard (no artists); YouTube session-breakdown series not searched in depth. Nothing sourced.
+- "GB mode" name not explained on IK's page; described here from KVR's launch text (distortion-style use).
+
+## History
+- 2026-12-09 created and published by agent loop (listings run); filed under Dynamics: IK calls it a compressor and Plugin Boutique files it under Effects > Compressor; other compressor emulations (VC 160, CLA-76, Comp VCA-65) are on this shelf.
+- 2026-12-09 differentiators checked against all 88 approved shelf peers; no other Distressor model on the shelf (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

@@ -1,0 +1,17 @@
+# Berlin Percussion: curator notes
+
+For data/listings/orchestral-tools-berlin-percussion.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Images: no interface image on the product page (only cover artwork, a header video poster and a stage photo); no press-kit image checked. Recheck the press resources page for a SINE screenshot.
+- Kontakt edition: it is Kontakt-only, but the listing is for the SINE edition, which runs in Orchestral Tools' free player as a normal plug-in and standalone. Same pattern as Spitfire libraries in the Spitfire plug-in; flag if Gad treats free-player libraries as single-host add-ons.
+- first_release: KVR news of the pre-order dated 8 Oct 2015 (search result, not read). SINE launch date not found.
+- Walkthrough Part 2 not found in search.
+- Used by: searches of SOS, MusicTech, MusicRadar, Mixonline, Tape Op and Attack found no sourced credit. Equipboard and Reddit not checked.
+
+## History
+- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Percussion (orchestral percussion): Orchestral Tools describes "a full set of pitched and unpitched orchestral percussion", "sampled in situ for a balanced, natural sound out of the box" and "a true, authentic, and immediate representation of your composition". Facts from orchestraltools.com/berlin-percussion (incl. its product data: €399), YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

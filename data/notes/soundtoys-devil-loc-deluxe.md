@@ -1,0 +1,31 @@
+# Devil-Loc Deluxe: curator notes
+
+For data/listings/soundtoys-devil-loc-deluxe.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Filed under Dynamics: Soundtoys calls it a compressor ("Audio Level Destroyer"). It is just as much a distortion; Saturation & distortion is the alternative.
+- All four sourced uses name "Devil-Loc", not specifically the Deluxe version; both ship in this product.
+- Product page quotes (Joe Barresi, Fab Dupont) are Soundtoys marketing, not used.
+- Produce Like A Pro "Nick Launay: My 5 Must-Have Plug Ins" came up in the Devil-Loc search; not watched, so not used.
+- Release date: KVR news "SoundToys releases Devil-Loc Deluxe" (7 Apr 2011), seen in KVR related-news lists, not read as an article.
+- No euro price: soundtoys.com lists dollars only.
+- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
+- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
+- 2026-12-07 filed under effects/dynamics: soundtoys.com product page subtitle and description ("Audio Level Destroyer: aggressive compressor for drums")
+- 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

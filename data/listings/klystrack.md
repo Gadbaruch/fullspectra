@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "klystrack"
 slug: klystrack
 developer: kometbomb
@@ -20,13 +20,10 @@ last_update_note: "klystrack 1.7.6 (6 Jul 2019, itch.io devlog); no release sinc
 added: 2026-12-08
 differentiators:
   - text: "Synthesises sounds the way classic chips did, with SID-style filters, hard sync and ring modulation, and OPL-style FM, without tying a song to one chip's limits."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Saves songs in its own format with a tiny playback library for games and demos; the game Gravitus Minus uses it for music and effects."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Imports Commodore 64 SID tunes made with Rob Hubbard's player, as well as ProTracker and FastTracker II modules."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "No new release since version 1.7.6 in July 2019 (Dec 2026)."
-    vs: [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
+peers_checked: 2026-12-09
 keywords:
   - k: chiptune
     why: "Made for C64-, NES- and Amiga-style chip music."
@@ -119,25 +116,3 @@ used_by: []
 
 ## Summary
 A tracker for making Commodore 64, NES and Amiga-style chiptunes on a modern computer. Instruments are built from synthesis (chip-style waveforms with filters, hard sync, ring modulation and FM) or wavetable samples, programmed step by step, then sequenced in freely placed patterns and exported as WAV or played in games through its small playback library. It suits chiptune musicians and game developers who know or want to learn trackers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- (none)
-
-## Missing / to check
-- Dormant since Jul 2019 (1.7.6), noted in a differentiator and reality_confidence medium, as Gad asked. A community fork (klystrack-plus by LTVA1 on GitHub) appears in search results; not checked or listed.
-- First release: itch.io gives "Dec 31, 2008", which may be a placeholder; the licence starts in 2009 (low).
-- macOS: the README links a third-party OSX build (plugins.ro), not an official one; macOS left out of `platforms`.
-- Screenshots on itch.io may show an older version than 1.7.6; the interface hasn't changed much in the videos.
-- GitHub pages couldn't be opened (host not allowed); README and LICENSE read through raw.githubusercontent.com.
-- Mentions: only LinuxLinks found; no magazine review found. Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Trackers: the developer calls it "a chiptune tracker" for C64/NES/Amiga-style music. Facts from the itch.io page and devlog, and the GitHub README and LICENSE; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Gentle Vibes"
 slug: somerville-sounds-gentle-vibes
 developer: Somerville Sounds
@@ -21,11 +21,9 @@ last_update_note: "Plug-in re-release April 2025 (launch videos dated 17–19 Ap
 added: 2026-12-07
 differentiators:
   - text: "Pay what you want, including $0, as its own plug-in with no Kontakt needed."
-    vs: &peers [ample-percussion-cloudrum, ample-sound-china-traditional-percussion, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "A marching vibraphone played very quietly with fleece, yarn and rubber mallets, each playable alone or blended."
-    vs: *peers
   - text: "Tone filters, tape-style wow and flutter and a sustain control push it toward a soft, lo-fi sound."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lo-fi
     why: "Somerville Sounds calls it a dreamy, lo-fi take on the vibraphone, with tape-style wow and flutter."
@@ -106,23 +104,3 @@ used_by: []
 
 ## Summary
 A free vibraphone from Somerville Sounds, made from a marching vibraphone played very quietly with fleece, yarn and rubber mallets. You can play each mallet on its own or blend the three, then soften it with tone filters, tape-style wow and flutter and a sustain control for a dreamy, lo-fi feel. It suits producers and composers who want an intimate, soft vibraphone without needing Kontakt.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- dreamy, nostalgic → suggest: existing `lo-fi` / `vintage` (already used)
-- soft, intimate, delicate → suggest: new (a "soft" Feel would also fit felt pianos and soft drums)
-
-## Missing / to check
-- Shelf: filed under Real instruments › Percussion as requested. Somerville Sounds' wording is about a recorded vibraphone ("captures the soft, delicate tone of vintage vibraphone mallets"; prototypes page: "A vibraphone hit by fleece, yarn and rubber mallets") but then says it "reimagines them as a dreamy, lo-fi instrument", which is not an explicit realism claim. It is purely sampled with no synthesis, so Hybrid doesn't fit either; Real instruments is the closest match.
-- Kontakt check done: the help section on the product page says "Do the Prototypes require Kontakt? No!", and the plug-in installs as AU, VST3 and AAX. The older Kontakt version (Pianobook / jbOCrOB4z7A video) is not this product.
-- Suggested $5 donation appears only in press coverage (search-result text); the product page says any amount including $0.
-- No version number or changelog published. last_update is the plug-in launch date.
-- No tremolo (vibraphone motor) control, per a KVR user via search-result text; not confirmed on the developer page.
-- Bedroom Producers Blog and KVR pages block automated requests, so those mentions come from search-result text. The gearnews date wasn't seen.
-- Famous use: dedicated searches (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard) found nothing. The Equipboard brand page https://equipboard.com/brands/somerville-sounds exists (not opened).
-- Reddit, Instagram and TikTok are not searchable from this session.
-
-## History
-- 2026-12-07 created and published by agent, requested by Gad; filed under Real instruments › Percussion (instrument: mallets): a sampled acoustic vibraphone, "A vibraphone hit by fleece, yarn and rubber mallets" (somervillesounds.com/prototypes); see Missing for the "reimagines as lo-fi" wording. Facts from somervillesounds.com (/gentle-vibes/, /prototypes/, /help/, home page), Pianobook's pack page, YouTube oEmbed and video pages, and search results for BPB, gearnews and KVR.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

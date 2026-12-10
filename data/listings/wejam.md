@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "WEJAM"
 slug: wejam
 developer: "Interaction Ideas GmbH"
@@ -28,11 +28,8 @@ keywords:
     why: "You play over beats in different styles, and the Loopy recorder copies what you play to jam with when nobody is online."
 differentiators:
   - text: "Jams happen live online: strangers or a private group of friends play together in real time, across browser, phone, PC and Switch."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Made to be kid-safe and anonymous: there is no chat and no avatars in a session."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Free in the browser and on phones; the Steam and Switch versions are paid. It has no import, export or MIDI."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -99,16 +96,3 @@ used_by: []
 
 ## Summary
 A free multiplayer music app where you drag across the screen to play melodies over a beat, alone or in a live online jam with other players. Instruments and beat styles are picked from menus, and the app keeps everything in key, so no musical knowledge is needed. When nobody is online, a little recorder called Loopy copies your playing so you can jam with yourself. It's made for kids, families and anyone who wants to make music together without learning an instrument.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- No independent reviews found in the targeted outlet searches; mentions empty.
-- Interaction Ideas portfolio says 2017, 6,000+ monthly users and 4.6+ stars; not independently checked.
-- Nintendo Switch is not a filter platform; noted in platforms_note.
-- Google Play page not opened (link taken from wejam.com).
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: wejam.com and the Interaction Ideas portfolio call it a 'multiplayer music app/game', and Steam says it 'is not a pro-audio tool' (no import, export or MIDI). Facts from the Steam API, wejam.com, interactionideas.com, the App Store page, YouTube oEmbed and search results.

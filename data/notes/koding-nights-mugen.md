@@ -1,0 +1,17 @@
+# MuGen - The Music Generator: curator notes
+
+For data/listings/koding-nights-mugen.md. Never shown on the site.
+
+## Pending keywords
+- royalty-free → leave in summary (licensing, not a Feel)
+
+## Missing / to check
+- Mentions: targeted searches (KVR, Synthtopia, MusicRadar, Gearnews, BPB, CDM, Rekkerd) found nothing about this MuGen (results were MIDIGEN and the M.U.G.E.N fighting-game engine). Reddit not searchable from this session.
+- Itch.io description mentions "AI"; the Steam page describes guided randomisation plus music-theory rules and has no AI disclosure. Not tagged `ai`.
+- Only one YouTube video found (official advanced tutorial); the channel has example videos not individually checked.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Utilities › MIDI tools: the developer calls it "a generative MIDI composer" whose output is MIDI for other tools. Facts from the Steam page and API, itch.io page and devlog, press kit, Steam news and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

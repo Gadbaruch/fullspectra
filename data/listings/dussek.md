@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Dussek"
 slug: dussek
 developer: ccoors
@@ -22,11 +22,8 @@ tags: [open-source]
 instrument: [piano]
 differentiators:
   - text: "41 modelled instruments (grands, uprights, harpsichords, clavichord, harps, guitars) with no samples."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, modartt-pianoteq, punk-labs-onetrick-keys, smokestack-sounds-snapshot-piano, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano]
   - text: "Hammers, stiff strings, soundboard, dampers and pedals are simulated in real time."
-    vs: *peers
   - text: "Parameters measured from freely licensed recordings; download is about 100 MB."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Modelled acoustic instruments."
@@ -69,15 +66,3 @@ used_by: []
 
 ## Summary
 A free, open-source modelled piano and more: 41 instruments from grand pianos to harpsichords, harps and guitars, all simulated in real time from measurements of real ones, so the whole download is small.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Keys: modelled pianos and harpsichords.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "kord"
 slug: kord
 developer: Benji Kay
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A multi-touch chord instrument for songwriting, performance and ear training."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Chords laid out as coloured tiles by scale degree."
-    vs: *peers
   - text: "Uses the open-source subpoly web synth."
-    vs: *peers
 keywords:
   - k: playful
     why: "Tap chords."
@@ -66,18 +63,3 @@ used_by: []
 
 ## Summary
 A simple chord instrument for phones and tablets: tap coloured tiles labelled by scale degree to play chords, for songwriting, jamming or training your ear.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Image is small (315 px).
-- Release month estimated from itch.io upload order (no date shown on the page).
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a touch chord instrument.
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

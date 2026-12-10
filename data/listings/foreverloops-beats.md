@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "foreverloops BEATS"
 slug: foreverloops-beats
 developer: foreverloops
@@ -20,11 +20,8 @@ last_update_note: "BEATS released on Steam 26 Sep 2019 with version 1.04.02; las
 added: 2026-12-09
 differentiators:
   - text: "Loops are gears: a sample, image or video sits on a toothed ring, and drive gears turn trains of them at linked speeds."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Gear sizes and transmission make polyrhythms and mixed bar lengths easy; teeth switched off become a Leibniz-wheel rhythm."
-    vs: *peers
   - text: "Sequences video clips and images alongside sound, and exports the session as an audio or video recording."
-    vs: *peers
 keywords:
   - k: audiovisual
     why: "Video and images play in time with the sounds on the same gears."
@@ -108,20 +105,3 @@ used_by: []
 
 ## Summary
 A free Windows rhythm tool where loops are drawn as gears. You place audio samples, images or video clips on sequencer gears, connect them to drive gears that set their speed, and switch segments on or off to make patterns; stacks and trains of gears can be muted, soloed, reversed and re-timed while they play. It imports your own audio, video and images, ships with 270 samples, and records the session as audio or video. It's for beginners, teachers and visual performers who want to explore rhythm without notation.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- polyrhythm → leave in summary
-
-## Missing / to check
-- Development looks dormant: last patch 2019, a language fix in 2022; LONGPLAY (paid, adds melody, MIDI, scratch and FX gears) is "no longer available on the Steam store" and only BEATS is on itch.io. The developer site still describes all three editions. Re-check whether STUDIO is still sold anywhere.
-- Shelf: could be Toys › Musical toys; filed as a workstation because it sequences and records full beat sessions with your own samples.
-- Release dates from Steam (BEATS Sep 2019; foreverloops LONGPLAY Nov 2017).
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls it a "rhythm tool" for "beat-making and performances" with a gear-based sequencer. Facts from the Steam page, API and news, foreverloops.com, itch.io, Bonedo search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

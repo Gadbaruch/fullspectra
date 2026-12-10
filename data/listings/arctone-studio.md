@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "arctone.studio"
 slug: arctone-studio
 developer: Arctone Systems
@@ -20,11 +20,9 @@ last_update_note: "Version 1.0 released Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "Imports presets from most installed plugins into one searchable browser, including a map that groups sounds by how they sound."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, audiogridder, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, rackliv-free]
   - text: "Layers instruments and effects into patches with key and velocity zones, 32 macros and 41 modulators."
-    vs: *peers
   - text: "Built for live use: set lists, gapless patch changes, crash recovery and retrospective audio and MIDI recording."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Set lists and gapless patch changes for the stage."
@@ -90,18 +88,3 @@ used_by: []
 
 ## Summary
 A plugin host for layering and performing with the sounds you already own. It imports presets from most installed instruments and effects into one browser, with a map that groups them by sound, and lets you stack them into patches with zones, macros and modulators. Set lists, gapless patch changes and crash recovery aim it at the stage; it runs standalone or inside a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Plugin hosts: a host for layering and playing plugins.
-- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
-- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

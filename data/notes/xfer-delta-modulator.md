@@ -1,0 +1,21 @@
+# Delta Modulator: curator notes
+
+For data/listings/xfer-delta-modulator.md. Never shown on the site.
+
+## Pending keywords
+- chiptune → suggest: new (NES-style sound is the whole point)
+
+## Missing / to check
+- Windows build is v1.0 VST2 only; may not load in VST3-only hosts. Reality confidence medium; consider rejecting as legacy.
+- Images: composited from the official installer's interface graphics (knobs at mid position, toggles off); replace with a real screenshot if one appears.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image composited from the official installer's graphics (Gad)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

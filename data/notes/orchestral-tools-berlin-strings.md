@@ -1,0 +1,19 @@
+# Berlin Strings: curator notes
+
+For data/listings/orchestral-tools-berlin-strings.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Images: none. The product page shows only studio and player photos and artwork, no SINE interface (same gap as the other Orchestral Tools listings).
+- Release and update dates: SOS review (Aug 2014) and a YouTube upload age; SINE edition date not read.
+- Price: euro price read on the page; US price not seen.
+- SOS review details from search results; not read in full.
+- Used by: none found.
+
+## History
+- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; chosen over the other seed, VSL Synchron Strings Pro (both reachable). Filed under Real instruments › Strings: product page calls it "detailed and true-to-life string composition" with five "string sections". Facts from orchestraltools.com (product page, SINE and Kontakt specs, €699 price), search results (SOS review) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

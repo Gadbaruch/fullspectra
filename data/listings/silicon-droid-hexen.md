@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hexen - Modular Synthesizer"
 slug: silicon-droid-hexen
 developer: Silicon Droid
@@ -22,11 +22,8 @@ last_update_note: "Google Play update 8 May 2026; Steam version 2.40, 13 Mar 202
 added: 2026-12-09
 differentiators:
   - text: "A Eurorack-style rack drawn in 3D that runs on Android phones, tablets and Chromebooks as well as Windows."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, neon-patcher, patchworld, plogue-bidule, plugdata, pure-data, sigilgraph, symbolic-sound-kyma, usine-hollyhock, vcv-rack]
   - text: "Its 50+ modules include a built-in tape recorder for WAV export, an SP0256 speech-chip module and a Shoutcast internet-radio module."
-    vs: *peers
   - text: "A standalone app with no plugin version; MIDI goes in and out through a module."
-    vs: *peers
 keywords:
   - k: modular
     why: "Patch 50+ modules (oscillators, filters, sequencers, effects) together with cables."
@@ -114,19 +111,3 @@ used_by: []
 
 ## Summary
 A virtual modular synthesizer drawn as a 3D Eurorack case: you fill rows with more than 50 modules (oscillators, filters, envelopes, sequencers, samplers, effects, a speech-chip voice) and patch them with cables. A tape recorder module records the result to WAV, racks can be saved and loaded, and MIDI goes in and out through its own module. It's for beginners who want to learn synthesis by patching and for modular fans who want a rack on a phone, tablet or Windows PC.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Developer site silicondroid.com did not answer from this session; links taken from Steam and Google Play.
-- Google Play in-app purchase prices not read (the listing says all modules and the tape module are in the free version).
-- Steam user reviews: only a handful at the time; count not read (Steam review API rate-limited).
-- Reddit and Instagram/TikTok not checked (reddit.com blocked for search here). Used by: none found; not expected for an indie app.
-- Equipboard: not checked.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Modular & patching: Steam calls it a "Virtual 3D Eurorack-style modular synthesizer" with 50+ modules, an environment like VCV Rack rather than a single fixed synth. Facts from the Steam API, Google Play, Steam news, MatrixSynth and YouTube oEmbed.
-- 2026-12-09 link check: silicondroid.com and its manual PDF did not answer, so `url` is the Steam page and those links were removed (Claude).

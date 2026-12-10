@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Dolby Atmos Composer"
 slug: fiedler-audio-dolby-atmos-composer
 developer: Fiedler Audio
@@ -20,11 +20,8 @@ last_update_note: "Version 1.6 (Jun 2025)"
 added: 2026-12-09
 differentiators:
   - text: "A full Dolby Atmos mixing and rendering setup that runs as plugins in any DAW."
-    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, cableguys-panshaper, klevgrand-haaze-2, lewitt-space-replicator, photondsp-3d-wideengine, polyverse-wider, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander]
   - text: "Tracks become beds or objects, monitored on speakers or binaurally on headphones."
-    vs: *peers
   - text: "Exports a Dolby Atmos master file for delivery."
-    vs: *peers
 keywords:
   - k: immersive
     why: "Dolby Atmos mixing."
@@ -79,14 +76,3 @@ used_by: []
 
 ## Summary
 Dolby Atmos mixing in any DAW. Fiedler Audio's plugins turn tracks into Atmos beds and objects, render them for speakers or binaural headphones, and export an Atmos master for delivery, without needing a DAW with Atmos built in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No official demo video embedded on the page.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Stereo imaging: Dolby Atmos panning and rendering.

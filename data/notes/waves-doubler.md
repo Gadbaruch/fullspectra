@@ -1,0 +1,26 @@
+# Doubler: curator notes
+
+For data/listings/waves-doubler.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: Waves lists it under Delay; its job is doubling and widening, so filed under Stereo & imaging.
+- Delay is the alternative.
+- First release: available by 2004-08 (Sound On Sound review 'Waves Musicians Bundle'); launch news not found
+- Demos: no official Waves video matched; independent videos only.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: read 7 Sound On Sound Inside Track articles found by targeted search and kept 8 use(s) confirmed on the page; showing the 5 most recent of 8 distinct people; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under effects/stereo-imaging from Waves' official description (Waves lists it under 'Delay')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

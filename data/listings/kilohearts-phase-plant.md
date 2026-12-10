@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Phase Plant"
 slug: kilohearts-phase-plant
 developer: Kilohearts
@@ -20,13 +20,10 @@ last_update_note: "Version 2 added the granular generator (CDM, Apr 2023); later
 added: 2026-12-08
 differentiators:
   - text: "An open rack: add as many generators, modulators and effects as a patch needs, instead of a fixed layout."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, korg-m1, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, native-instruments-form, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, roland-d-50, korg-trinity, future-audio-workshop-sublab, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Generators include analogue waves, wavetables (with an editor), samples, noise and a granular engine."
-    vs: *peers
   - text: "Audio-rate FM, phase and ring modulation between any generators, including self-modulation."
-    vs: *peers
   - text: "Three effect lanes load Kilohearts' Snapin effects, saved inside the patch; MPE supported."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Patches are built from freely added generators, modulators and effects."
@@ -98,24 +95,3 @@ used_by: []
 
 ## Summary
 A semi-modular soft synth that starts empty: you add as many generators, modulators and effects as a patch needs. Generators cover analogue waves, wavetables with an editor, samples, noise and granular, with audio-rate FM and phase modulation between them. Effects come from Kilohearts' Snapin range in three lanes, saved with the patch. MPE is supported, and a 10-day trial is free.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Images are from Kilohearts' manual (docs); the product page shows only a perspective hero.
-- CLAP support not found; formats per Kilohearts' requirements page (VST2, VST3, AAX, AU).
-- CDM covered version 2 (Apr 2023); headline not read, so not added.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: it combines wavetable, analogue, sample and granular generators in one synth.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

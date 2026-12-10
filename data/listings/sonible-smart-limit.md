@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "smart:limit"
 slug: sonible-smart-limit
 developer: sonible
@@ -21,11 +21,8 @@ last_update_note: "Latest version 1.2.0 (official changelog, undated); the earli
 added: 2026-12-09
 differentiators:
   - text: "A single AI-assisted limiter rather than a full mastering chain: it learns limiter settings from a genre profile or a reference track."
-    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, ik-multimedia-master-match, izotope-ozone, landr-mastering-plugin, masterchannel, mastering-the-mix-faster-master, matchering, musik-hack-master-plan-2, waves-online-mastering]
   - text: "Instant Impact Prediction updates the loudness readings when you change a setting, without replaying the whole track."
-    vs: *peers
   - text: "Interactive Quality Check hints point out when a track misses the loudness and dynamics targets of streaming platforms or broadcast standards."
-    vs: *peers
 keywords:
   - k: automatic
     why: "It analyses the signal and sets the limiter's parameters itself in a few seconds."
@@ -104,20 +101,3 @@ used_by: []
 
 ## Summary
 A limiter plug-in for the end of a mix or master that sets itself up. You choose a genre profile or load a reference track, let it listen to the track, and it picks limiter settings that reach loudness while keeping dynamics; you can then adjust style (soft to hard), saturation, spectral balance and bass. Detailed meters show loudness, loudness range, dynamics and true peak against publishing targets such as streaming platforms, with Quality Check hints when something is off. It suits producers and mix engineers who want a fast, guided final limiter and loudness check.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- loudness (not in the Feels list)
-
-## Missing / to check
-- Date of version 1.2.0 not shown on the changelog.
-- Could also fit under Effects › Dynamics; filed here because sonible sells it on AI-guided loudness targets for publishing.
-- Mix title from search results; a Production Expert article couldn't be confirmed (the Production Expert video is in demos). Resolution magazine (Mar-Apr 2022) also reviewed it; not read.
-- The product video and some frames show a person; not used as images.
-- No sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Utilities › Mastering assistants: sonible describes "AI-powered parametrization for confident limiting" that "guides you towards hitting the safe zone requirements of streaming platforms or loudness standards". Facts from sonible.com (product page, specs, changelog, currency-switched price), search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

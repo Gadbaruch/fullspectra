@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Metric AB"
 slug: adptr-metric-ab
 developer: "ADPTR Audio"
@@ -27,9 +27,8 @@ keywords:
     why: "A filter bank and spot filter for focused listening."
 differentiators:
   - text: "Loudness-matches reference tracks against your mix for A/B switching."
-    vs: &peers [brainworx-bx-meter, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3, zplane-tonic-2, sonnox-listenhub]
   - text: "Compare spectrum, stereo image and LUFS side by side, and listen through a filter bank."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: []
 industry_use: "used by notable artists"
 risk_label: none
@@ -124,20 +123,3 @@ used_by:
 
 ## Summary
 A mix referencing tool: load reference tracks, loudness-match and switch between them and your mix, compare them on analysis pages (spectrum, stereo image, loudness in LUFS and more), and listen through a filter bank or a one-click spot filter.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Which Plugin Alliance subscription tiers include this plug-in was not checked.
-- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, ADPTR Audio, partner brands), requested by Gad
-- 2026-12-07 filed under utilities/metering-analysis: metering and comparison tool (PA: 'mix referencing and analysis plugin')
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).

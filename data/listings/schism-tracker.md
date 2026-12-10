@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Schism Tracker"
 slug: schism-tracker
 developer: Schism Tracker contributors
@@ -28,9 +28,8 @@ keywords:
     why: "A single text-mode window with no mixer, plugins or timeline beyond the pattern list."
 differentiators:
   - text: "Reimplements Impulse Tracker's keyboard-driven DOS interface and aims to keep its 'finger feel', down to the screens and key commands."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Builds are offered for Wii, Wii U, the original Xbox, OS/2 and Mac OS 9 as well as Windows, macOS and Linux."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -99,27 +98,3 @@ used_by: []
 
 ## Summary
 A free, open-source remake of Impulse Tracker, the 1990s DOS tracker, for modern computers and a surprising range of old consoles. You write music in a grid of patterns with the keyboard, using samples and instruments, and it saves and plays Impulse Tracker (.it) and other module formats through a modified ModPlug engine. It's for tracker musicians, chip and demoscene fans, and anyone who learned on Impulse Tracker and wants the same workflow today.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- CVE: CVE-2026-112007 (heap out-of-bounds write in fmt/ult.c, ULT loader) is described in the Debian security tracker and VulnCheck advisory as affecting versions through 20260524; neither page could be opened (security-tracker.debian.org blocked), and whether 20261102 contains the fix wasn't confirmed from a changelog. The Debian package tracker (per search) marked schism 2:20251014-1 for autoremoval from testing on 27 Jul 2026 over RC bug #1140901; whether it was actually removed couldn't be confirmed (tracker.debian.org blocked), so it isn't stated in the listing.
-- First release: v0.031a in July 2003 per the man page (search results), "more of a player" at that point.
-- Screenshot shows build 20160914; the interface is unchanged in style, but a current screenshot would be better.
-- Discord: TARC's full name isn't given on schismtracker.org; the invite wasn't tested.
-- Demos: no official channel. The LacklusterOfficial video may be by the electronic musician Lackluster; not treated as "used by" without reading the video description.
-- Mentions: no reviews found in the usual outlets.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Trackers: the project calls itself "a free and open-source reimplementation of Impulse Tracker". Facts from schismtracker.org, the GitHub README and COPYING (via raw.githubusercontent.com) and search results; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

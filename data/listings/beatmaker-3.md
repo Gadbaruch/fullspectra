@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BeatMaker 3"
 slug: beatmaker-3
 developer: INTUA
@@ -20,13 +20,10 @@ last_update_note: "3.0.17 (19 Dec 2025): sample crossfade fix, MIDI file import 
 added: 2026-12-08
 differentiators:
   - text: "Pairs its pads with a keyboard sampler, multitrack audio recording and a timeline song editor with piano roll and automation."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Each pad is a full sampler instrument with layers, modulation, slicing in Chop Lab, and Elastique time-stretch and pitch-shift."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Has a Scene Mode for looping and launching clips live, next to the linear song arrangement."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Records several inputs at once from a USB audio interface, and hosts AUv3 and Inter-App Audio instruments and effects."
-    vs: [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
+peers_checked: 2026-12-09
 keywords:
   - k: hands-on
     why: "Pad performance tools (repeat, roll, swing, scales and chords, macros) and MIDI controller binding."
@@ -139,25 +136,3 @@ used_by: []
 
 ## Summary
 An iPad beat-making studio built around pads. Each of up to 128 pad banks holds sampler instruments you can record, chop and layer, and you arrange patterns on a timeline or launch them as scenes, then mix with effects and export stems. It also records audio tracks and hosts AUv3 instruments and effects. It's for producers who want an MPC-style workflow on an iPad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sampling / mpc-style → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Shelf: Grooveboxes fits the pads-and-patterns core; INTUA also calls it "an intuitive audio and MIDI workstation", so Full DAWs would be arguable.
-- Pad count: the overview says "128 banks of 128 pads", the spec list says "16 pads over 8 banks"; the summary avoids a number per bank.
-- Mixer sends: the overview says up to 8 sends, the spec list says four; not used.
-- Images are App Store screenshots (2000 px); the intua.net page images are smaller (700 px) versions of the same 2017 screens.
-- Famous use: none sourced. Search results mention an Equipboard entry quoting Just Blaze on BeatMaker 3 (not opened; it may be INTUA's testimonial).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Grooveboxes: the product page leads with pads, pad performance tools and a drum machine plus pattern sequencer ("PLAY, PERFORM, RECORD"). Facts from intua.net/beatmaker3 and the App Store page; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3, audiomodern-playbeat-4) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

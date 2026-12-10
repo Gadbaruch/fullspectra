@@ -1,0 +1,29 @@
+# Simplon: curator notes
+
+For data/listings/fabfilter-simplon.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
+- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
+- Mentions: no dedicated review found in SOS, MusicTech, MusicRadar or gearnews searches.
+- Images: one official press-kit screenshot; product-page feature shots could be added.
+- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
+- Junkie XL "How I Use Fab Filter" (youtube 5CRDB85jWsI) reportedly experiments with Simplon; not watched, so not used as a demo or used-by claim.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under EQ & filter: fabfilter.com lists it as "Simplon filter" under Basic plug-ins
+- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
+- 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 58 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-8200); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-spliteq-2); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

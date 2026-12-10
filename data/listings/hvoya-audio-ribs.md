@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ribs"
 slug: hvoya-audio-ribs
 developer: hvoya audio
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A granular effect and synth with detailed per-buffer control."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, daniel-gergely-emergence, imaginando-grfx, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, the-seeker-resonate, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "Glitch, scratch, filter and rebuild audio fed from the track."
-    vs: *peers
   - text: "A free manual is included."
-    vs: *peers
 keywords:
   - k: glitchy
     why: "Scratch and stutter."
@@ -72,14 +69,3 @@ used_by: []
 
 ## Summary
 A free granular tool that fills buffers from your track and rebuilds the sound in pieces: stutter it, scratch it, filter it or destroy it. Works as an effect or as a playable granular synth.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Spectral & granular: a granular effect and synth.

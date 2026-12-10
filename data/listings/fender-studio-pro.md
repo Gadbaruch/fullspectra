@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Fender Studio Pro"
 slug: fender-studio-pro
 developer: Fender
@@ -22,9 +22,8 @@ last_update_note: "Fender Studio Pro 8.2 (Sound On Sound news, 28 Oct 2026): tri
 added: 2026-12-07
 differentiators:
   - text: "Formerly PreSonus Studio One: a single-window DAW with a linked mastering page and a Show page for live sets."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Built-in Fender guitar and bass amp modelling."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "A song timeline with a mastering Project page that links back to the songs."
@@ -110,26 +109,3 @@ used_by_note: "All sources predate the rename and refer to PreSonus Studio One."
 
 ## Summary
 The DAW formerly called PreSonus Studio One, renamed by Fender in 2026: a single-window, drag-and-drop DAW with a linked mastering page, a Show page for live sets, a clip launcher and, since version 8, built-in Fender guitar and bass amp modelling. Recent updates add stem separation, vocal tuning and an AI assistant for subscribers. It's popular with songwriters, guitarists and home studios.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- guitar-focused → suggest: new keyword (Workstations); alternative: drop it and use "hardware-like" (amp modelling).
-
-## Missing / to check
-- fender.com redirects by region (it.fender.com, Italian page read); prices and requirements come from Sound On Sound and MusicTech coverage. Confirm on the US store.
-- Linux: Studio One had a Linux beta from 6.5; unclear for Fender Studio Pro 8. Not added.
-- first_release "2009" (Studio One 1.0) from general knowledge; low confidence.
-- Studio One features (Show page, Scratch Pads, clip launcher, Project page) are from earlier versions; reviewer says all carried over to 8.
-- No official Fender Studio Pro YouTube demo found; community/social links (Fender accounts, PreSonus forum) not extracted. Reddit r/StudioOne not checked.
-- Shelf note: the free "Fender Studio" app is a separate product.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Fender's newsroom calls it its "award-winning DAW"
-- 2026-12-07 images from fender.com; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

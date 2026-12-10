@@ -1,0 +1,15 @@
+# SFXEngine: curator notes
+
+For data/listings/sfxengine.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- The developer site (indiesfx.co.uk) only links to Steam; Steam is the `url`.
+- Filed in Experimental next to rfxgen (sound-effect generators). Alternative: Workstations › Modular & patching, or Effects, since it also processes existing sounds.
+- SFXEngine's own trailers are hosted on Steam; YouTube videos by the developer (SFXEngine Samples, Creation Speed, An Exploding Chicken) failed the oEmbed check, so none are listed. Don't confuse it with "sfxengine", an unrelated AI web tool.
+- Bolt-on DLC prices not read. No press mentions found. Reddit not checked. Used by: none found.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Experimental: the developer calls it "sound creation software ... for the creation of sound effects in a modular way", closest to rfxgen on that shelf. Facts from the Steam API, store page and Steam news.

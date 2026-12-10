@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Magenta RealTime 2
 slug: magenta-realtime
 developer: Google (Magenta team)
@@ -21,9 +21,8 @@ last_update_note: "v2.0.3 (GitHub release, 30 Jul 2026); MRT2 weights published 
 added: 2026-12-07
 differentiators:
   - text: "Streams music continuously as you steer it, like a band you jam with."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Comes with Mac apps and an AUv3 plugin."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: real-time
     why: "Streams music continuously, fast enough to steer while it plays."
@@ -93,23 +92,3 @@ used_by_note: "Source is the artist's own YouTube video (title read via oEmbed);
 
 ## Summary
 Google's open-weights model for live music generation. Instead of rendering a finished track, it streams instrumental music continuously while you steer it with text and audio prompts, so it behaves more like a band you jam with. Version 2 comes with ready-made Mac apps and an AUv3 plugin, plus the code and weights to build your own.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Licence from the Hugging Face card "Terms of Use" (read 7 Dec 2026): codebase Apache 2.0, weights CC BY 4.0, plus extra usage terms (no infringing uses). Some community re-uploads tag Apache-2.0; ignore those.
-- Platforms: README hardware table lists Apple chips; Linux/Colab inferred from Python inference. AUv3 from the repo's examples/mrt2/auv3 and the apps page link; pre-built app list not read in detail.
-- Name: listing covers MRT2; MRT (v1, Jun 2025) was the first release. Slug kept version-free.
-- Jordan Rudess used_by is light (short clip of him trying it). Gad's call.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- No independent press found (only court filings in the Lyria lawsuit).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "a state-of-the-art open-weights model for real-time music generation".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

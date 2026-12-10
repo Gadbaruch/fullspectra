@@ -1,0 +1,16 @@
+# MAP: curator notes
+
+For data/listings/gforce-map.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price not shown on GForce's store (€ only); $119.99 assumed from other GForce instruments. Check.
+- Filed under Modular synths although it has no patch cables (pre-wired modular-style modulation).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a West Coast modular-style synth.
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

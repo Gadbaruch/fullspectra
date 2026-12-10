@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Wider 2"
 slug: polyverse-wider
 developer: Polyverse
-developer_note: "Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse"
 category: effects/stereo-imaging
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.9+ and Windows, 64-bit · also VST2 · version 1 still on the App Store for iPhone and iPad"
@@ -20,11 +19,8 @@ last_update_note: "Version 2 released Apr 2023"
 added: 2026-12-09
 differentiators:
   - text: "Widens mono sounds up to 200% while staying fully mono-compatible: the widened signal stays in phase when summed."
-    vs: &peers [auburn-sounds-panagement-2, brainworx-bx-stereomaker, cableguys-panshaper, klevgrand-haaze-2, photondsp-3d-wideengine, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "A low bypass keeps the bass centred."
-    vs: *peers
   - text: "Made with Infected Mushroom; free."
-    vs: *peers
 keywords:
   - k: transparent
     why: "Width without phase problems in mono."
@@ -61,29 +57,9 @@ mentions:
     date: "2018-05"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A free stereo widener that spreads mono sounds wide without the phase problems that make other wideners collapse in mono. One width control up to 200% and a low bypass to keep the bass in the middle. Made with Infected Mushroom.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found.
-- Image cropped from the hero banner (no standalone screenshot on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Stereo imaging: a mono-compatible widener.
-- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

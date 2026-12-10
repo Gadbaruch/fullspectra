@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BeepBox"
 slug: beepbox
 developer: John Nesky
@@ -27,9 +27,8 @@ keywords:
     why: "Its simple synth voices and drums suit retro, game-style music."
 differentiators:
   - text: "The whole song is saved in the page address, so sharing is copying a link."
-    vs: &peers [amped-studio, audiotool, bandlab, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "The original that JummBox and UltraBox build on."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -73,24 +72,3 @@ used_by: []
 
 ## Summary
 A tiny online tool for sketching and sharing instrumental tunes: click notes into a grid, arrange patterns, and the whole song is saved in the page address, so sharing is just copying a link. It's free, open source and a common first step into making game-style music; several fan-made versions build on it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
-- first_release: not verified.
-- Mods (JummBox, UltraBox and others) could be mentioned or listed separately.
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: beepbox.co: "an online tool for sketching and sharing instrumental music"
-- 2026-12-07 demos oEmbed-checked; no official images found
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
-- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

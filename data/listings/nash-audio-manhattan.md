@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Manhattan"
 slug: nash-audio-manhattan
 developer: nash.audio (Chris Nash)
@@ -29,13 +29,9 @@ keywords:
     why: "Code embedded in the sequence runs live, reacting to MIDI input and data while the music plays."
 differentiators:
   - text: "Spreadsheet-style formulas sit inside the cells of a tracker-like pattern editor, so code and notes share one grid."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Switches between vertical tracker-style and horizontal DAW-style editing, with score and piano-roll views of the same pattern."
-    vs: *peers
   - text: "Comes with step-by-step coding tutorials built around pieces by New Order, John Williams, Max Richter and OutKast."
-    vs: *peers
   - text: "Free, and runs as a standalone app or as a VST/AU plug-in inside a DAW."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -116,25 +112,3 @@ used_by: []
 
 ## Summary
 A free hybrid of music sequencer and programming language. Notes go into a pattern editor you can view as tracker columns, DAW-style rows, piano roll or score, and any cell can hold a formula that generates or transforms the music as it plays, from simple expressions to loops, functions and parallel threads. It comes with 100+ sampled instruments, subtractive, FM and physical-modelling synths, mixing and effects, and runs standalone or as a VST/AU plug-in. Interactive tutorials teach coding through familiar pieces, so it's for musicians who want to learn to code, and coders who want to write music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- procedural / algorithmic → suggest: generative (used)
-- live coding → suggest: real-time (used)
-
-## Missing / to check
-- Shelf: the developer calls it "a hybrid music editor and code language" and Steam a "hybrid music sequencer and programming language"; it's a finished app and plug-in, so New & experimental. Alternatives: Code › Live coding (it supports live coding) or Workstations › Trackers (its main view is tracker-style; Nash researches trackers).
-- Plug-in format: nash.audio says "VST/AU Plugin" with a vst2-named icon; VST3 not stated, so only AU and Standalone are in formats.
-- Mac App Store link not captured (the page shows an App Store badge); Apple Silicon support not stated.
-- Unity integration is "coming soon" per nash.audio; Sonicstate (search snippet) mentions Unity and Unreal plug-ins. Not added as a feature.
-- Price: free now; Steam (per search summary) mentions a possible freemium model for professional features later. Recheck.
-- Sonicstate 2026 article "ADC26: Chris Nash - This Little World" found in search; not read, may be about another project.
-- Reddit and Equipboard not checked. Used by: none found; BBC Music Day 2018 and BBC Digital Cities 2020 artworks used it (developer's own claim), which are projects, not artists.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental: nash.audio calls it "a hybrid music editor and code language unifying MIDI sequencing and procedural music generation", standalone or VST/AU. Facts from nash.audio/manhattan, the Steam store API, page and news, Sonicstate and NIME search results, and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all 16 live listings on the shelf plus the three added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

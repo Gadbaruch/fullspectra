@@ -1,0 +1,25 @@
+# LFO Tool: curator notes
+
+For data/listings/xfer-lfo-tool.md. Never shown on the site.
+
+## Pending keywords
+- visual, hands-on, lightweight are Utilities feels, used here because no Effects feel describes "drawn modulation". Suggest: allow them for Effects, or a new 'rhythmic' / 'pumping' keyword.
+
+## Missing / to check
+- Shelf: Xfer calls it "LFO shaping" (volume / cutoff / pan); filed under Modulation. Dynamics is the alternative (most use it for sidechain ducking).
+- Formats: Xfer says VST, AU and AAX (2+64-bit); VST3 not stated. VST2 is not a filter value.
+- Release date: earliest official video 17 Mar 2011; MusicRadar review May 2011. Last update unknown.
+- Only one mention found; no recent review.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Modulation: Xfer's description "Powerful LFO Shaping" of volume, filter and pan.
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "OneShot"
 slug: klevgrand-oneshot
 developer: Klevgrand
@@ -20,11 +20,9 @@ last_update_note: "OneShot2 (Motion engine) released March 2026, per Klevgrand's
 added: 2026-12-08
 differentiators:
   - text: "Multi-sampled drum kits with velocity layers, round robins and humanize controls, focused on realistic dynamics."
-    vs: &peers [gforce-icondrum, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "OneShot2's Motion engine plays timed phrases such as cymbal swells, shaker patterns and brush strokes."
-    vs: *peers
   - text: "Drop in your own samples to make them playable; each slot has its own mixer channel and multi-output routing."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Detailed multi-sampled acoustic drums."
@@ -70,32 +68,9 @@ mentions:
     date: "2026-03"
     note: "Launch news for version 2."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A drum sampler from Klevgrand built for realistic single hits: multi-sampled kits with velocity layers, round robins and humanize controls, and your own samples made playable. OneShot2 adds a Motion engine for timed phrases such as cymbal swells, shaker patterns and brushes. Each slot has its own mixer channel, effects and outputs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- MusicRadar launch headline shortened.
-- Klevgrand's own price not checked; $199.99 from retailers.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum samplers: a sampled drum instrument.
-- 2026-12-08 differentiators re-checked against new shelf peers (decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

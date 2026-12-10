@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "AudioMaster"
 slug: future-moments-audiomaster
 developer: Future Moments
@@ -20,11 +20,9 @@ last_update_note: "Version 4.4, 12 Nov (App Store version history; year assumed 
 added: 2026-12-08
 differentiators:
   - text: "An iPhone and iPad app that also loads as an AUv3 plugin inside iOS music apps, with Audiobus and Inter-App Audio support."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Controls are 39 presets, three for each of 13 genres, plus a six-band EQ; there is no reference-track matching or loudness target."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Has presets for podcasts and voiceover alongside music, and adds reverb and delay to the master."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Its algorithm sets level and tone on import; you only pick a preset."
@@ -101,26 +99,3 @@ used_by: []
 
 ## Summary
 A mastering app for iPhone and iPad. You import a song, podcast or voiceover, and its algorithm raises the level and adjusts the tone; you then choose one of three presets for your genre or shape the sound with a six-band EQ before exporting. It also works as an AUv3 plugin inside iOS music apps. It suits people who record on a phone or tablet and want a louder, finished-sounding file without learning mastering.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- instant mastering → suggest: automatic (already used)
-
-## Missing / to check
-- Replacement: picked instead of CloudBounce (seed), whose company closed its business operations on 1 Apr 2025 according to a user-quoted notice on AppSumo; cloudbounce.com no longer answers. Chosen because it's an established mastering app reachable on official pages (App Store).
-- First release: not found. The earliest dated evidence on the App Store page is a review from Apr 2019, so 2019 is "at the latest" (low); the app ID suggests it may be older.
-- Subscription prices aren't shown on the US App Store page; a search snippet mentions "Trial + Annual $14.99" (not verified).
-- Developer site future-moments.com is linked from the App Store page but couldn't be opened (host not allowed); not verified.
-- The App Store listing also promotes AI video and Reels features; whether "AI" is used in the audio processing isn't stated, so no `ai` tag.
-- Mac support: listed for macOS 14.6+, apparently the iPad app on Mac; not added to `platforms` until confirmed.
-- Mentions: no independent review found beyond the ProVideo Coalition news item (not opened, date not seen). Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad, as the replacement for CloudBounce (closed); filed under Mastering assistants: the App Store copy calls it audio mastering that "instantly maximizes the volume and enhances" a recording, with genre presets. Facts from the App Store pages for AudioMaster and AudioMaster Pro; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

@@ -1,0 +1,23 @@
+# Mixcraft: curator notes
+
+For data/listings/acoustica-mixcraft.md. Never shown on the site.
+
+## Pending keywords
+- beginner-friendly: new; not in the Workstations feels set (describes audience, not quality; check it's acceptable).
+
+## Missing / to check
+- Home Studio list price not confirmed (launch offer was $19 vs $39).
+- Mentions: acoustica.com quotes MusicRadar reviews of Mixcraft 10; find and read the MusicRadar pages before adding.
+- Forum URL and Discord invite: forum host not read (menu text only); add exact URLs. Social channels (Facebook, Instagram, YouTube, Discord icons on the site) not recorded.
+- Reddit not checked. Used by: none found.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: Acoustica calls Mixcraft its DAW software for Windows
+- 2026-12-07 images from acoustica.com; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 price: Home Studio is $39 list on store.acoustica.com (8 Dec 2026; $19 on sale that day), so price_usd 79 → 39 with `price_from: true` (Gad: "anytime there are various prices on same product say From").
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

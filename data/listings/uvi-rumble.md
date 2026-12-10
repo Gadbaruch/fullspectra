@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Rumble"
 slug: uvi-rumble
 developer: UVI
-developer_note: "Maker of Falcon, sample libraries and effects"
 category: instruments/hybrid
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.14 Mojave to macOS 27 · Windows 10 to 11 (64-bit) · Standalone, VST3, AU, AAX · NKS compatible · 4 GB RAM · iLok licence, 3 activations (machines or dongles), internet needed to activate"
@@ -22,13 +21,9 @@ added: 2026-12-09
 tags: []
 differentiators:
   - text: "Splits each sound into three frequency bands (Body, Character, Air), and each band is a full synth engine with its own oscillator, wave-shaper and effect."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-mallets, arturia-augmented-strings, arturia-augmented-persia, arturia-augmented-woodwinds, arturia-augmented-grand-piano, arturia-augmented-yangtze, arturia-augmented-voices, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, future-audio-workshop-sublab, gothic-instruments-dronar, korg-m1, kilohearts-phase-plant, kv331-audio-synthmaster-3, klevgrand-tomofon, korg-trinity, kv331-audio-synthmaster-2, lunacy-cube, native-instruments-form, output-analog-brass-and-winds, output-analog-strings, output-signal, output-rev, output-substance, roland-d-50, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-eric-whitacre-eternity, spitfire-audio-jupiter, spitfire-audio-impressionism, spitfire-audio-olafur-arnalds-cells, spitfire-audio-phoenix, spitfire-audio-woodwind-evolutions, spitfire-audio-polaris, spitfire-audio-orbis, spitfire-audio-symphonic-motions, the-usual-suspects-jade, surge-xt, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "An AM Injector lets one band's level drive another's, so pumping and rhythmic movement happen inside a single voice."
-    vs: *peers
   - text: "The bands meet in a three-band compressor whose split follows the synth bands, then a master EQ."
-    vs: *peers
   - text: "Nine oscillator models per band include a kick drum engine and a bass sampler that imports your own samples."
-    vs: *peers
 keywords:
   - k: aggressive
     why: "Built for growls, wobbles, reese and distorted bass, with destructive effect chains."
@@ -131,13 +126,6 @@ mentions:
     date: "2026-06"
     note: "Launch news with prices and the SonicPass option."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/user/UVIofficial
@@ -156,26 +144,3 @@ used_by_note: "UVI's page quotes Sunny Kale, Audio Anthem, Cooper Anderson, Virt
 
 ## Summary
 A bass synth from UVI that treats each frequency band as its own instrument. Body covers sub and low end, Character the mids and Air the top; each band picks from nine oscillator models (analog, wavetable, FM, phase distortion, vocal formant, wavefolding, noise, kick and a bass sampler), a wave-shaper and an effect chain, and the three meet in shared filters, a multiband compressor and a master EQ. It ships with a factory library of 808s, reese, wobbles, drones and motion presets. For producers of bass-led electronic music and cinematic sound design.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD list price ($199) is from KVR, Attack Magazine and Sound On Sound; UVI's store showed euros only to us (€199, 9 Dec 2026).
-- SonicPass inclusion is from Gearnews only; UVI's page shows "Included in" SonicPass and SonicBundle labels but we didn't confirm the terms.
-- Current version (1.0.3, per KVR) has no date; no changelog found on UVI's site.
-- MusicTech review blocked fetch: date and score not read (a search summary says 7/10, unverified).
-- Reddit couldn't be searched (blocked for our tools); KVR forum and Gearspace threads not checked. No official UVI Discord or forum found.
-- Equipboard: no item page found.
-- Used by: searched Sound On Sound and producer columns; only launch news. UVI's page names producers (Sunny Kale, Audio Anthem, Cooper Anderson, Virtual Riot) in praise quotes, with no named release.
-- Scope: Rumble is its own standalone app and VST3/AU/AAX plugin (not a Falcon or UVI Workstation patch), so it passes the single-host test; installing needs UVI Portal.
-- Shelf: filed under Hybrid with Pigments, Phase Plant, Serum 2 and SubLab (multi-engine synths with a sampler oscillator). Alternative: Synths › Wavetable; there is no bass-synth shelf.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Hybrid: UVI calls it a "multiband bass synthesizer" whose three band engines each pick from nine oscillator models, from virtual analog, wavetable and FM to a bass sampler with user import, so synthesis and samples are combined in one instrument.
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

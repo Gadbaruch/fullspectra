@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Drops: Rhythm Garden"
 slug: drops-rhythm-garden
 developer: Planeta
@@ -27,9 +27,8 @@ keywords:
     why: "You make rhythms by placing shapes and watching balls drop and bounce on them, not by playing notes."
 differentiators:
   - text: "Balls fall under gravity onto shapes you place, so the rhythm comes from where and when they hit."
-    vs: [electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Its shape and sound sets were made with electronic musician Patrick Russell and composer Patrick Higgins."
-    vs: [electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
+peers_checked: 2026-12-09
 tags: []
 industry_use: none found
 risk_label: none
@@ -118,26 +117,3 @@ used_by: []
 
 ## Summary
 A VR instrument where rhythm comes from gravity. In a calm garden you place shapes in the air, and balls fall and bounce off them, each hit playing a sound, so the way you arrange the space becomes a looping, layered rhythm. The first shape and sound sets were made with Patrick Russell and Patrick Higgins. It's for PC VR owners with little or no music background who want a relaxed way to build rhythms, with deeper settings for those who want to fine-tune.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- physics → not on the Feels list (gravity and bouncing drive the rhythm)
-- rhythmic → not on the Feels list
-
-## Missing / to check
-- Toys test: passes. It's a self-contained VR toy for making rhythms, with no export or DAW link found.
-- The developer's site (drops.garden / planeta.cc) is behind a Cloudflare challenge and was not read. `url` points to the Steam page instead.
-- Viveport store page not found; it's only known from the HTC VIVE video title. Check before adding it as a store.
-- No Quest standalone version found; Meta lists it under PC VR only.
-- Last update unknown: Steam news and patch notes not read.
-- Mention titles for RA, gearnews, CDM and CLOT come from search results; those pages were not read in full.
-- Community channels: Planeta's own social accounts not checked (site unreachable); steamcommunity.com is refused by the proxy, so Steam discussions were not checked.
-
-## History
-- 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Toys › VR / XR worlds because Steam calls it "a gravity based musical instrument set in a serene environment and designed from the ground up for VR", made for "those with little or no musical background". Facts come from the Steam store page, Meta's PC VR store page and blog, and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

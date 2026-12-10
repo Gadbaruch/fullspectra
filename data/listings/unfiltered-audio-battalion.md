@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Battalion"
 slug: unfiltered-audio-battalion
 developer: "Unfiltered Audio"
-developer_note: "US developer of experimental effects and instruments; plug-ins sold through Plugin Alliance and on unfilteredaudio.com"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · iOS version as an AUv3 app · activated with a Plugin Alliance account"
@@ -29,9 +28,8 @@ keywords:
     why: "Pattern sequencing and fast tweaking."
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "A graphic sequencer and modulation per voice."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -97,55 +95,8 @@ mentions:
     url: https://www.soundonsound.com/news/battalion-drum-machine-unfiltered-audio
     date: "2024-04"
     note: "Launch news."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (PA sells and activates the plug-ins)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: X
-      url: https://twitter.com/unfilteredaudio
-    - label: Instagram
-      url: https://www.instagram.com/unfilteredaudio/
-    - label: Facebook
-      url: https://www.facebook.com/unfilteredaudio
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
 used_by: []
 ---
 
 ## Summary
 A drum machine that mixes synthesized and sampled voices, with synthesis controls per voice, a library of over 1,000 samples, your own samples, a graphic sequencer and modulation. Also available as an iOS app.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Placement: drum-synths; workstations/grooveboxes is an alternative because of the sequencer.
-- Which Plugin Alliance subscription tiers include this plug-in was not checked.
-- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
-- 2026-12-07 filed under instruments/drums-percussion/drum-synths: drums generated from synthesis (plus samples)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

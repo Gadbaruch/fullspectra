@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Dn-FamiTracker"
 slug: dn-famitracker
 developer: Dn-Programming-Core-Management
@@ -20,11 +20,8 @@ last_update_note: "Dn0.5.3 released 25 May 2026 (GitHub releases); unreleased ch
 added: 2026-12-09
 differentiators:
   - text: "Writes only for the NES/Famicom: the 2A03 chip plus the VRC6, VRC7, MMC5, FDS, N163 and Sunsoft 5B expansion chips."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Exports NSF, NSF 2.0 and NSFe files that play in NES music players and on real hardware, plus a WAV per channel."
-    vs: *peers
   - text: "A maintained fork of 0CC-FamiTracker (itself derived from FamiTracker) that adds OPLL-as-VRC7, new effect commands and full text import and export."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "Made for NES/Famicom music, within the real chip's channel and sound limits."
@@ -101,21 +98,3 @@ used_by: []
 
 ## Summary
 A free, open-source tracker for writing NES and Famicom music. Songs are typed into a vertical pattern grid, one column per sound channel of the console's 2A03 chip, and can add the extra channels of Famicom expansion chips such as the VRC6, VRC7, FDS, MMC5, Namco 163 and Sunsoft 5B. It exports NSF files that play on real hardware and in game-music players, plus WAV audio, and accepts MIDI input. It's for chiptune musicians and homebrew game developers on Windows who want the classic FamiTracker way of working in a version that is still updated.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- retro (not in the Feels list)
-
-## Missing / to check
-- No press coverage read directly; Battle of the Bits has a Lyceum page (https://battleofthebits.com/lyceum/View/Dn-FamiTracker), seen only in search results.
-- Whether the FamiTracker.org Discord is run by the D.P.C.M. team: not confirmed (marked unofficial).
-- Whether it opens FamiTracker (.ftm) and 0CC modules: expected for a fork, but not stated in the README; not claimed.
-- The project adopted a no-LLM-generated-content policy in Dn0.5.3 (contributions); not relevant to users but noted.
-- Official images: the help pages show only dialogs; the main window image is a third-party video frame.
-- No sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Trackers: the README describes it as a fork of 0CC-FamiTracker, a tracker for the NES/Famicom 2A03 and expansion chips. Facts from the GitHub repo (README, releases, changelog), the official help site, search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Sound Blocks"
 slug: sound-blocks
 developer: "Nazaray"
@@ -29,11 +29,8 @@ keywords:
     why: "Made for children, non-musicians and gamers as a way into composing; Steam lists it under Education."
 differentiators:
   - text: "You compose by placing blocks of sound on a grid and wiring them together, so a song is a small machine that plays and loops along its connections."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Control Blocks change speed, timing and randomisation along the path, and effects pedals shape the sound."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "In Early Access on Steam for Windows, Mac and Linux, after a Kickstarter campaign."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -96,16 +93,3 @@ used_by: []
 
 ## Summary
 A playful composition app where you place blocks of sound anywhere on a grid, connect them with wires and press play, watching each block animate as it sounds. Control Blocks add changes of speed, timing and randomness, and effects pedals process the result, so small layouts grow into looping musical machines. It's for kids, gamers and non-musicians, with enough depth for producers who want a visual sketchpad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- Steam (Early Access) mentions an arrangement mode still being polished; the developer's stated Early Access timeline was 6–8 months (search result).
-- Product Hunt commenter compared it to Reactable/Rotor; not used.
-- Solo-developer and Kickstarter facts from search results (Synthtopia, Product Hunt), not read in full.
-- Toys test: Nazaray says it is for professional producers too; filed as a toy by its own framing (playground, Education genre). Alternative: Effects > MIDI tools.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: nazaray.co calls it 'A playground for making music' and Steam 'a playful music composition app designed for gamers and non-musicians'. Facts from the Steam API and news, nazaray.co, YouTube oEmbed and search results.

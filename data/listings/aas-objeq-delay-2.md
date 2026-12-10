@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Objeq Delay 2"
 slug: aas-objeq-delay-2
 developer: Applied Acoustics Systems
-developer_note: "Canadian physical-modelling specialist (Chromaphone, String Studio, Lounge Lizard)"
 category: effects/delay
 platforms: [macOS, Windows]
 platforms_note: "macOS (64-bit, Apple Silicon and Intel) · Windows 10+ 64-bit · NKS support"
@@ -20,11 +19,8 @@ last_update_note: "Version 2 of the 2017 Objeq Delay; reviewed May 2026"
 added: 2026-12-09
 differentiators:
   - text: "A delay that runs echoes through a modelled acoustic object (plates, membranes, strings, beams) so repeats take on its resonance."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, klevgrand-parrot, cocoa-delay]
   - text: "Four delay topologies, a filter module and psychoacoustic panning."
-    vs: *peers
   - text: "Two modulators fed by six sources."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Echoes that ring like struck objects."
@@ -74,29 +70,9 @@ mentions:
     date: "2017-12"
     note: "Review of version 1."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A delay that passes its echoes through a modelled acoustic object, such as a plate, membrane, string or beam, so the repeats ring with that object's tone. Four delay layouts, a filter, two modulators and wide stereo panning.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Exact release month of version 2 not checked (reviewed May 2026).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a resonator delay.
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

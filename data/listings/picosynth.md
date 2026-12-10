@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "picoSYNTH"
 slug: picosynth
 developer: "Johan Peitz"
@@ -29,11 +29,8 @@ keywords:
     why: "Live tuning while you build, with springy cables you drag between devices."
 differentiators:
   - text: "A toy modular synth: pixel-art gear wired with springy patch cables, limited to four speakers per rig."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Saves rigs as easy-to-read text files and exports WAV for use in other software."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Sold on Steam and on itch.io from $4.95, where the purchase includes a Linux build and a Steam key."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -103,14 +100,3 @@ used_by: []
 
 ## Summary
 A small modular synth made as a toy: you add pieces of pixel-art equipment such as oscillators, sequencers and speakers, connect them with springy cables and tune them while they play, to make bleeps, beats and loops. Rigs save as text files and loops export as WAV. It's for curious beginners and pixel-art fans who want to play with patching without a real modular system.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- apskeppet.se lists picoSYNTH but shows no price; Bluesky account not recorded (URL not seen).
-- Mentions from search results; not read in full.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Toys test: WAV export makes it usable in tracks, but the developer frames it as a toy; alternative Instruments > Synths > Modular synths.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam calls it 'a toy modular synth kit giving you a playful way to create simple loops and beats'. Facts from the Steam API, johanpeitz.itch.io, apskeppet.se, YouTube oEmbed and search results.

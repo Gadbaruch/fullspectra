@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MS-20 V2"
 slug: korg-ms-20
 developer: KORG
-developer_note: "Synth maker; the software is part of the KORG Collection"
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows]
-platforms_note: "macOS 12+ (Apple Silicon native) · Windows 11 · AU on Mac only · internet connection needed"
 formats: [VST3, AU, AAX]
 price_usd: 99.99
 price_model: paid
@@ -21,11 +19,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "KORG's own circuit-modelled MS-20 (Component Modeling Technology), from the maker of the 1978 original."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "Includes the MS-20's external signal processor, so audio can be patched in and processed."
-    vs: *peers
   - text: "V2 adds two multi-effects and 250 presets to the hardware panel."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: aggressive
     why: "Known for its screaming, self-oscillating high- and low-pass filters."
@@ -79,41 +75,8 @@ mentions:
     title: "Korg Collection 2: Korg's synthesizer history in software form has evolved"
     url: https://www.gearnews.com/korg-collection-2-korgs-synthesizer-history-in-software-form-has-evolved/
     note: "News on the Collection 2 update that brought the V2 versions."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@KorgOfficial
 used_by: []
 ---
 
 ## Summary
 KORG's software recreation of the MS-20, its 1978 semi-modular monosynth with two oscillators, ring modulation and the famous self-oscillating high- and low-pass filters. The circuits are modelled component by component, and the patch panel, including the external signal processor for audio input, works with on-screen cables. For producers who want MS-20 basses, leads and filter abuse in a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: KORG's shop page didn't render without JavaScript; $99.99 is the list price at Plugin Boutique. Check on korg.shop.
-- Standalone app: see M1 V2 (not set until KORG's own page confirms it).
-- Shelf: filed with Arturia's KORG MS-20 V under Modular synths (semi-modular patching). Alternative: Analog-style.
-- Famous use not searched beyond the review outlets.
-- Reddit and Instagram not checked.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: KORG calls it a "semi-modular synthesizer", same shelf as Arturia's KORG MS-20 V.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

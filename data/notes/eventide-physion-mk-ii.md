@@ -1,0 +1,28 @@
+# Physion Mk II: curator notes
+
+For data/listings/eventide-physion-mk-ii.md. Never shown on the site.
+
+## Pending keywords
+- transient-shaping (central to the product; not on the Feels list)
+- sound-design (Eventide and reviewers pitch it for sound design; not on the Feels list)
+
+## Missing / to check
+- Category: Eventide calls it a "Transient/Tonal Multi-Effects Plugin" and Plugin Boutique sells it under Effects > Multi-Effect, so it's filed under Multi-FX. Alternative: Spectral & granular (the split is a spectral process and Crystals is granular-style), but that isn't how Eventide or stores describe it.
+- Price: $149 list on Eventide's page (sale $74.50 shown on the buy buttons that day, not used). The regular price at launch in 2022 was $179 (KVR, Sound On Sound). Euro price not shown.
+- last_update: KVR shows version 1.3.8 without a date; Eventide's page shows no version.
+- Famous use: none found for Mk II. Mixonline (Jan 2022) says Luke Steele (Empire of the Sun) used Eventide's Physion mainly for reverb on "Listen to the Water", but that predates Mk II (Sept 2022), so it refers to the discontinued original Physion and isn't used here. Equipboard has a Mk II page; no primary-sourced claim checked.
+- Original Physion (Mk I, 2016 per Synthtopia) is discontinued (KVR); no separate listing.
+- Production Expert "First Look" exists but wasn't read.
+- Reddit not reachable for our search tool; Instagram and TikTok not checked.
+
+## History
+- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Eventide's page title calls it a "Transient/Tonal Multi-Effects Plugin" and the tagline "A New Dimension in Multi-FX"; Plugin Boutique files it under Effects > Multi-Effect.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

@@ -1,0 +1,30 @@
+# Radiator: curator notes
+
+For data/listings/soundtoys-radiator.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Effects feels set)
+
+## Missing / to check
+- Charity: product page says 100% of Radiator sales are donated to non-profits; soundtoys.com reports $61,000 raised for Médecins Sans Frontières (18 Nov 2025). MusicRadar says sales after 1 Nov 2025 go to World Central Kitchen; check the current beneficiary if we mention it.
+- Product page quotes (Butch Walker, Billy Bush) are Soundtoys marketing, not used.
+- Release date: KVR news, 20 Mar 2012: Little Radiator free until 29 Mar, "Radiator coming April 2012".
+- No euro price: soundtoys.com lists dollars only.
+- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
+- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
+- 2026-12-07 filed under effects/saturation-distortion: soundtoys.com product page subtitle and description ("Tube Warmth For Your Mix: dual drive tube input channel and EQ")
+- 2026-12-07 approved by Gad
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

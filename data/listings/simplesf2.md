@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "simpleSF2"
 slug: simplesf2
 developer: simpleSoundbank
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Plays SF2 and SFZ SoundFonts in any DAW."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, komorra-mksamplestorm, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler]
   - text: "Filter, two envelopes and glide; follows MIDI program changes for General MIDI files."
-    vs: *peers
   - text: "Optional paid unlock for 16 channels and effects."
-    vs: *peers
 keywords:
   - k: lightweight
     why: "A small player."
@@ -70,14 +67,3 @@ used_by: []
 
 ## Summary
 A free SoundFont player plugin: load SF2 or SFZ files, search presets and shape them with a filter, envelopes and glide. It follows program changes so General MIDI files play correctly.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Samplers: a SoundFont player.

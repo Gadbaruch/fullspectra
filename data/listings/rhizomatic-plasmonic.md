@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Plasmonic"
 slug: rhizomatic-plasmonic
 developer: Rhizomatic Software Synthesis
@@ -21,11 +21,9 @@ last_update_note: "Version 1.2.7 on 22 Mar 2024 per KVR's product timeline (sear
 added: 2026-12-08
 differentiators:
   - text: Pairs a self-oscillating waveguide resonator with a multimode ladder filter, in series or parallel, fed by two wavetable oscillators, an impulse and noise.
-    vs: &pm [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, soule-dsp-resonarium, tabs-labs-sculptor, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: All 300 factory presets are MPE-playable and mapped to eight macros.
-    vs: *pm
   - text: Its delay effects self-oscillate, and a Sympathetic effect adds harmonic resonances that respond to the incoming sound.
-    vs: *pm
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Envelopes, LFOs and Pulse triggers keep resonances and textures moving."
@@ -104,23 +102,3 @@ used_by: []
 
 ## Summary
 A synthesizer that mixes physical modelling with subtractive synthesis. Two wavetable oscillators, an impulse generator and noise feed a self-oscillating resonator and a multimode ladder filter, set in series or parallel, then a deep modulation system and resonant, self-oscillating delay effects shape the sound. It covers plucked strings and struck objects as well as pads, leads and drones, with MPE and microtuning support. It suits sound designers and players with MPE controllers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Image shows version 1.1; no newer screenshot on the page.
-- Last update (1.2.7, Mar 2024) comes from KVR's timeline via search results; Rhizomatic's site shows no changelog.
-- AAX: some coverage mentions it, the developer page lists only AU, VST3 and standalone.
-- The gearnews mention title is taken from its URL slug (search result showed no headline).
-- Developer quotes on the page (users, reviewers) are testimonials, not "used by".
-- Used by: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Synths › Physical modelling: developer page says it "captures the complex acoustic resonances of Physical Modeling" and adds subtractive synthesis. Facts from rhizomatic.fr (product page: specs, formats, price, screenshot), search results (release and update dates) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy, physical-audio-preparation-2) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

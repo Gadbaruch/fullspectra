@@ -1,0 +1,32 @@
+# Quadra: curator notes
+
+For data/listings/cherry-audio-quadra.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- MusicTech review page returned 403; score, pros/cons ("Lush, vintage-style sound", no MPE, some generic presets) and its date come from search results only. Review date unknown (likely late 2021 or 2022).
+- Price: Cherry Audio's page shows $49 list (on sale at $29 on 2026-12-08); launch MSRP was $59 per Synthtopia and MusicRadar.
+- VST2 is listed by Cherry Audio but isn't a filter value; noted in platforms_note.
+- Preset count: Cherry Audio says 450+; not used in the listing.
+- Equipboard page (https://equipboard.com/items/cherry-audio-quadra) has no artist entries. Famous use: SOS, MusicTech, MusicRadar, Mixonline, Attack and Equipboard searched; none found. Mix with the Masters / Pensado's Place not searched.
+- Subreddit: none checked beyond Cherry Audio's site links.
+- The product page shows tester and artist headshots; not read as sourced use of Quadra.
+
+## History
+- 2026-12-08 created and published by Claude from the scout queue; filed under Analog-style: Cherry Audio calls it "a super-accurate and immensely improved emulation of the ARP Quadra synthesizer".
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-multi-poly-native); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-tvs-pro, korg-polysix); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-106); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

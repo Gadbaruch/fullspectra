@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Phaser BI-TRON"
 slug: arturia-phaser-bi-tron
 developer: Arturia
-developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
 category: effects/modulation
 platforms: [macOS, Windows]
-platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX]
 price_usd: 49
 price_eur: 49
@@ -21,9 +19,8 @@ last_update_note: "v1.5.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Models the Mu-Tron Bi-Phase: two sweep generators and two 12-stage phasers."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, minimal-audio-ripple-phaser, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, sync-audio-megamod]
   - text: "Flexible routing between the two phasers."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: spacey
     why: "Arturia calls it space age."
@@ -89,56 +86,8 @@ mentions:
     title: "Arturia: 3 Modulation FX You'll Actually Use Plug-In"
     url: https://tapeop.com/reviews/gear/140/3-modulation-fx-youll-actually-use-plug-in
     note: "Review of the 3 Modulation FX bundle."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://www.arturia.com/support
-      note: "Arturia support, FAQ and manuals"
-    - type: Community
-      status: official
-      url: https://www.arturia.com/community
-      note: "Arturia community hub"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/Arturiaweb
-    - label: Instagram
-      url: https://www.instagram.com/arturia_official
-    - label: TikTok
-      url: https://www.tiktok.com/@arturia_official
-    - label: Facebook
-      url: https://www.facebook.com/arturia.instruments
 used_by: []
 ---
 
 ## Summary
 A recreation of the Mu-Tron Bi-Phase double phaser pedal, with two sweep generators, two 12-stage phasers and flexible routing. For retro, sci-fi movement on guitars and synths.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: 0 official Arturia and 4 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views). A second, wider search (7 Dec 2026) added more, including bundle or older-version videos: One added demo reviews the whole 3 Modulation FX bundle.
-- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
-- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
-- Discord and subreddit not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/modulation from the Arturia FX Collection grouping and the product page
-- 2026-12-07 used-by research added by agent, requested by Gad
-- 2026-12-07 independent demos added by agent, requested by Gad
-- 2026-12-07 independent mentions added by agent, requested by Gad
-- 2026-12-07 more independent demos added by agent, requested by Gad
-- 2026-12-07 approved by Gad ("approve the Arturia listings")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-instant-flanger-mk-ii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-ripple-phaser); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

@@ -31,6 +31,32 @@ ableton:
   about: Makers of Live, plus the Push and Move controllers and the Note app.
   checked: true
   source: https://en.wikipedia.org/wiki/Ableton
+  note: Berlin; founded 1999. Makes Live, Push, Move and Note
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.com/invite/ableton
+        note: Ableton server; invite from ableton.com (Extensions page), 7 Dec 2026
+      - type: Forum
+        status: official
+        url: https://forum.ableton.com/
+        note: Ableton forum
+      - type: Subreddit
+        status: unofficial
+        url: https://www.reddit.com/r/ableton/
+        note: r/ableton, large and active
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/ableton
+      - label: Instagram
+        url: https://www.instagram.com/ableton
+      - label: TikTok
+        url: https://www.tiktok.com/@ableton
+      - label: X
+        url: https://twitter.com/ableton
+      - label: Facebook
+        url: https://www.facebook.com/ableton
 
 ace-studio-and-stepfun:
   name: ACE Studio and StepFun
@@ -72,6 +98,23 @@ air-music-technology:
   about: inMusic's plug-in maker, behind Hybrid, Vacuum, Loom and the instruments bundled with Pro Tools.
   checked: false
   source: https://www.airmusictech.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/AIRmusictech
+      - label: Instagram
+        url: https://www.instagram.com/airmusicplugins
+      - label: Facebook
+        url: https://www.facebook.com/AIRmusictech/
+      - label: X
+        url: https://x.com/airmusictech
 
 alex-mclean-and-tidalcycles-contributors:
   name: Alex McLean and TidalCycles contributors
@@ -175,6 +218,27 @@ arturia:
   about: Software and hardware instruments, best known for its V Collection of classic synth recreations.
   checked: true
   source: https://en.wikipedia.org/wiki/Arturia
+  note: Grenoble, France; founded 1999. Hardware and software instruments and effects
+  platforms_note: macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://www.arturia.com/support
+        note: Arturia support, FAQ and manuals
+      - type: Community
+        status: official
+        url: https://www.arturia.com/community
+        note: Arturia community hub
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/Arturiaweb
+      - label: Instagram
+        url: https://www.instagram.com/arturia_official
+      - label: TikTok
+        url: https://www.tiktok.com/@arturia_official
+      - label: Facebook
+        url: https://www.facebook.com/arturia.instruments
 
 aslp-lab-northwestern-polytechnical-university:
   name: ASLP-lab (Northwestern Polytechnical University)
@@ -204,6 +268,21 @@ audio-modeling:
   about: Founded by Stefano Lucato and Emanuele Parravicini; makers of the SWAM physically modelled instruments.
   checked: true
   source: https://audiomodeling.com/about
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://community.audiomodeling.com/
+        note: Audio Modeling Community forum (same as the other SWAM listings)
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/audiomodeling
+      - label: Instagram
+        url: https://www.instagram.com/audiomodeling
+      - label: Facebook
+        url: https://www.facebook.com/audiomodeling
+      - label: X
+        url: https://twitter.com/audiomodeling
 
 audiotool:
   name: Audiotool
@@ -245,6 +324,25 @@ baby-audio:
   about: Founded by Caspar Bock Soerensen; character effects and instruments for desktop and iOS.
   checked: false
   source: https://babyaud.io/about
+  note: Independently owned; instruments and effects for desktop and iOS
+  platforms_note: macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://babyaud.io/knowledge-base
+        note: Baby Audio knowledge base and support
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@BABYAudio-official
+      - label: Instagram
+        url: https://www.instagram.com/babyaud.io/
+      - label: TikTok
+        url: https://www.tiktok.com/@babyaud.io
 
 bandlab-technologies:
   name: BandLab Technologies
@@ -321,6 +419,27 @@ brainworx:
   size: medium
   about: Plugin developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026).
   checked: false
+  note: German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)
+  platforms_note: macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/AudioSuite · activated with a Plugin Alliance account
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.plugin-alliance.com/hc/en-us
+        note: Plugin Alliance help centre (linked from plugin-alliance.com)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@PluginAllianceTV/
+      - label: Instagram
+        url: https://www.instagram.com/pluginalliance/
+      - label: Facebook
+        url: https://www.facebook.com/pluginalliance
 
 brian-eno-and-peter-chilvers:
   name: Brian Eno and Peter Chilvers
@@ -330,6 +449,15 @@ brian-eno-and-peter-chilvers:
   about: The ambient composer and the musician and software designer behind Bloom, Trope, Scape and Reflection.
   checked: false
   source: https://www.generativemusic.com/bloom.html
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@generativemusicapps
 
 charlie-roberts-and-contributors:
   name: Charlie Roberts and contributors
@@ -347,6 +475,25 @@ cherry-audio:
   about: Makers of the Voltage Modular platform and many vintage-synth emulations.
   checked: false
   source: https://cherryaudio.com/
+  note: US maker of low-cost vintage synth models and the Voltage Modular system
+  platforms_note: macOS 10.13+ (Apple Silicon native) and Windows 7+ · plugin and standalone · internet needed for activation
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/cherryaudiovst
+      - label: Instagram
+        url: https://www.instagram.com/cherryaudiovst
+      - label: Facebook
+        url: https://www.facebook.com/cherryaudiovst
+      - label: X
+        url: https://www.twitter.com/cherryaudiovst
 
 christoph-hart:
   name: Christoph Hart
@@ -480,6 +627,27 @@ elysia:
   size: small
   about: Maker of discrete Class A studio hardware; its plugins are developed by Brainworx.
   checked: false
+  note: German maker of discrete Class A studio hardware; its plug-ins are developed by Brainworx and sold through Plugin Alliance
+  platforms_note: macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.plugin-alliance.com/hc/en-us
+        note: Plugin Alliance help centre (PA sells and activates the plug-in)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@PluginAllianceTV/
+      - label: Instagram
+        url: https://www.instagram.com/pluginalliance/
+      - label: Facebook
+        url: https://www.facebook.com/pluginalliance
 
 extream-software-development:
   name: eXtream Software Development
@@ -499,6 +667,30 @@ fabfilter:
   about: Founded by Frederik Slijkerman and Floris Klinkert; mixing and mastering plugins and synths.
   checked: false
   source: https://en.wikipedia.org/wiki/FabFilter
+  note: Amsterdam; founded 2002 by Frederik Slijkerman and Floris Klinkert
+  platforms_note: "macOS 10.13+ (Apple Silicon and Intel) · Windows 7 to 11, 64- or 32-bit · Also VST2 and AudioSuite · iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://www.fabfilter.com/forum
+        note: FabFilter user forum, linked from the site header
+      - type: Support
+        status: official
+        url: https://www.fabfilter.com/support
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/fabfilter
+      - label: Instagram
+        url: https://www.instagram.com/fabfilter_plugins
+      - label: Facebook
+        url: https://www.facebook.com/fabfilter
+      - label: Bluesky
+        url: https://bsky.app/profile/fabfilter.com
 
 falktx-kxstudio:
   name: falkTX (KXStudio)
@@ -865,6 +1057,26 @@ native-instruments:
   about: Started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026.
   checked: true
   source: https://en.wikipedia.org/wiki/Native_Instruments
+  note: Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026
+  platforms_note: macOS 15, 26 or 27 · Windows 10 or 11 · also VST2 · AU on macOS only · runs in any DAW and in Maschine
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://community.native-instruments.com/
+        note: NI online community, linked in the native-instruments.com footer
+      - type: Support
+        status: official
+        url: https://support.native-instruments.com/
+      - type: Discord
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/NativeInstruments/featured
+      - label: Instagram
+        url: https://www.instagram.com/nativeinstruments
+      - label: Facebook
+        url: https://www.facebook.com/NativeInstruments
 
 neold:
   name: NEOLD
@@ -873,6 +1085,26 @@ neold:
   size: small
   about: Hardware maker behind the U2A compressor and WARBLE; plugins sold through Plugin Alliance.
   checked: false
+  note: Hardware maker behind the U2A compressor and WARBLE; plug-ins sold through Plugin Alliance
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.plugin-alliance.com/hc/en-us
+        note: Plugin Alliance help centre (PA sells and activates the plug-in)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@PluginAllianceTV/
+      - label: Instagram
+        url: https://www.instagram.com/pluginalliance/
+      - label: Facebook
+        url: https://www.facebook.com/pluginalliance
 
 nick-thompson:
   name: Nick Thompson
@@ -927,6 +1159,28 @@ output:
   about: Founded by producer and composer Gregg Lehrman; sample subscriptions, plugins and Kontakt instruments.
   checked: true
   source: https://builtin.com/company/output
+  note: Founded 2013 by producer and composer Gregg Lehrman. Sample subscriptions, plugins and Kontakt instruments
+  platforms_note: "Kontakt library: runs in the free Kontakt Player or full Kontakt (Kontakt 5+; Kontakt 6.7+ for native Apple Silicon VST3/AU, Kontakt 7+ for AAX) · activated through Native Access, installed with Output Hub · NKS-ready"
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.output.com/en/
+        note: "Output Help Center: manuals, system requirements, FAQ"
+      - type: Discord
+        status: none-found
+        note: No Discord or forum link on output.com or the Help Center (7 Dec 2026)
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/outputsounds
+      - label: Instagram
+        url: https://www.instagram.com/output
+      - label: TikTok
+        url: https://www.tiktok.com/@output
+      - label: X
+        url: https://x.com/output
+      - label: Facebook
+        url: https://www.facebook.com/output
 
 overtone-contributors:
   name: Overtone contributors
@@ -1121,6 +1375,23 @@ softube:
   about: Plugin and hardware maker known for component-modelled emulations and the Modular platform.
   checked: false
   source: https://www.softube.com/modular
+  note: Swedish maker of modelled hardware plugins and the Console 1 mixing controllers
+  platforms_note: Mac and Windows · VST, VST3, AU and AAX · Softube account and activation
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/SoftubeStudios
+      - label: Instagram
+        url: https://www.instagram.com/softubestudios/
+      - label: Facebook
+        url: https://www.facebook.com/SoftubeStudios/
 
 sononym:
   name: Sononym
@@ -1160,6 +1431,31 @@ soundtoys:
   about: Started as Wave Mechanics in the mid-1990s by Ken Bogdanowicz and Bob Belcher, who had worked on the Eventide H3000; character effects.
   checked: false
   source: https://www.sevendaysvt.com/music/burlingtons-soundtoys-corners-the-creative-audio-market-9192004/
+  note: Effects maker founded as Wave Mechanics by engineers who worked on the Eventide H3000
+  platforms_note: macOS 10.15+ (Apple Silicon native) · Windows 10+ (not ARM) · Also VST2 and AAX AudioSuite, 64-bit only · internet needed to activate; iLok optional, two computers
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.soundtoys.com
+        note: Soundtoys support site (linked from soundtoys.com)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/soundtoys
+      - label: Instagram
+        url: https://instagram.com/soundtoys/
+      - label: TikTok
+        url: https://www.tiktok.com/@soundtoysofficial
+      - label: Facebook
+        url: https://www.facebook.com/soundtoys
+      - label: Bluesky
+        url: https://bsky.app/profile/soundtoys.bsky.social
 
 soundtrap:
   name: Soundtrap
@@ -1182,6 +1478,26 @@ spitfire-audio:
   about: Founded by Christian Henson and Paul Thomson; orchestral and cinematic sample libraries. Part of Splice since April 2025.
   checked: false
   source: https://en.wikipedia.org/wiki/Spitfire_Audio
+  note: London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025
+  platforms_note: Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.spitfireaudio.com/
+        note: Spitfire Audio help centre, FAQs and changelogs
+      - type: Discord
+        status: none-found
+        note: no Discord link on spitfireaudio.com (7 Dec 2026)
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/spitfireaudiollp
+      - label: Instagram
+        url: https://www.instagram.com/spitfireaudio/
+      - label: TikTok
+        url: https://www.tiktok.com/@spitfireaudio
+      - label: Facebook
+        url: https://www.facebook.com/SpitfireAudio
 
 spl:
   name: SPL
@@ -1191,6 +1507,28 @@ spl:
   size: small
   about: Sound Performance Lab, a studio hardware maker; plugins sold through Plugin Alliance.
   checked: false
+  platforms_note: macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.plugin-alliance.com/hc/en-us
+        note: Plugin Alliance help centre (PA sells and activates the plug-in)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: X
+        url: https://twitter.com/spltweets
+      - label: Facebook
+        url: https://www.facebook.com/soundperformancelab
+      - label: Instagram
+        url: https://www.instagram.com/soundperformancelab
+      - label: YouTube
+        url: https://www.youtube.com/soundperformancelab
 
 spotify-audio-intelligence-lab:
   name: Spotify (Audio Intelligence Lab)
@@ -1231,6 +1569,26 @@ steinberg:
   about: Part of Yamaha since 2005; created the VST plugin format.
   checked: false
   source: https://en.wikipedia.org/wiki/Steinberg
+  note: German maker of Cubase, Nuendo and the VST plugin standard
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/steinberg
+      - label: Instagram
+        url: https://www.instagram.com/steinbergmedia/
+      - label: TikTok
+        url: https://www.tiktok.com/@steinbergmedia
+      - label: Facebook
+        url: https://www.facebook.com/steinberg/
+      - label: SoundCloud
+        url: https://soundcloud.com/steinbergmedia
 
 strudel-contributors:
   name: Strudel contributors
@@ -1259,6 +1617,10 @@ surge-synth-team:
   size: small
   about: Volunteer team that took over Surge when it was open-sourced, and now maintains several other open synths.
   checked: false
+  community:
+    channels:
+      - label: GitHub
+        url: https://github.com/surge-synthesizer
 
 survios:
   name: Survios
@@ -1322,6 +1684,15 @@ tracktion:
   size: small
   about: Tracktion Corporation; Waveform, instruments and the open-source Tracktion Engine.
   checked: false
+  note: Tracktion Corporation; also makes the Waveform DAW, instruments and the open-source Tracktion Engine
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 u-he:
   name: u-he
@@ -1333,6 +1704,31 @@ u-he:
   about: Heckmann Audio GmbH, founded by Urs Heckmann; synths, effects and Eurorack modules.
   checked: false
   source: https://u-he.com/about/
+  note: Heckmann Audio GmbH (Berlin), founded by Urs Heckmann; synths, effects and Eurorack modules
+  platforms_note: "macOS 10.10+ (Apple Silicon native) · Windows 7+ · Linux (u-he calls its Linux builds beta) · Plugin only: needs a DAW or host · Windows also 32-bit VST3"
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://www.kvraudio.com/forum/viewforum.php?f=31
+        note: u-he's own support forum, hosted on KVR Audio
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/uheplugins/
+      - label: Instagram
+        url: https://www.instagram.com/uheplugins/
+      - label: Facebook
+        url: https://www.facebook.com/uheplugins
+      - label: SoundCloud
+        url: https://www.soundcloud.com/uheplugins/
+      - label: Bluesky
+        url: https://bsky.app/profile/uheplugins.bsky.social
+      - label: Mastodon
+        url: https://mastodon.social/@uheplugins
 
 ultrabox-contributors:
   name: UltraBox contributors
@@ -1352,6 +1748,29 @@ unfiltered-audio:
   about: Founded by Joshua Dickinson and Michael Hetrick; experimental effects and instruments, sold through Plugin Alliance and its own site.
   checked: false
   source: https://plugin-alliance.com/en/brand/unfiltered_audio.html
+  note: US developer of experimental effects and instruments; plug-ins sold through Plugin Alliance and on unfilteredaudio.com
+  platforms_note: macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · activated with a Plugin Alliance account
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://support.plugin-alliance.com/hc/en-us
+        note: Plugin Alliance help centre (PA sells and activates the plug-ins)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: X
+        url: https://twitter.com/unfilteredaudio
+      - label: Instagram
+        url: https://www.instagram.com/unfilteredaudio/
+      - label: Facebook
+        url: https://www.facebook.com/unfilteredaudio
+      - label: YouTube
+        url: https://www.youtube.com/@PluginAllianceTV/
 
 universal-audio:
   name: Universal Audio
@@ -1363,6 +1782,7 @@ universal-audio:
   about: Apollo and Volt interfaces, UAD plugins and the LUNA DAW.
   checked: true
   source: https://www.uaudio.com/blogs/press/0927_hq_relocation
+  note: Scotts Valley, California; makes Apollo and Volt interfaces and UAD plug-ins
 
 valhalla-dsp:
   name: Valhalla DSP
@@ -1374,6 +1794,30 @@ valhalla-dsp:
   about: Sean and Kristin Costello's reverb and delay company.
   checked: true
   source: https://en.wikipedia.org/wiki/ValhallaDSP
+  note: Seattle; founded 2009 by Sean and Kristin Costello
+  platforms_note: macOS 10.9 to Tahoe, Intel and Apple Silicon native · Windows 7/8/10/11, 64-bit · Also VST2.4.
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://www.kvraudio.com/forum/viewforum.php?f=146
+        note: Valhalla DSP Forum on KVR, moderated by the developer; support moved to valhalladsp.com/support in 2018, so it's mostly an archive plus user threads
+      - type: Support
+        status: official
+        url: https://valhalladsp.com/support/
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCxdWC8VgNmUw8ixsXFVzb4Q
+      - label: Instagram
+        url: https://www.instagram.com/valhalladsp/
+      - label: Facebook
+        url: https://www.facebook.com/ValhallaDSP/
+      - label: Bluesky
+        url: https://bsky.app/profile/did:plc:g2siukwwryzji5s3lff5ef2d
 
 vcv:
   name: VCV
@@ -1411,6 +1855,29 @@ waves:
   about: Waves Audio Ltd; plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers.
   checked: true
   source: https://www.waves.com/about
+  note: Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers
+  platforms_note: macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://forum.waves.com
+        note: Waves' own forum, linked from waves.com
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/waves
+      - label: Instagram
+        url: https://www.instagram.com/wavesaudio
+      - label: Facebook
+        url: https://www.facebook.com/waves
+      - label: X
+        url: https://www.twitter.com/WavesAudioLtd
+      - label: TikTok
+        url: https://www.tiktok.com/@waves.audio
 
 web-audio-modules-community:
   name: Web Audio Modules community
@@ -1430,6 +1897,17 @@ xfer-records:
   about: Started in 2007 by Steve Duda and deadmau5 as a record label, renamed Xfer, Inc. in 2017; makers of Serum.
   checked: false
   source: https://en.wikipedia.org/wiki/Steve_Duda
+  note: Steve Duda's company, makers of Serum
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://xferrecords.com/forums
+      - type: Discord
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@XferRecords
 
 yotam-mann-and-tone-js-contributors:
   name: Yotam Mann and Tone.js contributors
@@ -1474,6 +1952,18 @@ applied-acoustics-systems:
   about: Physical-modelling instruments and effects (Chromaphone, Tassman, Multiphonics CV-3).
   checked: true
   source: https://www.applied-acoustics.com/about/
+  note: Canadian physical-modelling specialist (Chromaphone, String Studio, Lounge Lizard)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@AASphysicalmodeling
 
 audio-damage:
   name: Audio Damage
@@ -1484,6 +1974,21 @@ audio-damage:
   about: Plugin and iPad instrument maker founded by Chris Randall and Adam Schabtach.
   checked: true
   source: https://www.audiodamage.com/pages/about
+  note: US plugin company known for characterful effects and synths
+  platforms_note: macOS, Windows and Linux (VST3, AU, AAX, CLAP) · iOS AUv3 · no DRM
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/c/AudioDamageInc
+      - label: Instagram
+        url: https://www.instagram.com/audio.damage/
 
 chris-carlson:
   name: Chris Carlson
@@ -1520,6 +2025,14 @@ rogue-amoeba:
   about: Mac audio utilities company formed by Paul Kafasis, Alex Lagutin and Quentin Carnicelli; makes Loopback, Audio Hijack and SoundSource.
   checked: true
   source: https://rogueamoeba.com/company/presskit/
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 scaler-music:
   name: Scaler Music
@@ -1617,6 +2130,17 @@ xln-audio:
   about: XLN Audio AB, founded with producer and songwriter Max Martin; makes Addictive Drums, XO, Life and RC-20.
   checked: false
   source: https://www.xlnaudio.com/about
+  note: Swedish maker of drum and production plug-ins (Addictive Drums, XO, Life, RC-20 Retro Color, Addictive Keys)
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/XLNaudio
+      - label: Instagram
+        url: https://www.instagram.com/xlnaudio/
+      - label: Facebook
+        url: https://www.facebook.com/xlnaudio.music
+      - label: X
+        url: https://x.com/xlnaudio
 
 toontrack:
   name: Toontrack
@@ -1645,6 +2169,19 @@ izotope:
   about: Makes Ozone, RX, Neutron and Nectar; part of Native Instruments since 2023.
   checked: false
   source: https://www.izotope.com/
+  note: Audio software maker (Ozone, Neutron, Nectar); part of Native Instruments
+  platforms_note: macOS 15 or later (Intel and Apple Silicon) · Windows 10 (22H2) / 11 (24H2) · 64-bit only · part of the Catalyst series
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@izotopeinc
 
 landr:
   name: LANDR
@@ -1654,6 +2191,14 @@ landr:
   about: Formerly MixGenius; online AI mastering, distribution and plug-ins; owns Reason Studios since 2025.
   checked: false
   source: https://www.landr.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 endel:
   name: Endel
@@ -1672,6 +2217,16 @@ vienna-symphonic-library:
   about: Orchestral sample libraries and the Synchron Player, recorded on Synchron Stage Vienna.
   checked: false
   source: https://www.vsl.co.at/products/synchron/woodwinds
+  note: Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://forum.vsl.co.at/
+        note: Vienna Symphonic Library Forum
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@ViennaSymphonicLibrary
 
 orchestral-tools:
   name: Orchestral Tools
@@ -1680,6 +2235,16 @@ orchestral-tools:
   about: Makes the Berlin Series orchestral libraries and the free SINE player; trades as OT Distribution GmbH & Co KG.
   checked: false
   source: https://www.orchestraltools.com/berlin-percussion
+  note: Berlin sample-library company behind the Berlin Series and the free SINE player
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@Orchestral-Tools
 
 floppy-club:
   name: Floppy Club
@@ -1759,6 +2324,16 @@ d16-group:
   about: Plug-in developer known for emulations of classic Roland drum machines and synths, and for the PunchBox kick designer.
   checked: false
   source: https://d16.pl/punchbox2
+  note: Polish plugin maker known for Roland-inspired instruments and effects
+  platforms_note: Windows (64-bit) and macOS (Intel and Apple Silicon) · VST, VST3, AU and AAX · free time-limited demo
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 vb-audio:
   name: VB-Audio
@@ -1837,6 +2412,14 @@ jono-brandel-and-lullatone:
   about: Designer-developer Jono Brandel with the Japanese duo Lullatone (Shawn James Seymour and Yoshimi Tomida); made Patatap and Typatone.
   checked: false
   source: https://www.lullatone.com/?p=2090
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 fun-and-awe:
   name: Fun and Awe
@@ -1886,6 +2469,19 @@ ik-multimedia:
   about: "Makes T-RackS, AmpliTube and the MODO modelled instruments."
   checked: false
   source: https://www.soundonsound.com/reviews/ik-multimedia-modo-drum
+  note: Maker of AmpliTube, TONEX, T-RackS and the iRig interfaces
+  platforms_note: 64-bit plug-in on Mac (Apple Silicon and Intel, macOS 10.15+) and Windows 10+ · also VST2 · also runs in the T-RackS 6 app · internet needed for authorisation
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@ikmultimedia
 
 humbletune:
   name: humbleTUNE
@@ -1927,6 +2523,26 @@ eastwest:
   about: "Sample-library company behind the Opus player and the Hollywood orchestral series."
   checked: false
   source: https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra
+  note: Los Angeles sample-library company behind the Hollywood Orchestra series and the Opus player; produced by Doug Rogers and Nick Phoenix
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@EWQLTutorials
+      - label: Instagram
+        url: https://www.instagram.com/eastwestsounds/
+      - label: Facebook
+        url: https://www.facebook.com/eastwestsound
+      - label: X
+        url: https://twitter.com/eastwestsounds
+      - label: TikTok
+        url: https://www.tiktok.com/@eastwestsounds
 
 emastered:
   name: eMastered
@@ -2054,6 +2670,19 @@ korg:
   about: "Japanese instrument maker; its native plugins share engines with its hardware synths, such as opsix."
   checked: false
   source: https://www.korg.com/us/products/software/opsix_native/index.php
+  note: Synth maker; the software is part of the KORG Collection
+  platforms_note: macOS 12+ (Apple Silicon native) · Windows 11 · AU on Mac only · internet connection needed
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@KorgOfficial
 
 roger-dannenberg:
   name: Roger Dannenberg
@@ -2123,6 +2752,15 @@ imaginando:
   about: "Makes music apps and plugins for desktop and mobile, including FRMS, VS and COLAPSO."
   checked: false
   source: https://www.imaginando.pt/products/frms-granular-synthesizer
+  note: Portuguese maker of synths, effects and visual apps for desktop and mobile
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 apesoft:
   name: apeSoft
@@ -2177,6 +2815,15 @@ klevgrand:
   about: "Plugin and app maker (Klevgränd Produktion), co-founded by Johan Sundhage; makes OneShot, Walls and Fosfat."
   checked: false
   source: https://klevgrand.com/products/oneshot
+  note: Swedish maker of playful, design-led plugins and iOS apps
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 tribe-xr:
   name: Tribe XR
@@ -2262,6 +2909,17 @@ expressive-e:
   about: "Maker of the Touché and Osmose expressive controllers and the Imagine and Noisy plug-ins."
   checked: false
   source: https://www.expressivee.com/63-imagine
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@ExpressiveE
 
 studio-neutrino:
   name: STUDIO NEUTRINO
@@ -2303,6 +2961,16 @@ ujam:
   about: "Style-based virtual players (drummers, bassists) and Beatmaker drum plug-ins."
   checked: false
   source: https://www.ujam.com/drummer/deep/
+  note: Hamburg maker of easy-to-play virtual instruments and one-knob effects
+  platforms_note: macOS and Windows · UJAM App for installation
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 u-i-software:
   name: U&I Software
@@ -2319,6 +2987,15 @@ excite-audio:
   about: "Plugin maker behind the Bloom series of loop-and-phrase instruments, the Evolve and Motion effects, and VISION 4X made with Noisia."
   checked: false
   source: https://www.excite-audio.com/about
+  note: UK maker of the Bloom, Lifeline and Motion plugin series
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 tal-software:
   name: TAL Software
@@ -2327,6 +3004,14 @@ tal-software:
   about: "TAL Software GmbH: maker of TAL-Drum, TAL-Sampler, TAL-U-NO-LX and other plug-ins for macOS, Windows and Linux."
   checked: false
   source: https://tal-software.com/products/tal-drum
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 polyfreq:
   name: PolyFreq
@@ -2344,6 +3029,19 @@ rob-papen:
   about: "Rob Papen Inspiration Soundware: sound designer Rob Papen's plug-in company, maker of Predator, Blade, Punch and Punch-BD."
   checked: false
   source: https://www.robpapen.com/
+  note: Sound designer and plugin maker (Predator, Blue, SubBoomBass)
+  platforms_note: Plugin on Mac and Windows · demo version available
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@RobPapen
 
 feelyoursound:
   name: FeelYourSound
@@ -2569,6 +3267,18 @@ pulsar-audio:
   about: Plugin maker known for models of vintage compressors and EQs.
   checked: false
   source: https://pulsar.audio/comp-1178/
+  note: Plugin maker (vintage compressors, EQs, Echorec and Primavera)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@PulsarPlugins
 
 pspaudioware:
   name: PSPaudioware
@@ -2585,6 +3295,19 @@ roland:
   about: Instrument maker; Roland Cloud sells software versions of its classic synths and drum machines.
   checked: false
   source: https://www.roland.com/global/products/rc_sh-101/
+  note: Japanese maker of synthesizers, drum machines and the Roland Cloud software instruments
+  platforms_note: macOS 12+ (Apple Silicon native) and Windows 11 · internet needed to authenticate · through Roland Cloud
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@RolandChannel
 
 audacity-team:
   name: Audacity Team
@@ -2601,6 +3324,16 @@ uvi:
   about: Maker of the Falcon hybrid instrument, sample libraries and effects.
   checked: false
   source: https://www.uvi.net/falcon
+  note: Maker of Falcon, sample libraries and effects
+  platforms_note: macOS 10.13+ and Windows 10/11 (64-bit) · also VST2 and standalone · iLok account (free, no dongle)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 gforce-software:
   name: GForce Software
@@ -2609,6 +3342,19 @@ gforce-software:
   about: Plugin maker known for officially licensed Oberheim recreations and other vintage synths.
   checked: false
   source: https://www.gforcesoftware.com/products/oberheim-sem/
+  note: UK maker of officially licensed Oberheim, Sequential and Mellotron-style instruments
+  platforms_note: macOS 10.15+ (Intel or Apple Silicon) · Windows 8+ · 8 GB RAM · also VST2 · AU on Mac only · 14-day trial
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@GForceSoftware
 
 xils-lab:
   name: XILS-lab
@@ -2617,6 +3363,18 @@ xils-lab:
   about: French plugin maker of vintage synth, vocoder and effect recreations, such as the XILS 3 and XILS 4 matrix synths.
   checked: false
   source: https://www.xils-lab.com/store/xils4/
+  note: French maker of vintage synth, vocoder and effect recreations
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@xilslab
 
 kv331-audio:
   name: KV331 Audio
@@ -2625,6 +3383,11 @@ kv331-audio:
   about: Synth maker behind SynthMaster 2, SynthMaster One and SynthMaster 3, on desktop and iOS.
   checked: false
   source: https://www.kv331audio.com/synthmaster3.aspx
+  note: Synth maker behind SynthMaster 2, SynthMaster One and SynthMaster 3, on desktop and iOS
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@kv331audio
 
 sinevibes:
   name: Sinevibes
@@ -2633,6 +3396,16 @@ sinevibes:
   about: Effect plugin maker founded in 2006, also making effects for KORG instruments.
   checked: false
   source: https://www.sinevibes.com/skew/
+  note: Ukrainian maker of effect plugins and effects for KORG instruments, founded in 2006
+  platforms_note: macOS 10.13+ (Apple Silicon and Intel) · Windows 8.1+ · Linux (2020 or newer, VST3 only), all 64-bit
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 lunacy:
   name: Lunacy
@@ -2641,6 +3414,14 @@ lunacy:
   about: Plugin maker (formerly Lunacy Audio) behind CUBE, BEAM and the NOVA instrument platform.
   checked: false
   source: https://lunacy.audio/products/cube/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 kilohearts:
   name: Kilohearts
@@ -2657,6 +3438,15 @@ polyverse:
   about: Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse.
   checked: false
   source: https://polyversemusic.com/products/comet/
+  note: Plugin maker (Polyverse Music) behind Manipulator, Gatekeeper, Comet and Filterverse
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 two-notes:
   name: Two notes
@@ -2673,6 +3463,15 @@ waldorf:
   about: German synthesizer maker (founded 1989) of hardware and software wavetable instruments.
   checked: false
   source: https://waldorfmusic.com/blofeld-plugin/
+  note: German synthesizer maker, founded 1989; hardware and software instruments
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 ample-sound:
   name: Ample Sound
@@ -2691,6 +3490,16 @@ meldaproduction:
   about: "Makes 120+ effect and instrument plug-ins that share one engine and version number, sold singly, in bundles or by subscription."
   checked: false
   source: https://www.meldaproduction.com/MDrummer/pricing
+  note: Czech developer of a very large catalogue of effects and the MSoundFactory instrument platform
+  platforms_note: macOS and Windows · runs in the MSoundFactory platform (included)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 neutone:
   name: Neutone
@@ -2820,6 +3629,25 @@ minimal-audio:
   about: US plugin maker behind Current, Rift, Cluster Delay, Lucid and Evoke.
   checked: false
   source: https://www.minimal.audio/products/lucid
+  note: Los Angeles plugin maker behind Current, Rift and Morph EQ
+  platforms_note: macOS 10.11+ incl. native Apple silicon · Windows 10+ · 64-bit hosts · internet connection needed for activation only
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@MinimalAudio
+      - label: Instagram
+        url: https://www.instagram.com/minimal.audio/
+      - label: Facebook
+        url: https://www.facebook.com/minimalaudioco
+      - label: X
+        url: https://x.com/Minimal_Audio
 
 zplane:
   name: zplane
@@ -2828,6 +3656,15 @@ zplane:
   about: Berlin audio technology company behind élastique time-stretching and the PEEL and RETUNE plugins.
   checked: false
   source: https://products.zplane.de/products/peel-stems/
+  note: Berlin audio tech company behind élastique time-stretching, used inside many DAWs
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 relab-development:
   name: Relab Development
@@ -2836,6 +3673,15 @@ relab-development:
   about: Danish plugin maker of hardware-accurate reverbs (LX480, REV6000, Q82) and dynamics.
   checked: false
   source: https://relabdevelopment.com/product/relab-176/
+  note: Danish plugin maker of hardware-accurate reverbs (LX480, REV6000) and dynamics
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 future-audio-workshop:
   name: Future Audio Workshop
@@ -2868,6 +3714,15 @@ audiothing:
   about: Italian plugin maker of characterful effects and instruments, several made with Hainbach.
   checked: false
   source: https://www.audiothing.net/instruments/noises/
+  note: Italian plugin maker of characterful effects and instruments, several made with Hainbach
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 bleass:
   name: BLEASS
@@ -2876,6 +3731,15 @@ bleass:
   about: French developer of synths and effects for desktop and iOS.
   checked: false
   source: https://www.bleass.com/dragonfly/
+  note: French developer of plugins and iOS apps with bright, simple interfaces
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 serato:
   name: Serato
@@ -2908,6 +3772,15 @@ newfangled-audio:
   about: Plugin brand of DSP designer Dan Gillespie (EQuivocate, Elevate, Saturate, Obliterate), sold with Eventide.
   checked: false
   source: https://www.newfangledaudio.com/
+  note: Dan Gillespie's plugin brand (EQuivocate, Elevate, Saturate), sold with Eventide
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 rastislav-durica:
   name: Rastislav Durica
@@ -2996,6 +3869,16 @@ eventide:
   about: New Jersey effects company founded in 1971, maker of the H910 and H3000 Harmonizers and the H9 and plugin effects.
   checked: false
   source: https://www.eventideaudio.com/
+  note: Maker of studio effects, pedals and plug-ins since 1971, known for the H910 and H3000 Harmonizers
+  platforms_note: Windows 10+ (AAX, VST2, VST3) · macOS 10.14+ Intel and Apple Silicon (AAX, AU, VST2, VST3) · iOS 11+ (AUv3 and standalone)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 sugar-bytes:
   name: Sugar Bytes
@@ -3004,6 +3887,15 @@ sugar-bytes:
   about: Berlin plugin maker of creative effects and instruments such as Effectrix, Turnado and DrumComputer.
   checked: false
   source: https://www.sugar-bytes.de/drumcomputer
+  note: Berlin maker of creative plugins such as Effectrix, Turnado and Cyclop
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 ocenaudio-team:
   name: ocenaudio team
@@ -3121,6 +4013,15 @@ cableguys:
   about: Plugin maker behind ShaperBox, HalfTime and VolumeShaper.
   checked: false
   source: https://www.cableguys.com/timeshaper
+  note: Berlin plugin maker behind ShaperBox, HalfTime and VolumeShaper
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 sonnox:
   name: Sonnox
@@ -3130,6 +4031,15 @@ sonnox:
   about: Plugin company that grew out of the Sony Oxford console, maker of the Oxford EQ and Inflator.
   checked: false
   source: https://sonnox.com/products/voxdoubler
+  note: Oxford, UK plugin company that grew from the Sony Oxford console
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 nektar-technology:
   name: Nektar Technology
@@ -3148,6 +4058,14 @@ auburn-sounds:
   about: Small French plugin maker behind Graillon, Lens, Couture and Panagement, with free editions of most tools.
   checked: false
   source: https://www.auburnsounds.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 heavyocity:
   name: Heavyocity
@@ -3183,6 +4101,16 @@ altered-labs:
   about: Maker of drum machine plugins and apps (9A9, 8A8, 6A6, CA-78) and VCV Rack modules.
   checked: false
   source: https://alteredlabs.net/products
+  note: Small maker of drum machine plugins and apps and VCV Rack modules
+  platforms_note: Mac, Windows and Linux (VST3, AU, standalone) · iPhone and iPad (AUv3 and app) · VCV Rack module sold separately · 12 stereo outputs
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 algoriddim:
   name: Algoriddim
@@ -3314,6 +4242,24 @@ crql:
   about: "Two-person team (Ewan Bristow on DSP; Will on plugin core and backend) making spectral plugins for Windows, Mac and Linux."
   checked: false
   source: https://crql.works/aboutus
+  platforms_note: 64-bit VST3 and CLAP on Windows and Linux, plus AU on macOS · Apple Silicon supported; Intel Macs up to macOS 15 · Linux needs glibc 2.34 or newer
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.com/invite/XHTRyUkj3G
+        note: CRQL server, linked from crql.works
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://youtube.com/@ewanbristow
+      - label: Instagram
+        url: https://instagram.com/circlecrql
+      - label: Bluesky
+        url: https://bsky.app/profile/crql.works
 
 tensorpunk:
   name: Tensorpunk
@@ -3323,6 +4269,19 @@ tensorpunk:
   about: "One-person company making local generative-audio plugins (MACE, VAELIS)."
   checked: false
   source: https://tensorpunk.com/product/mace/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: Instagram
+        url: https://www.instagram.com/tensorpunk/
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCdFT5AKkZVPeBSSwZDiCOgg
 
 dowfi-audio:
   name: Dowfi Audio
@@ -3331,6 +4290,25 @@ dowfi-audio:
   about: "Producer dowfi's plugin label (VINE, LOAM), which also sells texture kits."
   checked: false
   source: https://dowfimusic.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@DowfiAudio
+      - label: Instagram
+        url: https://www.instagram.com/dowfiaudio/
+      - label: TikTok
+        url: https://www.tiktok.com/@dowfiaudio
+      - label: SoundCloud
+        url: https://soundcloud.com/dowfimusic
+      - label: Patreon
+        url: https://www.patreon.com/cw/Dowfi
 
 vibseek:
   name: Vibseek
@@ -3497,6 +4475,16 @@ zynaptiq:
   about: German maker of AI-driven and spectral audio processors, including UNFILTER, PITCHMAP, ADAPTIVERB and ORANGE VOCODER.
   checked: false
   source: https://www.zynaptiq.com/
+  note: Maker of spectral and AI-driven audio tools such as UNFILTER, PITCHMAP and ADAPTIVERB
+  platforms_note: macOS 10.15+ (Apple Silicon native) · Windows 10+ · 64-bit only · AAX includes AudioSuite · PACE/iLok activation (machine or iLok 2)
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 devious-machines:
   name: Devious Machines
@@ -3505,6 +4493,7 @@ devious-machines:
   about: UK maker of creative effect plugins, including Duck, Texture, Infiltrator and Multiband X6.
   checked: false
   source: https://www.deviousmachines.com/
+  note: UK maker of creative effect plug-ins (Duck, Texture, Multiband X6)
 
 antares:
   name: Antares
@@ -3675,6 +4664,30 @@ mastering-the-mix:
   about: "London plug-in maker (Mastering The Mix Ltd) known for analysis and mix-checking tools such as REFERENCE, LEVELS and EXPOSE."
   checked: false
   source: https://www.masteringthemix.com/products/limiter
+  note: London plug-in maker (Mastering The Mix Ltd) known for analysis and mix-checking tools such as REFERENCE, LEVELS and EXPOSE
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://masteringthemix.zendesk.com/hc/en-gb
+        note: Mastering The Mix help centre (linked from masteringthemix.com)
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UClVFqkLN0jzTe-iux7rXojA
+      - label: Instagram
+        url: https://www.instagram.com/masteringthemix
+      - label: TikTok
+        url: https://www.tiktok.com/@masteringthemixlondon
+      - label: Facebook
+        url: https://www.facebook.com/masteringthemixlondon/
+      - label: X
+        url: https://twitter.com/masteringthemix
 
 ml-sound-lab:
   name: ML Sound Lab
@@ -3710,6 +4723,22 @@ photondsp:
   about: "Maker of Windows audio plug-ins (3D GammaDelay, 3D WideEngine, free TapeEngine)."
   checked: false
   source: https://photondsp.com/3d-gammadelay
+  note: Kyiv-based maker of Windows audio plug-ins (3D GammaDelay, 3D WideEngine, free TapeEngine)
+  community:
+    places:
+      - type: Support
+        status: official
+        url: https://photondsp.com/support
+        note: PhotonDSP support form
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@PhotonDSP
 
 synchro-arts:
   name: Synchro Arts
@@ -3743,6 +4772,15 @@ cedric-stoquer:
   about: "French game and tool developer, maker of Pixelbox, Pata Tracker and Petaporon"
   checked: false
   source: https://pixwlk.itch.io/
+  note: French game and tool developer, maker of Pixelbox, Pata Tracker and Petaporon
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 bleubleu:
   name: "BleuBleu"
@@ -3767,6 +4805,16 @@ daniel-gergely:
   about: "Hungarian developer of granular plugins"
   checked: false
   source: https://daniel-gergely.itch.io/
+  note: Hungarian developer of granular plugins
+  platforms_note: Windows, macOS
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 nimble-tools:
   name: "Nimble Tools"
@@ -3775,6 +4823,16 @@ nimble-tools:
   about: "Dutch maker of hardstyle-focused plugins, including Misstortion"
   checked: false
   source: https://nimble.itch.io/
+  note: Dutch maker of hardstyle-focused plugins, including Misstortion
+  platforms_note: Windows, macOS
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 crash-united:
   name: "Crash United"
@@ -3783,6 +4841,15 @@ crash-united:
   about: "Independent developer of klattsch and funkloch"
   checked: false
   source: https://crashunited.itch.io/
+  note: Independent developer of klattsch and funkloch
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 hvoya-audio:
   name: "hvoya audio"
@@ -3815,6 +4882,16 @@ alsndrrst:
   about: "German independent plugin developer"
   checked: false
   source: https://alsndrrst.itch.io/
+  note: German independent plugin developer
+  platforms_note: Windows, macOS, Linux
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 plynth:
   name: "plynth"
@@ -3831,6 +4908,16 @@ audimancy:
   about: "Plugin developer Jeffrey M Dunn, publishing as Audimancy"
   checked: false
   source: https://jeffreymdunn.itch.io/
+  note: Plugin developer Jeffrey M Dunn, publishing as Audimancy
+  platforms_note: Windows, macOS
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 almam:
   name: "Almam"
@@ -3895,6 +4982,16 @@ komorra:
   about: "Independent plugin developer"
   checked: false
   source: https://komorra.itch.io/
+  note: Independent plugin developer
+  platforms_note: Windows
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 skynr-labs:
   name: "Skynr Labs"
@@ -3919,6 +5016,16 @@ caiojmini:
   about: "Brazilian sound designer making Csound-based plugins"
   checked: false
   source: https://caiojmini.itch.io/
+  note: Brazilian sound designer making Csound-based plugins
+  platforms_note: Windows, macOS
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 david-su:
   name: "David Su"
@@ -3927,6 +5034,16 @@ david-su:
   about: "Musician and developer making small music tools"
   checked: false
   source: https://usdivad.itch.io/
+  note: Musician and developer making small music tools
+  platforms_note: Windows, macOS, Linux
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 tesselode:
   name: "tesselode"
@@ -3935,6 +5052,16 @@ tesselode:
   about: "Independent developer of games and small audio plugins"
   checked: false
   source: https://tesselode.itch.io/
+  note: Independent developer of games and small audio plugins
+  platforms_note: Windows
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 the-seeker:
   name: "The Seeker"
@@ -3967,6 +5094,16 @@ auxdemux:
   about: "Independent developer of Android music apps (Kollatz, v_GR1D, Kiseleen)"
   checked: false
   source: https://auxdemux.itch.io/
+  note: Independent developer of Android music apps (Kollatz, v_GR1D, Kiseleen)
+  platforms_note: Android
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 esther-alter:
   name: "Esther Alter"
@@ -4023,6 +5160,15 @@ storedraumen-games:
   about: "Independent developer of retro music tools"
   checked: false
   source: https://storedraumen-games.itch.io/
+  note: Independent developer of retro music tools
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 zaneh:
   name: "ZaneH"
@@ -4039,6 +5185,16 @@ punk-labs:
   about: "US developer of physically modelled OneTrick instruments"
   checked: false
   source: https://punklabs.itch.io/
+  note: US developer of physically modelled OneTrick instruments
+  platforms_note: Windows, macOS, Linux
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 sebi-inc:
   name: "Sebi Inc."
@@ -4135,6 +5291,16 @@ tek-it-audio:
   about: "Romanian developer of small, characterful instrument and effect plugins"
   checked: false
   source: https://tekitaudio.itch.io/
+  note: Romanian developer of small, characterful instrument and effect plugins
+  platforms_note: Windows, macOS
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 mz-musiclab:
   name: "MZ MusicLab"
@@ -4199,6 +5365,15 @@ cardamomflower:
   about: "Independent developer of browser and plugin instruments"
   checked: false
   source: https://cardamomflower.itch.io/
+  note: Independent developer of browser and plugin instruments
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 kamisaka-lab:
   name: "Kamisaka Lab"

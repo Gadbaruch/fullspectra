@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Reflection"
 slug: brian-eno-reflection
 developer: Brian Eno and Peter Chilvers
@@ -20,11 +20,9 @@ last_update_note: "1.3.1 (29 Sep 2023): maintenance update, full screen on M1 Ma
 added: 2026-12-07
 differentiators:
   - text: "The generative edition of one Eno album, Reflection (2017): no controls beyond pause, a sleep timer and audio output."
-    vs: &peers [endel, brain-fm, ambient-garden, bloom, trope, generative-fm, eon-jean-michel-jarre, scape, mubert, nodebeat, abundant-music, moodscaper]
   - text: "Its harmony shifts with the time of day, and seasonal versions of the piece came as free updates for owners."
-    vs: *peers
   - text: "Runs on iPhone, iPad, Apple TV and Apple silicon Macs, as a one-off $30.99 purchase."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Plays an endless, ever-changing version of Eno's piece instead of a fixed recording."
@@ -96,36 +94,9 @@ mentions:
     title: "Classics: endless meditative music and art with Brian Eno : Reflection"
     url: https://www.tapsmart.com/features/classics-reflection/
     note: "Look back at the app, still on sale for iPhone, iPad and Apple TV and running on Apple silicon Macs."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@generativemusicapps
 used_by: []
 used_by_note: "Made by Brian Eno and Peter Chilvers themselves; no other sourced use found."
 ---
 
 ## Summary
 The generative edition of Brian Eno's 2017 ambient album, made with Peter Chilvers. Instead of a fixed recording, the app plays an endless version of the piece that keeps changing, with harmony that shifts with the time of day, alongside slowly changing colour fields. There's nothing to play: it's for people who want Eno's ambient music running for hours on a phone, tablet, Mac or TV.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- ambient → suggest: meditative
-
-## Missing / to check
-- Toy test: Reflection is a listening piece with no interaction (pause, sleep timer, audio output only). It fits Generative pieces ("self-playing systems and endless music"), but it is more a generative artwork than a toy.
-- generativemusic.com says the piece "is subtly changing with the seasons" and mentions a "newest iteration" as a free update, with no date; the latest App Store version is 1.3.1 (Sep 2023).
-- Only 3 demos found and verified (brief asks for 4–8). A Warp Records "Official Visual" for the album excerpt exists (fSofXKGpenQ) but was left out because it doesn't clearly show the app.
-- Images are iPhone screenshots from the App Store; there are no current screenshots on generativemusic.com.
-- Mentions seen in search results, not read (factmag, synthtopia, macworld, stuff.tv and tapsmart are not on this session's allowlist).
-- Reddit not searchable from this session. Equipboard not checked.
-
-## History
-- 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces: generativemusic.com quotes Eno calling it "endless music" that "unfold[s] differently all the time"; the App Store calls it the "deluxe generative edition" of the album
-- 2026-12-07 generativemusic.com and the App Store page read; 2 interface images from the App Store; demos checked with YouTube oEmbed (3 verified, 1 official)
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).

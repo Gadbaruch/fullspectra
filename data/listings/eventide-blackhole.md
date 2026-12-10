@@ -1,12 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Blackhole"
 slug: eventide-blackhole
 developer: Eventide
 developer_note: "New Jersey effects company behind the H910, H3000 and H9 processors"
 category: effects/reverb
 platforms: [macOS, Windows, iOS]
-platforms_note: "Windows 10+ (AAX, VST2, VST3) · macOS 10.14+ Intel and Apple Silicon (AAX, AU, VST2, VST3) · iOS 11+ (AUv3 and standalone)"
 formats: [VST3, AU, AAX, AUv3, Standalone]
 price_usd: 99
 price_model: paid
@@ -21,11 +20,9 @@ added: 2026-12-08
 tags: [staple]
 differentiators:
   - text: "Eventide's Blackhole algorithm from its rack and pedal hardware, with a Gravity control that can invert the decay."
-    vs: &peers [arturia-rev-intensity, arturia-rev-lx-24, arturia-rev-ocean, arturia-rev-plate-140, arturia-rev-spring-636, baby-audio-crystalline, brainworx-bx-aura, brainworx-bx-rooms, eventide-mangledverb, fabfilter-pro-r, native-instruments-raum, native-instruments-rc-24, native-instruments-rc-48, polyverse-comet, soundtoys-spaceblender, soundtoys-superplate, spitfire-audio-air-studios-reverb, u-he-protoverb, u-he-twangstrom, unfiltered-audio-silo, unfiltered-audio-tails, valhalla-futureverb, valhalla-plate, valhalla-room, valhalla-shimmer, valhalla-supermassive, valhalla-vintageverb, waves-abbey-road-chambers, waves-abbey-road-reverb-plates, waves-atlas-reverb, waves-h-reverb-hybrid-reverb, waves-ir-l-convolution-reverb, waves-ir-live-convolution-reverb, waves-ir1-convolution-reverb, waves-ir360-convolution-reverb, waves-magma-springs, waves-manny-marroquin-reverb, waves-oneknob-wetter, waves-renaissance-reverb, waves-trueverb, rob-papen-rp-verb-2, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "Freeze and Hotswitch, plus an expressive ribbon that morphs between two settings."
-    vs: *peers
   - text: "Runs on desktop and on iPhone and iPad, and has an Immersive version for multi-channel mixes."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: spacey
     why: "Spaces far larger than any real room."
@@ -86,19 +83,3 @@ used_by: []
 
 ## Summary
 Eventide's 'otherworldly' reverb, from the Blackhole algorithm of its rack processors and pedals. Large sizes give soft attacks and long harmonic tails for pads and guitars; small sizes add sheen to vocals and drums. A Gravity control can flip the decay, and Freeze and a morphing ribbon help in performance. It also runs on iOS.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First plugin release year (2012, per SOS's first review in Sep 2012) approximate.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Reverb: an algorithmic reverb.
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

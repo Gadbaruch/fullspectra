@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Pluginize!"
 slug: sonic-republic-pluginize
 developer: Sonic Republic
@@ -21,13 +21,10 @@ last_update_note: "v1.3 per a KVR news headline dated 20 Aug 2026 (not read; the
 added: 2026-12-07
 differentiators:
   - text: "Switches single Waves bundles and UAD plugins on and off, not only whole vendor folders."
-    vs: &peers [wide-blue-sound-audio-plugin-uninstaller, midifex-plugoff, softube-central, pluginhub, ujam-app, native-instruments-native-access, pluginfo, owlplug, plugindex, plugpane]
   - text: "Disabled plugins are moved aside, never deleted, and combinations can be saved as Plugin Sets; settings come back after vendor updates."
-    vs: *peers
   - text: "Files plugins into 40+ subcategories, with previews, icons and vendor logos for more than 6,500 plugins."
-    vs: *peers
   - text: "Mac only (macOS 14+): a €69.99 one-time licence with two activations, and a free evaluation app with no signup."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Scans and files plugins into 40+ subcategories, and puts your settings back after vendor updates."
@@ -109,25 +106,3 @@ used_by: []
 
 ## Summary
 A Mac-only plugin manager that catalogues every AU, VST, VST3, AAX and CLAP plugin, plus Universal Audio and Waves. Disabled plugins are moved aside, never deleted, and you can save combinations as Plugin Sets. It suits Mac producers with large Waves or UAD libraries.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- non-destructive / safe → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Developer site and press kit read on 2026-12-07: price (€69.99, 2 Mac activations, free 1.x updates), macOS 14+, Universal binary, formats and the 1.2 feature list confirmed there. No US price is published.
-- Images: three screenshots from the developer's press kit (marked free for editorial use). They show other companies' plugin artwork inside the app's preview panel.
-- No demos: no Pluginize! video on YouTube; the developer's own 15-second promo is a self-hosted MP4, not a YouTube embed. A channel called "Pluginize Plugins" is unrelated.
-- Price conflict: €49 early-adopter / €69 regular (KVR, May) vs €69.99 (BPB, July; KVR v1.2). €69.99 was used.
-- Trial length conflict on the developer's own pages: 14 days (home page) vs 15 days (press kit).
-- "No update tracker" (developer, Gearspace) vs "plugin update detection" (v1.2 notes): probably detects installed-version changes but doesn't check vendor sites. Check this.
-- v1.3 (20 Aug 2026) seen only as a KVR headline in search results.
-- Developer location and founding date unknown; the press kit names the founder only as Michele (the user guide also comes in Italian).
-- Famous use: dedicated searches found nothing.
-- Reddit, Instagram and TikTok not searchable from this session.
-
-## History
-- 2026-12-07 created and published by agent, requested by Gad; filed under Plugin managers: press and the developer's Gearspace post call it a "native macOS plugin manager" that "scans, catalogs and organizes installed audio plugins". Facts from search results only (KVR news and product page, BPB, rekkerd, Gearspace); the developer site was not reachable from this session.
-- 2026-12-07 developer site and press kit read; facts rechecked, press-kit images added, published by agent.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved from the Summary into differentiators.

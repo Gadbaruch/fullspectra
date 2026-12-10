@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: EchoBoy
 slug: soundtoys-echoboy
 developer: Soundtoys
-developer_note: "Effects maker founded as Wave Mechanics by engineers who worked on the Eventide H3000"
 category: effects/delay
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ (not ARM) · Also VST2 and AAX AudioSuite, 64-bit only · internet needed to activate; iLok optional, two computers"
 formats: [VST3, AU, AAX]
 price_usd: 199
 price_model: paid
@@ -29,9 +27,8 @@ keywords:
     why: "Diffusion and long feedback turn echoes into ambience."
 differentiators:
   - text: "30 echo styles modelled on tape, oil cans and BBD pedals, plus a Style Editor for your own."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Groove, Feel and Accent push echoes ahead of or behind the beat."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [emulation]
 industry_use: staple
 risk_label: none
@@ -102,29 +99,6 @@ mentions:
     url: https://www.musicradar.com/reviews/tech/soundtoys-native-effects-v3-22950
     date: "2007-11"
     note: "Bundle review from the v3 era."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.soundtoys.com
-      note: "Soundtoys support site (linked from soundtoys.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/soundtoys
-    - label: Instagram
-      url: https://instagram.com/soundtoys/
-    - label: TikTok
-      url: https://www.tiktok.com/@soundtoysofficial
-    - label: Facebook
-      url: https://www.facebook.com/soundtoys
-    - label: Bluesky
-      url: https://bsky.app/profile/soundtoys.bsky.social
 used_by:
   - who: "Stu White (engineer, Beyoncé & Jay-Z 'Apeshit')"
     what: "Two EchoBoy delay auxes on the vocals, filtered and coloured with Devil-Loc. (SOS Inside Track, Sep 2018)."
@@ -142,31 +116,3 @@ used_by:
 
 ## Summary
 An echo plug-in that wraps decades of delay hardware into one: 30 styles modelled on tape echoes, oil cans, bucket-brigade pedals and studio tape, plus single, dual, ping-pong and a 16-tap Rhythm Echo mode. Groove, Feel and Accent controls push echoes ahead of or behind the beat, and a Style Editor lets you build your own echo character. Comes with EchoBoy Jr., a simpler seven-style version.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Effects feels set)
-
-## Missing / to check
-- Product page quotes (Trent Reznor, Richard Chappell for Peter Gabriel) are Soundtoys marketing, so not used as used-by.
-- Tape Notes Podcast short on EchoBoy (demo list) may lead to a sourced artist use; not followed up.
-- Release date: first release 2006 per Computer Music and Soundtoys' EchoBoy Jr. guide (search summaries; not read at source); KVR's oldest news item is the Native Effects V3 release, 9 Mar 2007.
-- No euro price: soundtoys.com lists dollars only.
-- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
-- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
-- 2026-12-07 filed under effects/delay: soundtoys.com product page subtitle and description ("Analog Echo Processor: decades of echo devices in a single plug-in")
-- 2026-12-07 approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

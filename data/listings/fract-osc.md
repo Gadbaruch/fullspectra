@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FRACT OSC"
 slug: fract-osc
 developer: Phosfiend Systems
@@ -27,11 +27,9 @@ keywords:
     why: "Neon, TRON-inspired abstract worlds with an ambient electronic score."
 differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, maestro, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -124,27 +122,3 @@ used_by_note: "None found."
 
 ## Summary
 A first-person puzzle and exploration game set in an abandoned world built on sound. You walk through neon landscapes, fix musical machinery and solve sound puzzles, and each solution brings back part of the score and unlocks more of a synthesizer studio. There you make your own patterns and songs to save and share. For players who like calm puzzle games and anyone curious about how synths work.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- puzzle / exploration → suggest: new (function, not a Feel)
-
-## Missing / to check
-- Developer site: fractgame.com now redirects to Richard Flanagan's personal site (richardeflanagan.com/fractosc), which isn't reachable from this session; phosfiend.com redirects to richardeflanagan.com too. Not opened. `url` keeps fractgame.com, the website Steam lists; check whether the creator's page should be used instead.
-- Studio details (Montreal, team names, IGF 2011, real-time oscillators) come from search-result text of Wikipedia, not opened. The studio's sequencers come from the Steam screenshots; the save, export and share features from the Steam description.
-- last_update: no game patch notes found on Steam's news feed; 2022-09 is the Steam Deck post. Mac compatibility on current macOS isn't stated (minimum OS X 10.7; probably Intel-only, not checked).
-- Shelf: it's a game where music is the mechanic, so it passes the Toys test, but it has a studio with export. The developers lead with "musical exploration game", so Music games.
-- Mentions from search results, not opened; dates unknown. Kill Screen and Kotaku titles come from their URLs.
-- Used by: none found.
-- Reddit not searched.
-
-## History
-- 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Music games: Steam calls it "a musical exploration game" in which you "bring the world back to life by shaping sound and creating music". Facts from the Steam store API, store page and news feed, YouTube oEmbed and search results.
-- 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

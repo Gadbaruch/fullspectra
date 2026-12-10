@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PianoVision"
 slug: pianovision
 developer: ZarApps
@@ -20,13 +20,10 @@ last_update_note: "Version 2 (new interface, Plus subscription) is live on the M
 added: 2026-12-08
 differentiators:
   - text: "Teaches piano by overlaying falling notes on your real piano or MIDI keyboard in passthrough, and pauses until you play the right keys."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Its learning engine splits a piece into snippets to practise, then fades the visual help so you rely on memory."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Imports your own MIDI files, and can show scrolling sheet music beside the keyboard."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "A one-time Basic purchase, with an optional subscription for a catalogue of 10,000+ licensed popular songs."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "A piano teacher in the headset, with lessons, exercises, chords and scales and per-hand statistics."
@@ -135,26 +132,3 @@ used_by: []
 
 ## Summary
 A mixed-reality piano teacher for Meta Quest headsets. Notes fall onto the keys of your real piano or MIDI keyboard (or a hand-tracked virtual keyboard), songs wait until you play the right notes, and a learning engine breaks pieces into parts to practise. It's for beginners and returning players who want to learn songs at the instrument rather than from a screen.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- gamified / piano lessons → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Filed under VR & XR worlds as seeded. It is a piano-learning app, not a toy in the play sense; no Learning shelf exists. Music games was the other candidate.
-- last_update: no version history or dated changelog readable; the date used is the upload date of the newest store trailer. Recheck the Meta store's version info.
-- Developer: the Meta store names ZarApps; founder Zac Reid from search results (MusicRadar/UploadVR coverage), not read on pianovision.com beyond the founder contact.
-- Store screenshots come with marketing captions ("Customised song themes", "Play with sheet music"); not cropped out. They include small album-art thumbnails inside the song panels.
-- Reviews quoted on pianovision.com are user testimonials and aren't used.
-- Famous use: none found.
-- Reddit not searchable from this session.
-- Mention dates for MusicRadar and MIXED not seen.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under VR & XR worlds: the developer calls it learning "piano in Mixed Reality" on Meta Quest. Facts from pianovision.com (home page) and the Meta Horizon Store page; release dates from UploadVR coverage in search results; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

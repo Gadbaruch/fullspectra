@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "OneTrick CHONK"
 slug: punk-labs-onetrick-chonk
 developer: Punk Labs
-developer_note: "US developer of physically modelled OneTrick instruments"
 category: instruments/synths/physical-modelling
 platforms: [Windows, macOS, Linux]
-platforms_note: "Windows, macOS, Linux"
 formats: [VST3, AU, CLAP]
 price_usd: 59
 price_model: paid
@@ -21,11 +19,8 @@ added: 2026-12-09
 instrument: [bass]
 differentiators:
   - text: "A physically modelled electric bass monosynth using digital waveguides."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, cardamomflower-koipond, crodr, expressive-e-imagine, expressive-e-noisy-2, horror-engine, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor]
   - text: "Articulations for mute, finger, pick, slap, legato and slides."
-    vs: *peers
   - text: "Aftertouch pitch bend and a tagged preset browser."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Modelled bass strings."
@@ -53,29 +48,9 @@ images:
     source: "Image: Punk Labs (itch.io page)"
     permission: "official page, https://punklabs.itch.io/ot-chonk, downloaded 2026-12-09"
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A modelled electric bass: a virtual string played with fingers, pick or slap, with mutes, legato and slides on keyswitches. No samples, just a classic bass sound for many genres.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Formats assumed (VST3/AU/CLAP); check on Punk Labs’ site.
-- Release month estimated from itch.io upload order (no date shown on the page).
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Physical modelling: a modelled electric bass.

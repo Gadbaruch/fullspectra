@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Remixlive"
 slug: mixvibes-remixlive
 developer: Mixvibes
@@ -19,11 +19,8 @@ last_update_note: "9.0.1 on 30 Nov 2026 (App Store version history): portrait mo
 added: 2026-12-09
 differentiators:
   - text: "Loops from genre sound packs sit on a grid of up to 48 pads (8 × 6), all kept in key and tempo with each other."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, tranzient]
   - text: "Drum pads, a step sequencer and a song timeline sit next to the loop grid, so a jam can be turned into an arranged track."
-    vs: *peers
   - text: "Splits imported songs into stems and lays the parts out on pads to remix."
-    vs: *peers
 keywords:
   - k: loop-based
     why: "Everything starts from loops launched on a grid of pads."
@@ -105,18 +102,3 @@ used_by: []
 
 ## Summary
 A loop-based music app for phones, tablets and Macs. You load a sound pack and tap loops on a grid of pads; every loop stays in time and in key, so parts can be layered and swapped live. Drum pads, a step sequencer, a song timeline, sampling, effect pads and AI stem separation of imported songs sit alongside the grid, and it syncs over Ableton Link and works with MIDI controllers. It suits beginners and live performers who want to build and play tracks from loops quickly, on mobile or desktop.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- remix (not in the Feels list)
-
-## Missing / to check
-- Google Play listing not opened (the Play Store wasn't reachable); Android support is from the official page ("On iOS, MacOS & Android").
-- Whether a Windows version is still sold: the 2016 Windows release is covered by gearnews and Digital DJ Tips, but the official page now lists iOS, macOS and Android only.
-- Mention titles from search results (sites not reachable here); gearnews 'Remixlive for Windows' story not listed because its title wasn't confirmed.
-- The T78 quote on the App Store is a testimonial, not sourced use; no sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Live looping: Mixvibes presents it as a "creative live music app" (looper, sampler, arranger, sequencer, drum machine) built on "a fully synced 8x6 grid of loops". Facts from mixvibes.com, the US App Store page (price, versions, requirements), search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

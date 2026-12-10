@@ -1,0 +1,19 @@
+# W495: curator notes
+
+For data/listings/pulsar-audio-w495.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video found on the page (a trailer is embedded but its id was not found).
+- USD price not shown; € price used. Check.
+- '90% of vinyl records' claim on Pulsar's page not used (developer claim).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under EQ & filter: a model of a mastering EQ.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

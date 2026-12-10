@@ -1,0 +1,26 @@
+# JUNO-106 Software Synthesizer: curator notes
+
+For data/listings/roland-juno-106.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: $199 from KVR's product page; Roland's own page shows no standalone price (Buy Now link only), and retailer prices vary (Gearnews quoted $209 at Thomann in 2023).
+- Release date of version 2.0.3 not found.
+- Famous use: Roland interviews (Roger Sanchez, Reuben James) mention Roland Cloud or the JUNO-106 hardware/V-STAGE engine, not this plugin specifically; not counted.
+- MusicRadar and CDM mentions taken from search results (titles, URLs), pages not read.
+
+## History
+- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Analog-style: Roland's ACB model of its analogue JUNO-106 polysynth (Roland Cloud "Legendary" series).
+- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

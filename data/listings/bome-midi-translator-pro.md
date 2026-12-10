@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bome MIDI Translator Pro"
 slug: bome-midi-translator-pro
 developer: Bome Software
@@ -21,11 +21,8 @@ last_update_note: "v1.9.2, released 30 Dec 2025 (bome.com download section). The
 added: 2026-12-09
 differentiators:
   - text: "Translates between MIDI, keystrokes, mouse moves, timers, serial-port data and AppleScript, with rules and variables deciding what is sent."
-    vs: &peers [audinate-dante-virtual-soundcard, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Its projects can run with no computer on Bome's BomeBox MIDI, USB and Wi-Fi hardware hub."
-    vs: *peers
   - text: "Handles MIDI and control data only, no audio: it creates virtual MIDI ports and routes them between apps and devices on Windows and macOS."
-    vs: *peers
 keywords:
   - k: low-level
     why: "Works on raw MIDI messages with rules such as 'if pp > 7 then exit rules', down to bytes on a serial port."
@@ -117,20 +114,3 @@ used_by: []
 
 ## Summary
 A MIDI mapping, routing and scripting tool for Windows and macOS. You build translators that listen for incoming MIDI, keystrokes, timers or serial data, run them through rules and variables, and send out MIDI, keystrokes, mouse moves or program actions; it also adds virtual MIDI ports and a MIDI router. It's for musicians, DJs, controllerists and show technicians who need hardware and software to talk to each other in ways they weren't built for.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- mapping / scripting → suggest: new (function words, probably not Feels)
-
-## Missing / to check
-- Famous use: bome.com quotes Madeon ("the bedrock of my DJing setup") and Ableton's head of hardware, Jesse Terry (Push 1 prototypes). Both are developer testimonials, so industry_use stays "none found" until an independent source is read (a Resolume interview with Madeon may mention it; resolume.com not reachable here).
-- Demos: all five are Bome's own tutorials; no independent video review was found in search.
-- Mentions: summaries from search results; the pages weren't opened. No recent full review found.
-- First release: 2008 from CDM's beta coverage; the exact 1.0 release date wasn't found.
-- Reddit, Instagram and TikTok: nothing specific found.
-
-## History
-- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › Routing rather than MIDI tools: Bome calls it a "MIDI mapping, processing, and scripting tool" to "create custom MIDI routings", and the MIDI tools shelf is for generators, arpeggiators and chord helpers. Facts from bome.com/products/miditranslator (features, price, trial, system requirements, v1.9.2 date), CDM, Rekkerd and DJ TechTools (search results) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

@@ -1,0 +1,23 @@
+# JD-800 Software Synthesizer: curator notes
+
+For data/listings/roland-jd-800.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- A separate JD-800 ZEN-Core Model Expansion (Mar 2021) exists for Roland hardware; this listing covers the plugin only.
+- Lifetime Key price from Roland Cloud and retailers ($149); Sound On Sound gave £139.
+- Latest version not found.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: Roland's model of a sample-based (PCM) synth with filters and effects.
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

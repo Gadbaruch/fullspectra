@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Logic Pro"
 slug: apple-logic-pro
 developer: Apple
@@ -22,9 +22,8 @@ last_update_note: "Logic Pro 13.0 for Mac (5 Nov 2026) and Logic Pro for iPad 4.
 added: 2026-12-07
 differentiators:
   - text: "Apple's DAW for Mac and iPad, with Session Players, Chord ID and Stem Splitter."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Dolby Atmos mixing and a large sound library included."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "A timeline-first DAW built around tracks, takes and comping."
@@ -124,25 +123,3 @@ used_by:
 
 ## Summary
 Apple's own DAW for Mac and iPad: recording, comping, MIDI and scoring on a timeline, plus Live Loops, Step Sequencer, a large sound library and Dolby Atmos mixing. Recent versions lean on AI helpers such as Session Players, Chord ID and Stem Splitter. It's a natural step up from GarageBand and a long-standing choice for songwriters, producers and film composers on Apple hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- immersive: used for Dolby Atmos spatial mixing (PatchWorld uses it for VR/3D audio); confirm it covers both.
-
-## Missing / to check
-- Logic Pro 13 (Nov 2026): images are App Store screenshots dated Sept 2026; check they still match v13. System requirements for 13 not read (12 needed macOS 15.6 and Apple silicon per search results).
-- first_release "1993" is when Notator Logic launched (Wikipedia infobox); Apple's Logic Pro brand dates from 2004. Medium confidence.
-- iPad pricing: App Store shows it free to download with subscription inside; the older standalone iPad subscription ($4.99/month) may have been folded into Creator Studio; check.
-- Reddit (r/Logic_Studio) and Instagram/TikTok not checked (Reddit blocked for the research tools). Apple runs no Logic-specific social accounts that we found.
-- No official Apple Logic demo videos found on YouTube in search; demos are independent.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: apple.com calls it a music creation app "for Mac and iPad" with recording, beat-making, mixing and mastering; one listing covers Mac and iPad (same name)
-- 2026-12-07 price and versions from the App Store pages; images are official App Store screenshots; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

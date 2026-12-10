@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bloom Ensemble Mallets"
 slug: excite-audio-bloom-ensemble-mallets
 developer: Excite Audio
@@ -21,11 +21,9 @@ last_update_note: "Released 23 Oct 2026 (The Beat Community, DubSpot); no later 
 added: 2026-12-08
 differentiators:
   - text: Its factory banks are all tuned percussion (piano, vibraphone, marimba, glockenspiel and bells) as solo voices, full ensembles and ready-made sequences.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: A step sequencer per sample sets trigger, velocity, probability and timing, and modulates pitch, volume, filters and effects per step.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: White keys play 14 sample slots and black keys apply modifiers such as half-time, double-time, reverse and octave shifts.
-    vs: [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, serato-sample, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Most presets are tempo-synced mallet loops, phrases and sequences rather than single notes."
@@ -101,24 +99,3 @@ used_by: []
 
 ## Summary
 A playable instrument built from tuned-percussion recordings: pianos, vibraphones, marimbas, glockenspiels and bells, as single hits, loops and phrases. White keys trigger the sounds and black keys switch phrases or bend them with half-time, reverse and octave modifiers, while four macros (Age, Lo-Fi, Bounce, Smudge) and three effects colour the result. An Edit page adds a sampler editor, a per-sample step sequencer and import of your own samples. It's for producers of electronic, ambient and downtempo music who want mallet parts that move without programming them note by note.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- organic → not on the Feels list (developer: "organic melodic movement")
-- shimmer → suggest: glassy
-
-## Missing / to check
-- Shelf: filed under Sample-based › Samplers, not Real instruments › Percussion as suggested. The developer describes it as turning "loops, one-shots and phrases into a mallet instrument" with lo-fi macros and a sequencer, not as a realistic mallet instrument; by the v12 rule (phrase and chop tools go to Samplers) it sits next to Output Arcade. `instrument: [mallets, piano]` is set so the Instrument filter still finds it.
-- Images: none. The product page's interface screenshots (Play, Banks, Edit, Sequencer, FX) are hosted on images.squarespace-cdn.com, which is not reachable from this session. Add one when that host is allowed.
-- Price: the product page has no price (Buy Now goes to Plugin Boutique, which was not reachable); $59 regular and $39 intro come from search results (DubSpot, The Beat Community). Lite edition price differs between sources ($19 vs $3 with a coupon).
-- Plugin Boutique videos are marked not official: Excite Audio's relation to Plugin Boutique (its store) was not confirmed from a page read here. "How to Sound Like Bonobo" links the plugin in its description per search results; check how much of it shows the plugin.
-- Mention titles are taken from search results; the pages were not read (hosts not reachable).
-- No sourced famous use. The developer names Pantha Du Prince, Four Tet, Bonobo and Floating Points only as inspirations, not users.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Sample-based › Samplers instead of the suggested Real instruments › Percussion: Excite Audio's page says it "turns loops, one-shots and phrases into a mallet instrument" and the About page says the Bloom series "combine[s] loops, one-shots and phrases into playable instruments". Facts from excite-audio.com (product and About pages), search results (release date, price) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

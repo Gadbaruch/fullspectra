@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Tribe XR"
 slug: tribe-xr
 developer: Tribe XR
@@ -20,13 +20,10 @@ last_update_note: "Version 0.12.4.9 announced on the Tribe blog on 24 Jun 2026; 
 added: 2026-12-08
 differentiators:
   - text: "Teaches DJing on virtual copies of club gear such as AlphaTheta's CDJ-3000X and DJM-A9 mixer, plus vinyl decks, an acid synth and a drum machine."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Runs daily live workshops with instructors, and lessons from the Pete Tong DJ Academy and pointblank Music School."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Sold as a membership (monthly, yearly or lifetime) that also unlocks a desktop version for Windows and Mac."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "You mix your own music, loaded from Dropbox or streamed from Beatport, TIDAL, SoundCloud Go+ and Monstercat."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, virtuoso, korg-gadget-vr, vinyl-reality]
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "Built around guided lessons and live workshops for learning to DJ, from first steps to club gear."
@@ -147,27 +144,3 @@ used_by: []
 
 ## Summary
 A VR app for learning and playing DJ sets on virtual club gear. You mix your own tracks on 1:1 copies of Pioneer DJ and AlphaTheta decks and mixers, follow guided lessons, join daily live workshops with instructors, and play back to back with other DJs in multiplayer clubs. It's for people who want to learn to DJ, or practise on CDJs, without owning the hardware.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- dj / djing → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Filed under VR & XR worlds as the brief seeded it. It is a DJ trainer and performance space rather than a toy; Live performance & looping (where Traktor Pro and Traktor Play sit) would also fit, especially since the same membership now includes the desktop Tribe Studio. Developer copy leads with "Become a concert ready DJ in VR".
-- Listing covers the VR app; Tribe Studio (Windows, Mac) and Tribe DJ (browser) are mentioned in platforms_note only. If they grow into their own product, consider a separate listing on a Workstations shelf.
-- first_release: Steam shows an Early Access release of 25 Mar 2019 for TribeXR DJ School; a Product Hunt launch on 29 Jan 2019 appeared in search results but wasn't read.
-- Free tier: search results describe a limited free version (5 tracks per session); not confirmed on tribexr.com, which only shows the 7-day trial.
-- Press kit is a Dropbox folder (host not reachable); images taken from the /vr page instead.
-- Developer testimonials on tribexr.com mention Pete Tong, Carl Cox and DJ Hapa as lesson tutors; that's course content, not "used by".
-- Famous use: none found (searched SOS / MusicRadar / MusicTech coverage via search results only).
-- Reddit not searchable from this session; no subreddit checked.
-- Mention dates for UploadVR, MusicTech and Road to VR not seen.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under VR & XR worlds: the developer's /vr page sells it as "Learn. Practice. Perform. Become a concert ready DJ in VR"; alternative shelf noted above. Facts from tribexr.com (home, /vr, /pricing, /about, /desktop, /posts), the Meta store page and the Steam page; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

@@ -1,0 +1,17 @@
+# Gibber: curator notes
+
+For data/listings/gibber.md. Never shown on the site.
+
+## Pending keywords
+- audiovisual → suggest: new
+
+## Missing / to check
+- Activity: last commit Sep 2024, site news last updated 2022. Still loads; reality_confidence medium.
+- First release: repo created Feb 2012; the original Gibber dates from about then. Current version is "Version 2" (alpha playground).
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a live coding environment for audiovisual performance".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

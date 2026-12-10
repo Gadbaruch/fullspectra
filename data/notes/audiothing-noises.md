@@ -1,0 +1,20 @@
+# Noises: curator notes
+
+For data/listings/audiothing-noises.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current price not shown on AudioThing's page; $69 is the launch price from MusicRadar.
+- Used-by: AudioThing's page says it is featured in the Alien: Romulus soundtrack by Benjamin Wallfisch (developer claim); find an independent source.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Experimental instruments: a noise instrument.
+- 2026-12-08 differentiators re-checked against new shelf peers (magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, u-and-i-software-metasynth) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

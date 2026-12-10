@@ -1,0 +1,23 @@
+# Pure Data: curator notes
+
+For data/listings/pure-data.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching: the skill names Pure Data as a visual patcher for this shelf (puredata.info calls it "an open source visual programming language for multimedia"). Code › Audio languages is the alternative.
+- Licence wording not checked against the LICENSE file.
+- puredata.info sits behind a bot check; content read in the browser.
+- No official YouTube channel found; demos are independent tutorials.
+- Used by: one sourced claim. Ryoji Ikeda (FACT) and Myriam Bleau (CDM) mentions were search snippets only; not read. Equipboard not checked.
+- Reddit (r/puredata) not checked.
+- Externals, abstractions and patches are add-ons: not listed. plugdata has its own listing.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Pure Data
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

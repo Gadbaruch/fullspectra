@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Virtual Drummer DEEP"
 slug: ujam-virtual-drummer-deep
 developer: UJAM
@@ -21,9 +21,8 @@ last_update_note: "No version history read; the requirements list macOS 26 Tahoe
 added: 2026-12-08
 differentiators:
   - text: Plays soul and funk drumming in the style of the 1960s and 70s, from 30 styles and 690 patterns triggered by holding keys.
-    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums, bfd-player, getgood-drums-modern-and-massive-2]
   - text: Its styles share names with UJAM's Virtual Bassist DANDY, so picking the same style in both gives matching bass and drum parts.
-    vs: [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums, bfd-player, getgood-drums-modern-and-massive-2]
+peers_checked: 2026-12-09
 keywords:
   - k: funky
     why: "Built on soul and funk drumming, with styles for groovy genres as well as pop and rock."
@@ -100,21 +99,3 @@ used_by: []
 
 ## Summary
 A virtual drummer plug-in for soul and funk: instead of programming hits, you hold keys to play a drummer's phrases (intros, verses, choruses, fills and endings) across 30 styles. Five kits, a Grit control and six mix presets set the sound, and any pattern can be dragged into your DAW as MIDI. Its styles are written to match UJAM's Virtual Bassist DANDY. It's for songwriters and producers who want a live-sounding groove quickly rather than a detailed drum editor.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- soulful → not on the Feels list
-
-## Missing / to check
-- Version history and last update date not found; "2025" is inferred from macOS 26 Tahoe support in the requirements.
-- Testimonials on the product page (Derek von Krogh, Clay Ostwald) are developer quotes, not counted as used by.
-- Production Expert written review seen in search only.
-- The "690 patterns, 70 presets, 5 kits" counts come from the product page's feature list as read in Phase 1.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Drums & percussion › Drum kits: page title "Virtual Drummer DEEP | 60s & 70s Soul & Funk Drums"; it plays recorded acoustic kits ("five distinct drum kits", "up to 60 velocity layers per instrument"). Facts from ujam.com (product page and launch press release), Sound On Sound (May 2021) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `meldaproduction-mdrummer` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-3, steven-slate-drums-ssd-5) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

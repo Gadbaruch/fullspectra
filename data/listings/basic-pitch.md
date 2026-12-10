@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Basic Pitch
 slug: basic-pitch
 developer: Spotify (Audio Intelligence Lab)
@@ -21,9 +21,8 @@ last_update_note: "v0.4.0 (GitHub release, Aug 2024)"
 added: 2026-12-07
 differentiators:
   - text: "Converts audio to MIDI, including chords and pitch bends."
-    vs: &peers [ace-step, audioldm-2, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Try it in the browser, or use the Python library."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: minimal
     why: "A tiny model (under 17K parameters) that runs fast on an ordinary computer."
@@ -83,22 +82,3 @@ used_by_note: "None found."
 
 ## Summary
 Spotify's free, open-source audio-to-MIDI converter. It listens to a recording of almost any instrument or voice and writes out the notes as MIDI, including chords and pitch bends like vibrato and slides. Try it in the browser, or use the Python library in your own tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- audio-to-midi → suggest: new
-
-## Missing / to check
-- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
-- URL: basicpitch.io (linked in the README) redirects to basicpitch.spotify.com (checked 7 Dec 2026).
-- Licence: README says Apache 2.0; Hugging Face model tag apache-2.0. Weights ship inside the package.
-- No independent press found by search (only Spotify's own engineering blog, used as a link).
-- Last release Aug 2024.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models (transcription model); Spotify calls it an "open source audio-to-MIDI converter".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

@@ -1,0 +1,21 @@
+# Prophet~5 (GForce): curator notes
+
+For data/listings/gforce-prophet-5.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price ($119.99) is from KVR and Gearnews; GForce's store showed euros only to us (€121.99 list, €81.33 sale on 9 Dec 2026). Gearnews gave €119.99 as the post-launch euro price; the store's €121.99 is used.
+- MusicTech review date not read (page blocked fetch).
+- Version history: a v1.0.1 fix release is mentioned in search results; no date or current version found on GForce's updates page.
+- No official forum or Discord found; KVR thread is unofficial.
+- Equipboard item page lists no artists.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Analog-style synths: GForce calls it the official Prophet~5 software instrument, recreating the Rev1–Rev3 analogue polysynth.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

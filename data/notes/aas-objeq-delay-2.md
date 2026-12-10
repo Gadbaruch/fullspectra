@@ -1,0 +1,14 @@
+# Objeq Delay 2: curator notes
+
+For data/listings/aas-objeq-delay-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Exact release month of version 2 not checked (reviewed May 2026).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Delay: a resonator delay.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

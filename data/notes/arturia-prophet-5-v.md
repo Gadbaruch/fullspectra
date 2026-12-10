@@ -1,0 +1,45 @@
+# Prophet-5 V: curator notes
+
+For data/listings/arturia-prophet-5-v.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+- Also considered, left out because the category already says it: poly-mod.
+
+## Missing / to check
+- Demos: 1 official Arturia and 3 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
+- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). Independent sources found and listed.
+- Leads (not used): Snow Patrol and Jenys stories on arturia.com. Rival Consoles' MusicRadar 'Prophet emulation' interview is about Repro-5, not Arturia. Arturia's own stories and quotes are marketing.
+- Discord and subreddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under instruments/synths/analog-style from the Arturia V Collection grouping and the product page
+- 2026-12-07 used-by research added by agent, requested by Gad
+- 2026-12-07 independent demos added by agent, requested by Gad
+- 2026-12-07 approved by Gad ("approve the Arturia listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-sh-101); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-microkorg); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tb-303, moog-mariana); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-odyssey, gforce-oberheim-sem); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-505); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-streichfett, cherry-audio-crumar-spirit); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-ps-3300, gforce-novation-bass-station, roland-juno-60); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-axxess, roland-system-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-multi-poly-native); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-tvs-pro, korg-polysix); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-106); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

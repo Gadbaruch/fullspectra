@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Music Studio"
 slug: boris-fx-music-studio
 developer: Boris FX
@@ -29,11 +29,8 @@ keywords:
     why: "Starts from ready-made loops, instruments and effect suites (wizardFX, essentialFX) rather than building sounds from scratch."
 differentiators:
   - text: "The entry-level sibling of Samplitude, sold by Boris FX since 2025 under the shorter name Music Studio."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Up to 32 virtual instruments per project, including Vita orchestral, piano and sampler instruments, Drum Engine and the Vandal SE amp."
-    vs: *peers
   - text: "Windows only, sold outright for $95 or as a $35 yearly subscription."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -104,21 +101,3 @@ used_by: []
 
 ## Summary
 A beginner-oriented Windows DAW from the Samplitude family, now made by Boris FX. You record up to 16 mono or 8 stereo tracks at once at 24-bit/96 kHz, edit audio as objects on the timeline, and build songs with SoundPool loops and built-in instruments such as Vita, Drum Engine and the Vandal SE amp. Mixing uses the wizardFX and essentialFX effect suites and a six-band EQ, with VST and ARA2 plug-in support. It's for people starting out who want a conventional recording and mixing workflow they can grow into.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- beginner → not a Feel (audience); covered by difficulty
-
-## Missing / to check
-- Name and lineage: MAGIX sold it as Samplitude Music Studio (X8 the last MAGIX version); Boris FX's page calls it Music Studio 2026 and never says "Samplitude Music Studio". Lineage inferred from the acquisition announcement and the shared features (Vita, essentialFX, wizardFX); not stated in so many words.
-- Steam still sells the MAGIX "Samplitude Music Studio 2019 Steam Edition" (released 5 Jul 2018); it's listed as a store for that older edition only.
-- First release: "Samplitude Music Studio 15" came out 15 Sept 2008 (Digital Production), and its numbering suggests earlier versions under another name; exact first year not found.
-- Track count: the page says up to 128 tracks in one place and 16 mono / 8 stereo simultaneous recording in another.
-- Images: only two Music Studio-specific screenshots on the Boris FX page (576 px wide); the larger "product-template" images there seem shared with Samplitude and weren't used.
-- No YouTube video for the Boris FX 2026 version found; demos show earlier MAGIX versions of the same product.
-- Reddit and Equipboard not checked. Used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; Steam's "Samplitude Music Studio 2019 Steam Edition" listed under the product's current name, Music Studio by Boris FX. Filed under Full DAWs: Boris FX calls it "beginner-friendly music software" for "composing, recording, mixing, and mastering your songs". Facts from borisfx.com (product page, acquisition press release), the Steam store API, The Line of Best Fit and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).

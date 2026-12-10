@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Little AlterBoy
 slug: soundtoys-little-alterboy
 developer: Soundtoys
-developer_note: "Effects maker founded as Wave Mechanics by engineers who worked on the Eventide H3000"
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ (not ARM) · Also VST2 and AAX AudioSuite, 64-bit only · internet needed to activate; iLok optional, two computers"
 formats: [VST3, AU, AAX]
 price_usd: 99
 price_model: paid
@@ -20,9 +18,8 @@ last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range up
 added: 2026-12-07
 differentiators:
   - text: "Pitch, formant, hard-tune and a robot mode that locks to one pitch."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "A Decapitator tube drive built in."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Robot mode and MIDI-controlled pitch for vocoder-like effects."
@@ -94,29 +91,6 @@ mentions:
     url: https://www.musicradar.com/reviews/tech/soundtoys-soundtoys-5-633849
     date: "2016-02"
     note: "Bundle review; Effect Rack and the new plug-ins."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.soundtoys.com
-      note: "Soundtoys support site (linked from soundtoys.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/soundtoys
-    - label: Instagram
-      url: https://instagram.com/soundtoys/
-    - label: TikTok
-      url: https://www.tiktok.com/@soundtoysofficial
-    - label: Facebook
-      url: https://www.facebook.com/soundtoys
-    - label: Bluesky
-      url: https://bsky.app/profile/soundtoys.bsky.social
 used_by:
   - who: "Matt Schaeffer (engineer, Kendrick Lamar & SZA 'All The Stars')"
     what: "Formant and pitch shifts (one an octave up) on Kendrick Lamar's pre-hook vocals. (SOS Inside Track, May 2018)."
@@ -134,31 +108,3 @@ used_by:
 
 ## Summary
 A monophonic voice manipulator: real-time pitch and formant shifting (change range or apparent gender), a quantised hard-tune effect, a robot mode that locks to a single pitch, and MIDI control for vocoder-like melodies. A tube drive from Decapitator adds warmth or edge, and the mix knob gives instant harmonies.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Effects feels set)
-
-## Missing / to check
-- "Little" is part of the name: there is no current full-size AlterBoy on soundtoys.com.
-- Product page quote (Magnetic Magazine) not used.
-- Release date: launched with the Soundtoys 5 bundle (soundtoys.com "What's New in Soundtoys 5?", 5 Oct 2015).
-- No euro price: soundtoys.com lists dollars only.
-- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
-- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
-- 2026-12-07 filed under effects/pitch-vocal: soundtoys.com product page subtitle and description ("Monophonic Voice Manipulator")
-- 2026-12-07 approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

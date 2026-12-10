@@ -1,0 +1,14 @@
+# TriceraChorus: curator notes
+
+For data/listings/eventide-tricerachorus.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Plugin release month inferred from Eventide image dates and launch videos; check.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Modulation: a tri-chorus.
+- 2026-12-09 differentiators re-checked against new shelf peer `crql-uzu` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

@@ -1,0 +1,22 @@
+# LMMS: curator notes
+
+For data/listings/lmms.md. Never shown on the site.
+
+## Pending keywords
+- beat-making: already pending from FL Studio.
+
+## Missing / to check
+- Stable release is from 2020: check the status of 1.3 before approval.
+- Audio recording in 1.2: from third-party reviews (MusicTech/opensource.com via search); confirm in the docs.
+- Discord: not checked. Reddit not checked.
+- Used by: none found.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: lmms.io presents it as a full production app (song editor, mixer, instruments)
+- 2026-12-07 image from lmms.io; demos oEmbed-checked (no official demo videos found)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

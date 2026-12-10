@@ -1,0 +1,23 @@
+# Usine Hollyhock: curator notes
+
+For data/listings/usine-hollyhock.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching: BrainModular calls it "the ultimate Digital Workstation… also a modular environment" and "Modular software for MAC & PC". Alternative: Workstations › Live & looping.
+- Version is confusing on the site: header says "Usine Hollyhock 6", HH7 is a beta with a public activation key. Recheck at review.
+- First release March 2006 comes from one Audiofanzine review.
+- Formats: standalone; whether Usine itself also runs as a plugin was not checked.
+- The site's own project photos show installations, not the interface; images come from the HH7 manual instead.
+- YouTube channel @sensomusic is the uploader of BrainModular's videos (oEmbed); not linked from the site.
+- Used by: none found. Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: "Modular software for MAC & PC. Build your own digital environment for live performances or interactive installations" (brainmodular.com)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

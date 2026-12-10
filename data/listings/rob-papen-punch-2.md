@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Punch 2"
 slug: rob-papen-punch-2
 developer: Rob Papen
-developer_note: "Sound designer and plugin maker (Predator, Blue, SubBoomBass)"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows]
 platforms_note: "Plugin on Mac (10.15 or later, Apple Silicon) and Windows · also VST2 · stereo and multi-output versions · NKS · demo version available"
@@ -21,13 +20,10 @@ last_update_note: "Update of July 2021 per Rob Papen's own video; later version 
 added: 2026-12-08
 differentiators:
   - text: "Each of 24 pads switches between a drum synthesis model, a three-layer sample pad, or a slice of a loop or REX file."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Slice pads chop a loop equally, by detection or by tempo, with a granular mode and MIDI export of the slices."
-    vs: *peers
   - text: "Eight grooves and breaks of four tracks each, combined live from an on-screen audition keyboard."
-    vs: *peers
   - text: "A distortion with 19 types on every pad, four FX slots with 31 types, and a master EQ, compressor and limiter."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Slices loops and REX files across pads and plays built-in grooves and breaks."
@@ -109,9 +105,6 @@ community:
       note: "KVR Audio forum thread of users discussing Punch 2"
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@RobPapen
   sentiment: "On KVR, users like the mix of synthesis, samples and slicing and the per-pattern lengths; complaints are about copying samples into its folder, the note layout and the look of the interface."
 used_by: []
 used_by_note: "None found for Punch 2. Equipboard lists users of the original Punch only."
@@ -119,25 +112,3 @@ used_by_note: "None found for Punch 2. Equipboard lists users of the original Pu
 
 ## Summary
 A 24-pad drum machine plug-in. Each pad plays a drum synthesis model (kicks, snares, hats, toms, claps and 14 percussion models including string and additive synthesis), a sample pad with three layers, or a slice of a loop or REX file, with granular modes on samples and slices. A pattern page holds eight grooves and breaks of four tracks each, and an FX page and master section shape the kit. Punch-BD, Rob Papen's kick synth, comes with it. For electronic producers who build kits from synthesis and their own loops.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- punchy → suggest: none (close to a quality word)
-- versatile → suggest: none (not on the Feels list)
-
-## Missing / to check
-- Latest version number and date: KVR's product page shows 1.0.7 with old system requirements, likely stale; Rob Papen's site gives no version.
-- MusicTech review (403 to fetch tools): date and verdict not read.
-- REX import is Windows only per Rob Papen's features page.
-- Reddit not searched (blocked for the search tool); Instagram / TikTok: nothing found.
-- Famous use: Equipboard (Punch 2 page empty; Armin van Buuren and Rod Abernethy are on the original Punch only), Sound On Sound, MusicRadar, Mix, Tape Op searched; nothing sourced for Punch 2. Mix with the Masters / Pensado's Place not searched separately.
-
-## History
-- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Drum synths: Rob Papen's page title calls it a "virtual drum synthesizer" and its features page a "24-PAD Drum synthesizer"; each pad can also be sample- or slice-based, so Drum samplers is the alternative.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, rob-papen-punch-bd, sonic-academy-kick-3, sonic-charge-microtonic) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

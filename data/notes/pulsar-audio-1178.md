@@ -1,0 +1,24 @@
+# Pulsar 1178: curator notes
+
+For data/listings/pulsar-audio-1178.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month: the product dates from 2021 (SOS review Nov 2021; launch videos), exact month not confirmed.
+- Latest version and date: no dated changelog read (the downloads page wasn't fetched).
+- USD price: $149 from search results and retailer listings; Pulsar's own shop shows €149.
+- Famous use: one Sound On Sound search found nothing for the plugin; MusicTech, Mix with the Masters and Equipboard not checked.
+- Community: official YouTube channel from YouTube oEmbed of Pulsar's own walkthrough video; other channels and any Discord not checked. Reddit not checked.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report (Plugin Boutique catalogue + magazine coverage), requested by Gad; filed under Dynamics: Pulsar lists it under Compressors and calls it an "Analog FET compressor".
+- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

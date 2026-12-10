@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Bosca Ceoil: The Blue Album"
 slug: bosca-ceoil-blue
 developer: Yuri Sizov
@@ -27,9 +27,8 @@ keywords:
     why: "Up to 8 channels and a simple step sequencer; nothing to install or configure."
 differentiators:
   - text: "A beginner-friendly music box with over 300 instruments, rebuilt in Godot."
-    vs: &peers [1bitdragon, abc-music-maker, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Exports to WAV, MIDI or XM for game soundtracks."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -95,31 +94,3 @@ used_by: []
 
 ## Summary
 A free, open-source remake of Terry Cavanagh's Bosca Ceoil, the beginner-friendly music box, rebuilt in the Godot engine. You draw notes into patterns with a piano-roll step sequencer, choose from over 300 synthesized instruments, arrange patterns on up to 8 channels, and export to WAV, MIDI or XM. It runs on Windows, macOS and Linux, and as a beta in the browser. Its exports suit quick game and video soundtracks.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- Shelf: filed under New & experimental, where the desktop trackers sit, because it's a desktop app first with a web beta. Alternative: Browser DAWs (like BeepBox). Gad to decide.
-- The web build is labelled beta; Android is planned.
-- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: a page exists for the original Bosca Ceoil, with no artists listed.
-
-## History
-- 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under New & experimental: itch.io: "a simple and beginner-friendly app for making music … Works in your browser too."
-- 2026-12-07 images from the itch.io page; demos oEmbed-checked.
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: LICENSE file in the GitHub repo is MIT ("Copyright (c) 2025 Yuri Sizov and contributors")
-- 2026-12-07 resolved more Missing items: Equipboard checked (original Bosca Ceoil page only, no artists)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Lovely Composer"
 slug: 1oogames-lovely-composer
 developer: 1oogames
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A chiptune music editor styled like a game-console music tool, on a five-line staff instead of a tracker grid."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, famistudio, furnace, klystrack, lsdj, milkytracker, openmpt, oxide-tracker, pata-tracker, plynth, radium, renoise, schism-tracker, sunvox, wavetracker, poketrack]
   - text: "Four parts plus a chord-and-rhythm part, 50 tones, chord input and rhythm patterns."
-    vs: *peers
   - text: "Exports WAV and MIDI for games or as a sketch for a full DAW."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "8-bit sounds and limits."
@@ -74,15 +71,3 @@ used_by: []
 
 ## Summary
 A charming 8-bit music editor that feels like the composer screen of an old game console. Notes go on a staff, a chord-and-rhythm track fills in the backing, and songs export as WAV or MIDI. Made for beginners and game makers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a staff-based chiptune editor.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

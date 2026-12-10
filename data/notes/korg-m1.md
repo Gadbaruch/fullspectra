@@ -1,0 +1,28 @@
+# M1 V2: curator notes
+
+For data/listings/korg-m1.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: KORG's shop page didn't render without JavaScript; $99.99 is the list price shown at Plugin Boutique. Check on korg.shop.
+- Standalone app: Gearnews says the Collection runs standalone; KORG's spec page lists only AU, VST3 and AAX, so Standalone isn't set. Check.
+- Shelf: KORG calls it a "music workstation" built on PCM samples and synthesis; filed in Hybrid (samples + synthesis). Alternative: Synths. 
+- Famous use: none searched beyond the review outlets (the M1 hardware's users don't count for the plugin).
+- Reddit and Instagram not checked.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: KORG describes PCM waveforms plus modelled synthesis ("ai synthesis").
+- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

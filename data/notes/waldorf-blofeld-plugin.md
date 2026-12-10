@@ -1,0 +1,21 @@
+# Blofeld Plugin: curator notes
+
+For data/listings/waldorf-blofeld-plugin.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price not shown; € list used. Check.
+- Sample playback in the plugin mentioned on the page ("sample browser"); details not read.
+- iPad AUv3 format from Synth Anatomy coverage; confirm.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Wavetable: a PPG-style wavetable synth.
+- 2026-12-08 differentiators re-checked against new shelf peer (moog-animoog-galaxy) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

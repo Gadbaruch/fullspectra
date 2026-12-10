@@ -1,0 +1,19 @@
+# Bassify: curator notes
+
+For data/listings/darktype-bassify.md. Never shown on the site.
+
+## Pending keywords
+- envelope follower / audio-to-bass → suggest: new (function, not a Feel)
+
+## Missing / to check
+- Demos: no video of the plugin found on YouTube (searches return the older Ableton/FL "Bassify" rack and patch videos, and unrelated tutorials). The site's own clips are self-hosted. Recheck.
+- Release date: inferred from "Purchased the original Bassify rack before December 6?" and the launch-price banner; no changelog.
+- The original racks were sold on Gumroad by Afinity (https://afinity.gumroad.com/l/bassify-ableton-racks, from search results); the site's "2,000+ sold, 4.9 rating" and quotes refer to those racks.
+- Filed under Multi-FX (envelope follower, wavetable, filter, drive, width, reverb and multiband stage in one insert); Synths › Wavetable is the alternative.
+- No outlet coverage, Discord or social accounts found. Reddit not searchable. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Multi-FX: DARKTYPE calls it "Envelope Follower + Wavetable Synthesis + Resonant Filter" inserted "as an audio effect". The included Ableton racks are a bonus; the plugin itself is host-independent, so it isn't a single-host add-on.
+- 2026-12-09 differentiators re-checked against new shelf peer `xln-audio-db-30-drum-butter` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

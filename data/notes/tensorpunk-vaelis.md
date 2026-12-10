@@ -1,0 +1,20 @@
+# VAELIS: curator notes
+
+For data/listings/tensorpunk-vaelis.md. Never shown on the site.
+
+## Pending keywords
+- latent space / neural resampling → suggest: new (method; covered by the ai tag)
+
+## Missing / to check
+- Research limits: tensorpunk.com VAELIS, compatibility, trial and FAQ pages read on 2026-12-09; Tensorpunk's YouTube channel feed for dates. KVR has a product page (https://www.kvraudio.com/product/vaelis-by-tensorpunk), blocked from this session.
+- Demos: only the two official videos so far (released two days ago); no independent reviews found yet. Recheck in a few weeks.
+- Launch prices change on 20 Dec and 31 Dec 2026; update price_usd to $199 after 1 Jan 2027.
+- Exact release date: page published 8 Nov 2026, announcement video 7 Dec 2026.
+- Reddit not searchable from this session. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "neural resampler", "an instrument that takes sounds into a neural latent space". Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

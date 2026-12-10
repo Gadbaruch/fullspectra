@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "VOCALOID7"
 slug: yamaha-vocaloid7
 developer: Yamaha
@@ -20,11 +20,9 @@ last_update_note: "Released 11 Nov 2026 after a 9 Oct 2026 announcement (search 
 added: 2026-12-08
 differentiators:
   - text: Imports projects from other singing editors, including Synthesizer V (SVP), UTAU (UST), CeVIO (CCS) and VoiSona (TSSLN), plus MIDI and MusicXML.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
   - text: Runs inside Cubase's own Key Editor, and the box includes Cubase AI.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
   - text: Has a free two-track Lite version and still loads voicebanks made for VOCALOID3 to 6.
-    vs: [dreamtonics-synthesizer-v-studio-2-pro, ace-studio, eastwest-hollywood-choirs, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, emvoice-one, openutau, cevio-ai, neutrino, voisona, orchestral-tools-tallinn]
+peers_checked: 2026-12-09
 tags: [ai]
 instrument: [voice]
 keywords:
@@ -99,24 +97,3 @@ used_by_note: "Artist comments on vocaloid.com (OSTER project and others) are de
 
 ## Summary
 Yamaha's singing-voice editor: you enter notes and lyrics and a voicebank sings them, either in the standalone editor or as a plug-in in your DAW. The VOCALOID:AI engine shapes the performance, and you can refine it with pitch curves, style presets, voice types and effects across up to 32 tracks. It ships with the asa voicebank and suits producers, vocaloid creators and songwriters who want a sung part without a singer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal-synthesis → suggest: new (central to the shelf's AI singers; no Feel covers it)
-
-## Missing / to check
-- Substitution: the batch asked for VOCALOID6, but vocaloid.com says "With the release of the new VOCALOID7, sales of previous versions have been discontinued." Listed VOCALOID7 instead. Gad to confirm.
-- Mentions: none added. Synthtopia's launch article ("Yamaha Updates VOCALOID With More Expressive AI Singing, Five New Voicebanks", 14 Nov 2026) was only seen in search results; synthtopia.com isn't reachable, so its URL and text weren't read. No independent review found yet.
-- Images: official VOCALOID7 Editor screenshot from vocaloid.com added 2026-12-10; it is small (622 px wide) and cropped from a monitor mock-up, so swap for a larger official screenshot when one appears.
-- Release dates (9 Oct 2026 announcement, 11 Nov 2026 release) come from search results, not a Yamaha page I read.
-- Formats: ARA2 isn't a filter value; recorded in platforms_note. AAX not listed on the specs page.
-- Voicebanks: VOCALOID3–6 voicebanks are compatible per vocaloid.com; extra VOCALOID7 voicebanks (Synthtopia mentions five) and their prices not checked.
-- Community: no official forum or Discord found; Reddit not checked.
-- Used by: none sourced.
-- Demo lRorblWIgi4 (AI Megpoid) dropped: uploaded by SingerSongWriterjp, unclear whether that's the voicebank maker's channel.
-
-## History
-- 2026-12-08 created and published by agent (batch 5), VOCALOID7 listed in place of the discontinued VOCALOID6; 6 demos checked with YouTube oEmbed; no images (host blocked)
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-10 audit: image from vocaloid.com (Claude)

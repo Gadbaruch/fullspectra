@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "bx_stereomaker"
 slug: brainworx-bx-stereomaker
 developer: "Brainworx"
-developer_note: "German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)"
 category: effects/stereo-imaging
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
@@ -27,9 +26,8 @@ keywords:
     why: "Widened pads and vocals sound fuller."
 differentiators:
   - text: "Builds a synthetic side signal with filters, so mono-to-stereo folds back to mono cleanly."
-    vs: &peers [soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, sonnox-voxdoubler, klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "Adds width without reverb or chorus."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -79,48 +77,8 @@ mentions:
     url: https://www.musicradar.com/reviews/tech/brainworx-bx_stereomaker-568885
     date: "2012-12"
     note: "Review."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (linked from plugin-alliance.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
-    - label: Instagram
-      url: https://www.instagram.com/pluginalliance/
-    - label: Facebook
-      url: https://www.facebook.com/pluginalliance
 used_by: []
 ---
 
 ## Summary
 Turns a mono track into stereo by building a synthetic side signal with filters, so the result folds back to mono cleanly. Useful on mono vocals, guitars or synths without adding reverb or chorus.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
-- Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
-- No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
-- 2026-12-07 filed under effects/stereo-imaging: plugin-alliance.com describes it as an M/S upmixer; filed under stereo-imaging
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

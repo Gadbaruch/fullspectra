@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: DPF (DISTRHO Plugin Framework)
 slug: dpf
 developer: DISTRHO
@@ -21,9 +21,8 @@ last_update_note: "Last commit 23 Oct 2025 (GitHub); no tagged releases"
 added: 2026-12-07
 differentiators:
   - text: "A small C++ framework popular in Linux audio."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dplug, hise, iplug2, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Exports LV2, VST, CLAP, LADSPA and DSSI, with a standalone JACK test mode."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: minimal
     why: "A small C++ API; the README says it aims to make plugin development easy."
@@ -73,22 +72,3 @@ used_by_note: "None found."
 
 ## Summary
 A small C++ framework for building audio plugins with custom interfaces, popular in the Linux audio world. One codebase exports LV2, VST2, VST3, CLAP, LADSPA and DSSI, and a standalone JACK mode lets you test a plugin without a host. Free under the permissive ISC licence.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- No demos or press mentions found (YouTube and news searches for "DPF" are swamped by unrelated results). Thin listing; consider whether it earns a place or should wait.
-- Platforms: macOS and Windows assumed from VST/CLAP targets; README doesn't list OSes explicitly. Check FEATURES.md.
-- Known DPF-based projects (e.g. DISTRHO's own Cardinal) not verified from a page; not used.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README says it lets developers "create plugins with custom UIs using a simple C++ API".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

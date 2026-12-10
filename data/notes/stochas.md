@@ -1,0 +1,24 @@
+# Stochas: curator notes
+
+For data/listings/stochas.md. Never shown on the site.
+
+## Pending keywords
+- generative is a Workstations/Toys/Code feel; suggest allowing it for Effects › MIDI tools.
+
+## Missing / to check
+- Developer: listed as Surge Synth Team (current maintainer). Original commercial release date by Audio Vitamins not found; first_release is the open-source release (Aug 2020).
+- Formats: macOS DMG and Windows installer contents not inspected; README mentions AU and standalone. KVR's title also lists CLAP (unverified, left out).
+- Linux format (VST3?) not checked.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

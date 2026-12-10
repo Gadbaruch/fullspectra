@@ -1,0 +1,25 @@
+# Maschine 3: curator notes
+
+For data/listings/native-instruments-maschine.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- Filed under Workstations › Grooveboxes: NI calls it "beat making and music production software" built around pads and patterns. It is the software half of a hardware system; alternative is Full DAWs.
+- Formats: the store page lists no plug-in formats; VST3/AU/AAX/Standalone come from the Maschine 3 software manual (search result summary of NI's PDF manual, 7 Dec 2026; not opened).
+- Maschine 3 launch month not confirmed (reviews are 2024).
+- Fred again.. SOS profile date not recorded.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under workstations/grooveboxes: NI description ("beat making", pads, patterns, scenes)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Axon 3"
 slug: audio-damage-axon-3
 developer: Audio Damage
@@ -27,13 +27,10 @@ keywords:
     why: "Trigger likelihood, ratchets and the randomiser keep the patterns shifting over time."
 differentiators:
   - text: "Seven neurons with firing thresholds trigger each other to create rhythms, in place of a step sequencer."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Each neuron can also send MIDI notes, so the network can drive other instruments as well as its own voices."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Runs on Linux (CLAP, VST3, LV2) and as an iPad AUv3 as well as on Mac and Windows, with no copy protection."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "Its seven voices can modulate each other through shared FM and AM busses."
-    vs: [baby-audio-tekno, d16-group-punchbox-2, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, d16-drumazon-2, bram-bos-ruismaker, rob-papen-punch-bd, roland-tr-808, roland-tr-909, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -102,38 +99,9 @@ community:
       status: none-found
     - type: Forum
       status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/c/AudioDamageInc
-    - label: "Instagram"
-      url: https://www.instagram.com/audio.damage/
 used_by: []
 used_by_note: "None found."
 ---
 
 ## Summary
 A drum synth plugin whose rhythms come from a small network of seven "neurons" instead of a step sequencer. Each neuron counts incoming pulses, fires when it passes its threshold and triggers its drum voice, other neurons and MIDI notes; the voices are synthesised with oscillators, pitch envelopes, FM, click and waveshapers, then mixed through a delay and compressor. It's for electronic producers who want drum patterns that build and shift on their own, on desktop, Linux or iPad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- polyrhythmic → not in the Feels list
-
-## Missing / to check
-- No [ai] tag, on purpose: despite the "neural network" name, Axon's neurons are a hand-wired pulse-counting sequencer with thresholds you set; there is no machine learning or trained model.
-- Standalone: the developer's FAQ says the iPad version is an AUv3 plugin and a standalone app, but the App Store page says "NOT A STAND-ALONE APP". Standalone left out until confirmed.
-- First release April 2024 from the Rekkerd and Synth Anatomy launch news (search results, pages not opened) (medium). Last update: no dated changelog found.
-- Synth Anatomy headline (from search results) mentions the iOS release while its URL says "gets a major upgrade"; check which applies.
-- The neuron count and voice details come from the product page; confirm against the manual.
-- Audio Damage's older Tattoo drum machine was considered for this batch and dropped (discontinued).
-- Famous use: none found (MusicRadar, SOS, Equipboard searched).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Drum synths: Audio Damage calls it "a drum synthesizer plugin" whose seven voices are synthesised, not sampled. Facts from audiodamage.com (product page and FAQ) and the App Store page; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `d16-drumazon-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

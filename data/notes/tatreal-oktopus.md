@@ -1,0 +1,15 @@
+# Oktopus Synthesizer: curator notes
+
+For data/listings/tatreal-oktopus.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Plugin formats: VST2 and VST3 on desktop (VST2 isn't a filter value); no AU or AAX on Mac per the developer page.
+- KVR lists it as "Synth (Hybrid)"; filed in Hybrid because it combines synth oscillators with a sample engine. Alternative: Synths › Wavetable (vector waveforms) if Gad prefers.
+- Euro price: none published.
+- Reddit, Equipboard and TikTok not checked. Used by: none found; not expected for a 2026 release.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam sells only the free "Oktopus Synthesizer Standalone"; listed as the whole product with the plugin and iOS app from tatreal.pro. Filed under Hybrid: the developer describes "a multi-engine polyphonic synthesizer" combining oscillators "with custom samples" and a sample slicer, and KVR files it as Synth (Hybrid). Facts from tatreal.pro, the Steam API and news, the App Store lookup API, KVR and MatrixSynth.

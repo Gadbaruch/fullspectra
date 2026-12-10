@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ArmonyMaker"
 slug: armonymaker
 developer: astasio
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A generative MIDI music maker that works without AI."
-    vs: &peers [almamplayer, audiomodern-riffer, auxdemux-kollatz, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, hand-link, imitone, landr-composer, melodizer, midinous, mixed-in-key-captain-plugins, omg-instruments-bluearp, pitch-innovations-fluid-chords-2, pocketdial, scaler-music-scaler-3, signls, skynr-midi, stochas, trackbout-ripchord, tram-sequencer, w-a-production-instachord-2, xfer-cthulhu, zaneh-piano-trainer, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Choose instruments per part and generate endless variations."
-    vs: *peers
   - text: "Edit melodies and harmonies afterwards."
-    vs: *peers
 keywords:
   - k: generative
     why: "Endless variations."
@@ -68,16 +65,3 @@ used_by: []
 
 ## Summary
 A desktop tool that generates whole pieces as MIDI, rule-based rather than AI: choose sounds and settings, generate variations and edit the melodies and harmonies.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: a rule-based music generator.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

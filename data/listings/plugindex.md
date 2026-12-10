@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Plugindex"
 slug: plugindex
 developer: DE Productions LLC
@@ -36,13 +36,9 @@ keywords:
     why: "A monthly library check lists plugins that won't load, duplicates, disk space and plugins that still need Rosetta."
 differentiators:
   - text: "Loads the chosen plugin onto the selected track in 13 DAWs, including Ableton Live, Logic Pro, Pro Tools, FL Studio, Cubase, Bitwig and REAPER."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Shows plugins as images on shelves, in a full window, a Sidecar beside the DAW, a Mini panel or a Ring that circles the cursor."
-    vs: *peers
   - text: "Pro adds a remote: browse and load plugins from an iPad or any browser on the same Wi-Fi, plus Stream Deck and SoundFlow control."
-    vs: *peers
   - text: "Doesn't install or update plugins or keep licence keys; it only deletes a plugin when you press Delete, and then to the Trash."
-    vs: *peers
 tags: []
 industry_use: none found
 risk_label: none
@@ -125,19 +121,3 @@ used_by: []
 
 ## Summary
 A plugin browser for Mac and Windows that runs beside your DAW. It indexes your AU, VST, VST3, AAX and CLAP plugins, stock devices, racks and presets, shows them as images sorted into categories, and loads the one you pick onto the selected track with a click or a hot key in 13 DAWs. It's for producers with large plugin libraries who want to find and insert plugins faster, whichever DAW they're in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- plugin browser / launcher → function, not a Feel
-
-## Missing / to check
-- First release: AlternativeTo suggests 2026 (search result only); no dated launch announcement found on plugindex.app. Low confidence.
-- Last update: version 1.4.x per the help pages; no dated changelog found.
-- Mentions: a DTMer.info feature (https://dtmer.info/plugindex/) appeared in search but the host could not be opened; no magazine reviews found.
-- Facts come only from plugindex.app's own product, help, alternatives, safety, bulk and terms pages (not its plugin catalogue, whose terms forbid reuse).
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 15A), requested by Gad ("the cross-DAW plugin browser for Mac and Windows"); filed under Plugin managers: it organises and loads installed plugins, and the site compares it with plugin managers. Facts from plugindex.app (home, help, alternatives, safe, bulk, terms); demos checked with YouTube oEmbed; 3 official images.

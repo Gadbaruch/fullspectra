@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Padshop 2"
 slug: steinberg-padshop-2
 developer: Steinberg
@@ -20,11 +20,9 @@ last_update_note: "Released Nov 2019 (Synthtopia, Gearnews); later version dates
 added: 2026-12-08
 differentiators:
   - text: "Two engines per layer: a granular oscillator and a spectral oscillator that resynthesises samples from their partials."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "Import your own samples into either engine, or use 570 included samples."
-    vs: *peers
   - text: "Arpeggiator, polyphonic LFOs and new filters added in version 2, with 570+ presets."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Granular and spectral engines turn samples into moving pads."
@@ -74,13 +72,6 @@ mentions:
     date: "2022-05"
     note: "Technique article."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/steinberg
@@ -89,20 +80,3 @@ used_by: []
 
 ## Summary
 Steinberg's granular and spectral synthesizer for sample-based sound design. Each layer has a granular oscillator and a spectral oscillator that rebuilds samples from their partials; you can import your own samples or use the 570 included. Version 2 added the spectral engine, an arpeggiator, new filters and polyphonic LFOs. 570+ presets, built for pads, textures and cinematic sounds.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Steinberg's page renders with JavaScript; read in a browser. No demo video found on it; add an official one.
-- Standalone mode: KVR (2019) said yes, current retailers do not list it. Check.
-- Older Padshop versions ship inside Cubase; this listing covers Padshop 2 as sold separately.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Granular: it rebuilds samples from grains and spectral partials.
-- 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

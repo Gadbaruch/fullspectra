@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Fugue Machine Rubato"
 slug: fugue-machine-rubato
 developer: Alexandernaut
@@ -20,9 +20,8 @@ last_update_note: "1.1.0 on the App Store (29 Jun 2025), which added AUv3 on Mac
 added: 2026-12-07
 differentiators:
   - text: "Several playheads read one piano roll at their own speed and direction, like a canon."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Playheads that bend time, swing or freeze."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Up to eight playheads read one pattern at different speeds, directions and pitches, so variations emerge on their own."
@@ -114,29 +113,3 @@ used_by: []
 
 ## Summary
 A MIDI sequencer built on one idea: a piano roll read by several playheads at once, each at its own speed, direction and pitch, like a Bach canon. Rubato adds playheads that bend time, swing, bounce or freeze, plus automation of almost everything. It sends MIDI to synths and hardware or runs as an AUv3 MIDI plugin; it makes no sound of its own.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Fugue Machine Classic (2015, $9.99, iOS only, still sold) is the older app; listed only as a link. Decide whether it deserves its own listing.
-- Shelf: the developer calls it a "MIDI sequencer"; filed in Utilities › MIDI tools (generators and sequencing helpers). Alternative: Workstations › New & experimental.
-- Used by: none found. Reddit not checked (blocked for the research tools). Equipboard: no page (searched 2026-12-07).
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under MIDI tools: alexandernaut.com calls it a "Time-bending MIDI Sequencer"
-- 2026-12-07 images from alexandernaut.com; demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: App Store lookup shows 1.1.0 (29 Jun 2025) is still the latest build; its notes add AUv3 on Mac, and CDM's Drum Trigs article dates from mid-2025
-- 2026-12-07 resolved more Missing items: Equipboard checked (no page)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

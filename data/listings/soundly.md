@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Soundly"
 slug: soundly
 developer: Soundly
@@ -27,13 +27,10 @@ keywords:
     why: "Full metadata editing, UCS categories, a spectrogram and segments for picking one take from a long file."
 differentiators:
   - text: "Built for sound effects in film, TV and games: a cloud library of 250,000 Soundly Pro sounds plus your own files, sent straight to Pro Tools, Premiere or Wwise."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Search in plain language, or translated from other languages, across cloud and local libraries at once."
-    vs: *peers
   - text: "Teams share libraries through Soundly's own cloud as well as Dropbox, Google Drive and Amazon S3 storage."
-    vs: *peers
   - text: "Includes a Voice Designer for synthetic announcements, background dialogue and navigation voices, with 25 renders on the free plan."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -128,25 +125,3 @@ used_by_note: "The developer's site quotes a sound designer on Archer and a Los 
 
 ## Summary
 A sound-effects browser for Mac and Windows that searches Soundly's cloud library and your own sound files together. You describe a sound in plain words or keywords, audition it, trim, pitch or reverse it, then drag it or send it straight into Pro Tools, Logic, Premiere, Reaper, Wwise and other editors. Teams can share libraries in the cloud or over a network. It's for sound designers and editors working on film, TV, games and podcasts.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sound effects / SFX library → function, not a Feel
-
-## Missing / to check
-- Prices are drawn as images on getsoundly.com; read from the rendered price tags on 8 Dec 2026 ($19.99 monthly, $14.99 a month yearly). 24-hour pass price not seen.
-- First release: Soundly's own story says Peder started it in 2015 (first called Soundify) and that 2.0 arrived in 2017–2018; exact launch date not found.
-- Images: the site's only interface views are photos of the app on screens; the press-kit hero was cropped to the monitor. A flat screenshot would be better if Soundly has one.
-- AI: natural-language search, Find Similar, transcription and the Voice Designer use AI features, but the product is a library and browser; not tagged [ai]. Revisit if Gad wants AI-assisted search tagged.
-- Shelf: Sample management fits (organising and searching sound files); it's aimed at post-production SFX rather than music samples.
-- Famous use: only developer testimonials; no independent source found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Sample management: Soundly calls itself "the complete sound effects platform" to search a cloud library and "effectively index and organize your entire local sound library". Facts from getsoundly.com (home, plans FAQ, brand page, news posts); demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

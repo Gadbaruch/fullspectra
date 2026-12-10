@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Renoise"
 slug: renoise
 developer: Renoise
@@ -21,9 +21,8 @@ last_update_note: "Renoise 3.5 (released with Redux 1.4, forum announcement 7 Ju
 added: 2026-12-07
 differentiators:
   - text: "A full DAW built on the tracker idea, with Lua scripting and phrases."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "One licence, sold directly by Renoise, covers Windows, Mac and Linux."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: glitchy
     why: "A go-to for breakcore, jungle and glitch, with per-note commands for stutters, retriggers and slices."
@@ -83,28 +82,3 @@ used_by: []
 
 ## Summary
 A complete DAW built on the tracker idea: you write music in a vertical grid of notes and effect commands, mostly from the keyboard. It adds modern sampling, plug-in hosting, automation, Lua scripting and phrase sequencing, and runs on Windows, Mac and Linux with one licence. It has a devoted following in breakcore, jungle and other sample-heavy electronic music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- experimental: kept for its use in breakcore and glitch; check it isn't read as a quality word.
-
-## Missing / to check
-- first_release: Renoise grew out of NoiseTrekker around 2002; date not verified.
-- Current point release (3.5.x) not checked.
-- Images: one wide product-page image; more screenshots would help.
-- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: renoise.com calls it a "complete, multi-platform and expandable Digital Audio Workstation" with a tracker-based approach
-- 2026-12-07 images from renoise.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `glitchy` from the listing's own text.
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

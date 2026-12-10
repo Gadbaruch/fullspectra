@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Cardinal"
 slug: cardinal
 developer: DISTRHO
@@ -20,9 +20,8 @@ last_update_note: "Release 26.02, 28 Feb 2026 (GitHub releases); first tagged re
 added: 2026-12-07
 differentiators:
   - text: "VCV Rack's engine as a conventional free plugin, including a browser version."
-    vs: &peers [audulus, bespoke-synth, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "1,382 modules built in and no external ones, so a project opens the same everywhere."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "A full Eurorack-style rack, built from VCV Rack, running as a plugin."
@@ -120,24 +119,3 @@ used_by: []
 
 ## Summary
 VCV Rack's open-source engine repackaged as a conventional free plugin: AU, CLAP, LV2, VST2 and VST3, a standalone app, and even a browser version. It doesn't load external modules; instead 1,382 open-source modules from 84 brands are built in, so a project opens the same on every machine.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching next to VCV Rack. The site calls it a "virtual modular synthesizer plugin", so Instruments › Synths › Modular synths is the alternative.
-- Platforms: FreeBSD too (not a filter value). VST2 also offered (not a filter value).
-- Only a KVR product page found as a mention; no reviews from the main outlets turned up (searched musicradar, SOS, musictech, gearnews, synthtopia, CDM, rekkerd, BPB).
-- No official YouTube channel; the site's YouTube link points to Venus Theory's video.
-- Used by: none found (searched SOS, MusicRadar, MusicTech, Attack, CDM).
-- Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: VCV Rack-based patching environment ("A fully free and self-contained modular synthesizer based on the popular VCV Rack", cardinal.kx.studio)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RESONATE"
 slug: the-seeker-resonate
 developer: The Seeker
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Six resonators tuned to pure mathematical ratios, with many microtonal tunings."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, daniel-gergely-emergence, hvoya-audio-ribs, imaginando-grfx, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "Per-resonator tuning, pan, delay and feedback."
-    vs: *peers
   - text: "Process audio or play the resonators from MIDI as a synth."
-    vs: *peers
 keywords:
   - k: experimental
     why: "Microtonal resonance."
@@ -68,15 +65,3 @@ used_by: []
 
 ## Summary
 A microtonal resonator: six resonators tuned to pure ratios ring on top of your sound, adding harmonics in tunings outside the usual scale. It can also be played from MIDI as a synth.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Formats on the page not fully clear; VST3 and standalone assumed.
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Spectral & granular: a microtonal resonator.

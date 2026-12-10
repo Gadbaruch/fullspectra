@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "TinyChip Workstation"
 slug: tinychip-workstation
 developer: JamJam Foundry
@@ -20,11 +20,8 @@ last_update_note: "Steam release 16 Sep 2026; no update notes found on Steam."
 added: 2026-12-09
 differentiators:
   - text: "Composer Clips (bass lines, chords, arpeggios, ostinatos) follow the song's chords and key, and it can turn your own clips into ones that follow them too."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, wotja, zrythm]
   - text: "Exports Track Data with loop and release-tail markers for playback through Unity and Unreal integrations, as well as audio, stems and MIDI."
-    vs: *peers
   - text: "Instruments stack up to three shaped oscillators (sine, square, triangle, saw, noise), each with its own envelope, detune, phase and pan."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "Built for retro-inspired game music, with 324 presets from beeper and pulse voices to fantasy-console sounds."
@@ -88,20 +85,3 @@ used_by: []
 
 ## Summary
 A Windows workstation for writing retro-style game music, from designing the sound to exporting it into a game. You build instruments from up to three shaped oscillator layers or from imported WAV samples and drum kits, write in a timeline and piano roll (or from a MIDI keyboard), and can drop in Composer Clips that follow your chords and key. Groups, compression, EQ and automation handle the mix, and songs export as audio, stems, MIDI or Track Data for its Unity and Unreal playback. It's for game developers and chiptune writers who want one app for the whole job.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- No developer website found (Steam lists none; support points to the YouTube channel and a Gmail address), so `url` is the Steam page.
-- Very new (Sep 2026) and barely covered: no reviews, news or independent videos found; Steam showed no review count. Reality confidence medium.
-- Unity/Unreal integrations: Steam says Track Data plays back "through TinyChip's Unity and Unreal integrations"; where they're downloaded and whether they're free not found.
-- Alternative shelf: Full DAWs (it has a timeline, piano roll, mixer and automation), but it's narrowly aimed at retro game music, so New & experimental next to Solid Sound PSX and Bosca Ceoil Blue.
-- Used by: none found (SOS, MusicTech, MusicRadar, Mix, Attack, Equipboard searched).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: Steam calls it "one focused workstation for retro-inspired music" combining instrument design, composition and game-ready export. Facts from the Steam store API (apps 4661420 and demo 5037610), its legal notice, and YouTube RSS/oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

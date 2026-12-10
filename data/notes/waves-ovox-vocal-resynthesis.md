@@ -1,0 +1,33 @@
+# OVox Vocal ReSynthesis: curator notes
+
+For data/listings/waves-ovox-vocal-resynthesis.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Shelf: Waves lists OVox under Virtual Instruments and calls it a 'voice-controlled synth' and 'vocal effects processor'; filed under Instruments › Hybrid.
+- Effects › Pitch & vocal is the alternative.
+- First release: launch dated by Sound On Sound news: 'NAMM 2020 — Waves Ovox'
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under instruments/hybrid from Waves' official description (Waves lists it under 'Virtual Instruments')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-m1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

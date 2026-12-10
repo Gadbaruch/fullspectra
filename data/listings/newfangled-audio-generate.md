@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Generate"
 slug: newfangled-audio-generate
 developer: Newfangled Audio
-developer_note: "Dan Gillespie's plugin brand (EQuivocate, Elevate, Saturate), sold with Eventide"
 category: instruments/experimental
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon native) · Windows 10+ 64-bit · also VST2 · MPE support"
@@ -20,11 +19,8 @@ last_update_note: "Version 1.3 added wavefolders and Apple Silicon support"
 added: 2026-12-09
 differentiators:
   - text: "Eight chaotic generators (pendulums and other systems) fade each oscillator from a sine wave to total chaos."
-    vs: &peers [audiothing-noises, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, u-he-triple-cheese, alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "A wavefolder and a low-pass gate shape the result; virtual circuit-bending options."
-    vs: *peers
   - text: "MPE support, a sequencer and effects; aimed at cinematic pads, textures and leads."
-    vs: *peers
 keywords:
   - k: chaotic
     why: "Oscillators driven by chaotic systems."
@@ -70,32 +66,9 @@ mentions:
     date: "2020-09"
     note: "Review."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A polysynth whose oscillators are driven by chaotic systems such as double pendulums: each one can fade from a pure sine to total chaos. A wavefolder and a low-pass gate shape the tone, with MPE and plenty of modulation. Aimed at cinematic pads, keys and textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Launch month not confirmed (reviewed Sep 2020).
-- Regular price taken from retailers; the developer page shows sale prices.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Experimental: a chaos-driven synth.
-- 2026-12-09 differentiators re-checked against new shelf peers `alexander-zolotov-virtual-ans-3`, `magenta-ddsp-vst`, `neutone-morpho`, `semilla-ai`, `sonic-charge-synplant-2`, `tensorpunk-mace`, `tensorpunk-vaelis`, `u-and-i-software-metasynth` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

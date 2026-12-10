@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synchron Woodwinds"
 slug: vienna-symphonic-library-synchron-woodwinds
 developer: Vienna Symphonic Library
-developer_note: "Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna"
 category: instruments/real-instruments/winds
 instrument: [woodwind]
 platforms: [macOS, Windows]
@@ -22,11 +21,9 @@ last_update_note: "Free Flow View update (VSL video thumbnail dated 2025-03-17 o
 added: 2026-12-07
 differentiators:
   - text: "Thirteen solo woodwinds from piccolo to contrabassoon, plus three-player sections, a 13-player tutti and FX ensembles."
-    vs: &peers [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, orchestral-tools-beaufort, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, tekit-audio-recsoprano, ujam-beautyflute, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-world-winds]
   - text: "Standard Library (€595, five mic positions) or Full Library (€850), which adds High Stereo and High Surround 3D mics."
-    vs: *peers
   - text: "Crossgrade prices for owners of VSL's Big Bang Orchestra and Prime."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Solo woodwinds and sections sampled on VSL's scoring stage, with true legato between notes."
@@ -91,28 +88,8 @@ community:
     - type: Forum
       status: none-found
       note: "Not checked: vsl.co.at pages load by script and only the product and manual data were read"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@ViennaSymphonicLibrary
 used_by: []
 ---
 
 ## Summary
 Thirteen solo woodwinds, from piccolo to contrabassoon, plus three-player sections, a 13-player tutti and FX ensembles, all recorded in the main hall of Synchron Stage Vienna. It runs in VSL's free Synchron Player, which offers a quick Flow view for playing and a Precision view with full articulation control and mic mixing. It's aimed at media composers who want orchestral woodwinds with hall sound built in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: none. Every interface screenshot on the product page is served from cdn2.vsl.co.at, which is not reachable from this session (allowlist). The page has Synchron Player GUI shots (e.g. products/grafiken-final/synchron-series/woodwinds/vsl_synchronwoodwinds_gui_flow_oboe1.jpg); add one when the host is allowed.
-- Prices: the product page's price bar is filled by script; €595 / €850 and the €399 deal come from search results of vsl.co.at pages, not read directly.
-- Standalone: the Synchron Player can probably run standalone, but no page read here says so; formats list only the host formats the system requirements name.
-- first_release: KVR news dated 3 Sep 2021 (search result, not read). Mentions: SOS review date not captured (soundonsound.com unreachable); the summary of it comes from search results.
-- Community and social channels beyond YouTube not captured (site footer not read).
-- Used by: searches of SOS, MusicTech, MusicRadar, Mixonline, Tape Op and Attack found no sourced credit. The product page demos name famous cues (Williams, Desplat), but those are VSL mock-ups by its own programmers, not use by those composers. Equipboard and Reddit not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Winds: VSL calls it "exceptional orchestral woodwinds, recorded at Synchron Stage Vienna" and its meta description "authentic orchestral scoring". Facts from vsl.co.at product and manual data (read through the site's own page API), YouTube oEmbed and search results.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.

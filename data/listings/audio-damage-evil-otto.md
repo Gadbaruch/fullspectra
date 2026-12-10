@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Evil Otto"
 slug: audio-damage-evil-otto
 developer: Audio Damage
-developer_note: "US plugin company known for characterful effects and synths"
 category: effects/dynamics
 platforms: [macOS, Windows, Linux, iOS]
 platforms_note: "macOS 10.13+ (Universal Binary 2): CLAP, VST3, AAX, AU · Windows 10+: CLAP, VST3, AAX · Linux (Ubuntu 20+): CLAP, VST3, LV2 · 64-bit DAW required · iPhone and iPad (iOS 13+ per Audio Damage, 12+ per the App Store) as AUv3 · no DRM"
@@ -22,11 +21,8 @@ last_update_note: "iOS version 1.0 released 24 Mar 2026 (App Store); no later de
 added: 2026-12-09
 differentiators:
   - text: "An OTT-style three-band compressor with upward and downward strength controls, per-band thresholds and an external sidechain input with a Listen mode."
-    vs: &peers [arturia-bus-peak, arturia-bus-transient, arturia-comp-diode-609, arturia-comp-fet-76, arturia-comp-tube-sta, arturia-comp-vca-65, baby-audio-beat-slammer, baby-audio-i-heart-ny, baby-audio-ihny-2, baby-audio-parallel-aggressor, brainworx-bx-clipper, brainworx-bx-glue, brainworx-bx-limiter-true-peak, brainworx-bx-townhouse-buss-compressor, brainworx-bx-xl, elysia-alpha-compressor, fabfilter-pro-c, fabfilter-pro-ds, fabfilter-pro-g, fabfilter-pro-l, fabfilter-pro-mb, mastering-the-mix-limiter, minimal-audio-fuse-compressor, native-instruments-solid-bus-comp, native-instruments-solid-dynamics, native-instruments-supercharger, native-instruments-supercharger-gt, native-instruments-transient-master, native-instruments-vc-160, native-instruments-vc-2a, native-instruments-vc-76, pulsar-audio-1178, relab-176, shadow-hills-mastering-compressor, softube-vca-compressor, soundtoys-devil-loc-deluxe, spl-iron, spl-transient-designer-plus, u-he-presswerk, unfiltered-audio-g8, unfiltered-audio-zip, vertigo-vsc-2, waves-abbey-road-rs124, waves-api-2500, waves-bass-rider, waves-bss-dpr-402, waves-c1-compressor, waves-c4-multiband-compressor, waves-c6-multiband-compressor, waves-cla-2a, waves-cla-3a, waves-cla-76, waves-dbx-160, waves-deesser, waves-emo-d5-dynamics, waves-h-comp-hybrid-compressor, waves-idx-intelligent-dynamics, waves-kramer-pie-compressor, waves-l1-ultramaximizer, waves-l2-ultramaximizer, waves-l3-16-multimaximizer, waves-l3-multimaximizer, waves-l4-ultramaximizer, waves-linear-phase-multiband-compressor, waves-magma-stressbox, waves-manny-marroquin-tone-shaper, waves-manny-marroquin-triple-d, waves-maxxvolume, waves-mv2, waves-oneknob-louder, waves-oneknob-pressure, waves-oneknob-pumper, waves-playlist-rider, waves-pse, waves-puigchild-compressor, waves-renaissance-axx, waves-renaissance-compressor, waves-renaissance-deesser, waves-renaissance-vox, waves-sibilance, waves-smack-attack, waves-spherix-immersive-compressor-limiter, waves-ssl-g-master-buss-compressor, waves-trans-x, waves-v-comp, waves-vocal-rider, xfer-ott, ik-multimedia-comprexxor, zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2, techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000]
   - text: "The only free plugin on this shelf with a native Linux build (CLAP, VST3, LV2), and the only tool here with both Linux and iOS versions."
-    vs: *peers
   - text: "A large scrolling waveform shows input against output, above in, threshold and out meters for each band."
-    vs: *peers
 keywords:
   - k: aggressive
     why: "Heavy upward and downward multiband squashing that makes sounds louder and denser."
@@ -112,42 +108,8 @@ mentions:
     url: https://rekkerd.org/audio-damage-launches-evil-otto-free-ott-compressor-plugin/
     date: "2026-03"
     note: "Launch news."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/c/AudioDamageInc
-    - label: Instagram
-      url: https://www.instagram.com/audio.damage/
 used_by: []
 ---
 
 ## Summary
 Audio Damage's take on OTT-style compression: it splits the sound into low, mid and high bands and compresses each upward and downward at once, pushing quiet parts up and loud parts down. Depth, Time, Down and Up strength, per-band thresholds and gains, and an external sidechain with Listen mode shape how hard it squashes. Free on macOS, Windows and Linux; a paid AUv3 on iPhone and iPad. For anyone who wants dense, forward drums, synths, busses or whole mixes.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- iOS price: the developer page says the iOS version is a small paid purchase and launch coverage gives $2.99, but the App Store lookup returned "Free" (price 0) on 9 Dec 2026. Could be a sale or a price change; re-check.
-- iOS minimum: Audio Damage says iOS 13+, the App Store says 12.0+.
-- Gearnews and Synth Anatomy also list VST2; Audio Damage's page does not, so it is left out.
-- No official demo video found; the developer's YouTube channel was not searched video by video.
-- Reddit not searchable with our tools; sentiment not recorded.
-- Manual PDF could not be read as text; Time range and crossover points not recorded.
-- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Attack and Equipboard; nothing found. An Equipboard article snippet describing it as a hardware model looked mistaken and was ignored.
-- No official forum or Discord found on Audio Damage's site.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Dynamics: Audio Damage calls it a "free take on the OTT-style multiband compressor".
-- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

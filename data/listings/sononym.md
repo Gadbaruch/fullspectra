@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Sononym"
 slug: sononym
 developer: Sononym
@@ -21,9 +21,8 @@ last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
 differentiators:
   - text: "Searches your own library by sound: pick a sample, hum or tap, and it finds matches."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Runs on Linux and spots duplicates."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Analyses and labels your samples by itself (category, pitch, brightness, timbre and more)."
@@ -117,28 +116,3 @@ used_by_note: "Both from the developer's testimonials page, quoting the artists'
 
 ## Summary
 A sample browser that listens to your library. It analyses every file, sorts it into categories and lets you search by sound: pick a sample, or record your voice or a tapped rhythm, and it finds the closest matches in your own collection. It also spots duplicates. For producers and sound designers with big, messy sample folders.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Tags: uses machine learning to analyse and compare samples but doesn't make or shape sound, so no `ai` tag under the v11 rule. Gad's call.
-- Team size not found.
-- Used by: Lidell and Tejada come from the developer's testimonials page (allowed source type); their original posts weren't opened.
-- Black Weeks sale (50% off to 9 Dec 2026) ignored; list price recorded.
-- Equipboard: no page (searched 2026-12-07).
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Sample management: sononym.net calls it "a sample browser and manager"
-- 2026-12-07 images from the official press area; demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved Missing items: first_release confirmed: KVR release news 17 Aug 2018 and Product Hunt launch 26 Aug 2018; no earlier public beta found
-- 2026-12-07 resolved more Missing items: developer from the Impressum: Sononym UG, Berlin, represented by Bjørn Næsby Nielsen; Equipboard checked (no page)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

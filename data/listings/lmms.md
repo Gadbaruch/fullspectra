@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LMMS"
 slug: lmms
 developer: LMMS community
@@ -27,9 +27,8 @@ keywords:
     why: "Ships with Game Boy and NES-style synths among its built-in instruments."
 differentiators:
   - text: "Free and open source, with a pattern workflow often compared to FL Studio."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "The stable version can't record audio."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -97,24 +96,3 @@ used_by: []
 
 ## Summary
 A free, open-source music maker for Windows, Mac and Linux with a pattern editor, piano roll, song timeline and a set of built-in synths and effects. Its pattern-based workflow is often compared to FL Studio, and it's a common first DAW for people making beats with no budget. The stable version can't record audio; development continues on the 1.3 line, still in alpha.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- beat-making: already pending from FL Studio.
-
-## Missing / to check
-- Stable release is from 2020: check the status of 1.3 before approval.
-- Audio recording in 1.2: from third-party reviews (MusicTech/opensource.com via search); confirm in the docs.
-- Discord: not checked. Reddit not checked.
-- Used by: none found.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: lmms.io presents it as a full production app (song editor, mixer, instruments)
-- 2026-12-07 image from lmms.io; demos oEmbed-checked (no official demo videos found)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 chiptune joined the shared Feels list (Gad); pending note removed.
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

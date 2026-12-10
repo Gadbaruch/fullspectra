@@ -1,0 +1,12 @@
+# DWAM – Drummer Without A Mother: curator notes
+
+For data/listings/dwam-drummer-without-a-mother.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum synths: a percussion synth.

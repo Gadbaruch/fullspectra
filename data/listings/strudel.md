@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Strudel
 slug: strudel
 developer: Strudel contributors
@@ -21,9 +21,8 @@ last_update_note: "@strudel/core 1.2.4 (Codeberg release, 10 Sep 2025); the repo
 added: 2026-12-07
 differentiators:
   - text: "TidalCycles' pattern language in JavaScript, running in a web page."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, tidalcycles, musico-3, clavier-36]
   - text: "Built-in samples and synths with nothing to install."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "A browser REPL built for performing: edit a pattern and it changes on the next cycle."
@@ -125,21 +124,3 @@ used_by_note: "From the artist's own video. Switch Angel's widely shared Strudel
 
 ## Summary
 TidalCycles' pattern language, rewritten in JavaScript so it runs in a web page. Open strudel.cc, type a pattern and it plays, with built-in samples, synths and effects, or send it out over MIDI and OSC to other gear. It's become a common first step into live coding because there's nothing to install, yet it keeps most of Tidal's depth.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- algorave → suggest: new
-
-## Missing / to check
-- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
-- Licence: AGPL-3.0 per the archived GitHub repo metadata; confirm on Codeberg.
-- industry_use: one sourced use (DJ_Dave, her own video); judgement call.
-- Reddit not searched.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a web-based live coding environment that implements the Tidal Cycles algorithmic pattern language".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

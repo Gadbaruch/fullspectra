@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Oktopus Synthesizer"
 slug: tatreal-oktopus
 developer: Tatreal
@@ -23,13 +23,9 @@ last_update_note: "Version 1.0.63 (Steam news 18 Nov 2026; App Store 16–18 Nov
 added: 2026-12-09
 differentiators:
   - text: "Eight independent synth blocks, each with its own arpeggiator and step sequencer, that layer, split and cross-modulate."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, eastwest-forbidden-planet, future-audio-workshop-sublab, gothic-instruments-dronar, kilohearts-phase-plant, klevgrand-tomofon, korg-m1, korg-trinity, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, nakst-apricot, native-instruments-form, roland-d-50, roland-jd-800, softube-parallels, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, the-usual-suspects-jade, tracktion-biotek-3, tracktion-dawesome-myth, uvi-falcon, uvi-rumble, waves-ovox-vocal-resynthesis, xfer-serum-2]
   - text: "A free standalone player on Steam, Mac App Store and Microsoft Store loads every preset; the plugin is a separate paid licence."
-    vs: *peers
   - text: "Drag a video file in to pull its audio into the sample slicer."
-    vs: *peers
   - text: "The iPhone and iPad version takes microphone input for live vocoding and AM/FM sidechaining."
-    vs: *peers
 keywords:
   - k: evolving
     why: "Continuous blend morphing and a deep modulation matrix keep sounds moving."
@@ -109,17 +105,3 @@ used_by: []
 
 ## Summary
 A polyphonic synth built from eight independent blocks, each mixing morphing oscillators (with a vector editor for drawing waveforms) and your own sliced samples, then running through its own filter, LFOs, arpeggiator and step sequencer. A modulation matrix, eight macros and a drag-and-drop effects pedalboard sit on top, and the standalone records straight to WAV. It runs as a VST plugin on Mac and Windows, an AUv3 app on iPhone and iPad, and a free standalone player for anyone who wants to play the presets.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Plugin formats: VST2 and VST3 on desktop (VST2 isn't a filter value); no AU or AAX on Mac per the developer page.
-- KVR lists it as "Synth (Hybrid)"; filed in Hybrid because it combines synth oscillators with a sample engine. Alternative: Synths › Wavetable (vector waveforms) if Gad prefers.
-- Euro price: none published.
-- Reddit, Equipboard and TikTok not checked. Used by: none found; not expected for a 2026 release.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam sells only the free "Oktopus Synthesizer Standalone"; listed as the whole product with the plugin and iOS app from tatreal.pro. Filed under Hybrid: the developer describes "a multi-engine polyphonic synthesizer" combining oscillators "with custom samples" and a sample slicer, and KVR files it as Synth (Hybrid). Facts from tatreal.pro, the Steam API and news, the App Store lookup API, KVR and MatrixSynth.

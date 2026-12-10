@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Serato Sample"
 slug: serato-sample
 developer: Serato
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Uses Serato's DJ time-stretching and key detection to sync any sample to the project's tempo and key."
-    vs: &peers [arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, native-instruments-kontakt, output-arcade, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler, komorra-mksamplestorm, simplesf2]
   - text: "Separates stems (vocals, melody, bass, drums) inside the plugin before you chop."
-    vs: *peers
   - text: "Find Samples picks promising cue points automatically and maps them to up to 32 colour-coded pads."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: hands-on
     why: "Pads and cue points from DJ software."
@@ -95,18 +93,3 @@ used_by: []
 
 ## Summary
 A sampler plugin built on Serato's DJ technology. Load any audio, and it detects tempo and key, stretches and shifts the sample to fit your project, can split it into stems and suggests the best parts to chop with Find Samples. Up to 32 cue points sit on colour-coded pads you play from a keyboard, controller or piano roll.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release year (2019) from memory; confirm.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Samplers: a chop-and-play sampler plugin.
-- 2026-12-08 differentiators re-checked against new shelf peers (excite-audio-bloom-ensemble-mallets) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

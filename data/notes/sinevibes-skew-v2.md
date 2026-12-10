@@ -1,0 +1,21 @@
+# Skew v2: curator notes
+
+For data/listings/sinevibes-skew-v2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Linux: VST3 only; AU on Mac only; AAX on Mac and Windows.
+- Demos: no video on Sinevibes' page; only audio examples.
+- YouTube channel: Sinevibes links a YouTube account from its site footer; handle not read.
+- Famous use not searched.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Delay: a tempo-synced reverse delay.
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

@@ -1,0 +1,19 @@
+# Meyda: curator notes
+
+For data/listings/meyda.md. Never shown on the site.
+
+## Pending keywords
+- analysis → suggest: new
+
+## Missing / to check
+- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
+- No demos found (YouTube results were generic feature-extraction tutorials in Python). No press mentions; the site links an academic paper (not read).
+- Last release Apr 2024.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the site calls it "a JavaScript audio feature extraction library".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official logo added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

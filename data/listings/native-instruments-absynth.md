@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Absynth 6"
 slug: native-instruments-absynth
 developer: Native Instruments
-developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · plug-in only · MPE and polyphonic aftertouch · surround output up to 8 channels"
@@ -21,9 +20,8 @@ last_update_note: "v6.1.0 listed in NI's macOS 27 compatibility table (read 7 De
 added: 2026-12-07
 differentiators:
   - text: "Long multi-point envelopes shape three hybrid oscillator channels."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-3-le, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "The Aetherizer granular effect and a Mutator for presets."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Multi-point envelopes and LFOs built for pads that keep changing."
@@ -98,50 +96,8 @@ mentions:
     title: "Native Instruments Absynth 6.1: This Update Brings a Fresh Sound to Your Tracks"
     url: https://www.gearnews.com/absynth-6-native-instruments-synths/
     note: "News: 6.1 adds an audio modulator and restartable LFOs."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://community.native-instruments.com/
-      note: "NI online community, linked in the native-instruments.com footer"
-    - type: Support
-      status: official
-      url: https://support.native-instruments.com/
-    - type: Discord
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/NativeInstruments/featured
-    - label: Instagram
-      url: https://www.instagram.com/nativeinstruments
-    - label: Facebook
-      url: https://www.facebook.com/NativeInstruments
 used_by: []
 ---
 
 ## Summary
 A semi-modular synth for evolving pads and strange textures. Three oscillator channels each chain two modules from a hybrid engine (subtractive, FM, wavetable, granular), shaped by long multi-point envelopes, then the Aetherizer granular effect. Version 6 adds a visual preset map, a Mutator, MPE and new filters.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Instruments feels set)
-
-## Missing / to check
-- Filed under Modular synths: NI calls it a 'semi-modular synthesizer'. Its engine is hybrid (granular, FM, wavetable, subtractive), so Instruments › Hybrid is the alternative.
-- First release 2000 (low): Absynth began as Brian Clevinger's synth, released by NI around 2000; not checked at a dated source.
-- Used-by: none found for v6; older Absynth artist use not checked.
-- Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
-- 2026-12-07 filed under instruments/synths/modular-synths: NI description ("semi-modular synthesizer")
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-ms-20); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-arp-2600); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

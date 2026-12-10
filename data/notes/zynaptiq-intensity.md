@@ -1,0 +1,15 @@
+# INTENSITY 2: curator notes
+
+For data/listings/zynaptiq-intensity.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+- Version 1 release month not checked (SOS review Aug 2018).
+- Image is 600 px wide (largest on the official page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Dynamics: a detail and loudness enhancer.
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

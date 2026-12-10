@@ -1,0 +1,18 @@
+# TidalCycles: curator notes
+
+For data/listings/tidalcycles.md. Never shown on the site.
+
+## Pending keywords
+- algorave → suggest: new (scene term; maybe a tag)
+
+## Missing / to check
+- First release: the GitHub repo dates from Sep 2010; the project's own start date (often given as 2009) not confirmed from a primary source.
+- Moved from GitHub to Codeberg in 2025 (GitHub repos archived).
+- industry_use: one sourced use (Lil Data). Other well-known users (Kindohm, DJ_Dave, Heavy Lifting) appear in search results but weren't read at source.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free/open source live coding environment for algorithmic patterns".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

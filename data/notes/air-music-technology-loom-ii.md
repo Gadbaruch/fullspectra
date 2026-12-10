@@ -1,0 +1,24 @@
+# Loom II: curator notes
+
+For data/listings/air-music-technology-loom-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: AIR's own product page shows no price (just Add to cart). $99 list per the KVR marketplace and MusicRadar's review; KVR showed $29 and Plugin Boutique €31.51 (from €100.65) as sales. Launch list price was $149.99 (KVR news, 2017).
+- Formats: AIR's page names VST3 in its 2024 update notes; KVR and AIR's macOS 26 support page list VST2, VST3, AU and AAX.
+- Version date: 2.2.0 date not confirmed (AIR macOS 26 support page, c. Sept 2025); the product page download is 2.1.1 (2024).
+- Original Loom (v1) release date not checked.
+- Reviews: KVR user reviews mention crashes, GUI scaling and activation trouble (mostly 2018–2021). Ask.Audio review exists (https://ask.audio/articles/review-air-music-tech-loom-ii) but returned 403; not read.
+- Famous use: Plaid/Andy Turner mention "Loom" (per Equipboard, Inverted Audio), not confirmed as Loom II; primary source not read.
+- No official AIR video of Loom II found; Plugin Boutique's videos are a retailer's walkthroughs.
+- Community places not searched beyond the developer site.
+
+## History
+- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under FM & additive: AIR calls it a modular additive synthesizer built from up to 512 harmonic partials ("pushing the boundaries of additive synthesis"), and KVR files it as Synth (Additive).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

@@ -1,0 +1,20 @@
+# Mazetools Soniface: curator notes
+
+For data/listings/mazetools-soniface.md. Never shown on the site.
+
+## Pending keywords
+- soundscaping → suggest: spacey or leave in summary
+- motion control → hands-on (used)
+
+## Missing / to check
+- Listed as the Soniface family (free and Pro on iOS, Lab Edition on desktop) rather than the Steam Lab Edition alone. Android: the developer site links its Google Play developer page; no Soniface Play listing confirmed from this session, so Android is left out of platforms.
+- Synthtopia credits Jakob Gruhl and Ectoplastic Lab as developers; Steam credits Stephan Kloss and Ectoplastic UG.
+- CDM newswire date not read.
+- The free iOS app is described by the developer as the simple design for mobile; feature differences from Pro not checked in detail.
+- Used by: none found; not expected (demo performances are by the developers).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls Soniface "a tool to create electronic music and soundscapes" and a "connective audiovisual tool" with pattern-based composition. Facts from the Steam page, API and news, mazetools.com, the App Store lookup API, Synthtopia and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

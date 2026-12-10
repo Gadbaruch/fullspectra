@@ -1,0 +1,30 @@
+# Stutter Edit 2: curator notes
+
+For data/listings/izotope-stutter-edit-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- izotope.com and native-instruments.com answered 429; facts come from launch coverage. Re-check on the site.
+- Images: official interface screenshot from iZotope's product page added 2026-12-10.
+- Price: $199 at launch; current price not checked.
+- Demos: no official iZotope video found.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Multi-FX: several effects driven together by gestures.
+- 2026-12-08 differentiators re-checked against new shelf peers (devious-machines-infiltrator); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-kaoss-pad); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer ik-multimedia-tonex: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (two-notes-genome); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-physion-mk-ii, zynaptiq-wormhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

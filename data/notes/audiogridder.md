@@ -1,0 +1,18 @@
+# AudioGridder: curator notes
+
+For data/listings/audiogridder.md. Never shown on the site.
+
+## Pending keywords
+- networked (not in the Feels list)
+
+## Missing / to check
+- Images on the official site show a 1.1-era build; current stable is 1.2.0.
+- No release since March 2023; activity on the repo after that not checked.
+- Linux server is marked experimental; exact Linux client formats not confirmed.
+- VST2 is supported on both sides but isn't an allowed format value.
+- SOS article content not read in full. Bedroom Producers Blog (7 May 2020, sponsored post) and gearnews coverage exist but titles weren't confirmed; not listed.
+- No sourced famous use found.
+
+## History
+- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › Plug-in hosts: its server "hosts" VST/AU plug-ins and streams them to a client plug-in over the network. Facts from audiogridder.com (home, plugin and server pages), the GitHub repo, search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).

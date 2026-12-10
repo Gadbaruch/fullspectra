@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SplitEQ 2"
 slug: eventide-spliteq-2
 developer: Eventide
@@ -20,13 +20,10 @@ last_update_note: "SplitEQ 2 released 17 November 2026; the original SplitEQ lau
 added: 2026-12-08
 differentiators:
   - text: "The only EQ on this shelf that splits a sound into transient and tonal layers (Eventide's patented Structural Split) and EQs each layer separately."
-    vs: &peers [arturia-bus-exciter-104, arturia-eq-sitral-295, arturia-filter-m12, arturia-filter-mini, arturia-filter-ms-20, arturia-filter-sem, arturia-pre-trida, baby-audio-smooth-operator-pro, baby-audio-subculture, brainworx-bx-digital, brainworx-bx-dyneq, brainworx-bx-refinement, crql-anina, fabfilter-micro, fabfilter-pro-q, fabfilter-simplon, fabfilter-volcano, maag-eq4, manley-ecliptic, minimal-audio-morph-eq, native-instruments-solid-eq, polyverse-filterverse, polyverse-supermodal, pulsar-audio-8200, pulsar-audio-w495, sinevibes-cluster, soundtoys-filterfreak, soundtoys-sie-q, spl-passeq, spl-vitalizer-mk3-t, u-he-filterscape, unfiltered-audio-bass-mint, uvi-shade, waves-abbey-road-kings-microphones, waves-abbey-road-redd, waves-abbey-road-rs56, waves-api-550, waves-api-560, waves-curves-aq, waves-curves-equator, waves-curves-resolve, waves-emo-f2-filter, waves-emo-q4-equalizer, waves-f6-floating-band-dynamic-eq, waves-feedback-hunter, waves-geq-graphic-equalizer, waves-h-eq-hybrid-equalizer, waves-inphase, waves-inphase-lt, waves-linear-phase-eq, waves-manny-marroquin-eq, waves-metafilter, waves-oneknob-brighter, waves-oneknob-filter, waves-oneknob-phatter, waves-puigtec-eqs, waves-q-clone, waves-q10-equalizer, waves-renaissance-equalizer, waves-scheps-73, waves-silk-vocal, waves-ssl-g-equalizer, waves-v-eq3, waves-v-eq4, waves-x-fdbk, waves-x-hum, xfer-djmfilter, wavesfactory-trackspacer, filterkasten, earware]
   - text: "Six dynamic bands with six sidechain options, plus Global Dynamics for the transient and tonal layers that run before or after the EQ."
-    vs: *peers
   - text: "Bands can be panned: each targets left, right, mid, side or a continuous pan/width position."
-    vs: *peers
   - text: "Tracking Bypass switches off processing in every instance at once for low-latency recording."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "Separate control over the attack and the sustained tone of each band."
@@ -125,27 +122,3 @@ used_by: []
 
 ## Summary
 A dynamic EQ that splits audio into its transient part (the attack) and its tonal part (the sustained sound), so each can be boosted, cut, compressed or panned on its own. Six dynamic bands, global dynamics, sidechains and a masking view sit on top of the split. For mixing and mastering engineers who want to shape attack and tone separately, on drums, vocals, guitars or full mixes.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- transient-shaping (not on the feels list; central to the product)
-
-## Missing / to check
-- Version: Eventide sells SplitEQ 2 as its own product (separate page, separate KVR entry, crossgrade price), so this is a new listing; the original SplitEQ page (2021, 8-band, no dynamics) still exists with a "new version available" banner but no price or buy button. No separate listing for version 1.
-- Price: $199 list; $99 intro until 3 January 2027 (not used). Euro price not shown. Upgrade price for SplitEQ 1 owners: YouTube comments mention $79; not confirmed on Eventide's site.
-- Band count: Eventide says six dynamic bands; Sound On Sound and KVR mention panning on eight bands. Exact total band count not confirmed, so differentiators avoid it.
-- No CLAP or standalone mentioned on Eventide's page.
-- Famous use: quick search only, none found.
-- Reviews of version 2 (Sound On Sound, MusicRadar) not found yet; both reviewed the original SplitEQ.
-- Reddit, Instagram and TikTok not checked.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under EQ & filter: Eventide describes it as a transient and tonal dynamic EQ for mixing and mastering.
-- 2026-12-08 checked differentiators against new shelf peer polyverse-filterverse: still hold; added to vs (agent loop).
-- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Fell Analog Head"
 slug: fell-analog-head
 developer: fellhouseaudio
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "Began as a recreation of a classic bass drum circuit."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, audiothing-latin-percussion, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, dwam-drummer-without-a-mother, punk-labs-onetrick-cryptid, punk-labs-onetrick-simian, punk-labs-onetrick-urchin, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, tekit-audio-syntik-dr, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "Makes kicks, basslines, snares, hats and melodies."
-    vs: *peers
   - text: "Goes from clean to very dirty."
-    vs: *peers
 keywords:
   - k: gritty
     why: "Dirty analogue drums."
@@ -63,15 +60,3 @@ used_by: []
 
 ## Summary
 A drum synth that started as a model of a classic analogue bass drum circuit and grew: booming kicks, basses, snares, hats and melodies, from clean to filthy.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum synths: a modelled kick circuit.

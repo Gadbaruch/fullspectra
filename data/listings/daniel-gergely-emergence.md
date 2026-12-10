@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Emergence"
 slug: daniel-gergely-emergence
 developer: Daniel Gergely
-developer_note: "Hungarian developer of granular plugins"
 category: effects/spectral-granular
 platforms: [Windows, macOS]
-platforms_note: "Windows, macOS"
 formats: [VST3, AU]
 price_usd: 20
 price_model: paid
@@ -20,11 +18,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A real-time granular effect with four independent grain streams and up to 600 grains."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, bleass-granulizer, crql-locd, crql-resynth, hvoya-audio-ribs, imaginando-grfx, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, the-seeker-resonate, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel]
   - text: "Modulation from LFOs, macros and the audio itself, plus randomisation with locks."
-    vs: *peers
   - text: "Freeze the buffer and pitch grains ±24 semitones."
-    vs: *peers
 keywords:
   - k: evolving
     why: "Clouds that keep changing."
@@ -61,27 +56,9 @@ demos:
     source: "Daniel Gergely (YouTube)"
     official: true
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A granular effect that chops incoming sound into grains and rebuilds it in four independent streams, from rhythmic delays to dense, shimmering clouds. Modulate everything, freeze the buffer and randomise to discover new textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Spectral & granular: a granular effect.

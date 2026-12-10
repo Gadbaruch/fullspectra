@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Atoms
 slug: baby-audio-atoms
 developer: Baby Audio
-developer_note: "Independently owned; instruments and effects for desktop and iOS"
 category: instruments/synths/physical-modelling
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · Standalone app included · iPhone/iPad app (AUv3 + standalone) on the App Store since 2024-11"
@@ -21,9 +20,8 @@ last_update_note: "iOS v1.0.2 (App Store, 21 Nov 2024); desktop changelog not ch
 added: 2026-12-07
 differentiators:
   - text: "A ready-made simulation of masses and springs set vibrating by a virtual bow, with no structure to build."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, arturia-acid-v, arturia-arp-2600-v, arturia-buchla-easel-v, arturia-cs-80-v, arturia-cz-v, arturia-dx7-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-korg-ms-20-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-modular-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-prophet-vs-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-sq80-v, arturia-synclavier-v, arturia-synthi-v, arturia-synthx-v, arturia-vocoder-v, audio-modeling-swam-percussion-designer, baby-audio-ba-1, brainworx-bx-oberhausen, expressive-e-imagine, expressive-e-noisy-2, fabfilter-one, fabfilter-twin, korg-prophecy, madrona-labs-kaivo, native-instruments-absynth, native-instruments-fm8, native-instruments-massive, native-instruments-massive-xl, native-instruments-superstarsaw, ob-xf, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, softube-modular, soule-dsp-resonarium, tabs-labs-sculptor, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-diva, u-he-hive-2, u-he-podolski, u-he-repro, u-he-tyrelln6, u-he-zebra-3, u-he-zebra-legacy, u-he-zebracm, u-he-zebralette-3, unfiltered-audio-lion, vital, waves-codex-wavetable-synth, waves-element-2, waves-flow-motion-fm-synth, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Six main controls and a randomiser, MPE-ready; also runs as AUv3 on iOS."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [funky-design]
 keywords:
   - k: evolving
@@ -110,41 +108,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 ---
 
 ## Summary
 A physical-modelling synth built on a simulation of masses and springs, set vibrating by a virtual bow: think a futuristic string instrument from a lab. Six main controls shape it, motion modulators keep it shifting, and a randomiser hands you new patches on demand. MPE-ready. For pads, textures and cinematic sound design with an organic, alive feel.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 54 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/synths (54 listings).
-- 2026-12-08 differentiator 1 reworded by agent (batch 7) after Anukari joined the shelf: Anukari is also a mass-and-spring simulation with a bow exciter, but you build its structures yourself.
-- 2026-12-08 differentiators re-checked against new shelf peers (expressive-e-noisy-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (expressive-e-imagine); still hold, `vs` updated (Claude).
-- 2026-12-08 checked differentiators against new shelf peer anukari: still hold; added to vs (agent loop).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

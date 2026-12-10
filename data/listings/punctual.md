@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Punctual
 slug: punctual
 developer: David Ogborn
@@ -21,9 +21,8 @@ last_update_note: "Release 0.5.2.3 (May 2026); repository pushed Nov 2026"
 added: 2026-12-07
 differentiators:
   - text: "The same expression drives an audio signal and a shader."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Runs on its own page or inside the Estuary collaborative platform."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: audiovisual
     why: "One line of code can produce both sound and moving image."
@@ -96,22 +95,3 @@ used_by_note: "None found."
 
 ## Summary
 A browser language for live coding sound and visuals at once: the same short expression can drive an audio signal and a shader. Nothing to install; it runs on its own page or inside the Estuary collaborative platform. Made by live coder David Ogborn as a solo research project, it suits performers who want audio and image from one compact notation.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: one screenshot of the official web app (no official image exists); replace if the developer publishes one.
-- Official YouTube channel: videos are posted by "David Ogborn"; channel URL not captured.
-- Discord link is a bit.ly short link to the Estuary server; not followed.
-- The repository says outside code contributions aren't accepted (use and discussion are welcome).
-- Press mentions: none found outside academic papers.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: repo description "browser-based, zero-installation, audio-visual live coding language".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 screenshot of the official web app added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

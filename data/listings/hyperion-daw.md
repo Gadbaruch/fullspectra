@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "HyperION DAW"
 slug: hyperion-daw
 developer: KOS MUSIC
@@ -30,13 +30,9 @@ keywords:
     why: "A step sequencer and drum pads with 108 Pattern Starters in 13 genres."
 differentiators:
   - text: "A free edition with no time limit and unlimited saving and export; both paid editions are one-time lifetime licences, not subscriptions."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Generators write whole arrangements and parts in the style of the song, metered by credits except in the top paid edition."
-    vs: *peers
   - text: "Built around vocals: HyperTune note-based pitch editing, lyrics synced to clips with SRT/LRC export, and karaoke-style lyric videos."
-    vs: *peers
   - text: "Hum to MIDI and Beatbox to Drums turn a hummed line or a beatboxed rhythm into notes and a kick-snare-hat pattern."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -113,21 +109,3 @@ used_by: []
 
 ## Summary
 A cross-platform DAW for producers, beatmakers, songwriters and vocalists that keeps the whole song in one window: arrangement, piano roll, step sequencer and drum pads, mixer, vocal tuning and mastering. Over thirty built-in instruments and effects sit next to your own VST3 plug-ins, and assisted tools handle stem separation, audio-to-MIDI, mix suggestions and one-click mastering. Generators can start a song or write parts that follow the chord track. The free edition has no time limit; paid editions add more generator credits and extra tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal-focused → no Feel; summary and differentiators cover it
-
-## Missing / to check
-- Developer credit: the site says KOS MUSIC; Steam's developer field is Feo Matif (linked from the site as "Meet Feo Matif"). Listed as KOS MUSIC.
-- First release: 1.0.0 is in the release archive without a date; the earliest dated release in the notes is 1.0.6.0 (25 Jul 2026), and the Ultimate DLC reached Steam on 12 Aug 2026. Year only.
-- AI: Steam (per a search snippet) says it has no prompt-based or live generative AI and no AI-generated factory sounds, while the site sells "AI credits" for generators and stem separation. Tagged `ai` for stem separation and audio-to-MIDI; check what the generators run on.
-- Images: the site's own feature images are promotional composites with headlines, so the plain Steam screenshots are used.
-- macOS minimum version and Linux distribution list not yet published by the developer.
-- Mentions: none found beyond store and directory pages (KVR product page, Product Hunt, AlternativeTo); not read. Reddit not checked.
-- Used by: none found; not expected for a 2026 release.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: the developer calls it "a complete music production environment" and "an independent digital audio workstation". Free edition: `url` is the download page, where the free edition is offered. Facts from hyperiondaw.com (home, editions, FAQ, releases, download, press, about), the Steam store API and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).

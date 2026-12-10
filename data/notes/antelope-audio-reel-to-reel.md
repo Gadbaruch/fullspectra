@@ -1,0 +1,15 @@
+# Reel-To-Reel: curator notes
+
+For data/listings/antelope-audio-reel-to-reel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release year inferred from the image dates on Antelope’s site.
+- Image is a wide strip; a fuller screenshot would help.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Saturation & distortion: a tape machine model.
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

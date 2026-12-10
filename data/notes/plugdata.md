@@ -1,0 +1,20 @@
+# plugdata: curator notes
+
+For data/listings/plugdata.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching: "A visual programming environment for audio… a free, open-source patching environment based on Pure Data" (plugdata.org).
+- Developer name: the site doesn't name a company; the GitHub org is plugdata-team and the App Store seller is Timothy Schoen. KVR's old news credits Octagon Audio.
+- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
+- Store patches are add-ons for this host: not listed.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: "a free, open-source patching environment based on Pure Data" (plugdata.org)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

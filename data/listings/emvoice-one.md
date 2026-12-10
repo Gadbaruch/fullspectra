@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Emvoice One"
 slug: emvoice-one
 developer: Emvoice
@@ -28,11 +28,9 @@ keywords:
     why: "Per-note velocity and drawn vibrato (depth, speed, length) shape the performance."
 differentiators:
   - text: "Works only as a plug-in: you write notes and type lyrics in its own piano roll inside the DAW."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "The free download includes demo versions of every voice, and full voices are bought one at a time."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Sings in a solo voice, one syllable per note from an English dictionary; other words are entered as phonemes."
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+peers_checked: 2026-12-09
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -124,22 +122,3 @@ used_by: []
 
 ## Summary
 A vocal plug-in that sings what you write: you draw a melody in its piano roll inside your DAW, type the lyrics one syllable per note, pick a voice, and Emvoice's servers render the singing and send the audio back. Velocity and vibrato tools shape the performance, and words outside its English dictionary can be typed as phonemes. The plugin is free with demo versions of every voice; you buy the voices you want. It suits songwriters and producers who want sung demos or toplines without a singer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal → not on the Feels list (it's the shelf)
-- cloud → not on the Feels list
-
-## Missing / to check
-- Price: emvoiceapp.com is a script-rendered app and its prices load from cdn.contentful.com, which isn't reachable from this session. The per-voice price and any subscription aren't confirmed from the official site.
-- Formats: the manual lists VST2, VST3, AU and AAX.
-- `tags: [ai]`: Emvoice calls Madison a "Dynamic AI Vocal Synthesizer". Not confirmed for the older voices.
-- Voices: Lucy, Jay and Madison are confirmed by official videos. Keela, Thomas, Serena and Andre are named in third-party coverage only.
-- Last update: from a KVR search result (kvraudio.com blocked by Cloudflare).
-- Mention titles for MusicRadar and gearnews come from search results; those pages weren't opened.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Real instruments › Voices because the official demo presents it as "a Real Singer in your DAW", and the manual describes notes and lyrics turned into a sung vocal. Facts come from support.emvoiceapp.com (user manual), Emvoice's YouTube channel, MusicRadar, gearnews, BPB and KVR (search results), and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).

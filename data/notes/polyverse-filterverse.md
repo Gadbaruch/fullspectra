@@ -1,0 +1,22 @@
+# Filterverse: curator notes
+
+For data/listings/polyverse-filterverse.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by is from Equipboard only; watch Virtual Riot's video (https://www.youtube.com/watch?v=PKUcd6wvzsk) and Curbi's (https://www.youtube.com/watch?v=P502vAMrvoU) to confirm primary use. BPB says presets came from Infected Mushroom, Mr. Bill and John Lehmkuhl; preset design is not listed as use.
+- VST2 also supported. Filter count varies by source (25 at launch, 26 in SOS, 30 on the current page); preset count given as both 500+ and 1000+.
+- First release = paid public beta (Mar 2024, KVR); v1.0 Nov 2024 (SOS, Synthtopia). Date of 1.2.1 not found.
+- Images are official GUI illustrations (composites); a plain screenshot would be better.
+- No Discord, forum or subreddit link found on the developer page.
+
+## History
+- 2026-12-08 created and published by Claude from the scout queue; filed under effects/eq-filter: developer calls it "a groundbreaking audio filter plug-in" (a multi-filter effect).
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-w495); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-morph-eq); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-anina); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

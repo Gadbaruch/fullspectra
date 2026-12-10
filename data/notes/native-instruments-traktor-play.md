@@ -1,0 +1,22 @@
+# Traktor Play: curator notes
+
+For data/listings/native-instruments-traktor-play.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- **Taxonomy:** filed under Workstations › Live & looping for lack of a DJ shelf (see Traktor Pro 4). NI store section: "DJ software".
+- Release: launch coverage says announced Oct 2025, available 3 Nov 2025 (search summaries; articles not opened).
+- Used-by: none found (expected, launched 2025).
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under workstations/live-looping: NI store section "DJ software"; no DJ shelf yet (taxonomy proposal)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

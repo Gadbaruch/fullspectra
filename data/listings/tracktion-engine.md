@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Tracktion Engine
 slug: tracktion-engine
 developer: Tracktion
@@ -21,9 +21,8 @@ last_update_note: "Repository pushed 5 Dec 2026; latest tagged release v3.2.0 (M
 added: 2026-12-07
 differentiators:
   - text: "A full DAW engine as a JUCE module: tracks, clips, time-stretching and recording."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, nih-plug, vst3-sdk]
   - text: "Behind Tracktion's Waveform and hardware like the LMN-3."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: high-level
     why: "A full timeline engine: tracks, clips, tempo and key curves, plugin hosting, recording and comping."
@@ -105,20 +104,3 @@ used_by_note: "None found."
 
 ## Summary
 The audio engine behind Tracktion's Waveform DAW, open-sourced as a JUCE module so you can build your own sequencer or DAW: tracks and clips, tempo and key changes, time-stretching, MIDI, plugin hosting, recording and comping. It's free under the GPL, with paid licences for closed-source products, and has been used for apps and hardware like the LMN-3.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Commercial licence tiers and prices: only 2018 figures found (KVR); check the current Tracktion page before showing any.
-- Tagged releases lag behind development (v3.2.0, May 2025; develop branch active Dec 2026).
-- Image shows a tutorial demo app from the official repo, not Waveform.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks: README describes a JUCE module for building sequencer-based audio applications.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

@@ -1,0 +1,18 @@
+# 1BITDRAGON: curator notes
+
+For data/listings/1bitdragon.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Toys test: you can realistically make and ship full game soundtracks with it (exports, effects, automation), so a tool shelf, not Toys. Filed under New & experimental, next to Bosca Ceoil Blue; alternative: Grooveboxes.
+- Steam review score not read (only the recommendation count, 298).
+- Developer name: the site and stores say only "1BITDRAGON"; Nicolas Morin is named in KVR, Gearnews and Rekkerd coverage.
+- Price history: KVR launch price $20 minimum (2020), Rekkerd's 5.0 news says $29.99 minimum; now $34.99 on both stores.
+- Used by: none found (SOS, MusicTech, MusicRadar, Mix, Attack, Equipboard searched; nothing). Reddit not reachable from search here; Instagram/TikTok: official TikTok only.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: Steam and the site describe it as music creation software for game music where you "doodle some shapes on the grid", not a tracker, DAW or groovebox. Facts from the Steam store API and news, 1bitdragon.com, the itch.io page and devlogs, KVR, Gearnews, Rekkerd, GameFromScratch and YouTube oEmbed/RSS.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

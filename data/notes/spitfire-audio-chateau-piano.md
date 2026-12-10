@@ -1,0 +1,26 @@
+# Château Piano: curator notes
+
+For data/listings/spitfire-audio-chateau-piano.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys.
+- Realism wording (spitfireaudio.com product page, 7 Dec 2026): “The pure, unadulterated, and stunningly authentic sound of the Steinway B, as it exists in the legendary Château.”
+- v12 instrument: piano.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Demos: 2 official Spitfire Audio and 1 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
+- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
+- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under pianos-keys: grand piano. release month from the official YouTube launch video's publish date.
+- 2026-12-07 v12 backfill: moved to instruments/real-instruments/keys (Real instruments); developer wording: “The pure, unadulterated, and stunningly authentic sound of the Steinway B, as it exists in the legendary Château.”
+- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

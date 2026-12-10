@@ -1,0 +1,14 @@
+# DanielX.net Paint Composer: curator notes
+
+For data/listings/danielx-paint-composer.md. Never shown on the site.
+
+## Missing / to check
+- first_release: Steam Early Access Jan 2020; the browser composer is older (itch.io devlogs from 2017–2020), exact launch date not found.
+- What the paid Steam version adds over the free browser version is not stated; check.
+- Steam page quotes a review calling it 'the most accessible remake of the music mode to date' (search result; outlet not identified).
+- No independent reviews found; mentions empty.
+- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
+- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: danielx.net calls it a 'Mario Paint inspired composer tool' that is 'easy and fun', and Steam calls it a game. Facts from the Steam API and news, danielx.net/composer page metadata, danielx.itch.io, the developer's YouTube channel description (search result), YouTube oEmbed.

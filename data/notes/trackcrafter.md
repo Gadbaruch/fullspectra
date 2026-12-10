@@ -1,0 +1,19 @@
+# TrackCrafter: curator notes
+
+For data/listings/trackcrafter.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Shelf: the developer describes "one music-making workspace" that takes "an idea through to a finished track" (instruments, recording, sampling, mixing, arrangement), so Full DAWs. Alternative: Grooveboxes (pads and patterns lead the interface) or New & experimental.
+- No developer website found (Steam lists none; searches for "TrackCrafter" "Face One" find only Steam). `url` is the Steam page.
+- Plug-in hosting not mentioned on Steam; check the app.
+- Demos: Steam hosts an "Announcement Trailer", but no YouTube copy was found.
+- Discord invite URL not found; the button is inside the app.
+- Reddit, Equipboard and outlet search returned nothing. Used by: none found; not expected.
+- Reality confidence medium: released and on sale on Steam, but no developer site and no independent coverage.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: Steam describes it as bringing "instruments, recording, sampling, and mixing into one music-making workspace". Facts from the Steam store API and page; images are Steam screenshots 1, 4, 5 and 2.
+- 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).

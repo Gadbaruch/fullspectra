@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ruismaker"
 slug: bram-bos-ruismaker
 developer: Bram Bos
@@ -20,11 +20,9 @@ last_update_note: "2.5.4 on 14 Aug 2025 (App Store version history); 1.0 on 17 J
 added: 2026-12-08
 differentiators:
   - text: Runs only on iPhone and iPad, as an AUv3 plug-in or a standalone app; there is no desktop version.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: The standalone app programs patterns with Euclidean algorithms, with randomise and mutation probability per channel.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: Costs $4.99.
-    vs: [audio-damage-axon-3, baby-audio-tekno, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-bd, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
+peers_checked: 2026-12-09
 keywords:
   - k: lightweight
     why: "Bram Bos says it is light on the CPU, so you can run many instances at once."
@@ -88,23 +86,3 @@ used_by: []
 
 ## Summary
 A drum synthesizer for iPhone and iPad that makes every sound with analog- and FM-style synthesis rather than samples, across eight channels from kick to open hat. Inside GarageBand, AUM or other hosts it works as an AUv3 instrument with multiple outputs; on its own it adds a Euclidean sequencer with randomisation and mutation, Ableton Link sync and WAV or MIDI export. It's for mobile producers who want quick electronic drum sounds that use little CPU.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- ruismaker.com (manual) not reachable from this session; facts from the App Store page only.
-- The App Store quotes Keyboard Mag, CDM and MusicAppBlog; none read at source (cdm.link and musicappblog not reachable).
-- Images are iPhone screenshots (landscape); iPad screenshots exist on the App Store page too.
-- Demos are third-party jams and news videos; no official Bram Bos channel found.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Drums & percussion › Drum synths: the App Store calls it "a unique drumsynth plugin (i.e. it does not use samples)". Facts from the App Store page (description, version history, screenshots), MusicRadar (20 June 2016) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `d16-drumazon-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

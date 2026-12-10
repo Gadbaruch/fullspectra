@@ -1,0 +1,14 @@
+# Lifeline Console: curator notes
+
+For data/listings/excite-audio-lifeline-console.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price not readable on Excite Audio’s page; $49 assumed.
+- No official demo video found on the page.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Multi-FX: an analogue-character channel.
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

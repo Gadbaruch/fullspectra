@@ -1,0 +1,15 @@
+# Cluster v3: curator notes
+
+For data/listings/sinevibes-cluster.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under EQ & filter: a sequenced filter.
+- 2026-12-09 differentiators re-checked against new shelf peer `crql-anina` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).

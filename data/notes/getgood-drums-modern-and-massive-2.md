@@ -1,0 +1,16 @@
+# Modern & Massive 2: curator notes
+
+For data/listings/getgood-drums-modern-and-massive-2.md. Never shown on the site.
+
+## Pending keywords
+- heavy (not in the Feels list)
+
+## Missing / to check
+- Date of the latest update (a "1.0.6 Update" video exists on GGD's channel); last_update is the release month.
+- The product page quotes Carl Bown, Plini and Kris Crummett and says the original was "used by top producers"; these are developer testimonials, not sourced use.
+- Exact installed size not confirmed on the page read (20 GB noted earlier from search, not used).
+- Forum or Discord: none found.
+- No sourced famous use found.
+
+## History
+- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Drums & percussion › Drum kits: GGD calls it "an all-new virtual instrument" for "Rock And Metal Drum Production" with a full sampled kit, mixer and grooves. Facts from ggd.co (product page, requirements), search results (GearGods) and YouTube oEmbed.

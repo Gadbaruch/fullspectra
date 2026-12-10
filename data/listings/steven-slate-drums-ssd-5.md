@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SSD 5.5"
 slug: steven-slate-drums-ssd-5
 developer: Steven Slate Drums
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [realistic, staple]
 differentiators:
   - text: "Multi-sampled rock and pop kits (148+ in the full version) mixed and processed the way they appear on records."
-    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "Groove AI listens to your song and suggests drum MIDI grooves from a library of 2,400+."
-    vs: *peers
   - text: "A full multi-channel mixer with mic routing, plus per-drum tuning, velocity and envelope controls."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Sampled acoustic kits with articulations and room mics."
@@ -70,20 +68,3 @@ used_by: []
 
 ## Summary
 A drum sampler of processed, mix-ready acoustic kits recorded for rock, pop and metal, from producer Steven Slate's company. Version 5.5 adds Groove AI, which listens to a song and suggests MIDI grooves from a 2,400-groove library. The free edition carries a smaller set of kits; expansion packs add producer-signature drums.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found yet.
-- Release of SSD 5 (2018) from memory; confirm.
-- No press mentions gathered yet.
-- Product page credits records it is heard on; not used as sourced used-by entries.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum kits: a sampled acoustic drum instrument.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

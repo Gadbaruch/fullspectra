@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Audulus 4"
 slug: audulus
 developer: Audulus
@@ -20,9 +20,8 @@ last_update_note: "v4.8.1, 1 Dec 2026 (App Store); Audulus 4 released Dec 2022; 
 added: 2026-12-07
 differentiators:
   - text: "Build modules from nodes and the Lyte DSP language, on Mac, iPad and iPhone."
-    vs: &peers [bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Runs as an AUv3 plugin and syncs patches over iCloud."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Patch ready-made modules, or build your own from nodes."
@@ -125,24 +124,3 @@ used_by: []
 
 ## Summary
 A node-based modular environment for Mac, iPad and iPhone: connect ready-made modules or build your own synths, effects, sequencers and MIDI tools from nodes and the Lyte DSP language. It runs standalone or as an AUv3 plugin, syncs patches over iCloud, and is free, with paid Pro Modules.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: "a modular audio environment for creating and exploring sound" (audulus.com).
-- First release 2012-05 from Synthtopia's "Audulus Modular Audio Processor For Mac" (30 May 2012); exact launch not confirmed.
-- Official channels: the site links none; a YouTube account named "audulus" posts tutorials (channel URL not confirmed).
-- Platforms note: iOS 18 minimum from the App Store lookup (Mac minimum not checked).
-- Used by: none found. Reddit, Equipboard not checked.
-- Pro Modules are in-app add-ons for this host only: not listed separately.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: "a modular audio environment for creating and exploring sound" (audulus.com)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

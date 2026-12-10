@@ -1,0 +1,22 @@
+# Comet: curator notes
+
+For data/listings/polyverse-comet.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Image is an official GUI illustration; a plain screenshot would be better.
+- No official demo video found on the page; add one.
+- VST2 also supported; release date from launch news (Apr 2019, beta price).
+- Polyverse YouTube channel not checked.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Reverb: an algorithmic reverb with preset morphing.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-mangledverb); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

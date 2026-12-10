@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Quadra"
 slug: cherry-audio-quadra
 developer: Cherry Audio
@@ -20,11 +20,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the 1978 ARP Quadra: bass, string ensemble, poly and lead synth sections in one window, each with its own keyboard range for splits and layers."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jup-8000-v, arturia-jun-6-v, arturia-memory-v, arturia-mini-v, arturia-jup-8-v, arturia-matrix-12-v, arturia-minibrute-v, arturia-op-xa-v, arturia-pure-sub, arturia-prophet-5-v, arturia-solina-v, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-memorymode-2, cherry-audio-crumar-spirit, fabfilter-twin, fabfilter-one, gforce-axxess, gforce-oberheim-ob-x, gforce-oberheim-ob-1, gforce-oberheim-matrix-12, gforce-novation-bass-station, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-system-8, roland-juno-60, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, korg-multi-poly-native, gforce-oberheim-tvs-pro, korg-polysix, roland-juno-106, steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x, cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8, roland-system-1, korg-mono-poly, d16-lush-2, xils-lab-polykb-iii, roland-jupiter-4, isla-electronics-vanix, gforce-prophet-5, klevgrand-syndtsphere, air-music-technology-iona, cherry-audio-pentaphonic, sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2, cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym, soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich]
   - text: "A multi-out instance sends each of the four sections to its own DAW channel for separate processing."
-    vs: *peers
   - text: "Phaser, chorus/flanger, echo and reverb, each switched on or off per section, plus a modelled Touch Sensor aftertouch panel."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Models ARP's 1978 four-in-one synth, strings and phaser included."
@@ -115,48 +113,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/cherryaudiovst
-    - label: Instagram
-      url: https://www.instagram.com/cherryaudiovst
-    - label: Facebook
-      url: https://www.facebook.com/cherryaudiovst
-    - label: X
-      url: https://www.twitter.com/cherryaudiovst
 used_by: []
 ---
 
 ## Summary
 A software recreation of the ARP Quadra, a 1978 synth that combined four instruments in one: bass, string ensemble, polyphonic synth and lead synth. Each section can be given its own keyboard range for splits and layers, runs through a phaser, chorus/flanger, echo and reverb chosen per section, and can go to its own DAW channel. For players after 1970s strings, pads and leads in one instrument.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- MusicTech review page returned 403; score, pros/cons ("Lush, vintage-style sound", no MPE, some generic presets) and its date come from search results only. Review date unknown (likely late 2021 or 2022).
-- Price: Cherry Audio's page shows $49 list (on sale at $29 on 2026-12-08); launch MSRP was $59 per Synthtopia and MusicRadar.
-- VST2 is listed by Cherry Audio but isn't a filter value; noted in platforms_note.
-- Preset count: Cherry Audio says 450+; not used in the listing.
-- Equipboard page (https://equipboard.com/items/cherry-audio-quadra) has no artist entries. Famous use: SOS, MusicTech, MusicRadar, Mixonline, Attack and Equipboard searched; none found. Mix with the Masters / Pensado's Place not searched.
-- Subreddit: none checked beyond Cherry Audio's site links.
-- The product page shows tester and artist headshots; not read as sourced use of Quadra.
-
-## History
-- 2026-12-08 created and published by Claude from the scout queue; filed under Analog-style: Cherry Audio calls it "a super-accurate and immensely improved emulation of the ARP Quadra synthesizer".
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-multi-poly-native); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-tvs-pro, korg-polysix); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-106); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

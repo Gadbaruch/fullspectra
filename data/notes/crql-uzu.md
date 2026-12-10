@@ -1,0 +1,19 @@
+# UZU: curator notes
+
+For data/listings/crql-uzu.md. Never shown on the site.
+
+## Pending keywords
+- phaser / spectral → suggest: new (function, not a Feel)
+
+## Missing / to check
+- Research limits: crql.works UZU, downloads and help pages and Rekkerd's release post read on 2026-12-09. CDM headline is taken from the article's URL slug as shown in search results (the page blocks this session); check its exact wording. Bedroom Producers Blog posts (16 Oct 2025 launch; 2 May 2026 limited-time free) seen only as search results.
+- Price: CRQL shows £13 (~$18); Rekkerd and other sources say $17 at launch.
+- UZU's page quotes AU5, Vorso, _DIYColdFusion and Alex Reid; testimonials, not "used by".
+- 1.0.4's release date not shown.
+- Filed under Modulation (phaser), Spectral & granular is the alternative.
+- Reddit not searchable from this session. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Modulation: CRQL sells it as "the frequency domain phaser". Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peers `eventide-instant-phaser-mk-ii`, `eventide-tricerachorus`, `sinevibes-switch` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Tekno
 slug: baby-audio-tekno
 developer: Baby Audio
-developer_note: "Independently owned; instruments and effects for desktop and iOS"
 category: instruments/drums-percussion/drum-synths
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · Standalone app included · iPhone/iPad app (AUv3 + standalone) on the App Store since 2026-01"
@@ -21,9 +20,8 @@ last_update_note: "iOS v1.2 (App Store, 21 May 2026); desktop v1.1 added the seq
 added: 2026-12-07
 differentiators:
   - text: "18 analog-modelled drum engines and no samples at all."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, sugar-bytes-drumcomputer, trambustissimo-tacta-percussion, unfiltered-audio-battalion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: "A generative sequencer, and drag hits straight into your DAW."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: aggressive
     why: "Built for hard, deep synthesized kicks and drums."
@@ -100,50 +98,8 @@ mentions:
     url: https://musictech.com/news/gear/baby-audio-tekno-drum-synth-plugin/
     date: "2025-09"
     note: "Launch news."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://babyaud.io/knowledge-base
-      note: "Baby Audio knowledge base and support"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 ---
 
 ## Summary
 A drum synthesizer with 18 analog-modelled engines (kicks, snares, claps, hats, toms, congas, cowbell, crash and more) and no samples at all. Design hits from scratch, sequence them with the built-in generative sequencer or MIDI, and drag sounds straight into your DAW. For electronic producers who want their own drum sounds instead of sample packs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-909, d16-group-punchbox-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-606); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-707, sugar-bytes-drumcomputer); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (trambustissimo-tacta-percussion, altered-labs-9a9, altered-labs-8a8, altered-labs-6a6, altered-labs-ca-78); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-drumazon-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

@@ -1,0 +1,15 @@
+# Cassette Tape Bouncer: curator notes
+
+For data/listings/isocube-cassette-tape-bouncer.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Steam is the only store; not on the developer's itch.io page (9 Dec 2026), so the Steam page is the `url`.
+- Risk label: small developer with no site beyond itch.io and Steam; unsigned status not checked.
+- Accepted input formats beyond WAV not stated.
+- No YouTube videos, press mentions or Reddit threads found. Used by: none found.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Lo-fi & degrade: the developer calls it "a digital approximation" of a mid-80s cassette deck and says "tape bouncing is degradation of the original signal", added for its artefacts. Facts from the Steam API.

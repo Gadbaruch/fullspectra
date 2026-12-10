@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DefleMask"
 slug: deflemask
 developer: Pareidolabs
@@ -22,11 +22,8 @@ last_update_note: "v2.0.7, 4 Nov 2026 (changelog on deflemask.com); v2.0.0 (5 Ju
 added: 2026-12-09
 differentiators:
   - text: "Its PareidoLink rooms let several people write one song together live over the internet, across desktop and mobile versions (beta since v2.0, June 2026)."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, radium, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "A paid app on every platform ($14.99 on Steam and the Mac App Store, $6.99 on iOS), with the old legacy version kept as a free demo."
-    vs: *peers
   - text: "Switches a song between consoles on the fly, so a NES tune can be ported to the Genesis, and builds playable ROMs for the original machines."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "Writes music for the sound chips of the Genesis, Master System, Game Boy, NES, PC Engine, C64, Neo Geo, MSX2 and arcade boards."
@@ -126,22 +123,3 @@ used_by: []
 
 ## Summary
 A chiptune tracker for writing music on the sound chips of old consoles and computers, from the Genesis and Game Boy to the C64, NES and Neo Geo. Notes and effects go into channel columns, instruments are built in FM, wavetable, sample and macro editors, and the sound comes from real-time chip emulation; songs export as VGM, WAV, video or ROMs for the original hardware. It's for chiptune musicians and game composers, on desktop and mobile.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Android price on Google Play not checked (play.google.com not reachable here); itch.io price not checked.
-- Steam's own platform list was not fully readable; Linux comes from deflemask.com ("Linux: Steam").
-- Famous use: deflemask.com says "Many game studios use DefleMask"; developer claim only, no named, sourced use found. Industry use kept at "none found".
-- Mentions: MusicRadar and CDM summaries come from search results; pages not read in full. No dedicated review found.
-- Reddit and Instagram/TikTok not searched beyond web search; nothing specific found.
-- The creator's handle "Delek" appears in search results and old videos but not on the current site.
-
-## History
-- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Workstations › Trackers: the developer calls it "a cross-platform and multi system chiptune music tracker". Facts from deflemask.com (home page, changelog.txt), the Steam page, the Mac App Store and iOS App Store pages, and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

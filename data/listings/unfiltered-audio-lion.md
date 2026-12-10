@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LION"
 slug: unfiltered-audio-lion
 developer: "Unfiltered Audio"
-developer_note: "US developer of experimental effects and instruments; plug-ins sold through Plugin Alliance and on unfilteredaudio.com"
 category: instruments/synths/fm-additive
 platforms: [macOS, Windows]
-platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]
 price_usd: 100
 price_model: paid
@@ -27,9 +25,8 @@ keywords:
     why: "Deep modulation for moving sounds."
 differentiators:
   - text: "Two oscillators that each switch between 26 modes, from FM to microsound."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, dexed, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "BYOME's 40-plus effects built in."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -80,53 +77,8 @@ mentions:
     url: https://www.musicradar.com/reviews/unfiltered-audio-lion
     date: "2019-11"
     note: "Review."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (PA sells and activates the plug-ins)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: X
-      url: https://twitter.com/unfilteredaudio
-    - label: Instagram
-      url: https://www.instagram.com/unfilteredaudio/
-    - label: Facebook
-      url: https://www.facebook.com/unfilteredaudio
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
 used_by: []
 ---
 
 ## Summary
 A synth with two oscillators that each switch between 26 modes (FM, subtractive and additive waveforms, stacked super oscillators, microsound and noise), experimental oscillator mixing modes, 16 filter shapes, BYOME's 40-plus effects and a randomiser.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Placement: filed under fm-additive because FM and additive are among its main modes; it is really a multi-engine synth. No general 'synths' sub-shelf exists.
-- Which Plugin Alliance subscription tiers include this plug-in was not checked.
-- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
-- 2026-12-07 filed under instruments/synths/fm-additive: FM and additive oscillator modes (PA feature list)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer dexed (Claude): all still hold.
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

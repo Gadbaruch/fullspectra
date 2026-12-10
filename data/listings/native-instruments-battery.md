@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Battery 4"
 slug: native-instruments-battery
 developer: Native Instruments
-developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
 category: instruments/drums-percussion/drum-samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · also VST2 · AU on macOS only"
@@ -21,9 +20,8 @@ last_update_note: "Battery 4 launched 2013 (MusicRadar, Attack reviews); no newe
 added: 2026-12-07
 differentiators:
   - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
-    vs: &peers [decomposer-sitala, gforce-icondrum, hydrogen, klevgrand-oneshot, spectrasonics-stylus-rmx, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: gritty
     why: "Tape saturation, LoFi and bus compression on cells and groups."
@@ -85,24 +83,6 @@ mentions:
     title: "6 of the best VST plugin drum samplers"
     url: https://www.musicradar.com/news/tech/6-of-the-best-vst-plugin-drum-samplers-596627
     note: "Roundup that includes Battery 4."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://community.native-instruments.com/
-      note: "NI online community, linked in the native-instruments.com footer"
-    - type: Support
-      status: official
-      url: https://support.native-instruments.com/
-    - type: Discord
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/NativeInstruments/featured
-    - label: Instagram
-      url: https://www.instagram.com/nativeinstruments
-    - label: Facebook
-      url: https://www.facebook.com/NativeInstruments
 used_by:
   - who: "Ian Kirkpatrick (producer, Dua Lipa 'Don't Start Now')"
     what: "Uses Battery for drum programming that isn't on the timeline. (SOS Inside Track, May 2020)."
@@ -111,25 +91,3 @@ used_by:
 
 ## Summary
 A drum sampler built around a grid of colour-coded cells: drop in samples or load kits, then shape them with seven sample modes (including classic sampler and groovebox emulations), time-stretching, and effects such as Solid EQ, bus compression, Transient Master, tape saturation and convolution reverb on cells, buses and the master.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Instruments feels set)
-
-## Missing / to check
-- Filed under Drum samplers: NI calls it a drum sampler.
-- First release 2002 (Wikipedia, medium).
-- No official NI YouTube walkthrough found for Battery 4.
-- Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
-- 2026-12-07 filed under instruments/drums-percussion/drum-samplers: NI description ("drum sampler")
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

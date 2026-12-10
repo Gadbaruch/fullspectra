@@ -1,0 +1,20 @@
+# DB-30 Drum Butter: curator notes
+
+For data/listings/xln-audio-db-30-drum-butter.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price ($129) is from KVR, Attack Magazine and MusicRadar; XLN's page showed euros only to us (€129 list, €64.50 sale on 9 Dec 2026).
+- MusicTech review date and score not read (page blocked fetch).
+- Trial length not stated on the product page.
+- Version history: no DB-30 entry read on XLN's release notes page; last_update assumed = launch.
+- Reddit not searchable with our tools; no subreddit or Discord found.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mixonline, Attack, Equipboard; nothing sourced.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Multi-FX: XLN, KVR ("Multi FX Plugin") and Rekkerd describe it as a multi-effect for drums with six effect modules in one plugin.
+- 2026-12-09 differentiators re-checked against new shelf peer `darktype-bassify` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

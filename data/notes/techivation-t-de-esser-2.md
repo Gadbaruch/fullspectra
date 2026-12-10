@@ -1,0 +1,12 @@
+# T-De-Esser 2: curator notes
+
+For data/listings/techivation-t-de-esser-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Dynamics: a free de-esser.

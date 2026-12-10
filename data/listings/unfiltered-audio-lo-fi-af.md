@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LO-FI-AF"
 slug: unfiltered-audio-lo-fi-af
 developer: "Unfiltered Audio"
-developer_note: "US developer of experimental effects and instruments; plug-ins sold through Plugin Alliance and on unfilteredaudio.com"
 category: effects/lo-fi-degrade
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · iOS version as an AUv3 app · activated with a Plugin Alliance account"
@@ -29,9 +28,8 @@ keywords:
     why: "Bit crushing and tape saturation."
 differentiators:
   - text: "Four reorderable degradation modules, from broken-mic convolution to MP3 artefacts and CD skips."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Also runs as AUv3 on iOS."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
@@ -96,51 +94,8 @@ mentions:
     url: https://www.soundonsound.com/reviews/unfiltered-audio-lo-fi-af
     date: "2022-09"
     note: "Review."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (PA sells and activates the plug-ins)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: X
-      url: https://twitter.com/unfilteredaudio
-    - label: Instagram
-      url: https://www.instagram.com/unfilteredaudio/
-    - label: Facebook
-      url: https://www.facebook.com/unfilteredaudio
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
 used_by: []
 ---
 
 ## Summary
 A degradation multi-effect with four reorderable modules: convolution with broken mics and old speakers, spectral (MP3 artefacts, pitch ripple), digital (bit crushing, sample-rate reduction, CD skips) and analog (radio interference, tape, vinyl noise, warbling motors).
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- First release: 2021-09 from the unfilteredaudio.com product listing date.
-- Which Plugin Alliance subscription tiers include this plug-in was not checked.
-- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Unfiltered Audio), requested by Gad
-- 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

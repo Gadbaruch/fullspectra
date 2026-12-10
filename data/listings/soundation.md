@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Soundation"
 slug: soundation
 developer: Soundation
@@ -27,9 +27,8 @@ keywords:
     why: "Gennie generates audio samples from text prompts."
 differentiators:
   - text: "Gennie generates samples from text prompts."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "A simple sampler turns audio into playable instruments."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -73,22 +72,3 @@ used_by: []
 
 ## Summary
 A browser-based studio for making music alone or with others in real time, with loops, a beatmaker, a simple sampler that turns audio into playable instruments, and Gennie, an AI tool that generates samples from text prompts. A free plan gets you started; paid plans add loops, WAV export, storage and AI credits.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- ai-assisted: new (see Waveform).
-
-## Missing / to check
-- first_release: not verified.
-- USD prices not shown from Europe.
-- Independent demos, community and socials not recorded.
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: soundation.com: "Make music in an online studio"
-- 2026-12-07 images from soundation.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

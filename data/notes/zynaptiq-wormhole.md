@@ -1,0 +1,30 @@
+# WORMHOLE: curator notes
+
+For data/listings/zynaptiq-wormhole.md. Never shown on the site.
+
+## Pending keywords
+- otherworldly / alien / sci-fi (the developer's main pitch; nearest Feels are experimental and cinematic)
+- metallic (Sound On Sound on the Warp sound; nearest Feel: glassy, not used)
+
+## Missing / to check
+- Shelf: Zynaptiq calls it a "multi-effects powerhouse", Plugin Boutique files it under Effects / Multi-Effect and Rekkerd's launch headline says "multi-fx plugin", so it sits on Multi-FX. Its core is spectral (Warp "time-domain local spectrum inversion"), so Effects › Spectral & granular is the alternative; Pitch & vocal is a second one for the shifter.
+- Image: zynaptiq.com's own interface screenshot sits under /typo3temp/, which its robots.txt disallows, so it wasn't downloaded; the other product-page graphics (uploads/pics) show only the central dial artwork. The image is Plugin Boutique's product image (authorised reseller). It shows the main window without the delay and blend controls.
+- Price: Zynaptiq's buy page shows USD 149 / EUR 149 with a Black Friday price of 69 on 8 Dec 2026; 149 is taken as the list price (KVR also lists $149). At launch (April 2017) the regular price was USD 179 / EUR 199 per launch news.
+- Manual: Zynaptiq's downloads page links no manual (SOS mentions one shipping with the plugin).
+- Sample rates / latency not stated on the specifications page (launch news says 44.1–192 kHz).
+- Industry use: three sourced users, two of them from Zynaptiq's own testimonials page; only Petri Alanko is from an independent interview. Rated "used by notable artists" rather than staple, since staple needs three independent sources (coordinator decision, 2026-12-08).
+- Famous use: Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Equipboard searched together in one query; Equipboard item page not opened; Mix with the Masters / Pensado / Tape Notes not searched.
+- Reddit: not searchable with our tools (blocked); community sentiment not checked. Instagram / TikTok: not searched.
+- Musikmesse 2016 SOS video shows a pre-release preview; the product shipped in April 2017.
+
+## History
+- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Zynaptiq's product page calls it "the new indispensable multi-effects powerhouse" and Plugin Boutique sells it under Effects / Multi-Effect (spectral & granular noted as the alternative).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

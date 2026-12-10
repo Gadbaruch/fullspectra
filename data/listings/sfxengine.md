@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SFXEngine"
 slug: sfxengine
 developer: Cornutopia Software
@@ -20,13 +20,9 @@ last_update_note: "Steam release 23 Jun 2023; the developer says it was written 
 added: 2026-12-09
 differentiators:
   - text: "Builds game sound effects from up to twelve engines in series, from oscillators and samples to custom effects such as Oxyverb and Tuned Flange."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, jsm-digital-engineering-rippusion, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, nu-cat, raylib-rfxgen, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tekit-audio-dubsiren, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, vendaval, vesperplatte]
   - text: "Any parameter can be modulated, and the modulators are wav files you can import, draw or edit."
-    vs: *peers
   - text: "Library tools for whole projects: shared Environments (a cavern, a tunnel) and batch rendering of every sound to wav."
-    vs: *peers
   - text: "More engines are sold separately as Bolt-on DLC on Steam."
-    vs: *peers
 keywords:
   - k: modular
     why: "Sounds are built by chaining plug-in engines and modulating any parameter."
@@ -79,17 +75,3 @@ used_by: []
 
 ## Summary
 A Windows program for building sound effects in a modular way. Each sound is a program of up to twelve engines in series, plug-ins that generate sound (oscillators, samples) or change it (filters, distortions, reverbs), and every parameter can be driven by a modulator stored as a wav file. Environments apply shared processing to a whole set of sounds, and a renderer saves the lot as wav files at any sample rate. It's for game developers and sound designers who need lots of effects quickly.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- The developer site (indiesfx.co.uk) only links to Steam; Steam is the `url`.
-- Filed in Experimental next to rfxgen (sound-effect generators). Alternative: Workstations › Modular & patching, or Effects, since it also processes existing sounds.
-- SFXEngine's own trailers are hosted on Steam; YouTube videos by the developer (SFXEngine Samples, Creation Speed, An Exploding Chicken) failed the oEmbed check, so none are listed. Don't confuse it with "sfxengine", an unrelated AI web tool.
-- Bolt-on DLC prices not read. No press mentions found. Reddit not checked. Used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Experimental: the developer calls it "sound creation software ... for the creation of sound effects in a modular way", closest to rfxgen on that shelf. Facts from the Steam API, store page and Steam news.

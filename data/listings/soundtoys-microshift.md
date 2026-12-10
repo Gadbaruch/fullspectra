@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: MicroShift
 slug: soundtoys-microshift
 developer: Soundtoys
-developer_note: "Effects maker founded as Wave Mechanics by engineers who worked on the Eventide H3000"
 category: effects/stereo-imaging
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15+ (Apple Silicon native) · Windows 10+ (not ARM) · Also VST2 and AAX AudioSuite, 64-bit only · internet needed to activate; iLok optional, two computers"
 formats: [VST3, AU, AAX]
 price_usd: 99
 price_model: paid
@@ -20,9 +18,8 @@ last_update_note: "Soundtoys 5.5.5 (release log, 7 Jul 2026); the whole range up
 added: 2026-12-07
 differentiators:
   - text: "Three widening styles modelled on the Eventide H3000 and AMS DMX 15-80S."
-    vs: &peers [brainworx-bx-stereomaker, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, sonnox-voxdoubler, klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "A Focus knob keeps lows and mids in the centre."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lush
     why: "Micro pitch shift plus time-varying delay for thick, wide doubles."
@@ -99,29 +96,6 @@ mentions:
     url: https://www.soundonsound.com/reviews/soundtoys-5
     date: "2016-02"
     note: "Bundle review introducing Effect Rack, PrimalTap and Little AlterBoy."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.soundtoys.com
-      note: "Soundtoys support site (linked from soundtoys.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/soundtoys
-    - label: Instagram
-      url: https://instagram.com/soundtoys/
-    - label: TikTok
-      url: https://www.tiktok.com/@soundtoysofficial
-    - label: Facebook
-      url: https://www.facebook.com/soundtoys
-    - label: Bluesky
-      url: https://bsky.app/profile/soundtoys.bsky.social
 used_by:
   - who: "Matt Schaeffer (engineer, Kendrick Lamar & SZA 'All The Stars')"
     what: "On claps, SZA's vocals and backing vocals for width. (SOS Inside Track, May 2018)."
@@ -139,28 +113,3 @@ used_by:
 
 ## Summary
 A stereo widener built on the classic studio trick of detuning and delaying each side slightly, with three styles modelled on the Eventide H3000 and AMS DMX 15-80S. Adds control over delay amount, detune and a Focus knob that keeps lows and mids in the centre. Used on backing vocals, guitars, synths and even bass. Includes Little MicroShift (three buttons, one knob).
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Effects feels set)
-
-## Missing / to check
-- Shelf: Stereo & imaging. Soundtoys describes it as a "classic stereo widening trick" (pitch shift plus delay). Modulation was the fallback before the shelf existed.
-- Stu White's use is of Little MicroShift (included).
-- Release date: KVR news "SoundToys releases MicroShift", 19 Feb 2014 (Little MicroShift came first, in 2013, per search summary).
-- No euro price: soundtoys.com lists dollars only.
-- Used-by search: SOS Inside Track (read at source), MusicTech, MusicRadar, Mixonline; Equipboard not checked. Reddit is blocked for the research tools, so no sentiment or subreddit check.
-- No official Discord or forum found on soundtoys.com (header/footer and support link checked).
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Soundtoys, all plug-ins sold individually on soundtoys.com), requested by Gad
-- 2026-12-07 filed under effects/modulation: soundtoys.com product page subtitle and description ("Make It Wide: classic stereo widening trick")
-- 2026-12-07 approved by Gad
-- 2026-12-07 moved from Modulation to the new Stereo & imaging shelf (shelf added by Gad)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (sonnox-voxdoubler); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-haaze-2, auburn-sounds-panagement-2, cableguys-panshaper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LOAM"
 slug: dowfi-audio-loam
 developer: Dowfi Audio
@@ -29,11 +29,8 @@ keywords:
     why: "Sync mode follows the DAW tempo with Loop or Fill phrases, and results are dragged out as WAV loops."
 differentiators:
   - text: "Blends two sample pools, Tonal for melodies and chords and Texture for drums, foley or noise, into one evolving texture."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "Captures Live mode into up to 10 takes, then regenerates just a selected region in Edit mode while keeping the rest."
-    vs: *peers
   - text: "Six effects (Weirdness, Color, Spectral, Blur, Transform, Glitch) are shown as pixel objects rather than knobs, at $39.99."
-    vs: *peers
 tags: [funky-design]
 industry_use: none found
 risk_label: none
@@ -80,41 +77,7 @@ demos:
     official: true
     kind: short
 mentions: []
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@DowfiAudio
-    - label: Instagram
-      url: https://www.instagram.com/dowfiaudio/
-    - label: TikTok
-      url: https://www.tiktok.com/@dowfiaudio
-    - label: SoundCloud
-      url: https://soundcloud.com/dowfimusic
-    - label: Patreon
-      url: https://www.patreon.com/cw/Dowfi
 ---
 
 ## Summary
 A texture generator plugin. You load melodic material into a Tonal pool and drums, foley or noise into a Texture pool, and LOAM blends them into evolving phrases, free-running or synced to the DAW, shaped by six effect objects and controls for length, variation, reverse, pan and pitch. In Edit mode you capture or generate a take, regenerate just part of it, keep up to 10 takes and drag the result out as a WAV. It's for producers who collect odd samples and want beds and textures from them.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- texture generator → suggest: evolving (used)
-
-## Missing / to check
-- AI or not: dowfimusic.com says LOAM "generates" textures and has a multi-pass DENOISE mode, but no source says it uses machine learning, so it has no ai tag. Check if dowfi says more.
-- Shelf: filed under Granular because its effects work on short sections of the sources (Blur, Transform, Glitch); dowfi doesn't call it granular. Instruments › Experimental or Effects › Spectral & granular are alternatives (it's an instrument plugin in the DAW; how it's inserted wasn't stated).
-- First release from the first LOAM videos (1–2 Dec 2026); version 0.3.0's date not shown.
-- No outlet coverage or independent video reviews found. Discord: none linked. Reddit not searchable. Famous use: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Granular: dowfi describes it as turning "your samples into evolving textures" from two sample pools.
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

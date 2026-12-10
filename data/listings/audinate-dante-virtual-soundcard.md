@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Dante Virtual Soundcard"
 slug: audinate-dante-virtual-soundcard
 developer: Audinate
@@ -30,11 +30,9 @@ keywords:
     why: "Carries the audio digitally over the network, with no processing of the signal."
 differentiators:
   - text: "Sends and receives audio over the computer's Ethernet port as a device on a Dante network, rather than linking apps on one computer."
-    vs: &peers [bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Handles up to 64x64 channels, or 128x128 with the DVS Pro subscription, at sample rates up to 192 kHz."
-    vs: *peers
   - text: "Sold as a single-machine, transferable or yearly Pro licence; only Pro may be installed on virtual machines."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -112,23 +110,3 @@ used_by: []
 
 ## Summary
 Software that turns a Mac or Windows PC into a device on a Dante audio network, using its normal wired Ethernet port. It appears to your DAW or other apps as an audio interface (Core Audio, ASIO or WDM) with up to 64 channels in and out, or 128 with the Pro subscription, and you route its channels to Dante consoles, stageboxes and interfaces with Audinate's free Dante Controller. It's for engineers who record or play back many channels from Dante-equipped mixers, in live sound, churches, studios and broadcast.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- networked, audio-over-ip → not on the Feels list
-
-## Missing / to check
-- Network: www.audinate.com answers this session with a Cloudflare 403; my.audinate.com redirects to getdante.com (not reachable). Facts come from the official 4.5.x user guide (dev.audinate.com) and search-result excerpts. Audinate now brands its site as getdante.com; check whether `url` should move there.
-- Prices: single-machine $49.99 and transferable $79.99 from search excerpts of getdante.com pages (one page showed different temporary-licence prices); Pro $124.99/year from Mix. Recheck on the official store.
-- Channel counts for the standard licence (64x64 at 48 kHz, fewer at higher rates) from search excerpts of the official spec list; Pro 128x128 from the user guide.
-- First release: July 2010 is when Audinate announced online purchase (press release via search); the app's About box says "Copyright © 2007-2024", so it may be older. Low confidence.
-- Images are from the user guide PDF (Windows screenshots); no macOS screenshot without annotations was available.
-- Famous use: none found (searched Mix, ProSoundWeb, Production Expert).
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › Routing: the user guide describes it as software that "turns your PC or Mac into a Dante-enabled device", sending and receiving audio over the Ethernet port. Facts from the official DVS 4.5.x user guide (dev.audinate.com), search results (getdante.com, Mix, ProSoundWeb, Gearspace) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

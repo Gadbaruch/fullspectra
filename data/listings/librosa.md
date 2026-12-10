@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: librosa
 slug: librosa
 developer: librosa contributors
@@ -21,9 +21,8 @@ last_update_note: "1.0.1 (GitHub release, 12 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "The Python library widely taught in music information retrieval."
-    vs: &peers [aubio, crepe, essentia, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "Tempo, beats, chroma and ML features from a track."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "Tempo, beats, pitch, chroma, onsets and spectral features from any recording."
@@ -87,21 +86,3 @@ used_by_note: "None found."
 
 ## Summary
 The go-to Python library for analysing music and audio: load a track and get its tempo and beats, pitch and chroma, onsets, spectrograms and the features machine-learning models use. It's widely taught in music information retrieval and audio ML courses. A tool for coders and researchers, not a sound maker, though it also does time-stretching and pitch-shifting.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Image is the logo (code-tool exception). The docs gallery has example plots it generates; not used as they show output, not the tool.
-- Music press mentions: none found in the review outlets.
-- First release: repository from Oct 2012; medium confidence.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "Python library for audio and music analysis".
-- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
-- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

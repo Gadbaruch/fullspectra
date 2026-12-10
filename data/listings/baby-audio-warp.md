@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Warp
 slug: baby-audio-warp
 developer: Baby Audio
@@ -21,11 +21,9 @@ last_update_note: "v1.0"
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin on this shelf."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Varispeed with a Stretch knob that moves pitch independently of time."
-    vs: *peers
   - text: "Also runs on iPhone and iPad as an AUv3."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Slow down while pitching up: pitch and time pulled apart."
@@ -100,40 +98,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 ---
 
 ## Summary
 A free varispeed effect made with Andrew Huang, taken from one of Transit 2's most-used modules: speed audio up or slow it down cleanly, and use the Stretch knob to move pitch independently of time, so you can slow down while pitching up. For tape-style slow-downs, chipmunk lifts and odd time-pitch effects. Not related to HyperWarp.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Shelf: a varispeed / time-pitch effect; filed under Pitch & vocal (pitch independent of time). Modulation or Spectral & granular are alternatives.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

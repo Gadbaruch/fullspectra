@@ -1,0 +1,22 @@
+# Evil Otto: curator notes
+
+For data/listings/audio-damage-evil-otto.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- iOS price: the developer page says the iOS version is a small paid purchase and launch coverage gives $2.99, but the App Store lookup returned "Free" (price 0) on 9 Dec 2026. Could be a sale or a price change; re-check.
+- iOS minimum: Audio Damage says iOS 13+, the App Store says 12.0+.
+- Gearnews and Synth Anatomy also list VST2; Audio Damage's page does not, so it is left out.
+- No official demo video found; the developer's YouTube channel was not searched video by video.
+- Reddit not searchable with our tools; sentiment not recorded.
+- Manual PDF could not be read as text; Time range and crossover points not recorded.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Attack and Equipboard; nothing found. An Equipboard article snippet describing it as a hardware model looked mistaken and was ignored.
+- No official forum or Discord found on Audio Damage's site.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Dynamics: Audio Damage calls it a "free take on the OTT-style multiband compressor".
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

@@ -1,0 +1,18 @@
+# Mercury: curator notes
+
+For data/listings/mercury.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Scope check: the original version runs inside Max (single-host), but the browser Playground is standalone, so it passes the add-on test. Listed as one tool with Web as the main platform; confirm.
+- Playground lives at mercury-playground.cc (older link mercury.timohoogland.com still in the README).
+- Independent press mentions: none found in CDM, Synthtopia or the review outlets.
+- First release: 2018 per the docs (Max version); GitHub repo from Nov 2019. Medium confidence.
+
+## History
+- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "a ... beginner-friendly, minimal and readable language for the live coding of algorithmic electronic music performances".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

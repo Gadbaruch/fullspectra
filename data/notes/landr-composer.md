@@ -1,0 +1,20 @@
+# LANDR Composer: curator notes
+
+For data/listings/landr-composer.md. Never shown on the site.
+
+## Pending keywords
+- chord generator → suggest: new (function word, probably not a Feel)
+
+## Missing / to check
+- Price: LANDR's product page shows no price (the buy button goes to app.landr.com checkout, not reachable here); $149 is from Rekkerd and MusicRadar via search results. Plugin Boutique didn't load in this session.
+- Last update: no version history found; last_update is set to the launch month.
+- Mentions: summaries from search results; pages not read in full.
+- Orb Producer Suite 3 (the original Phase 1 pick) is discontinued; LANDR says Composer replaces it.
+- Reddit, Instagram and TikTok: nothing specific found. Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › MIDI tools: LANDR calls it an "AI chord progression generator for creating melodies, basslines, and arpeggios"; tagged ai and generative. Facts from landr.com/plugins/landr-composer (features, system requirements, LANDR Studio), Sound On Sound, Rekkerd, MusicRadar, MusicTech and Gearnews (search results) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

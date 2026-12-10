@@ -1,0 +1,15 @@
+# Revolt Patchable Synth: curator notes
+
+For data/listings/warsaw-wave-revolt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found yet.
+- Free version limits not detailed on the page.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Modular synths: a patchable synth where you choose and connect the modules.
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

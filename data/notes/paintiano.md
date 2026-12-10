@@ -1,0 +1,17 @@
+# Paintiano: curator notes
+
+For data/listings/paintiano.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Android availability per the developer's page; not checked on Google Play.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Musical toys: a playful music-to-painting app.
+- 2026-12-08 differentiators re-checked against new shelf peers (blob-opera, groove-pizza, normalware-bebot, okaynokay-seaquence, patatap, typatone, yatatoy-loopimal) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

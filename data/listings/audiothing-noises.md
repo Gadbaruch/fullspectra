@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Noises"
 slug: audiothing-noises
 developer: AudioThing
-developer_note: "Italian plugin maker of characterful effects and instruments, several made with Hainbach"
 category: instruments/experimental
 platforms: [macOS, Windows, Linux, iOS]
 platforms_note: "macOS 10.13+, Windows 7+, Ubuntu 20.04+ · iOS and iPadOS app as AUv3 and standalone"
@@ -21,11 +20,9 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Plays 36 banks of noise recorded by Hainbach from vintage test gear, tape machines, synths and field recordings."
-    vs: &peers [alexander-zolotov-virtual-ans-3, magenta-ddsp-vst, neutone-morpho, newfangled-audio-generate, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "A large central dial scans through each bank, with an 8-step sequencer to turn noises into rhythms."
-    vs: *peers
   - text: "Runs on Linux and iOS as well as Mac and Windows, as VST3, AU, AAX, CLAP and AUv3 plug-ins."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Instrument built around noise."
@@ -89,22 +86,3 @@ used_by:
 
 ## Summary
 An experimental instrument made with composer Hainbach, built from hundreds of his recordings of vintage measurement gear, tape machines, synths and field experiments. A big dial scans each of 36 noise banks, and a step sequencer, filter and bitcrusher turn noise into rhythms, textures and beds. It runs on Mac, Windows, Linux and iOS.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Current price not shown on AudioThing's page; $69 is the launch price from MusicRadar.
-- Used-by: AudioThing's page says it is featured in the Alien: Romulus soundtrack by Benjamin Wallfisch (developer claim); find an independent source.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Experimental instruments: a noise instrument.
-- 2026-12-08 differentiators re-checked against new shelf peers (magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, u-and-i-software-metasynth) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (newfangled-audio-generate); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

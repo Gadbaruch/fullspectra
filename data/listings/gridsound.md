@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "GridSound"
 slug: gridsound
 developer: GridSound
@@ -27,9 +27,8 @@ keywords:
     why: "The synth exposes wavetable editing, envelopes and LFOs with fine control."
 differentiators:
   - text: "Built directly on the Web Audio API by a two-person team, developed in the open since 2016."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "A wavetable synth, slicer and automation on a pattern timeline."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -95,23 +94,3 @@ used_by: []
 
 ## Summary
 A free browser DAW made by a two-person team in France, built directly on the Web Audio API. It has a wavetable synth with envelopes and LFOs, a piano roll, drum rows, a slicer, a mixer with effects and automation, arranged as patterns on a timeline. A free account saves compositions online and shares them on gridsound.com. It has been developed in the open since 2016 and still gets regular releases.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- Licence: GitHub reports AGPL-3.0 for gridsound/daw, but the README calls it "half open-source". Check what isn't open before approval.
-- Image is version 1.54.4 (the newest official screenshot); the current version is 2.60. Look for a newer official screenshot.
-- first_release: GitHub repository created Apr 2016; FOSDEM talk 2017. Exact first public version not dated.
-- Demos marked official are the developers' own conference talks (FOSDEM, ADC21), uploaded by the conferences.
-- Mentions: none found in MusicRadar, CDM, Synthtopia, BPB, KVR, Rekkerd, Gearnews searches.
-- Used by: none found. Reddit not checked.
-
-## History
-- 2026-12-07 draft created by agent (browser DAWs batch), requested by Gad; filed under Browser DAWs: GitHub README: "a free, work-in-progress … digital audio workstation written with HTML5 … the WebAudio API."
-- 2026-12-07 team from the wiki's about page; version and dates from the changelog; image from gridsound.com; demos oEmbed-checked.
-- 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

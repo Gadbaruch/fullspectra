@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RXB Workstation"
 slug: rxb-workstation
 developer: Brand RPB
@@ -31,13 +31,9 @@ keywords:
     why: "Art-Net DMX output runs eight lighting scenes from the same transport as the music."
 differentiators:
   - text: "Sends Art-Net DMX over the local network, with a master dimmer, beat sync and eight lighting scenes driven by the music's transport."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rytmik-studio, subverselab-ru-8]
   - text: "Mixes through five fixed summing buses (drums, music, vox, FX, backing), with LUFS and true-peak metering and sidechain compression keyed from any pad."
-    vs: *peers
   - text: "Eight backing-track lanes for stems share one timeline with the song sections, next to the pads."
-    vs: *peers
   - text: "Runs fully offline with no account, and its factory sounds were synthesised by its own engine, cleared for commercial use."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -118,23 +114,3 @@ used_by: []
 
 ## Summary
 A pad-first beat-making and mixing workstation for Windows and iPad. Sixteen pads across four banks each hold four sample layers and a 32-step grid with per-step velocity, pan, probability and ratchet; a keygroup mode and the NOISE polysynth play melodies. You chop samples onto pads without touching the source file, mix through drums, music, vox, FX and backing buses, run eight lanes of backing tracks and arrange scenes into a song you can launch live. It's for beatmakers and performers who want a self-contained, offline groovebox.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Developer credit differs by store: Brand RPB (Steam, site footer), Ryno Brand (App Store), Global_X_Brand (YouTube). Listed as Brand RPB.
-- iPad euro price not read.
-- MIDI: Windows supports a MIDI keyboard for NOISE/KEYS; the iPad version leaves out MIDI controller input (developer page). MIDI file import/export shown in a Steam screenshot.
-- No VST hosting mentioned anywhere.
-- Mentions: no coverage found ("RXB Workstation" search returns only unrelated results). Reddit not checked.
-- Used by: none found; not expected.
-- Reality confidence medium: on sale on Steam and the App Store with a developer page and a video series, but no independent coverage.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Grooveboxes: the developer calls it "a pad-first production and mixing workstation" with 16 pads and a 32-step grid. Facts from the developer page (rynobrand.github.io), the Steam store API, the iTunes lookup API and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all 21 live listings on the shelf (Claude).
-- 2026-12-09 added to the list "Sample flipping: chop, stretch, resample" (Chop it).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.

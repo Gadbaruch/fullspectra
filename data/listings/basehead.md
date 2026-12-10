@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BaseHead"
 slug: basehead
 developer: BaseHead LLC
@@ -23,13 +23,9 @@ last_update_note: "Fall 2026 Feature Drop, 2 Nov 2026 (CloudShare, Bounce & Reca
 added: 2026-12-09
 differentiators:
   - text: "Sold as one-time perpetual licences in Lite, Standard and Ultra editions, with no subscription; licences can be cloud, USB or iLok, machine-bound or floating."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Sends sounds straight into Wwise, FMOD Studio and Unreal Engine and recalls them later with their settings (Standard and Ultra)."
-    vs: *peers
   - text: "The Ultra edition opens a local API and MCP access, so your own scripts and AI agents can drive searches and transfers."
-    vs: *peers
   - text: "CloudShare turns a set of sounds into a streaming link that others search and audition inside the app, hosted on your own S3, Wasabi or Google Cloud storage."
-    vs: *peers
 keywords:
   - k: detailed
     why: "Built around metadata: UCS categories, iXML and BWAV fields, custom database fields, a thesaurus and a batch renamer."
@@ -135,21 +131,3 @@ used_by: []
 
 ## Summary
 A sound-effects search and library manager for Windows and macOS. It indexes your own sound folders and purchased libraries, lets you search, audition, tag and edit metadata, and transfers or spots sounds into Pro Tools, other DAWs, video editors and game engines; CloudPacks stream commercial libraries from inside the app. It's for sound editors and designers in film, TV and games who work with large SFX collections.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- metadata / UCS → suggest: new (function words, probably not Feels)
-
-## Missing / to check
-- Prices: list prices from the store's edition options (Lite $199, Standard $499, Ultra $649 with 12 months of updates); sale prices noted in the rows.
-- Free version: the compare page calls the FREE tier a "fallback version" for license issues, and Production Expert says the trial reverts to it; listed as paid with the free fallback in price_note.
-- First release: no launch date found; 2009 is the date of the earliest article seen that covers it (low confidence).
-- The main screenshot comes from the 2024 public beta; the current interface has the same layout but may differ in detail.
-- Famous use: none found beyond the developer's "designed by top Hollywood Sound Designers" line.
-- Mentions: summaries from search results; pages not read in full.
-- Reddit, Instagram and TikTok: nothing specific found.
-
-## History
-- 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › Sample management: the developer calls it "the Ultra SFX Search Engine" to "find and organize your SFX". Facts from baseheadinc.com (home, compare, store and edition product page, licensing, KB requirements, Fall 2026 and v2024 posts), Designing Sound and Production Expert (search results) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

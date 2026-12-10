@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "WARBLE"
 slug: neold-warble
 developer: "NEOLD"
-developer_note: "Hardware maker behind the U2A compressor and WARBLE; plug-ins sold through Plugin Alliance"
 category: effects/lo-fi-degrade
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · AAX Native · activated with a Plugin Alliance account"
@@ -27,9 +26,8 @@ keywords:
     why: "Wow modulation adds slow, wide movement."
 differentiators:
   - text: "Three sections: wow and flutter, tape aging with crinkle, and a resonant filter."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Modelled on NEOLD's own approach to tape modulation."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
@@ -92,49 +90,8 @@ mentions:
     url: https://www.gearnews.com/neold-warble-tape-modulation-plug-in/
     date: "2021-11"
     note: "Launch article: 3/5."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (PA sells and activates the plug-in)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
-    - label: Instagram
-      url: https://www.instagram.com/pluginalliance/
-    - label: Facebook
-      url: https://www.facebook.com/pluginalliance
 used_by: []
 ---
 
 ## Summary
 A tape modulation and lo-fi effect with three sections: a modulation block for wow and flutter, an aging section with tape bandwidth loss, harmonics, noise and crinkle, and a resonant filter stage.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- NEOLD's own social channels not checked; Plugin Alliance channels listed instead.
-- url is the Plugin Alliance page: the brand site has no plug-in page or blocks automated fetches.
-- Which Plugin Alliance subscription tiers include this plug-in was not checked.
-- No official Discord or forum found; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, NEOLD, partner brands), requested by Gad
-- 2026-12-07 filed under effects/lo-fi-degrade: plugin-alliance.com lists it under lo-fi and modulation
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

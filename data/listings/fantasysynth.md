@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "FantasySynth - GrooveBox"
 slug: fantasysynth
 developer: Cameron Thomas
@@ -20,11 +20,8 @@ last_update_note: "Version 1.1.54 (Steam news, 6 Nov 2026). Steam release 25 Mar
 added: 2026-12-09
 differentiators:
   - text: "Note entry, arranging and preset design all work from a game controller, with no piano roll; it's built to run on Steam Deck."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Every track is a polyphonic 4-operator FM synth, and drum kits are made from an FM preset per key rather than samples."
-    vs: *peers
   - text: "Sold on Steam with Steam Workshop and cloud saves; whole projects are only a few kilobytes."
-    vs: *peers
 keywords:
   - k: playful
     why: "Its maker wants making music to 'feel like a video game', with custom themes and animated backgrounds."
@@ -83,19 +80,3 @@ used_by: []
 
 ## Summary
 An FM groovebox you can play entirely with a game controller. Each track has its own polyphonic 4-operator FM synth (21 algorithms, 9 waveforms, two LFOs and filters) and a pattern library; you record and loop patterns in real time and chain them into songs in a multitrack arranger. MIDI controllers, a QWERTY keyboard and Bluetooth MIDI on SteamOS work too. It's for gamers and beginners who'd rather hold a gamepad than a mouse, and for anyone who wants a groovebox on a Steam Deck.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- No developer website found; Steam is the only official page, so it's the `url`.
-- No YouTube videos found by search (Steam trailers are hosted on Steam, not YouTube). Recheck for demos later.
-- No press mentions found in the usual outlets.
-- One Steam DLC exists (app 4855190); contents not read.
-- Steam review count not read (review API rate-limited). Reddit not checked.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Grooveboxes: the developer calls it "an FM based Groovebox" with per-track pattern libraries and a multitrack arranger, a production tool rather than a game despite the game-style controls. Facts from the Steam API, store page and Steam news.

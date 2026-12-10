@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: RAVE
 slug: rave
 developer: ACIDS team, IRCAM
@@ -21,9 +21,8 @@ last_update_note: "Repository pushed 5 Dec 2026; README refers to v2.4. Last tag
 added: 2026-12-07
 differentiators:
   - text: "Learns a timbre from your recordings and turns any incoming sound into it, live."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, spleeter, stable-audio-open, yue]
   - text: "Runs in Max, Pure Data, DAWs and small embedded boards."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: real-time
     why: "Variational autoencoder built to stream audio live, fast enough for performance."
@@ -100,21 +99,3 @@ used_by_note: "Read at source."
 
 ## Summary
 A real-time neural audio model from IRCAM's ACIDS team. You train it on a set of recordings (drums, a voice, an instrument) and it learns to turn any incoming sound into that timbre, live. Trained models run in Max and Pure Data via nn~, in DAWs through a VST, and even on small embedded boards. Free for non-commercial use.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- timbre-transfer → suggest: new
-
-## Missing / to check
-- Licence: repository LICENSE file is CC BY-NC 4.0 (read 7 Dec 2026). The pretrained-models page shows no licence text; assumed same. Confirm with IRCAM before approving.
-- Developer names (Caillon, Esling) from memory of the RAVE paper, not read on a page this session.
-- Overlap: Neutone and other plugins host RAVE models; maybe related links later.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the README calls it "Realtime Audio Variational autoEncoder".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

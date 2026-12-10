@@ -1,0 +1,21 @@
+# Synchron Percussion II: curator notes
+
+For data/listings/vienna-symphonic-library-synchron-percussion-ii.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Images: none. The product page is script-rendered and its screenshot filenames on cdn2.vsl.co.at are unknown (the page data comes from cdn1.vsl.co.at / VSL's API, which is not reachable from this session). Add one when the page data can be read.
+- Price: SOS (May 2021) prices used; current €465 Standard seen only in search results; Full Library current price not seen.
+- System requirements, mic-position counts and installed sizes per edition not read from VSL (search results say Standard 4 mics, Full 7 mics).
+- Search results mention MIDI loops for the taikos and timpani; not confirmed at source.
+- ILIO (VSL's US distributor) videos marked not official.
+- Synchron Percussion III (2022) exists but has no listing.
+
+## History
+- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Percussion next to Synchron Percussion I: Sound On Sound describes it as "the second Synchron Percussion collection" that "adds new instruments to each category". Facts from Sound On Sound (May 2021 and Dec 2022 reviews), search results of vsl.co.at for current price, and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `orchestral-tools-tom-holkenborgs-percussion` (batch 11b): still true, peers added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

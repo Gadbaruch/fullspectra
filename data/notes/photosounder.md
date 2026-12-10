@@ -1,0 +1,15 @@
+# Photosounder: curator notes
+
+For data/listings/photosounder.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Filed under Audio editors because the developer leads with "image-sound editor" ("audio editor/synthesizer"). Alternative: Instruments › Experimental, next to MetaSynth and Virtual ANS, for its image-to-sound synthesis.
+- Older reviews quote EUR 25 non-commercial / EUR 99 commercial prices; the current site and Steam say $59.
+- Used by: searches in MusicRadar, Sound On Sound, MusicTech, Mix and Attack found nothing; a KVR forum thread about a Call of Duty trailer is not a primary source.
+- Reddit and Equipboard not checked.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Audio editors: the site title is "Image-sound editor & synthesizer" and Steam calls it "a spectral audio editor and synthesizer". Facts from photosounder.com, its changelog, the Steam API and YouTube oEmbed.

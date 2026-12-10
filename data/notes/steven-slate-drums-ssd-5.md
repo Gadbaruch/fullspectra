@@ -1,0 +1,18 @@
+# SSD 5.5: curator notes
+
+For data/listings/steven-slate-drums-ssd-5.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found yet.
+- Release of SSD 5 (2018) from memory; confirm.
+- No press mentions gathered yet.
+- Product page credits records it is heard on; not used as sourced used-by entries.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum kits: a sampled acoustic drum instrument.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

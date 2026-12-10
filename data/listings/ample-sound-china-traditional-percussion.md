@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ample China Traditional Percussion"
 slug: ample-sound-china-traditional-percussion
 developer: Ample Sound
@@ -21,11 +21,8 @@ added: 2026-12-09
 instrument: [percussion]
 differentiators:
   - text: "49 Chinese percussion instruments (drums, gongs, cymbals, blocks and bowls) recorded with the Gufeng Percussion Ensemble."
-    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, excite-audio-bloom-drum-percussion, klevgrand-speldosa, orchestral-tools-berlin-percussion, orchestral-tools-khosso, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i]
   - text: "Up to 13 articulations per instrument with velocity layers and round robins."
-    vs: *peers
   - text: "A Percussion Riffer sequencer for building patterns."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Sampled ensemble instruments."
@@ -69,14 +66,3 @@ used_by: []
 
 ## Summary
 A sampled collection of 49 Chinese percussion instruments, from big drums and gongs to cymbals, woodblocks and bowls, recorded with the Gufeng Percussion Ensemble. Each instrument has several playing techniques, and a built-in Riffer sequences patterns.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Percussion: sampled Chinese percussion.

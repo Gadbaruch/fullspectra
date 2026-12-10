@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Timeless 3"
 slug: fabfilter-timeless
 developer: FabFilter
-developer_note: "Amsterdam; founded 2002 by Frederik Slijkerman and Floris Klinkert"
 category: effects/delay
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid
 prices:
@@ -22,9 +20,8 @@ last_update_note: "v3.10 (installer dated April 2026); Timeless 3 launched 10 Ma
 added: 2026-12-07
 differentiators:
   - text: "Behaves like real tape when you change time, or time-stretches smoothly."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, sinevibes-skew-v2, sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Up to six filters and effects inside the feedback loop; also AUv3 on iPad."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: warm
     why: "Vintage-sounding tape delay with analog-style filters in the feedback path."
@@ -96,28 +93,6 @@ mentions:
     title: "FabFilter Twin 2 \u2022 Timeless 2 \u2022 Volcano 2"
     url: https://www.soundonsound.com/reviews/fabfilter-twin-2-timeless-2-volcano-2
     note: "Older review of the previous generation of the creative trio."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://www.fabfilter.com/forum
-      note: "FabFilter user forum, linked from the site header"
-    - type: Support
-      status: official
-      url: https://www.fabfilter.com/support
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/fabfilter
-    - label: Instagram
-      url: https://www.instagram.com/fabfilter_plugins
-    - label: Facebook
-      url: https://www.facebook.com/fabfilter
-    - label: Bluesky
-      url: https://bsky.app/profile/fabfilter.com
 used_by:
   - who: "Clint Gibbs (mix engineer, Doja Cat ft. Nicki Minaj 'Say So')"
     what: "Timeless on the parallel 808 bus for a light chorus that widens the bass (SOS Inside Track)."
@@ -139,31 +114,3 @@ used_by_note: "Entries marked 'FabFilter artist page' come from testimonials pub
 
 ## Summary
 A tape-style stereo delay that can behave like real tape (pitching when you change the time) or time-stretch smoothly, with up to six filters, effects (drive, lo-fi, diffusion, chorus, compression) and tap patterns inside the feedback loop. Everything can be modulated by drag and drop, so it goes from plain vocal echoes to rhythmic, morphing sound design. Version 3 added a redesigned interface, tap patterns and more effects.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
-- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
-- Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
-- Images: one official press-kit screenshot; product-page feature shots could be added.
-- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Delay: fabfilter.com lists it as "Timeless 3 delay" under Creative
-- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
-- 2026-12-07 approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 21 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (psp-audioware-psp-285); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-cluster-delay); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

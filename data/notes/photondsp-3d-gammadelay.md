@@ -1,0 +1,19 @@
+# 3D GammaDelay: curator notes
+
+For data/listings/photondsp-3d-gammadelay.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Price: photondsp.com shows $49 (9 Dec 2026), KVR Marketplace lists $50 (with a 60%-off launch sale to 11 Dec 2026). The developer's price is used. No euro price published.
+- First release: GammaDelay launched as a 2D plug-in in Sept 2026 (KVR news, 16 Sept 2026; launch price $65); the 3D version followed on 4 Dec 2026. Treated as the same product line; confirm if PhotonDSP sees them as separate products.
+- Demos: only one official GammaDelay video found (PhotonDSP's channel also has WideEngine and TapeEngine videos); no independent demos or reviews yet.
+- Used-by search: nothing found (new product, no SOS/MusicTech/MusicRadar/Equipboard hits). Reddit, Instagram and TikTok: nothing found in search results.
+- No social accounts beyond YouTube are linked from photondsp.com.
+
+## History
+- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Delay: developer page title "Tape Delay VST3 for Windows" and description "a feature-rich tape delay with spectral unmasking and stereo width control".
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

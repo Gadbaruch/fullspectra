@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Acoustica 8"
 slug: acon-digital-acoustica-8
 developer: Acon Digital
@@ -32,13 +32,9 @@ keywords:
     why: "Premium and Ultimate edit and master multichannel audio up to 7.1.2 and 9.1.6."
 differentiators:
   - text: "Restoration Suite 3 listens to a few seconds of audio and builds a repair chain for the noise, hum, clicks and clipping it finds."
-    vs: &peers [audacity, izotope-rx, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Includes Acon's Remix stem separation and, in Premium, a Drum Production Suite that splits and processes drum stems."
-    vs: *peers
   - text: "An ARA2 plugin puts the whole clip editor inside Pro Tools and other ARA hosts, with an AAX transfer plugin as well."
-    vs: *peers
   - text: "Three perpetual editions from stereo up to 9.1.6 immersive, with a Linux version in public beta."
-    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -125,25 +121,3 @@ community:
 
 ## Summary
 Acon Digital's audio editor for recording, editing, restoring and mastering audio. You open files in tabs, fix noise, hum, clicks and unwanted sounds with restoration tools and a spectral editor, separate stems, and master to stereo or immersive formats, either in the app or inside a DAW through ARA. It is aimed at post-production, music and podcast work, in three editions.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- restoration / repair → function, not a Feel
-- post-production → suggest: new (use-case, probably not a Feel)
-
-## Missing / to check
-- Tag `ai`: version 8's DeNoise 3, DeHum 3 and Remix use machine learning, and Acon markets the release around it. SpectraLayers Pro (same shelf, also AI-based tools) has no `ai` tag; one of the two should be aligned.
-- Euro prices not shown on the product page (VAT included in USD prices).
-- first_release: G2 (search text) gives 2000; Acon says Acoustica "has been in continuous development for twenty-five years". Exact first version date unknown.
-- Testimonials on the product page (Brian Bracken, Mark Willsher, Alan Branch) are developer testimonials, not sourced "used by"; industry_use stays "none found".
-- Mentions read from search results; tapeop.com, soundonsound.com, musicradar.com, production-expert.com and rekkerd.org were not opened; Production Expert's feature articles left out because their titles weren't visible in search results from this session. Dates from the product page quotes (Tape Op Nov 2026, Production Expert Sept 2026) and the launch date.
-- Community: only YouTube, Facebook and Instagram are linked from acondigital.com; no forum or Discord found.
-- Linux beta page link (http) taken from the product page; not opened.
-- Equipboard: not checked.
-
-## History
-- 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio editors: Acon's FAQ says "Acoustica is our digital audio editor for recording, editing, and restoring audio". Facts from acondigital.com/products/acoustica/ (editions, prices, system requirements, FAQ) and YouTube oEmbed; release date from launch coverage in search results.
-- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Element"
 slug: kushview-element
 developer: Kushview
@@ -27,9 +27,8 @@ keywords:
     why: "Used to host instruments and amp/effects chains live, controlled by MIDI."
 differentiators:
   - text: "Free and open source, with CLAP and LV2 support on Linux."
-    vs: &peers [apple-mainstage, audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "Patch plugins, MIDI and audio as nodes in a graph."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -82,28 +81,3 @@ used_by: []
 
 ## Summary
 A free, open-source modular plugin host for Mac, Windows and Linux: you patch plugins, MIDI and audio together as nodes in a graph. It loads almost every plugin format, including CLAP and LV2 on Linux, where few commercial hosts run. Guitarists use it to run amp sims live; others use it as a patchable effects or instrument rack.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- live-performance: new (see Gig Performer).
-
-## Missing / to check
-- Plugin version of Element (if any) not checked; formats lists Standalone.
-- "Guitarists use it to run amp sims" rests on one independent tutorial; soften if needed.
-- first_release not verified.
-- Used by: none found.
-- Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
-- Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: kushview.net: "A modular plugin host for Mac, Windows, and Linux"
-- 2026-12-07 image from kushview.net; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
-- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

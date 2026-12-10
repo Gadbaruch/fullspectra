@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Dexed"
 slug: dexed
 developer: Digital Suburban
@@ -22,11 +22,9 @@ last_update_note: "v1.1.1, 27 Nov 2026 (GitHub Releases); v1.1.0 (Oct 2026) rewr
 added: 2026-12-08
 differentiators:
   - text: "The only free, open-source synth on this shelf, and the only one that runs on Linux."
-    vs: &peers [air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, gforce-halogen-fm, korg-opsix-native, native-instruments-fm8, nektar-bolt, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth, isivisi-slurp, opna-fm-synth]
   - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
-    vs: *peers
   - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Modelled on the 1983 Yamaha DX7 and loads its original patches."
@@ -138,27 +136,3 @@ used_by:
 
 ## Summary
 A free, open-source FM synth closely modelled on the Yamaha DX7, with six operators, the DX7's 32 algorithms and all 144 of its parameters on one panel. It loads original DX7 patch cartridges and can also edit and back up a hardware DX7 or TX7 over MIDI. For anyone after 1980s FM electric pianos, bells and basses, and for DX7 owners who want a patch editor.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Feels list)
-
-## Missing / to check
-- Image is third-party (MusicRadar, 2022). Official origins checked first: developer page, GitHub README, repo files (only UI sprite assets), wiki, gh-pages site; no press kit or store page. Swap it for an official screenshot if the developer publishes one.
-- LV2: the developer page still says "VST, AU, LV2", but the current Linux release ships VST3, CLAP and standalone only, so LV2 is left out. AU is per KVR and the macOS build; the macOS DMG contents weren't inspected.
-- First release: repo created Dec 2013; v0.5 announced June 2014. Earlier public builds may exist.
-- Used by: Four Tet and Barely Alive appear on Equipboard; their cited sources weren't read. MusicRadar's Aphex Twin feature only notes Dexed has the same DX7 preset; not a use claim.
-- Reddit not searched (not reachable from the search tool).
-
-## History
-- 2026-12-08 created and published by agent (Claude), requested by Gad; filed under instruments/synths/fm-additive: the developer describes "an FM plugin synth closely modeled on the Yamaha DX7". Differentiators checked against all 6 other live listings on the shelf. Free edition check: the developer page (url) shows the free download.
-- 2026-12-08 image added under the new image rule (Claude): no official screenshot exists, so MusicRadar's interface screenshot is used, credited.
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-blade-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii, korg-opsix-native) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: WebPd
 slug: webpd
 developer: Sébastien Piquemal (sebpiq)
@@ -21,9 +21,8 @@ last_update_note: "npm 1.0.0-alpha.14 (19 Oct 2025); repo commits until Jul 2026
 added: 2026-12-07
 differentiators:
   - text: "Compiles Pure Data patches into JavaScript or WebAssembly."
-    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, peaks-js, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js]
   - text: "Publish Pd pieces online without Pd installed."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Compiles a patch's audio graph into plain, readable JavaScript or WebAssembly."
@@ -67,23 +66,3 @@ used_by_note: "None found."
 
 ## Summary
 A compiler that turns Pure Data patches into code that runs in a web page. It converts the patch's audio graph into readable JavaScript or WebAssembly, so a generative piece or instrument made in Pd can be published online and run without Pd installed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- Status: 1.0 still alpha; reality_confidence medium. No demos or press found.
-- First release: repo created Jan 2012 (an earlier WebPd generation); current compiler is a rewrite. Low confidence.
-- Out-of-scope check: the brief excludes Pd *patches*, not tools that run Pd; this is a compiler, so it should be in scope. Gad to confirm.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Web audio libraries: the README calls it "a compiler for the Pure Data audio programming language allowing to run .pd patches in web pages".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-08 flag (broken-link, issue #1, +1, detail asked to check all links and demos): checked every link on the live page (GitHub repo, GitHub Issues) and the image, all 200; repo not archived (last push Jul 2026), npm latest still 1.0.0-alpha.14; no demos listed. Nothing broken, nothing changed.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

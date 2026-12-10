@@ -1,0 +1,28 @@
+# OTT: curator notes
+
+For data/listings/xfer-ott.md. Never shown on the site.
+
+## Pending keywords
+(none: 'aggressive' is already proposed for the Effects feels, see Baby Audio drafts)
+
+## Missing / to check
+- Images: composited from the official installer's interface graphics (faceplate plus knobs at default values); the band meters and readouts are drawn by the plugin's code and are missing, so a real screenshot would be better.
+- Windows installer is listed as VST + AAX (VST3 since 1.33); macOS adds AU. VST2 is not a filter value.
+- MusicRadar explainer and Attack round-up dates not recorded.
+- Reddit not searched (blocked for research tools).
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Dynamics: Xfer's freeware page lists it as a multiband compressor.
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 interface image added from the official installer's interface graphics
+- 2026-12-07 image redone: knobs composited onto the faceplate from the installer's own graphics (Gad)
+- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 81 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (pulsar-audio-1178); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (relab-176); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (softube-vca-compressor); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-fuse-compressor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (mastering-the-mix-limiter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto): "one of three free plugins" rewritten to four (Evil OTTO desktop is free); the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

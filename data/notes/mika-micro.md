@@ -1,0 +1,14 @@
+# Mika Micro: curator notes
+
+For data/listings/mika-micro.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- VST2-only plugin (no VST3 listed); check current formats.
+- Release month estimated from itch.io upload order (no date shown on the page).
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: a small subtractive synth.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Extempore
 slug: extempore
 developer: Andrew Sorensen and Ben Swift
@@ -21,9 +21,8 @@ last_update_note: "v0.13.0 (GitHub release, 27 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Live-code the synths and effects themselves, down to the signal."
-    vs: &peers [gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Pairs Scheme with xtlang, which compiles to native code for real-time DSP."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Built for live coding: you redefine running code, down to the DSP, during a performance."
@@ -107,22 +106,3 @@ used_by_note: "None found."
 
 ## Summary
 A live-coding environment where you can change not only the music but the synths and effects themselves while they play. It pairs a Scheme interpreter for patterns and timing with xtlang, a typed language that compiles to native code for real-time DSP. Made by Andrew Sorensen, whose recorded live-coded piano and orchestral pieces show what it can do; it suits programmers who want to go all the way down to the signal.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- No official image: the docs site has only diagrams (an editor ↔ compiler connection diagram) and the README has none. Under the code-tool exception no logo was found either; left empty. Recheck at next refresh.
-- Demo channel "Circu Virtu" posts Sorensen's performances; not confirmed as his own channel, so marked unofficial.
-- First release: repository started Jan 2011; earliest GitHub release tag is 0.7.0 (Apr 2016). Medium confidence on 2011.
-- Licence: README text is BSD 3-clause in form; no SPDX file in the repo. Recorded as "BSD 3-Clause style".
-- Few recent independent mentions; older coverage is mostly about Sorensen and Impromptu.
-- Audio languages would also fit (xtlang); filed under Live coding because the project describes itself as a live "cyber-physical programming" environment.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: GitHub description "A cyber-physical programming environment", docs centre on live coding.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

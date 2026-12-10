@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SooperLooper"
 slug: sooperlooper
 developer: Jesse Chappell
@@ -32,11 +32,9 @@ keywords:
     why: "Controlled over OSC and MIDI with JACK routing, so you wire it into your own setup."
 differentiators:
   - text: "Runs on Linux, and its source code is published under the GPL."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Its looping engine runs separately from the window and takes OSC commands, so it can run headless from MIDI pedals or be controlled from another computer."
-    vs: [dublive, jambl, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, circular-labs-mobius, quantiloop, audio-damage-enso, expert-sleepers-augustus-loop, korg-ikaossilator, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Its loop functions follow the Echoplex Digital Pro hardware looper: overdub, multiply, insert, replace, substitute and reverse."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -109,27 +107,3 @@ used_by: []
 
 ## Summary
 A free, open-source live looping sampler for Linux and macOS. A looping engine runs on the JACK audio server and takes commands over OSC and MIDI; the window is a separate client, so you can run it headless with foot pedals or control it from another machine. It works like a hardware Echoplex: record, overdub, multiply, insert, replace, reverse, change rate, undo and redo, with several loops synced to each other, to MIDI clock or to JACK. On a Mac it also loads as an Audio Unit plug-in. It's for musicians who loop live and want a free, scriptable looper they can wire into their own rig.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- headless / scriptable → suggest: new (feature)
-
-## Missing / to check
-- first_release: the README says "Copyright 2005"; the earliest news on the page is version 1.4.1 (29 Nov 2007). 2005 kept at low confidence.
-- Mac AU plug-in needs the SooperLooper GUI app installed alongside it (download page).
-- Risk label: the Mac download is not notarized (unsigned-style launch). Kept at "none" because of the long-standing, open-source track record; Gad may prefer "use at your own risk" for the Mac build.
-- Images: the only official screenshot shows version 1.6.10; no newer interface image found.
-- Demos: all community videos; no official channel found. Several show older versions.
-- github.com returned 403 from this session; the README and GPL-2.0 COPYING were read from raw.githubusercontent.com.
-- Mentions: no review in the major outlets found; Linux Journal and a Premier Guitar looping lesson appear only in search results.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Live looping: the site calls it "a live looping sampler capable of immediate loop recording, overdubbing, multiplying, reversing and more". Tagged open-source (GPL-2.0). Facts from sonosaurus.com (home, features, download and docs pages), the GitHub README and COPYING files, and YouTube oEmbed.
-- 2026-12-08 differentiator 1 reworded (batch 9): Enso (audio-damage-enso) also runs on Linux, so "the only looper on this shelf" was dropped.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

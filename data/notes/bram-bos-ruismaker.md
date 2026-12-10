@@ -1,0 +1,21 @@
+# Ruismaker: curator notes
+
+For data/listings/bram-bos-ruismaker.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- ruismaker.com (manual) not reachable from this session; facts from the App Store page only.
+- The App Store quotes Keyboard Mag, CDM and MusicAppBlog; none read at source (cdm.link and musicappblog not reachable).
+- Images are iPhone screenshots (landscape); iPad screenshots exist on the App Store page too.
+- Demos are third-party jams and news videos; no official Bram Bos channel found.
+
+## History
+- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Drums & percussion › Drum synths: the App Store calls it "a unique drumsynth plugin (i.e. it does not use samples)". Facts from the App Store page (description, version history, screenshots), MusicRadar (20 June 2016) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `d16-drumazon-2` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

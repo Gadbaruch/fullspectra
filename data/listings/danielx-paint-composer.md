@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DanielX.net Paint Composer"
 slug: danielx-paint-composer
 developer: "Daniel X Moore"
@@ -28,13 +28,9 @@ keywords:
     why: "Runs in a browser tab with nothing to install."
 differentiators:
   - text: "A Mario Paint–style composer: each instrument is a character that you place on a treble and bass staff."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Exports MP3, WAV, MIDI and MP4 video, imports MIDI, and loads custom SoundFonts and sprites."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Songs are shared as links that open them in the editor for anyone to remix."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Free in the browser, with a paid Steam version for Windows, Mac and Linux."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, detilium-resonance, detune-triangles, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -95,16 +91,3 @@ used_by: []
 
 ## Summary
 A Mario Paint–inspired music composer: you pick a character for each instrument and place it on a treble and bass staff, then play the song back. Songs can be shared as links, exported as MP3, WAV, MIDI or video, and you can import MIDI files and your own SoundFonts and sprites. It's for kids, retro-game fans and anyone who wants to write simple songs on a staff without learning notation software.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- first_release: Steam Early Access Jan 2020; the browser composer is older (itch.io devlogs from 2017–2020), exact launch date not found.
-- What the paid Steam version adds over the free browser version is not stated; check.
-- Steam page quotes a review calling it 'the most accessible remake of the music mode to date' (search result; outlet not identified).
-- No independent reviews found; mentions empty.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: danielx.net calls it a 'Mario Paint inspired composer tool' that is 'easy and fun', and Steam calls it a game. Facts from the Steam API and news, danielx.net/composer page metadata, danielx.itch.io, the developer's YouTube channel description (search result), YouTube oEmbed.

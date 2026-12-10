@@ -1,0 +1,21 @@
+# BLADE-2: curator notes
+
+For data/listings/rob-papen-blade-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats: Rob Papen's format badge shows AU, VST and AAX; VST3 assumed. Confirm on the Compatibility tab.
+- Only one official screenshot taken; the Screenshots tab may have more.
+- Latest version not found.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under FM & additive: it builds sounds from harmonics and additive waves.
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii, korg-opsix-native) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-halogen-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (air-music-technology-loom-ii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (psorvia-fm); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

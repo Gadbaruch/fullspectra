@@ -1,0 +1,21 @@
+# D-50: curator notes
+
+For data/listings/roland-d-50.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release (Dec 2017, the day after the SE-02 launch per Ask.Audio) inferred; medium confidence.
+- Ask.Audio article date not confirmed on the page.
+- Bedroom Producers Blog deal post not reachable; Synthtopia items are about the hardware, not used.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: LA synthesis mixes samples and synthesis (same shelf as the JD-800).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

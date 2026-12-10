@@ -1,0 +1,15 @@
+# MYTH: curator notes
+
+For data/listings/tracktion-dawesome-myth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Designer name (Kevin Schroeder) from general knowledge; check.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Hybrid: a resynthesis synth.
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

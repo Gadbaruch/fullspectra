@@ -1,0 +1,26 @@
+# Nectar 5: curator notes
+
+For data/listings/izotope-nectar-5.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- izotope.com and native-instruments.com answered 429 (too many requests); facts come from launch coverage and iZotope's YouTube. Re-check on the site.
+- Images: official interface screenshots from iZotope's product page added 2026-12-10.
+- Formats: VST3, AU and AAX as for other iZotope plugins, plus ARA for Moments; confirm the spec page.
+- Shelf: Pitch & vocal. Alternative: Multi-FX (it's a full vocal chain, like Waves' vocal channel strips).
+- Famous use not searched.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Pitch & vocal: a vocal processing suite.
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from izotope.com (Claude)

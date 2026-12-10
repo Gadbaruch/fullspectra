@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Reaktor 6"
 slug: native-instruments-reaktor
 developer: Native Instruments
-developer_note: "Berlin; started in 1996 with Generator (later Reaktor). Owned by inMusic since May 2026"
 category: workstations/modular-patching
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · 64-bit only · Apple Silicon native and VST3 since v6.5.0 · installed through Native Access"
@@ -21,9 +20,8 @@ last_update_note: "v6.5.0 (Apple Silicon, VST3), reported by KVR 18 Apr 2023; st
 added: 2026-12-07
 differentiators:
   - text: "Many NI instruments are Reaktor ensembles sold on their own."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, patchworld, plogue-bidule, plugdata, pure-data, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "A large free User Library of community ensembles."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Build instruments from modules and wires, or patch rack-style Blocks."
@@ -116,13 +114,6 @@ community:
       url: https://support.native-instruments.com/
     - type: Discord
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/NativeInstruments/featured
-    - label: Instagram
-      url: https://www.instagram.com/nativeinstruments
-    - label: Facebook
-      url: https://www.facebook.com/NativeInstruments
 used_by:
   - who: "Ian Kirkpatrick (producer, Dua Lipa 'Don't Start Now')"
     what: "Lists Reaktor among his tools, with Razor his favourite for building bass sounds. (SOS Inside Track, May 2020)."
@@ -138,25 +129,3 @@ used_by_note: "Erik Wiegand worked for Native Instruments (head of beta testing,
 
 ## Summary
 A modular DSP lab for building synths, samplers, effects and sequencers, either from low-level modules and wires or by patching rack-style Blocks. Many NI instruments and effects are Reaktor ensembles sold on their own (Monark, Razor, Kontour, Rounds, Prism, Form, Flesh, TRK-01, Polyplex, Molekular and more), alongside a large free User Library of community ensembles. The free Reaktor Player runs the bought ones without the building tools.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: the brief puts visual patchers there. NI's store breadcrumb says "Synthesizer" ("digital modular synthesizer"); alternative would be Instruments › Synths › Modular synths.
-- Store lists formats as "Stand-alone, VST, AU, AAX"; KVR's 6.5.0 news says VST3 was added, so VST3 is listed. VST2 status on Apple Silicon not checked.
-- Erik Wiegand is an NI insider (see used_by_note); Tim Exile's custom Reaktor rig (MusicRadar video) not read.
-- Reddit, Equipboard not checked.
-
-- Reaktor ensembles sold by NI are not listed separately (brief: Reaktor patches are out of scope). Folded in here: Razor, Kontour, Monark, Super 8, Reaktor Spark, Rounds, Reaktor Prism, Form, Skanner XT, Flesh, The Mouth, TRK-01, Polyplex, Molekular, The Finger. Drafts for them were removed on 7 Dec 2026 (in git history at 6c88b0d). Super 8 may now also ship as a native VST3 (MusicTech); worth a check if it should be a listing of its own.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: NI calls it a "modular DSP lab" for building instruments; brief places visual patchers there
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page has no free wording; Player page: "Free download". Main link moved to the free edition's page; the paid page kept as its own link.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Radium"
 slug: radium
 developer: Kjetil Matheussen
@@ -27,9 +27,8 @@ keywords:
     why: "A new type of music editor developed since 1999 from ideas based on OctaMED."
 differentiators:
   - text: "Mixes a tracker grid with graphical editing of notes and effects."
-    vs: &peers [8bitbubsy-ft2-clone, bassoontracker, deflemask, dn-famitracker, furnace, klystrack, lsdj, milkytracker, openmpt, renoise, schism-tracker, sunvox, 1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker, poketrack]
   - text: "Built-in Pure Data and a modular mixer; pay-what-you-choose."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -76,26 +75,3 @@ used_by: []
 
 ## Summary
 A music editor that mixes a tracker's vertical grid with graphical editing of notes, pitch, velocity and effects, plus a piano roll if you want one. It's also a full audio DAW with a modular mixer, plug-in hosting and built-in Pure Data. Developed by one person since 1999; downloads come with a pay-what-you-choose subscription, and the source is open.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the shared Feels list)
-
-## Missing / to check
-- Image is from version 6; newer screenshots would help.
-- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: radium.dog describes "a music editor with a new type of interface" that is also a DAW
-- 2026-12-07 image from radium.dog; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 moved to the new Trackers shelf (was workstations/new-experimental, Gad); `tracker` is the shelf now, not a keyword, replaced with `visual` from the listing's own text.
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `klystrack` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) LSDj (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `deflemask` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `dn-famitracker` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).

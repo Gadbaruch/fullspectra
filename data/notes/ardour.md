@@ -1,0 +1,21 @@
+# Ardour: curator notes
+
+For data/listings/ardour.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- Price of the pre-built installers (ardour.org's purchase page not read); the download page confirms builds are paid and source builds are free.
+- first_release: Ardour's first public versions date to the mid-2000s; exact 1.0 date not verified.
+- Used by: no cited source found in this pass.
+- Reddit not checked (blocked for the research tools).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: ardour.org describes it as a complete record, edit and mix application
+- 2026-12-07 images from ardour.org; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "3D GammaDelay"
 slug: photondsp-3d-gammadelay
 developer: PhotonDSP
-developer_note: "Kyiv-based maker of Windows audio plug-ins (3D GammaDelay, 3D WideEngine, free TapeEngine)"
 category: effects/delay
 platforms: [Windows]
 platforms_note: "Windows 10 or 11, 64-bit only, x86-64 (no Windows on ARM) · OpenGL 3.3 graphics driver needed for both views · min. 1920 × 1080 display · macOS, AU and AAX not available yet (developer says support is planned)"
@@ -20,13 +19,9 @@ last_update_note: "3D version (v1.5.x) released 4 Dec 2026; GammaDelay first lau
 added: 2026-12-09
 differentiators:
   - text: "Its interface is a 3D model of a tape machine you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
-    vs: &peers [arturia-delay-brigade, arturia-delay-tape-201, arturia-delay-eternity, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-pulsar, brainworx-bx-delay-2500, d16-sigmund-2, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika-xt, native-instruments-replika, psp-audioware-psp-285, roland-re-201-space-echo, rob-papen-delsane, soundtoys-echoboy, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Spectral unmasking: 32 detectors per channel cut only the frequencies in the repeats that clash with the dry signal, instead of ducking the whole echo."
-    vs: *peers
   - text: "A 20-process tape model whose Tape Character multiplier (1x to 5x) scales the tape artefacts together."
-    vs: *peers
   - text: "Windows-only, as a 64-bit VST3; there is no macOS, AU or AAX build yet."
-    vs: *peers
 keywords:
   - k: hardware-like
     why: "Played as a virtual tape machine on a desk, in 3D."
@@ -94,41 +89,8 @@ mentions:
     url: https://www.kvraudio.com/news/photondsp-releases-gammadelay-and-wideengine-vst3-windows-68593
     date: "2026-09"
     note: "First release announcement of GammaDelay."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://photondsp.com/support
-      note: "PhotonDSP support form"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PhotonDSP
 used_by: []
 ---
 
 ## Summary
 A tape delay for Windows whose controls sit on a 3D model of a tape machine: rotate it, zoom in on the panel and turn knobs while the track plays, or switch to a flat 2D view. Under the hood are a 20-process tape model, Classic, Dual and Ping Pong modes with a Flow option, effects on the repeats (diffusion, wash, drive, modulation, colour, squeeze, pitch shift) and spectral unmasking that clears space for the dry signal. For producers on Windows who want a characterful tape echo that stays out of the way of vocals and leads.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Price: photondsp.com shows $49 (9 Dec 2026), KVR Marketplace lists $50 (with a 60%-off launch sale to 11 Dec 2026). The developer's price is used. No euro price published.
-- First release: GammaDelay launched as a 2D plug-in in Sept 2026 (KVR news, 16 Sept 2026; launch price $65); the 3D version followed on 4 Dec 2026. Treated as the same product line; confirm if PhotonDSP sees them as separate products.
-- Demos: only one official GammaDelay video found (PhotonDSP's channel also has WideEngine and TapeEngine videos); no independent demos or reviews yet.
-- Used-by search: nothing found (new product, no SOS/MusicTech/MusicRadar/Equipboard hits). Reddit, Instagram and TikTok: nothing found in search results.
-- No social accounts beyond YouTube are linked from photondsp.com.
-
-## History
-- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under Delay: developer page title "Tape Delay VST3 for Windows" and description "a feature-rich tape delay with spectral unmasking and stereo width control".
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

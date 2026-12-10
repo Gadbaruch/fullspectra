@@ -1,0 +1,21 @@
+# Arcade: curator notes
+
+For data/listings/output-arcade.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- Diplo claim is a MusicRadar write-up of a Tape Notes podcast interview; the podcast itself was not watched.
+- Category: Output calls it a 'playable sampler and instruments plugin'; filed under Samplers (you can load your own samples). It is also a sample library service; no shelf for that.
+- Arcade Overtures (Spitfire) and BMG 'The Crate' are content partnerships inside Arcade, not separate products.
+- Used by: searched 7 Dec 2026 (Sound On Sound incl. Inside Track, MusicRadar, MusicTech Plug-ins I Actually Use, Attack, Mix, Tape Op via site search). Output's own artist marketing (e.g. 'heard on today's biggest hits', MusicRadar sale copy naming Kendrick Lamar and Stranger Things) is not used: no primary source read. Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/sample-based/samplers: Output's product page ('playable sampler and instruments plugin') and own-sample kits
+- 2026-12-07 approved by Gad ("approve the Output listings")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-sample); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

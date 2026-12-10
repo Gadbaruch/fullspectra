@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Addictive Drums 2"
 slug: xln-audio-addictive-drums-2
 developer: XLN Audio
-developer_note: "Swedish maker of drum and production plug-ins (Addictive Drums, XO, Life, RC-20 Retro Color, Addictive Keys)"
 category: instruments/drums-percussion/drum-kits
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ 64-bit, Windows 10/11 64-bit · internet connection needed to install (XLN Online Installer) · standalone included · plays from MIDI controllers and e-drum kits"
@@ -23,11 +22,9 @@ last_update_note: "version 2.9.3, 23 Nov 2026 (XLN release notes); 2.5 redesign 
 added: 2026-12-08
 differentiators:
   - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
-    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums]
   - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
-    vs: *peers
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic kits recorded in studios."
@@ -114,15 +111,6 @@ community:
       note: "XLN's own forum appears closed (per KVR forum posts); AD2 threads live on in the KVR Instruments forum"
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/XLNaudio
-    - label: Instagram
-      url: https://www.instagram.com/xlnaudio/
-    - label: Facebook
-      url: https://www.facebook.com/xlnaudio.music
-    - label: X
-      url: https://x.com/xlnaudio
 used_by:
   - who: "Morten \"Pilo\" Pilegaard (co-writer and co-producer, Lukas Graham '7 Years')"
     what: "The song's drums came from Abbey Road '70s Drummer and Addictive Drums, which he found easy to program (SOS Inside Track, Jun 2016)."
@@ -143,24 +131,3 @@ used_by:
 
 ## Summary
 A drum instrument built around multi-sampled acoustic kits recorded in studios, with a mixer, per-piece editing and effects inside the plug-in. You build your library by picking expansions: ADpak kits, MIDIpak grooves and single kit pieces, then browse preset playlists, drag in beats from the Beats page, or play it from an e-drum kit or MIDI controller. Runs as a plug-in or standalone on Mac and Windows.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Feels list)
-
-## Missing / to check
-- USD prices: xlnaudio.com served EUR only to us (currency set by location). Collections were on sale at €89.50 / €179.50 / €274.50 on 8 Dec 2026; list prices from the struck-through figures.
-- Formats: product page lists "VST, AU, AAX"; VST3 from XLN support docs as quoted in search results (VST2 and VST3 installed; support page returned 403 to us) and KVR. VST2 also installed but not a schema format.
-- Rent-to-Own price not read (nav link only). Trial length (10 days) and its five ADpaks from xlnaudio.com/trials.
-- First release month from the MusicRadar review date (22 Jul 2014); Gearnews says 2014.
-- Used by: the SOS Inside Tracks say "Addictive Drums" without a version; all four date from after AD2's 2014 release, but AD1 use can't be ruled out. Butch Walker is a developer testimonial; other XLN testimonials (Affy Green, Carrtoons, Wendel Patrick) not added. Also seen in SOS search, not read: Muse 'Drones', Rod Stewart 'Another Country', Jochem van der Saag.
-- MusicTech "Addictive Drums 2 vs EZdrummer 3 vs Superior Drummer 3" guide returned 403; not used.
-- Equipboard, Reddit threads and Instagram/TikTok creator posts not checked.
-
-## History
-- 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under Drum kits: XLN describes it as a drum plug-in with multi-sampled kits played by session drummers. Differentiators checked against spitfire-audio-hammers, toontrack-ezdrummer-3 (live) and toontrack-superior-drummer-3, bfd-3 (written in parallel).
-- 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

@@ -1,0 +1,23 @@
+# Cluster Delay: curator notes
+
+For data/listings/minimal-audio-cluster-delay.md. Never shown on the site.
+
+## Pending keywords
+- rhythmic (the developer pitches it for rhythmic soundscapes; not on the Feels list)
+
+## Missing / to check
+- minimal.audio sits behind a Cloudflare bot check (403 to our fetcher); product facts (list price $49, version 1.5.1, All Access $15/month, social links, manual URL) were read from the Wayback Machine copy of the official product page dated 23 Nov 2026. The interface image itself downloaded directly from minimal.audio's asset path.
+- System requirements (macOS 10.9+, Windows 10+, activation online) are from Sound On Sound's release news and Plugin Boutique, not read on the developer's page.
+- Euro price not shown on the developer's page (CDM quoted €49 at launch).
+- last_update: the 1.5.1 release date wasn't found.
+- Famous use: quick search only, none found.
+
+## History
+- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Delay: Minimal Audio calls it a tap delay ("Cluster Delay's fresh take on tap delay") and sells it as a multi-tap delay plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (sinevibes-skew-v2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (sonic-charge-permut8, audio-damage-other-desert-cities, roland-re-201-space-echo); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Vibseek Studio"
 slug: vibseek-studio
 developer: Vibseek
@@ -31,13 +31,9 @@ keywords:
     why: "Turn any one-shot into a step pattern, randomise it with the Idea Generator and drag the result into the DAW as audio."
 differentiators:
   - text: "Lays out your whole library on a similarity map built by machine learning on your own computer; you browse by hovering rather than through folders."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, waves-cosmos-sample-finder]
   - text: "Includes a step sequencer, Sketchboard and Tape Sampler that records Spotify, YouTube, a mic or itself, so ideas are built before you open a track."
-    vs: *peers
   - text: "Also manages DAW projects: stages, tags, saved versions and a year-long activity heatmap for Live, Bitwig, FL Studio and Pro Tools."
-    vs: *peers
   - text: "A free plan with no time limit covers up to 100,000 samples; yearly plans in euros unlock larger libraries and more effects."
-    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -102,18 +98,3 @@ community:
 
 ## Summary
 A desktop app that turns your sample library into a map. It analyses every loop and one-shot on your computer and places similar sounds near each other, so you find sounds by hovering, searching with a reference sound, or following similar matches; it floats over any DAW, stays in sync through Link, MIDI clock or a small plugin, and drags samples or sequenced patterns straight into your project. It also keeps track of DAW projects and how often you make music. It's for producers with large, messy sample folders.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sample discovery / similarity search → suggest: new (function, not a Feel)
-
-## Missing / to check
-- AI: Vibseek's About page says "Vibseek Studio uses machine learning on your computer to sort and match your sounds", so it's tagged ai.
-- First release: changelog goes back to 0.2.5 (16 Jun 2026) and a Vibseek video from 23 May 2026 shows it in development; the January 2026 video is about Vibseek's earlier sample marketplace. First public version not confirmed.
-- Prices are in euros only; Pro early-bird €99 vs regular €149 and Supporter "from €249" read from the pricing page on 2026-12-09.
-- No outlet coverage found; no Discord or forum linked. Reddit not searchable. Famous use: none found (the co-founder's own DJ career is not "used by").
-- vibseek.com/sellers and the "Vibseek Sync" plugin are part of the same product; MusicMapper (DJ app) is a separate product, not listed.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample management: Vibseek sells it as "Sample & Project Discovery for Producers". Tagged ai on the About page's machine-learning statement.

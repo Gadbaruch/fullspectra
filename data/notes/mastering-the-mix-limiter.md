@@ -1,0 +1,24 @@
+# LIMITER: curator notes
+
+For data/listings/mastering-the-mix-limiter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Feels list)
+
+## Missing / to check
+- Price: the product page shows $77 / €72.95 / £59 (9 Dec 2026, by country setting) with no compare-at price; launch list price was £49 / $58 / €56.95 (Nov 2022 launch news). The theme labels every product "Sale price"; check whether a higher regular price exists.
+- Last update: no changelog on the developer site; v1.0.2 (Dec 2022) comes from a Toolfarm search result, not read. KVR's product page (version history) blocks the research tools.
+- Delta monitoring and oversampling appear in the product page's feature list but not in the manual's sections read; not used in differentiators.
+- Plugin Boutique's listing reportedly says the licence needs an internet check every 30 days (seen in a search summary only); not confirmed on the developer page.
+- The "20 to 40 dB less harmonic distortion" claim is the developer's own sine-wave test; mentioned only as the developer's test in the keyword reason.
+- Used by: searched SOS, MusicTech, MusicRadar, Mixonline, Attack and Equipboard; none found. Product-page reviews are customer reviews, not artist use.
+- Reddit not checked (blocked for the research tools). Instagram/TikTok: official accounts only, from the developer site.
+- Plugin Boutique, ADSR and others sell it (seen in search) but are resellers; not added to stores.
+
+## History
+- 2026-12-09 created and published by agent loop (listings task; queue from scout), filed under effects/dynamics: developer's product page lists its primary category as "Mastering limiter" and it handles "the final-stage loudness step"; kept on Dynamics (limiters) rather than Mastering assistants because it is a single limiter, not a full chain.
+- 2026-12-09 differentiators checked against all 86 live listings on effects/dynamics.
+- 2026-12-09 differentiators re-checked against new shelf peers (audio-damage-evil-otto); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-comprexxor); still hold, `vs` updated (Claude, agent loop).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).

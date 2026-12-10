@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Woodrow the Old Piano"
 slug: woodrow-the-old-piano
 developer: Silicon Kiwi
@@ -30,11 +30,8 @@ keywords:
     why: "The developer describes its sounds as at times scary and haunting, as if taken from a haunted house."
 differentiators:
   - text: "Plays real recordings of one distressed, out-of-tune 1910s upright piano, with a Key Blend slider to set how crisp or detuned it sounds."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Loads MIDI files and plays them back pianola-style on a 3D piano whose keys and pedal move as they sound."
-    vs: *peers
   - text: "Takes a MIDI keyboard with velocity and an on/off sustain pedal, as well as the computer keys, across 85 keys."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -84,20 +81,3 @@ used_by: []
 
 ## Summary
 A standalone virtual piano built from recordings of a battered upright from the 1910s, sampled and remade in 3D, so it plays out of tune with ragged, ringing notes. You play its 85 keys from the computer keyboard or a MIDI keyboard (with velocity and a sustain pedal), or load a MIDI file and let it play itself pianola-style. It's a novelty toy for anyone who wants an old, haunted-sounding piano to mess around with.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- out-of-tune / distressed → covered by lo-fi
-- novelty → covered by playful
-
-## Missing / to check
-- Toys test: the developer calls it "a novelty musical toy and MIDI player" and "not a plugin"; there's no audio export or plugin version, so Musical toys. Alternative: Instruments › Real instruments › Keys (it is a sampled real piano), but the developer positions it as a toy.
-- Screenshots carry an "EA v0.1" label (Early Access era); the developer's page uses the same images. The Key Blend slider (1.2.0) isn't shown.
-- Official trailer is on Steam and the developer page; its YouTube copy wasn't found by search, so only "Cursed Jingle Bells" (Silicon Kiwi's channel, checked by oEmbed) is listed.
-- Mentions: none found in targeted searches (KVR, Rekkerd, BPB, Gearnews, Synthtopia, CDM, PC Gamer, MusicRadar). Reddit couldn't be searched from this session. Equipboard not checked.
-- Used by: none found; not expected for a novelty toy. The full famous-use search was not run.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: the developer's page and Steam call it "a novelty musical toy and MIDI player" and "a standalone musical toy, and not a plugin". Facts from silicon.kiwi, the Steam store API and Steam news, YouTube oEmbed and search results.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Samplism"
 slug: samplism
 developer: Audio Helper Project
@@ -29,13 +29,9 @@ keywords:
     why: "Coloured tag trees and a waveform player with transient regions you can drag out."
 differentiators:
   - text: "Can write its tags to the files as macOS Finder tags, so samples can be searched in Finder and Spotlight without Samplism open."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Finds and imports Logic, Ableton, Native Instruments, Loopcloud and Splice libraries on your Mac in one click."
-    vs: *peers
   - text: "Sold only on the Mac App Store, with a free Lite app capped at 50,000 samples; no update since May 2023 (Dec 2026)."
-    vs: *peers
   - text: "Simplism, a mini player built in, keeps browsing and previewing in a small window beside your DAW."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -105,22 +101,3 @@ community:
 
 ## Summary
 A Mac app for organising, previewing and finding your audio samples. You drag folders or installed libraries in, it tags each sample by instrument and genre automatically, and you browse by tag, preview through Audio Unit effects and drag samples, selections or transient slices into your DAW. It's for Mac producers with large sample folders who want them sorted without tagging by hand.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- tagging / sample organiser → function, not a Feel
-
-## Missing / to check
-- Replacement pick for Soundminer V7 (Cloudflare-blocked); chosen because its official Mac App Store pages load. The developer site audiohelperproject.com isn't reachable from this session (host not allowed), so it wasn't read; the Developer link comes from the App Store page.
-- Not updated since May 2023; reality_confidence medium. Recheck that it still runs on current macOS.
-- How the automatic tags are made isn't documented on the store page; check on the developer site.
-- first_release: App IDs (Lite 1006401965, full 1034950576) date from 2015 and the copyright line reads 2014–2023; exact launch date not seen.
-- Mentions: no independent reviews found (KVR has a product page, not reachable). Left empty.
-- Developer name: App Store copyright and KVR say Audio Helper Project; the App Store seller is the individual Young Ho Lee.
-- Famous use: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 12A, replacement for Soundminer V7), requested by Gad; filed under Sample management: the App Store calls it "a revolutionary audio file organizer that helps you quickly organize, preview and search for your audio samples". Facts from the Mac App Store pages of Samplism and Samplism Lite and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

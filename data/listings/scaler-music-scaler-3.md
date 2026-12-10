@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Scaler 3"
 slug: scaler-music-scaler-3
 developer: Scaler Music
@@ -20,11 +20,9 @@ last_update_note: "Version 3.3 features shown on the product page (July 2026); e
 added: 2026-12-08
 differentiators:
   - text: "Suggests chords and progressions by genre and mood, and can detect the key and chords of audio or MIDI you play into it."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, stochas, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Hosts your own VST and AU instruments and effects on its chord tracks and MIDI lanes."
-    vs: *peers
   - text: "Arranges chords, melody, bass and phrases on a multi-lane timeline before you drag them to your DAW."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "Shows scales, chord relationships and voice leading as you work."
@@ -125,24 +123,3 @@ used_by_note: "Both entries are testimonials published by the developer; neither
 
 ## Summary
 A music-theory workstation that runs as a plugin or standalone app: it detects keys and chords, suggests progressions by genre and mood, and generates melodies, basslines and performances in key. Chords, melody, bass and phrases sit on a multi-lane timeline, can play your own VST/AU instruments, and drag into your DAW as MIDI. For songwriters and producers at any level, including those who don't read music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: the product page shows a sale banner; $99 list from KVR and Dubspot. Check scalermusic.com.
-- Formats: standalone and AAX from Plugin Boutique's system requirements (search result); iPad version is AUv3? Not confirmed, so AUv3 isn't set.
-- Used by: developer testimonials only; a dedicated famous-use search wasn't run.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under MIDI tools: Scaler calls it a "music theory workstation" that generates chords, melodies and basslines.
-- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-3, trackbout-ripchord) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

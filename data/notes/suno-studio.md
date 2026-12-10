@@ -1,0 +1,24 @@
+# Suno Studio: curator notes
+
+For data/listings/suno-studio.md. Never shown on the site.
+
+## Pending keywords
+- AI DAW / prompt-based → suggest: generative + high-level (done)
+
+## Missing / to check
+- Images: the official landing-page images (cdn-o.suno.com) and help-centre screenshots (usw2.frontkb-cdn.com) are blocked from this session; the two images are crops of official Suno video thumbnails. Swap for landing-page images when those hosts are reachable.
+- Is Studio desktop-only? MusicTech says it runs only on desktop; Suno's FAQ just says it's browser-based. Platforms set to Web.
+- Training data / licensing questions around Suno's models are outside this listing; MusicRadar reports Suno rebuilt its models with licensed music (not opened).
+- Famous use: none found. Reddit not searchable from this session.
+- First release 25 Sep 2025 ("Introducing Suno Studio" in Suno's release notes).
+
+## History
+- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under New & experimental: Suno calls it "a first-of-its-kind browser-based generative audio workstation" combining DAW editing with AI generation. Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

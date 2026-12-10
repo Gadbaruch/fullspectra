@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Backbone"
 slug: steinberg-backbone
 developer: Steinberg
@@ -29,11 +29,9 @@ keywords:
     why: "Steinberg pitches it for 'cinematic hits, rises and swooshes' as well as drums."
 differentiators:
   - text: "Builds one drum sound at a time from up to eight layers and exports it as audio, rather than playing a full kit or sequencing beats."
-    vs: &peers [decomposer-sitala, native-instruments-battery, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, waves-intrigger-drum-replacer, xfer-nerve, xln-audio-xo, gforce-icondrum, klevgrand-oneshot, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Decompose splits a sample into tonal and noise layers, and Resynth turns it into a spectral version you can speed up 800 times, slow down or freeze."
-    vs: *peers
   - text: "DrumGAN, a neural network from Sony CSL, generates new kicks, snares and cymbals or variations of a loaded sample."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -108,41 +106,9 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/steinberg
-    - label: "Instagram"
-      url: https://www.instagram.com/steinbergmedia/
-    - label: "TikTok"
-      url: https://www.tiktok.com/@steinbergmedia
-    - label: "Facebook"
-      url: https://www.facebook.com/steinberg/
-    - label: "SoundCloud"
-      url: https://soundcloud.com/steinbergmedia
 used_by: []
 used_by_note: "None found. The product page quotes sound designers and producers, but those are developer testimonials, not independent sources."
 ---
 
 ## Summary
 A drum designer from Steinberg for making single hits rather than whole kits. You layer up to eight samples and shape each with subtractive synthesis, a spectral re-synthesis engine, a Decompose tool that splits tonal and noise parts, and effects on two routable buses, then drag the finished sound into your DAW or sampler. Since version 1.5, Sony CSL's DrumGAN generates new kicks, snares and cymbals or variations of a sample. It's for producers and sound designers who build their own drums, hits and risers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sound-design → not on the Feels list
-
-## Missing / to check
-- AI tag: set because Steinberg's page says DrumGAN is "powered by artificial intelligence (AI)" and generates samples with Generative Adversarial Networks; the core engine (layers, re-synthesis, Decompose) isn't AI.
-- Images: official interface screenshots from steinberg.net added 2026-12-10.
-- Price: current Steinberg shop price not read (loaded by script); launch prices from search results.
-- Standalone: the requirements mention "Rosetta 2 App, Native App" but no standalone app is named; formats kept to the VST3, AU and AAX the page lists.
-- Mentions: titles and summaries from search results; outlets not read directly.
-- Famous use: none found (SOS, MusicTech, MusicRadar searches).
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: Steinberg calls it a "drum designer" for "single kicks, snares, hi-hats" that layers and re-synthesizes your samples. Tagged ai for the DrumGAN generator described on the page. Facts from steinberg.net (product page text), search results (SOS, MusicTech, Tape Op, Rekkerd, Synthtopia, KVR) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: image from steinberg.net (Claude)

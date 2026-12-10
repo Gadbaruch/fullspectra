@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "openDAW"
 slug: opendaw
 developer: André Michelle and contributors
@@ -27,9 +27,8 @@ keywords:
     why: "A desktop-style timeline, mixer and automation in the browser."
 differentiators:
   - text: "No install, account or tracking, and it can be self-hosted."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, fl-studio-web, gridsound, jummbox, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Built with schools in mind; runs on iPad."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -81,21 +80,3 @@ used_by: []
 
 ## Summary
 A free, open-source DAW that runs in any modern browser, including on iPad, with no install, account or tracking. It has a full timeline, mixer, routing and automation, built-in synths and samplers, live rooms for playing together, and scriptable devices. It's built with schools in mind and can be self-hosted.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- 1.0 release date: from the openDAW YouTube upload age; check the news page.
-- Developer background (possible link to Audiotool's original team) not verified; not stated in the listing.
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: opendaw.org: "A complete music studio in your browser"
-- 2026-12-07 images from opendaw.org; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

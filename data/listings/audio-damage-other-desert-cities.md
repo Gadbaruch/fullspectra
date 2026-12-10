@@ -1,12 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Other Desert Cities"
 slug: audio-damage-other-desert-cities
 developer: Audio Damage
 developer_note: "US plugin company known for odd, characterful effects and synths"
 category: effects/delay
 platforms: [macOS, Windows, Linux, iOS]
-platforms_note: "macOS, Windows and Linux (VST3, AU, AAX, CLAP) · iOS AUv3 · no DRM"
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_usd: 59
 price_model: paid
@@ -20,11 +19,9 @@ last_update_note: "Version 1.1.0 added tap tempo"
 added: 2026-12-08
 differentiators:
   - text: "Six delay algorithms in one: stereo, reverse, dual-delta, multi-tap, multi-head and granular pitch-shifting."
-    vs: &peers [arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, fabfilter-timeless, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, psp-audioware-psp-285, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, d16-sigmund-2, rob-papen-delsane, photondsp-3d-gammadelay, d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia, klevgrand-parrot, cocoa-delay]
   - text: "Two LFOs and an envelope follower with sidechain input can modulate almost every control."
-    vs: *peers
   - text: "A diffuser in the feedback path smears repeats toward reverb."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Modulation on nearly every control."
@@ -79,32 +76,9 @@ mentions:
     date: "2021-09"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A delay with six algorithms, from a clean stereo delay to reverse, multi-tap, multi-head and granular pitch-shifting modes. Two LFOs and an envelope follower can modulate almost everything, and a diffuser smears the repeats toward reverb. It runs on desktop and iPhone and iPad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Date of version 1.1.0 not confirmed.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Delay: a multi-algorithm delay.
-- 2026-12-08 differentiators re-checked against new shelf peers (d16-sigmund-2, rob-papen-delsane); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-gammadelay); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

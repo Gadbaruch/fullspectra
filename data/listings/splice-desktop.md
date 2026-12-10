@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Splice Desktop"
 slug: splice-desktop
 developer: Splice
@@ -27,13 +27,10 @@ keywords:
     why: "Bridge plays previews in your project's key and tempo, and Create mode assembles layered Stacks with AI."
 differentiators:
   - text: "Browses and downloads from the whole Splice Sounds subscription catalogue, rather than organising only samples already on your drive."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Its AI Create mode builds layered Stacks from the samples you're browsing or have licensed, synced with the Splice web and mobile apps."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "The free Bridge plugin previews samples in your track's key and tempo before you spend a credit."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Also installs and manages Splice's own plugins, such as Astra, Beatmaker and Rent-to-Own titles."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, tabs-labs-yoink, vibseek-studio, waves-cosmos-sample-finder]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -105,25 +102,3 @@ used_by_note: "None found for the desktop app itself. Press coverage of hit song
 
 ## Summary
 Splice's desktop app for Mac and Windows: the place to search, preview and download samples, loops, MIDI and presets from the Splice Sounds subscription catalogue and drag them straight into your DAW. With the Bridge plugin it previews sounds in your project's key and tempo, and its AI Create mode builds layered ideas called Stacks. It's for producers who use a Splice subscription as their main sample source.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: Splice's screenshots are served from cdn.sanity.io, which this session couldn't reach (no workaround tried). Add an interface image from splice.com/tools/desktop.
-- Pricing: the plans page lists $12.99/month (~100 downloads) and a trial at $4.99 for the first month then $19.99/month (~200 downloads); a monthly/yearly toggle and a 50%-off first-year promotion were shown, so check which billing the $12.99 refers to.
-- No [ai] tag: Create mode is AI-powered, but the app is mainly a catalogue browser and download manager; Gad to decide.
-- First release: the blog post "The all-new Splice desktop app" (16 May 2018) is the earliest found; an earlier Splice desktop client for project sync existed (Splice launched in 2013), so set to 2018-05 with low confidence. Last dated release post: Splice Desktop v5 (1 Nov 2023 post about the October 2023 update).
-- Famous use: MusicRadar's coverage of Splice loops in Sabrina Carpenter's "Espresso" is about Splice Sounds, not the desktop app; not used.
-- Rekkerd mentions come from search results (rekkerd.org refused this session); dates not read.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Sample management: Splice describes it as the place to "browse, preview, and download Splice Sounds – right from your desktop". Facts from splice.com (desktop page, plans, blog, timeline); demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

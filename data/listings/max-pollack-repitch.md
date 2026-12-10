@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Repitch"
 slug: max-pollack-repitch
 developer: Max Pollack
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A harmoniser where the MIDI notes you play set the pitch-shift intervals."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crash-united-klattsch, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, klevgrand-altitude, leapwing-ultravox-2, melodrumatic, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap]
   - text: "Velocity sets each voice’s level."
-    vs: *peers
   - text: "Turns any sound into chords you play live."
-    vs: *peers
 keywords:
   - k: playful
     why: "Play harmonies on any sound."
@@ -68,14 +65,3 @@ used_by: []
 
 ## Summary
 A free MIDI-controlled harmoniser: play notes on a keyboard and the incoming audio is pitch-shifted into those intervals, with velocity setting each voice's level.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Pitch & vocal: a MIDI-played harmoniser.

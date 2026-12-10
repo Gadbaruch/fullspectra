@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Kaivo"
 slug: madrona-labs-kaivo
 developer: Madrona Labs
@@ -20,13 +20,10 @@ last_update_note: "Mac 1.9.5 / Windows 1.9.4 are the current downloads; the Appl
 added: 2026-12-07
 differentiators:
   - text: "A granulator plays your own samples into physical models of strings, chimes, springs and resonant bodies."
-    vs: &peers [audio-modeling-swam-percussion-designer, baby-audio-atoms, rhizomatic-plasmonic, horror-engine, anukari, physical-audio-preparation-2, physical-audio-tetrad, crodr, korg-prophecy, cardamomflower-koipond, expressive-e-noisy-2, aas-string-studio-vs-3, tabs-labs-sculptor, aas-chromaphone-3, punk-labs-onetrick-chonk, soule-dsp-resonarium, expressive-e-imagine]
   - text: "Semi-modular: granulator, resonator, body and LFO modules are connected with patch cords on screen."
-    vs: *peers
   - text: "Two-dimensional body models give wide, spatial sounds, pitched by Madrona for deep environments and filmic spaces."
-    vs: *peers
   - text: "One $129 licence covers macOS and Windows; the free download runs as a demo with saving disabled."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Madrona says it was designed to apply physical-modelling realism to abstract sounds as well as real instruments."
@@ -141,21 +138,3 @@ used_by_note: "All three are developer testimonials, not independent sources."
 
 ## Summary
 A semi-modular software synth that combines granular synthesis with physical models of strings, chimes, springs and resonant bodies. A granulator plays your own samples into the models, which respond like real objects, so each note sounds slightly different. You can make convincing plucked and struck instruments or strange, living textures; it suits sound designers and ambient and experimental producers.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- granular / physical modelling → synthesis method, not a Feel
-
-## Missing / to check
-- Formats: the product page says "VST/AU installer for macOS" and "VST installer for Windows" without saying VST2 or VST3; only AU is set. Check whether 1.9.x ships VST3 and add it.
-- Image: the official screenshot shows an older version (1.1-era interface); check for a newer one.
-- Last update: the Mac 1.9.5 build date isn't on the page; October 2022 is from Apple Silicon update coverage. Check the changelog.
-- industry_use: "used by notable artists" rests on testimonials on Madrona Labs' own page (Taylor Deupree, Natasha Kmeto, Rrose). Alex Smoke's Attack 'My Studio' feature may mention it but couldn't be read (attackmagazine.com blocked). Judgement call.
-- Ask.Audio review date not seen; Attack round-up known from search results.
-- Developer location not stated on the about page (it names the Pacific Northwest madrona tree only); not checked.
-- Discord and Reddit not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Physical modelling: Madrona calls it "a semi-modular software synthesizer that combines ... granular synthesis and physical modeling", with FDTD resonator and body models. Facts from madronalabs.com (product, about) and search results. Demos checked with YouTube oEmbed (7). 1 official interface image.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

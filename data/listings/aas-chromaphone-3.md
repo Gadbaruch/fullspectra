@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Chromaphone 3"
 slug: aas-chromaphone-3
 developer: Applied Acoustics Systems
-developer_note: "Canadian physical-modelling specialist (Chromaphone, String Studio, Lounge Lizard)"
 category: instruments/synths/physical-modelling
 platforms: [macOS, Windows]
 platforms_note: "macOS (64-bit, Apple Silicon and Intel) · Windows 10+ 64-bit · NKS support · standalone app"
@@ -21,11 +20,8 @@ added: 2026-12-09
 instrument: [percussion, mallets]
 differentiators:
   - text: "A physically modelled percussion synth: a mallet or noise excites pairs of resonators (strings, plates, membranes, tubes, beams)."
-    vs: &peers [anukari, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, physical-audio-preparation-2, physical-audio-tetrad, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Two layers with their own resonators, envelopes and effects; MPE support."
-    vs: *peers
   - text: "Over 1,000 presets, from mallets and drums to pads and plucked tones."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Modelled mallets, drums and bells."
@@ -70,29 +66,9 @@ mentions:
     date: "2020-10"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A synth that models struck and resonating objects. A mallet or a burst of noise excites two resonators, such as strings, plates, membranes, tubes or beams, giving mallets, drums, bells, kalimbas and stranger hybrids. Two layers, MPE and over 1,000 presets.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Physical modelling: modelled percussion and resonating objects.
-- 2026-12-09 differentiators re-checked against new shelf peers `aas-string-studio-vs-3`, `audio-modeling-swam-percussion-designer`, `madrona-labs-kaivo`, `rhizomatic-plasmonic`, `soule-dsp-resonarium`, `tabs-labs-sculptor` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

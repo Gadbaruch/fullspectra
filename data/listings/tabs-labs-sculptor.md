@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Sculptor"
 slug: tabs-labs-sculptor
 developer: tabs labs
@@ -27,11 +27,8 @@ keywords:
     why: "The character's life plays out in clay animation, then its face opens up to show the vocal tract while it sings."
 differentiators:
   - text: "Models a voice rather than an instrument: lungs, vocal folds, tongue and lips are simulated, and it sings typed lyrics or plays from MIDI."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, rhizomatic-plasmonic, soule-dsp-resonarium, physical-audio-tetrad, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Sounds are set by a character's simulated life (risk, stubbornness, curiosity, luck…) that leaves marks on body and voice, not by synth parameters."
-    vs: *peers
   - text: "$14.99 one-time, with a clay-animation interface; its voice engine grew out of Jameson Hodge's open-source (MIT) Chimera."
-    vs: *peers
 tags: [funky-design]
 industry_use: none found
 risk_label: none
@@ -78,21 +75,3 @@ community:
 
 ## Summary
 A voice instrument plugin with clay characters. You pick a creature, set its personality or roll the dice, and its simulated life leaves marks on its body and voice; then its face opens up and you play it from MIDI or give it lyrics to sing. There are no samples: the sound comes from a physical simulation of lungs, vocal folds, tongue and lips. It's for producers and sound designers who want odd sung or spoken voices.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal synth / talking creatures → suggest: new (function, not a Feel)
-
-## Missing / to check
-- Release date and version not published; yoink.media promotes it as "New from tabs labs" (Dec 2026). Search found no coverage.
-- Demos: none found on YouTube (search for the product returns unrelated results); the site's own video is self-hosted. Recheck.
-- Images: 2 and 3 are small (480×360) as published on the site.
-- Shelf: filed under Physical modelling (its sound is a physical simulation of a vocal tract); Real instruments › Voices or Instruments › Experimental are the alternatives. Not tagged realistic: the characters are cartoon voices, not a realistic singer.
-- The Chimera engine (MIT) is by Jameson Hodge; whether he is part of tabs labs isn't stated.
-- No Discord or social accounts linked from the Sculptor page (yoink's Discord exists). Reddit not searchable. Famous use: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Synths › Physical modelling: tabs labs says "No samples. Every sound is simulated: lungs, vocal folds, tongue and lips." Images from sculptor.yoink.media, one a frame from its product video.
-- 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

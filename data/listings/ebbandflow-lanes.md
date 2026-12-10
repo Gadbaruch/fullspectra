@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LANES"
 slug: ebbandflow-lanes
 developer: ebbandflow
@@ -20,11 +20,9 @@ last_update_note: "Launched Dec 2026 (Sound On Sound)"
 added: 2026-12-08
 differentiators:
   - text: "Up to eight sampler lanes in one window, each with its own sound, engine and key range."
-    vs: &peers [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, granulera]
   - text: "Six engines per lane, from plain streaming and tape-style stretch to several granular modes."
-    vs: *peers
   - text: "A Positions page moves each lane near or far, and the movements can be recorded and replayed."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Granular engines and recorded position movements."
@@ -74,17 +72,3 @@ used_by: []
 
 ## Summary
 A sampler that stacks up to eight lanes, each with its own sample, engine and key range. Engines range from straight streaming to granular modes and a tape-style stretch, and a Positions page places each lane near or far, with recordable movements. It ships with Rosin, a string quintet recorded for texture, and loads your own samples.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Only product image is a cropped poster.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Granular: a multi-lane sampler built around granular engines.
-- 2026-12-08 differentiators re-checked against new shelf peers (apesoft-ipulsaret, audio-damage-quanta-2, borderlands-granular, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, tardigrain, tracktion-novum) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

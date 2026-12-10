@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "UltraVox 2"
 slug: leapwing-ultravox-2
 developer: Leapwing Audio
@@ -21,13 +21,10 @@ last_update_note: "UltraVox 2 (v2.0.0) released Nov 2025 with de-esser and rever
 added: 2026-12-08
 differentiators:
   - text: "Six vocal processors (compression, gate, de-esser, harmonics, air, reverb), each set with a single control; attack, release and knee are automatic."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "A circular radar display in the middle of the window shows what the compressor, gate and de-esser are doing to the vocal."
-    vs: *peers
   - text: "Built-in impulse-response reverb that blends hall, plate and chamber character, controlled by one amount value."
-    vs: *peers
   - text: "No pitch, tuning or noise-removal tools: a fixed channel-strip-style chain for shaping a recorded vocal."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: minimal
     why: "One value per processor, all on one screen."
@@ -123,25 +120,3 @@ used_by: []
 
 ## Summary
 A vocal processor that puts a whole vocal chain on one screen: compression, gate, de-esser, harmonics, an air band around 12 kHz and an impulse-response reverb, each set with one control while the plugin handles attack, release and knee. A circular display shows the processing as it happens. Version 2 added the de-esser and reverb and is a free update for owners of the first version. For producers and engineers who want a finished vocal sound quickly while recording or mixing.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- set-and-forget → automatic
-
-## Missing / to check
-- USD list price: Gearnews (v1 launch), SOS review, Sweetwater and KVR give $79; Rekkerd's v2 news says 69 USD/EUR. Leapwing's store showed €69 regular (€34 sale) from Italy; the USD price on Leapwing's own store wasn't seen.
-- Formats: developer page lists AAX Native, VST3, AU; Sound On Sound's v2 news mentions VST2. Kept VST3/AU/AAX per the developer.
-- Reddit not searchable from this run (domain blocked to the search tool); sentiment not recorded.
-- Famous use: Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard (no artist entries) searched; none found. Produce Like A Pro video is an interview with Leapwing, not a usage claim.
-- Shelf: Pitch & vocal (developer calls it a "Vocal Plugin" / vocal processor). Alternative: Multi-FX or Dynamics.
-
-## History
-- 2026-12-08 created and published by Claude from the agent queue (scout); filed under Pitch & vocal: developer describes it as a vocal processor ("Vocal Plugin") for recording, production and mixing.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

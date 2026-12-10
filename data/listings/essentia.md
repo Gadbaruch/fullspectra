@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Essentia
 slug: essentia
 developer: Music Technology Group (UPF)
@@ -21,9 +21,8 @@ last_update_note: "Repository pushed Nov 2026; latest PyPI build 2.1b6.dev1438 (
 added: 2026-12-07
 differentiators:
   - text: "Hundreds of analysis algorithms plus pretrained models for mood and genre."
-    vs: &peers [aubio, crepe, librosa, madmom, music21, opensmile, pedalboard, pretty-midi, pyo, tonal, torchaudio]
   - text: "C++ with Python bindings, and runs in the browser via Essentia.js."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "A large set of algorithms for spectral, rhythmic, tonal and high-level music descriptors."
@@ -86,22 +85,3 @@ used_by_note: "None found. (The official site lists companies using it, e.g. Fre
 
 ## Summary
 A research-grade library for analysing audio and music, from Barcelona's Music Technology Group: hundreds of algorithms for spectrum, rhythm, key, loudness and higher-level tags like mood and genre, plus pretrained models. It's written in C++ with Python bindings and also runs in the browser via Essentia.js. For developers and researchers building analysis into apps.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- music-information-retrieval → suggest: none (covered by `detailed`)
-
-## Missing / to check
-- Image is the logo (code-tool exception); no editor or interface screenshot exists.
-- No independent press mentions found (KVR forum only).
-- Versioning is odd: last stable GitHub release 2.0.1 (2014); current releases are 2.1 beta builds on PyPI. No Windows wheel on PyPI; Windows left out of platforms. Web = Essentia.js (separate repo, last checked stale in batch 1).
-- First release: GitHub repo from Jun 2013 (open-sourced then); low confidence.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "C++ library for audio and music analysis, description and synthesis".
-- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
-- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

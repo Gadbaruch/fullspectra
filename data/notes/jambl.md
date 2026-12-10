@@ -1,0 +1,36 @@
+# Jambl: curator notes
+
+For data/listings/jambl.md. Never shown on the site.
+
+## Pending keywords
+(no master keyword list yet; approved together with the listing, to be added to the master list when it's created)
+- playful, beginner-friendly, loop-based (synonym: looper), scale-locked (synonyms: in-key, smart scale, assisted), collaborative (synonyms: multiplayer, social)
+
+## Missing / to check (open after approval)
+- **Pricing:** show the weekly subscription clearly on the listing (it drew complaints in user reviews). Done via price_note.
+- **Publisher:** credit Jambl GmbH or Gismart Limited?
+- Android: confirm the current Google Play link, then add it to stores.
+- Audio export options (stems/WAV?) beyond video sharing.
+- Demo videos.
+- Community: is there a private or invite-only Discord or user group? Gad would know.
+- Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
+- Images: one App Store screenshot cropped to the app screen; the press kit could add more.
+
+## History
+- 2026-12-06 draft created by agent from a request by Gad
+- 2026-12-06 approved by Gad as filed (DAWs & Environments > Live/looping hosts); difficulty field added (beginner)
+- 2026-12-06 schema v3 rename applied early (mechanical): category → "Workstations > Live & looping". schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-06 schema v5 check: not a Code item, no change.
+- 2026-12-06 schema v6 applied early (mechanical): Community links section added from the developer site; no Discord or forum found.
+- 2026-12-06 schema v7 check: not in Instruments, no change.
+- 2026-12-06 schema v8 applied early (mechanical): structured frontmatter for the site; category → workstations/live-looping; disclosure line made public (conflict: Gad founded Jambl). schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-07 keyword beginner-friendly removed (Gad): ease of use is the Level filter's job (difficulty: beginner), and playful was already there.
+- 2026-12-07 public disclosure line removed (Gad: no conflict-of-interest check or disclosures).
+- 2026-12-07 image added from the App Store (cropped to the app screen)
+- 2026-12-07 schema v13 applied early (judgement, Claude): three differentiators, checked against every live-looping listing (Dublive, Loopy Pro, Traktor Play, Traktor Pro); comparison sentences moved out of the Summary. Ableton Link and session remixing left out: Loopy Pro and Traktor also sync over Link, and Dublive lets you remix others' canvases. schema_version stays 1 until v2 steps 3–5 are done.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); rewrote "The only app on this shelf made for Android phones as well as iPhone.", the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer (mixvibes-remixlive, batch 15B); Remixlive also runs on Android, so "One of two apps…" became "One of three apps…"; the rest still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: re-verified against jambl.app, the US App Store and Google Play; last update 2026-07 → 2026-11 (iOS v2.56.7, 26 Nov 2026); added the Google Play link the developer site uses; App Store still Free with in-app purchases, subscription prices unchanged (Claude)

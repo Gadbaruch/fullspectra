@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Tranzient"
 slug: tranzient
 developer: AliveIn Tech
@@ -23,13 +23,9 @@ last_update_note: "Steam release 3 Jun 2019; VST3 support added March 2020; Ques
 added: 2026-12-09
 differentiators:
   - text: "A loop studio you stand inside in a VR headset, on Meta Quest, Pico or PC VR, with clips, scenes, drum kits, synths and DJ decks floating around you."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper]
   - text: "On PC it hosts VST3 instruments and effects, shows their interfaces inside VR and maps their parameters to the position and rotation of your hands."
-    vs: *peers
   - text: "Its step sequencer triggers beat-synced visual effects and video clips as well as sounds, across 10+ built-in 3D environments."
-    vs: *peers
   - text: "Friends can join a session over the internet to jam or watch, with voice chat (PC)."
-    vs: *peers
 keywords:
   - k: loop-based
     why: "Music is built from synced loops, one-shots and recorded clips launched in scenes."
@@ -160,17 +156,3 @@ used_by: []
 
 ## Summary
 A VR music studio for looping and beat-making. You launch synced loops and one-shots from a 1.5 GB library, play drum kits and synths with your hands, program a step sequencer and mix on DJ decks, all floating around you in a 3D world, with visuals and video synced to the beat. It runs standalone on Quest and Pico or on a PC, where it also hosts VST3 plugins; it is for producers and VR owners who want to jam and perform electronic music in a headset.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Filed under Workstations › Live & looping (with `also_in: [toys/vr-xr-worlds]`): the developer says "This is not a rhythm game" and describes looping and music production; whether finished audio can be exported wasn't confirmed (the site lists a "Recording and exporting your creations" tutorial without details).
-- Full (paid) Quest version and its price: not confirmed; the Meta short link on the developer's site leads to Tranzient Lite (free). Pico price not read.
-- Reddit could not be searched (blocked for our search tool); Instagram / TikTok: official accounts only.
-- Famous use: none found (searched Sound On Sound, MusicRadar, MusicTech, Attack, Synthtopia and Equipboard).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Live & looping: the developer describes it as "looping and music production in VR", with VR & XR worlds as a second shelf.

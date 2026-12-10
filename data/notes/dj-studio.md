@@ -1,0 +1,24 @@
+# DJ.Studio: curator notes
+
+For data/listings/dj-studio.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release year not confirmed (2022 assumed, low confidence).
+- The queue's source was about an unrelated Marshall 'Studio Edition'; no press mention of DJ.Studio was read. Add one.
+- USD prices shown here are DJ.Studio's own $ figures from the pricing page FAQ and plan list; confirm the Studio plan price in USD.
+- Shelf: Live looping holds Traktor; this went under New & experimental because it is an offline mix editor, not a performance app.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under New & experimental: a timeline workstation for DJ mixes.
+- 2026-12-08 differentiators re-checked against new shelf peers (cognitone-synfire, suno-studio) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

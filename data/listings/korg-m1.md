@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "M1 V2"
 slug: korg-m1
 developer: KORG
-developer_note: "Synth maker; the software is part of the KORG Collection"
 category: instruments/hybrid
 platforms: [macOS, Windows]
-platforms_note: "macOS 12+ (Apple Silicon native) · Windows 11 · AU on Mac only · internet connection needed"
 formats: [VST3, AU, AAX]
 price_usd: 99.99
 price_model: paid
@@ -21,11 +19,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "KORG's own software version of its 1988 M1 workstation, with all 3,300 programs from the ROM and expansion cards."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, waves-ovox-vocal-resynthesis, xfer-serum-2, uvi-falcon, kv331-audio-synthmaster-3, kv331-audio-synthmaster-2, lunacy-cube, roland-jd-800, kilohearts-phase-plant, native-instruments-form, roland-d-50, korg-trinity, future-audio-workshop-sublab, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Programs and combinations are compatible with an original M1 and the iM1 iPad app."
-    vs: *peers
   - text: "PCM waveforms run through a modelled copy of the original filter, amp and effects circuitry."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "The sound of a late-1980s digital workstation, presets included."
@@ -86,46 +82,8 @@ mentions:
     title: "Korg Collection 2: Korg's synthesizer history in software form has evolved"
     url: https://www.gearnews.com/korg-collection-2-korgs-synthesizer-history-in-software-form-has-evolved/
     note: "News on the Collection 2 update that brought the V2 versions, standalone and as AU, VST and AAX plugins."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@KorgOfficial
 used_by: []
 ---
 
 ## Summary
 KORG's software recreation of the M1, the 1988 music workstation built on PCM samples and digital effects. It includes the full ai synthesis engine, the 18 master effects and over 3,000 programs from the original ROM and expansion cards, with a scalable interface, a sound browser and an Easy page for quick edits. For producers after the classic M1 pianos, organs and pads in a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: KORG's shop page didn't render without JavaScript; $99.99 is the list price shown at Plugin Boutique. Check on korg.shop.
-- Standalone app: Gearnews says the Collection runs standalone; KORG's spec page lists only AU, VST3 and AAX, so Standalone isn't set. Check.
-- Shelf: KORG calls it a "music workstation" built on PCM samples and synthesis; filed in Hybrid (samples + synthesis). Alternative: Synths. 
-- Famous use: none searched beyond the review outlets (the M1 hardware's users don't count for the plugin).
-- Reddit and Instagram not checked.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: KORG describes PCM waveforms plus modelled synthesis ("ai synthesis").
-- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

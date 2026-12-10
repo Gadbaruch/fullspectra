@@ -1,0 +1,17 @@
+# IconDrum: curator notes
+
+For data/listings/gforce-icondrum.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price not shown on GForce's store (€ only); $79.99 assumed. Check.
+- MusicRadar review headline shortened (the full headline opens with a quote).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum samplers: a sample-based LinnDrum recreation.
+- 2026-12-08 differentiators re-checked against new shelf peers (decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

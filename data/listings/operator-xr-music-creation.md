@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "OPERATOR: XR Music Creation"
 slug: operator-xr-music-creation
 developer: Fun and Awe
@@ -29,11 +29,9 @@ keywords:
     why: "The developer describes it as a spatial modular experience built from interchangeable cubes."
 differentiators:
   - text: "Runs on Apple Vision Pro, while the others on this shelf, apart from Odio, run on Meta Quest, SteamVR and PlayStation VR headsets."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
-    vs: [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, korg-gadget-vr, vinyl-reality]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -86,25 +84,3 @@ used_by_note: "None found."
 
 ## Summary
 An Apple Vision Pro app where you make electronic music by building a sculpture. Coloured cubes hold drum, synth, bass and FX samples; you place them on a numbered sequencer, add a frequency filter or record your own voice, and the arrangement plays back as a loop in the room around you. For curious headset owners with no production experience who want to play with beats in space.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- spatial / XR sculpture → suggest: immersive (already used)
-
-## Missing / to check
-- Developer website: none found. The App Store's "Developer Website" link couldn't be read from the page, and searches show no Fun and Awe home page. `url` points to the App Store page for now; developers.yaml needs a site.
-- Reality confidence is medium: a small studio with no site of its own, few ratings and no videos. Mentions (designboom, D&AD) back it up. Not tested on a device.
-- Demos: no YouTube video of the app found (searched; results were general Vision Pro music videos).
-- Mentions from search results; designboom isn't reachable from this session, D&AD and highlike not opened. The designboom date comes from its URL (12-04-2025). The D&AD entry's award level isn't known.
-- Shelf: filed under VR & XR worlds by the Toys test. The developer pitches it as music production made simple, but it only has a fixed sample set, one filter and a sequencer, and a reviewer calls it a toy. Workstations › New & experimental is the alternative if it grows.
-- Used by: none found.
-- Reddit not searched.
-
-## History
-- 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under VR & XR worlds: the App Store calls it "a spatial modular experience", "easy to use and playful", accessible "to people with any level of experience in music production". Facts from the App Store page (description, version history, compatibility, seller) and search results.
-- 2026-12-08 differentiators re-checked against new shelf peer `exa-the-infinite-instrument` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Paradiddle (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (synthspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); one reworded because a new peer shares the trait, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).

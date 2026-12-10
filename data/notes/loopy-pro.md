@@ -1,0 +1,26 @@
+# Loopy Pro: curator notes
+
+For data/listings/loopy-pro.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Reddit sentiment not checked directly (blocked for the research tools); sentiment line is from Synthtopia comments and KVR forum posts seen in search results.
+- Mentions: searched again 2026-12-07; still no Sound On Sound, MusicRadar or MusicTech review, only news coverage.
+- Dub FX claim comes from the developer's own spotlight page (allowed source type); no independent source read. Other spotlight artists (Markus K, kristof7s, Inkie, Tic2DaToc, Inby, Max Yar) not added: less well known.
+- The app is in Apple's "Free" tier with an in-app unlock; price_usd set to 0 (freemium) per the schema rule.
+- Mac version not released yet; recheck platforms when it ships.
+- Equipboard: no page (searched 2026-12-07). (only the older Loopy HD has one)
+
+## History
+- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Live & looping: loopypro.com calls it "Live looper. Boundless DAW" and a "flexible live music studio"
+- 2026-12-07 images from the App Store page; demos oEmbed-checked
+- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
+- 2026-12-07 resolved more Missing items: Equipboard checked (no page); review search repeated, none found
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

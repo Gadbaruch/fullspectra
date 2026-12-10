@@ -1,0 +1,16 @@
+# Wonktone: curator notes
+
+For data/listings/wonktone.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- MIDI and custom instruments not implemented yet (per the page).
+- Release month estimated from itch.io upload order (no date shown on the page).
+- No demo video found.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a 22-TET keyboard toy.
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

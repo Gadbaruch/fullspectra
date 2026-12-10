@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Pedalboard
 slug: pedalboard
 developer: Spotify (Audio Intelligence Lab)
@@ -21,9 +21,8 @@ last_update_note: "v0.9.26 (GitHub release, 7 Oct 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Processes audio with effect chains, including your own VST3 and AU plugins."
-    vs: &peers [aubio, crepe, essentia, librosa, madmom, music21, opensmile, pretty-midi, pyo, tonal, torchaudio]
   - text: "Built by Spotify on JUCE for batch and research work."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: high-level
     why: "Chain built-in effects or your own VST3/AU plugins in a few lines of Python."
@@ -88,20 +87,3 @@ used_by_note: "None found."
 
 ## Summary
 A Python library for processing audio with effects: load a file, run it through a chain of built-in effects (compressor, reverb, distortion, pitch shift and more) or your own VST3 and Audio Unit plugins, and save the result. Spotify built it on JUCE for research and batch work, such as preparing data for machine learning, but it's equally handy for scripting your own processing.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- data-augmentation → suggest: none (use `automatic`)
-
-## Missing / to check
-- Image is the logo (code-tool exception); no official screenshot (it has no interface).
-- Independent press mentions: none found in the review outlets (only the Spotify post and conference talks).
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.
-- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
-- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

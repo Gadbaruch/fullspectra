@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "KORG Gadget VR"
 slug: korg-gadget-vr
 developer: KORG
@@ -22,13 +22,9 @@ last_update_note: "Early Access on Steam and the Meta store from 7 Jul 2023; ful
 added: 2026-12-09
 differentiators:
   - text: "Sixteen synth and drum gadgets from KORG Gadget, such as the Chicago acid bass, Kingston 8-bit synth and London drum module, stand around you as panels with knobs and sliders."
-    vs: &peers [drops-rhythm-garden, electronauts, exa-the-infinite-instrument, lyravr, odio-spatial-soundscapes, operator-xr-music-creation, paradiddle, pianovision, ragnarock, synthspace, tribe-xr, virtuoso, vinyl-reality]
   - text: "Songs are built the Gadget way: clips of up to eight bars per track, arranged into scenes and edited on a piano roll with velocity and automation."
-    vs: *peers
   - text: "There is no audio or MIDI export; songs stay in the app, and mirroring the headset to a screen is the way to perform them for others."
-    vs: *peers
   - text: "An official KORG product, built on the interface of KORG Gadget for Nintendo Switch."
-    vs: *peers
 keywords:
   - k: immersive
     why: "The gadgets and sequence monitors surround you in a 360° studio room."
@@ -138,17 +134,3 @@ used_by: []
 
 ## Summary
 KORG's Gadget music studio rebuilt for VR headsets. Sixteen synth and drum "gadgets" from the Gadget range stand around you as instrument panels; you play and tweak them with the motion controllers, record clips on a piano roll and arrange them into scenes to build a song. It is for Gadget fans and VR owners who want to sketch electronic tracks inside a headset; songs stay in the app rather than exporting to a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Filed under Toys › VR & XR worlds rather than Workstations › Grooveboxes (where KORG Gadget 3 sits): the manual documents no audio or MIDI export, so a finished track can't leave the app except as a screen recording. If export is added, consider moving it to Grooveboxes with `also_in: [toys/vr-xr-worlds]`.
-- Meta Quest US price not readable (the Meta page served the EU price, €49.99); KORG's own pages give no price.
-- Reddit could not be searched (blocked for our search tool); Instagram / TikTok: nothing found.
-- Famous use: none found (searched Sound On Sound, MusicRadar, MusicTech, Attack, Synthtopia and Equipboard).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under VR & XR worlds: KORG calls it a "music production studio" in VR, but the manual shows no way to export songs (see Missing).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Beaufort"
 slug: orchestral-tools-beaufort
 developer: Orchestral Tools
@@ -22,11 +22,9 @@ last_update_note: "Announced and released 20 Jun 2024 (Orchestral Tools press re
 added: 2026-12-08
 differentiators:
   - text: Recorded at AIR Studios' Lyndhurst Hall in London with British players, aiming at the raspy, accented attack of classic adventure-film brass.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: Has dedicated maestoso, 'adventure' and repeated-note articulations, recorded inside musical phrases for writing fanfares.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: Offers ten microphone positions, three recorded dynamic layers and modelled dynamics between them.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-berlin-brass, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
+peers_checked: 2026-12-09
 keywords:
   - k: cinematic
     why: "Built for heroic movie themes, fanfares and reveilles."
@@ -85,37 +83,8 @@ mentions:
     title: "Beaufort vivid brass collection by Orchestral Tools"
     url: https://rekkerd.org/beaufort-vivid-brass-collection-by-orchestral-tools
     note: "Launch news with the €349 introductory offer and the move to €499."
-community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@Orchestral-Tools
 used_by: []
 ---
 
 ## Summary
 A brass library for film-style themes and fanfares, recorded in Lyndhurst Hall at AIR Studios in London. It has ensembles of three trumpets, four horns, three trombones and trombone with tuba, plus solo trumpet and French horn, with several recorded note attacks from sharp accents to round maestoso tones, legato, repeated-note patterns and ten microphone positions. It runs in Orchestral Tools' free SINE player and suits composers writing adventure and orchestral scores.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: none. The product page shows only photos of the players and artwork, no SINE interface (same gap as Berlin Brass and Berlin Woodwinds).
-- Price: €499 read on orchestraltools.com; VAT wording conflicts between the page and launch coverage; no US price seen.
-- Player credits on the product page (James Fountain, Richard Watkins and others) are performers on the recordings, not "used by".
-- SOS and Rekkerd titles come from search results; the pages were not read in full.
-- Used by: none found.
-- Replaces the EastWest Hollywood Brass seed: Hollywood Brass in Opus form is only sold inside Hollywood Orchestra Opus Edition (no standalone page found), and soundsonline.com is not reachable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Real instruments › Winds (brass go here, as with Berlin Brass): product page calls it a "solo and small ensemble brass sample library". Facts from orchestraltools.com (product page, SINE specs, €499 price), search results (launch date and offer) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `orchestral-tools-berlin-woodwind-ensembles` (batch 11b): still true, peer added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

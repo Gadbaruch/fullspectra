@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "CUBE"
 slug: lunacy-cube
 developer: Lunacy
@@ -20,13 +20,10 @@ last_update_note: "Still sold and expanded in 2026; version history not found"
 added: 2026-12-08
 differentiators:
   - text: "Blends up to eight sampled sounds by moving a point through a 3D cube."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, korg-m1, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, kilohearts-phase-plant, native-instruments-form, roland-d-50, korg-trinity, future-audio-workshop-sublab, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Orbits are motion presets that move the point through the cube over time, so the blend keeps changing."
-    vs: *peers
   - text: "Eight parallel samplers, each with its own arpeggiator, filters, envelopes and step sequencer."
-    vs: *peers
   - text: "100+ multi-sampled instruments; drag in your own audio, or use the preset generator to randomise sounds, orbits and effects."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Orbits keep the blend between sounds moving."
@@ -85,13 +82,6 @@ mentions:
     date: "2024-07"
     note: "Review."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/@lunacyaudio
@@ -100,25 +90,3 @@ used_by: []
 
 ## Summary
 A sample-morphing instrument: up to eight sampled sounds sit at the corners of a 3D cube, and moving a point inside it blends them. Orbits move that point over time. Each of the eight samplers has its own arpeggiator, filters, envelopes and step sequencer, with 13 effects and a modulation matrix. 100+ instruments and 500+ presets, plus your own audio. A free CUBE Mini is available.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Bedroom Producers Blog covered the free CUBE Mini (Jul 2023); headline not read, so not added.
-- CUBE Mini has no separate page found; the link goes to the CUBE page, which offers the Mini download.
-- Images: only one full-interface image found on the official page; add more screenshots.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Hybrid: it plays and morphs multi-sampled instruments with synth-style modulation.
-- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

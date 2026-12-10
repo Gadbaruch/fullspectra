@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Vecto"
 slug: rob-papen-vecto
 developer: Rob Papen
@@ -20,11 +20,9 @@ last_update_note: "Plugin version of the 2018 Reason Rack Extension"
 added: 2026-12-08
 differentiators:
   - text: "A vector synth: four oscillators sit at the corners of a pad, and you draw a path that moves the mix between them."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, waves-codex-wavetable-synth, kamisaka-lab-fdsynthesizer]
   - text: "Waves range from analog-style and additive to spectrum and sampled sources."
-    vs: *peers
   - text: "Two filters with 28 types, two effect slots, an arpeggiator and over 1,300 presets."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Drawn vector paths move the sound over time."
@@ -70,31 +68,9 @@ mentions:
     date: "2019-02"
     note: "Release news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A vector synth: four oscillators at the corners of a pad, and a path you draw that moves the mix between them as notes play. Waves run from analog-style to additive, spectral and sampled, through two filters with 28 types and two effects, with over 1,300 presets.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video on the product page (a YouTube playlist exists).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Wavetable: morphing between waves with vector paths.
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

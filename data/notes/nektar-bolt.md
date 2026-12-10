@@ -1,0 +1,16 @@
+# Bolt: curator notes
+
+For data/listings/nektar-bolt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Only a small interface image on the official page.
+- Nektar's buy link returned 404; price from retailers.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under FM & additive: harmonics generated in the oscillator, with audio-rate FM.
+- 2026-12-09 differentiators re-checked against new shelf peers (korg-opsix-native) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).

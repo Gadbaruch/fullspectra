@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Resonance"
 slug: detilium-resonance
 developer: Detilium
@@ -28,11 +28,8 @@ keywords:
     why: "Made for letting your fingers wander and improvising rather than producing tracks."
 differentiators:
   - text: "Turns the computer keyboard into two virtual handpans, one per half of the keyboard, with separate soft and hard strike keys."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, petaporon, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, woodrow-the-old-piano, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "A rack of delay, reverb, chorus, phaser and compressor, and a mixer that balances the handpans, the in-between notes and the scene's ambience."
-    vs: *peers
   - text: "Records takes inside the app for playing back and saving, over pixel-art scenes that each bring their own ambient soundscape."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -81,19 +78,3 @@ used_by: []
 
 ## Summary
 A small Windows app that turns your computer keyboard into a pair of virtual handpans, each half of the keyboard playing one, with soft and hard strikes. You pick a scale, set up delay, reverb, chorus, phaser and compression, balance the handpans against the ambience of a pixel-art scene, and record your improvisations to keep. It's for anyone who wants a calm instrument to play on headphones, no musical training needed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- relaxing → covered by meditative
-
-## Missing / to check
-- No developer site or socials found; Steam lists no website. Official links are the Steam page only.
-- No YouTube demos found: the Steam trailer isn't on YouTube as far as search shows (searches for "Resonance" return other games).
-- Mentions: none found. Reddit couldn't be searched from this session. Equipboard not checked.
-- Reality confidence medium: released, buyable and screenshot-documented on Steam, but a brand-new developer with no other presence.
-- Used by: none found; not expected. The full famous-use search was not run.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam describes it as "a relaxing virtual handpan experience" for playing and unwinding, not producing. Facts from the Steam store API and search results (SteamDB, SteamPeaks, SteamWatch).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

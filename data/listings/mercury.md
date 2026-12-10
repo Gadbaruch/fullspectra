@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Mercury
 slug: mercury
 developer: Timo Hoogland
@@ -21,9 +21,8 @@ last_update_note: "Mercury repository commit 24 Nov 2026; Playground updated Oct
 added: 2026-12-07
 differentiators:
   - text: "Small, readable syntax designed for beginners and audiences."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, orca, overtone, punctual, renardo, sardine, sonic-pi, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Runs in a browser Playground or a Max-based version with visuals."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "A language for live-coded electronic music performances."
@@ -115,20 +114,3 @@ used_by_note: "None found."
 
 ## Summary
 A small, readable live-coding language for algorithmic electronic music: lines like "new sample kick time(1/4)" start a part, and you reshape it as it plays. Try it straight away in the browser Playground, or use the original Max-based version with visuals. Made by Timo Hoogland with beginners and audiences in mind, and taught in workshops.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Scope check: the original version runs inside Max (single-host), but the browser Playground is standalone, so it passes the add-on test. Listed as one tool with Web as the main platform; confirm.
-- Playground lives at mercury-playground.cc (older link mercury.timohoogland.com still in the README).
-- Independent press mentions: none found in CDM, Synthtopia or the review outlets.
-- First release: 2018 per the docs (Max version); GitHub repo from Nov 2019. Medium confidence.
-
-## History
-- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Live coding: README "a ... beginner-friendly, minimal and readable language for the live coding of algorithmic electronic music performances".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

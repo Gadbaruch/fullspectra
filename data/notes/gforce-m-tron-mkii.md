@@ -1,0 +1,16 @@
+# M-Tron MkII: curator notes
+
+For data/listings/gforce-m-tron-mkii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price assumed from GForce's € price ($349.99 at launch); confirm.
+- GForce's product page now titles it simply 'MkII'.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: a model of a tape-replay keyboard (same shelf as Mellotron V).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

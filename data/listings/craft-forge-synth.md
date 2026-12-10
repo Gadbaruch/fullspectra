@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Craft Forge SYNTH"
 slug: craft-forge-synth
 developer: Craft Forge
@@ -27,13 +27,9 @@ keywords:
     why: "One step grid of coloured notes, a virtual keyboard and a few lanes of audio clips."
 differentiators:
   - text: "A procedural generator writes melodies, counter-melodies, arpeggios, walking basslines, polyrhythms and staccato or legato articulations into a multi-octave step grid."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Plays through 128 General MIDI instruments whose waveform, ADSR envelope and harmonics can be reshaped in a Synthetic render mode."
-    vs: *peers
   - text: "WAV and MP3 clips sit on lanes of a multitrack timeline under the step grid, trimmed with drag handles."
-    vs: *peers
   - text: "Free on Steam in Early Access, with the developer saying the base version stays free; exports WAV only, up to 96 kHz."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -78,21 +74,3 @@ used_by: []
 
 ## Summary
 A free step sequencer and multitrack timeline for Windows, built around 128 General MIDI instruments. You draw notes on a multi-octave grid or record them from the virtual keyboard, let a procedural generator write melodies, basslines, arpeggios or polyrhythms, then line up imported WAV and MP3 clips on lanes beneath and render the result to WAV. A Synthetic mode reshapes the instruments' waveform, envelope and harmonics. It's for hobbyists and beginners who want quick musical ideas without learning a full DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Shelf: Steam calls it "a comprehensive audio and MIDI sequencer that combines a powerful synthesis engine with a visual multitrack timeline"; filed under New & experimental as a young, simple take on a DAW built around generators. Alternative: Full DAWs. Steam also tags it Casual and Game Development.
-- Platforms: Steam's own data says Windows only; Steambase/GG.deals list Mac and Linux. Kept Windows.
-- No developer website, YouTube video or independent coverage found (searches for "Craft Forge SYNTH" return only store pages). `url` is the Steam page.
-- Steam hosts an "Official Overview" video; no YouTube copy found.
-- The app also imports ABC notation and plain-text files (Steam).
-- Reality confidence medium: free download live on Steam, but Early Access, no developer site and no independent mentions.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental (see Missing). Facts from the Steam store API and page and store aggregators (Steambase, GG.deals) via search results; images are Steam screenshots 1, 4 and 3.
-- 2026-12-09 differentiators checked against all 27 live listings on the shelf (Claude).

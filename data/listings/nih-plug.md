@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: NIH-plug
 slug: nih-plug
 developer: Robbert van der Helm and contributors
@@ -21,9 +21,8 @@ last_update_note: "Last commit Sep 2026 (GitHub). README says the framework is i
 added: 2026-12-07
 differentiators:
   - text: "The only Rust framework here, building VST3 and CLAP."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, iplug2, juce, tracktion-engine, vst3-sdk]
   - text: "In maintenance mode, with a community fork continuing."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: minimal
     why: "Aims to remove 'unnecessary ceremony' with a simple, stateful plugin API."
@@ -84,20 +83,3 @@ used_by_note: "None found (indie plugins built with it are covered under mention
 
 ## Summary
 An audio plugin framework for Rust that builds VST3 and CLAP plugins from one codebase, with a deliberately small API and several GUI toolkits to choose from. It also ships a handful of the author's own plugins as examples. The original author now keeps it in maintenance mode, and a community fork carries on development.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Maintenance mode: should the listing point to the community fork (codeberg.org/BillyDM/nih-plug) as the main URL instead? Gad's call.
-- Licence: ISC per GitHub metadata; README says the plugins are under various licences.
-- No official images. Few demos (only independent tutorials).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the README calls it "an API-agnostic audio plugin framework written in Rust".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

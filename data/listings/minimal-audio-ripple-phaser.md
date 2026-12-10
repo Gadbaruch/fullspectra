@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ripple Phaser"
 slug: minimal-audio-ripple-phaser
 developer: Minimal Audio
-developer_note: "Los Angeles plugin maker behind Current, Rift and Morph EQ"
 category: effects/modulation
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ incl. native Apple silicon · Windows 10+ · 64-bit · also VST2 · internet connection needed for activation"
@@ -20,11 +19,9 @@ last_update_note: "KVR lists version 1.5.0 in December 2026; its date wasn't fou
 added: 2026-12-08
 differentiators:
   - text: "Seven modes: classic, inverted and clean phasing, lowpass, highpass and bandpass phaser-filter hybrids, and an all-pass Disperse mode."
-    vs: &peers [arturia-chorus-dimension-d, arturia-chorus-jun-6, arturia-efx-motions, arturia-efx-refract, arturia-flanger-bl-20, arturia-phaser-bi-tron, arturia-rotary-cls-222, baby-audio-magic-switch, baby-audio-pitch-drift, bleass-dragonfly, cableguys-timeshaper, crql-uzu, eventide-instant-flanger-mk-ii, eventide-instant-phaser-mk-ii, eventide-tricerachorus, eventide-undulator, minimal-audio-flex-chorus, native-instruments-choral, native-instruments-flair, native-instruments-freak, native-instruments-phasis, output-movement, roland-juno-60-chorus, sinevibes-switch, soundtoys-panman, soundtoys-phasemistress, soundtoys-tremolator, valhalla-space-modulator, waves-doppler, waves-enigma, waves-kaleidoscopes, waves-metaflanger, waves-mondomod, waves-rogue-dimension, xfer-lfo-tool, sync-audio-megamod]
   - text: "Up to 24 notches placed with Center, Spread and a Bend control that skews them toward the lows or highs; the LFO can sweep Bend for barber-pole effects."
-    vs: *peers
   - text: "Left-right cross-feedback and a stereo frequency offset for wide stereo phasing, with an output soft clipper to tame resonance."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Disperse and filter modes go from phasing to modal resonances and complex spectra."
@@ -140,27 +137,3 @@ used_by: []
 
 ## Summary
 A phaser plug-in with seven modes, from classic phasing to phaser-filter hybrids and an all-pass dispersion mode, using up to 24 notches placed and bent on a draggable spectrum display. A morphing LFO with randomize and stereo offset moves the notches, while feedback, left-right cross-feedback and a stereo frequency offset shape resonance and width. For producers and sound designers who want phasing from gentle sweeps to resonant, wide textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- liquid (the developer says it "injects liquid character"; not on the Feels list)
-- rhythmic (developer pitches the LFO for rhythmic movement; not on the Feels list)
-
-## Missing / to check
-- minimal.audio sits behind a Cloudflare bot check (403 to our fetcher); product facts (list price $49, rent-to-own All Access $15/month with 4 months to own, 7-day trial, system requirements macOS 10.11+ / Windows 10+, over 70 presets, social links) were read from the Wayback Machine copy of the official product page dated 3 Dec 2026 (then on a 50% Black Friday sale, $24.50).
-- Not free: no free edition or free version found; the queue's "may have been released free" doesn't hold (a $4.90 flash sale was reported by rekkerd.org, not a free release).
-- Release news (SOS, rekkerd, BPB) gave macOS 10.9+; the current official page says macOS 10.11+. Used the official page.
-- Euro price not shown on the developer's page (MusicRadar quoted €49 / £41 list).
-- last_update: KVR lists v1.5.0; release date of that version and whether it's current weren't found.
-- The second image is the manual's annotated screenshot (numbered callouts); swap for a clean official screenshot if one is wanted.
-- Famous use: quick search only (Sound On Sound and general), none found.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Modulation: Minimal Audio calls it a "multi-mode phase manipulator" and "Multi-mode Stereo Phaser" (page title), Plugin Boutique sells it under Effects / Phaser, and the shelf covers phasers.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-60-chorus, bleass-dragonfly); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (cableguys-timeshaper, minimal-audio-flex-chorus); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-undulator); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).

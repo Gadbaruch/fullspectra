@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MainStage"
 slug: apple-mainstage
 developer: Apple
@@ -19,9 +19,8 @@ last_update_note: "MainStage 5.0 (18 Nov 2026, Mac App Store)"
 added: 2026-12-07
 differentiators:
   - text: "Plays Logic's instruments and effects live, organised as concerts of patches."
-    vs: &peers [audio-modeling-camelot, blue-cat-patchwork, cantabile, carla, ddmf-metaplugin, deskew-gig-performer, kushview-element, kymatica-aum, native-instruments-komplete-kontrol, pluginguru-unify, arctone-studio, audiogridder, rackliv-free]
   - text: "Mac only and low-priced, with backing tracks."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Turns a Mac into a live rig of instruments and effects, with set lists and patches."
@@ -67,29 +66,3 @@ used_by: []
 
 ## Summary
 Apple's app for playing Logic's instruments and effects live on a Mac. You build concerts of patches, map them to your keyboard and controllers, and switch sounds during a set, with backing tracks. It's inexpensive and pairs naturally with Logic Pro.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- live-performance: new (see Gig Performer).
-
-## Missing / to check
-- Apple's product page (apple.com/mainstage) redirected to Logic Pro on 7 Dec 2026; url points to the App Store.
-- Backing tracks: seen in the App Store screenshots; confirm the feature set of MainStage 5.
-- first_release: launched in 2009 with Logic Studio (not verified).
-- Official demo videos not found; the independent demo covers MainStage 3.
-- Used by: none found.
-- Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
-- Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Plugin hosts: a live performance host for Audio Units
-- 2026-12-07 images from the Mac App Store listing; demo oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (arctone-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `audiogridder` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
-- 2026-12-09 offscript-plugin-viewer removed from `vs` (moved to utilities/routing) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
-- 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: MusicGen (AudioCraft)
 slug: musicgen
 developer: Meta (FAIR)
@@ -21,9 +21,8 @@ last_update_note: "AudioCraft repo last pushed Mar 2026 (GitHub); MusicGen weigh
 added: 2026-12-07
 differentiators:
   - text: "Generates short instrumental clips from text, and can follow a melody you give it."
-    vs: &peers [ace-step, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, rave, spleeter, stable-audio-open, yue]
   - text: "Model weights are non-commercial only."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Generates music from a text prompt, optionally steered by a hummed or played melody."
@@ -99,21 +98,3 @@ used_by_note: "None found."
 
 ## Summary
 Meta's open text-to-music model, part of the AudioCraft research library. Type a description (genre, mood, instruments) and it generates a short instrumental clip; it can also follow a melody you provide. The code is MIT but the model weights are non-commercial only, so it suits experiments and research rather than releases.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-to-music → suggest: new
-
-## Missing / to check
-- Licence read from the AudioCraft README (7 Dec 2026): "The models weights in this repository are released under the CC-BY-NC 4.0 license". Hugging Face cards tag cc-by-nc-4.0.
-- TechCrunch blocks automated fetches; title and date from search results.
-- Training data: Meta says 20,000 hours of licensed music (MusicTech). Not repeated on the page.
-- Images: a screenshot of the official Hugging Face demo (facebook/MusicGen).
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; listed in the taxonomy sample for this shelf.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 screenshot of the official demo Space added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

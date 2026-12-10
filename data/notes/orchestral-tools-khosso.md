@@ -1,0 +1,20 @@
+# Khosso: curator notes
+
+For data/listings/orchestral-tools-khosso.md. Never shown on the site.
+
+## Pending keywords
+- organic → suggest: new (close to realistic/warm, not in the Feels list)
+
+## Missing / to check
+- US price not seen; €49 incl. VAT from the product page's structured data.
+- Intro price €29 and June 2022 launch from a KVR news item seen in search only (host blocked). Medium confidence on the date.
+- Instrument list: the page gives counts (6 single instruments) but the full list of six wasn't captured beyond balafon, dholak, gamelan, prepared drums and cymbals.
+- Image: the product page's own images are studio photos, so the interface image is a frame from the official walkthrough video.
+- Judgement call: filed under Real instruments / Percussion rather than Hybrid, since most patches are sampled acoustic instruments; the processed patches would also fit Hybrid.
+- Judgement call: instrument [mallets, percussion] — the balafon and gamelan are mallet instruments, the dholak and drums percussion.
+- Mentions: none read; KVR and other news seen only in search.
+- Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 15A); filed under Real instruments / Percussion: Orchestral Tools sells it as "natural distorted percussion" sampled from acoustic instruments. Facts from orchestraltools.com/khosso; demos checked with YouTube oEmbed; 1 official video-frame image.
+- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

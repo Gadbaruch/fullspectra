@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synchron Power Drums"
 slug: vienna-symphonic-library-synchron-power-drums
 developer: Vienna Symphonic Library
-developer_note: "Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna"
 category: instruments/drums-percussion/drum-kits
 platforms: [macOS, Windows]
 platforms_note: "Runs in VSL's free Synchron Player (AU/VST/VST3/AAX host) · Windows 10 or macOS 12 or later, 16 GB RAM, SSD · iLok account (iLok 2/3 key or iLok Cloud) · Standard Library 31 GB, 153,072 samples; Full Library 42 GB, 181,773 samples with surround and 3D mics · NKS support for Komplete Kontrol and Maschine"
@@ -21,11 +20,8 @@ last_update_note: "VSL changelog: content compressed for much smaller installs (
 added: 2026-12-09
 differentiators:
   - text: "Three kits recorded together in a scoring-stage hall (a 1975 Sonor Acryl, a 2017 Tama Star, a 1972 Tama Superstar), playable at once in their stage positions or centred."
-    vs: &peers [bfd-3, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2, bfd-player, getgood-drums-modern-and-massive-2]
   - text: "Over 3,500 MIDI loops, many holding three complementary parts in one file, one for each kit, for multi-drummer grooves."
-    vs: *peers
   - text: "Runs in VSL's Synchron Player rather than a dedicated drum plug-in, and was recorded in the same hall as VSL's Synchron orchestral libraries."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Up to 10 velocities and 6 alternations per hit, played by drummer Mario Lackner and recorded with close, room and hall microphones."
@@ -80,35 +76,8 @@ mentions:
     title: "Vienna Symphonic Library releases Synchron Power Drums with intro offer"
     url: https://www.kvraudio.com/news/vienna-symphonic-library-releases-synchron-power-drums-with-intro-offer-43505
     note: "Launch news with the introductory prices."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://forum.vsl.co.at/
-      note: "Vienna Symphonic Library Forum"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@ViennaSymphonicLibrary
 used_by: []
 ---
 
 ## Summary
 A drum library from Vienna Symphonic Library with three complete acoustic kits recorded side by side in the large hall of Synchron Stage Vienna: a 1975 Sonor Acryl Champion Vintage, a 2017 Tama Star and a 1972 Tama Superstar, with Meinl cymbals. You play the kits alone or together, mix close, room, Decca tree and surround mics, and pick from natural to heavily processed mixer presets. Over 3,500 MIDI loops come with it. It plays in VSL's free Synchron Player and suits composers and producers who want big, roomy acoustic drums for film, rock and pop.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Release month: inferred from the introductory offer ending 5 Dec 2018 and the 17 Dec 2018 changelog fix; exact launch date not read.
-- When the loop count reached 3,500: VSL's video calls it a free library update; the changelog's 8 Oct 2019 loop addition is the likely date, not confirmed.
-- Per-drum tuning: SOS (2019) notes there is none; not re-checked against the current player.
-- KVR news title from search results; the page was not read.
-- Used by: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Drums & percussion › Drum kits (acoustic drum kits with grooves), not Real instruments › Percussion. Facts from VSL's page API for /products/synchron/power-drums (text, kit details, data sizes), the live product page (prices, 9 Dec 2026), VSL's changelog, the Sound On Sound review (June 2019) and YouTube oEmbed.
-- 2026-12-09 images added (official VSL walkthrough video frames) (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

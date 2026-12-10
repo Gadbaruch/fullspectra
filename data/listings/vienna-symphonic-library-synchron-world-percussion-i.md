@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synchron World Percussion I"
 slug: vienna-symphonic-library-synchron-world-percussion-i
 developer: Vienna Symphonic Library
-developer_note: "Vienna, Austria; orchestral sample libraries recorded on its own Synchron Stage Vienna"
 category: instruments/real-instruments/percussion
 instrument: [percussion]
 platforms: [macOS, Windows]
@@ -22,11 +21,8 @@ last_update_note: "Released 4 April 2024 with an introductory offer until 1 May 
 added: 2026-12-09
 differentiators:
   - text: "Covers three regional ensembles rather than an orchestral section: West Africa (djembes, sabar, talking drums), the Middle East (daf, darabuka, tombak) and Brazil (surdos, cuíca, pandeiro)."
-    vs: &peers [ample-percussion-cloudrum, eastwest-hollywood-fantasy-percussion, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Over 500 MIDI loops of traditional grooves played by Ibou Ba, Hamidreza Ojaghi and Luis Ribeiro, per instrument and for whole ensembles set up as Vienna Ensemble projects."
-    vs: *peers
   - text: "Its Standard Library is a 3 GB download with three close-mic options (condenser, tube, dynamic); the room and surround mics come only with the Full Library."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Hand-played instruments recorded with several strokes, rolls and velocity crossfades on Synchron Stage Vienna."
@@ -80,34 +76,8 @@ mentions:
     url: https://rekkerd.org/vienna-symphonic-library-releases-synchron-world-percussion/
     date: "2024-04"
     note: "Release news with the instrument regions, the MIDI loops and the introductory pricing."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://forum.vsl.co.at/
-      note: "Vienna Symphonic Library Forum"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@ViennaSymphonicLibrary
 used_by: []
 ---
 
 ## Summary
 A world percussion library from Vienna Symphonic Library with 29 instruments from three regions: West Africa (djembes, sabar and talking drums, doum doums, shekere), the Middle East (daf, daira, riq, darabuka, tombak, naghare) and Brazil (pandeiro, surdos, tamborim, cuíca, repinique, agogô). Each was played by a musician from that tradition on Synchron Stage Vienna, and they also recorded more than 500 traditional grooves as MIDI loops, per instrument and for whole ensembles. It plays in VSL's free Synchron Player and suits composers and producers who want hand percussion from these regions that blends with orchestral libraries recorded in a hall.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Last update: no changelog page for this library found on vsl.co.at (the Power Drums and World Winds changelogs exist); release month used.
-- Only two demos: both official VSL videos from the product page; no independent video review found in search.
-- US price: none on VSL's site; a reseller listed $257 / $399 (not used).
-- Used by: none found; product-page quotes are developer testimonials, not "used by".
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Percussion next to VSL's Synchron Percussion I–III. Facts from VSL's page API for /products/synchron/world-percussion and the manual page (text, screenshots), the live product page (prices, 9 Dec 2026), Sound On Sound and Rekkerd launch news (4 Apr 2024) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

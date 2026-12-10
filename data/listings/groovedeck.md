@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "GrooveDeck"
 slug: groovedeck
 developer: Wavefolder Technology
@@ -20,11 +20,8 @@ last_update_note: "Early Access since 15 Nov 2026; update adding an output volum
 added: 2026-12-09
 differentiators:
   - text: "Free and built to be played from a game controller, from the couch or a Steam Deck."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drambo, drumbit, fantasysynth, first-circuit, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Step sequencing with per-step velocity, probability and trig conditions, plus a piano roll for melodies and scene-based arrangement."
-    vs: *peers
   - text: "Still in Early Access, which its developers expect to last at least a year."
-    vs: *peers
 keywords:
   - k: hands-on
     why: "Every part, from step entry to the live Perform mode, runs from a gamepad."
@@ -77,18 +74,3 @@ used_by: []
 
 ## Summary
 A free beat machine for game controllers, inspired by hardware grooveboxes. It has drum machine, synth and sampler instruments, a step sequencer with per-step velocity, probability and trig conditions, a piano roll for melodic parts, modulation and effects, and a Perform mode for live control; scenes are arranged into whole tracks. It's for anyone who wants to make beats from the couch or on a Steam Deck without a mouse.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Early Access: features may change; recheck in a few months.
-- No developer website with product information (wavefoldertechnology.com shows only the company name); Steam is the `url`.
-- No YouTube videos or press mentions found (Steam trailer is hosted on Steam). Reddit not checked.
-- Export: the screenshots show an Export button; formats not stated on Steam.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam tags it Simulation/Indie, but it's a music tool: the developer calls it "a free, early access beat machine" with drum machines, synths, samplers and step sequencers, so it's filed under Grooveboxes. Facts from the Steam API, store page and Steam news.

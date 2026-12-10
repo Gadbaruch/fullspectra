@@ -1,0 +1,22 @@
+# MACE: curator notes
+
+For data/listings/tensorpunk-mace.md. Never shown on the site.
+
+## Pending keywords
+- text-to-audio / diffusion → suggest: new (method; covered by the ai tag)
+
+## Missing / to check
+- Research limits: tensorpunk.com MACE, VAELIS, updates and FAQ pages read on 2026-12-09; Tensorpunk's YouTube channel feed for dates.
+- First release: the earliest videos (Richard Devine, 1 Oct 2022; Tensorpunk, 8 Oct 2022) show it already out; exact launch month not confirmed.
+- 1.3.0 and 1.3.1 release dates not shown; last_update set from the first text-to-audio demo (Oct 2025), confidence low.
+- No outlet coverage found; KVR (product page and a user review thread) blocked from this session.
+- Richard Devine's video tests MACE on his own channel; that's a demo, not a sourced use on a release, so it isn't listed under "used by".
+- Discord: none linked from tensorpunk.com.
+- Reddit not searchable from this session.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "Generative Diffusion Sampler" and "our first generative instrument". Tagged ai.
+- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

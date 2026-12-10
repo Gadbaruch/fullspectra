@@ -1,0 +1,22 @@
+# Cardinal: curator notes
+
+For data/listings/cardinal.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching next to VCV Rack. The site calls it a "virtual modular synthesizer plugin", so Instruments › Synths › Modular synths is the alternative.
+- Platforms: FreeBSD too (not a filter value). VST2 also offered (not a filter value).
+- Only a KVR product page found as a mention; no reviews from the main outlets turned up (searched musicradar, SOS, musictech, gearnews, synthtopia, CDM, rekkerd, BPB).
+- No official YouTube channel; the site's YouTube link points to Venus Theory's video.
+- Used by: none found (searched SOS, MusicRadar, MusicTech, Attack, CDM).
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: VCV Rack-based patching environment ("A fully free and self-contained modular synthesizer based on the popular VCV Rack", cardinal.kx.studio)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

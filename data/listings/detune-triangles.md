@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Triangles"
 slug: detune-triangles
 developer: "DETUNE Ltd."
@@ -29,13 +29,9 @@ keywords:
     why: "Coloured triangles and small balls on a dark field are the whole interface."
 differentiators:
   - text: "Notes are placed in space rather than time: balls bounce off triangles you arrange on a large field, and every hit plays a sound."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Position shapes the sound: left and right set the stereo pan, and distance or zooming out adds reverb and filtering."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Import up to eight of your own WAV samples, with scale and key selection to keep it in harmony."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
   - text: "Sold both on Steam (Windows, Mac) and on the App Store (iPhone, iPad)."
-    vs: [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, danielx-paint-composer, detilium-resonance, dvdrum, goat-choir, groove-pizza, honeyeatbees-musical-instrument-simulator, interval-studios-thicket-classic, kord, mix-universe, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, part-time-monkey-ballad, patatap, petaporon, picosynth, pucks-music-painter, sound-blocks, typatone, waporware-modular, wejam, wonktone, woodrow-the-old-piano, yatatoy-loopimal]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -95,15 +91,3 @@ used_by: []
 
 ## Summary
 A sound toy where you place triangles on a large canvas and launch balls that bounce off them, each collision playing a note. Different ball types have different sounds, you can import your own WAV samples, and a scale and key setting keeps it in harmony; the stereo position and reverb follow where things sit on the canvas. It's for anyone who wants to build a self-playing, relaxing soundscape by drawing rather than sequencing.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- A release summary (search result) says DETUNE is led by Nobuyoshi Sano and the app was built solo with an AI assistant; not verified, not used.
-- AppBank mention from search results (not read); it gives JPY prices (Steam ¥1,350, iOS ¥1,500).
-- Toys test: a self-playing piece; alternative shelf Generative pieces.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: DETUNE calls it 'a creative sound toy'. Facts from the Steam API and news, detune.co.jp, the US App Store page, YouTube oEmbed and search results.

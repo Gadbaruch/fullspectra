@@ -1,0 +1,22 @@
+# LOOPIMAL: curator notes
+
+For data/listings/yatatoy-loopimal.md. Never shown on the site.
+
+## Pending keywords
+- kids → suggest: educational
+- animation → suggest: visual
+
+## Missing / to check
+- No update since 1.1.0 (Feb 2016); App Store copyright line reads 2025 and it is still sold. AppFollow (search result) showed "last update 24 Mar 2026", which conflicts with the App Store version history; kept the App Store date.
+- Images: only App Store screenshots are available; yatatoy.com has no product screenshots on its home page. Screenshots show the iPhone layout.
+- Mentions come from search results (pages not opened); Motionographer is the only one with a date seen.
+- "Several animals loop together" is from reviewer descriptions (six animals, multitrack); check against the app.
+- Famous use: none found. Reddit not searchable from this session.
+
+## History
+- 2026-12-08 created and published by agent (batch 7, thin shelves); filed under Musical toys: YATATOY calls it a "building kit of handcrafted animations and sounds" for kids, with "no goal"
+- 2026-12-08 differentiators re-checked against new shelf peers (paintiano) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `interval-studios-thicket-classic` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (petaporon, pucks-music-painter, goat-choir, wonktone, nanotone-synth, waporware-modular, kord); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

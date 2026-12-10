@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MangledVerb"
 slug: eventide-mangledverb
 developer: Eventide
@@ -22,13 +22,10 @@ last_update_note: "Desktop installers are at version 2.10.8 (undated on Eventide
 added: 2026-12-08
 differentiators:
   - text: "A pre-delay feeds a stereo reverb that runs into a distortion stage, with drive going from soft clipping to overdrive; the algorithm first ran in Eventide's Eclipse rack and H9 pedal."
-    vs: &peers [arturia-rev-intensity, arturia-rev-spring-636, arturia-rev-plate-140, arturia-rev-ocean, baby-audio-crystalline, brainworx-bx-aura, arturia-rev-lx-24, brainworx-bx-rooms, fabfilter-pro-r, native-instruments-rc-48, native-instruments-raum, native-instruments-rc-24, polyverse-comet, soundtoys-superplate, spitfire-audio-air-studios-reverb, soundtoys-spaceblender, u-he-protoverb, unfiltered-audio-tails, valhalla-futureverb, valhalla-room, waves-abbey-road-reverb-plates, waves-atlas-reverb, unfiltered-audio-silo, valhalla-plate, valhalla-supermassive, u-he-twangstrom, valhalla-shimmer, valhalla-vintageverb, waves-abbey-road-chambers, waves-ir360-convolution-reverb, waves-ir-live-convolution-reverb, waves-h-reverb-hybrid-reverb, waves-manny-marroquin-reverb, waves-ir1-convolution-reverb, waves-magma-springs, waves-ir-l-convolution-reverb, waves-renaissance-reverb, waves-trueverb, waves-oneknob-wetter, eventide-blackhole, rob-papen-rp-verb-2, eventide-shimmerverb, eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox, antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace, auburn-sounds-selene, audimancy-church]
   - text: "A Ribbon control sweeps between two settings of any knobs, playable from MIDI or automation, and HotSwitch jumps to a second stored setting."
-    vs: *peers
   - text: "Wobble detunes the tail, and Mix Lock keeps the wet/dry mix fixed while browsing presets."
-    vs: *peers
   - text: "Also sold as an iPhone and iPad app that runs standalone or as an AUv3."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: gritty
     why: "The reverb runs into a distortion stage, from soft clipping to overdrive."
@@ -156,27 +153,3 @@ used_by:
 
 ## Summary
 A reverb that feeds into distortion: a pre-delay drives a stereo reverb, which then runs through a drive stage that goes from soft clipping to overdrive, with three-band EQ and a Wobble control that detunes the tail. A Ribbon morphs between two settings and HotSwitch jumps to a second one, both playable from MIDI. Ported from Eventide's H9 pedal, it suits producers and guitarists who want anything from a plain reverb to dirty, distorted spaces on drums, synths and guitars.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- haunted (Eventide's own video title "Haunted Reverb") → suggest: dark or spacey
-- distorted → suggest: gritty
-
-## Missing / to check
-- Used by: Ronit Kirchman's use comes from an Eventide press release published on Mix's "The Wire" newswire, so it is developer-sourced. Eventide's product page also lists "Artists Using MangledVerb" (Dälek, Serge Bulat, Stewart Cararas, Billy Ray Cyrus, Joe Perry, Simple Plan) with no context; they aren't listed, since they may use the H9 pedal algorithm rather than the plug-in. No Sound On Sound Inside Track or similar mention found.
-- last_update: desktop version 2.10.8 is undated on Eventide's downloads page; "2024-03" is the iOS app's latest dated release.
-- Price: $99 is the list price on Eventide's page (on sale at $49.50 when read). Launch price was $49 intro / $79 (2017–18); 2019 news gave $29–30 desktop and $14.99 iOS, so list prices have changed over time. No euro price shown. iOS $7.99 read on the US App Store.
-- Differentiators: distortion alone isn't unique on the Reverb shelf (bx_aura, Twangstrom, Manny Marroquin Reverb, Comet have drive/saturation); the reverb-into-distortion order and H9 origin are stated as the trait, with no "only" claim.
-- Plugin Boutique and other retailers not checked for list price.
-- Reddit, Instagram and TikTok not checked. Note: Audio Damage once sold an unrelated plug-in called "Mangleverb"; don't confuse the two.
-- Eventide's product page says it is ported from the H9 Harmonizer; the Eclipse origin is from Sound On Sound's review and later news, not Eventide's current page. Not tagged `emulation`: it is Eventide's own algorithm, not a model of a circuit.
-
-## History
-- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Reverb: Eventide's page calls it "a unique effect combining reverb and distortion" (tagline "Lush Reverb, Ripping Distortion"), its signal path is reverb first then distortion, and Plugin Boutique sells it under Effects / Reverb.
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-blackhole); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-rp-verb-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-shimmerverb); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-temperance-pro, eventide-tverb, sinevibes-hollow, sinevibes-luminance, zynaptiq-adaptiverb, relab-lx480-essentials, audiothing-fog-convolver-2, izotope-equinox); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Preparation 2"
 slug: physical-audio-preparation-2
 developer: Physical Audio
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [experimental]
 differentiators:
   - text: "Models two strings that collide with a rattle and a dynamic fret, the way a prepared piano's objects do."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, anukari, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Strings can be plucked, bowed (force on pitch bend, position on mod wheel) or excited by side-chained audio."
-    vs: *peers
   - text: "Comes from Edinburgh University research on collision modelling; supports MPE and MTS-ESP microtuning."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Prepared-string sounds no real instrument makes."
@@ -88,20 +86,3 @@ used_by: []
 
 ## Summary
 A physical modelling instrument of 'prepared' strings, from a team that grew out of Edinburgh University's sound synthesis research. Each voice is two strings joined by a rattle that transfers collisions, over a fret they can hit. Strings are plucked, bowed or driven by audio, then shaped by an effects chain. Sounds range from plausible instruments to clanging experimental textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Gearnews article date (version 1) not read; filled as unknown.
-- USD list price from Synthtopia's launch note ($99 regular).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Physical modelling: a modelled prepared-string instrument.
-- 2026-12-08 differentiators re-checked against new shelf peers (aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

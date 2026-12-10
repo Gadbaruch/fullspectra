@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DDSP-VST"
 slug: magenta-ddsp-vst
 developer: Google (Magenta team)
@@ -22,11 +22,9 @@ last_update_note: "Released 8 Jun 2022 (Magenta blog); KVR lists version 1.1.0 (
 added: 2026-12-08
 differentiators:
   - text: Small neural models turn the pitch and loudness of MIDI notes or incoming audio into an instrument's timbre, as a synth and as an effect.
-    vs: &ex [alexander-zolotov-virtual-ans-3, audiothing-noises, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: Free and open source under the Apache 2.0 licence, from Google's Magenta research team; the code was archived in October 2024.
-    vs: *ex
   - text: You can train your own model from a few minutes of audio with a free web trainer and load it in the plug-in.
-    vs: *ex
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Neural audio synthesis that turns one sound into another instrument."
@@ -99,29 +97,3 @@ used_by: []
 
 ## Summary
 A free neural synthesizer and audio effect from Google's Magenta team, built on its DDSP research. DDSP Synth plays a trained instrument model from MIDI, and DDSP Effect follows the pitch and loudness of incoming audio (a voice, a guitar) and re-renders it as that instrument; tone controls push the result towards realism or towards strange timbres. You can train your own models with a free web trainer. It suits producers and sound designers curious about neural audio.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Maintenance: the GitHub repository was archived on 9 Oct 2024 (search results); downloads go through g.co short links to GitHub releases, which were not checked from this session (github.com blocked). Reality confidence set to medium for that reason.
-- Latest version 1.1.0 per KVR (search result); release date of 1.1.0 not read.
-- Licence of the pretrained models shipped with the plug-in not stated separately from the code licence.
-- Code signing / notarisation of the macOS build not checked.
-- Linux Magazine mention: title and issue from search results; not read.
-- The ADC talk is by the developers but posted by the conference, so marked not official. No video on a Magenta channel found.
-- Used by: none found.
-- Rule 5 side effect: Triple Cheese's "The only free instrument here" no longer holds with this free listing on the shelf; reworded minimally (see Triple Cheese History).
-
-## History
-- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Instruments › Experimental (a playable AI instrument, not a raw model): page says "Neural Synthesis in your DAW". Tagged [ai, open-source]. Facts from magenta.tensorflow.org (product page and launch blog), the repository README and LICENSE (raw.githubusercontent.com), search results (archive date, version) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `neutone-morpho` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (audiothing-noises) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `alexander-zolotov-virtual-ans-3` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tensorpunk-mace, tensorpunk-vaelis); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

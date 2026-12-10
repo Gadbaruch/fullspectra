@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MACE"
 slug: tensorpunk-mace
 developer: Tensorpunk
@@ -27,11 +27,8 @@ keywords:
     why: "Generates one-shots and loops up to 11 seconds, synced to the host tempo with a beat grid for setting loop points."
 differentiators:
   - text: "Generates new one-shots and loops from typed prompts with Stable Audio Open, running locally on your GPU inside the DAW."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-vaelis, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "A 16-cell grid where each cell generates, plays and can be locked or regenerated on its own, then dragged onto the DAW timeline."
-    vs: *peers
   - text: "Needs a capable machine: 16 GB of RAM at least, and Apple Silicon on Mac; a CPU-only fallback works slowly."
-    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -87,41 +84,8 @@ demos:
     official: false
 mentions: []
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: Instagram
-      url: https://www.instagram.com/tensorpunk/
-    - label: YouTube
-      url: https://www.youtube.com/channel/UCdFT5AKkZVPeBSSwZDiCOgg
   sentiment: "A KVR forum review of 1.3.0 (seen in search results) found it fast and fun for drum kits but not yet mature: results can drift from the prompt and loading is slow."
 ---
 
 ## Summary
 A generative sampler plugin. You describe a sound in words, set format, length, tempo and key, and a Stable Audio Open diffusion model generates it on your own GPU, with no cloud or account after activation; the results fill a 16-cell grid you can trigger from MIDI, lock, regenerate or drag into your project. Older "Fixed Models" make quick one-shots on lighter machines. It's for producers who want a source of new drum hits, loops and textures.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-to-audio / diffusion → suggest: new (method; covered by the ai tag)
-
-## Missing / to check
-- Research limits: tensorpunk.com MACE, VAELIS, updates and FAQ pages read on 2026-12-09; Tensorpunk's YouTube channel feed for dates.
-- First release: the earliest videos (Richard Devine, 1 Oct 2022; Tensorpunk, 8 Oct 2022) show it already out; exact launch month not confirmed.
-- 1.3.0 and 1.3.1 release dates not shown; last_update set from the first text-to-audio demo (Oct 2025), confidence low.
-- No outlet coverage found; KVR (product page and a user review thread) blocked from this session.
-- Richard Devine's video tests MACE on his own channel; that's a demo, not a sourced use on a release, so it isn't listed under "used by".
-- Discord: none linked from tensorpunk.com.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "Generative Diffusion Sampler" and "our first generative instrument". Tagged ai.
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

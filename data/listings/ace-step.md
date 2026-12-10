@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: ACE-Step 1.5
 slug: ace-step
 developer: ACE Studio and StepFun
@@ -21,9 +21,8 @@ last_update_note: "v0.1.8 (GitHub release, May 2026); XL models Apr 2026; reposi
 added: 2026-12-07
 differentiators:
   - text: "Renders a full song with vocals in seconds on modest GPUs or Apple Silicon."
-    vs: &peers [audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue]
   - text: "Train a small LoRA on your own songs; MIT licensed."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Full songs with vocals from a style prompt and lyrics."
@@ -78,23 +77,3 @@ used_by_note: "None found."
 
 ## Summary
 An open-source song-generation model you can run on your own computer. Give it a style description and lyrics and it renders a complete song with vocals in seconds, on modest GPUs or Apple Silicon. You can also train a small LoRA on a few of your own songs to steer its style. Released under the permissive MIT licence.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-to-music → suggest: new
-
-## Missing / to check
-- Licence: Hugging Face card tags MIT and says "License: MIT" (read 7 Dec 2026); GitHub repo MIT. The model card says it was trained on "professionally licensed music tracks" plus other data; not verified further.
-- Developer: StepFun and ACE Studio from the README logo row and the v1 project; check the exact credit line.
-- Overlap: ACE Studio (the DAW) may deserve its own listing in Workstations; ACE Music hosted service is out of scope for Code.
-- No press found by search. The 1SihhqPR0S8 demo covers ACE-Step v1.
-- Formats: "Standalone" for the portable Gradio app; Gad may prefer Library only.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under AI music models; the repo calls it "a highly efficient open-source music foundation model".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer `heartmula` (batch 13b): still hold, `vs` updated (Claude).

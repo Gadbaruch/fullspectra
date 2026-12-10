@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SoundSource"
 slug: rogue-amoeba-soundsource
 developer: Rogue Amoeba
@@ -27,13 +27,10 @@ keywords:
     why: "One compact panel: system devices on top, the apps playing sound below, each with a slider, output menu and FX."
 differentiators:
   - text: "Sets volume, output device and effects per app from the Mac menu bar, without creating virtual devices or cables."
-    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Streams any single app's audio to one or more AirPlay devices, such as HomePods, Apple TVs and Sonos speakers, in sync."
-    vs: *peers
   - text: "Adds a 10-band EQ, Audio Unit plugins and effects such as Magic Boost to any app or to the whole system output."
-    vs: *peers
   - text: "Makes the Mac's volume keys work on HDMI and DisplayPort outputs that don't support them."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -103,13 +100,6 @@ mentions:
     url: https://www.production-expert.com/production-expert-1/rogue-amoeba-soundsource-software-product-of-2020
     note: "Named among the site's software products of 2020 (seen in search results)."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: Blog
       url: https://weblog.rogueamoeba.com/
@@ -131,25 +121,3 @@ used_by: []
 
 ## Summary
 A Mac menu bar utility for controlling audio per app. You can set each app's volume, send it to a different output (speakers, headphones, an interface or AirPlay devices), and add EQ, built-in effects or Audio Unit plugins to one app or to everything. It also gives quick access to input, output and sample-rate settings. It suits Mac musicians and anyone juggling a DAW, calls and media who wants each app's sound to go where they choose.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- per-app volume / audio control → function, not a Feel
-
-## Missing / to check
-- Shelf: SoundSource redirects individual apps to outputs and AirPlay, which fits Routing; it also overlaps with system audio control. Loopback and Audio Hijack (same developer) are on the same shelf.
-- Trial limitations aren't spelled out on the product page ("limitations are applied").
-- Mentions: Daring Fireball and Production Expert pages weren't opened; notes from search results. Six Colors and MacStories pieces found were sponsored posts, so not listed.
-- Community: no forum or Discord; official channels taken from the Loopback listing (same company, checked 7 Dec 2026) plus the company YouTube channel seen in oEmbed.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Routing: Rogue Amoeba lists "per-app output redirection" ("route music from one app to your best speakers") among its fundamental features. Facts from rogueamoeba.com/soundsource/, buy.php and the SoundSource release notes; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

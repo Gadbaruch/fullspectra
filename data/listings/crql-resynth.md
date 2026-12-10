@@ -1,12 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RESYNTH"
 slug: crql-resynth
 developer: CRQL
 developer_note: "Two-person plugin team: Ewan Bristow (DSP) and Will (plugin core and backend); also makes ANINA, UZU, CRUMPETS and LOCD"
 category: effects/spectral-granular
 platforms: [macOS, Windows, Linux]
-platforms_note: "64-bit VST3 and CLAP on Windows and Linux, plus AU on macOS · Apple Silicon supported; Intel Macs up to macOS 15 · Linux needs glibc 2.34 or newer"
 formats: [VST3, AU, CLAP]
 price_usd: 44
 price_model: paid
@@ -29,11 +28,8 @@ keywords:
     why: "Exposes the resynthesis itself: wavetable choice, partial shifting and transposition, phase-locking (LOCD) and smoothing, per mid and side."
 differentiators:
   - text: "An additive resynthesis effect: it rebuilds the input with up to 1024 wavetable oscillators, and you can load your own wavetable for them to use."
-    vs: &peers [arturia-efx-fragments, baby-audio-hyperwarp, crql-locd, minimal-audio-lucid, output-portal, paulxstretch, soundtoys-crystallizer, unfiltered-audio-specops, waves-x-click, waves-x-crackle, waves-x-noise, waves-z-noise, zplane-peel, bleass-granulizer, imaginando-grfx, daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate]
   - text: "Replaces a dry/wet knob with an XY pad that morphs between the signal's cepstral envelope and its phase information."
-    vs: *peers
   - text: "Runs on Linux as VST3 and CLAP as well as on Mac and Windows, with a 7-day trial and a £33 price."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -80,43 +76,7 @@ demos:
     source: "whytevamp (YouTube)"
     official: false
 mentions: []
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.com/invite/XHTRyUkj3G
-      note: "CRQL server, linked from crql.works"
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://youtube.com/@ewanbristow
-    - label: Instagram
-      url: https://instagram.com/circlecrql
-    - label: Bluesky
-      url: https://bsky.app/profile/crql.works
 ---
 
 ## Summary
 An additive resynthesis effect plugin. It analyses incoming audio and rebuilds it with a bank of up to 1024 wavetable oscillators, so a guitar, piano or drum loop can come back as a synth-like version of itself; an XY pad morphs between cepstral and phase information, and extra effects shift, transpose, phase-lock and smooth the partials. It's for sound designers and producers who want to turn recorded instruments into new tones.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- resynthesis / additive → suggest: new (method, probably not a Feel)
-
-## Missing / to check
-- Research limits: crql.works product, downloads, help, policies and about pages read on 2026-12-09; CRQL's YouTube channel feed read for dates.
-- Mentions: no outlet coverage found yet (released mid-November 2026); KVR blocked from this session.
-- Release date of 1.0.1 not shown; last_update set to the launch month.
-- No Reddit search possible from this session.
-- Famous use: none found (searches on Sound On Sound, MusicRadar, MusicTech found nothing for this product).
-- Not to be confused with Tim Hox's "Resynth" (Patreon, not checked) or other products called ReSynth.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Spectral & granular: CRQL calls it "an additive resynthesis EFFECT" that "re-constructs input audio with a wavetable-powered oscillator bank". Image is a frame from the official product video on crql.works.
-- 2026-12-09 differentiators re-checked against new shelf peer `bleass-granulizer` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

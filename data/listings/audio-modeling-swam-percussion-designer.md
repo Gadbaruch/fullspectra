@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SWAM Percussion Designer"
 slug: audio-modeling-swam-percussion-designer
 developer: Audio Modeling
@@ -21,13 +21,10 @@ last_update_note: "Launched 30 Nov 2026 (Audio Modeling blog); the preset browse
 added: 2026-12-07
 differentiators:
   - text: "A percussion synth from the makers of the SWAM instruments: an exciter strikes tuned modal filters and a resonator network (Vibrational Modeling)."
-    vs: &peers [baby-audio-atoms, rhizomatic-plasmonic, horror-engine, anukari, physical-audio-preparation-2, physical-audio-tetrad, crodr, korg-prophecy, cardamomflower-koipond, expressive-e-noisy-2, aas-string-studio-vs-3, tabs-labs-sculptor, aas-chromaphone-3, punk-labs-onetrick-chonk, madrona-labs-kaivo, soule-dsp-resonarium, expressive-e-imagine]
   - text: "New strikes interact with a body that is still ringing, so rolls, flams and buzzes build up as they do on a real drum."
-    vs: *peers
   - text: "Seven macros and MIDI CC reshape the instrument's materials and body while you play."
-    vs: *peers
   - text: "Early-adopter price of $/€149 until 6 Apr 2027, then $/€249, with a 15-day free trial."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Audio Modeling pitches it as reaching from realistic percussion to sounds that can't exist physically."
@@ -76,40 +73,8 @@ mentions:
     title: "Audio Modeling releases SWAM Percussion Designer"
     url: https://thebeatcommunity.com/?p=111066
     note: "Launch news: modal synthesis instead of samples, macros and CC for live reshaping, intro price $149 rising to $249."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://community.audiomodeling.com/
-      note: "Audio Modeling Community forum (same as the other SWAM listings)"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/audiomodeling
-    - label: "Instagram"
-      url: https://www.instagram.com/audiomodeling
-    - label: "Facebook"
-      url: https://www.facebook.com/audiomodeling
-    - label: "X"
-      url: https://twitter.com/audiomodeling
 used_by: []
 ---
 
 ## Summary
 A percussion synthesizer from the makers of the SWAM instruments. Instead of samples, an exciter strikes tuned modal filters and a network of resonators, so one engine can be a snare, a marimba-like bar, a metal plate or something that couldn't exist. Hits keep ringing into each other, which makes rolls and flams sound natural. It suits sound designers and producers who want playable, reshapeable percussion rather than a drum library.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- percussive → not on the Feels list (same suggestion as Chromaphone 3)
-
-## Missing / to check
-- Filed under Physical modelling, not Real instruments › Percussion: Audio Modeling's page says it is "a modal synthesis instrument", not "a realism-first SWAM instrument", and not "a collection of separate instruments". Drum synths would also fit ("percussion synthesizer"); Physical modelling matches the developer's own architecture description and sits next to Chromaphone 3.
-- Windows formats: the spec block lists "Standalone, VST3, AAX" (AU is Mac only); the Windows version requirement isn't given on the page.
-- Only one demo: launched a week ago; recheck for independent demos and reviews.
-- Mention title and date come from a search result; thebeatcommunity.com and kvraudio.com (Cloudflare challenge) weren't read directly.
-- Release notes (kb.audiomodeling.com) not reachable from this session.
-- No iOS version found.
-
-## History
-- 2026-12-07 created and published by agent, requested by Gad; filed under Physical modelling: product page calls it "an innovative percussion synthesizer powered by Audio Modeling's Vibrational Modeling technology" and "a modal synthesis instrument", not a realism-first SWAM instrument. Facts from audiomodeling.com (product page and launch post), the YouTube demo page (early-adopter end date) and oEmbed.
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

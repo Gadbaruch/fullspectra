@@ -1,0 +1,28 @@
+# Massive XL: curator notes
+
+For data/listings/native-instruments-massive-xl.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Instruments feels set)
+
+## Missing / to check
+- Filed under Wavetable: NI calls it a wavetable synth; Massive X reviews agree.
+- First release is Massive X (June 2019, medium: KVR/MusicRadar launch news, month not opened); Massive XL itself launched 27 Oct 2026.
+- Launch prices differ across outlets ($99 or $149 introductory); $199 is the list price on NI's store.
+- Tagged ai: the Preset Generator uses an NI in-house model (MusicRadar). No dedicated review of XL found yet, only launch news.
+- Used-by: none found (launched Oct 2026). NI's 'Danja on Massive XL' video is NI-made artist content, not used here.
+- Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Native Instruments), requested by Gad
+- 2026-12-07 filed under instruments/synths/wavetable: NI description (wavetable synth, successor to Massive X)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 link check (Gad asked to check all listings for the BBC SO issue: free edition not findable from our main link). Re-checked the developer pages 8 Dec 2026: full page mentions the Player only in its FAQ; Player page: "The free version of our flagship synth". Main link moved to the free edition's page; the paid page kept as its own link.
+- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

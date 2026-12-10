@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Numerology"
 slug: five12-numerology
 developer: Five12
@@ -27,11 +27,8 @@ last_update_note: "4.4 listed on KVR on 13 May 2022 (search result); the officia
 added: 2026-12-09
 differentiators:
   - text: "A song is built from stacks of step sequencers (mono, poly, drum, matrix, arpeggiator and chord) that each drive a hosted AU synth."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Sequencers have Generate and Evolve controls that write a new pattern or mutate the current one while it plays."
-    vs: *peers
   - text: "Also runs inside Logic as an AU MIDI effect, so its sequencers can play Logic's own instruments."
-    vs: *peers
 keywords:
   - k: modular
     why: "Five12 calls it 'modular but structured': sequencer, modulator, CV and audio modules are patched together in stacks."
@@ -124,26 +121,3 @@ used_by: []
 
 ## Summary
 A Mac music environment built around step sequencers. You stack sequencer modules (mono and poly note, drum, matrix, arpeggiator and chord sequencers), point each stack at a hosted AU synth or sampler, then add LFOs, envelopes, CV modules and audio effects, and mix it all in its own mixer. Generate and Evolve buttons write or mutate patterns on the fly, and grid controllers such as Launchpad can play the sequencers. It suits electronic musicians who like modular-style patching but want a structured, song-oriented workspace; it can also run inside Logic as a MIDI effect.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- step-sequencer (not in the Feels list)
-
-## Missing / to check
-- First release year: 2008 is from search results (Synthtopia coverage of an early version); not confirmed on the official site.
-- Date of the current build (4.4 build 228; the home page says 223) not shown.
-- Numerology 5 is "in progress" with no date.
-- VST2 plug-in mode isn't an allowed format value; formats list Standalone and AU (AU MIDI effect in Logic).
-- Which features are Pro-only: only partly listed (OSC, multiple outputs, delay compensation).
-- Rekkerd and Synthtopia coverage seen in search but not confirmed; not used.
-- No sourced famous use found.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Workstations › New & experimental: Five12 describes it as "a Step Sequencer… many step sequencers… modular but structured", between a DAW and a modular environment. Facts from five12.com (product page, prices, requirements), search results (KVR, CDM, MusicRadar) and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

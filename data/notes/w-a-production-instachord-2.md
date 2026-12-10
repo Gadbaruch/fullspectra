@@ -1,0 +1,22 @@
+# InstaChord 2: curator notes
+
+For data/listings/w-a-production-instachord-2.md. Never shown on the site.
+
+## Pending keywords
+- humanized → not on the Feels list
+
+## Missing / to check
+- AI tag not set: the page labels the generator "AI Generation" but describes it as "complex algorithms and a touch of randomization" adapted from InstaComposer; no machine learning is described.
+- Images: product-page images are on cdn.space.fast.waproduction.com, blocked in this session; used a cropped official video thumbnail instead.
+- Euro price not seen.
+- Mentions: from search results; outlets not read directly. No press review found.
+- Famous use: none found.
+
+## History
+- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › MIDI tools: the product page calls it a "chord creator and mini-sequencer" and "MIDI Processor". Facts from waproduction.com (product page incl. update log and requirements), search results (KVR, Rekkerd) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

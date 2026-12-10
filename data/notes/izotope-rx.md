@@ -1,0 +1,20 @@
+# iZotope RX 12: curator notes
+
+For data/listings/izotope-rx.md. Never shown on the site.
+
+## Pending keywords
+- audio repair / restoration → function, not a Feel
+- stem separation → function, not a Feel
+
+## Missing / to check
+- First release: RX 1 dated 2007 by a Tape Op interview and 2008 by Sound On Sound; medium confidence.
+- Elements: the product page lists six plugins; whether Elements still includes the standalone Audio Editor wasn't clear (one line mentions an Audio Editor mode). Check the version comparison table.
+- Community: no official forum or Discord checked.
+- Other launch coverage (MusicRadar, Mix, Rekkerd, Magnetic) seen only in search results.
+- Judgement call: the Mark Mangini quote on iZotope's page is a developer testimonial and was not used as "used by".
+- Reddit not searchable from this session.
+
+## History
+- 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: the core product is a standalone Audio Editor with a spectrogram. Facts from izotope.com (RX Elements, Standard and Advanced pages, what's new, release notes) and Sound On Sound (RX12 review; Inside Track and Jacob Collier articles for used_by); demos checked with YouTube oEmbed; 2 official images.
+- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

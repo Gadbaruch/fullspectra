@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "SpectraLayers"
 slug: steinberg-spectralayers
 developer: Steinberg
@@ -20,11 +20,9 @@ last_update_note: "SpectraLayers 13 released 1 July 2026; maintenance updates up
 added: 2026-12-07
 differentiators:
   - text: "A spectral editor: sound is drawn as a picture you can select, cut and move by hand, as well as unmix with AI."
-    vs: &peers [acon-digital-remix, algoriddim-neural-mix-pro, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, izotope-photon, lalal-ai, moises, ultimate-vocal-remover, zplane-peel-stems]
   - text: "Repairs noise, clicks, hum and bleed, and opens inside Cubase, Nuendo and other ARA 2 hosts, including on Windows on Arm."
-    vs: *peers
   - text: "Sold in editions from Elements ($89.99) to Pro ($359.99) from one installer; only Pro has every unmix module."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Sound is shown and edited as a picture on a spectrogram, and you select and move parts of it by eye."
@@ -138,23 +136,3 @@ used_by_note: "All three are developer testimonials, not independent sources."
 
 ## Summary
 A spectral audio editor that shows sound as a picture you can select, cut and move, now built around AI tools that split a finished mix into stems, separate overlapping voices or isolate one instrument. It does repair work too, such as noise, clicks, hum and bleed, and opens inside Cubase, Nuendo and other ARA hosts. It suits remixers, post-production editors and anyone who needs to pull a part out of a recording; Elements covers the basics, Pro has every unmix module.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- unmix / stem separation → function, not a Feel
-- repair / restoration → function, not a Feel
-
-## Missing / to check
-- Images: none. The product images are served from ocl-steinberg-live.steinberg.net, which this session can't reach (proxy refused). Add 1–2 interface images from that host (e.g. "SpectraLayers Pro 13 - Key Image", asset 993263) once it's allowed.
-- Prices: Steinberg's shop data loads by JavaScript; $89.99 / $359.99 come from search results quoting Steinberg pages and Plugin Boutique. Check on steinberg.net.
-- Last update: release notes list 13.0.10 to 13.0.40 without dates; set to year only.
-- First release: July 2012 (Sony SpectraLayers Pro) from Wikipedia via search results; ownership went Sony → Magix (Pro 4, Dec 2016) → Steinberg (Pro 6, July 2019) per secondary sources.
-- Formats: standalone app plus an ARA 2 extension; no format value for "ARA", so only Standalone is set. Check whether it also runs as a VST 3 ARA plug-in in non-Steinberg hosts.
-- industry_use: set to "used by notable artists" from three testimonials on Steinberg's own page (Dane A. Davis, Steve Morse, Dustin Harris); no independent source (Sound On Sound Inside Track etc.) found. Judgement call.
-- Community: Steinberg forum (forums.steinberg.net) not reachable to confirm a SpectraLayers section. Reddit, Instagram and TikTok not searched.
-- Category: Steinberg calls it a spectral editor first, with stem unmixing as a headline feature. Filed under Stem separation per the batch brief; it could also sit in a future audio-repair / editor shelf.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Stem separation: Steinberg's page describes automatic unmixing of tracks into stems as a core AI process ("Automatically unmix tracks into stems, and stems into component parts"). Facts from steinberg.net/spectralayers/, /compare-editions/ and /release-notes/13/; prices and history from search results. Demos checked with YouTube oEmbed (7).
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.

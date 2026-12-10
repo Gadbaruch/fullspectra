@@ -1,0 +1,18 @@
+# foreverloops BEATS: curator notes
+
+For data/listings/foreverloops-beats.md. Never shown on the site.
+
+## Pending keywords
+- polyrhythm → leave in summary
+
+## Missing / to check
+- Development looks dormant: last patch 2019, a language fix in 2022; LONGPLAY (paid, adds melody, MIDI, scratch and FX gears) is "no longer available on the Steam store" and only BEATS is on itch.io. The developer site still describes all three editions. Re-check whether STUDIO is still sold anywhere.
+- Shelf: could be Toys › Musical toys; filed as a workstation because it sequences and records full beat sessions with your own samples.
+- Release dates from Steam (BEATS Sep 2019; foreverloops LONGPLAY Nov 2017).
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer calls it a "rhythm tool" for "beat-making and performances" with a gear-based sequencer. Facts from the Steam page, API and news, foreverloops.com, itch.io, Bonedo search results and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

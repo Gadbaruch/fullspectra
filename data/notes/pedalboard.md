@@ -1,0 +1,18 @@
+# Pedalboard: curator notes
+
+For data/listings/pedalboard.md. Never shown on the site.
+
+## Pending keywords
+- data-augmentation → suggest: none (use `automatic`)
+
+## Missing / to check
+- Image is the logo (code-tool exception); no official screenshot (it has no interface).
+- Independent press mentions: none found in the review outlets (only the Spotify post and conference talks).
+
+## History
+- 2026-12-07 draft created by agent (Code batch 2), requested by Gad. Filed under Plugin & app frameworks (closest shelf): GitHub "A Python library for audio"; Spotify calls it an audio effects library built on JUCE.
+- 2026-12-07 moved to Code › Audio & analysis libraries (new shelf), decided by Gad.
+- 2026-12-07 approved by Gad ("approve librosa, Essentia and Pedalboard")
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 3 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.

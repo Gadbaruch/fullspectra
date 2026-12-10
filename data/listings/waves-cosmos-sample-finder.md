@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "COSMOS Sample Finder"
 slug: waves-cosmos-sample-finder
 developer: Waves
-developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
 category: utilities/sample-management
 platforms: [macOS, Windows]
 platforms_note: "macOS 14 to 27 (Intel or Apple Silicon; Waves' notes on Apple Silicon apply) · Windows 10 or 11 · runs as a standalone app, as a DAW insert plugin, or from inside Waves' CR8 sampler"
@@ -28,13 +27,10 @@ keywords:
     why: "Results can be browsed as waveforms with short descriptions or as a detailed list."
 differentiators:
   - text: "Uses AI to tag every sample it scans by instrument, key, BPM and character, and groups identical files across folders."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio]
   - text: "As a DAW insert plugin it auditions samples auto-adjusted to the session's BPM and key."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio]
   - text: "Opens from inside Waves' CR8 sampler, where a double-click loads the sample into a slot."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio]
   - text: "Comes with 2,500+ royalty-free samples, and is included free with the CR8 Creative Sampler."
-    vs: [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, tabs-labs-yoink, vibseek-studio]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -114,25 +110,3 @@ used_by_note: "The Waves page quotes producers (Seige Monstracity, DTOX, Scott C
 
 ## Summary
 A sample manager from Waves that scans the sample folders on your computer and uses AI to sort and tag every sound by instrument, key, BPM and character, so you can search your whole collection in one place. It runs as a standalone app or as a DAW plugin that auditions samples in your song's tempo and key, and opens from inside Waves' CR8 sampler. It's for producers with large, scattered sample libraries.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: Waves' product images are served from media.wavescdn.com, which refused this session (no workaround tried). Add an interface image from the product page.
-- Launch dates: the product page's release date is 15 Feb 2022 (high); the MusicTech and Gearnews dates are inferred from that launch (search results, pages not opened).
-- V16 date: June 2025 per the Mixonline announcement (search result).
-- File support (WAV/AIF/OGG/FLAC, no MP3; 60-second sample limit) and the Rosetta note on Apple Silicon come from Waves support text seen in search results; check against current V16 notes.
-- Waves' Instagram, Facebook and forum links not collected for this listing; see other Waves listings.
-- Famous use: none found beyond testimonials on waves.com.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Sample management: Waves calls it "the ultimate sample manager and browser" that "uses AI categorization & tagging". Facts from waves.com (product page, including its embedded price data); demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `iced-audio-audiocortex-2` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (reason-studios-recycle) after merging main; still hold (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).

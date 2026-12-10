@@ -1,0 +1,21 @@
+# miRack: curator notes
+
+For data/listings/mirack.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Workstations › Modular & patching, like VCV Rack. The developer's line is "Eurorack-style modular synthesizer, fx, and playground"; alternative: Instruments › Synths › Modular synths.
+- 2020 news says the Mac version was a free download; the App Store now lists one $14.99 app with the same ID. Check whether the Mac version is still free.
+- Formats: Mac AU and VST3 from mirack.app; AUv3 on iOS.
+- Licensing history (2019): reported in KVR threads and gearnews; worth a reviewer look, but VCV's Andrew Belt was quoted as calling it resolved.
+- No official YouTube channel found. Used by: none found. Reddit, Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
+- 2026-12-07 filed under workstations/modular-patching: "Eurorack-style modular synthesizer, fx, and playground for iOS and macOS" (mirack.app), a VCV Rack fork
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

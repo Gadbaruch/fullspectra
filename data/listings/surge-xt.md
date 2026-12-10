@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Surge XT
 slug: surge-xt
 developer: Surge Synth Team
@@ -21,11 +21,9 @@ last_update_note: "Stable 1.3.4 (GitHub, 11 Aug 2024); nightly builds continue (
 added: 2026-12-07
 differentiators:
   - text: "Free and open source, and the only instrument on this shelf that runs on Linux."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, waves-ovox-vocal-resynthesis, xfer-serum-2, korg-m1, uvi-falcon, kv331-audio-synthmaster-3, kv331-audio-synthmaster-2, lunacy-cube, roland-jd-800, kilohearts-phase-plant, native-instruments-form, roland-d-50, korg-trinity, future-audio-workshop-sublab, the-usual-suspects-jade, gothic-instruments-dronar, klevgrand-tomofon, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "Two layers of three oscillators from 12 types, with MPE, microtuning and OSC built in."
-    vs: *peers
   - text: "Ships with 2,800+ patches; also CLAP and LV2."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: cold
     why: "Openly digital in character: the team calls it a digital synth that makes no bones about it."
@@ -141,32 +139,3 @@ used_by_note: "None found in SOS / MusicRadar / MusicTech searches. The team hig
 
 ## Summary
 A free, open-source hybrid synth with two full layers per patch, each with three oscillators drawn from 12 types (classic, wavetable, FM, string modelling, a Eurorack-inspired Twist oscillator and more), two filters in eight routings, 12 LFOs including MSEGs and Lua formulas, and a large effects section. MPE, microtuning and OSC control are built in, and it ships with 2,800+ patches. A deep sound-design tool that costs nothing.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- versatile → suggest: new (12 oscillator algorithms, two scenes)
-
-## Missing / to check
-- Shelf: the team calls it a "subtractive hybrid" synth with many methods, but it doesn't play samples (only audio input). Filed under Instruments › Hybrid; the shelf is defined as "samples and synthesis", so this stretches it. See taxonomy proposal in the report.
-- First release: XT 1.0 on 18 Jan 2022 (KVR). Surge itself dates from Vember Audio's commercial release (mid-2000s, not checked) and was open-sourced Sep 2018.
-- Main image shows the synth inside a DAW on a monitor (the cleanest official screenshot without award badges).
-- Reddit not searched.
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under Hybrid: official page "Synthesis method: Subtractive hybrid"; GitHub "hybrid synthesizer".
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-m1); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

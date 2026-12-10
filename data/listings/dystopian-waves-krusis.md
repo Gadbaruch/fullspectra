@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "KRUSIS"
 slug: dystopian-waves-krusis
 developer: Dystopian Waves
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [generative]
 differentiators:
   - text: "20 genre-based groove generators, from trap, drill and boom bap to house, techno, drum & bass, UK garage, funk, jazz and synthwave."
-    vs: &peers [fugue-machine-rubato, landr-composer, scaler-music-scaler-3, stochas, xfer-cthulhu, audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, w-a-production-instachord-2, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Density, complexity, syncopation and mutation controls, eight fill types, and tools to blend, transition and cross patterns."
-    vs: *peers
   - text: "A built-in 24-voice drum sampler and piano roll, with MIDI drag-and-drop export and real-time MIDI output."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Algorithmic drum pattern generation."
@@ -75,20 +73,3 @@ used_by: []
 
 ## Summary
 An algorithmic drum and rhythm generator with 20 genre engines, from trap and boom bap to techno, UK garage and jazz. It writes one- to eight-bar patterns shaped by density, syncopation and mutation controls, adds fills, and can blend or cross two grooves. Patterns play through its own 24-voice sampler or go to your DAW as MIDI.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under MIDI tools: a MIDI drum pattern generator.
-- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-riffer, feelyoursound-chordpotion, mixed-in-key-captain-plugins, omg-instruments-bluearp, trackbout-ripchord, w-a-production-instachord-2) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

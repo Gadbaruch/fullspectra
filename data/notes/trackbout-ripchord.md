@@ -1,0 +1,25 @@
+# Ripchord: curator notes
+
+For data/listings/trackbout-ripchord.md. Never shown on the site.
+
+## Pending keywords
+- chord trigger / chord memory → suggest: high-level
+- strum → suggest: real-time
+
+## Missing / to check
+- trackbout.com/ripchord now redirects (by script) to trackbout.com, which holds the download, manual and 2.7.0 file; used the home page as url.
+- last_update: 2.7.0 date (May 2022) from search-result text; no later version found.
+- "Low CPU" comes from KVR user reviews (search result), not a measurement.
+- Images: manual screenshots with numbered callouts; no clean screenshots on the site.
+- Famous use: none found. Reddit not searchable from this session.
+
+## History
+- 2026-12-08 created and published by agent (batch 7, thin shelves); filed under MIDI tools: "a free MIDI plugin for creating and remixing chord progressions" (trackbout.com)
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

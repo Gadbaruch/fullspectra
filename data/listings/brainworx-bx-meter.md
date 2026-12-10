@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "bx_meter"
 slug: brainworx-bx-meter
 developer: "Brainworx"
-developer_note: "German plug-in developer founded by Dirk Ulrich; sells through its sister store Plugin Alliance (Ulrich re-acquired both in July 2026, per Sound On Sound)"
 category: utilities/metering-analysis
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native · activated with a Plugin Alliance account"
@@ -27,9 +26,8 @@ keywords:
     why: "A small, single-purpose meter."
 differentiators:
   - text: "Shows peak and RMS side by side with the dynamic range between them."
-    vs: &peers [adptr-metric-ab, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, izotope-tonal-balance-control-3, zplane-tonic-2, sonnox-listenhub]
   - text: "Left/right or mid/side mode, for spotting over-compression."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: []
 industry_use: "none found"
 risk_label: none
@@ -65,45 +63,8 @@ demos:
     source: "FREE PLUGINS FREE  (YouTube)"
     official: false
 mentions: []
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.plugin-alliance.com/hc/en-us
-      note: "Plugin Alliance help centre (linked from plugin-alliance.com)"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PluginAllianceTV/
-    - label: Instagram
-      url: https://www.instagram.com/pluginalliance/
-    - label: Facebook
-      url: https://www.facebook.com/pluginalliance
 used_by: []
 ---
 
 ## Summary
 A meter that shows peak and RMS levels side by side with the dynamic range between them, in left/right or mid/side mode, so over-compressed mixes are easy to spot during long sessions.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Brainworx sells only through Plugin Alliance (its sister company), so the PA product page is the developer page and stores is empty; brainworx.audio blocks automated fetches (403), not checked.
-- Which Plugin Alliance subscription tiers (CORE / PRO) include this plug-in was not checked.
-- No official Discord or forum found on plugin-alliance.com; Reddit not checked (blocked for the research tools), so no sentiment.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Plugin Alliance, Brainworx, bx_ line first), requested by Gad
-- 2026-12-07 filed under utilities/metering-analysis: plugin-alliance.com lists it as a meter
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).

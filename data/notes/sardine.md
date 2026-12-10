@@ -1,0 +1,18 @@
+# Sardine: curator notes
+
+For data/listings/sardine.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Activity: no release since Jul 2023 and last commit May 2025. The author's newer work may have moved elsewhere; check before approving.
+- Only one mention (the conference paper); no press found in CDM / Synthtopia searches.
+- YouTube channel link points to a video because the channel URL wasn't read from an official page.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live Coding Library for Python".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

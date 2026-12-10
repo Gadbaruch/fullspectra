@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Hollywood Fantasy Percussion"
 slug: eastwest-hollywood-fantasy-percussion
 developer: EastWest
@@ -30,11 +30,9 @@ keywords:
     why: "Hits, rolls, rim taps, mallet and hand variations with round robins across 15 instrument sets."
 differentiators:
   - text: "Its folk and ritual percussion includes bodhráns, a 600 lb nagado-daiko, ceng ceng, krakeb and goatnail shakers, rather than a standard orchestral section."
-    vs: [ample-percussion-cloudrum, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Soft, Classic and Epic mood buttons switch mic mix, reverb and dynamic emphasis for the whole instrument at once."
-    vs: [ample-percussion-cloudrum, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
   - text: "Can be rented with the rest of EastWest's catalogue (Stormdrum 3 included) through the ComposerCloud+ subscription instead of bought outright."
-    vs: [ample-percussion-cloudrum, eastwest-stormdrum-3, orchestral-tools-berlin-percussion, orchestral-tools-tom-holkenborgs-percussion, somerville-sounds-gentle-vibes, vienna-symphonic-library-synchron-percussion-i, vienna-symphonic-library-synchron-percussion-ii, vienna-symphonic-library-synchron-percussion-iii, vienna-symphonic-library-synchron-world-percussion-i, klevgrand-speldosa, orchestral-tools-khosso, ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -88,13 +86,6 @@ mentions:
     date: "2023-07-31"
     note: "Launch news: the fourth Fantasy Orchestra instalment, its instrument list and Opus compatibility."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: "YouTube"
       url: https://www.youtube.com/@EWQLTutorials
@@ -103,26 +94,3 @@ used_by: []
 
 ## Summary
 A percussion library for fantasy film, TV and game music, part of EastWest's Hollywood Fantasy Orchestra. It holds 15 sets of real drums, metals and shakers, many from folk and ritual traditions: taikos and a huge nagado-daiko, bodhráns, gran cassas, ceng ceng, krakeb, crotales, bells and snare and tom ensembles. Everything was recorded at EastWest Studio One with four mic positions and plays in EastWest's Opus player. It's for composers scoring epic or medieval settings who want percussion beyond the standard orchestral kit.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- epic → not on the Feels list (covered by cinematic)
-- world / folk percussion → suggest: new (instrument family, probably not a Feel)
-
-## Missing / to check
-- Filed under Real instruments › Percussion: real recorded instruments, "orchestral and hand percussion". Drums & percussion would also be arguable for the taiko ensembles; kept here because it is an orchestral-library percussion section.
-- Price: soundsonline.com renders prices with JavaScript; the $99 list price is from Plugin Boutique and the Sound On Sound review. The EastWest walkthrough description (search result) mentioned "$99 introductory, $149 regular" at launch, and KVR (search result) shows $149 list: the regular price may be $149. Recheck.
-- Developer `url` points to the Hollywood Fantasy Orchestra page (Chapter 4 is Percussion); no standalone Fantasy Percussion page found on soundsonline.com (the /hollywood-fantasy-percussion path redirects to the home page).
-- Formats: Plugin Boutique lists VST2, VST3, AU, AAX on Mac and VST2, VST3, AAX on Windows; standalone Opus app is in EastWest's compatibility chart.
-- No official forum or Discord checked on soundsonline.com (support is ticket-based); Reddit not searchable from this session.
-- Famous use: no sourced use found (searches on SOS, MusicRadar, MusicTech, Mix, VI-Control results).
-- kvraudio.com and rekkerd.org pages blocked (Cloudflare / 403); their details come from search results only.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Real instruments › Percussion: EastWest describes "a full suite of thunderous, mystical struck and shaken instruments", recorded at EastWest Studio One with Close, Mid, Main and Surround mics. Facts from soundsonline.com (Hollywood Fantasy Orchestra page), Plugin Boutique (system requirements, price), Sound On Sound (news 31 Jul 2023, review Feb 2024) and YouTube oEmbed.
-- 2026-12-08 differentiators 1 and 3 reworded by agent (batch 7) after Stormdrum 3 joined the shelf: Stormdrum 3 is also world percussion outside an orchestral section, and is also in ComposerCloud+.
-- 2026-12-08 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `orchestral-tools-tom-holkenborgs-percussion` (batch 11b): still true, peers added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).

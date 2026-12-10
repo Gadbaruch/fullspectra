@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Sonic Pi
 slug: sonic-pi
 developer: Sam Aaron and contributors
@@ -21,9 +21,8 @@ last_update_note: "App v5.0.0 (GitHub release, 7 Aug 2026); the web version show
 added: 2026-12-07
 differentiators:
   - text: "The only tool here that also runs as a plugin inside a DAW."
-    vs: &peers [extempore, gibber, glicol, kabelsalat, mercury, orca, overtone, punctual, renardo, sardine, strudel, tidalcycles, musico-3, clavier-36]
   - text: "Ships a full tutorial from its origins as a school project."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: live
     why: "Made to be played on stage: live loops change while the music runs."
@@ -136,21 +135,3 @@ used_by_note: "From the developer's own showcase. Sam Aaron (creator) also perfo
 
 ## Summary
 A free code-based instrument: you write short Ruby-style programs and change them while they play, so composing, performing and learning to code happen in the same window. It began as a school project with Raspberry Pi and still ships a full tutorial, but people also use it for club sets and ambient performances. It now runs as a desktop app, in the browser with nothing to install, and as a paid plugin inside a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- educational → suggest: new (central to the product; maybe a tag rather than a keyword)
-
-## Missing / to check
-- First release: the site says "in development since 2012"; the GitHub repo starts April 2013. Exact v1.0 date not checked.
-- Formats: the free app is Standalone; VST3/AU only in the paid plugin. price_model kept as open-source because the main app is free.
-- Web version licence is separate (LICENSE.md "Sonic Pi for the Web" section, not read in full).
-- industry_use "used by notable artists" rests on one official showcase entry (DJ_Dave); judgement call.
-- Reddit not searched.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free instrument that you play by writing code" and a "live coding music studio".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Ample Guitar M"
 slug: ample-guitar-m
 developer: Ample Sound
@@ -21,11 +21,8 @@ last_update_note: "Ample Guitar v4.1 update on 18 Jun 2026 (official news page);
 added: 2026-12-09
 differentiators:
   - text: "A sampled steel-string acoustic guitar aiming for the sound of a Martin D-41, with separate fingerstyle, pick and strum sample sets."
-    vs: &peers [aas-strum-gs-2, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, orchestral-tools-lyra, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: "Its Tab Reader opens Guitar Pro files (GP3 to Guitar Pro 8) and plays the parts back with their fingering and techniques."
-    vs: *peers
   - text: "The Riffer editor switches between piano roll and guitar tab views, and keeps notes on playable strings and fingerings."
-    vs: *peers
 keywords:
   - k: realistic
     why: "Nine sampled articulations, polyphonic legato, left-hand noises and adjustable body resonance."
@@ -107,20 +104,3 @@ used_by: []
 
 ## Summary
 A sampled acoustic guitar plug-in built to capture the sound of a Martin D-41, with separate fingerstyle, pick and strum sample sets and nine articulations including palm mute, harmonics, hammer-ons and slides. You can play it from a keyboard, strum chords with the built-in Strummer, write parts in the Riffer editor in piano roll or tab view, or load Guitar Pro tabs and hear them played back. Built-in amp, EQ, compressor, delay and reverb finish the sound. It suits songwriters and producers who need convincing acoustic guitar parts without recording a guitar.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- First release (Feb 2013) is from search results, not an official page.
-- Both mentions date from 2013 and cover the first version.
-- Ample Sound's forum link on the site was not followed; marked none-found.
-- No sourced famous use found.
-- KVR Readers' Choice 2025 mention on the news page concerns several Ample products; not used.
-
-## History
-- 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Real instruments › Strings (guitar): Ample Sound says it aims "to bring a Martin D-41 Acoustic Guitar sound to your studio" with "Fingerstyle, Pick and Strum three sample libraries". Facts from amplesound.net (product page, purchase page, news page), search results and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

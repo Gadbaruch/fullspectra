@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Maestro"
 slug: maestro
 developer: Double Jack
@@ -27,11 +27,9 @@ keywords:
     why: "You lead a full symphony orchestra, cueing sections rather than playing one instrument."
 differentiators:
   - text: "You conduct existing orchestral pieces with hand-tracked gestures for tempo, cues and dynamics, rather than building a track of your own."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "The only game on this shelf played in VR (Quest, PS VR2, Pico, SteamVR), with a separate motion-control version for Switch and Switch 2."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its set list of about 30 pieces runs from Beethoven and Vivaldi to Star Wars and Harry Potter themes, partly sold as DLC packs."
-    vs: [so-far-so-good-incredibox, oddada, rocksmith-plus, rytmos, fract-osc, melodics, rhythm-doctor, audiosurf-2, yousician, trombone-champ, osu, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -141,28 +139,3 @@ used_by_note: "None found."
 
 ## Summary
 A VR rhythm game where you conduct a symphony orchestra. Your tracked hands keep the beat, cue each section and shape the dynamics of classical pieces and film themes, in an opera house and other staged venues, and the music follows how well you lead. It's for anyone curious about conducting, with no musical training needed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- conducting / rhythm game → suggest: new (function, not a Feel)
-
-## Missing / to check
-- Shelf: the coordinator chose Music games over VR & XR worlds (decision, 8 Dec 2026). Reasons: it's a rhythm game built on set pieces, and since Sept 2026 it also runs on Switch without VR. It does pass the Toys test.
-- Platforms: Switch isn't a filter value, so it's in platforms_note only. Windows is listed because the Steam version runs on Windows (VR only).
-- maestro-game.com loads, but its text is mostly in images. Store facts come from the Steam API (Double Jack developer; Double Jack and Creature Label publishers; 22 Oct 2024 on Steam; $24.99) and the Meta page ($24.99 in stock). The Quest release date (17 Oct 2024) and the Switch date come from search results (UploadVR, a GamesPress release, Nintendo).
-- Track count: Steam says 30 tracks; Cubed3 says just under 40 on Switch. "About 30" is used.
-- Demos: no video found on the developer's own channel (@playmaestrogame has a trailer for the earlier free demo, Maestro: The Masterclass, which isn't used). All demos are trailers posted by publishers and outlets (GameTrailers, PlayStation, Microids), so none is marked official. Gameplay videos titled "Maestro VR" were skipped because a different game with that name exists on Steam (app 1327920).
-- Mentions are from search results, not opened (UploadVR, Auganix, TheSixthAxis, Cubed3, Meta blog).
-- Used by: none found.
-- Reddit sentiment not read.
-
-## History
-- 2026-12-08 created and published by agent (batch 5, thin shelves), requested by Gad; filed under Music games by the coordinator's decision. The developer calls it "the VR orchestra conducting rhythm game", and Steam calls it "a unique VR rhythm game where you conduct a symphonic orchestra using just your hands". Facts from maestro-game.com (links, stores, socials), the Steam store API and page, the Meta Quest store page, YouTube oEmbed and search results.
-- 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

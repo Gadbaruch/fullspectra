@@ -1,0 +1,33 @@
+# SYSTEM-8 Software Synthesizer: curator notes
+
+For data/listings/roland-system-8.md. Never shown on the site.
+
+## Pending keywords
+- versatile (not on the Feels list) → covered by the three keywords used
+
+## Missing / to check
+- Price: $129 Lifetime Key at JRRshop; Andertons lists about £127. Roland's own page shows no price (membership link only).
+- Last update: no version after 1.2 (Sept 2018) found, though Roland's current requirements (macOS 12, Windows 11, VST 3.7) suggest later builds.
+- Formats: Roland's spec lists AU on macOS only and VST3/AAX on both.
+- Peer re-check (Step 6 second half) not done here: the coordinator should add roland-system-8 to peers' `vs` (roland-juno-60 says it also runs as a Plug-Out on SYSTEM-8; still true).
+- No Equipboard page checked; Reddit threads not searched.
+
+## History
+- 2026-12-08 created and published by Claude from the agent queue (scout); filed under Analog-style: Roland describes it as circuit-accurate models of classic Roland oscillators and filters, listed under Roland Cloud and AIRA; software plugin confirmed on roland.com/global/products/rc_system-8 (not hardware-only).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12); still hold, `vs` updated (Claude).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-memorymode-2: still hold; added to vs (agent loop).
+- 2026-12-08 checked differentiators against new shelf peer cherry-audio-quadra: still hold; added to vs (agent loop).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-multi-poly-native); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-oberheim-tvs-pro, korg-polysix); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-juno-106); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

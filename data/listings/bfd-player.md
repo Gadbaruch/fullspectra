@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BFD Player"
 slug: bfd-player
 developer: BFD
@@ -20,11 +20,9 @@ last_update_note: "Update news on Sound On Sound (Feb 2024)"
 added: 2026-12-08
 differentiators:
   - text: "A free player for BFD's multi-mic acoustic kits, with a mixer for each kit piece."
-    vs: &peers [bfd-3, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, xln-audio-addictive-drums-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, getgood-drums-modern-and-massive-2]
   - text: "340 grooves you can audition and drag to your DAW."
-    vs: *peers
   - text: "Paid BFD expansions load in the same player, so you can grow it one kit at a time."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Multi-mic recordings of real drum kits."
@@ -92,16 +90,3 @@ used_by: []
 
 ## Summary
 A free drum player from the makers of BFD3: multi-mic acoustic kits with a mixer per kit piece, a browser of 340 grooves you can drag into your DAW, and room to add paid BFD expansion kits later.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum kits: a player for sampled acoustic drum kits.
-- 2026-12-09 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

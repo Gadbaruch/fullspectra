@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Peaks.js"
 slug: peaks-js
 developer: Chris Needham
@@ -21,13 +21,10 @@ last_update_note: "4.0.0 on npm (30 Aug 2025); documentation edits on Codeberg i
 added: 2026-12-08
 differentiators:
   - text: "Shows a zoomable, scrollable waveform and a fixed-width overview of the whole file together, with mouse, touch and keyboard control."
-    vs: &peers [abcjs, audiomotion-analyzer, elementary-audio, howler-js, meyda, smplr, tone-js, wavesurfer-js, web-audio-modules, webmidi-js, webpd]
   - text: "Point and segment markers let users annotate audio, for example to mark music versus speech or clips to cut."
-    vs: *peers
   - text: "Can load waveform data precomputed on a server with the BBC's audiowaveform tool, so long recordings needn't be decoded in the browser."
-    vs: *peers
   - text: "Started at BBC R&D and now developed on Codeberg rather than GitHub."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Its whole job is drawing audio as interactive waveforms."
@@ -87,20 +84,3 @@ used_by: []
 
 ## Summary
 A JavaScript component for showing and interacting with audio waveforms in a web page. It draws a zoomable waveform view and an overview with the HTML canvas, follows playback, and lets users add point and segment markers to annotate or select parts of the audio. It is for developers building audio editors, archives, podcast and transcription tools in the browser.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- waveform display / annotation → suggest: new (function, not a Feel)
-
-## Missing / to check
-- Developer: the caller named it "BBC R&D / Chris Needham"; the Codeberg README credits Chris Finch, Thomas Parisot and Chris Needham, copyright "2025 Chris Needham and contributors", and the old bbc/peaks.js repo says development moved to Codeberg. Filed under Chris Needham; change to BBC R&D if Gad prefers.
-- Use at the BBC (World Service radio archive, editing tools) is stated in the BBC's waveform-data.js repo per search results; not opened, so not in used_by.
-- Image is the README's demo picture, added in 2014; it still shows the current layout (zoom view, overview, markers), but a newer screenshot from the demo pages would be better.
-- Demos: only one video found.
-- Mentions: Auphonic and Medium pages not opened (search results).
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Web audio libraries: the README calls it "a client-side JavaScript component to display and interact with audio waveforms in the browser".
-- 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).

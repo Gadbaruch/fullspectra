@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "RC-20 Retro Color"
 slug: xln-audio-rc-20-retro-color
 developer: XLN Audio
-developer_note: "Swedish maker of drum and production plug-ins (Addictive Drums, XO, Life, RC-20 Retro Color, Addictive Keys)"
 category: effects/lo-fi-degrade
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows 10/11 (64-bit) · internet connection for installation"
@@ -20,11 +19,8 @@ last_update_note: "Version 2 (Nov 2026) adds Echo, Codec and Grains effects"
 added: 2026-12-09
 differentiators:
   - text: "Six modules (noise, wobble, distort, digital, space, magnitude) recreate the imperfections of old recording gear."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, goodhertz-lossy, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "A master Magnitude knob scales everything at once."
-    vs: *peers
   - text: "Version 2 adds an Echo module and new Codec and Grains effects."
-    vs: *peers
 keywords:
   - k: lo-fi
     why: "Noise, wobble and bit-crushing."
@@ -79,17 +75,3 @@ used_by: []
 
 ## Summary
 A lo-fi multi-effect that adds the flaws of old gear: noise, wobble, distortion, bit reduction, space and volume loss, each in its own module, plus a Magnitude knob that scales them all. Version 2 adds an echo and new codec and grain effects.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found on the developer page.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Lo-fi & degrade: vintage-gear character.
-- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

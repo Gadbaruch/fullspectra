@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MDrummer"
 slug: meldaproduction-mdrummer
 developer: MeldaProduction
@@ -27,13 +27,10 @@ keywords:
     why: "MIDI commands tell it to play intro, groove or fills, so it can follow and jam with a player."
 differentiators:
   - text: "Each drum stacks layers from several engines (MultiSampler, Sampler, Scratcher, SubSampleSynth, Synthesizer4NN), so kits can mix samples and synthesis."
-    vs: &peers [ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, spitfire-audio-hammers, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, xln-audio-addictive-drums-2, bfd-3, steven-slate-drums-ssd-5, vienna-symphonic-library-synchron-power-drums, bfd-player, getgood-drums-modern-and-massive-2]
   - text: "A rhythm generator builds a full rhythm with fills from one loop, and its rhythms span styles from salsa and rumba to metal in 11/4."
-    vs: *peers
   - text: "Included in MeldaProduction's subscription with the company's other 120-odd plug-ins, as well as sold outright."
-    vs: *peers
   - text: "Comes as a CLAP plug-in (beta) and in native Windows on ARM builds, next to VST3, AU and AAX."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -118,22 +115,3 @@ used_by_note: "None found. The product page quotes ill.Gates and Scott Yahney, b
 
 ## Summary
 A drum instrument and virtual drummer from MeldaProduction. Its kits are built from layers that can be samples, multisamples, synthesis or other generators, each with Melda's effects, and it ships a large library of acoustic, electronic and world percussion kits and rhythms. You can play it, sequence a song in its own arranger, or drive it with MIDI commands for intros, grooves and fills, and a rhythm generator can create new rhythms from a loop. It's for producers who want one deep drum tool for many styles and don't mind learning it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- versatile → not on the Feels list
-
-## Missing / to check
-- Shelf: Melda calls it "drum machine and virtual drummer"; filed under Drum kits as assigned (it ships ready-to-play sampled kits). Drum samplers would also fit (it imports and analyses your own sample libraries).
-- Euro price: the currency switch didn't take in a scripted fetch; only USD seen.
-- CLAP is listed as beta in the system requirements (version 18).
-- First release: March 2008 from a KVR news item seen in search results (MDrummer S free edition and demo); not read directly.
-- Mentions: MusicRadar review (version 5) from a search result; musicradar.com not read directly. No recent press review found.
-- Famous use: none found (artist quotes on the developer's page don't count).
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Drums & percussion › Drum kits: the product page calls it "the ultimate drum machine and virtual drummer" with "a huge library of samples, multisamples, rhythms, drumsets". Facts from meldaproduction.com (product, features, pricing, support and change-list pages, news page), search results (KVR, MusicRadar) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-3, steven-slate-drums-ssd-5) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

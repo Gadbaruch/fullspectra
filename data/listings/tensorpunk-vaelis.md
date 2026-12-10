@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "VAELIS"
 slug: tensorpunk-vaelis
 developer: Tensorpunk
@@ -29,13 +29,9 @@ keywords:
     why: "DJ mode runs two decks of full songs through the engine bar by bar, on the beat."
 differentiators:
   - text: "Encodes your own samples into a Stable Audio 3 model's latent space and lets you morph, push and effect them there before decoding, all on your own GPU."
-    vs: &peers [alexander-zolotov-virtual-ans-3, audiothing-noises, magenta-ddsp-vst, neutone-morpho, semilla-ai, sonic-charge-synplant-2, spitfire-audio-artist-collaborations, spitfire-audio-mercury, spitfire-audio-resonate, spitfire-audio-tenebra, tensorpunk-mace, u-and-i-software-metasynth, u-he-triple-cheese, newfangled-audio-generate, raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren, sfxengine, jsm-digital-engineering-rippusion]
   - text: "Trainable 'directions': give it two folders of your own samples and it learns a new path between them to use like the built-in ones."
-    vs: *peers
   - text: "A DJ mode that streams two full tracks through the model bar by bar, keeping the original underneath."
-    vs: *peers
   - text: "Also runs as a standalone app, captures your own VST3 instruments across key zones, and can split renders into stems."
-    vs: *peers
 tags: [ai]
 industry_use: none found
 risk_label: none
@@ -76,39 +72,7 @@ demos:
     source: "Tensorpunk (YouTube)"
     official: true
 mentions: []
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: Instagram
-      url: https://www.instagram.com/tensorpunk/
-    - label: YouTube
-      url: https://www.youtube.com/channel/UCdFT5AKkZVPeBSSwZDiCOgg
 ---
 
 ## Summary
 A neural resampler: an instrument and effect that takes any sound into the latent space of a Stable Audio 3 model, lets you reshape it there and plays back what comes out. You morph up to four samples into each other, run LatentFX and named or self-trained "directions", refine or inpaint parts of a render, or generate a new sample from a prompt, then play it across the keyboard or drag it into the DAW; a DJ mode runs whole songs through the engine. It's for producers and sound designers with a capable GPU or Apple Silicon Mac.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- latent space / neural resampling → suggest: new (method; covered by the ai tag)
-
-## Missing / to check
-- Research limits: tensorpunk.com VAELIS, compatibility, trial and FAQ pages read on 2026-12-09; Tensorpunk's YouTube channel feed for dates. KVR has a product page (https://www.kvraudio.com/product/vaelis-by-tensorpunk), blocked from this session.
-- Demos: only the two official videos so far (released two days ago); no independent reviews found yet. Recheck in a few weeks.
-- Launch prices change on 20 Dec and 31 Dec 2026; update price_usd to $199 after 1 Jan 2027.
-- Exact release date: page published 8 Nov 2026, announcement video 7 Dec 2026.
-- Reddit not searchable from this session. Famous use: none found.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Instruments › Experimental (AI instrument): Tensorpunk calls it a "neural resampler", "an instrument that takes sounds into a neural latent space". Tagged ai.
-- 2026-12-09 differentiators re-checked against new shelf peer `newfangled-audio-generate` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (raylib-rfxgen, vesperplatte, vendaval, nu-cat, tekit-audio-dubsiren); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Anukari"
 slug: anukari
 developer: Anukari
@@ -21,13 +21,10 @@ last_update_note: "Version 1.1 released 10 Nov 2026 (download page shows 1.1.4);
 added: 2026-12-08
 differentiators:
   - text: "You build each instrument yourself in a 3D editor from masses, springs, mallets, bows and virtual mics, and watch the structure move as it plays."
-    vs: &peers [aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, baby-audio-atoms, expressive-e-imagine, expressive-e-noisy-2, korg-prophecy, madrona-labs-kaivo, physical-audio-preparation-2, physical-audio-tetrad, rhizomatic-plasmonic, soule-dsp-resonarium, tabs-labs-sculptor, horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond]
   - text: "Also an effect: audio input can excite the structures, and 17 kinds of FX (reverb to vocoder) can be wired inside a preset."
-    vs: *peers
   - text: "Runs on Linux as standalone, VST3 and LV2, as well as on macOS and Windows."
-    vs: *peers
   - text: "Resonators (strings, bars, plates, membranes, tubes, bells) can be struck, bowed or blown through a mouthpiece and wired into mass-spring structures."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: experimental
     why: "Open-ended building blocks rather than a fixed synth layout; results come from the physics you set up."
@@ -131,26 +128,3 @@ used_by: []
 
 ## Summary
 A synth and effect built on a real-time 3D physics simulation: you build an instrument from masses, springs, mallets, bows, plectrums and virtual microphones, then play it and hear what the physics does. Resonating strings, plates, tubes and bells, a mouthpiece to blow into them, LFOs, macros and full MPE extend it, and audio input turns any structure into an effect. Over 1,300 presets; for sound designers and experimenters who like to build their own sounds.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Testimonials on anukari.com (Mick Gordon, Cylob, Mike Schapiro, Andrew Huang's MIDI Innovation Award video) are praise quotes, not evidence of use in released work; used_by left empty.
-- MusicTech 1.0 review ("Anukari is a unique modelling synth that dares to be different…") returned 403; not read, so not listed. Add with date once checked.
-- Exact date of 1.1.4 not found; last_update uses the 1.1 release (10 Nov 2026).
-- Plugin Boutique sells it (product 17641); list price there not checked, so no store link added.
-- Anukari won the 2026 MIDI Innovation Awards (Commercial), per the developer's homepage; not confirmed on midi.org.
-- First release is the paid public beta (May 2025); 1.0 in June 2026.
-
-## History
-- 2026-12-08 created and published by Claude from the scout queue; filed under Physical modelling: the developer calls it a "3D physical modeling synthesizer" built from masses and springs.
-- 2026-12-08 differentiators re-checked against new shelf peers (aas-chromaphone-3, aas-string-studio-vs-3, audio-modeling-swam-percussion-designer, madrona-labs-kaivo, rhizomatic-plasmonic, soule-dsp-resonarium) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-prophecy); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (physical-audio-preparation-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-sculptor); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (physical-audio-tetrad); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (aas-chromaphone-3); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).

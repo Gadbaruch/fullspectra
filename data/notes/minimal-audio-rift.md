@@ -1,0 +1,28 @@
+# Rift: curator notes
+
+For data/listings/minimal-audio-rift.md. Never shown on the site.
+
+## Pending keywords
+- melodic / tuned (the feedback can be pitched to notes and scales; not on the Feels list)
+- hybrid (the developer calls it a "hybrid distortion plugin"; describes design, not sound)
+
+## Missing / to check
+- minimal.audio sits behind a Cloudflare bot check (403 to our fetcher); product facts (list price $129, version 2.7.0, system requirements, All Access terms, Lite plugins, expansions, social links, manual URL) were read from the Wayback Machine copy of the official product page dated 3 Dec 2026. Both interface images downloaded directly from Minimal Audio's own hosts (manual on GitBook, public-static-assets).
+- Name: Minimal Audio sells it simply as "Rift" (now v2.7.0); Plugin Boutique still lists it as "Rift 2.0". Listed as "Rift".
+- Category: KVR files it as "Multi FX" and CDM calls it distortion and multi-effects; the developer calls it a hybrid distortion plugin, so it stays on Saturation & distortion.
+- Euro price not shown on the developer's page.
+- last_update: the 2.7.0 release date wasn't found.
+- First release: launch dated May 2021 from Gearnews' first-look review of 31 May 2021. AAX was added in a later 1.x update (search result only, not read).
+- MusicTech's review (musictech.com) returned 403; not read, not used.
+- Used by: the product page quotes The Glitch Mob, Skream, Chee and Richard Devine; these are developer marketing testimonials, so not used as 'used by' (same practice as Baby Audio listings). Equipboard also lists Skream, Eliminate and Curbi, not followed to primary sources.
+- Reddit and Instagram/TikTok: not searched in this run.
+
+## History
+- 2026-12-08 created and published by Claude (agent loop, listings) from the scout queue; filed under Saturation & distortion: Minimal Audio calls it "a cutting-edge hybrid distortion plugin" and the manual "a powerful distortion plugin built around a multipolar distortion engine"; Plugin Boutique sells it under Effects / Distortion.
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

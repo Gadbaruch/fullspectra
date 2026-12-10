@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Cubase"
 slug: steinberg-cubase
 developer: Steinberg
@@ -23,9 +23,8 @@ last_update_note: "Cubase 16 released 4 Nov 2026 (Sound On Sound, MusicTech)"
 added: 2026-12-07
 differentiators:
   - text: "Detailed MIDI editing with score and expression maps."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Instrument Stacks for layering instruments."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "A classic timeline sequencer with deep MIDI editing, score and expression maps."
@@ -105,17 +104,6 @@ community:
       note: "Steinberg forums, linked from the site footer"
     - type: Discord
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/steinberg
-    - label: Instagram
-      url: https://www.instagram.com/steinbergmedia/
-    - label: TikTok
-      url: https://www.tiktok.com/@steinbergmedia
-    - label: Facebook
-      url: https://www.facebook.com/steinberg/
-    - label: SoundCloud
-      url: https://soundcloud.com/steinbergmedia
 used_by:
   - who: "Carlo 'Illangelo' Montagnese (producer/mixer, The Weeknd)"
     what: "Works in the box in Cubase, his main DAW (SOS Inside Track, Dec 2015)."
@@ -130,25 +118,3 @@ used_by:
 
 ## Summary
 One of the longest-running DAWs, known for detailed MIDI editing, score and expression maps, and a full mixer with Dolby Atmos in Pro. Version 16 adds Instrument Stacks for layering instruments, six-stem separation and Spectral AudioWarp. It suits composers, songwriters and producers who work a lot with MIDI and orchestral libraries.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- immersive: used for Dolby Atmos mixing; confirm the meaning (PatchWorld uses it for VR/3D audio).
-
-## Missing / to check
-- Images are official lifestyle shots with the UI on screen; a clean UI screenshot from Steinberg's press area would be better.
-- first_release "1989" (Cubase on Atari ST) from general knowledge; Wikipedia page could not be read. Medium confidence.
-- VST2 support on Apple silicon/Windows not re-checked for 16.
-- Equipboard, Reddit (r/cubase) and Instagram/TikTok not checked.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it "the complete music production software"
-- 2026-12-07 prices from steinberg.net compare page (EUR) and launch coverage (USD); images from steinberg.net; demos oEmbed-checked; used-by from SOS Inside Track (pages read)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Scape"
 slug: scape
 developer: Brian Eno and Peter Chilvers
@@ -29,11 +29,9 @@ keywords:
     why: "Elements react to each other and change mood together as you add or remove them."
 differentiators:
   - text: "You build a scene from background textures and coloured shapes, each a musical element that reacts to the others and shifts mood with them."
-    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, trope, abundant-music]
   - text: "Comes with 15 scapes by Eno and Chilvers, and saves yours to a gallery and playlists you can share by email."
-    vs: *peers
   - text: "Runs on iPad only, and has had no update since October 2017."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -109,22 +107,3 @@ used_by: []
 
 ## Summary
 An iPad app by Brian Eno and Peter Chilvers that works as an album you can play with. You pick a background and add coloured shapes, each one a musical element with its own sounds and rules; together they react to each other and shift mood as you add or remove them, and the piece keeps changing. Fifteen scapes by the authors are included, and your own can be saved, put in playlists and shared. It's for listeners who want ambient music to shape rather than compose.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Mentions: Engadget (via AOL) and Spin pages weren't opened; titles from search results (Spin title reconstructed from its URL). The developer page also quotes Gizmodo and Engadget.
-- Platforms: the App Store lists Apple Silicon Mac and Vision Pro compatibility of the iPad app but says it's not verified for macOS; listed as iOS only.
-- Community: generativemusic.com links a "Connect" page that wasn't opened; no forum or Discord found.
-- Famous use: none found beyond the authors themselves.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Generative pieces with its siblings Bloom and Trope: the developers call it "a new form of album" that "makes music that thinks for itself". Facts from generativemusic.com/scape.html and the App Store page (description, version history, screenshots); demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Mubert (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

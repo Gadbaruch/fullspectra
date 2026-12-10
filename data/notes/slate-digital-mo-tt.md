@@ -1,0 +1,13 @@
+# MO-TT: curator notes
+
+For data/listings/slate-digital-mo-tt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Image is a promotional render; a plain screenshot would be better.
+- No official demo video embedded on the page.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Dynamics: an OTT-style multiband compressor.

@@ -1,0 +1,21 @@
+# Cubasis: curator notes
+
+For data/listings/steinberg-cubasis.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- Google Play link and Android price not read (Play Store not checked). Add the store link.
+- first_release "2012" (Cubasis 1 for iPad) from general knowledge; low confidence.
+- "Projects can move to Cubase": long-standing Cubasis feature, not re-read on the current page; confirm.
+- Used by: nothing sourced found.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it a "mobile DAW for iOS, Android and Chrome OS"
+- 2026-12-07 price and version from the App Store; images are App Store screenshots; demos oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

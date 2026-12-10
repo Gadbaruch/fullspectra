@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "MuLab"
 slug: mutools-mulab
 developer: MuTools
@@ -23,9 +23,8 @@ last_update_note: "MuLab 10.3 (20 Nov 2026, mutools.com)"
 added: 2026-12-07
 differentiators:
   - text: "A built-in modular engine for patching your own synths and effects."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Also runs as a plug-in inside other DAWs."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Its built-in modular engine lets you patch your own synths, samplers, effects and modulation."
@@ -81,26 +80,3 @@ used_by: []
 
 ## Summary
 A compact DAW with a built-in modular engine: you can patch your own synths, samplers, effects and modulators, and modulate any plug-in parameter with them. It combines a Live Matrix for jamming clips with a traditional timeline, and it also runs as a plug-in inside other DAWs. It's made by a small independent developer and priced low, with a one-time "For Life" option.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Images: the overview screenshot from the product page, saved through a browser (the site refuses plain downloads). It is the only screenshot on the page (960×540).
-- price_usd: only EUR is published; USD set equal as a placeholder.
-- first_release: MuLab 4 existed by 2012 (MuTools YouTube); earlier versions exist, first year not found.
-- The plugin version is VST2 only (not a filter value), so formats lists Standalone.
-- Mentions, forum (mutools.com has a Connect page and a KVR presence) and socials not checked. Reddit not checked.
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: mutools.com calls it a tool "to create, record, edit and finalize your music"
-- 2026-12-07 demos oEmbed-checked; no images saved (site blocks downloads)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

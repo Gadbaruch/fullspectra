@@ -1,0 +1,22 @@
+# ocenaudio: curator notes
+
+For data/listings/ocenaudio.md. Never shown on the site.
+
+## Pending keywords
+- single-file / audio editor → function, not a Feel
+
+## Missing / to check
+- Developer name: the site only says "the ocenaudio development team"; a Qt showcase page (search result text, showroom.qt.io not reachable) says development began in 2009 at LINSE, a research group at the Federal University of Santa Catarina, Brazil. Not stated on ocenaudio.com, so left out of the listing.
+- First release: the official version history starts at 2.0.1 (7 Mar 2014). A Windows-only version 1 existed earlier (date unknown), so first_release is low confidence.
+- Images: the official screenshots are from older versions (Mac OS X Aqua and Windows 7 window frames); no newer official screenshot found on ocenaudio.com. Layout matches the current app as far as tutorial thumbnails show, but swap when a current official image appears.
+- Mentions: TechRadar, Audiofanzine and BPB pages were not opened (hosts not reachable); titles and notes from search results. Dates not seen. A TechRadar note says its review covers an older version.
+- Community: the site links only an old Google+ page and an email address; no forum, Discord, subreddit or current social account found.
+- Famous use: searched Sound On Sound and music outlets; no sourced use found.
+- Equipboard: not checked (host not reachable).
+- Several demos are generic tutorials; a channel called Editify posts many "How to … in Ocenaudio 2025?" videos that look templated and were left out.
+
+## History
+- 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Audio editors: ocenaudio.com calls it "a cross-platform, easy to use, fast and functional audio editor". Facts from ocenaudio.com (home, download, features, whatis, donate, whatsnew version list) and YouTube oEmbed.
+- 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

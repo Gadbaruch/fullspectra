@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "ABC Music Maker"
 slug: abc-music-maker
 developer: BTA Electronics
@@ -27,11 +27,8 @@ keywords:
     why: "Text editor, piano roll and a small mixer in one dark window, General MIDI and DX7-style sounds."
 differentiators:
   - text: "Music is typed as ABC notation, a plain-text format, and the text and the piano roll stay in sync as you edit either."
-    vs: &peers [1bitdragon, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Imports .mid files and turns them into ABC text you can edit."
-    vs: *peers
   - text: "Plays through a built-in DX7-style FM synth or SF2 soundfonts, or routes up to 16 MIDI channels to a DAW or hardware synth."
-    vs: *peers
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium
@@ -72,22 +69,3 @@ used_by: []
 
 ## Summary
 A small music workstation built around ABC notation, the plain-text format folk musicians use to write tunes. You type melodies and parts as text or draw them in a piano roll, with up to 16 voices on General MIDI instruments, loop regions, a multitrack mixer and real-time playback through a built-in FM synth or soundfonts. A MIDI server sends the notes with timing to a DAW, a virtual instrument or a hardware synth, and existing MIDI files import as editable ABC. It's for musicians who'd rather write music as text than click it in.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- text-based / notation-first → suggest: low-level (used); no Feel for "text"
-
-## Missing / to check
-- Reality confidence medium and risk "use at your own risk": released 3 Jul 2026 by a developer with no website, other products or presence found, 1 Steam review, no videos or press. A search for "BTA Electronics" with the product name found nothing.
-- A Steam screenshot shows the in-app panel calling it "a browser-based multi-track DAW" with an AI Assistant (GitHub Models: GPT-4o, Llama, Grok) that generates and transforms ABC notation, a 3D visualizer and WebM/Opus audio export; none of this is in the Steam description. Likely a web app packaged for desktop. Whether the AI assistant needs the user's own account or key: unknown. `ai` tag not set (side feature).
-- Shelf: Steam calls it "a music creation studio built around ABC notation" with a "GUI DAW"; filed under New & experimental as a text-notation take on a DAW. Alternative: Utilities › MIDI tools (it's partly a MIDI server).
-- Demos: Steam hosts one trailer; no YouTube copy found.
-- Reddit, Equipboard not checked; used by: none found.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental: Steam calls it "a music creation studio built around ABC notation" with a piano-roll "GUI DAW", mixer and built-in synth. Facts from the Steam store API and page only.
-- 2026-12-09 differentiators checked against all 16 live listings on the shelf plus the three added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

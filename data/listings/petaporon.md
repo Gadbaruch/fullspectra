@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Petaporon"
 slug: petaporon
 developer: Cedric Stoquer
-developer_note: "French game and tool developer, maker of Pixelbox, Pata Tracker and Petaporon"
 category: toys/musical-toys
 platforms: [Web]
 platforms_note: "HTML5"
@@ -20,11 +19,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A minimal browser piano roll with ten 16-bit instrument sets inspired by classic consoles."
-    vs: &peers [ableton-learning-music, ableton-learning-synths, blob-opera, chrome-music-lab, goat-choir, groove-pizza, interval-studios-thicket-classic, kord, nanotone-synth, normalware-bebot, okaynokay-seaquence, paintiano, patatap, pucks-music-painter, typatone, waporware-modular, wonktone, yatatoy-loopimal, woodrow-the-old-piano, detilium-resonance, dvdrum, honeyeatbees-musical-instrument-simulator, wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer]
   - text: "Compose and export straight to MP3."
-    vs: *peers
   - text: "Over 200 ratings on itch.io."
-    vs: *peers
 keywords:
   - k: chiptune
     why: "SNES-era sounds."
@@ -59,29 +55,9 @@ demos:
     source: "ursa cascadia (YouTube)"
     official: false
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A tiny browser sequencer in the spirit of Mario Paint: click notes onto a piano roll, choose one of ten retro instrument sets and export the song as an MP3.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Musical toys: a browser piano-roll toy.
-- 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).

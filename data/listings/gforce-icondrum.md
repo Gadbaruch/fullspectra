@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "IconDrum"
 slug: gforce-icondrum
 developer: GForce Software
-developer_note: "UK maker of officially licensed Oberheim, Sequential and Mellotron-style instruments"
 category: instruments/drums-percussion/drum-samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (Intel or Apple Silicon) · Windows 8+ · 8 GB RAM · also VST2 · AU on Mac only · 14-day trial · separate outputs"
@@ -21,11 +20,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the early-1980s LinnDrum sound with 100 refined samples, raw and processed kits."
-    vs: &peers [klevgrand-oneshot, native-instruments-battery, waves-intrigger-drum-replacer, xfer-nerve, decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo, spectrasonics-stylus-rmx, hydrogen, excite-audio-bloom-drum-machine, nimble-kick]
   - text: "Twelve channels, each with up to three sounds and its own pitch, decay, filters and delay and reverb sends."
-    vs: *peers
   - text: "Over 70 MIDI pattern files of classic grooves, plus a three-slot master effects chain."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Sounds of the early-1980s LinnDrum."
@@ -80,13 +77,6 @@ mentions:
     date: "2025-03"
     note: "Review."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "Artists named for the original LinnDrum (Prince, Michael Jackson and others) aren't counted for the plugin."
@@ -94,19 +84,3 @@ used_by_note: "Artists named for the original LinnDrum (Prince, Michael Jackson 
 
 ## Summary
 GForce's take on the early-1980s Linn drum machine heard on records by Prince, Michael Jackson and a-ha. It has 100 refined samples in raw and processed kits, twelve channels with per-channel pitch, decay, filters and effect sends, and a three-slot master effects chain. Over 70 MIDI pattern files of classic grooves come with it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD price not shown on GForce's store (€ only); $79.99 assumed. Check.
-- MusicRadar review headline shortened (the full headline opens with a quote).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Drum samplers: a sample-based LinnDrum recreation.
-- 2026-12-08 differentiators re-checked against new shelf peers (decomposer-sitala, steinberg-backbone, steinberg-groove-agent-6, tal-software-tal-drum, wave-alchemy-triaz, xln-audio-xo) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

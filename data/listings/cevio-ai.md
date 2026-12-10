@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "CeVIO AI"
 slug: cevio-ai
 developer: CeVIO Project
@@ -23,9 +23,8 @@ last_update_note: "Version 9.1.20.0 on 25 Mar 2026 (adds support for the voice F
 added: 2026-12-08
 differentiators:
   - text: Runs on Windows 11 only; every other tool on this shelf also runs on macOS.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: Has a separate Talk Editor and talk voices for speech, alongside the Song Editor for singing.
-    vs: [ace-studio, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Its deep-learning voices are built to sound like the human singers and speakers they are modelled on."
@@ -109,20 +108,3 @@ used_by: []
 
 ## Summary
 Japanese voice-synthesis software whose deep-learning voices sing and speak. In the Song Editor you enter notes and lyrics on a piano roll and the AI sings them with natural pitch movement, which you can then refine down to phoneme timing; a separate Talk Editor reads text aloud. Voices, from a range of characters and companies, are bought one by one or in starter packs with the editor. It's for Japanese-language songwriters and video creators on Windows.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Price: cevio.jp lists sales sites but no prices; yen figures come from search results of the stores; the dollar figure (~¥150/$) is approximate.
-- Commercial-use terms differ per voice; the licence line is a summary of the product pages, not of each voice's terms.
-- Mentions: itmedia.co.jp and realsound.jp are not reachable from this session; titles and URLs from search results.
-- Images: the guide screenshot is small (448 px wide after cropping); a larger official screenshot would be better.
-- Demo IDs JogyMuChYAw and RkuWzq7d_VA failed oEmbed; not used. No official CeVIO Project YouTube channel found.
-- VoiSona (Techno-Speech's newer, cross-platform engine) is a separate product; CeVIO AI kept on purpose for this batch.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Voices: product pages describe CeVIO AI song voices that need the "CeVIO AIソングエディタ" (Song Editor) to sing. Facts from cevio.jp (products, downloads, about and the CeVIO AI user guide), search results for prices and mentions, and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

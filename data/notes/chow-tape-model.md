@@ -1,0 +1,23 @@
+# CHOW Tape Model: curator notes
+
+For data/listings/chow-tape-model.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Feels list)
+
+## Missing / to check
+- Used by: searched 8 Dec 2026 (Sound On Sound, MusicTech, MusicRadar, Attack, Equipboard). Candidate interviews from the search (Grace Davies, CHYL, AG Cook, Lone, Catching Flies, Sigala) were read and don't mention it. None found.
+- The README credits a "Chew" section; its exact behaviour wasn't read in the manual, so it isn't described.
+- Two YouTube results (DK4s2A86uCE, NeeCpnpui8s) failed the oEmbed check and are left out.
+- Reddit not searched (not reachable from the search tool).
+
+## History
+- 2026-12-08 created and published by agent (Claude), requested by Gad; filed under effects/saturation-distortion: the developer calls it "a digital emulation of a reel-to-reel analog tape machine" and KVR files it as a "Tape Distortion Plugin". Differentiators checked against all 52 other live listings on the shelf; u-he Satin's and Xfer 8-Bit Shaper's "the only…" claims rewritten as a result. Free edition check: the developer page (url) shows free downloads.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

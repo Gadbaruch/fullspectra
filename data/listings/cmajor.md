@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Cmajor
 slug: cmajor
 developer: Cmajor Software
@@ -21,9 +21,8 @@ last_update_note: "1.0.3209 (GitHub release, 24 Sep 2026)"
 added: 2026-12-07
 differentiators:
   - text: "A C-style language only for DSP, from the creator of JUCE."
-    vs: &peers [chuck, ciaramella, csound, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Hear changes instantly in VS Code or your DAW, then export to C++ or WebAssembly."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "A C-family language for sample-level DSP, compiled with LLVM."
@@ -110,22 +109,3 @@ used_by_note: "None found."
 
 ## Summary
 A C-style language made only for audio DSP, from the creator of JUCE. You write processors and connect them into graphs, hear changes instantly in VS Code or inside your DAW through the Cmajor plugin, then export to C++, JUCE or WebAssembly. Free under GPLv3, with commercial licences for closed products.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Formats: VST3/AU refer to the Cmajor host plugin that loads patches; the language itself is a library/toolchain.
-- price_model open-source chosen for the GPL option; commercial licence prices not read.
-- First release: repo created May 2022; Cmajor was presented at ADC 2022 (video). Exact public 1.0 date not confirmed.
-- Only a logo as image.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: described as a C-family programming language for audio DSP on cmajor.dev and its GitHub.
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

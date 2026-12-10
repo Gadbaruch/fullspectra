@@ -1,0 +1,19 @@
+# Sitala: curator notes
+
+For data/listings/decomposer-sitala.md. Never shown on the site.
+
+## Pending keywords
+- drum sampler / beat slicing → function, not a Feel
+
+## Missing / to check
+- Formats: decomposer.de lists "VST" without a version; VST3 is from KVR's 2.0 release headline. Windows also has VST2 per the old downloads.
+- First release: public alphas from May 2018 (rekkerd, BPB); v1.0 December 2020; v2.0 June 2023. first_release set to v1.0, medium confidence.
+- Sentiment: the "stopped being free" reaction is from The REAPER Blog video title and BPB coverage; check the comments.
+- Demos: no official Decomposer videos passed oEmbed; four of the five demo videos show the free version 1. MusicGearz videos skipped.
+- Developer: "Directed Edge, Inc." from the site's copyright line; location and team not checked.
+- Platforms: Linux dropped in version 2 (only v1 had Linux builds, per KVR's 2019 news).
+- Reddit and Instagram not checked.
+
+## History
+- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum samplers: decomposer.de calls it "a drum plugin and standalone app" with "Sixteen pads ... Drag and drop". Priced at the current model ($20 for v2, v1 free) per Gad. Facts from decomposer.de/sitala/ and the App Store. Demos checked with YouTube oEmbed (5). 2 official interface images.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.

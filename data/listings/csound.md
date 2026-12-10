@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Csound
 slug: csound
 developer: Csound community
@@ -21,9 +21,8 @@ last_update_note: "Csound 7.0.0 (GitHub release, 21 Oct 2026): new syntax, struc
 added: 2026-12-07
 differentiators:
   - text: "One of the oldest sound languages still in use, with 1,500+ building blocks."
-    vs: &peers [chuck, ciaramella, cmajor, faust, mimium, nyquist, rtcmix, sapf, supercollider, vult]
   - text: "Runs on phones and embedded boards as well as desktops."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Instruments are written opcode by opcode, down to individual samples if needed."
@@ -131,21 +130,3 @@ used_by_note: "Both read at source; one artist, so 'used by notable artists'. Ma
 
 ## Summary
 One of the oldest sound and music languages still in active use, with more than 1,500 building blocks for synthesis, effects and analysis. You write instruments and scores as text and run them on a desktop, in a browser, on phones or on small embedded boards; other tools (Cabbage, CsoundQt, Blue) build friendlier front ends on top. Version 7 (2026) modernised the syntax.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- First release: csound.com says "since 1985"; Csound is commonly dated to 1986 at MIT. Not confirmed from a primary source; 1986 kept with medium confidence.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Audio languages: csound.com calls it "the free, open-source audio programming language".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 5 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).

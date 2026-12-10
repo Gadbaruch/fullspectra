@@ -1,0 +1,25 @@
+# GENOME: curator notes
+
+For data/listings/two-notes-genome.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- two-notes.com blocks automated reading (403); it was read in a browser.
+- Images are cropped from official lifestyle photos showing the software on a laptop; a plain screenshot would be better.
+- No demo video id found on the page; add one.
+- MusicRadar headline shortened (full headline adds a quote).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Multi-FX: a full amp, pedal and cabinet rig in one plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-physion-mk-ii, zynaptiq-wormhole); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (izotope-fxeq, roland-jc-120, lunacy-beam); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (klevgrand-stark, universal-audio-paradise-guitar-studio, scaler-music-liquify); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (luma-audio-luma-fx); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (heavyocity-punish); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ml-sound-lab-amped-omni); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (darktype-bassify); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).

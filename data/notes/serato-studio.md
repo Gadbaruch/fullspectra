@@ -1,0 +1,15 @@
+# Serato Studio: curator notes
+
+For data/listings/serato-studio.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release year (2019) from memory of launch coverage; confirm.
+- Free version limits not detailed on the pricing page text read.
+- MusicRadar headline shortened (it continues with a DJ Khalil quote).
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Full DAWs: a beat-making DAW.
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

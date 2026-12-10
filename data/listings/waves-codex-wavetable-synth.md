@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Codex Wavetable Synth"
 slug: waves-codex-wavetable-synth
 developer: Waves
-developer_note: "Waves Audio Ltd (Tel Aviv, Israel), founded in 1992; makes plugins, the SoundGrid live-sound platform and audio tech licensed to hardware makers"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows]
-platforms_note: "macOS 14 Sonoma to 26 Tahoe (Apple Silicon native) · Windows 10/11 64-bit, per Waves' V17 FAQ · VST3, AU and AAX · also runs in Waves' SoundGrid hosts (SuperRack, eMotion LV1) · installed and licensed through the Waves Central app"
 formats: [VST3, AU, AAX]
 price_usd: 149
 price_model: paid
@@ -20,9 +18,8 @@ last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: ne
 added: 2026-12-07
 differentiators:
   - text: "A granular wavetable engine that can generate tables from your own audio."
-    vs: &peers [arturia-prophet-vs-v, arturia-sq80-v, korg-wavestation, minimal-audio-current, moog-animoog-galaxy, native-instruments-massive, native-instruments-massive-xl, rob-papen-vecto, tonecraft-tokyo-locus-wave, u-he-hive-2, u-he-zebra-3, u-he-zebracm, u-he-zebralette-3, vital, waldorf-blofeld-plugin, waldorf-largo-2, kamisaka-lab-fdsynthesizer]
   - text: "Virtual Voltage modelling on the filters."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: aggressive
     why: "Built for big basses and screaming leads in EDM and dubstep."
@@ -91,53 +88,8 @@ mentions:
     url: https://www.soundonsound.com/news/waves-release-codex-wavetable-synth
     date: "2014-10"
     note: "Launch news."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://forum.waves.com
-      note: "Waves' own forum, linked from waves.com"
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/waves
-    - label: Instagram
-      url: https://www.instagram.com/wavesaudio
-    - label: Facebook
-      url: https://www.facebook.com/waves
-    - label: X
-      url: https://www.twitter.com/WavesAudioLtd
-    - label: TikTok
-      url: https://www.tiktok.com/@waves.audio
 used_by: []
 ---
 
 ## Summary
 A polyphonic wavetable synth from Waves built on a granular wavetable engine: two oscillators can load or generate wavetables (including from your own audio) and scan through them, with Waves' Virtual Voltage modelling on the filters. Aimed at modern electronic sounds: basses, leads and evolving pads. For producers who want a straightforward wavetable synth with a big preset library.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- First release: launch dated by Sound On Sound news: 'Waves release Codex Wavetable Synth'
-- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
-- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
-- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
-- 2026-12-07 filed under instruments/synths/wavetable from Waves' official description (Waves lists it under 'Synths & EMP')
-- 2026-12-07 approved by Gad ("approve the Waves listings and push")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (waldorf-blofeld-plugin); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-current); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-wavestation); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-vecto); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

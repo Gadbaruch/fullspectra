@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Delta Modulator
 slug: xfer-delta-modulator
 developer: Xfer Records
-developer_note: "Steve Duda's company, makers of Serum"
 category: effects/lo-fi-degrade
 platforms: [macOS, Windows]
 platforms_note: "macOS VST2 + AU (v1.06, Big Sur support) · Windows VST2 only (v1.0)"
@@ -20,9 +19,8 @@ last_update_note: "macOS v1.06 adds Big Sur support (so late 2020 or later); exa
 added: 2026-12-07
 differentiators:
   - text: "The only free plugin on this shelf."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, goodhertz-lossy, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xln-audio-rc-20-retro-color, crash-united-funkloch, isocube-bitcrusher-fx, isocube-cassette-tape-bouncer]
   - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lo-fi
     why: "Modelled on the NES console's sample channel."
@@ -68,38 +66,8 @@ mentions:
     url: https://bedroomproducersblog.com/2012/06/03/delta-modulator-free-nintendo-nes-style-bitcrusher-by-steve-duda/
     date: "2012-06"
     note: "Launch news."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://xferrecords.com/forums
-    - type: Discord
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@XferRecords
 used_by: []
 ---
 
 ## Summary
 A free bitcrusher based on the NES console's sample (delta modulation) channel: variable sample rate and 1 to 16-bit depth for chiptune crunch on drums, vocals or anything else. Old and simple, still offered by Xfer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- chiptune → suggest: new (NES-style sound is the whole point)
-
-## Missing / to check
-- Windows build is v1.0 VST2 only; may not load in VST3-only hosts. Reality confidence medium; consider rejecting as legacy.
-- Images: composited from the official installer's interface graphics (knobs at mid position, toggles off); replace with a real screenshot if one appears.
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Lo-fi & degrade: a bitcrusher by its launch description.
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-07 interface image composited from the official installer's graphics (Gad)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vinyl); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `goodhertz-lossy` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.

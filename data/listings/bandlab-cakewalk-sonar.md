@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Cakewalk Sonar"
 slug: bandlab-cakewalk-sonar
 developer: BandLab Technologies (Cakewalk)
@@ -20,9 +20,8 @@ last_update_note: "Sonar 2025.11 (Cakewalk Assist), the latest release notes fou
 added: 2026-12-07
 differentiators:
   - text: "A Windows-only DAW with the ProChannel console strip on every track."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "A free tier covers the core tools."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "Classic track view, take lanes and comping for recording and arranging."
@@ -99,24 +98,3 @@ used_by: []
 
 ## Summary
 The Windows DAW that grew out of Cakewalk Sonar and the free Cakewalk by BandLab, now with a scalable interface, a built-in sampler and the ProChannel console strip on every track. It's strong for recording, comping and detailed MIDI work. A free tier covers the core tools; a BandLab Membership adds the full ProChannel, extra plug-ins and customisation.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Membership price: $14.99/month seen earlier; yearly offer ($70 first year, then $149/yr) seen during research but not re-confirmed. Read the membership page before approval.
-- last_update: no 2026 release notes found; check discuss.cakewalk.com.
-- first_release refers to the original Sonar line (Cakewalk, 2001); the BandLab Sonar relaunched in 2024. Confirm both dates.
-- Used by: none found in this pass. Reddit not checked.
-- Possible separate listing: Cakewalk Next (Mac/Windows).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: cakewalk.com calls it "The Ultimate Production Powerhouse" with recording, mixing and sequencing
-- 2026-12-07 images from cakewalk.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

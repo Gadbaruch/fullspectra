@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Odesi"
 slug: mixed-in-key-odesi
 developer: Mixed In Key
@@ -29,11 +29,8 @@ keywords:
     why: "You choose whole progressions, bassline rhythms and patterns rather than drawing single notes."
 differentiators:
   - text: "A standalone sketchpad that hands you chord progressions, 138 bassline rhythms and drum patterns in your key, then exports the parts as MIDI and audio to finish in a DAW."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Detects the key of an imported vocal or audio file so you can write chords, melody, bass and drums around it."
-    vs: *peers
   - text: "Its chord, melody and bass tools were later rebuilt by Mixed In Key as the Captain Plugins for use inside a DAW."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -125,23 +122,3 @@ used_by: []
 
 ## Summary
 A standalone music sketchpad from Mixed In Key. You pick a key and scale, then build a song's foundation from chord progressions, bassline rhythms, melodies and drum patterns, playing them with its own sounds or your VST instruments. You can import an acapella or audio file and it detects the key so you can write around it. The parts export as MIDI and audio for finishing in Ableton Live, Logic, FL Studio or any DAW. It's for producers, songwriters and DJs who want ideas fast and don't want to start from an empty piano roll.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sketchpad / idea generator → suggest: high-level (used)
-
-## Missing / to check
-- Alive check (brief: "check it is still sold/alive"): odesi.mixedinkey.com still sells it at $49 with a buy button and money-back guarantee, the Mixed In Key FAQ page for Odesi is live (© 2026) and lists it under Products, and Steam still sells it at $49.99. But no update notes after May 2016 were found, the site copy dates from 2016–17, and Bonedo says it needs an internet connection. Not confirmed that it still runs on current macOS/Windows 11; listed because the developer still sells and supports it (FAQ). If it turns out not to run, reject as dead.
-- Mixed In Key's site describes it as Windows and Mac; Steam lists Windows only. Apple Silicon support unknown.
-- The odesi.mixedinkey.com site is plain http.
-- DJ Mag mention: title from the Steam link and search result; page not read, date unknown.
-- Reddit and Equipboard not checked. Morgan Page is quoted on the developer's site praising it; that's an endorsement quote, not a sourced "used by", so not added.
-- Shelf: Mixed In Key calls it a "music sketchpad" and a standalone app (FAQ: not a plug-in), so New & experimental next to Hookpad and Synfire. Alternative: Utilities › MIDI tools, where Captain Plugins sits.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental: Mixed In Key calls Odesi a "sketchpad for music producers, songwriters and DJs" and its FAQ says it is a standalone app, not a DAW plug-in. Facts from odesi.mixedinkey.com, mixedinkey.com/faq/odesi, the Steam store API, page and news, Digital DJ Tips, gearnews and Bonedo (read), and YouTube oEmbed.
-- 2026-12-09 differentiators checked against all 16 live listings on the shelf plus the three added in the same Steam round (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

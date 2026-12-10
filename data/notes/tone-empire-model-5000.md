@@ -1,0 +1,12 @@
+# Model 5000: curator notes
+
+For data/listings/tone-empire-model-5000.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current price not readable on Tone Empire’s page; $99 was the regular price at launch.
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Dynamics: a VCA bus compressor.

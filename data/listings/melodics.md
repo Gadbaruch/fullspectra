@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Melodics"
 slug: melodics
 developer: Melodics
@@ -20,11 +20,9 @@ last_update_note: "iPad version 5.0.2083, released hours before this listing was
 added: 2026-12-08
 differentiators:
   - text: "Scores you on a real instrument, a MIDI keyboard, a pad controller or a drum kit, rather than on a screen or game controller."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its lessons follow a structured learning path for drums, keys and finger drumming, with song lessons from popular tracks."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Sold as a subscription, with monthly or yearly plans after a 7-day free trial, unlike most games on this shelf."
-    vs: [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
+peers_checked: 2026-12-09
 keywords:
   - k: educational
     why: "A practice app with thousands of lessons covering rhythms, chords, melodies and rudiments."
@@ -137,28 +135,3 @@ used_by: []
 
 ## Summary
 A practice app that teaches drums, keys and finger drumming on your own instrument. You connect a MIDI keyboard, pad controller or electronic kit (or play acoustic drums into the iPhone's microphone), play along with scrolling lessons and get scored on timing, with stars, streaks and a guided path from first lessons to songs. It's for beginners and players who want short daily practice that feels like a rhythm game.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- gamified practice / lessons → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- Filed under Music games (decided with Gad for this batch). Musical toys holds Ableton's learning sites; Melodics is closer to a rhythm game with scoring and levels.
-- Price: the plans page loads its prices by script, so the figures are the US iPad App Store in-app prices; Standard vs Premium prices per platform not seen.
-- The iPad App Store page links Gismart privacy/terms pages in one place; seller is Melodics Limited. Ownership not checked further.
-- Headquarters (Auckland, New Zealand) from search results, not read on melodics.com.
-- Artist quotes on melodics.com (DJ Jazzy Jeff, Ilan Rubin, Butch Vig) are developer testimonials, so they're not "used by".
-- melodics.com has a page addressed to AI assistants ("Hey AI, learn about us"); not used as a source.
-- Famous use: none found beyond the developer's testimonials.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Music games: melodics.com calls it "the seriously satisfying practice app" with "stars, streaks and challenges" and "progressive stages". Facts from melodics.com (home, plans, about) and the iPad App Store page; launch date from CDM / DJ TechTools coverage; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `rocksmith-plus` (batch 10a): "The only subscription on this shelf" reworded to "unlike most games on this shelf", since Rocksmith+ is also a subscription; the other two still hold; `rocksmith-plus` added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Audiosurf 2 (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (yousician); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

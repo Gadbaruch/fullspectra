@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Panagement 2"
 slug: auburn-sounds-panagement-2
 developer: Auburn Sounds
@@ -20,11 +20,9 @@ last_update_note: "Version 2.8 on the product page"
 added: 2026-12-08
 differentiators:
   - text: "A binaural distance panner: drag a sound around and closer or further away, with early and late reflections for realism."
-    vs: &peers [brainworx-bx-stereomaker, cableguys-panshaper, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-abbey-road-reel-adt, waves-abbey-road-studio-3, waves-b360-ambisonics-encoder, waves-brauer-motion, waves-center, waves-cla-nx, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-ocean-way-nashville, waves-nx-virtual-mix-room, waves-ps22-stereo-maker, waves-s1-stereo-imager, waves-um225-um226, xfer-dimension-expander, photondsp-3d-wideengine, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "Sparse algorithmic reverb, width and tilt controls, and an LFO for movement."
-    vs: *peers
   - text: "Full edition adds a binaural delay for polyrhythmic ping-pong echoes."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: immersive
     why: "Binaural placement on headphones."
@@ -66,30 +64,9 @@ mentions:
     date: "2019-08"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A panner that places sound by distance and direction using binaural processing, with early and late reflections, a sparse reverb, width and tilt, and an LFO. The free edition has nearly everything; the full one adds a binaural delay. Runs on Mac, Windows and Linux.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Stereo imaging: binaural placement.
-- 2026-12-09 differentiators re-checked against new shelf peers (photondsp-3d-wideengine); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

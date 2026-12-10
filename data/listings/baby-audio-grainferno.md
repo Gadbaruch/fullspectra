@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Grainferno
 slug: baby-audio-grainferno
 developer: Baby Audio
-developer_note: "Independently owned; instruments and effects for desktop and iOS"
 category: instruments/sample-based/granular
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · Standalone app included"
@@ -21,9 +20,8 @@ last_update_note: "v1.2 (new light theme shown on the product page); exact date 
 added: 2026-12-07
 differentiators:
   - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."
-    vs: &peers [apesoft-ipulsaret, arturia-cmi-v, arturia-emulator-ii-v, audio-damage-quanta-2, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, native-instruments-kontakt, new-sonic-arts-granite, output-arcade, polyfreq-phonon, spitfire-audio-labs, spitfire-audio-originals, steinberg-padshop-2, steinberg-x-stream, tardigrain, tracktion-novum, waves-cr8-creative-sampler, granulera]
   - text: "Load two sources and morph between them."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: evolving
     why: "Grain clouds and modulation keep sounds moving."
@@ -116,36 +114,8 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@BABYAudio-official
-    - label: Instagram
-      url: https://www.instagram.com/babyaud.io/
-    - label: TikTok
-      url: https://www.tiktok.com/@babyaud.io
 used_by: []
 ---
 
 ## Summary
 A granular instrument that breaks your samples into tiny grains and rebuilds them, either as shimmering clouds or, with grains fast enough to become oscillators, as a playable synth voice tuned to your song. Load two sources and morph between them, add modulation and grain-level effects. For sound designers and producers who want to turn their sample folders into new instruments.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Dollar price: Baby Audio's site prices by region and showed euros from Italy, so price_usd comes from KVR's marketplace, not the developer. Confirm from a US connection.
-- Product pages carry many producer testimonials (Grammy-credited names). They are Baby Audio marketing, so not used as 'used by'; independent sources only.
-- Used-by search covered SOS Inside Track/People, MusicTech, MusicRadar, Mixonline and Equipboard leads; Reddit is blocked for the research tools.
-- Desktop version history not checked (Baby Audio's site has no public changelog); dates for iOS come from the App Store.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: next maker after Valhalla DSP → Baby Audio), requested by Gad
-- 2026-12-07 euro prices added; approved by Gad
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 7 other live listings on the shelf. Facts from the listing's own summary and fields. Only tool on its shelf, so compared with the rest of instruments/sample-based (7 listings).
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-x-stream); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Snapshot Piano"
 slug: smokestack-sounds-snapshot-piano
 developer: Smokestack Sounds
@@ -21,11 +21,9 @@ added: 2026-12-08
 instrument: [piano]
 differentiators:
   - text: "A prepared Schimmel upright recorded twice: with a pair of studio mics and with a vintage Polaroid camera's built-in mic."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, crow-hill-gum, gforce-m-tron-mkii, gforce-m-tron-pro-iv, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, modartt-pianoteq, dussek, punk-labs-onetrick-keys]
   - text: "The interface is a camera: each photo switches on a texture layer, from piano drops to Mellotron tones and lo-fi flashbacks."
-    vs: *peers
   - text: "An interactive arpeggiator on the back of the camera, plus a sub bass and a distance slider."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lo-fi
     why: "A layer recorded through a Polaroid camera mic."
@@ -91,16 +89,3 @@ used_by: []
 
 ## Summary
 A felt piano instrument built around a prepared Schimmel upright, recorded both with studio microphones and through the built-in mic of a vintage Polaroid camera. The interface is the camera: each photo adds a texture layer, from sparse piano drops to Mellotron tones and lo-fi flashbacks, and the camera's back holds an arpeggiator.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: a sampled piano.
-- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

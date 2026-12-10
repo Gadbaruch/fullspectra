@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BITCRUSHER-FX"
 slug: isocube-bitcrusher-fx
 developer: Isocube Software
@@ -21,9 +21,7 @@ last_update_note: "Steam release 2 Jan 2026 (version 1.0 in the screenshots); no
 added: 2026-12-09
 differentiators:
   - text: "An offline Windows app rather than a plugin: open a 16-bit, 44.1 kHz WAV, set the chain and save the crushed file."
-    vs: &peers [arturia-tape-mello-fi, baby-audio-super-vhs, crash-united-funkloch, goodhertz-lossy, isocube-cassette-tape-bouncer, izotope-vinyl, native-instruments-bite, native-instruments-tape-wobble, neold-warble, softube-dirty-tape, unfiltered-audio-lo-fi-af, unfiltered-audio-needlepoint, waves-abbey-road-vinyl, waves-retro-fi, waves-rogue-samptone, xfer-delta-modulator, xln-audio-rc-20-retro-color]
   - text: "One fixed chain: compressor, drive, low-pass, bitcrusher with an LFO on bit depth, low-pass, then random stutter and glitch dropouts."
-    vs: *peers
 keywords:
   - k: lo-fi
     why: "Bit depth down to 1 bit and sample-hold rate reduction for a crunchy old-sampler feel."
@@ -70,17 +68,3 @@ used_by: []
 
 ## Summary
 A small Windows program that bitcrushes audio files. You open a 16-bit, 44.1 kHz WAV, switch on the stages you want (compressor, drive, filters before and after the crusher, bit depth and sample-rate reduction with an optional LFO, random stutter and glitch dropouts), apply and save. It's for game developers and producers who want broken-robot voices, bad-radio sound or crunchy aliasing without opening a DAW.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Risk label: unsigned single .exe from a small developer with no site beyond itch.io and Steam.
-- Only accepts 16-bit, 44.1 kHz WAV files.
-- No YouTube videos, press mentions or Reddit threads found. Used by: none found.
-- The itch.io minimum price (€12.88) is much higher than Steam's $3.99; both as read on 9 Dec 2026.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Lo-fi & degrade: the developer calls it "a bitcrusher with effects" for "giving audio grit", digital breakup and aliasing. Facts from the Steam API and the itch.io page.

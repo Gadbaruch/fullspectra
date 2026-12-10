@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Trombone Champ"
 slug: trombone-champ
 developer: Holy Wow Studios
@@ -27,13 +27,9 @@ keywords:
     why: "You play the melody yourself, sliding the pitch continuously, rather than tapping fixed notes."
 differentiators:
   - text: "You slide the pitch freely with the mouse and can play any note at any time, so the melody is yours to hit or miss, not a set of buttons."
-    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, yousician, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Its built-in Tootmaker editor makes custom tracks that you can share and download through Steam Workshop."
-    vs: *peers
   - text: "Has a Freeplay mode for improvising on the trombone with no chart to follow."
-    vs: *peers
   - text: "Over 70 included songs, mostly classical pieces, anthems, folk songs and marches, with collectible Tromboner Cards and a hidden storyline."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -138,25 +134,3 @@ community:
 
 ## Summary
 A rhythm game where you play the trombone. Notes scroll past as slides, and you move the mouse to set the pitch and click or press a key to blow, playing classical pieces, anthems, folk songs and marches, and you're scored on how close you get. It's for anyone after a funny music game, and players can make their own tracks with the built-in editor.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- comedy / funny → suggest: playful (used)
-
-## Missing / to check
-- Research limits: trombonechamp.com (home, press kit, support), the Steam store API and the Steam news feed read 2026-12-09. Reviews known from search results only; Nintendo Life review date not seen.
-- Developer details (two-person studio, Dan Vecchitto and Jackie Lalli; Icarus Proudbottom games) come from search-result text (Wikipedia/press), not a page read; "Made in NY" comes from the press kit footer.
-- last_update: latest Steam news entry seen is Update 1.30C (19 Mar 2026); later patches may exist.
-- Steam Workshop URL built from the app ID (steamcommunity.com is blocked from this session), not opened.
-- Demos: no developer-channel video found; IGN and Nintendo trailers are official trailers posted on third-party channels, so marked official: false.
-- Nintendo Switch is not a filter platform; noted in platforms_note. Unflattened (VR) is a separate product by Flat2VR Studios and could be its own listing on VR & XR worlds.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Music games: the press kit calls it "the world's first trombone-based rhythm music game" where "you're actually playing the music". Facts from trombonechamp.com, Steam and search results.
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

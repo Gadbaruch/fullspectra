@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: iPlug2
 slug: iplug2
 developer: Oli Larkin and iPlug2 contributors
@@ -21,9 +21,8 @@ last_update_note: "Commits on 6 Dec 2026 (GitHub); no tagged releases"
 added: 2026-12-07
 differentiators:
   - text: "Also compiles to WebAssembly, so a plugin can run in a web page."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, juce, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Targets AUv3 and Web Audio Modules alongside desktop formats."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: minimal
     why: "Pitched as minimalistic code that targets many plugin APIs at once."
@@ -95,22 +94,3 @@ used_by_note: "None found."
 
 ## Summary
 A lightweight C++ framework for audio plugins and apps. One codebase targets CLAP, VST3, AU, AUv3, AAX and Web Audio Modules, and its own vector graphics toolkit handles the interface, or you can use HTML/CSS or SwiftUI on top. It also compiles to WebAssembly, so the same plugin can run in a web page. Free for closed-source use.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Platforms: Linux not listed as an official target on the site; omitted.
-- Only one mention found (LWN, ~2022, date not read). Press coverage thin.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- Licence wording: "liberal zlib-like license" per site; exact licence file not read.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: the site calls it "a simple-to-use C++ framework for developing cross-platform audio plug-ins/apps".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PEEL STEMS"
 slug: zplane-peel-stems
 developer: zplane
-developer_note: "Berlin audio tech company behind élastique time-stretching, used inside many DAWs"
 category: utilities/stem-separation
 platforms: [macOS, Windows]
 platforms_note: "Plugin for Windows 11 and Intel or Apple Silicon Macs · separate stem outputs in DAWs that support them (Ableton Live, REAPER, Pro Tools and others)"
@@ -21,11 +20,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Separates drums, bass, vocals and other in real time inside the DAW, with no rendering or uploads (about 245 ms latency)."
-    vs: &peers [izotope-photon, acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, algoriddim-neural-mix-pro]
   - text: "Each stem can go to its own DAW track for separate effects, from a single plugin instance."
-    vs: *peers
   - text: "Soundfield display and a Focus EQ to isolate a frequency range and stereo position on top of the stems."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: real-time
     why: "Separates stems live as the track plays."
@@ -75,30 +72,9 @@ mentions:
     date: "2026-07"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A real-time stem separation plugin from zplane, the company behind the élastique time-stretching used in many DAWs. Insert it on a mixed track and you get level controls for drums, bass, vocals and other, with no rendering or uploading. Stems can go to separate DAW tracks, and a Focus EQ isolates a frequency range and stereo position. Version 2 cut latency by about half.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release of PEEL STEMS 1 not confirmed (2024 assumed, medium confidence).
-- Bedroom Producers Blog coverage not reachable (security check); not used.
-- zplane's older PEEL (spectral and spatial isolation) is a separate product and was not listed.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Stem separation: a real-time stem separation plugin.
-- 2026-12-08 differentiators re-checked against new shelf peers (acon-digital-remix, audioshake-studio, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover) after merging main; still hold, `vs` updated (Claude).

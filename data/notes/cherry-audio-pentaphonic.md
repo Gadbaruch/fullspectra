@@ -1,0 +1,22 @@
+# Pentaphonic: curator notes
+
+For data/listings/cherry-audio-pentaphonic.md. Never shown on the site.
+
+## Pending keywords
+- thick / rich (Cherry Audio's "thick, rich sound quality") → no Feels equivalent; not used.
+
+## Missing / to check
+- Price: $59 is the only price on cherryaudio.com, KVR and in the launch press release (9 Dec 2026). No separate list/sale price shown; Cherry Audio often discounts later, so recheck that $59 stays the list price. One outlet quoted $55/£51/€59 (per search summary, not read).
+- VST2 is listed by Cherry Audio but isn't a filter value; noted in platforms_note.
+- Preset count: 375+ in 14 categories, including the 50 original factory patches (product page); Translucent pack (100 presets by James Dyson, $9.99) sold separately.
+- Famous use: the product page and press release name Oscar Peterson, Martin Gore, Kansas, The Moog Cookbook and R.E.M. as users of the original hardware, not this plugin; not used. SOS, MusicRadar, MusicTech, Mixonline, Attack, TapeOp and Equipboard searched for the plugin: none found. Mix with the Masters / Pensado's Place not searched (plugin released Oct 2026).
+- Reddit couldn't be searched (domain blocked for the search tool); Subreddit and Reddit sentiment unchecked.
+- The product page also lists a "Nu-Trix's Guided Tour" video; its YouTube ID wasn't found in search, so it's not in demos.
+- No written review found yet (only release news).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue; filed under Analog-style: Cherry Audio calls it a virtual instrument "that revives one of the rarest synthesizers ever made", the 1981 Gleeman Pentaphonic (DCOs with analog filter architecture).
+- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

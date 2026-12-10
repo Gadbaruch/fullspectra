@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Forbidden Planet"
 slug: eastwest-forbidden-planet
 developer: EastWest
@@ -20,11 +20,8 @@ last_update_note: "Sold on EastWest’s site in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A cinematic synth built from sampled sources, aimed at sci-fi, horror and fantasy scoring."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, future-audio-workshop-sublab, gothic-instruments-dronar, kilohearts-phase-plant, klevgrand-tomofon, korg-m1, korg-trinity, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, native-instruments-form, roland-d-50, roland-jd-800, softube-parallels, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, the-usual-suspects-jade, tracktion-biotek-3, tracktion-dawesome-myth, uvi-falcon, uvi-rumble, waves-ovox-vocal-resynthesis, xfer-serum-2, nakst-apricot, tatreal-oktopus]
   - text: "Two sources with filters, ring modulation, an arpeggiator and an XY pad."
-    vs: *peers
   - text: "Built-in effects including delay, reverb, panner and stereo doubler."
-    vs: *peers
 keywords:
   - k: cinematic
     why: "Made for scores."
@@ -79,17 +76,3 @@ used_by: []
 
 ## Summary
 A synth for film and game scores that builds pads, drones, pulses and effects from sampled sources. Two sources run through filters, ring modulation, an arpeggiator and effects, with an XY pad for movement; it lives inside EastWest's Opus player.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price not readable on EastWest’s page; $199 assumed.
-- No official demo video found on the page.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Hybrid: a sample-based cinematic synth.
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

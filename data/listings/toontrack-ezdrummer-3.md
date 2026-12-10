@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "EZdrummer 3"
 slug: toontrack-ezdrummer-3
 developer: Toontrack
@@ -21,9 +21,8 @@ last_update_note: "current version 3.1.2 per KVR Audio; its release date not fou
 added: 2026-12-08
 differentiators:
   - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
-    vs: &peers [bfd-3, bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic kits recorded at Hansa Studios."
@@ -129,25 +128,3 @@ used_by_note: "No sourced use of EZdrummer 3 found (searched 8 Dec 2026). Sound 
 
 ## Summary
 Toontrack's drum instrument for songwriters: seven acoustic kits recorded at Hansa Studios in Berlin, a library of 2,500+ MIDI grooves and fills, and tools that build the drum part for you. Bandmate suggests grooves from audio or MIDI you drop in, Tap2Find searches by a rhythm you tap, and Song Creator and the Song Track turn a groove into a full arrangement you can edit in the built-in Grid Editor. Runs as a plug-in or standalone and works with e-drum kits.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD list price: toontrack.com showed only EUR from here. Press at launch gave $179 (Sound On Sound, MusicTech search result); confirm on the US store.
-- Last update: KVR lists version 3.1.2 with no date; Toontrack release notes not read.
-- Mentions: MusicTech's AD2 vs EZD3 vs SD3 guide returned 403 to fetch; not used.
-- Used by: searched Sound On Sound, MusicRadar, MusicTech, Mix (8 Dec 2026). Only pre-v3 EZdrummer mentions found. Equipboard not checked.
-- Subreddit: none dedicated found; not searched in depth.
-- Differentiators: Bandmate and Song Creator also may exist in Superior Drummer 3 updates; worded as plain traits, not "only". Re-check against the parallel SD3 listing.
-- Song Creator wording ("intro, verse and chorus parts") from the official screenshots and Sound On Sound review; confirm.
-
-## History
-- 2026-12-08 run lead: merged the Bandmate and Song Creator differentiators into one that names Superior Drummer 3 as sharing both (toontrack.com's SD3 page lists them).
-- 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under drum-kits: Toontrack calls it a virtual drum plugin with seven kits and MIDI grooves.
-- 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

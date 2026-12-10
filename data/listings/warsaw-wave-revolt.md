@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Revolt Patchable Synth"
 slug: warsaw-wave-revolt
 developer: Warsaw Wave
@@ -20,11 +20,9 @@ last_update_note: "Version 1.1 available; weekly free preset and colour packs in
 added: 2026-12-08
 differentiators:
   - text: "You fill four oscillator slots and eight modulator slots with the types you want, then connect them on one page."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, xils-lab-xils-3-le, xils-lab-xils-4, synthvr, komorra-mkpryzmat]
   - text: "Serial or parallel filters with free routing and four reorderable effect slots."
-    vs: *peers
   - text: "A randomiser where you pick which parameters and groups may change, and by how much."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Choose and connect oscillators, modulators and filters."
@@ -78,17 +76,3 @@ used_by: []
 
 ## Summary
 A software synth you assemble on one page: four oscillator slots (analog-style, wavetable or noise), eight modulators, serial or parallel filters and four effect slots, all connected through a visual mod matrix. A randomiser lets you choose which parameters may change. It runs on Mac, Windows and Linux, with a free version.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found yet.
-- Free version limits not detailed on the page.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Modular synths: a patchable synth where you choose and connect the modules.
-- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

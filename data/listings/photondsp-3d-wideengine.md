@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "3D WideEngine"
 slug: photondsp-3d-wideengine
 developer: PhotonDSP
-developer_note: "Kyiv-based maker of Windows audio plug-ins (3D GammaDelay, 3D WideEngine, free TapeEngine)"
 category: effects/stereo-imaging
 platforms: [Windows]
 platforms_note: "Windows 10 or 11, 64-bit only, x86-64 CPU (Intel Core i5-3470S or better), 8 GB RAM · 3D view needs OpenGL 3.3 Core or later; the 2D view works without it · min. 1920 × 1080 display · no macOS, AU or AAX build"
@@ -20,13 +19,9 @@ last_update_note: "3D version (v1.5.1) released 4 Dec 2026; WideEngine first lau
 added: 2026-12-09
 differentiators:
   - text: "Its interface is a 3D model of a hardware unit you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
-    vs: &peers [auburn-sounds-panagement-2, cableguys-panshaper, brainworx-bx-stereomaker, klevgrand-haaze-2, sonnox-voxdoubler, soundtoys-microshift, waves-b360-ambisonics-encoder, waves-abbey-road-studio-3, waves-abbey-road-reel-adt, waves-center, waves-cla-nx, waves-brauer-motion, waves-doubler, waves-nx-germano-studios-new-york, waves-nx-virtual-mix-room, waves-nx-ocean-way-nashville, waves-s1-stereo-imager, waves-ps22-stereo-maker, waves-um225-um226, xfer-dimension-expander, polyverse-wider, lewitt-space-replicator, fiedler-audio-dolby-atmos-composer]
   - text: "Five bands, each with its own pan, Haas delay and detune, and a switch to process the whole band or only its Side signal."
-    vs: *peers
   - text: "An Advanced Spatial section mixes asymmetric harmonics, comb filtering, micro reflections and phase decorrelation from four simple controls."
-    vs: *peers
   - text: "The only Windows-only tool on this shelf: a 64-bit VST3 with no macOS, AU or AAX build."
-    vs: *peers
 keywords:
   - k: spacey
     why: "Built to push sounds wide, from mono to a full stereo spread."
@@ -96,41 +91,8 @@ mentions:
     url: https://www.kvraudio.com/news/photondsp-releases-gammadelay-and-wideengine-vst3-windows-68593
     date: "2026-09"
     note: "First release announcement of WideEngine."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://photondsp.com/support
-      note: "PhotonDSP support form"
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@PhotonDSP
 used_by: []
 ---
 
 ## Summary
 A five-band stereo imager for Windows whose controls sit on a 3D model of a hardware unit: rotate it, zoom in and turn knobs while the track plays, or switch to a flat 2D view. Each band gets its own pan, Haas delay and detune, aimed at the whole band or just its Side signal, and an Advanced Spatial section adds width with harmonics, comb filtering, short reflections and decorrelation. Meant for mixing engineers and producers on Windows who want to widen or fix stereo images by frequency, including turning mono sources into stereo.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Price: photondsp.com shows $49 (9 Dec 2026); KVR Marketplace lists $50 (with a 60%-off launch sale to 11 Dec 2026). The developer's price is used. No euro price published. The 2D WideEngine launched at $125 (rekkerd, Sept 2026) and was listed at $150 on KVR.
-- Activations: KVR says up to three active installations; photondsp.com doesn't state a number.
-- First release: WideEngine launched as a 2D plug-in in Sept 2026 (KVR news 68593, rekkerd 28 Sept 2026); the 3D version followed on 4 Dec 2026. Treated as the same product line; confirm if PhotonDSP sees them as separate products.
-- Demos: only one official video found; no independent demos or reviews yet.
-- Used-by search: nothing found (new product; no SOS/MusicTech/MusicRadar/Mix/Tape Op/Attack/Equipboard hits). Reddit couldn't be searched; Instagram and TikTok: nothing found.
-- No social accounts beyond YouTube are linked from photondsp.com.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Stereo imaging: developer page title "Five-Band Stereo Imager VST3 for Windows" and description of shaping stereo width by frequency.
-- 2026-12-09 differentiators re-checked against new shelf peers (polyverse-wider); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

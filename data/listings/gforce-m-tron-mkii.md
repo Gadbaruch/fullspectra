@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "M-Tron MkII"
 slug: gforce-m-tron-mkii
 developer: GForce Software
@@ -22,11 +22,9 @@ tags: [emulation]
 instrument: [other-keys]
 differentiators:
   - text: "Models the 1963 dual-manual Mellotron MkI/MkII: rhythms and accompaniments on the left manual, leads on the right."
-    vs: &peers [aas-lounge-lizard-ep-5, arturia-b-3-v, arturia-clavinet-v, arturia-cp-70-v, arturia-farfisa-v, arturia-mellotron-v, arturia-piano-v, arturia-stage-73-v, arturia-vox-continental-v, arturia-wurli-v, spitfire-audio-bbc-symphony-orchestra-piano, spitfire-audio-chateau-piano, spitfire-audio-shakespeares-church-organ, waves-clavinet, waves-electric-200-piano, waves-electric-88-piano, waves-electric-grand-80-piano, waves-grand-rhapsody-piano, crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv, modartt-pianoteq, dussek, punk-labs-onetrick-keys]
   - text: "132 tape banks and over 4,500 samples from the Streetly archive, several never released before, played unlooped."
-    vs: *peers
   - text: "Host-synced rhythm tapes, a two-second rewind, a brake wheel and key-by-key edits of tape start, detune and pan."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Tapes from a 1960s Mellotron."
@@ -72,13 +70,6 @@ mentions:
     date: "2022-04"
     note: "Review."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "Producer Mitchell Froom praises it in a quote on GForce's page; a developer testimonial, not a credited use, so not listed."
@@ -86,18 +77,3 @@ used_by_note: "Producer Mitchell Froom praises it in a quote on GForce's page; a
 
 ## Summary
 A software model of the Mellotron MkI and MkII, the 1963 dual-manual tape-replay console built as home entertainment. The left manual plays rhythm and accompaniment tapes and the right plays lead sounds, from 132 tape banks curated by Streetly Electronics' Martin Smith. Tapes play unlooped, with the original's rewind time, and can sync to the host.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD list price assumed from GForce's € price ($349.99 at launch); confirm.
-- GForce's product page now titles it simply 'MkII'.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Keys: a model of a tape-replay keyboard (same shelf as Mellotron V).
-- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (modartt-pianoteq) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

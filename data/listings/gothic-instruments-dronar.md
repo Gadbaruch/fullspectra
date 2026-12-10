@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "DRONAR Master Edition 1.5"
 slug: gothic-instruments-dronar
 developer: Gothic Instruments
@@ -20,11 +20,9 @@ last_update_note: "Version 1.5 with new presets and fixes (Dec 2026)"
 added: 2026-12-08
 differentiators:
   - text: "Eight evolving layers (bass, mids, highs, effects) follow the chord you hold."
-    vs: &peers [arturia-analog-lab, arturia-augmented-brass, arturia-augmented-grand-piano, arturia-augmented-mallets, arturia-augmented-persia, arturia-augmented-strings, arturia-augmented-voices, arturia-augmented-woodwinds, arturia-augmented-yangtze, arturia-minifreak-v, arturia-pigments, arturia-pure-lofi, future-audio-workshop-sublab, kilohearts-phase-plant, klevgrand-tomofon, korg-m1, korg-trinity, kv331-audio-synthmaster-2, kv331-audio-synthmaster-3, lunacy-cube, native-instruments-form, roland-d-50, roland-jd-800, spitfire-audio-albion-colossus, spitfire-audio-aperture-cassette-symphony, spitfire-audio-bbc-radiophonic-workshop, spitfire-audio-bt-phobos, spitfire-audio-eric-whitacre-contrast, spitfire-audio-eric-whitacre-eternity, spitfire-audio-fractured-strings, spitfire-audio-fragile-string-evolutions, spitfire-audio-hans-zimmer-strings, spitfire-audio-impressionism, spitfire-audio-jupiter, spitfire-audio-olafur-arnalds-cells, spitfire-audio-orbis, spitfire-audio-phoenix, spitfire-audio-polaris, spitfire-audio-symphonic-motions, spitfire-audio-woodwind-evolutions, surge-xt, the-usual-suspects-jade, uvi-falcon, waves-ovox-vocal-resynthesis, xfer-serum-2, uvi-rumble, softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth, eastwest-forbidden-planet, nakst-apricot, tatreal-oktopus]
   - text: "2,107 presets from 50 GB of live instruments, sound design and synth recordings."
-    vs: *peers
   - text: "Six main controls designed for one-handed playing, with a free webcam hand-tracking controller, DRONAR HAND."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: cinematic
     why: "Atmospheres from a trailer-music label."
@@ -77,21 +75,3 @@ used_by: []
 
 ## Summary
 A Kontakt instrument for atmospheres: hold a chord and eight evolving layers of bass, mids, highs and effects build around it. Its 2,107 presets come from 50 GB of recordings made by trailer-music label Gothic Storm, and six main controls shape everything live. Version 1.5 adds presets and stability fixes.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- No demo video found yet.
-- First release year (2018) inferred from the 2016-18 recording project; confirm.
-- The page names studios that used Gothic Storm sounds; not cited as used-by for this instrument.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Hybrid: layered recorded and synth sources combined into one instrument.
-- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

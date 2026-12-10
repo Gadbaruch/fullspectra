@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "NEUTRINO"
 slug: neutrino
 developer: STUDIO NEUTRINO
@@ -23,11 +23,9 @@ last_update_note: "Third generation Tau (v3), update page dated 14 Aug 2026; fir
 added: 2026-12-08
 differentiators:
   - text: Takes a MusicXML score from notation software as its input, and its AI estimates timing, pitch, voice quality and breathiness from it.
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: Free software whose official voice libraries were all free to download as of May 2025; 17 characters were published by September 2026.
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: Also runs in the browser as Neutrino Orbit, which stayed available while desktop downloads were suspended in November 2026.
-    vs: [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
+peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "The AI decides timing, pitch and tone from the score; you don't draw singing parameters by hand."
@@ -111,20 +109,3 @@ used_by: []
 
 ## Summary
 A free AI singing synthesizer from Japan. You give it a score as a MusicXML file with Japanese lyrics, and its models estimate the timing, pitch, voice quality and breathiness a singer would use, then a vocoder renders the voice in one of its characters. It runs on Windows, Mac and Linux, or in the browser as Neutrino Orbit. It suits Japanese-language songwriters and hobbyists who want a realistic vocal from a written score without buying a voicebank.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Desktop downloads suspended since 22 Nov 2026 ("for the time being", security review); the listing keeps the desktop platforms because the software exists and Orbit still works. Recheck when distribution resumes.
-- Images: none. The site shows character illustrations, not the software's interface (the brief forbids artwork); no official screenshots found. Neutrino Orbit's interface could be captured only by screenshotting it ourselves, which the image rules don't cover.
-- Mentions: VocaSphere, ITmedia, SLEEP FREAKS and VocaloidNews pages are not reachable from this session; titles and notes come from search results. No English-language review found.
-- Platforms: the about page says Windows, macOS, Linux "and online"; Google Colab support is from earlier notes on the downloads page, not rechecked after the suspension.
-- Slug is plain `neutrino` (no developer prefix): the developer and product share the name.
-- Demo qNxsCiTZKMc (found in search) turned out not to be about NEUTRINO; excluded.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Voices: the about page calls it "最新の歌声生成AIを搭載した歌声シンセサイザー" (a singing-voice synthesizer with the latest singing-generation AI). Facts from studio-neutrino.com (about, FAQ, downloads, Orbit, both news notices, terms), search results for mentions, and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

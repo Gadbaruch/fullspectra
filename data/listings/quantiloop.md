@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Quantiloop"
 slug: quantiloop
 developer: Stephan Marx
@@ -20,13 +20,10 @@ last_update_note: "2.98.5 (18 Aug 2025): library upgrades and iOS compatibility 
 added: 2026-12-08
 differentiators:
   - text: "Laid out like a 4-track hardware loop pedal, with big on-screen switches and MIDI foot-controller mapping for hands-free use."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Tracks can play in parallel or in serial, so each one can hold a verse, chorus and bridge to switch between."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Controls the Singular Sound BeatBuddy drum pedal, syncing tempo and triggering its fills and transitions."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
   - text: "Has a Dub Mode, inspired by Ed Sheeran's custom loop pedal, that turns off overdubbing so tracks start and stop with one tap."
-    vs: [audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, loopy-pro, native-instruments-traktor-play, native-instruments-traktor-pro, sooperlooper, algoriddim-djay-pro, mixvibes-remixlive, tranzient]
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Four loop tracks with endless overdub layers make up the whole performance."
@@ -126,24 +123,3 @@ used_by: []
 
 ## Summary
 A live looper for iPhone and iPad that behaves like a four-track loop pedal. You record and overdub up to four tracks in sync, either in parallel or as song parts to switch between, with live quantising, a rhythm guide, input and output effects and MIDI foot-controller control. It's for guitarists, singers and beatboxers who want a pedal-style looper on stage or for practice.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- looper pedal → suggest: hardware-like (already used)
-
-## Missing / to check
-- Two App Store apps exist (free with in-app Pro upgrade, and paid Quantiloop Pro); same developer and version history. Search results also showed a $299 Pro upgrade price in another region; the US pages read here show $14.99.
-- first_release: quantiloop.com uploads and App Store copyright start in 2016; MusicRadar's launch article date not seen.
-- quantiloop.com's homepage was last edited in Feb 2019; its press list is older (2017–2018).
-- The "only looper with full BeatBuddy support" claim on quantiloop.com is the developer's; the differentiator states the feature without "only".
-- Images are iPhone screenshots; iPad screenshots weren't separated out.
-- Famous use: none found (search turned up only a forum user).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Live performance & looping: the developer calls it a "Live Quantizing Looper" "built for live performance". Facts from quantiloop.com and both App Store pages; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

@@ -1,0 +1,13 @@
+# Mix Universe: curator notes
+
+For data/listings/mix-universe.md. Never shown on the site.
+
+## Missing / to check
+- Early Access; the developer says it is not a DAW and not meant for live performance (per the Steam page in search results).
+- Royalty-free instruments may be used commercially, per Steam; audio export not confirmed.
+- No independent reviews found; mentions empty.
+- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
+- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam and mixuniverse.net call it 'a musical sandbox game'. Facts from the Steam API and news, mixuniverse.net, YouTube oEmbed and search results.

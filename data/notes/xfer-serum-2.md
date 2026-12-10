@@ -1,0 +1,33 @@
+# Serum 2: curator notes
+
+For data/listings/xfer-serum-2.md. Never shown on the site.
+
+## Pending keywords
+- versatile → suggest: new (five engines cover most synth roles)
+
+## Missing / to check
+- Shelf: Xfer calls it an "Advanced Hybrid Synthesizer" and the Why Serum text calls it a wavetable synth. Filed under Instruments › Hybrid (multisample + sample + synth engines); Synths › Wavetable is the alternative. See taxonomy proposal in the report.
+- Serum (legacy, v1) is not sold separately any more (the product menu has only Serum 2; Serum 2 is a free upgrade). No separate listing.
+- Formats: Xfer lists VST3, AU, AAX; no standalone and no CLAP mentioned.
+- Latest Mac/Windows build number not checked (KVR forum shows 2.0.20 on 2025-06-30).
+- Used-by sources mostly predate Serum 2; noted in used_by_note.
+- Xfer also released Shrub (Nov 2026), a free stripped-down Serum for the M-VAVE FM-1 hardware with a browser editor (shrub.audio): hardware firmware, so out of scope; not listed.
+- Reddit not searched (blocked for research tools). Equipboard not checked.
+
+## History
+- 2026-12-07 draft created by agent (maker crawl: Xfer Records), requested by Gad. Filed under Hybrid: Xfer's product title "Advanced Hybrid Synthesizer".
+- 2026-12-07 approved by Gad ("approve all")
+- 2026-12-07 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 31 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (korg-m1); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (uvi-falcon); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kv331-audio-synthmaster-3, kv331-audio-synthmaster-2); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (lunacy-cube, roland-jd-800); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (kilohearts-phase-plant, native-instruments-form); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-d-50, korg-trinity, future-audio-workshop-sublab); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (the-usual-suspects-jade); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gothic-instruments-dronar, klevgrand-tomofon); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (uvi-rumble); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (softube-parallels, tracktion-biotek-3, tracktion-dawesome-myth); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (eastwest-forbidden-planet); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
+- 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.

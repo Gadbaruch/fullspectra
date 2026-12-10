@@ -1,0 +1,24 @@
+# MuLab: curator notes
+
+For data/listings/mutools-mulab.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- Images: the overview screenshot from the product page, saved through a browser (the site refuses plain downloads). It is the only screenshot on the page (960×540).
+- price_usd: only EUR is published; USD set equal as a placeholder.
+- first_release: MuLab 4 existed by 2012 (MuTools YouTube); earlier versions exist, first year not found.
+- The plugin version is VST2 only (not a filter value), so formats lists Standalone.
+- Mentions, forum (mutools.com has a Connect page and a KVR presence) and socials not checked. Reddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: mutools.com calls it a tool "to create, record, edit and finalize your music"
+- 2026-12-07 demos oEmbed-checked; no images saved (site blocks downloads)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 images added from official pages (saved through a browser where the site blocks downloads)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

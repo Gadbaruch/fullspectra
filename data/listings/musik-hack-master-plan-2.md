@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Master Plan 2"
 slug: musik-hack-master-plan-2
 developer: Musik Hack
@@ -27,13 +27,10 @@ keywords:
     why: "A big Loud knob and tactile per-circuit controls instead of a long chain of separate plug-ins."
 differentiators:
   - text: "Masters with one window of circuits (Loud, Thick, Tape, Calm, Body, Wide and more) that you set yourself; it has no automatic genre match."
-    vs: &peers [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "An Optimal Loudness Meter shows whether the mix is in the safe range, near optimal loudness or over-limited, and Auto Input Leveling sets the input."
-    vs: *peers
   - text: "Legacy Mode switches back to the whole Master Plan 1 signal chain, and a low-latency mode runs every circuit for tracking or live use."
-    vs: *peers
   - text: "Can be bought rent-to-own over 12 monthly payments, after which you own the licence."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -108,23 +105,3 @@ used_by_note: "None found. The product page has an 'In use on real projects' sec
 
 ## Summary
 An all-in-one mastering plug-in: one window holds a loudness maximiser around a large Loud control, glue compression, four saturation flavours, low/mid/high EQ, a dynamic resonance tamer (Calm), stereo width and full metering. Version 2 rebuilt the signal chain and added reference-track comparison, loudness-matched bypass, automatable snapshots and an Optimal Loudness Meter. It's for self-producing artists and mixers who want to finish their own masters in the DAW without building a chain of separate plug-ins.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- loud → not on the Feels list
-
-## Missing / to check
-- Shelf: Mastering assistants is "guided or automatic mastering"; Master Plan is guided (Auto Input Leveling, Optimal Loudness Meter) but manual, and Musik Hack says "no magic button". Effects › Dynamics would be the alternative.
-- Price: page shows $179 with $249 struck through and "Holiday Sale: up to 50% off applied at checkout"; SOS called $179 the introductory price. Euro price not seen.
-- First release: Master Plan 1, May 2023, from a Mix Online launch item seen in search; Musik Hack's blog (25 Oct 2026) says MP2 "has been out for a few weeks", slightly earlier than the press dates.
-- Images: product-page screenshots are on static.musikhack.com (blocked here); used a cropped official video thumbnail.
-- Mentions: from search results; outlets not read directly.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › Mastering assistants: "all-in-one mastering plugin" with auto input leveling and a guiding loudness meter, next to Ozone. Facts from musikhack.com (product and about pages), search results (SOS, Sonicstate, Magnetic, Mix, MusicRadar) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

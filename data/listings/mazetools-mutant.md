@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Mazetools Mutant"
 slug: mazetools-mutant
 developer: Ectoplastic
@@ -20,11 +20,8 @@ last_update_note: "Released 27 Mar 2020; version 1.5 'Next Level Mutation' Dec 2
 added: 2026-12-09
 differentiators:
   - text: "Loops are played by drawing paths across the faces of a cube, and rotating the 'hypercube' replays them in eight variations of chords, speed and pitch."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, helio, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Snapshots of a loop go into a 3D cloud sorted by mood, energy and structure, where two can be merged into a new 'mutation'."
-    vs: *peers
   - text: "Runs on phones and tablets as well as desktop, with Ableton Link for syncing with other apps."
-    vs: *peers
 keywords:
   - k: loop-based
     why: "A quantised loop machine is the core of every session."
@@ -125,21 +122,3 @@ used_by: []
 
 ## Summary
 A loop-making app built around a cube. You draw paths across its faces to play seven instruments (synths, two drum sequencers and a sampler with slice, granular and pitch modes), each with envelope, filter and effects, and a quantised loop machine records what you play. Turning the "hypercube" replays the loop in new keys, tempos and pitches; snapshots save loops to a playlist and a 3D cloud where two can be merged into a new one. It's for anyone who wants to sketch loops and explore sound rather than arrange full songs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- multiperspective → leave in summary
-
-## Missing / to check
-- Android: the developer site lists Mutant for Android; the Google Play page wasn't reachable from this session (developer link used).
-- Steam shows too few reviews to score; App Store rating 4.2 from 31 per search result (not opened).
-- Shelf: alternatives are Workstations › Grooveboxes (built-in synths, drum sequencers and sampler) or Toys › Musical toys.
-- Used by: none found; not expected.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: the developer says Mutant "lets you make music in loops" and "stands for experimenting"; the hypercube workflow fits no standard workstation shelf. Facts from the Steam page, API and news, mazetools.com, the App Store lookup API, Gearnews and Synthtopia, and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
-- 2026-12-09 link check: the Google Play developer page returned 404, so it was removed; Android stays per the developer site (Claude).
-- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

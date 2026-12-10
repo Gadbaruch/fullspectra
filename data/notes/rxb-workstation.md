@@ -1,0 +1,21 @@
+# RXB Workstation: curator notes
+
+For data/listings/rxb-workstation.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Developer credit differs by store: Brand RPB (Steam, site footer), Ryno Brand (App Store), Global_X_Brand (YouTube). Listed as Brand RPB.
+- iPad euro price not read.
+- MIDI: Windows supports a MIDI keyboard for NOISE/KEYS; the iPad version leaves out MIDI controller input (developer page). MIDI file import/export shown in a Steam screenshot.
+- No VST hosting mentioned anywhere.
+- Mentions: no coverage found ("RXB Workstation" search returns only unrelated results). Reddit not checked.
+- Used by: none found; not expected.
+- Reality confidence medium: on sale on Steam and the App Store with a developer page and a video series, but no independent coverage.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Grooveboxes: the developer calls it "a pad-first production and mixing workstation" with 16 pads and a 32-step grid. Facts from the developer page (rynobrand.github.io), the Steam store API, the iTunes lookup API and YouTube oEmbed.
+- 2026-12-09 differentiators checked against all 21 live listings on the shelf (Claude).
+- 2026-12-09 added to the list "Sample flipping: chop, stretch, resample" (Chop it).
+- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.

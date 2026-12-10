@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "AudioShake Studio"
 slug: audioshake-studio
 developer: AudioShake
@@ -28,11 +28,9 @@ keywords:
     why: "Splits further than the usual four stems: lead vs backing vocals, electric vs acoustic guitar, piano, keys, winds and strings."
 differentiators:
   - text: "Separates electric from acoustic guitar and lead from backing vocals, alongside drums, bass, piano, keys, winds and strings."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "The same models are sold to record labels, publishers and film studios for sync, remastering and immersive mixes."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "Runs entirely in the browser, with an API and SDK from the same company for building it into other software."
-    vs: [acon-digital-remix, fadr, gaudio-studio, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -115,23 +113,3 @@ used_by_note: "AudioShake lists labels and studios (Warner, Universal, Sony, Dis
 
 ## Summary
 A browser app that splits a song into stems with AI. Upload a track and choose what to pull out: vocals (lead and backing separately), drums, bass, electric or acoustic guitar, piano, keys, winds, strings or an instrumental. It's for independent artists and producers who need stems for remixes, sync licensing, sampling or live sets, built on the same models AudioShake sells to labels and studios.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Name: the request said "AudioShake Indie". AudioShake's own Indie launch post now carries an update saying AudioShake Indie and AudioShake Live "are now one app, AudioShake Studio", so the listing uses the current name.
-- Pricing, file limits and output formats: studio.audioshake.ai didn't respond from this session (no workaround tried). The homepage only says "Free to start, nothing to install". Price model set to freemium at $0; confirm the paid tiers.
-- Images: no interface screenshot of Studio found on audioshake.ai; the app itself couldn't be opened. Look for a press kit.
-- Stem list comes from the model list on the instrument-separation product page; check which models the self-serve app exposes vs. the API only.
-- First release: Indie launched 17 Feb 2022 (launch post and Hypebot). Last update set from the press list (low); no product changelog found.
-- MBW mention comes from search results (not opened); MusicRadar title and date read from the page.
-- Famous use: none found for the Studio app specifically.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad as "AudioShake Indie"; filed under Stem separation: AudioShake calls itself an AI audio-separation company and Studio splits songs into stems. Facts from audioshake.ai (home, product, team, Indie launch post, press); demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `gaudio-studio` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).

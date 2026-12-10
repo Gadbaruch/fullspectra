@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Pure Data"
 slug: pure-data
 developer: Miller Puckette
@@ -20,9 +20,8 @@ last_update_note: "Pd 0.57-0 is the current stable release on Miller Puckette's 
 added: 2026-12-07
 differentiators:
   - text: "The open-source visual language started by Miller Puckette in 1996."
-    vs: &peers [audulus, bespoke-synth, cardinal, cherry-audio-voltage-modular, cycling-74-max, mirack, native-instruments-reaktor, patchworld, plogue-bidule, plugdata, symbolic-sound-kyma, usine-hollyhock, vcv-rack, sigilgraph, neon-patcher, silicon-droid-hexen]
   - text: "Vanilla Pd is small and runs almost anywhere."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "Patch sound and control from basic objects: oscillators, delays, math, messages."
@@ -132,25 +131,3 @@ used_by:
 
 ## Summary
 The open-source visual programming language for sound and media, started by Miller Puckette in 1996: you place objects in a patch and connect them with cords to build synths, effects, sequencers and interactive systems from the ground up. "Vanilla" Pd is small and runs almost anywhere; a library manager (Deken) adds community externals, and forks such as Purr Data and plugdata build on it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Modular & patching: the skill names Pure Data as a visual patcher for this shelf (puredata.info calls it "an open source visual programming language for multimedia"). Code › Audio languages is the alternative.
-- Licence wording not checked against the LICENSE file.
-- puredata.info sits behind a bot check; content read in the browser.
-- No official YouTube channel found; demos are independent tutorials.
-- Used by: one sourced claim. Ryoji Ikeda (FACT) and Myriam Bleau (CDM) mentions were search snippets only; not read. Equipboard not checked.
-- Reddit (r/puredata) not checked.
-- Externals, abstractions and patches are add-ons: not listed. plugdata has its own listing.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/modular-patching: visual patcher, per the skill's rule for Pure Data
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.

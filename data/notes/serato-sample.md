@@ -1,0 +1,16 @@
+# Serato Sample: curator notes
+
+For data/listings/serato-sample.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release year (2019) from memory; confirm.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Samplers: a chop-and-play sampler plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (excite-audio-bloom-ensemble-mallets) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (infinite-digits-nemabreak); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).

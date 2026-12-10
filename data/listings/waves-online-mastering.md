@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Waves Online Mastering"
 slug: waves-online-mastering
 developer: Waves
@@ -20,11 +20,9 @@ last_update_note: "Next-generation engine with reworked Precise style and lower 
 added: 2026-12-08
 differentiators:
   - text: "Paid per finished master with credits (packs of 1, 5 or 15) or yearly plans of 36 or unlimited masters."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Its controls are three styles (Precise, Organic, Elevating) and two tone options, Presence and Depth, with no loudness target setting."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Masters stay in your library for up to 180 days and can be re-previewed with new settings before you spend a credit."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, matchering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+peers_checked: 2026-12-09
 tags: [ai]
 keywords:
   - k: automatic
@@ -119,25 +117,3 @@ used_by_note: "The product page quotes producers and engineers (Tony Maserati, K
 
 ## Summary
 Waves' browser-based AI mastering service. You upload a finished stereo mix, the engine masters it, and you shape the result with three styles, two tone options and an optional reference track while previewing 30 seconds free. You then spend a credit to download the full master as WAV or MP3. It's for songwriters and producers who want a quick, cheap master without plug-ins or a mastering engineer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- mastering → suggest: new (function; the shelf says it)
-
-## Missing / to check
-- No image: the interface image on waves.com (/images/products/online-mastering/07-2026/powerful-mastering.png) is served from media.wavescdn.com, which this session can't reach. Add one when the host is allowed. No other official interface image found.
-- Credit prices are the current sale prices on the pricing page; the listed full price is $9.99 per credit.
-- last_update: the next-generation engine announcement (Mixonline "Waves announces the next generation of Waves Online Mastering", Rekkerd) was seen only in search results, about mid-2025 by their age; the page itself was redesigned with July 2026 assets.
-- Launch month from Mixonline / DJ Mag coverage in search results (Sept 2023).
-- Getting-started link is from search results; not opened.
-- Testimonials on the product page aren't used as "used by" (see used_by_note).
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Mastering assistants: Waves sells it as "AI Mastering Online" that "turns any mix into a polished, release-ready master". Facts from waves.com/online-mastering, its pricing and FAQ pages; demos checked with YouTube oEmbed (official videos taken from the product page's video list).
-- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

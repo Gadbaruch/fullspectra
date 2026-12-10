@@ -1,0 +1,21 @@
+# Renardo: curator notes
+
+For data/listings/renardo.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Status: 1.0 is alpha and the README says a deep refactor is under way; reality_confidence set to medium.
+- Two of the demos show FoxDot (the parent project), titled as such. No independent Renardo coverage found; the only mention is about FoxDot.
+- Licence: GPL-3.0 per README (GitHub licence detection shows NOASSERTION).
+- Images: the official app icon (code-tool rule: no official editor screenshot found).
+- Should FoxDot itself get a listing? Original repo looks unmaintained; Renardo seemed the better pick.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the README calls it a "Live coding environment for Python".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-07 official app icon added (Gad: fix listings with no images)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

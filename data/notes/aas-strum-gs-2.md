@@ -1,0 +1,21 @@
+# Strum GS-2: curator notes
+
+For data/listings/aas-strum-gs-2.md. Never shown on the site.
+
+## Pending keywords
+- strumming / chord voicing → function, not a Feel
+
+## Missing / to check
+- Price: $199 list on applied-acoustics.com with a holiday sale at $99 (2026-12-07). The 2015 press release gave $199 suggested retail too.
+- First release: the press release is dated 24 March 2015; the installers page lists v2.0.0 from March 2015.
+- Presets: 253 (103 acoustic, 150 electric) and 707 loops, from the product page.
+- Sentiment: little recent discussion found; based on the 2015 coverage only.
+- Mentions: only three found; MusicRadar date is the year only. Computer Music video counted as a demo, not a mention.
+- Tags: not tagged [emulation]: it models guitars, not a piece of music hardware. "realistic" is backed by AAS's own claim, not a reviewer.
+- Formats: VST2 too (see platforms_note).
+- Community: no forum or Discord found; social channels other than YouTube not checked.
+- Famous use: none from an independent source.
+
+## History
+- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments → Strings with instrument [guitar] (Gad confirmed): AAS's press release says it "reproduces the sound of acoustic guitars and also the playing techniques of a guitar player", and the product page calls it "your new session guitarist". Facts from applied-acoustics.com (product, resources, 2015 press release). Demos checked with YouTube oEmbed (7). 2 official interface images.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: Stochas
 slug: stochas
 developer: Surge Synth Team
@@ -21,9 +21,8 @@ last_update_note: "v1.4.0 (GitHub, 19 Nov 2026): chain dialog, mono-mode weights
 added: 2026-12-07
 differentiators:
   - text: "Every note has a probability for whether, when and how it plays."
-    vs: &peers [audiomodern-riffer, dystopian-waves-krusis, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, trackbout-ripchord, w-a-production-instachord-2, xfer-cthulhu, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Free and open source, with four layers for polyrhythms."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Per-step probability for trigger, timing, velocity and length; patterns never repeat exactly."
@@ -98,34 +97,8 @@ community:
     - type: GitHub Issues
       status: official
       url: https://github.com/surge-synthesizer/stochas/issues
-  channels:
-    - label: GitHub
-      url: https://github.com/surge-synthesizer
 used_by: []
 ---
 
 ## Summary
 A free, open-source step sequencer where every note can have a probability: whether it plays, how early or late, how loud and how long. Four layers can run at different speeds and lengths for polyrhythms, notes can be chained so one triggers another, and scales and chords keep things in key. Sends MIDI to any instrument. For generative melodies and drums that keep changing.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- generative is a Workstations/Toys/Code feel; suggest allowing it for Effects › MIDI tools.
-
-## Missing / to check
-- Developer: listed as Surge Synth Team (current maintainer). Original commercial release date by Audio Vitamins not found; first_release is the open-source release (Aug 2020).
-- Formats: macOS DMG and Windows installer contents not inspected; README mentions AU and standalone. KVR's title also lists CLAP (unverified, left out).
-- Linux format (VST3?) not checked.
-
-## History
-- 2026-12-07 draft created by agent (maker crawl: Surge Synth Team), requested by Gad. Filed under MIDI tools: official description "probabilistic polyrhythmic sequencer plugin".
-- 2026-12-07 approved by Gad ("approve all")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 2 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

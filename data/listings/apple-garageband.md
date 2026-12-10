@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "GarageBand"
 slug: apple-garageband
 developer: Apple
@@ -21,9 +21,8 @@ last_update_note: "Mac 10.4.15 (18 Nov 2026) and iOS 2.3.20 (22 Oct 2026), per A
 added: 2026-12-07
 differentiators:
   - text: "Free on Mac, iPhone and iPad, with Smart Instruments and Drummer."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, serato-studio, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Projects open directly in Logic Pro."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: playful
     why: "Smart Instruments and touch instruments on iOS make it feel like playing, not engineering."
@@ -112,24 +111,3 @@ used_by:
 
 ## Summary
 Apple's free music app for Mac, iPhone and iPad: record voice and instruments, play touch and Smart Instruments, build songs from Apple Loops and let Drummer play along. The iOS version adds Live Loops for clip-style jamming. It's the usual first DAW for Apple users, and projects open directly in Logic Pro when you outgrow it.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- Mac and iOS apps are separate products with different version numbers; filed as one listing (same name, same developer). Split if Gad prefers.
-- The Rihanna 'Umbrella' GarageBand drum loop story is widely repeated but no primary source was read; not added.
-- Mentions are older reviews (SOS GarageBand 10 from 2013-era); no recent full review found.
-- No official Apple GarageBand videos found on YouTube; demos are independent.
-- Reddit (r/Garageband) and Instagram/TikTok not checked (Reddit blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: apple.com calls it "a fully equipped music creation studio"; Mac and iOS covered in one listing
-- 2026-12-07 versions from App Store version histories; images are official App Store screenshots; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

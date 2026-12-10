@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Cosmic DJ"
 slug: cosmic-dj
 developer: "Gl33k"
@@ -29,11 +29,8 @@ keywords:
     why: "Steam promises 'a set of funky instruments' to tap out beats with."
 differentiators:
   - text: "A story mode of six short adventures in which you repair 'Jamtennas' across the galaxy by building jams on a tap-in or grid step sequencer."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "Exports each jam as an MP3 and has you make album art for it from photos, stickers and drawings."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "Released in 2014 by Devolver Digital, with no Steam updates since it left Early Access that October."
-    vs: [10-second-mixtape, audiosurf-2, beat-games-beat-saber, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -107,13 +104,3 @@ used_by: []
 
 ## Summary
 A short, funny music-making game in which you play a galactic DJ: in each level you tap beats on four pads or place them on a step grid, choosing from keyboards, drums, guitars and voice samples, to fix the galaxy's 'Jamtennas'. A quick-play mode skips the story, and every jam can be turned into an MP3 with homemade album art. It's for anyone who wants a few hours of light, playful beat-making rather than a challenge.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- Gl33k site and iOS App Store link (id911017625) not live; listed only on Steam. Product still sold on Steam, not updated since 2014.
-- Mentions from search results; not read in full. Steam review count from search results, not the Steam API.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Music games: Steam calls it a 'pick-up and play musical experience' with a story mode of six adventures. Facts from the Steam API and news, cosmicdjgame.com, YouTube oEmbed and search results.

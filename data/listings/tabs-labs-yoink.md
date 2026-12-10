@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "yoink"
 slug: tabs-labs-yoink
 developer: tabs labs
@@ -27,11 +27,8 @@ keywords:
     why: "One search box and a few filters; results go straight into the DAW by drag and drop."
 differentiators:
   - text: "Searches online videos for vocal clips by what is said in them, rather than organising samples already on your drive."
-    vs: &peers [adsr-sample-manager, algonaut-atlas-2, basehead, iced-audio-audiocortex-2, loopmasters-loopcloud, output-co-producer, reason-studios-recycle, samplism, sononym, soundly, splice-desktop, vibseek-studio, waves-cosmos-sample-finder]
   - text: "Filters results by Creative Commons licence, language, country, channel, video title, category and view count."
-    vs: *peers
   - text: "Each result is a short clip with start and end markers on its waveform, dragged straight into the DAW or a folder."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: medium
@@ -77,20 +74,3 @@ community:
 
 ## Summary
 A desktop app for finding vocal samples on the internet. You type a phrase, yoink searches online videos for people saying it, and you audition the matching clips, filter them (Creative Commons only, language, country, channel, category, views) and drag one straight into your DAW or a folder. It pulls clips from third-party online videos; clearing the rights to any clip you use is the user's responsibility. It's for producers who build tracks around spoken-word and found-sound samples.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- vocal samples / found sound → suggest: new (function, not a Feel)
-
-## Missing / to check
-- Price: yoink.media shows the price only at checkout and was running a regional $30-vs-$35 price test (variant "35" assigned to us); checkout said "not available in your region" from this session. Licence type (one-time or subscription) not confirmed. Recheck.
-- First release: earliest evidence is a stream video of 10 Feb 2026 calling it "new"; the developer's first name (Sam) appears there only.
-- Rights: per Gad (9 Dec 2026), listed with a neutral line that clips come from third-party online videos and clearing rights is the user's job. The app's Creative Commons filter is the only licence aid seen.
-- Demos: only one independent video found; no official YouTube channel found (the site's own video is hosted on media.yoink.media, not reachable from this session).
-- Images: official screenshots from yoink.media; they show version 0.2.x.
-- No outlet coverage found. Reddit not searchable. Famous use: none found.
-- reality_confidence medium: working site and app screenshots, but almost no independent coverage and no visible company details.
-
-## History
-- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample management: yoink is sold as a way to "search for samples of people saying anything" and drag them into the DAW.

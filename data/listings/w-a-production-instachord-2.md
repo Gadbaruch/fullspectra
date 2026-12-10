@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "InstaChord 2"
 slug: w-a-production-instachord-2
 developer: W. A. Production
@@ -27,13 +27,10 @@ keywords:
     why: "Action keys transpose by octave or semitone while you play, and chords switch from one key."
 differentiators:
   - text: "Up to 24 chords sit on single keys, with separate pick keys that strum or riff parts of the current chord and five hold modes."
-    vs: &peers [audiomodern-riffer, feelyoursound-chordpotion, fugue-machine-rubato, landr-composer, mixed-in-key-captain-plugins, omg-instruments-bluearp, scaler-music-scaler-3, stochas, trackbout-ripchord, xfer-cthulhu, dystopian-waves-krusis, pitch-innovations-fluid-chords-2, almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls, tranczmeq-melody-explorer, oz-chord-player, mpe-keys, koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music]
   - text: "Learns custom chord shapes you play in on a MIDI keyboard, next to 60+ built-in shapes and voicings."
-    vs: *peers
   - text: "An AI-GEN button, adapted from W. A. Production's InstaComposer, generates new chord sequences and patterns from the current scale."
-    vs: *peers
   - text: "Sold with a line of genre expansion packs (Drum & Bass, Disco, Synthwave, Pop and more) that add presets."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -111,24 +108,3 @@ used_by: []
 
 ## Summary
 A MIDI chord and strum plug-in that sits in front of any instrument. You set a key and scale, assign up to 24 chords from 60+ shapes to single keys, and use separate pick keys to strum, arpeggiate or riff parts of the chord, with patterns you write in its Pattern Editor or generate with its AI-GEN button. Patterns drag out as MIDI. It's for producers and songwriters who want to play full chords and strums from one finger, or who don't know chord theory well.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- humanized → not on the Feels list
-
-## Missing / to check
-- AI tag not set: the page labels the generator "AI Generation" but describes it as "complex algorithms and a touch of randomization" adapted from InstaComposer; no machine learning is described.
-- Images: product-page images are on cdn.space.fast.waproduction.com, blocked in this session; used a cropped official video thumbnail instead.
-- Euro price not seen.
-- Mentions: from search results; outlets not read directly. No press review found.
-- Famous use: none found.
-
-## History
-- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Utilities › MIDI tools: the product page calls it a "chord creator and mini-sequencer" and "MIDI Processor". Facts from waproduction.com (product page incl. update log and requirements), search results (KVR, Rekkerd) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

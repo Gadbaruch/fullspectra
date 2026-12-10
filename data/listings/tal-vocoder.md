@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "TAL-Vocoder"
 slug: tal-vocoder
 developer: TAL Software
@@ -20,11 +20,9 @@ last_update_note: "Version 3.0.3 added a preset browser (Aug 2023); 3.0 rebuilt 
 added: 2026-12-08
 differentiators:
   - text: "A classic multiband vocoder with its own carrier synth (pulse, saw, sub and noise), so it talks without a second instrument."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Sidechain routing to use any track as carrier or modulator."
-    vs: *peers
   - text: "Runs on Linux as well as Mac and Windows."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: vintage
     why: "Modelled on the sound of 1980s hardware vocoders."
@@ -66,32 +64,9 @@ mentions:
     date: "2023-04"
     note: "Version 3.0 news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A vocoder plugin with a built-in carrier synth, so you can make a voice sing robotic chords by playing MIDI into it, or route any track in as the carrier. Version 3 added sidechain routing, a scalable interface and a preset browser. It runs on Mac, Windows and Linux.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release year uncertain (older free versions).
-- Band count not confirmed on the page.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Pitch & vocal: a vocoder for voices and synths.
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

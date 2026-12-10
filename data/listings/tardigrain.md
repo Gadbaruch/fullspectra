@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Tardigrain"
 slug: tardigrain
 developer: humbleTUNE
@@ -20,11 +20,9 @@ last_update_note: "1.2.9 on 22 Jun 2026 (App Store version history); 1.2.8 on 25
 added: 2026-12-08
 differentiators:
   - text: Records samples from the iPhone or iPad microphone into a granular engine that fits on one screen.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, granulera]
   - text: Costs $5.99 and runs as an AUv3 plug-in on iPhone as well as iPad.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, granulera]
   - text: Has a built-in note sequencer and arpeggiator that drive the grains.
-    vs: [apesoft-ipulsaret, audio-damage-quanta-2, baby-audio-grainferno, borderlands-granular, dowfi-audio-loam, ebbandflow-lanes, imaginando-frms, new-sonic-arts-granite, polyfreq-phonon, steinberg-padshop-2, steinberg-x-stream, tracktion-novum, granulera]
+peers_checked: 2026-12-09
 keywords:
   - k: lightweight
     why: "A small one-screen app that runs on a phone."
@@ -98,25 +96,3 @@ used_by: []
 
 ## Summary
 A granular synthesizer for iPhone and iPad: record or import a sample, then play it as a stream of tiny grains whose size, direction and step you set, through a resonant filter and effects such as a wave shaper, sample crusher and reverb. Four LFOs, MPE and a note sequencer and arpeggiator keep it moving, and it runs as an app or an AUv3 plug-in. It suits mobile musicians who want granular textures without a big setup.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- mpe → suggest: new (or `hands-on`)
-
-## Missing / to check
-- Developer page: humbletune.com only hosts a privacy policy; no product page, so the App Store page is the main URL.
-- Microphone recording: "record or import samples" is from the App Store description; whether recording works in the AUv3 version not checked.
-- Differentiators: Quanta 2 also runs on iPad (AUv3) and Borderlands is iPad-only standalone; iPhone AUv3 support for Quanta 2 not checked, so the second differentiator makes no "only" claim.
-- Mac: the iPad app on Apple silicon Macs is from the App Store compatibility list; not added to `platforms`.
-- YouTube channel URL from the official demo's oEmbed author URL.
-- Mention: Synth Anatomy article not reachable; title from its URL.
-- Used by: none sourced.
-
-## History
-- 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 App Store screenshots (cropped)
-- 2026-12-08 differentiator 1 reworded by agent (batch 7) after FRMS and iPulsaret joined the shelf: both can also record from the device microphone.
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-padshop-2, steinberg-x-stream) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).

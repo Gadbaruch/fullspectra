@@ -1,0 +1,24 @@
+# Captain Plugins: curator notes
+
+For data/listings/mixed-in-key-captain-plugins.md. Never shown on the site.
+
+## Pending keywords
+none
+
+## Missing / to check
+- Name: the brief said "Captain Plugins Epic" (version 7). Version 8 (Feb 2026) is sold as "Captain Plugins"; listed under the current name.
+- Price: the official price loads from shop.mixedinkey.com (not reachable); $99 is for version 7 Epic per Rekkerd via search. Confirm the version 8 price and any subscription option.
+- Formats: VST3/AU from KVR via search; AAX and standalone not confirmed. Workspaces, VST hosting and MIDI OUT are mentioned on the product page.
+- Image: the only usable official image still shows "Captain Chords Epic" branding (version 7 interface). A second official screenshot (Captain-Chords-Screenshot) was a near-duplicate and was dropped.
+- Used by: testimonials only; nothing independent sourced.
+
+## History
+- 2026-12-08 created and published by agent (batch 5); 5 demos checked with YouTube oEmbed; 1 official image
+- 2026-12-08 differentiators re-checked against new shelf peers (scaler-music-scaler-3) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peer `w-a-production-instachord-2` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (dystopian-waves-krusis) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `landr-composer` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (pitch-innovations-fluid-chords-2); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).

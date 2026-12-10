@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PluginHub"
 slug: pluginhub
 developer: Zach McNees
@@ -27,13 +27,10 @@ keywords:
     why: "Share a session's plugin list from Pro Tools, Logic or Cubase, or compare two machines."
 differentiators:
   - text: "Downloads and installs updates in a queued batch from inside the app, straight from each vendor's server (nearly 60 vendors)."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Checks installed AAX, AU, VST and CLAP plugins for updates across 357 vendors, and flags paid upgrades."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Keeps third-party licence keys in an encrypted vault on your own computer."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Builds a plugin list from a Pro Tools, Logic or Cubase session and compares plugin versions between two computers."
-    vs: [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, plugpane, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -122,22 +119,3 @@ used_by_note: "The developer's site quotes engineers and composers (Ryan D. Youn
 
 ## Summary
 A plugin manager for Mac and Windows that scans every AAX, AU, VST and CLAP plugin on your computer and shows which ones have updates waiting. It can download and install many of those updates in one batch from the vendors' own servers, sort plugins into categories and tags, clear out duplicates and old installers, and store licence keys. It's for producers and engineers with large plugin collections who spend too long chasing updates.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- update tracking / licence manager → function, not a Feel
-
-## Missing / to check
-- First release: the Mac version-history feed starts at 1.0 on 10 May 2026 (medium); a Gearspace thread suggests earlier public betas.
-- Windows: Tape Op (Sep 2026) calls it macOS-only; the official site, SOS (Nov 2026) and the Windows release feed (1.0, 24 Sep 2026) confirm Windows now.
-- The Sound On Sound verdict is behind a paywall; the note summarises the visible part. Tape Op and Production Expert notes come from search results (pages not opened).
-- Famous use: the official site shows testimonials from film mixers and producers; per the rules these aren't listed as "used by" without an independent source. Dedicated searches (SOS, MusicRadar, MusicTech, Tape Op, Equipboard) found nothing independent.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Plugin managers: the developer calls it "the plugin manager for your desktop" that scans, updates, organises and protects plugins. Picked as the maintained cross-vendor manager (StudioRack judged inactive; Plugin Station is Mac-only and its site wasn't found). Facts from pluginhubapp.com (home, about, FAQ, brand page, version-history feeds) and the SOS review page; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `wide-blue-sound-audio-plugin-uninstaller` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

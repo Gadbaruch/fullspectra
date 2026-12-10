@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "LoopDAW"
 slug: loopdaw
 developer: Kosmo Cat
@@ -20,11 +20,8 @@ last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
   - text: "A simple browser DAW for arranging pre-made loops, aimed at non-musicians."
-    vs: &peers [amped-studio, audiotool, bandlab, beepbox, draum-1040, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox]
   - text: "Built for loop libraries such as Music Maker packs."
-    vs: *peers
   - text: "Also downloadable for Windows, Linux and Android."
-    vs: *peers
 keywords:
   - k: loop-based
     why: "Arrange loops."
@@ -63,15 +60,3 @@ used_by: []
 
 ## Summary
 A free, lightweight DAW for arranging loops: drag pre-made audio loops onto tracks to build songs in your browser, no music theory needed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
-- No demo video found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Browser DAWs: a loop-arranging DAW.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "10 Second Mixtape"
 slug: 10-second-mixtape
 developer: "Different Folks"
@@ -29,11 +29,8 @@ keywords:
     why: "Each part is a tiny loop, and a song is ten seconds of them stacked up."
 differentiators:
   - text: "Songs are ten seconds long, layered from tiny loops recorded by you and by other real players, picked up from their demo tapes."
-    vs: [audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "The Infinite Venue plays player bands non-stop, and your cheers or boos decide how often each band is booked for everyone else."
-    vs: [audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
   - text: "Free on Steam; a $4.99 Backstage Pass adds 12 instruments, full arrangement control and real-time co-op."
-    vs: [audiosurf-2, beat-games-beat-saber, cosmic-dj, drool-thumper, fract-osc, maestro, melodics, mukke-music-machine, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, so-far-so-good-incredibox, trombone-champ, yousician]
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -101,16 +98,3 @@ used_by: []
 
 ## Summary
 A casual online game about making tiny songs: you pick an instrument, tap keys to record a ten-second loop, and layer it with loops that other players recorded, so every song in the game is player-made. Finished bands play in an endless venue where players cheer or boo them, and songs can be shared through the game's website. It's for anyone who wants to make silly, quick music with strangers, with no musical knowledge needed.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Missing / to check
-- Steam (Nov 2026) and the itch.io browser version (2022, Ludum Dare 51) may differ in features; Web platform refers to the itch.io version.
-- Two Discord invites differ (website vs Steam support link); used the website one.
-- No independent written reviews found; mentions empty.
-- Toys test: songs are 10 seconds long and built in-game, so Music games (it has venue ratings and achievements). Alternative: Musical toys.
-- Used by: none found (combined searches on soundonsound.com, musicradar.com, musictech.com, mixonline.com, tapeop.com, attackmagazine.com and equipboard.com returned nothing); not expected for a game-style toy.
-- Steam user-review counts and Reddit not read (the Steam review API returned nothing and reddit.com is blocked for search here).
-
-## History
-- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Music games: Steam calls it 'a casual game about making super-short, super-fun songs' with a venue where players rate bands. Facts from the Steam API (incl. DLC 5425970) and news, 10secondmixtape.xyz, itch.io devlog search results, YouTube oEmbed.

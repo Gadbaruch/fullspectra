@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Matchering"
 slug: matchering
 developer: sergree
@@ -21,11 +21,9 @@ last_update_note: "2.0.6 on 19 Oct 2022 is the latest release on PyPI (PyPI rele
 added: 2026-12-08
 differentiators:
   - text: Masters a track by matching a reference song you supply, copying its loudness, frequency balance, peak level and stereo width.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: Free and open source (GPL-3.0); runs as a Python library, a command-line tool or a self-hosted Docker web app.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: Has no plug-in version; it processes finished audio files outside the DAW.
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, emastered, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, masterchannel, musik-hack-master-plan-2, waves-online-mastering, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+peers_checked: 2026-12-09
 tags: [open-source]
 keywords:
   - k: automatic
@@ -97,24 +95,3 @@ used_by: []
 
 ## Summary
 A free, open-source tool that masters a track by matching it to a reference song: you give it your mix and a finished track you like, and it matches the reference's loudness, frequency response, peak level and stereo width, then limits the result with its own brickwall limiter. It runs as a Python library, a command-line tool or a Docker web app in your browser, and is built into Ultimate Vocal Remover. It's for musicians who want a quick reference-based master without paying for a service.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- reference-matching → suggest: new (core idea of the tool)
-
-## Missing / to check
-- github.com is refused by the proxy (403): stars, open issues, latest commits and whether the project is still maintained could not be checked. README and images were read via raw.githubusercontent.com.
-- pypi.org project page shows a client challenge; release dates come from the PyPI release feed (RSS). First release on PyPI is 2.0.0 (12 Jan 2020); earlier versions were the closed Sound.Tools service (MATLAB), date not sourced.
-- MusicTech article on Benn Jordan's AI-mastering study (musictech.com/news/gear/benn-jordan-ai-mastering-study/, listed in the project's PRESS.md) not added: site not reachable, title and date not read.
-- Formats: "Standalone" stands for the Docker web app.
-- Used by: none sourced.
-
-## History
-- 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; 2 images (frames from the README animation)
-- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

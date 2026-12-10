@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Loopy Pro"
 slug: loopy-pro
 developer: A Tasty Pixel
@@ -20,9 +20,8 @@ last_update_note: "2.0.5 on the App Store (26 Nov 2025); 2.0 added MIDI clips in
 added: 2026-12-07
 differentiators:
   - text: "Design your own canvas of loops, one-shots, buttons and faders."
-    vs: &peers [algoriddim-djay-pro, audio-damage-enso, circular-labs-mobius, dublive, expert-sleepers-augustus-loop, jambl, korg-ikaossilator, mixvibes-remixlive, native-instruments-traktor-play, native-instruments-traktor-pro, quantiloop, sooperlooper, tranzient]
   - text: "Hosts AUv3 instruments and effects, played by touch, MIDI or foot pedal."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built around recording, layering and launching loops on the fly."
@@ -125,28 +124,3 @@ used_by_note: "Per the developer's own artist spotlight, which includes a video 
 
 ## Summary
 A live looper for iPhone and iPad that grows into a whole performance studio. You lay out loops, one-shots, buttons and faders on a canvas you design, host AUv3 instruments and effects, and play it all by touch, MIDI controller or foot pedal. It suits live loopers, buskers and anyone building a portable rig around an iPad.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Reddit sentiment not checked directly (blocked for the research tools); sentiment line is from Synthtopia comments and KVR forum posts seen in search results.
-- Mentions: searched again 2026-12-07; still no Sound On Sound, MusicRadar or MusicTech review, only news coverage.
-- Dub FX claim comes from the developer's own spotlight page (allowed source type); no independent source read. Other spotlight artists (Markus K, kristof7s, Inkie, Tic2DaToc, Inby, Max Yar) not added: less well known.
-- The app is in Apple's "Free" tier with an in-app unlock; price_usd set to 0 (freemium) per the schema rule.
-- Mac version not released yet; recheck platforms when it ships.
-- Equipboard: no page (searched 2026-12-07). (only the older Loopy HD has one)
-
-## History
-- 2026-12-07 draft created by agent (experimental environments batch), requested by Gad; filed under Live & looping: loopypro.com calls it "Live looper. Boundless DAW" and a "flexible live music studio"
-- 2026-12-07 images from the App Store page; demos oEmbed-checked
-- 2026-12-07 approved by Gad (batch approval of the 12 experimental-environment drafts)
-- 2026-12-07 resolved more Missing items: Equipboard checked (no page); review search repeated, none found
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 4 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Augustus Loop (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-enso); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (algoriddim-djay-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).

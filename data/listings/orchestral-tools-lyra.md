@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Lyra"
 slug: orchestral-tools-lyra
 developer: Orchestral Tools
-developer_note: "Berlin sample-library company behind the Berlin Series and the free SINE player"
 category: instruments/real-instruments/strings
 instrument: [plucked-strings]
 platforms: [macOS, Windows]
@@ -22,11 +21,8 @@ last_update_note: "Released 24 April 2026 with an intro offer until 6 May 2026 (
 added: 2026-12-09
 differentiators:
   - text: "Eleven plucked and hammered European folk and early-music instruments, such as a Gothic harp, psalterion, hammered dulcimer, folk zither and triple harp, instead of bowed sections."
-    vs: &peers [aas-strum-gs-2, ample-guitar-m, audio-modeling-swam-solo-strings, orchestral-tools-berlin-strings, spitfire-audio-abbey-road-one, spitfire-audio-abbey-road-orchestra, spitfire-audio-abbey-road-two-iconic-strings, spitfire-audio-appassionata-strings, spitfire-audio-bbc-symphony-orchestra, spitfire-audio-heirloom, waves-bass-fingers, waves-bass-slapper, ik-multimedia-modo-bass-2, magory-magnetic-strings]
   - text: "Sampled from multi-instrumentalist Richard Harvey's private collection, with a choice of fingertips, fingernails or hammers on the dulcimer, psalterion and lyre harp."
-    vs: *peers
   - text: "Its triple harp is recorded as three separate instruments spread across the stereo field."
-    vs: *peers
 keywords:
   - k: detailed
     why: "Several pluck styles per instrument, glissandi, tremolo, chords and ornaments, with release samples picked automatically."
@@ -75,29 +71,8 @@ community:
   places:
     - type: Forum
       status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@Orchestral-Tools
 used_by: []
 ---
 
 ## Summary
 A collection of eleven plucked and hammered string instruments from the classical and folk traditions of Western Europe, made with composer and multi-instrumentalist Richard Harvey, most from his own collection: triple harp, Celtic harp, Gothic harp, Gothic psaltery, psalterion, hammered dulcimer, plucked autoharp, folk zither, lyre harp and tambour de Béarn. Instruments have plucks, glissandi, tremolo, chords and ornaments, recorded at SML Studios in Surrey with up to five mic positions. It runs in Orchestral Tools' free SINE player and suits composers who want quiet, ringing string colours for fantasy, period and intimate scores. It is a sister collection to Harvey's Cetra (lutes to guitars).
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- The product page names ten instruments in its list but says 11; the Celtic harp is split into two (sustains and special articulations), which may be the eleventh.
-- Release news title and date from search results (The Beat Community); not read in full.
-- Used by: none found; the page lists film credits of Richard Harvey, which are his own, not uses of the library.
-
-## History
-- 2026-12-09 created and published by agent (batch 12b, thin shelves), requested by Gad. Filed under Real instruments › Strings (plucked strings). Facts from orchestraltools.com/lyra (text, price, sizes, video IDs), release news via search results, and YouTube oEmbed.
-- 2026-12-09 images added (third-party YouTube frame from The Sampleist's review) (Claude).
-- 2026-12-09 independent video demo(s) added: The Sampleist (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `ample-guitar-m` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).

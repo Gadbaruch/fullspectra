@@ -1,0 +1,24 @@
+# REAPER: curator notes
+
+For data/listings/cockos-reaper.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Workstations feels set)
+
+## Missing / to check
+- Images: reaper.fm only has 320 px screenshots; ask Cockos for larger ones or skip images.
+- Plug-in formats (CLAP, LV2, JSFX) and scripting languages from general knowledge; reaper.fm's about page shows "lv2clap" feature art, others not re-read.
+- first_release "2006" (REAPER 1.0) from general knowledge; low confidence.
+- No official Cockos YouTube channel found; reaper.fm/videos.php not checked. Reddit (r/Reaper) not checked.
+- price_eur: none published (USD only, VAT extra).
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: reaper.fm calls it "a complete digital audio production application"
+- 2026-12-07 version and prices from reaper.fm; images from reaper.fm; demos oEmbed-checked; used-by from MusicRadar (page read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
+- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

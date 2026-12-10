@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "XILS 3 LE"
 slug: xils-lab-xils-3-le
 developer: XILS-lab
-developer_note: "French maker of vintage synth, vocoder and effect recreations"
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Apple Silicon) · Windows 7–11, 64-bit · serial-number licence · instrument or effect plugin"
@@ -21,11 +20,9 @@ added: 2026-12-08
 tags: [emulation]
 differentiators:
   - text: "Recreates the EMS VCS3 (Synthi) with its pin-matrix patching and the EMS 256 analogue sequencer."
-    vs: &peers [arturia-arp-2600-v, arturia-buchla-easel-v, arturia-korg-ms-20-v, arturia-modular-v, arturia-synthi-v, gforce-map, korg-arp-2600, korg-ms-20, native-instruments-absynth, roland-system-100, softube-modular, synthvr, u-he-ace, u-he-bazille, u-he-bazillecm, u-he-zebra-legacy, warsaw-wave-revolt, xils-lab-xils-4, komorra-mkpryzmat]
   - text: "Input modules (gate, envelope follower, pitch tracker) let it run as an effect on audio as well as an instrument."
-    vs: *peers
   - text: "The light edition of XILS 3: one synth, one filter and 140 presets, sold at a low price."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Patched on a pin matrix where any module connects to any other."
@@ -74,38 +71,8 @@ mentions:
     url: https://www.soundonsound.com/reviews/xils-lab-xils-3
     date: "2016-02"
     note: "Review of the full XILS 3, which shares the LE's engine."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@xilslab
 used_by: []
 ---
 
 ## Summary
 A low-priced recreation of the EMS VCS3 (Synthi) and its 256 analogue sequencer: six oscillators in three pairs, one filter, ring modulator, a joystick, spring reverb, chorus and delay, patched on a pin matrix where anything connects to anything. Input modules let it process audio as an effect. For anyone curious about matrix-patched modular synthesis without a big outlay.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Queued as "XILS 3": XILS-lab's XILS 3 page now redirects to XILS 3 LE, so the LE is listed. Plugin Boutique still sells the full XILS 3; it could get its own listing if XILS-lab still supports it.
-- First release: version 1 of the LE predates the 2.0 release (Oct 2014); exact date not found.
-- Sound On Sound review date is from the discovery cache (web publish date). The review covers the full XILS 3 and says its sound generators are cleaner than the original's.
-- Famous use not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: a matrix-patched VCS3 recreation.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

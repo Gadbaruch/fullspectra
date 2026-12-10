@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "KICK 3"
 slug: sonic-academy-kick-3
 developer: Sonic Academy
@@ -20,11 +20,9 @@ last_update_note: "KICK 3.5 update, covered in Sonic Academy's 'KICK 3.5 Walkthr
 added: 2026-12-07
 differentiators:
   - text: "Drop in a kick sample or a whole song and it isolates the kick and resynthesises its low end."
-    vs: &peers [altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, audio-damage-axon-3, audiothing-latin-percussion, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-cryptid, punk-labs-onetrick-simian, punk-labs-onetrick-urchin, rob-papen-punch-2, rob-papen-punch-bd, roland-tr-606, roland-tr-707, roland-tr-808, roland-tr-909, sonic-charge-microtonic, sugar-bytes-drumcomputer, tekit-audio-syntik-dr, trambustissimo-tacta-percussion, unfiltered-audio-battalion]
   - text: "Builds a kick from separate click and sub layers, with pitch, level, harmonics and distortion drawn as node envelopes."
-    vs: *peers
   - text: "Links to Sonic Academy's SideKick plug-in through Sonic LINK."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: detailed
     why: "Kick pitch, amplitude, harmonics and distortion are drawn as node envelopes across five click and sub layers."
@@ -125,22 +123,3 @@ used_by_note: "None found for KICK 3. The original KICK (2014) was endorsed by N
 
 ## Summary
 A kick drum synthesiser plug-in. You build kicks from click and sub layers whose pitch, level, harmonics and distortion are drawn as node envelopes, or drop in a kick sample (or a whole song) and let KICK 3 isolate it and resynthesise the low end. It comes with hundreds of presets and suits electronic producers who want a kick that fits their track's key and low end.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- kick design → function, not a Feel
-
-## Missing / to check
-- Developer site: sonicacademy.com returns a Cloudflare bot check ("Just a moment...") to this session, so nothing was read there; per the brief, not worked around. Formats, platforms, price, trial, preset count and features come from KVR, MusicTech and search-result text of Sonic Academy's pages.
-- Images: none, because the developer's site couldn't be opened and only official pages may be used. Add 1–2 interface images from sonicacademy.com/products/kick-3.
-- Price: $103.86 is a converted figure from a search snippet; check the list price in USD on the product page. Standalone version not confirmed.
-- Last update: KICK 3.5 exists per Sonic Academy's own YouTube video; release date and version number not confirmed.
-- Developer details (location, size) not checked.
-- Tags: MusicTech calls the import feature "AI import"; not tagged [ai] since synthesis is the core. Judgement call.
-- Famous use: none found for KICK 3. Equipboard has a page for the Nicky Romero KICK (version 1), not read.
-- Community, Reddit, Instagram, TikTok: not checked (developer site blocked).
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum synths: KVR lists it as a kick drum synthesizer plug-in and Sonic Academy's page title is "KICK 3 Drum VST Plugin". Developer site blocked by a bot check, so facts come from KVR, MusicTech, Attack, Gearnews and search results. Demos checked with YouTube oEmbed (8).
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.

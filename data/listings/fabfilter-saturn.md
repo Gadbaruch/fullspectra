@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Saturn 2"
 slug: fabfilter-saturn
 developer: FabFilter
-developer_note: "Amsterdam; founded 2002 by Frederik Slijkerman and Floris Klinkert"
 category: effects/saturation-distortion
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.13+ (Apple Silicon and Intel) \u00b7 Windows 7 to 11, 64- or 32-bit \u00b7 Also VST2 and AudioSuite \u00b7 iPad: separate App Store app (iPadOS 14+), standalone and AUv3"
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid
 prices:
@@ -22,11 +20,9 @@ last_update_note: "v2.13 (installer dated April 2026); Saturn 2 launched 19 May 
 added: 2026-12-07
 differentiators:
   - text: "28 styles, from tape and tube warmth to guitar amps, rectifiers and bit crushing."
-    vs: &peers [ampeg-svt-vr, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-rockrack, brainworx-bx-saturator, brainworx-bx-subsynth, chow-tape-model, elysia-karacter, izotope-trash, kiive-tape-face, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, output-thermal, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-gtr-solo, waves-gtr3, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-prs-supermodels, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, waves-voltage-amps, xfer-8-bit-shaper, minimal-audio-rift, ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440, newfangled-audio-obliterate, universal-audio-vibe-analog-machines, eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma, antelope-audio-reel-to-reel, nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos, ohm-force-ohmicide-s]
   - text: "Up to six bands, each with its own style, drive, dynamics and feedback."
-    vs: *peers
   - text: "Modulate almost anything by drag and drop; also runs as AUv3 on iPad."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: warm
     why: "Subtle tube, tape and transformer styles for mixing and mastering."
@@ -98,28 +94,6 @@ mentions:
     title: "FabFilter Saturn 2 Review"
     url: https://musictech.com/reviews/plug-ins/fabfilter-saturn-2-review/
     note: "Review of the 2020 release."
-community:
-  places:
-    - type: Forum
-      status: official
-      url: https://www.fabfilter.com/forum
-      note: "FabFilter user forum, linked from the site header"
-    - type: Support
-      status: official
-      url: https://www.fabfilter.com/support
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/fabfilter
-    - label: Instagram
-      url: https://www.instagram.com/fabfilter_plugins
-    - label: Facebook
-      url: https://www.facebook.com/fabfilter
-    - label: Bluesky
-      url: https://bsky.app/profile/fabfilter.com
 used_by:
   - who: "Jesse Ray Ernster (mix engineer, Burna Boy 'Time Flies')"
     what: "Saturn 2 on a processing chain with Pro-Q 3 (SOS Inside Track)."
@@ -141,32 +115,3 @@ used_by_note: "Entries marked 'FabFilter artist page' come from testimonials pub
 
 ## Summary
 A multiband distortion and saturation plugin with 28 styles, from barely-there tape and tube warmth to guitar amps, rectifiers and bit crushing. Up to six bands can each have their own style, drive, dynamics and feedback, and almost any parameter can be modulated with envelopes, LFOs and XLFOs by drag and drop. Mixers reach for it to add subtle colour to buses and masters as much as for heavy sound design.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Exact release dates of the current builds: last_update comes from the date of the official installer file on fabfilter.com/download, not a dated changelog.
-- price_eur is the official euro price shown in the FabFilter shop (incl. VAT); price_usd is the US list price. Both are list prices, not sale prices.
-- Some used-by entries are FabFilter artist-page testimonials (developer-published, allowed as official artist pages); many quote earlier versions (e.g. Pro-Q 2/3). Prefer SOS Inside Track sources where they exist.
-- Images: one official press-kit screenshot; product-page feature shots could be added.
-- Reddit and Instagram/TikTok not checked (Reddit is blocked for the research tools). No Discord or dedicated subreddit found.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: FabFilter, all 14 products on fabfilter.com/products), requested by Gad; filed under Saturation & distortion: fabfilter.com lists it as "Saturn 2 distortion/saturation" under Creative
-- 2026-12-07 images from the official FabFilter press kit; demos oEmbed-checked; used-by from SOS Inside Track and FabFilter artist pages (pages read)
-- 2026-12-07 approved by Gad
-- 2026-12-07 backfilled to v13 (judgement, Claude): 3 differentiators, checked against all 50 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-trash); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peer chow-tape-model (Claude): all still hold.
-- 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-rift); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (newfangled-audio-obliterate); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (universal-audio-vibe-analog-machines); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (eventide-crushstation, sinevibes-corrosion, softube-tape, izotope-plasma); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.

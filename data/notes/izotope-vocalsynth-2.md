@@ -1,0 +1,25 @@
+# VocalSynth 2: curator notes
+
+For data/listings/izotope-vocalsynth-2.md. Never shown on the site.
+
+## Pending keywords
+- robotic → suggest: new (no Feel covers robot voices; `glitchy` and `cold` are the nearest)
+- vocoder / talkbox → not Feels (they describe what it is, already in the summary)
+
+## Missing / to check
+- Formats: the product page's "at a glance" says AAX, AU, VST2 and VST3, but its system requirements list AAX, AU and VST3 only; the release notes say VST2 instances only run in hosts under Rosetta on Apple silicon. Listed as VST3, AU, AAX.
+- EUR list price not checked (izotope.com region pricing not read); SOS gave £179 in 2018.
+- Reddit not searched (blocked for the search tool); community sentiment not recorded.
+- Equipboard page not checked.
+- GRiZ and Steve Levine quotes say "VocalSynth" and may refer to version 1.
+- The product page showed a $29 Cyber Sale price on 2026-12-08; the list price $199 is used.
+
+## History
+- 2026-12-08 created and published by Claude from the agent queue (scout); filed under Pitch & vocal: iZotope's product page category "Vocal processing — creative effects" and its description as a vocal synthesizer plugin.
+- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

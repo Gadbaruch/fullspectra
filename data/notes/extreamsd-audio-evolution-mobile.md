@@ -1,0 +1,20 @@
+# Audio Evolution Mobile Studio: curator notes
+
+For data/listings/extreamsd-audio-evolution-mobile.md. Never shown on the site.
+
+## Pending keywords
+- mobile-first, touch-based: new; not in the Workstations feels set.
+
+## Missing / to check
+- Android: Google Play page not read (price, in-app purchases, first release date). The Android app predates the iOS one; first_release is the iOS App Store date.
+- Only one independent demo found (oEmbed-checked); no official demo channel found.
+- Mentions, forum URL, social channels not checked. Reddit not checked.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: extreamsd.com calls it "a multitrack audio/MIDI recording studio for Android and iOS"
+- 2026-12-07 images from the App Store listing; demo oEmbed-checked
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

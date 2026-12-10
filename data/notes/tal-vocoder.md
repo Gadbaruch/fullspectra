@@ -1,0 +1,17 @@
+# TAL-Vocoder: curator notes
+
+For data/listings/tal-vocoder.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release year uncertain (older free versions).
+- Band count not confirmed on the page.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Pitch & vocal: a vocoder for voices and synths.
+- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
+- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

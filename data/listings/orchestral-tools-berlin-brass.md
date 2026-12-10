@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Berlin Brass"
 slug: orchestral-tools-berlin-brass
 developer: Orchestral Tools
-developer_note: "Berlin sample-library company behind the Berlin Series and the free SINE player"
 category: instruments/real-instruments/winds
 instrument: [brass]
 platforms: [macOS, Windows]
@@ -22,11 +21,9 @@ last_update_note: "Reviewed by Sound On Sound in March 2017 as the newly release
 added: 2026-12-08
 differentiators:
   - text: A sampled brass section of individual players and ensembles; four horns, three trumpets, two tenor trombones, bass trombone and tuba.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: Includes 'bells up' horn-ensemble patches played with the horns raised so the sound projects straight out.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
   - text: The SINE edition adds a recorded fff dynamic layer, so the range runs from pp to fff.
-    vs: [audio-modeling-swam-saxophones, audio-modeling-swam-solo-brass, audio-modeling-swam-solo-woodwinds-bundle, dreamtonics-instrument-x, eastwest-ancient-kingdom, orchestral-tools-beaufort, orchestral-tools-berlin-woodwind-ensembles, orchestral-tools-berlin-woodwinds, vienna-symphonic-library-synchron-brass, vienna-symphonic-library-synchron-woodwinds, vienna-symphonic-library-synchron-world-winds, meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute, tekit-audio-recsoprano]
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Real players recorded in their orchestral seats at Teldex, with legato that adapts to playing speed."
@@ -81,36 +78,8 @@ mentions:
     url: https://www.soundonsound.com/reviews/orchestral-tools-berlin-brass
     date: "2017-03"
     note: "Dave Stewart's review of the then-Kontakt library (320 GB): singles out the horn ensemble's 'bells up' patches and legato that adapts to playing speed."
-community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@Orchestral-Tools
 used_by: []
 ---
 
 ## Summary
 An orchestral brass library recorded at Teldex Scoring Stage in Berlin: four French horns, three trumpets, two tenor trombones, bass trombone and tuba, each as individual players and in sections. Legato adapts to how fast you play, and you choose soft, immediate or accented attacks, recorded swells and sforzati, and up to six microphone positions. It runs in Orchestral Tools' free SINE player and blends with the rest of the Berlin Series. It's for composers writing orchestral and film music.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- none
-
-## Missing / to check
-- Images: none. The product page shows only photos of players and artwork, no player interface (same gap as Berlin Woodwinds).
-- Price: euro price read on orchestraltools.com; US price not seen.
-- Teldex in-situ recording is shared with Berlin Woodwinds, so not used as a differentiator; the woodwinds listing's Teldex differentiator was left as is (it says the libraries match, not that only one was recorded there).
-- SINE edition release date and the Additional Instruments contents not read.
-- Used by: none found; Reddit and VI-Control not reachable.
-
-## History
-- 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Winds (brass go here, as with SWAM Solo Brass): product page calls it a "sample collection for orchestral brass" with "individual instruments and ensemble patches". Facts from orchestraltools.com (product page incl. SINE specs and €499 price), Sound On Sound (March 2017) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `orchestral-tools-berlin-woodwind-ensembles` (batch 11b): still true, peer added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Mubert"
 slug: mubert
 developer: Mubert Inc.
@@ -21,13 +21,10 @@ last_update_note: "4.2.2 on the App Store (28 Dec 2023): bug fixes and small UX 
 added: 2026-12-08
 differentiators:
   - text: "Streams AI-generated music in 40+ channels chosen by mood or activity, such as focus, sleep, calm, sports and running tempos."
-    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, nodebeat, scape, trope, abundant-music]
   - text: "Learns from your likes and dislikes, and an intensity switch drops some instruments for a calmer stream."
-    vs: *peers
   - text: "Lets you generate, save and share one-minute tracks for personal use, even with a free account."
-    vs: *peers
   - text: "Has had no app update since December 2023, and mubert.com no longer mentions the app."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: generative
     why: "Every stream is assembled on the fly by Mubert's algorithm from a large sample base, so it never plays a fixed track."
@@ -117,22 +114,3 @@ used_by: []
 
 ## Summary
 An iPhone and iPad app that streams endless AI-generated music. You choose a channel by mood, genre or activity, such as focus, sleep, ambient, lo-fi or running at a set tempo, and Mubert's algorithm builds the music live from a large library of samples made by musicians. It is for people who want background music for work, rest or exercise rather than for making tracks.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- functional music / background → suggest: new (or meditative)
-
-## Missing / to check
-- The app looks unmaintained: last App Store update 4.2.2 on 28 Dec 2023, and mubert.com (now focused on Mubert Render, the API and creator tools) has no link to it. Still downloadable on the App Store on 2026-12-08. Recheck in 2027; if it's pulled, reject.
-- Name: the App Store calls it "Mubert: AI Music Streaming"; Music Ally calls the consumer app "Mubert Play".
-- First release: not found. "2016" is from the "© 2016 – 2026" footer on mubert.com and the App Store ID range; confidence low.
-- Android: older videos say Android & iOS, but play.google.com is blocked from this session, so the Android version is not listed.
-- Famous use: none found (searches of Music Ally, CDM, MusicRadar, MusicTech). Reddit not searchable from this session.
-- Mubert's site footer says its generated music is licensed for personal use only; the App Store text also says personal use.
-
-## History
-- 2026-12-08 created and published by agent (batch 11, thin shelves), requested by Gad; filed under Generative pieces: a self-playing endless music stream for listening (App Store: "Listen, Generate and Share AI-powered Music"), not a production tool. Tagged ai.
-- 2026-12-09 differentiators re-checked against new shelf peers (nodebeat); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (brain-fm); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).

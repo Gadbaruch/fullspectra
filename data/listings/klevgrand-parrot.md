@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Parrot"
 slug: klevgrand-parrot
 developer: Klevgrand
@@ -20,11 +20,8 @@ last_update_note: "Released Dec 2025; reviewed by Sound On Sound in Apr 2026"
 added: 2026-12-09
 differentiators:
   - text: "Samples the incoming audio in a loop and replays slices of it through a step sequencer of up to 16 steps."
-    vs: &peers [aas-objeq-delay-2, arturia-delay-brigade, arturia-delay-eternity, arturia-delay-tape-201, audio-damage-other-desert-cities, baby-audio-comeback-kid, brainworx-bx-delay-2500, brainworx-bx-pulsar, d16-repeater, d16-sigmund-2, fabfilter-timeless, izotope-cascadia, minimal-audio-cluster-delay, native-instruments-psyche-delay, native-instruments-replika, native-instruments-replika-xt, photondsp-3d-gammadelay, psp-audioware-psp-285, rob-papen-delsane, roland-re-201-space-echo, sinevibes-skew-v2, sonic-charge-permut8, soundtoys-echoboy, soundtoys-primaltap, u-he-colour-copy, u-he-mfm2, unfiltered-audio-sandman-pro, uvi-relayer, valhalla-delay, valhalla-freq-echo, valhalla-ubermod, waves-h-delay-hybrid-delay, waves-manny-marroquin-delay, waves-rogue-bbd, waves-supertap, cocoa-delay]
   - text: "Per-step pitch, direction and effects, plus a humanizer for loose timing."
-    vs: *peers
   - text: "Runs synced to the DAW or free-running for more generative patterns."
-    vs: *peers
 keywords:
   - k: playful
     why: "Small changes create new stutter patterns."
@@ -75,28 +72,9 @@ mentions:
     date: "2025-12"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 An audio repeater: Parrot keeps sampling what you feed it and plays fragments back through a 16-step sequencer, so a vocal or loop turns into stutters, rolls and new rhythms. Each step can change pitch, direction and effects; sync it to the DAW or let it run free.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Klevgrand lists "VST" without saying VST2 or VST3; formats left as AU, AAX and iPad until checked.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Delay: a sampling repeater and stutter effect.
-- 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).

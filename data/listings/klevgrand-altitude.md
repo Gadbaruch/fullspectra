@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Altitude"
 slug: klevgrand-altitude
 developer: Klevgrand
@@ -20,11 +20,8 @@ last_update_note: "Released Jun 2026"
 added: 2026-12-09
 differentiators:
   - text: "Pitch correction, formant shift and up to several harmony voices in one vocal plugin."
-    vs: &peers [arturia-pitch-shifter-910, baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "Harmonies can follow a scale or be played live from a MIDI keyboard."
-    vs: *peers
   - text: "Natural vibrato, a step-sequenced modulator and per-voice width, doubling and timing variation."
-    vs: *peers
 keywords:
   - k: real-time
     why: "Low-latency mode for tracking and live use."
@@ -65,28 +62,9 @@ mentions:
     date: "2026-06"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 A vocal pitch and harmony plugin. It corrects pitch, shifts formants and builds harmonies that follow a scale or the notes you play on a MIDI keyboard, with natural vibrato, doubling and per-voice timing so stacks sound less mechanical. Also works on other monophonic sources.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Nothing outstanding.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Pitch & vocal: pitch correction and harmonies.
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

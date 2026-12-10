@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Punch-BD"
 slug: rob-papen-punch-bd
 developer: Rob Papen
@@ -21,11 +21,9 @@ last_update_note: "No dated update found, so this is the plug-in release date. R
 added: 2026-12-08
 differentiators:
   - text: Stacks up to six kick pads, or spreads them over the keyboard, plays them in sequence or tunes the stack to the notes you play.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: Each pad has its own distortion (20 models) and three-band graphic EQ, feeding four FX units with over 30 effect types.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
   - text: Costs $49; the Altered Labs machines ($9) are the only desktop drum synths on this shelf that cost less.
-    vs: [audio-damage-axon-3, baby-audio-tekno, bram-bos-ruismaker, d16-drumazon-2, d16-group-punchbox-2, roland-tr-808, roland-tr-909, sonic-academy-kick-3, sonic-charge-microtonic, unfiltered-audio-battalion, rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer, altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion, audiothing-latin-percussion, dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr]
+peers_checked: 2026-12-09
 keywords:
   - k: gritty
     why: "Every pad has its own distortion module with 20 models."
@@ -93,32 +91,8 @@ community:
     - type: Forum
       status: none-found
       note: "Rob Papen's site has a guestbook and support requests, no forum found"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@RobPapen
 used_by: []
 ---
 
 ## Summary
 A bass drum synthesizer and sample player built from the kick module of Rob Papen's Punch drum synth. Six pads each make a kick from one of four synthesis models or from samples (built-in or your own), with their own distortion, EQ and presets, and they can be layered, split across keys, sequenced or played tuned from the keyboard. Envelopes, LFOs, a modulation matrix, a mixer and four effect units finish the sound. It's for producers of electronic, hip hop and soundtrack music who want to build layered kicks.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- punchy / fat → not on the Feels list (developer: "the fattest sounding bass drums")
-
-## Missing / to check
-- Last update and version history not found on robpapen.com.
-- Only two demos: one official introduction and one Spanish interview video; nothing recent found.
-- Release date of the plug-in from search results (MusicRadar, MacTech 2014); the Reason Rack Extension came earlier.
-- Search results (MusicRadar 2014) said it was free for owners of Punch and some bundles; not confirmed on the current site.
-- No sourced famous use found.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Drums & percussion › Drum synths next to PunchBox 2 and Kick 3: Rob Papen calls it a "virtual Bassdrum synthesizer" and "a bass drum synthesizer and sample player". Facts from robpapen.com (main, features, compatibility, reviews and screenshots pages), search results (release) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-tr-808, roland-tr-909) after merging main; still hold (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (rob-papen-punch-2, roland-tr-606, roland-tr-707, sugar-bytes-drumcomputer) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (altered-labs-6a6, altered-labs-8a8, altered-labs-9a9, altered-labs-ca-78, trambustissimo-tacta-percussion) after merging main; differentiator 3 reworded ("Costs $49, less than any other desktop drum synth on this shelf." → "Costs $49; the Altered Labs machines ($9) are the only desktop drum synths on this shelf that cost less."), others still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `d16-drumazon-2` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).

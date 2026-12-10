@@ -1,0 +1,22 @@
+# ARP 2600 (KORG Collection): curator notes
+
+For data/listings/korg-arp-2600.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release: arrived with KORG Collection 5 in summer 2024 (KVR thread, KORG news 2024-07); exact date not confirmed.
+- Price: $149 from Plugin Boutique; KORG's shop didn't render without JavaScript.
+- Demos: no video found on KORG's page; add the official one.
+- Mentions: only a forum thread found in the magazine crawl; run the outlet searches.
+- Shelf: Modular synths, with Arturia's ARP 2600 V.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Modular synths: KORG calls it a "semi-modular synthesizer".
+- 2026-12-08 differentiators re-checked against new shelf peers (xils-lab-xils-3-le, xils-lab-xils-4); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-100); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (synthvr) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-map); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).

@@ -1,12 +1,10 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Pitch SHIFTER-910"
 slug: arturia-pitch-shifter-910
 developer: Arturia
-developer_note: "Grenoble, France; founded 1999. Hardware and software instruments and effects"
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
-platforms_note: "macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX]
 price_usd: 79
 price_eur: 79
@@ -21,9 +19,8 @@ last_update_note: "v1.0.0 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Based on the H910 Harmonizer, with dual-voice shifting."
-    vs: &peers [baby-audio-humanoid, baby-audio-warp, brainworx-bx-crispytuner, crql-crumpets, eventide-micropitch, izotope-nectar-5, izotope-vocalsynth-2, leapwing-ultravox-2, minimal-audio-evoke, soundtoys-little-alterboy, synchro-arts-revoice-pro, tal-vocoder, unfiltered-audio-fault, waves-clarity-vx, waves-clarity-vx-dereverb, waves-clarity-vx-dereverb-pro, waves-clarity-vx-pro, waves-clarix-lb, waves-debreath, waves-harmony, waves-morphoder, waves-ns1-noise-suppressor, waves-soundshifter, waves-sync-vx, waves-torque, waves-tune, waves-tune-lt, waves-tune-real-time, waves-ultrapitch, waves-vocal-bender, waves-w43, waves-wns-noise-suppressor, zynaptiq-orange-vocoder, zynaptiq-pitchmap, klevgrand-altitude, crash-united-klattsch, max-pollack-repitch, melodrumatic]
   - text: "An LFO and envelope follower move the pitch."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: glitchy
     why: "Digital H910 grit and artefacts."
@@ -85,56 +82,8 @@ mentions:
     url: https://www.musicradar.com/music-tech/arturias-fx-collection-6-adds-an-ambient-plugin-specialising-in-novel-emotive-textures-and-a-souped-up-h910-harmonizer
     date: "2026-02"
     note: "Launch news for FX Collection 6."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://www.arturia.com/support
-      note: "Arturia support, FAQ and manuals"
-    - type: Community
-      status: official
-      url: https://www.arturia.com/community
-      note: "Arturia community hub"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/Arturiaweb
-    - label: Instagram
-      url: https://www.instagram.com/arturia_official
-    - label: TikTok
-      url: https://www.tiktok.com/@arturia_official
-    - label: Facebook
-      url: https://www.facebook.com/arturia.instruments
 used_by: []
 ---
 
 ## Summary
 A pitch and formant shifter based on the H910 Harmonizer, with an LFO, envelope follower and dual-voice shifting. For vocals and creative pitch effects.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- Formats: the product page says "Works in VST, AAX, Audio Unit, NKS"; no standalone app listed, so Standalone is left out. VST3 assumed for "VST" (Arturia ships VST2 and VST3).
-- Demos: 3 official Arturia and 1 independent videos (YouTube search, 7 Dec 2026; independent = channel not run by Arturia, title names the product, at least 1,000 views).
-- Used by: searched 7 Dec 2026 (MusicRadar, Sound On Sound, Tape Op, Attack, Billboard via search, Equipboard via search; Equipboard pages block direct reading). No independent source found for this product.
-- Mentions: bundle reviews cover this effect alongside others; no standalone review found. Notes summarise what each piece says about this effect where it says something specific.
-- Discord and subreddit not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Arturia), requested by Gad; filed under effects/pitch-vocal from the Arturia FX Collection grouping and the product page
-- 2026-12-07 used-by research added by agent, requested by Gad
-- 2026-12-07 independent demos added by agent, requested by Gad
-- 2026-12-07 independent mentions added by agent, requested by Gad
-- 2026-12-07 approved by Gad ("approve the Arturia listings")
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 24 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-nectar-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-vocalsynth-2, leapwing-ultravox-2, synchro-arts-revoice-pro); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (minimal-audio-evoke); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (eventide-micropitch); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (tal-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crql-crumpets); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-pitchmap, zynaptiq-orange-vocoder); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).

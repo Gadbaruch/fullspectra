@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Synthesizer V Studio 2 Pro"
 slug: dreamtonics-synthesizer-v-studio-2-pro
 developer: Dreamtonics
@@ -22,11 +22,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Sings typed lyrics with AI voices, both solo singers and choirs, whose tone you shape with vocal modes."
-    vs: &peers [ace-studio, cevio-ai, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-eric-whitacre-choir, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "In ARA hosts it can turn a sung audio clip into notes and lyrics to edit (voice-to-MIDI)."
-    vs: *peers
   - text: "Voices are bought one by one, in several languages; the software includes one."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Dreamtonics' aim is lifelike singing with control over pitch, tone and expression."
@@ -116,20 +114,3 @@ used_by: []
 
 ## Summary
 Singing-voice synthesis software: you write notes and lyrics, and AI voice models sing them, with control over pitch curves, timing, vibrato, tone and vocal modes. It runs standalone or as a plugin, with ARA in supported DAWs, and voices (solo singers and choirs, in several languages) are bought separately; one comes with the software. For songwriters and producers who need sung vocals or demo vocals without a singer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- dreamtonics.com refused automated requests (403); facts come from search results showing Dreamtonics' own pages (store price $99, formats, ARA host list, v1 upgrade) and the forum. Re-check on the site.
-- Images: none (the developer site couldn't be fetched); add an interface screenshot from dreamtonics.com.
-- Shelf: Real instruments › Voices because it aims at realistic singing; it's also AI-based (tagged `ai`). Alternative: Instruments › Experimental.
-- Linux: one directory lists it; not confirmed on Dreamtonics' pages, so not set.
-- Famous use not searched.
-
-## History
-- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Real instruments › Voices: Dreamtonics' description is a "professional AI vocal synthesizer" for lifelike singing.
-- 2026-12-08 differentiators re-checked against new shelf peers (ace-studio, cevio-ai, emvoice-one, neutrino, openutau, voisona, yamaha-vocaloid7) after merging main; d1 reworded: every new peer also sings typed lyrics with AI or synthesised voices, so it now names the solo and choir voices and vocal modes (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

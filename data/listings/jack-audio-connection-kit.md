@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "JACK Audio Connection Kit"
 slug: jack-audio-connection-kit
 developer: JACK contributors
@@ -21,11 +21,9 @@ last_update_note: "JACK2 1.9.22 released 2 Feb 2023 (changelog on GitHub); 1.9.2
 added: 2026-12-07
 differentiators:
   - text: "The only routing tool on this shelf that runs on Linux, macOS and Windows, carrying both audio and MIDI between programs and the audio interface."
-    vs: &peers [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, offscript-plugin-viewer, pipewire, rogue-amoeba-audio-hijack, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper]
   - text: "A sound server with no interface of its own: you set sample rate, buffer and driver and patch apps by hand, usually in QjackCtl, Cadence or a DAW."
-    vs: *peers
   - text: "Free and open source since 2002 (GPL server, LGPL library); on modern Linux desktops PipeWire can stand in as a JACK-compatible server."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "A sound server and API rather than an app: it sits between your audio interface and every program that uses it."
@@ -115,23 +113,3 @@ used_by: []
 
 ## Summary
 A sound server that lets audio and MIDI programs connect to each other and to your audio interface with very low latency. Instead of each app grabbing the sound card, they all plug into JACK, and you can route any program's output into any other, for example a synth into a DAW and the DAW into a streaming app. It is the long-standing backbone of pro audio on Linux and also runs on macOS and Windows.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- sound server / inter-app audio → function, not a Feel
-
-## Missing / to check
-- Images: none. JACK has no interface of its own (jackaudio.org only shows a logo); a screenshot of QjackCtl's patchbay would show how it's used, but QjackCtl is a separate project, so it was left out. Decide whether to use an official QjackCtl screenshot.
-- Licence: GPL server / LGPL library from search results; github.com couldn't be opened to read the COPYING files.
-- First release: 2002 per the project's history (search results); the mailing list dates from 27 Nov 2001 (jackaudio.org Community page). Medium confidence.
-- Last update: from the JACK2 changelog (raw.githubusercontent.com). Whether 1.9.23 has been released since wasn't checked (GitHub releases blocked).
-- Demos: no official project videos; all four are community tutorials (n5BzyN95NfQ failed oEmbed).
-- LWN (lwn.net blocked by the proxy) and MusicRadar items known from search results; their dates come from search results too. LWN note summarises the headline only; check the article.
-- Developer: listed as "JACK contributors"; Paul Davis and Stéphane Letz from search results and the project's history.
-- Famous use: none sought beyond the project pages; it underpins Ardour, Qtractor and other Linux tools rather than artists naming it.
-- Reddit (r/linuxaudio) not checked.
-
-## History
-- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Routing: jackaudio.org describes it as "a professional sound server API ... to provide real-time, low-latency connections for both audio and MIDI data between applications". Facts from jackaudio.org (home, downloads, community, FAQ) and the JACK2 changelog. Demos checked with YouTube oEmbed (4).
-- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.

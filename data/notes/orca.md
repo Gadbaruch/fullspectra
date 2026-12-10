@@ -1,0 +1,17 @@
+# Orca: curator notes
+
+For data/listings/orca.md. Never shown on the site.
+
+## Pending keywords
+- esoteric → suggest: experimental (already used)
+
+## Missing / to check
+- Mentions: no independent press write-up found in CDM / Synthtopia / MusicRadar / FACT searches; plenty of tutorials and a forum thread. Worth a second search.
+- YouTube channel URL (@hundredrabbits) inferred from the official channel name in oEmbed, not read from their site.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a flexible livecoding environment" and "not a synthesiser".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

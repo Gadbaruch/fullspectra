@@ -1,13 +1,11 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Eric Whitacre Choir"
 slug: spitfire-audio-eric-whitacre-choir
 developer: Spitfire Audio
-developer_note: "London, UK; orchestral and cinematic sample libraries since 2008; part of Splice since April 2025"
 category: instruments/real-instruments/voices
 instrument: [choir]
 platforms: [macOS, Windows]
-platforms_note: "Spitfire Audio plug-in (installed with the Spitfire Audio app) · macOS 11+ (Intel and Apple Silicon), Windows 10/11, 64-bit"
 formats: [VST3, AU, AAX]
 price_usd: 599
 price_eur: 599
@@ -22,9 +20,8 @@ last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "Crafted and conducted by Eric Whitacre at AIR Studios to blend with Spitfire's orchestras."
-    vs: &peers [ace-studio, cevio-ai, dreamtonics-synthesizer-v-studio-2-pro, eastwest-hollywood-choirs, emvoice-one, neutrino, openutau, orchestral-tools-tallinn, spitfire-audio-mervyn-warren-choir, voisona, yamaha-vocaloid7]
   - text: "Intimate, gritty and suspenseful techniques beyond sacred clichés."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: lush
     why: "Wide choral pads in the Hall at AIR Studios."
@@ -82,52 +79,9 @@ mentions:
     title: "Spitfire Audio Eric Whitacre Choir Review"
     url: https://musictech.com/reviews/spitfire-audio-eric-whitacre-choir-review/
     note: "Sounds very good but not for bombastic Latin-style choirs."
-community:
-  places:
-    - type: Support
-      status: official
-      url: https://support.spitfireaudio.com/
-      note: "Spitfire Audio help centre, FAQs and changelogs"
-    - type: Discord
-      status: none-found
-      note: "no Discord link on spitfireaudio.com (7 Dec 2026)"
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/user/spitfireaudiollp
-    - label: Instagram
-      url: https://www.instagram.com/spitfireaudio/
-    - label: TikTok
-      url: https://www.tiktok.com/@spitfireaudio
-    - label: Facebook
-      url: https://www.facebook.com/SpitfireAudio
 used_by: []
 used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
 ---
 
 ## Summary
 A choir crafted and conducted by composer Eric Whitacre, recorded in the Hall at AIR Studios to blend with Spitfire’s orchestras. Goes beyond sacred and epic clichés with intimate, gritty and suspenseful vocal techniques, plus an Evo Grid.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Backfill notes
-- v12 move: instruments/sample-based/vocals-choirs → instruments/real-instruments/voices.
-- No sentence on the official product page says plainly that the aim is a realistic instrument (closest is “a choir that captures the breathtaking range of our most personal musical instrument”; spitfireaudio.com, checked 7 Dec 2026). Gad to confirm Real instruments or move to Hybrid.
-- v12 instrument: choir.
-
-## Pending keywords
-(none: all keywords are from the category feels set)
-
-## Missing / to check
-- No word-builder (reviews): a limitation for lyric-based writing, not a keyword.
-- Real instruments: no plain realism sentence on the product page (checked 7 Dec 2026); Gad to confirm the shelf.
-- Demos: 3 official Spitfire Audio and 2 independent videos (YouTube search, 7 Dec 2026; each checked with oEmbed).
-- Used by: searched 7 Dec 2026 (Sound On Sound, MusicRadar, MusicTech via search). Nothing sourced for this product.
-- Subreddit: none dedicated; general threads in r/composer and r/Spitfire_Audio not checked.
-
-## History
-- 2026-12-07 draft created by agent (catalogue crawl: Spitfire Audio), requested by Gad; filed under vocals-choirs: shop type Choir & Vocals and description. Engine: dedicated plug-in per product page.
-- 2026-12-07 v12 backfill: moved to instruments/real-instruments/voices (Real instruments); no product-page sentence says plainly that it aims to reproduce the real instrument; closest is “a choir that captures the breathtaking range of our most personal musical instrument”. Flagged for Gad.
-- 2026-12-07 approved by Gad ("approve all 36 Spitfire listings"), including the v12 re-filing
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).

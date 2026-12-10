@@ -1,0 +1,28 @@
+# Electric 200 Piano: curator notes
+
+For data/listings/waves-electric-200-piano.md. Never shown on the site.
+
+## Backfill notes
+- v12 move: instruments/sample-based/pianos-keys → instruments/real-instruments/keys. Waves' catalogue description aims for realism: "Precise sampling of the classic 200-model electric piano" (waves.com plugin catalogue, read 7 Dec 2026).
+- v12 instrument: electric-piano.
+
+## Pending keywords
+(none: all keywords are from the category feels set)
+
+## Missing / to check
+- First release: available by 2016-11 (first web-archive capture of the current waves.com product page); launch news not found
+- Mentions: no review or launch news found in Sound On Sound, Gearnews, MusicRadar or MusicTech searches.
+- waves.com product pages sit behind bot protection, so facts come from Waves' catalogue index (official description, list price, image) rather than the product page; spot-check formats and requirements on the page.
+- Used-by: no named use found in the targeted Sound On Sound Inside Track search for the Waves catalogue; not exhaustive.
+- No Discord or subreddit linked from waves.com; the official forum is forum.waves.com.
+
+## History
+- 2026-12-07 draft created by agent (catalogue crawl: Waves, whole catalogue), requested by Gad
+- 2026-12-07 filed under instruments/sample-based/pianos-keys from Waves' official description (Waves lists it under 'Virtual Instruments')
+- 2026-12-07 approved by Gad ("approve the Waves listings and push")
+- 2026-12-07 v12: moved to instruments/real-instruments/keys (realism goal in Waves' description), instrument electric-piano; judgement → Backfill to review. Agent, requested by Gad
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (aas-lounge-lizard-ep-5); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

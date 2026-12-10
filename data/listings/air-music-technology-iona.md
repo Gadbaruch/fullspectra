@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Iona"
 slug: air-music-technology-iona
 developer: AIR Music Technology
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [emulation]
 differentiators:
   - text: "Runs as a desktop plugin and also standalone on Akai MPC and Force hardware, with the same sound in both."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-mini-v, arturia-memory-v, arturia-op-xa-v, arturia-minibrute-v, arturia-prophet-5-v, arturia-pure-sub, arturia-solina-v, arturia-sem-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-memorymode-2, cherry-audio-synthesizer-expander-module, cherry-audio-elka-x, cherry-audio-octave-cat, cherry-audio-quadra, cherry-audio-miniverse, cherry-audio-crumar-spirit, cherry-audio-novachord-solovox, cherry-audio-pro-soloist, d16-lush-2, gforce-novation-bass-station, fabfilter-one, gforce-oberheim-sem, gforce-oberheim-ob-x, fabfilter-twin, gforce-axxess, gforce-oberheim-matrix-12, gforce-oberheim-tvs-pro, gforce-oberheim-ob-1, gforce-prophet-5, korg-arp-odyssey, isla-electronics-vanix, korg-mono-poly, korg-ps-3300, klevgrand-syndtsphere, korg-microkorg, korg-polysix, korg-multi-poly-native, moog-mariana, ob-xf, native-instruments-superstarsaw, roland-juno-106, roland-jupiter-8, roland-system-8, roland-juno-60, roland-jupiter-4, roland-sh-101, roland-system-1, roland-tb-303, u-he-diva, steinberg-retrologue-2, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-polykb-iii, xils-lab-xils-505, cherry-audio-pentaphonic, sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2, cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym, soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich]
   - text: "A monophonic SH-101-style voice with a 128-step pattern sequencer and graphical step editor below the panel."
-    vs: *peers
   - text: "Five panel colour skins (grey, red, blue, white, yellow), saved with each preset."
-    vs: *peers
 keywords:
   - k: vintage
     why: "Recreates the early-1980s Roland SH-101 monosynth."
@@ -113,43 +110,7 @@ mentions:
     url: https://www.synthtopia.com/content/2025/10/23/air-music-tech-intros-iona-a-faithful-recreation-of-the-roland-sh-101/
     date: "2025-10"
     note: "Launch news with the feature list."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/AIRmusictech
-    - label: Instagram
-      url: https://www.instagram.com/airmusicplugins
-    - label: Facebook
-      url: https://www.facebook.com/AIRmusictech/
-    - label: X
-      url: https://x.com/airmusictech
 ---
 
 ## Summary
 AIR Music Technology's software recreation of the Roland SH-101, the early-1980s one-oscillator monosynth. It keeps the original's slider panel (pulse, saw, sub and noise sources, resonant filter, envelope, LFO with pulse-width modulation) and adds a 128-step sequencer with a graphical editor, an arpeggiator, and Lo-Fi, delay, reverb and EQ effects. It runs in a DAW as a plugin and standalone on Akai MPC and Force hardware, for producers after 101-style basses, leads and sequences.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: $149 list per AIR's launch announcement (Synthtopia, Sound On Sound) and KVR; AIR's product page shows no price to us (add-to-cart only, site-wide sale banner on 9 Dec 2026). No euro list price found (Bonedo quoted a €59 street price at launch).
-- System requirements from AIR's page; disk space figures on the page were jumbled, not recorded.
-- No manual link found on the product page.
-- Reddit not searchable from our tools; community sentiment not recorded. Bonedo and some Plugin Boutique reviews note it is monophonic only.
-- Famous use: Sound On Sound, MusicTech, MusicRadar, Attack, Mix and Equipboard searched; Equipboard's Iona page names no artists. None found.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue; filed under Analog-style synths: AIR calls it "a faithful recreation" of the analogue Roland SH-101 monosynth (Synthtopia launch post), a virtual instrument for DAWs and MPC.
-- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

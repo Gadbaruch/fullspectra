@@ -1,0 +1,18 @@
+# Rippusion: curator notes
+
+For data/listings/jsm-digital-engineering-rippusion.md. Never shown on the site.
+
+## Pending keywords
+- text-to-music → suggest: generative (used)
+
+## Missing / to check
+- Risk label: new app (Sep 2026) from a developer with no website, other products or track record found; bundles a third-party model. Revisit once reviews or a developer site exist.
+- Shelf: a finished app around an AI model, so not Code › AI music models; filed beside Tensorpunk MACE (prompt-to-sample generation). It makes full tracks rather than playable sounds; Workstations › New & experimental is the alternative.
+- No YouTube videos found (Steam trailer only). Mentions: none found.
+- Stability AI Community License terms (free under US$1M annual revenue) are the model's; check whether they reach users of the app.
+- Used by: none found; not expected.
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Instruments › Experimental: the developer calls it "your personal AI music engine"; generation by a neural model rather than conventional synthesis. Facts from the Steam page, API, AI disclosure and system requirements.
+- 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).

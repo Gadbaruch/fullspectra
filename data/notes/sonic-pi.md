@@ -1,0 +1,19 @@
+# Sonic Pi: curator notes
+
+For data/listings/sonic-pi.md. Never shown on the site.
+
+## Pending keywords
+- educational → suggest: new (central to the product; maybe a tag rather than a keyword)
+
+## Missing / to check
+- First release: the site says "in development since 2012"; the GitHub repo starts April 2013. Exact v1.0 date not checked.
+- Formats: the free app is Standalone; VST3/AU only in the paid plugin. price_model kept as open-source because the main app is free.
+- Web version licence is separate (LICENSE.md "Sonic Pi for the Web" section, not read in full).
+- industry_use "used by notable artists" rests on one official showcase entry (DJ_Dave); judgement call.
+- Reddit not searched.
+
+## History
+- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Live coding: the developer calls it "a free instrument that you play by writing code" and a "live coding music studio".
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).

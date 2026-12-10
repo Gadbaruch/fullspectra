@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Serato Studio"
 slug: serato-studio
 developer: Serato
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [ai]
 differentiators:
   - text: "Splits any track into vocals, melody, bass and drums in real time, for remixes, edits and sampling."
-    vs: &peers [ableton-live, acoustica-mixcraft, apple-garageband, apple-logic-pro, ardour, avid-pro-tools, bandlab-cakewalk-sonar, bitwig-studio, boris-fx-music-studio, cockos-reaper, extreamsd-audio-evolution-mobile, fender-studio-pro, harrison-mixbus, hyperion-daw, image-line-fl-studio, lmms, motu-digital-performer, mutools-mulab, n-track-studio, nch-software-mixpad, reason-studios-reason, steinberg-cubase, steinberg-cubasis, steinberg-nuendo, trackcrafter, tracktion-waveform, universal-audio-luna]
   - text: "Pulls tracks straight from a Serato DJ library, with scene view and DJ-style key and tempo matching."
-    vs: *peers
   - text: "Has its own hardware controller, AlphaTheta's SLAB, built for it."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Scene-based beat making from samples and loops."
@@ -90,17 +88,3 @@ used_by: []
 
 ## Summary
 A beat-making DAW from the makers of Serato DJ, aimed at producers who start from samples and DJ tracks. It splits tracks into stems in real time, matches key and tempo the way DJ software does, and arranges ideas in scenes. It hosts VST3 and AU plugins, and has a free feature-limited version.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- First release year (2019) from memory of launch coverage; confirm.
-- Free version limits not detailed on the pricing page text read.
-- MusicRadar headline shortened (it continues with a DJ Khalil quote).
-
-## History
-- 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Full DAWs: a beat-making DAW.
-- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

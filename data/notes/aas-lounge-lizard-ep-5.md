@@ -1,0 +1,16 @@
+# Lounge Lizard EP-5: curator notes
+
+For data/listings/aas-lounge-lizard-ep-5.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release June 2025 from launch news.
+
+## History
+- 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Keys: a modelled electric piano.
+- 2026-12-08 differentiators re-checked against new shelf peer (modartt-pianoteq) after merging main; still hold (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).

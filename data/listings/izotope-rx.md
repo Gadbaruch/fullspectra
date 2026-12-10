@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "iZotope RX 12"
 slug: izotope-rx
 developer: iZotope
@@ -36,13 +36,9 @@ keywords:
     why: "Repairs are made by painting selections on a large spectrogram, and Stems View lines up separated stems above each other."
 differentiators:
   - text: "Repair Assistant analyses a file and proposes a chain of fixes for noise, clicks, clipping and hum that you can then adjust."
-    vs: &peers [acon-digital-acoustica-8, audacity, ocenaudio, rogue-amoeba-fission, steinberg-spectralayers-pro, steinberg-wavelab-pro, twistedwave-audio-editor, wooji-juice-hokusai-audio-editor, fxchainplayer, photosounder]
   - text: "Version 12 adds Scene Rebalance, which splits a finished mix into dialogue, music and effects, and Trim Silence for cutting long pauses."
-    vs: *peers
   - text: "Many modules also work as separate plugins inside a DAW, including real-time De-bleed and Music Rebalance plugins new in version 12."
-    vs: *peers
   - text: "Sold in three editions: Elements ($99, six plugins), Standard ($399) and Advanced ($1,399) with the full post-production set."
-    vs: *peers
 tags: [ai]
 industry_use: staple
 risk_label: none
@@ -126,22 +122,3 @@ used_by:
 
 ## Summary
 iZotope's audio repair suite: a standalone Audio Editor built around a spectrogram, plus repair modules that also run as plugins in a DAW. You remove noise, clicks, clipping, hum, reverb and bleed, split music or film mixes into stems, and fix single sounds by selecting them in the spectrogram; Repair Assistant suggests a starting chain. It's for podcast and dialogue editors, post-production engineers and musicians cleaning up recordings.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- audio repair / restoration → function, not a Feel
-- stem separation → function, not a Feel
-
-## Missing / to check
-- First release: RX 1 dated 2007 by a Tape Op interview and 2008 by Sound On Sound; medium confidence.
-- Elements: the product page lists six plugins; whether Elements still includes the standalone Audio Editor wasn't clear (one line mentions an Audio Editor mode). Check the version comparison table.
-- Community: no official forum or Discord checked.
-- Other launch coverage (MusicRadar, Mix, Rekkerd, Magnetic) seen only in search results.
-- Judgement call: the Mark Mangini quote on iZotope's page is a developer testimonial and was not used as "used by".
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: the core product is a standalone Audio Editor with a spectrogram. Facts from izotope.com (RX Elements, Standard and Advanced pages, what's new, release notes) and Sound On Sound (RX12 review; Inside Track and Jacob Collier articles for used_by); demos checked with YouTube oEmbed; 2 official images.
-- 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "JUNO-106 Software Synthesizer"
 slug: roland-juno-106
 developer: Roland
@@ -21,11 +21,9 @@ added: 2026-12-08
 tags: [emulation, staple]
 differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1984 JUNO-106: one DCO with a sub-oscillator, the high-pass and low-pass filters and the two-mode chorus."
-    vs: &peers [arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-crumar-spirit, fabfilter-one, fabfilter-twin, gforce-novation-bass-station, gforce-oberheim-sem, korg-arp-odyssey, korg-microkorg, korg-ps-3300, moog-mariana, native-instruments-superstarsaw, ob-xf, roland-sh-101, roland-tb-303, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, waldorf-streichfett, waves-element-2, xils-lab-xils-505, roland-system-8, gforce-axxess, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-matrix-12, cherry-audio-memorymode-2, cherry-audio-quadra, korg-multi-poly-native, gforce-oberheim-tvs-pro, korg-polysix, roland-juno-60, steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x, cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8, roland-system-1, korg-mono-poly, d16-lush-2, xils-lab-polykb-iii, roland-jupiter-4, isla-electronics-vanix, gforce-prophet-5, klevgrand-syndtsphere, air-music-technology-iona, cherry-audio-pentaphonic, sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2, cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym, soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich]
   - text: "Adds what the original lacked: velocity sensitivity, a second envelope, extended oscillator range and a tempo-synced arpeggiator with six types."
-    vs: *peers
   - text: "Effects add distortion, a crusher and a phaser to the JUNO chorus modes, plus panning delay and six reverb types."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: warm
     why: "Classic analogue JUNO pads and basses."
@@ -94,45 +92,9 @@ mentions:
     url: https://cdm.link/2023/04/roland-updates-jupiter-juno-plug-ins
     date: "2023-04"
     note: "Tour of version 2."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@RolandChannel
 used_by: []
 used_by_note: "The original JUNO-106's famous users aren't counted for the plugin."
 ---
 
 ## Summary
 Roland's plugin recreation of the JUNO-106, its 1984 polysynth, modelled with ACB technology: one DCO with a sub-oscillator, high-pass and resonant low-pass filters and the JUNO chorus, with polyphony set from two to eight voices. Extras include velocity, a second envelope, an arpeggiator, Circuit Mod, a Condition knob for circuit age, more effects and a patch browser. For producers after classic 1980s pads, basses and stabs.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price: $199 from KVR's product page; Roland's own page shows no standalone price (Buy Now link only), and retailer prices vary (Gearnews quoted $209 at Thomann in 2023).
-- Release date of version 2.0.3 not found.
-- Famous use: Roland interviews (Roger Sanchez, Reuben James) mention Roland Cloud or the JUNO-106 hardware/V-STAGE engine, not this plugin specifically; not counted.
-- MusicRadar and CDM mentions taken from search results (titles, URLs), pages not read.
-
-## History
-- 2026-12-08 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions); filed under Analog-style: Roland's ACB model of its analogue JUNO-106 polysynth (Roland Cloud "Legendary" series).
-- 2026-12-08 differentiators re-checked against new shelf peers (steinberg-retrologue-2, cherry-audio-synthesizer-expander-module, cherry-audio-pro-soloist, cherry-audio-octave-cat, cherry-audio-elka-x); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (cherry-audio-novachord-solovox, cherry-audio-miniverse, roland-jupiter-8); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-system-1); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (korg-mono-poly, d16-lush-2, xils-lab-polykb-iii); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (roland-jupiter-4); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (isla-electronics-vanix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (gforce-prophet-5, klevgrand-syndtsphere); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (air-music-technology-iona, cherry-audio-pentaphonic); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-unique, cherry-audio-atomika, roland-jx-3p, rob-papen-subboombass-2); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).

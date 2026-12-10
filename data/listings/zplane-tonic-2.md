@@ -1,9 +1,8 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "TONIC 2"
 slug: zplane-tonic-2
 developer: zplane
-developer_note: "Berlin audio tech company behind élastique time-stretching, used inside many DAWs"
 category: utilities/metering-analysis
 platforms: [macOS, Windows]
 platforms_note: "macOS 13+ (Intel and Apple Silicon) · Windows 10/11 64-bit · no latency"
@@ -20,11 +19,8 @@ last_update_note: "Version 2 released Oct 2026"
 added: 2026-12-09
 differentiators:
   - text: "Detects the key and scale of any audio in real time, showing three likely keys with percentages."
-    vs: &peers [adptr-metric-ab, brainworx-bx-meter, izotope-tonal-balance-control-3, sonnox-listenhub, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus]
   - text: "Suggests compatible notes and chords you can audition or drag into the DAW as MIDI."
-    vs: *peers
   - text: "Version 2 adds MIDI input and integration, and offline analysis."
-    vs: *peers
 keywords:
   - k: educational
     why: "Learn which notes and chords fit."
@@ -71,27 +67,9 @@ mentions:
     date: "2021-11"
     note: "Launch news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---
 
 ## Summary
 Tells you the key and scale of any audio as it plays, with three likely keys and how sure it is. It then suggests notes and chords that fit, which you can audition or drag into your DAW as MIDI. Handy for samples, remixes and learning theory.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Price not confirmed; check zplane store.
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Metering & analysis: key and scale detection.

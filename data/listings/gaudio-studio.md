@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Gaudio Studio"
 slug: gaudio-studio
 developer: Gaudio Lab
@@ -20,11 +20,9 @@ last_update_note: "iOS app 1.1.9 (6 Oct); web service updated continuously (Text
 added: 2026-12-08
 differentiators:
   - text: "Sold by the minute of audio in prepaid packs after a 20-minute trial, with no subscription."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "You choose which stems to extract, and each split is charged by file length times the number of stems picked."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
   - text: "Splits five named stems (vocals, drums, bass, electric guitar and piano) plus the rest, and also removes background noise from speech in audio and video."
-    vs: [acon-digital-remix, audioshake-studio, fadr, hitnmix-ripx-daw, lalal-ai, moises, steinberg-spectralayers, ultimate-vocal-remover, izotope-photon, zplane-peel-stems, algoriddim-neural-mix-pro]
+peers_checked: 2026-12-09
 tags: [ai]
 keywords:
   - k: automatic
@@ -121,21 +119,3 @@ used_by: []
 
 ## Summary
 An AI stem splitter in the browser and on phones. You upload audio or video, or paste a YouTube, Dropbox or Google Drive link, pick the parts you want (vocals, drums, bass, electric guitar, piano or the rest) and download them separately or as a new mix. A vocal remover and noise reduction for speech run on the same model. It's for singers and players making backing tracks, remixers and video creators.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- stem separation / vocal remover → suggest: new (function, probably not a Feel)
-
-## Missing / to check
-- First release of the web service not found: GSEP dates from 2021 and the Jun 2025 app post cites "over three years" of web feedback, so 2022 is an estimate (low).
-- Android app: per Gaudio's own pages; the Google Play listing wasn't opened.
-- The App Store lists the app for Apple silicon Macs (iPad app); not added to `platforms`.
-- The web app's pricing shows sale prices next to list prices; price_note gives both.
-- Mention dates for MusicTech, LANDR and gearnews not seen (Gaudio's blog dates the MusicTech and LANDR picks to Dec 2024).
-- Famous use: none found. Gaudio Lab's own blog has a story about restoring an album with AI; not a "used by" source.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 10a, thin shelves), requested by Gad; filed under Stem separation: Gaudio calls it an "Online AI Vocal Remover & Stem Splitter". Facts from gaudiolab.com (Gaudio Studio home, Stem Splitter, pricing, app-launch post) and the App Store page; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers (izotope-photon, zplane-peel-stems) after merging main; still hold, `vs` updated (Claude).

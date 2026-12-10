@@ -1,0 +1,18 @@
+# LOCD: curator notes
+
+For data/listings/crql-locd.md. Never shown on the site.
+
+## Pending keywords
+- phase-locking → suggest: new (method, not a Feel)
+
+## Missing / to check
+- Research limits: crql.works LOCD, downloads and help pages read on 2026-12-09. Coverage known from search results only: CDM (listed) and Bedroom Producers Blog (https://bedroomproducersblog.com/2025/09/01/ewan-bristow-locd/, headline not seen, so not listed); both sites block this session.
+- First release from the Bedroom Producers Blog URL date (1 Sep 2025) and CRQL's page ("our first plugin as CRQL"); 1.0.5's date not shown.
+- Reddit not searchable from this session.
+- Famous use: none found.
+
+## History
+- 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Spectral & granular: CRQL calls it "a spectral device" for "spectral phase-locking". Saturation & distortion is the alternative (several reviewers call it distortion). Image is a frame from the official product video on crql.works.
+- 2026-12-09 differentiators re-checked against new shelf peer `bleass-granulizer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).

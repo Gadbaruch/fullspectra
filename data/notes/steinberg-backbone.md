@@ -1,0 +1,22 @@
+# Backbone: curator notes
+
+For data/listings/steinberg-backbone.md. Never shown on the site.
+
+## Pending keywords
+- sound-design → not on the Feels list
+
+## Missing / to check
+- AI tag: set because Steinberg's page says DrumGAN is "powered by artificial intelligence (AI)" and generates samples with Generative Adversarial Networks; the core engine (layers, re-synthesis, Decompose) isn't AI.
+- Images: official interface screenshots from steinberg.net added 2026-12-10.
+- Price: current Steinberg shop price not read (loaded by script); launch prices from search results.
+- Standalone: the requirements mention "Rosetta 2 App, Native App" but no standalone app is named; formats kept to the VST3, AU and AAX the page lists.
+- Mentions: titles and summaries from search results; outlets not read directly.
+- Famous use: none found (SOS, MusicTech, MusicRadar searches).
+
+## History
+- 2026-12-08 created and published by agent (batch 11b, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: Steinberg calls it a "drum designer" for "single kicks, snares, hi-hats" that layers and re-synthesizes your samples. Tagged ai for the DrumGAN generator described on the page. Facts from steinberg.net (product page text), search results (SOS, MusicTech, Tape Op, Rekkerd, Synthtopia, KVR) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).
+- 2026-12-10 audit: image from steinberg.net (Claude)

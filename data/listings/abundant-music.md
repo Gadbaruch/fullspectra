@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Abundant Music"
 slug: abundant-music
 developer: Per Nyblom
@@ -21,11 +21,8 @@ added: 2026-12-09
 tags: [open-source]
 differentiators:
   - text: "A procedural music generator that writes whole songs as MIDI files."
-    vs: &peers [ambient-garden, bloom, brain-fm, brian-eno-reflection, endel, eon-jean-michel-jarre, generative-fm, moodscaper, mubert, nodebeat, scape, trope]
   - text: "Song, structure and harmony settings to steer the result."
-    vs: *peers
   - text: "Made in 2013; open source; development on hold."
-    vs: *peers
 keywords:
   - k: generative
     why: "Whole songs generated."
@@ -71,15 +68,3 @@ used_by: []
 
 ## Summary
 A browser-based generator that composes complete songs and exports them as MIDI files, with settings for structure, harmony and instruments. A long-standing free tool from 2013.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Development on hold.
-- Release month estimated from itch.io upload order (no date shown on the page).
-
-## History
-- 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Generative pieces: a procedural song generator.

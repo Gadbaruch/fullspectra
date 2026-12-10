@@ -1,0 +1,19 @@
+# Animoog Galaxy: curator notes
+
+For data/listings/moog-animoog-galaxy.md. Never shown on the site.
+
+## Pending keywords
+- spatial → suggest: immersive
+
+## Missing / to check
+- Shelf: asked for VR & XR worlds, filed under Synths instead. The Toys test applies: it's a full synth with MIDI/MPE in and out, a recorder and a mod matrix, and Moog sells it as "a professional synthesizer" as well as a "lifestyle companion", so someone could make a track with it. Alternative: Toys › VR & XR worlds (one-line change if Gad prefers).
+- Sub-shelf: Wavetable is the closest fit. The Anisotropic engine moves through tables of timbres on X/Y/Z axes, but Moog doesn't call it wavetable. Alternative: Instruments › Experimental.
+- Moog's own page (software.moogmusic.com) isn't reachable here, and moogmusic.com has no Animoog Galaxy page, so `url` is the App Store. software.moogmusic.com/synthesizers comes from a search result.
+- No official Moog demo video found; Geert Bevin's session is from Moog's software director, but on his personal channel, so marked not official.
+- Moog Forum link from a search result, not opened.
+- Mentions from search results (cdm.link, synthtopia.com, midi.org not reachable here; MusicRadar reachable but not read).
+- Used by: none found (searched SOS, MusicTech, MusicRadar). Reddit and Equipboard not checked.
+
+## History
+- 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Wavetable (Toys test, see Missing): the App Store calls it "a multidimensional sonic, visual and spatial experience" and "a professional synthesizer with a sonically rich universe". Facts from the App Store page (description, version history, price, screenshots), moogmusic.com social links, YouTube oEmbed and search results.
+- 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.

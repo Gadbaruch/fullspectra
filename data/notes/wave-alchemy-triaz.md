@@ -1,0 +1,22 @@
+# Triaz: curator notes
+
+For data/listings/wave-alchemy-triaz.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Price: only pounds shown on the developer page; dollar figure is an approximate conversion, euro price unknown.
+- Formats: the page says AU, VST3 and AAX; a standalone build is listed only in MusicRadar's specs (search result), not confirmed.
+- Release history: Kontakt version 2022 (KVR news title via search results), native version early 2024 (KVR forum posts via search results); exact dates not read.
+- Filed under Drum samplers because loading, layering and shaping your own drum samples is central; Drum kits (ready-to-play kits) would also fit given its 700 presets.
+- Mention titles come from search results; the reviews were not read in full.
+- Used by: none found.
+
+## History
+- 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Drums & percussion › Drum samplers: developer page says you can "drag & drop samples onto any layer or mixer channel" and "import entire sample packs". Facts from wavealchemy.co.uk (product page, screenshots, £ price), search results (release history, reviews) and YouTube oEmbed.
+- 2026-12-08 differentiators re-checked against new shelf peer `steinberg-backbone` (batch 11b): still true, peer added to `vs`.
+- 2026-12-08 differentiators re-checked against new shelf peers (gforce-icondrum, klevgrand-oneshot) after merging main; still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peer `hydrogen` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (excite-audio-bloom-drum-machine); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).

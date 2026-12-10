@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BFD3"
 slug: bfd-3
 developer: BFD
@@ -21,11 +21,9 @@ last_update_note: "BFD 3.5.1 on 6 Oct 2026 (inMusic support release notes); BFD 
 added: 2026-12-08
 differentiators:
   - text: "Models tom resonance and bleed that follow each drum's tuning, plus a swell model for cymbal washes."
-    vs: &peers [bfd-player, getgood-drums-modern-and-massive-2, ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, spitfire-audio-hammers, steven-slate-drums-ssd-5, toontrack-ezdrummer-3, toontrack-superior-drummer-3, ujam-virtual-drummer-deep, vienna-symphonic-library-synchron-power-drums, xln-audio-addictive-drums-2]
   - text: "48 built-in effects, 13 of them from AIR Music Tech, with DCAM-modelled compression and an external sidechain input."
-    vs: *peers
   - text: "Groove Editor with rudiment-based pattern editing, plus 82 Groove Palettes of session-drummer performances."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: realistic
     why: "Multi-mic acoustic kits with modelled resonance and bleed."
@@ -146,23 +144,3 @@ used_by:
 
 ## Summary
 An acoustic drum studio plug-in: 51 multi-mic kits and 60 mixed preset kits, with a drum editor for tuning, damping, articulations and mic perspective on each drum, modelled tom resonance and bleed, a full mixer with effects, and a groove section of drummer performances you can edit or drag out as MIDI. Version 3.5 (2025) redesigned the interface and browser. For producers and drummers who want to shape a realistic kit sound in detail.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- USD list price: bfddrums.com prices load by visitor location and showed only EUR (€199, sale €39) from here; $199.99 is from Sound On Sound's 3.5 news (Mar 2025). Confirm on the US store.
-- First release: announced at Production Expo, Oct 2013 (MusicRadar news, 30 Oct 2013); Computer Music review 26 Dec 2013. Exact month not confirmed.
-- Standalone mode not mentioned on the BFD3 page (BFD Player's page says it runs standalone); confirm.
-- Used by: one sourced use (SOS feature by the mixer). Searched SOS, MusicTech, Mixonline, Tape Op, Attack, Equipboard (8 Dec 2026); Andrew Scheps recorded some of the library's kits, which is not counted as use. Equipboard item page linked but entries not read.
-- Reddit: no dedicated subreddit found; KVR forum threads on 3.5 report install, authorisation and preset problems, others report better stability; not linked.
-- Peers toontrack-superior-drummer-3 and xln-audio-addictive-drums-2 were being written in parallel; differentiators stated plainly without "only".
-
-## History
-- 2026-12-08 created and published by Claude (100-listing round requested by Gad); filed under Drum kits: the developer calls it an acoustic drum studio with stock kits and preset kits. Not free (the free edition is the separate BFD Player, linked). Facts from bfddrums.com (BFD3 and BFD Player pages), inMusic release notes, Sound On Sound, Gearnews and MusicRadar.
-- 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-modo-drum, manda-audio-mt-power-drumkit-2, meldaproduction-mdrummer, ujam-virtual-drummer-deep) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).

@@ -1,0 +1,14 @@
+# Wider 2: curator notes
+
+For data/listings/polyverse-wider.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+- Image cropped from the hero banner (no standalone screenshot on the page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Stereo imaging: a mono-compatible widener.
+- 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).

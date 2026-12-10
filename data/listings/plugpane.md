@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "PlugPane"
 slug: plugpane
 developer: Aaron Glass
@@ -27,11 +27,9 @@ keywords:
     why: "Colour-coded tags and format badges let you sort a large library by eye."
 differentiators:
   - text: "Opens Logic Pro, Pro Tools, Cubase, Ableton Live, Reaper and Studio One sessions to list the plugins they use and which are missing."
-    vs: &peers [midifex-plugoff, native-instruments-native-access, owlplug, plugindex, pluginfo, pluginhub, softube-central, sonic-republic-pluginize, ujam-app, wide-blue-sound-audio-plugin-uninstaller]
   - text: "Saves your whole collection, with tags and licence details, as a CSV snapshot, and imports iLok License Manager exports to restore them."
-    vs: *peers
   - text: "After a 7-day trial, scanning and browsing stay free; a $9.99 one-time licence unlocks updates, tags and cleanup."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -89,24 +87,3 @@ used_by: []
 
 ## Summary
 A Mac app that finds every VST, VST3, AU, AAX, CLAP and Waves plugin on your computer and lets you manage them outside the DAW. You can switch plugins off without deleting them, tag them, clear out duplicate formats, track and install updates, keep licence keys, and open a DAW session to see which of its plugins you're missing. It's for Mac producers whose plugin folders have grown messy.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- plugin management / update tracking → function, not a Feel
-
-## Missing / to check
-- Developer name: plugpane.com doesn't name the developer; "Aaron Glass" comes from AlternativeTo (search results) and matches the brief. The Gumroad seller handle is "rnglss". Confirm before adding more to the developer entry.
-- Price change: PlugPane was free until 3.0.1 (Oct 2026); 4.0.0 (30 Nov 2026) introduced the trial plus $9.99 licence. Older mentions call it free.
-- The home page mock-up shows "v4.1.0" but the release notes stop at 4.0.3 (2 Dec 2026).
-- Demos: no YouTube videos found (searches for "PlugPane" returned nothing relevant).
-- Mentions: Gearspace and Production Expert pages seen only in search results; no review read.
-- Famous use: none found (Production Expert, Gearspace searches only).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Plugin managers: the developer calls it "a purpose-built plugin manager for macOS". Facts from plugpane.com (home, /learn, /release-notes) and search results.
-- 2026-12-08 differentiators re-checked against new shelf peer `wide-blue-sound-audio-plugin-uninstaller` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Native Access (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ujam-app); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).

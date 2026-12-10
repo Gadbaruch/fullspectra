@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: JUCE
 slug: juce
 developer: JUCE (Raw Material Software / PACE)
@@ -21,9 +21,8 @@ last_update_note: "9.0.6 (GitHub release, 19 Nov 2026); JUCE 9 launched July 202
 added: 2026-12-07
 differentiators:
   - text: "The most widely used C++ audio framework, for plugins and apps on desktop and mobile."
-    vs: &peers [ableton-link, audiokit, cabbage, clap, dpf, dplug, hise, iplug2, nih-plug, tracktion-engine, vst3-sdk]
   - text: "Free under AGPLv3 or for small developers."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: low-level
     why: "C++ all the way down: audio callbacks, DSP and graphics."
@@ -132,22 +131,3 @@ used_by_note: "Industry status reflects use by plugin makers, not artists: juce.
 
 ## Summary
 The most widely used C++ framework for audio software. One codebase builds VST3, AU, AAX and LV2 plugins and standalone apps for desktop and mobile, with modules for DSP, GUIs, MIDI and audio devices. It's free under AGPLv3 or for small developers, with paid licences for larger commercial products.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- cross-platform → suggest: new
-
-## Missing / to check
-- industry_use "staple" is based on company adoption (official list), not artist credits; Gad to decide if that's the right reading for frameworks.
-- First release year: JUCE is usually dated to 2004; rekkerd's oldest news is v1.50 (2009). Low confidence.
-- Images: official logo (code-tool rule: no official editor or interface screenshot found); replace with one if it appears.
-- juce.com blocks curl; pages read via the web-fetch agent.
-
-## History
-- 2026-12-07 draft created by agent (Code batch), requested by Gad. Filed under Plugin & app frameworks: juce.com calls it an "Open Source C++ Application Development Framework" for "applications and plug-ins".
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-07 official logo added (Gad: fix listings with no images)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 9 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).

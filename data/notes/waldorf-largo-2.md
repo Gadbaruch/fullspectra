@@ -1,0 +1,14 @@
+# Largo 2: curator notes
+
+For data/listings/waldorf-largo-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Platform details from retailers (not on the developer page).
+
+## History
+- 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Wavetable: a Waldorf wavetable synth.
+- 2026-12-09 differentiators re-checked against new shelf peer `moog-animoog-galaxy` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).

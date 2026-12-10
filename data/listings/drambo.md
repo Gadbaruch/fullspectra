@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Drambo"
 slug: drambo
 developer: BeepStreet
@@ -20,9 +20,8 @@ last_update_note: "v2.60, 4 Dec 2026 (App Store): Dispersion and Phase Distortio
 added: 2026-12-07
 differentiators:
   - text: "Each track is a rack of modules that snap together without cables."
-    vs: &peers [ableton-note, akai-mpc-3, arturia-spark-2, audiomodern-playbeat-4, auxdemux-kiseleen, auxdemux-v-gr1d, beatmaker-3, drumbit, fantasysynth, first-circuit, groovedeck, jimaudio-groove-rider-2, koala-sampler, korg-gadget-3, native-instruments-maschine, patterning-3, pizzaboss, rp-8, rxb-workstation, rytmik-studio, subverselab-ru-8]
   - text: "Runs as an AUv3 instrument, effect or MIDI effect."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: modular
     why: "Tracks are modular racks of 150+ modules, connected automatically without cables."
@@ -128,28 +127,3 @@ used_by: []
 
 ## Summary
 A modular groovebox for iPad, iPhone and Apple-silicon Macs: each track is a rack of modules (oscillators, samplers, filters, effects, hosted AUv3s) that snap together without cables, driven by a hardware-style step sequencer with parameter locks, a clip launcher and morphs. It also runs as an AUv3 instrument, effect or MIDI effect inside other apps.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none)
-
-## Missing / to check
-- Filed under Workstations › Grooveboxes: BeepStreet calls it a "modular groovebox and audio-processing environment" (groovebox first, with a built-in sequencer). Alternative: Workstations › Modular & patching.
-- Platform macOS = the iPad app on Apple-silicon Macs, not a native Mac build.
-- US App Store rating 4.8 from 334 ratings (lookup API, 7 Dec 2026), not shown on the site.
-- No reviews from SOS, MusicRadar or MusicTech found; Cult of Mac and Synthtopia only.
-- Used by: none found. Reddit, Equipboard not checked.
-
-## History
-- 2026-12-07 draft created by agent (modular & patching batch), requested by Gad
-- 2026-12-07 filed under workstations/grooveboxes: "Drambo is an innovative modular groovebox and audio-processing environment" with "a powerful sequencer" (beepstreet.com/ios/drambo)
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peers (akai-mpc-3); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (audiomodern-playbeat-4); still hold, `vs` updated (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (first-circuit); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (auxdemux-v-gr1d, auxdemux-kiseleen, subverselab-ru-8, rp-8, pizzaboss); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).

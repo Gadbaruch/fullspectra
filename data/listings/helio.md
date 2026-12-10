@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Helio"
 slug: helio
 developer: Peter Rudenko
@@ -27,9 +27,8 @@ keywords:
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."
 differentiators:
   - text: "A minimal piano-roll sequencer with microtonal tuning support."
-    vs: &peers [1bitdragon, abc-music-maker, bosca-ceoil-blue, cacophony, chipforge, chunk-daw, cognitone-synfire, craft-forge-synth, dj-studio, five12-numerology, foreverloops-beats, hooktheory-hookpad, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo, ossia-score, output-creator, solid-sound-psx, sound-particles, stargate-daw, suno-studio, tinychip-workstation, wotja, zrythm]
   - text: "Runs as a native app on iOS and Android as well as desktop."
-    vs: *peers
+peers_checked: 2026-12-09
 tags: [open-source]
 industry_use: none found
 risk_label: none
@@ -72,31 +71,3 @@ used_by: []
 
 ## Summary
 A free, open-source MIDI sequencer for desktop and mobile that rethinks the piano roll with a minimal, distraction-free interface. It has tools for reworking melodies and chords, arpeggiators, and support for unusual scales and microtonal tunings. It runs on Mac, Windows, Linux, iOS and Android.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- microtonal: new; not in the Workstations feels set.
-
-## Missing / to check
-- first_release: repository created April 2017 (as helio-workstation); first public release not verified.
-- It is MIDI only (no audio recording); confirm in the docs.
-- Only one demo found (older version); the official YouTube channel was not recorded.
-- Mentions: none added in this pass; look for independent reviews (CDM, MusicRadar, SOS).
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under New & experimental: helio.fm describes "an attempt to rethink a music sequencer"
-- 2026-12-07 image from helio.fm; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 6 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) Suno Studio (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-08 differentiators re-checked against new shelf peers (dj-studio); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `hooktheory-hookpad` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `five12-numerology` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (cacophony, solid-sound-psx); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `chunk-daw` (Steam round): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).

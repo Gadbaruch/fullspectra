@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Audio Hijack"
 slug: rogue-amoeba-audio-hijack
 developer: Rogue Amoeba
@@ -27,13 +27,10 @@ keywords:
     why: "Processes and monitors audio live while it records, streams or broadcasts."
 differentiators:
   - text: "Records audio from any single app, any input device or the whole system on a Mac, each to its own file if needed."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Can stream a session live to RTMP services such as YouTube Live and Twitch, or broadcast to Shoutcast and Icecast servers."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Transcribes recorded speech to text on the computer, alongside the recording."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
   - text: "Sessions are drawn as connected blocks for sources, effects such as Magic Boost and Simple Compressor, and outputs."
-    vs: [audinate-dante-virtual-soundcard, bome-midi-translator-pro, existential-audio-blackhole, jack-audio-connection-kit, pipewire, rogue-amoeba-loopback, rogue-amoeba-soundsource, sameset, tobias-erichsen-loopmidi, vb-audio-vb-cable, vb-audio-voicemeeter, waves-immersive-wrapper, offscript-plugin-viewer]
+peers_checked: 2026-12-09
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
@@ -124,26 +121,3 @@ used_by_note: "One sourced artist; podcast use is widespread but not individuall
 
 ## Summary
 A Mac app that records any audio: a single app such as a browser or Zoom, a microphone or interface, or everything the system plays. You build a session by connecting blocks for sources, effects and outputs, then record to files, stream live to services like YouTube and Twitch, broadcast internet radio or transcribe speech. It's for podcasters, streamers and musicians who need to capture or process audio that doesn't come from a DAW, often paired with Loopback.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- podcasting / recording → use case, not a Feel
-
-## Missing / to check
-- Filing: Rogue Amoeba presents it as a recording tool ("Record any audio"). There's no recording shelf, so it's filed under Routing as the nearest fit (per Gad), next to its companion Loopback.
-- First release: Audio Hijack 1.0, 30 Sep 2002, from Rogue Amoeba's 20th-anniversary press release (high). Audio Hijack 4 came out in March 2022.
-- Trial: the free trial applies limitations (not detailed on the page read).
-- Used by: the Christina Vantzou quote refers to Audio Hijack 3 (2018); check she still uses it.
-- MacStories and 9to5Mac mentions come from search results (not opened).
-- Audio Unit plugin hosting in sessions not confirmed on the pages read.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Routing (nearest shelf; the developer calls it a recorder, "If you can hear it on your Mac, Audio Hijack can record it"). Facts from rogueamoeba.com (product, buy, release notes, press kit) and MusicRadar; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer `pipewire` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `audinate-dante-virtual-soundcard` (batch 11b): still true, peer added to `vs`.
-- 2026-12-09 differentiators re-checked against new shelf peers (tobias-erichsen-loopmidi); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
-- 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).

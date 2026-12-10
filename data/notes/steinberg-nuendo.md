@@ -1,0 +1,21 @@
+# Nuendo: curator notes
+
+For data/listings/steinberg-nuendo.md. Never shown on the site.
+
+## Pending keywords
+- post-production → suggest: new keyword for Workstations (also Pro Tools); not a quality word.
+
+## Missing / to check
+- first_release "2000": Nuendo 1.0 date from general knowledge, not read at source (low confidence).
+- Steinberg's page showed both €999 and €799; €799 may be a sale or a competitive crossgrade. Check.
+- Game-audio middleware integration (Wwise/FMOD) not re-read on the current page; summary keeps it general.
+- Used by: only one older independent source. Steinberg reference stories (PlatinumGames, The Queen) are developer-published; could be added as official pages after reading.
+
+## History
+- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Full DAWs: steinberg.net calls it an "Advanced Audio Post-Production Solution"; it's a complete DAW, so not a utility
+- 2026-12-07 images from steinberg.net; demos oEmbed-checked; used-by from Mix (page read)
+- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
+- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 22 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
+- 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
+- 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).

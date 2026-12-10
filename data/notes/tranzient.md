@@ -1,0 +1,15 @@
+# Tranzient: curator notes
+
+For data/listings/tranzient.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Filed under Workstations › Live & looping (with `also_in: [toys/vr-xr-worlds]`): the developer says "This is not a rhythm game" and describes looping and music production; whether finished audio can be exported wasn't confirmed (the site lists a "Recording and exporting your creations" tutorial without details).
+- Full (paid) Quest version and its price: not confirmed; the Meta short link on the developer's site leads to Tranzient Lite (free). Pico price not read.
+- Reddit could not be searched (blocked for our search tool); Instagram / TikTok: official accounts only.
+- Famous use: none found (searched Sound On Sound, MusicRadar, MusicTech, Attack, Synthtopia and Equipboard).
+
+## History
+- 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Live & looping: the developer describes it as "looping and music production in VR", with VR & XR worlds as a second shelf.

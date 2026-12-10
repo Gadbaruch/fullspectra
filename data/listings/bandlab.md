@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "BandLab"
 slug: bandlab
 developer: BandLab Technologies
@@ -20,9 +20,8 @@ last_update_note: "Web app, updated continuously; no dated changelog checked"
 added: 2026-12-07
 differentiators:
   - text: "Runs in the browser and as iPhone and Android apps, with projects in the cloud."
-    vs: &peers [amped-studio, audiotool, beepbox, fl-studio-web, gridsound, jummbox, opendaw, riffle, sesh, signal-midi-sequencer, soundation, soundtrap, ultrabox, draum-1040, loopdaw]
   - text: "Up to 50 collaborators, inside a social platform for sharing and remixing."
-    vs: *peers
+peers_checked: 2026-12-09
 keywords:
   - k: collaborative
     why: "Up to 50 collaborators per project, with projects shared through the cloud."
@@ -78,23 +77,3 @@ used_by: []
 
 ## Summary
 A free music-making studio that runs in the browser and on iPhone and Android, with multitrack recording, virtual instruments, loops and effects. Projects live in the cloud, so you can switch devices and invite up to 50 collaborators. It's also a social platform for sharing and remixing music; a paid membership adds extra tools and services.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-(none: all keywords are from the Workstations feels set)
-
-## Missing / to check
-- first_release: BandLab launched around 2015-2016; not verified.
-- App Store and Google Play links not recorded.
-- Membership regular price not recorded (Black Friday price only).
-- BandLab also has AI features (e.g. SongStarter): not verified on the pages read.
-- Mentions: none added in this pass; look for independent reviews.
-- Used by: none found. Reddit not checked (blocked for the research tools).
-
-## History
-- 2026-12-07 draft created by agent (DAW shelves batch), requested by Gad; filed under Browser DAWs: bandlab.com calls Studio a "fully functional DAW in your pocket or via the browser"
-- 2026-12-07 image from bandlab.com; demos oEmbed-checked
-- 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
-- 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
-- 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).

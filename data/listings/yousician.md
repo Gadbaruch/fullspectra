@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Yousician"
 slug: yousician
 developer: Yousician
@@ -29,13 +29,9 @@ keywords:
     why: "You play a real acoustic or electric guitar, bass, ukulele, piano or your voice, with no cable or controller."
 differentiators:
   - text: "Scores singing as well as instruments, listening through the device microphone with no cable or MIDI connection."
-    vs: &peers [audiosurf-2, fract-osc, so-far-so-good-incredibox, maestro, melodics, oddada, osu, rhythm-doctor, rocksmith-plus, rytmos, trombone-champ, beat-games-beat-saber, drool-thumper, 10-second-mixtape, cosmic-dj, mukke-music-machine]
   - text: "Across its apps, covers guitar, bass, ukulele, piano and singing, each with its own lesson path by music teachers."
-    vs: *peers
   - text: "Includes artist courses, such as lessons from Metallica, alongside a library of popular songs with play-along tabs."
-    vs: *peers
   - text: "Free to play a limited amount each day; a one-instrument or all-instrument subscription removes the limit."
-    vs: *peers
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -137,25 +133,3 @@ community:
 
 ## Summary
 A music-learning app that turns lessons into a play-along game. You play a real guitar, bass, ukulele, piano or sing; the app listens through the microphone and shows notes and chords scrolling on screen, scoring your accuracy and timing. It's for beginners and returning players who want guided practice with popular songs, on phone, tablet or computer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- gamified learning → educational + playful
-
-## Missing / to check
-- Shelf: Music games. It's a learning app with rhythm-game play-along, like Melodics and Rocksmith+ on this shelf; Toys fits since it's for learning to play, not producing.
-- Prices: App Store in-app list shows several yearly Premium+ entries ($159.99 and $179.99); the desktop and Android prices weren't checked (account.yousician.com not reachable).
-- first_release: Ovelin became Yousician Ltd on 20 Nov 2014 (press release, search text) and the App Store copyright reads 2014; the exact first Yousician app release date wasn't confirmed.
-- Platforms: desktop requirements (Windows 10+, macOS 12+) from the support page via search text; support.yousician.com not opened.
-- Images: App Store screenshots are marketing mock-ups; cropped to the app screen. The second image keeps a little of the coloured background.
-- Mentions not opened (guitarworld.com, techradar.com, musicradar.com not reachable); notes from search results. Dates unknown except TechCrunch.
-- Artist partnerships (Metallica, Jason Mraz, Juanes, per Billboard link on the site) are content deals, not "used by".
-- Famous use: none found. Reddit not searchable.
-
-## History
-- 2026-12-09 created and published by agent (batch 12A, thin shelves), requested by Gad; filed under Music games: Yousician describes play-along lessons where you "earn rewards, beat high scores, and level up as you learn". Facts from yousician.com (home, company), the US App Store page and YouTube oEmbed.
-- 2026-12-09 differentiators re-checked against new shelf peers (osu); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).

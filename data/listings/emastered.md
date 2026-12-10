@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "eMastered"
 slug: emastered
 developer: eMastered
@@ -28,11 +28,9 @@ keywords:
     why: "Nothing to install: it all happens in the browser."
 differentiators:
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Masters against an uploaded reference track as well as by its own targets."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
   - text: "Its plans give unlimited masters for a flat monthly or yearly fee rather than a one-off licence."
-    vs: [bandlab-mastering, brainworx-bx-mastering-studio, future-moments-audiomaster, izotope-ozone, landr-mastering-plugin, matchering, masterchannel, waves-online-mastering, musik-hack-master-plan-2, ik-multimedia-master-match, mastering-the-mix-faster-master, sonible-smart-limit]
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -95,27 +93,3 @@ used_by: []
 
 ## Summary
 An online mastering service: upload a finished mix as MP3, AIFF or WAV and its AI engine returns a mastered version in a few minutes. You can compare it with your original for free, adjust simple settings such as compression, EQ, stereo width and loudness, or give it a reference track to aim for, then download WAV or MP3 on a subscription. It's for independent artists who want a quick master without hiring an engineer.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- AI mastering → function, covered by the ai tag
-- reference matching → suggest: new (feature, probably not a Feel)
-
-## Missing / to check
-- Prices: see price_note; current USD prices not read (pricing page is script-rendered, help.emastered.com behind a Cloudflare check). The $9 figure is approximate.
-- Images: the home page hero is an abstract background, not the interface; no interface screenshot or press kit found on emastered.com (images on new-cdn.emastered.com not checked further).
-- Demo 1 is from the channel "eMastered Mastering" (@emasteredmastering7993); not confirmed as eMastered's own channel, so marked unofficial.
-- "Made by Grammy-winning engineers" is the developer's own claim; who they are (search results name Smith Carlson and founder/CEO Collin McLoughlin) was not confirmed on a page read here.
-- Official social channels not found in the readable page text.
-- Famous use: none found (MusicRadar, SOS searches; site testimonials not counted).
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 6, thin shelves), requested by Gad; filed under Mastering assistants: the site calls it "an online mastering engine … powered by AI". Tagged ai. Facts from emastered.com (home and pricing pages, readable text only), MusicRadar (1 Dec 2023 test) and YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peers `bandlab-mastering`, `future-moments-audiomaster` (batch 10a): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peer `musik-hack-master-plan-2` (batch 11b): still true, peer added to `vs`.
-- 2026-12-08 differentiators re-checked against new shelf peers (ik-multimedia-master-match, mastering-the-mix-faster-master) after merging main; still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `sonible-smart-limit` (batch 15B): still hold, peer added to `vs` (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
-- 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).

@@ -1,5 +1,5 @@
 ---
-schema_version: 13
+schema_version: 14
 name: "Vult"
 slug: vult
 developer: Leonardo Laguna Ruiz
@@ -28,13 +28,10 @@ keywords:
     why: "Each function with memory acts like a box in a patcher, and every call is a separate instance."
 differentiators:
   - text: "Generates plain C/C++, JavaScript or LuaJIT, including fixed-point C++ for microcontrollers such as AVR Arduinos, Teensy 3.2 and the Raspberry Pi Pico."
-    vs: &peers [chuck, ciaramella, cmajor, csound, faust, mimium, nyquist, rtcmix, sapf, supercollider]
   - text: "Functions keep their own state in mem variables, so each call of a filter or oscillator is an independent instance."
-    vs: *peers
   - text: "Turns equations into lookup tables and short WAV files into wavetables at compile time."
-    vs: *peers
   - text: "Its developer writes the DSP of the Vult VCV Rack and Eurorack modules in it, and ships templates for Pure Data externals and the Teensy Audio Library."
-    vs: *peers
+peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -94,24 +91,3 @@ used_by: []
 
 ## Summary
 A small programming language for audio DSP that compiles to other languages. You write filters, oscillators and effects as functions that remember their own state, and the Vult compiler turns them into C/C++ (floating or fixed point), JavaScript or LuaJIT, with templates for Pure Data externals, the Teensy Audio Library and Web Audio. It's for developers building synths and effects for plugins, the browser or microcontrollers who want one DSP source for all of them.
-
-<!-- Everything below is for curators and is never shown on the site. -->
-
-## Pending keywords
-- transcompiler / code generation → function, not a Feel
-
-## Missing / to check
-- First release: earliest dated release seen is npm 0.3.0 on 27 Sep 2016; the project is older (the README's MIT notice is dated 2017, and the blog predates npm). Low confidence.
-- Last update: GitHub releases and commits couldn't be checked (github.com and api.github.com blocked); npm 0.4.15 (Feb 2023) is the latest dated release seen.
-- Platforms: native executables per OS are on the GitHub releases page (not opened); the README says it compiles more easily on Linux and Mac.
-- Images: none; the site has only the logo. The browser demo page could be screenshotted with permission.
-- Mentions: matrixsynth (Feb 2023) posted the Floyd Steinberg video (seen in search results; host not reachable); no magazine coverage found.
-- The "Vult Group" Google group URL wasn't captured.
-- Famous use: none found.
-- Reddit not searchable from this session.
-
-## History
-- 2026-12-08 created and published by agent (batch 9, thin shelves), requested by Gad; filed under Audio languages: the README calls it "a simple and powerful language to program high-performance algorithms", "specially useful when programming Digital Signal Processing (DSP) algorithms". Facts from vult-dsp.github.io/vult (home, overview, blog, demo), the README and LICENSE (via raw.githubusercontent.com) and the npm registry; demos checked with YouTube oEmbed.
-- 2026-12-08 differentiators re-checked against new shelf peer(s) sapf (batch 11); still hold, slug(s) added to vs (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
-- 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
