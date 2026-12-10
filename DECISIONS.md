@@ -248,3 +248,11 @@ Gad's notes after testing the branch.
 - `data/developers.yaml` holds per-developer defaults (`note`, `platforms_note`, `community` places and channels). Listings leave them out unless the product differs. Set up for 91 developers. 7 listings that had no developer note now show their developer's.
 - Curator notes (Pending keywords, Missing / to check, History) moved to `data/notes/<slug>.md`.
 - `npm run tidy` (`scripts/listings/tidy.ts`) keeps the layout. `publish.sh` runs it before every commit, so a session using an older skill still publishes the new layout. Listing files went from 10.2 MB to 5.5 MB (2.8 MB of notes moved out; the rest was repetition). About 51k lines were removed.
+
+## 10 Dec 2026: Producer interviewer first (Gad)
+- First feedback system from the business plan: `/interview/`, an opt-in chat with an AI interviewer
+  (Claude) about how producers find and choose tools. Past behaviour, one question at a time, no pitching.
+- Transcripts go to the private flags repo (contact details removed); the weekly insights run writes a
+  digest to `~/.fullspectra/insights/` on Gad's Mac, never the public repo.
+- Model: Claude Opus 5.5 at low effort, capped at 20 interviews a day. Haiku 5.5 would cost far less
+  if volume grows; Gad's call.

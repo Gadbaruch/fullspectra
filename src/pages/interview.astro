@@ -1,0 +1,138 @@
+---
+// Producer interview: a short chat with an AI interviewer (workers/flags/src/interview.js).
+// Linked from the newsletter and the footer. Opt-in, anonymous, ends with a thank-you.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { FLAG_ENDPOINT, TURNSTILE_SITEKEY } from '../config';
+const endpoint = FLAG_ENDPOINT && TURNSTILE_SITEKEY ? `${FLAG_ENDPOINT.replace(/\/$/, '')}/interview` : undefined;
+---
+<Base title="Help shape Fullspectra" description="A 5–10 minute chat about how you find music software. It helps us match producers with the right tools." noindex>
+  <PageHead title="Help shape Fullspectra" intro="A 5–10 minute chat about how you find and choose music software. An AI interviewer asks the questions, one at a time. Stop whenever you like." />
+  {endpoint ? (
+    <div class="iv" id="iv" data-endpoint={endpoint} data-sitekey={TURNSTILE_SITEKEY}>
+      <ul class="iv-notes">
+        <li>Anonymous: please don't share your name, email or other personal details.</li>
+        <li>Your answers are kept privately and read by us and our AI to improve Fullspectra. See <a href="/privacy/">privacy</a>.</li>
+      </ul>
+      <div class="iv-start">
+        <div class="iv-ts"></div>
+        <button type="button" class="btn2 iv-go" id="iv-go">Start the interview</button>
+      </div>
+      <div class="iv-log" id="iv-log" aria-live="polite" hidden></div>
+      <form class="iv-form" id="iv-form" hidden>
+        <textarea id="iv-in" rows="3" maxlength="1200" placeholder="Type your answer…" aria-label="Your answer"></textarea>
+        <div class="iv-row">
+          <button type="button" class="iv-stop" id="iv-stop">Finish now</button>
+          <button type="submit" class="btn2 iv-send">Send</button>
+        </div>
+      </form>
+      <p class="iv-msg" id="iv-msg" role="status"></p>
+    </div>
+  ) : (
+    <p class="iv-off">The interview opens soon.</p>
+  )}
+</Base>
+
+<script>
+  const root = document.getElementById('iv');
+  if (root) {
+    const ep = root.dataset.endpoint!;
+    const go = document.getElementById('iv-go') as HTMLButtonElement;
+    const startBox = root.querySelector('.iv-start') as HTMLElement;
+    const tsBox = root.querySelector('.iv-ts') as HTMLElement;
+    const log = document.getElementById('iv-log')!;
+    const form = document.getElementById('iv-form') as HTMLFormElement;
+    const input = document.getElementById('iv-in') as HTMLTextAreaElement;
+    const stop = document.getElementById('iv-stop') as HTMLButtonElement;
+    const msg = document.getElementById('iv-msg')!;
+    let token = '';
+    let needsTick = false;
+    let session: { sid: string; history: unknown[]; sig: string } | null = null;
+    let ended = false;
+
+    const ERR: Record<string, string> = {
+      off: 'The interview isn’t open yet. Please try again soon.', bot: 'The spam check didn’t pass. Reload and try again.',
+      rate: 'You’ve done a few already today. Thank you!', busy: 'We’ve had lots of interviews today. Please come back tomorrow.',
+      model: 'The interviewer hit a problem. Try sending again.', session: 'This interview expired. Reload to start a new one.',
+    };
+    const say = (t: string) => { msg.textContent = t; };
+    const bubble = (who: 'q' | 'a', text: string) => {
+      const p = document.createElement('p'); p.className = `iv-b iv-${who}`; p.textContent = text; log.appendChild(p);
+      p.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    };
+    const post = async (body: object) => {
+      const r = await fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      return r.json().catch(() => ({ success: false }));
+    };
+    const end = (thanks?: string) => {
+      ended = true; form.hidden = true;
+      if (thanks) bubble('q', thanks);
+      say('Thank you! Your answers help us match people with the right tools.');
+    };
+
+    // Turnstile: load once, render when the page opens.
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; s.async = true;
+    s.onload = () => (window as any).turnstile.render(tsBox, {
+      sitekey: root.dataset.sitekey, size: 'flexible', appearance: 'interaction-only', action: 'interview',
+      theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
+      callback: (t: string) => { token = t; needsTick = false; },
+      'before-interactive-callback': () => { needsTick = true; },
+      'expired-callback': () => { token = ''; },
+    });
+    document.head.appendChild(s);
+
+    go.addEventListener('click', async () => {
+      if (!token) { say(needsTick ? 'Tick “Verify you are human” above, then start.' : 'One moment, checking you’re not a bot…'); for (let i = 0; i < 40 && !token && !needsTick; i++) await new Promise((r) => setTimeout(r, 250)); }
+      if (!token) { say(needsTick ? 'Tick “Verify you are human” above, then start.' : ERR.bot); return; }
+      go.disabled = true; say('Starting…');
+      const d = await post({ action: 'start', token });
+      if (!d.success) { go.disabled = false; say(ERR[d.error] ?? 'Something went wrong. Try again.'); return; }
+      session = { sid: d.sid, history: d.history, sig: d.sig };
+      startBox.hidden = true; log.hidden = false; form.hidden = false; say('');
+      bubble('q', d.reply); input.focus();
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const text = input.value.trim();
+      if (!text || !session || ended) return;
+      bubble('a', text); input.value = ''; input.disabled = true; say('…');
+      const d = await post({ action: 'reply', ...session, text });
+      input.disabled = false;
+      if (!d.success) { say(ERR[d.error] ?? 'Couldn’t send. Try again.'); input.value = text; log.lastElementChild?.remove(); return; }
+      session = { sid: session.sid, history: d.history, sig: d.sig }; say('');
+      if (d.done) end(d.reply); else { bubble('q', d.reply); input.focus(); }
+    });
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+
+    stop.addEventListener('click', async () => {
+      if (!session || ended) return;
+      stop.disabled = true;
+      await post({ action: 'finish', ...session });
+      end();
+    });
+  }
+</script>
+
+<style>
+  .iv { max-width: 680px; }
+  .iv-notes { margin: 0 0 18px; padding-left: 20px; font-size: 13px; line-height: 1.6; color: var(--text-2b); }
+  .iv-start { display: grid; gap: 12px; justify-items: start; }
+  .iv-start[hidden] { display: none; }
+  .iv-ts:empty { display: none; }
+  .iv-go { height: 42px; padding: 0 20px; font-size: 14px; }
+  .iv-log { display: grid; gap: 10px; margin-bottom: 14px; }
+  .iv-log[hidden] { display: none; }
+  .iv-b { margin: 0; padding: 10px 14px; border-radius: 12px; font-size: 15px; line-height: 1.55; max-width: 85%; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .iv-q { justify-self: start; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-3); color: var(--text); }
+  .iv-a { justify-self: end; background: var(--hover); color: var(--text); }
+  .iv-form { display: grid; gap: 8px; }
+  .iv-form[hidden] { display: none; }
+  .iv-form textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 0; border-radius: 10px; resize: vertical; color: var(--text); font: 300 16px/1.5 var(--font); background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); outline: none; }
+  .iv-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .iv-send { height: 40px; padding: 0 22px; }
+  .iv-stop { border: 0; background: none; color: var(--text-3); font: 13px var(--font); cursor: pointer; text-decoration: underline; }
+  .iv-msg { margin: 10px 0 0; min-height: 1.2em; font-size: 13px; color: var(--text-2b); }
+  .iv-off { color: var(--text-2b); }
+</style>

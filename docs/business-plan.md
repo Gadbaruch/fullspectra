@@ -116,7 +116,7 @@ conversations (AI-run, opt-in). One digest pulls it all together.
 
 ### Turning it into decisions (weekly)
 
-1. **Sunday:** the insight analyst writes `reports/insights/<date>.md`:
+1. **Sunday:** the insight analyst writes the digest (`~/.fullspectra/insights/<date>.md` on Gad's Mac, outside the public repo, because it quotes people):
    - metrics: matches, revenue per match, makers who claimed, return visits;
    - top 5 problems, each with real quotes;
    - what changed since last week;

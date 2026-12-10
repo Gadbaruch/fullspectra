@@ -1,4 +1,5 @@
 import { handleAdd } from './add.js';
+import { handleInterview } from './interview.js';
 
 // Fullspectra flag relay: receives flags from the site and files them as GitHub issues in a
 // private repo (env.REPO), so the daily Claude run can read and close them. The GitHub token
@@ -40,7 +41,8 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     if (req.method !== 'POST') return json({ success: false, error: 'POST only' }, 405);
     if (!allowed) return json({ success: false, error: 'origin' }, 403);
-    if (Number(req.headers.get('Content-Length') ?? 0) > 8000) return json({ success: false, error: 'size' }, 413);
+    const path = new URL(req.url).pathname;
+    if (Number(req.headers.get('Content-Length') ?? 0) > (path === '/interview' ? 400000 : 8000)) return json({ success: false, error: 'size' }, 413);
 
     let b;
     try { b = await req.json(); } catch { return json({ success: false, error: 'json' }, 400); }
@@ -52,7 +54,8 @@ export default {
       headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'fullspectra-flag-relay', 'X-GitHub-Api-Version': '2022-11-28', ...(init.body ? { 'Content-Type': 'application/json' } : {}) },
     });
 
-    if (new URL(req.url).pathname === '/add') return handleAdd(b, req, env, json, gh);
+    if (path === '/add') return handleAdd(b, req, env, json, gh);
+    if (path === '/interview') return handleInterview(b, req, env, json, gh);
 
     const slug = clean(b.slug, 80);
     const reason = clean(b.reason, 20);

@@ -17,3 +17,10 @@ id = "0209d250d9b04b1a91fd0b2240ad04c7"
 name = "ADD_LIMIT"
 namespace_id = "1001"
 simple = { limit = 4, period = 60 }
+
+# Producer interviewer (src/interview.js). Secrets: ANTHROPIC_API_KEY (Gad's Console key; set a spend
+# limit in the Console), IV_SECRET (signs interview sessions). Off until both are set.
+[[ratelimits]]
+name = "IV_LIMIT"
+namespace_id = "1002"
+simple = { limit = 12, period = 60 }

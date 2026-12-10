@@ -27,6 +27,11 @@ const updated = '9 December 2026';
       {KIT_FORM_ID && <li><strong>Newsletter</strong>: your email is stored by Kit, our newsletter provider, only to send you the newsletter. Every email has an unsubscribe link.</li>}
     </ul>
 
+    {FLAG_ENDPOINT && (<>
+      <h2>Interviews</h2>
+      <p>The <a href="/interview/">interview page</a> is an optional chat with an AI interviewer (Anthropic's Claude) about how you find music software. Please don't share personal details; we remove anything that looks like an email address or phone number before saving. The answers are kept as a private issue in our GitHub repository and summarised once a week by our AI to improve Fullspectra. We never publish them with anything that identifies you, and you can stop at any time. Anthropic processes the chat to generate the questions, under its commercial terms, which don't allow training on it. The same spam protection as the + box applies.</p>
+    </>)}
+
     <h2>AI assistants (MCP connector)</h2>
     <p>Our <a href="/ai/">connector for AI assistants</a> is read-only and needs no sign-in. It receives only what the assistant sends to look things up, such as search words, a tool name or a budget, and answers from our public listings. We don't store these requests or link them to anyone. It doesn't receive your conversation, your name or anything from your account.</p>
 

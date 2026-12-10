@@ -47,7 +47,7 @@ async function sha(s) {
   return [...new Uint8Array(d)].slice(0, 12).map((x) => x.toString(16).padStart(2, '0')).join('');
 }
 
-async function turnstileOk(token, ip, secret) {
+export async function turnstileOk(token, ip, secret) {
   if (!secret || typeof token !== 'string' || !token || token.length > 2048) return false;
   const form = new FormData();
   form.append('secret', secret);
