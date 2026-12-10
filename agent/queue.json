@@ -5206,11 +5206,12 @@
    "name": "Drift v3",
    "developer": "Sinevibes",
    "url": "https://www.sinevibes.com/drift/",
-   "why": "free release covered by Bedroom Producers Blog 2026-12-09 (chaotic modulation effect)",
+   "why": "free release covered by Bedroom Producers Blog 2026-12-09 (chaotic modulation effect); v3 now free (CDM 2026-12-09)",
    "sources": [
-    "https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/"
+    "https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/",
+    "https://cdm.link/sinevibes-drift-plug-in-free/"
    ],
-   "score": 5,
+   "score": 9,
    "status": "queued",
    "added": "2026-12-09"
   },
@@ -9043,6 +9044,198 @@
     "https://www.avid.com/sibelius"
    ],
    "score": 3,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SOVRANA",
+   "developer": "NextEpochs Audio",
+   "url": "https://nextepochsaudio.com/product/sovrana",
+   "why": "first release covered by Synthtopia 2026-12-10; unofficial Moog Matriarch recreation (interface closely copies the hardware: listings task to judge naming/trade dress)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/sovrana-synthesizer-offers-unofficial-software-take-on-the-moog-matriarch/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MFKNE DAW",
+   "developer": "MFKNE",
+   "url": "https://mfkne.com/daw.html",
+   "why": "first release covered by Synthtopia 2026-12-10: loop-based macOS DAW with local stem separation",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/mfkne-daw-loop-based-workflow-macos/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "TAIL",
+   "developer": "Solid Grid Systems",
+   "url": "https://tailsampler.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: free browser 16-pad sampler, also iOS/Android",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/tail-is-a-free-browser-based-sampler-with-16-pads-step-sequencer/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Stochastic Lab",
+   "developer": "Martin Adler",
+   "url": "https://apps.apple.com/us/app/stochastic-lab/id6809621751",
+   "why": "first release covered by Synthtopia 2026-12-10: Xenakis-inspired generative composition for iOS",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/stochastic-lab-brings-xenakis-inspired-generative-composition-to-ios/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Audial Synth",
+   "developer": "Audial",
+   "url": "https://www.audialmusic.ai/downloads",
+   "why": "first release covered by Synthtopia 2026-12-09: free open-source Vital fork with hosted AI resynthesis (check licence: GPL fork + hosted service)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Islands forget themselves",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: MIDI instrument, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Outside is a room when it snows",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: MIDI instrument, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "The jeweler's son who skated the pond",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: audio effect, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Organs of the machine world",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: audio effect, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Prosthetic god, human perceived",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: audio effect, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Telescope ranch infinity dreams",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: audio effect, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Unlife beyond the screens",
+   "developer": "pasta.music",
+   "url": "https://pasta-music.com/",
+   "why": "first release covered by Synthtopia 2026-12-10: audio effect, AU/VST3 Apple Silicon, from $10",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "DSS-130SE",
+   "developer": "DAWJunkie",
+   "url": "https://dawjunkie.com/op/free-dss130se/",
+   "why": "first release covered by BPB 2026-12-10: free Yamaha PSS-130-inspired synth",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Keyspike",
+   "developer": "Kohina Audio",
+   "url": "https://kohina.audio/keyspike/",
+   "why": "first release covered by BPB 2026-12-10: free multiband drum gate/envelope shaper (Win/Mac)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "D'Orchestra",
+   "developer": "Fangtooth Instruments",
+   "url": "https://www.fangtoothinstruments.com/dorchestra",
+   "why": "first release covered by BPB 2026-12-10: free sampled Crumar Performer string machine, standalone plugin (no Kontakt)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Slam Amp",
+   "developer": "Odeholm Audio",
+   "url": "https://odeholm-audio.com/products/slam-amp",
+   "why": "reviewed by MusicRadar 2026-12-10: high-gain metal amp sim with grit pedals and pitch shifter",
+   "sources": [
+    "https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp"
+   ],
+   "score": 2,
    "status": "queued",
    "added": "2026-12-10"
   }
