@@ -31,7 +31,7 @@ differentiators:
   - text: "Melodies are composed on a kalimba-style bar laid out on pentatonic scales, so any note combination stays in tune."
   - text: "Nine animals act as a band, each with its own melody, effect and loop speed, over a beat section that mixes hi-hats, snares and kicks."
   - text: "Songs are saved to a collection inside the app, and it runs offline with no ads."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

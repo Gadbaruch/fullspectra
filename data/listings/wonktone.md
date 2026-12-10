@@ -22,6 +22,7 @@ differentiators:
   - text: "A keyboard toy tuned to 22 equal divisions of the octave."
   - text: "Five built-in instruments."
   - text: "A gentle way into microtonal music."
+peers_checked: 2026-12-10
 keywords:
   - k: experimental
     why: "Microtonal scale."

@@ -15,3 +15,4 @@ For data/listings/honeyeatbees-musical-instrument-simulator.md. Never shown on t
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam describes "software that can simulate various musical instruments" for playing yourself or automatically, built around simple keyboard-played instruments rather than production. Facts from the Steam store API, Steam news and screenshots, and search results (SteamPeaks, Steambase).
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

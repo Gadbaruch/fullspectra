@@ -22,7 +22,7 @@ differentiators:
   - text: "Goes past stems into individual notes that can be moved, retuned, copied or replaced, as if the audio were MIDI."
   - text: "Records, loops and adds effects like a DAW, and links to other DAWs through its RipLink VST3/ARA 2 and Pro Tools AudioSuite plug-in."
   - text: "A separate iPhone and iPad app opens the same projects; the PRO edition adds harmonic editing, noise repair and RipScripts scripting."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "AI separates a mixed track into vocal, instrument and percussion layers, then into individual notes."

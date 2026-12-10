@@ -31,6 +31,7 @@ differentiators:
   - text: "A 3D world you walk through as an astronaut, painting down sound nodes that connect to their neighbours and play as one mix around you."
   - text: "Mixes are uploaded to a shared universe (via mod.io) where you can play other players' work; online co-op came in 2026."
   - text: "Each node's notes, scale and effects (filters, LFO, bit crush, reverb, delay) can be edited after it is randomly generated."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

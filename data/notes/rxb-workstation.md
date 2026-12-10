@@ -19,3 +19,4 @@ For data/listings/rxb-workstation.md. Never shown on the site.
 - 2026-12-09 differentiators checked against all 21 live listings on the shelf (Claude).
 - 2026-12-09 added to the list "Sample flipping: chop, stretch, resample" (Chop it).
 - 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).

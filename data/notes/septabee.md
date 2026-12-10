@@ -17,3 +17,4 @@ For data/listings/septabee.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under New & experimental: press and the developer present it as a DAW with an unusual node-based design. Early-access status stated with the developer's own words.
+- 2026-12-10 differentiators re-checked against new shelf peers `1bitdragon`, `abc-music-maker`, `cacophony`, `chipforge`, `chunk-daw`, `craft-forge-synth`, `five12-numerology`, `foreverloops-beats`, `hooktheory-hookpad`, `isolated-frame-neuralbeat-studio`, `mazetools-mutant`, `mazetools-soniface`, `mixed-in-key-odesi`, `nash-audio-manhattan`, `nch-crescendo`, `solid-sound-psx`, `stargate-daw`, `tinychip-workstation` (batch 16 merge): still hold, `peers_checked` updated (Claude).

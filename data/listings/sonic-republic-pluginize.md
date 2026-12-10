@@ -24,7 +24,7 @@ differentiators:
   - text: "Disabled plugins are moved aside, never deleted, and combinations can be saved as Plugin Sets; settings come back after vendor updates."
   - text: "Files plugins into 40+ subcategories, with previews, icons and vendor logos for more than 6,500 plugins."
   - text: "Mac only (macOS 14+): a €69.99 one-time licence with two activations, and a free evaluation app with no signup."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Scans and files plugins into 40+ subcategories, and puts your settings back after vendor updates."

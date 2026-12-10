@@ -22,7 +22,7 @@ differentiators:
   - text: "Saves each song as a 7-track MIDI file or audio to edit in a DAW, and shows the tracks in a Tracks view on Mac and iPad."
   - text: "Plays rhythmic styles as well as ambient: Chill, Kosmic and Motorik (krautrock-style) alongside Ambient, with 8 substyles."
   - text: "A one-time $1.99 purchase that generates everything on the device, offline, with no subscription."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Writes an endless playlist of new instrumental songs in four styles."

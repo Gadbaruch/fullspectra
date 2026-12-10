@@ -33,6 +33,7 @@ differentiators:
   - text: "Plays from the computer keyboard, a gamepad, MIDI controllers, game drum kits and USB foot pedals at the same time, each mapped per drum part."
   - text: "Comes with drumless backing tracks graded easy to hard, or plays along with a track you load, and records or streams the performance."
   - text: "A mixer sets pan, pitch and sound mode for every drum part, with MIDI velocity dynamics."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -32,7 +32,7 @@ differentiators:
   - text: "Five step lanes (pitch, velocity, gate, performance and up to eight MIDI CC modulation lanes) can each loop at their own length."
   - text: "A performance mode splits the keyboard into pattern select, eight real-time actions (looper, half speed, retrigger, mute…) and transpose."
   - text: "Per-step performance lane adds pitch bends from 20 shapes, chords and note rolls; a built-in synth plays patterns without a separate instrument."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

@@ -16,3 +16,4 @@ For data/listings/foreverloops-beats.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) abc-music-maker, mixed-in-key-odesi, nash-audio-manhattan, nch-crescendo (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).

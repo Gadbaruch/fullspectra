@@ -24,6 +24,7 @@ differentiators:
   - text: "Generates music, sound effects and spoken dialogue in one app, and exports dialogue for game engines (JSON, CSV, gettext .po, Yarn, Ink, Lua)."
   - text: "Its AI models run locally on the PC with no cloud account, sold as a one-time purchase with paid DLC modules."
   - text: "Hum-to-MIDI turns a sung melody into a MIDI track, which can then play through built-in synths or SoundFont (SF2/SF3) banks."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Music, effects and voices come from prompts, seeds and one-click generation."

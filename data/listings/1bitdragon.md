@@ -22,6 +22,7 @@ differentiators:
   - text: "Notes are doodled as shapes on a grid locked to a scale or chord per column, with 210 accompaniment and 48 arpeggiator patterns playing around them."
   - text: "Made for game music: exports loops that repeat without a gap, plus each track separately, as WAV, FLAC, MP3 or MIDI, royalty-free."
   - text: "Twelve instrument tracks and five drum tracks with 1,200+ sounds, a built-in Dragon Synth and WAV import, and a Euclidean rhythm generator."
+peers_checked: 2026-12-10
 keywords:
   - k: scale-locked
     why: "Each column follows a chosen scale or chord (pentatonic, minor, major, Dorian and more), so drawn notes stay in key."

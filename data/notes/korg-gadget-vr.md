@@ -13,3 +13,4 @@ For data/listings/korg-gadget-vr.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under VR & XR worlds: KORG calls it a "music production studio" in VR, but the manual shows no way to export songs (see Missing).
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16 merge): still hold, `peers_checked` updated (Claude).

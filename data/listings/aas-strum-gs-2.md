@@ -23,7 +23,7 @@ differentiators:
   - text: "Play a chord on the keyboard and it voices it the way a guitarist would on the fretboard, then strums or picks it."
   - text: "Covers both acoustic and electric guitars in one instrument, with hundreds of rhythm loops to trigger."
   - text: "Physically modelled rather than sampled, so it uses under 256 MB of RAM and has no sample library to install."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "AAS says it reproduces both the sound of acoustic and electric guitars and the playing techniques of a guitarist."

@@ -32,6 +32,7 @@ differentiators:
   - text: "Plays real recordings of one distressed, out-of-tune 1910s upright piano, with a Key Blend slider to set how crisp or detuned it sounds."
   - text: "Loads MIDI files and plays them back pianola-style on a 3D piano whose keys and pedal move as they sound."
   - text: "Takes a MIDI keyboard with velocity and an on/off sustain pedal, as well as the computer keys, across 85 keys."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

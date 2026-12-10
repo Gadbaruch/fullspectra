@@ -31,6 +31,7 @@ differentiators:
   - text: "Exports MP3, WAV, MIDI and MP4 video, imports MIDI, and loads custom SoundFonts and sprites."
   - text: "Songs are shared as links that open them in the editor for anyone to remix."
   - text: "Free in the browser, with a paid Steam version for Windows, Mac and Linux."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

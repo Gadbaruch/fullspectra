@@ -19,3 +19,4 @@ For data/listings/steinberg-spectralayers.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Stem separation: Steinberg's page describes automatic unmixing of tracks into stems as a core AI process ("Automatically unmix tracks into stems, and stems into component parts"). Facts from steinberg.net/spectralayers/, /compare-editions/ and /release-notes/13/; prices and history from search results. Demos checked with YouTube oEmbed (7).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).

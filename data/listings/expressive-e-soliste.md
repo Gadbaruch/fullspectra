@@ -33,7 +33,7 @@ differentiators:
   - text: "Three bowing modes: tap a key for each bow stroke (Classic), drive the bow continuously (Virtuoso), or combine the two (Expressive Bow)."
   - text: "32 presets per instrument cover sul ponticello, sul tasto, pizzicato, Bartók, col legno, spiccato and martelé, with 5 or 6 swappable resonant bodies."
   - text: "Comes with dedicated presets for Expressive E's Osmose keyboard and Touché controller, and opens in its Ctrl-e host with all four instrument interfaces."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 tags: []
 instrument: [bowed-strings]
 industry_use: none found

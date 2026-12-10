@@ -22,7 +22,7 @@ added: 2026-12-10
 differentiators:
   - text: "Modelled on the monome Teletype: short JavaScript scripts sit in numbered slots and run in a loop at the tempo, with the docs built into the page."
   - text: "Its authors describe it as in maintenance mode: the live site still works, but new features aren't being added for now."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Scripts are edited and re-evaluated while the music keeps playing."

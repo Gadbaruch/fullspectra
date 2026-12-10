@@ -17,3 +17,4 @@ For data/listings/craft-forge-synth.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under New & experimental (see Missing). Facts from the Steam store API and page and store aggregators (Steambase, GG.deals) via search results; images are Steam screenshots 1, 4 and 3.
 - 2026-12-09 differentiators checked against all 27 live listings on the shelf (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).

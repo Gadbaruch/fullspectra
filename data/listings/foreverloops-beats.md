@@ -22,6 +22,7 @@ differentiators:
   - text: "Loops are gears: a sample, image or video sits on a toothed ring, and drive gears turn trains of them at linked speeds."
   - text: "Gear sizes and transmission make polyrhythms and mixed bar lengths easy; teeth switched off become a Leibniz-wheel rhythm."
   - text: "Sequences video clips and images alongside sound, and exports the session as an audio or video recording."
+peers_checked: 2026-12-10
 keywords:
   - k: audiovisual
     why: "Video and images play in time with the sounds on the same gears."

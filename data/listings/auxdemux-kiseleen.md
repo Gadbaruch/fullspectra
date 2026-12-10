@@ -20,6 +20,7 @@ differentiators:
   - text: "A pocket acid sequencer for Android with an Open303 synth built in."
   - text: "Seven generators write fresh lines, classic riffs or variations, four takes at a time."
   - text: "Plays a TD-3 or other MIDI synth over USB and can send patterns to TD-3 memory."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Generated acid lines."

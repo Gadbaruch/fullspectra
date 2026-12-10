@@ -18,3 +18,4 @@ For data/listings/expressive-e-soliste.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16C), requested by Gad (sent the product link); one listing for the suite, with the individual instruments as a price row. Filed under Real instruments › Strings with instrument [bowed-strings]: Expressive E describes "four solo string instruments, physically modeled for real bowing under your fingers"
 - 2026-12-10 7 demos added after YouTube oEmbed checks (3 official); 2 official interface images (one composite split in two)
+- 2026-12-10 differentiators re-checked against new shelf peers `ample-guitar-m`, `ik-multimedia-modo-bass-2`, `magory-magnetic-strings`, `orchestral-tools-lyra` (batch 16 merge): still hold, `peers_checked` updated (Claude).

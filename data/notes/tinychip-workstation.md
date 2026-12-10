@@ -16,3 +16,4 @@ For data/listings/tinychip-workstation.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › New & experimental: Steam calls it "one focused workstation for retro-inspired music" combining instrument design, composition and game-ready export. Facts from the Steam store API (apps 4661420 and demo 5037610), its legal notice, and YouTube RSS/oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).

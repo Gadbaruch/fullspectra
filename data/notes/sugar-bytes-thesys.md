@@ -16,3 +16,4 @@ For data/listings/sugar-bytes-thesys.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 16, thin shelves), requested by Gad; filed under MIDI tools: Sugar Bytes calls it a "Pitch Sequencer" with "vast MIDI out capabilities" and a "32-step MIDI Sequencer". Facts from sugar-bytes.de/thesys and the App Store page (read 2026-12-09); used_by from the SOS Alex da Kid interview (read).
+- 2026-12-10 differentiators re-checked against new shelf peers `almamplayer`, `armonymaker`, `auxdemux-kollatz`, `hand-link`, `imitone`, `koding-nights-mugen`, `landr-composer`, `melodizer`, `midinous`, `mpe-keys`, `oz-chord-player`, `pitch-innovations-fluid-chords-2`, `pocketdial`, `signls`, `skynr-midi`, `tram-sequencer`, `tranczmeq-melody-explorer`, `wholetone-games-i-cant-believe-its-not-music`, `zaneh-piano-trainer` (batch 16 merge): still hold, `peers_checked` updated (Claude).

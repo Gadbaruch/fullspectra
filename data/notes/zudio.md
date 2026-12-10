@@ -16,3 +16,4 @@ For data/listings/zudio.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Toys › Generative pieces (an app that composes music for you to listen to). Facts from the App Store page and YouTube oEmbed.
+- 2026-12-10 differentiators re-checked against new shelf peers `abundant-music`, `brain-fm`, `eon-jean-michel-jarre`, `nodebeat` (batch 16 merge): still hold, `peers_checked` updated (Claude).

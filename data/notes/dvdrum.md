@@ -16,3 +16,4 @@ For data/listings/dvdrum.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: the developer calls it a "Sandbox Drum Simulator" offering "a realistic and funny drummer experience", sold on Steam as a casual/simulation game. Facts from dvdrumgame.com, the Steam store API and Steam news, ModDB/IndieDB search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

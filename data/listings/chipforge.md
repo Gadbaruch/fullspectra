@@ -23,6 +23,7 @@ differentiators:
   - text: "Pairs the music with ten reactive visual scenes and exports music videos or records a live audiovisual set."
   - text: "A synthetic singing voice track (VOX Forge) with pitched vowels and harmonics, next to six instrument tracks and a PipeWire sampler."
   - text: "Optional AI composer driven by plain-language instructions, using your own provider API key; synthesis, generation and Auto DJ run locally without it."
+peers_checked: 2026-12-10
 tags: [ai, generative]
 keywords:
   - k: generative

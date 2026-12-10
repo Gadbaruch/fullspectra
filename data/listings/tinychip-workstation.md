@@ -22,6 +22,7 @@ differentiators:
   - text: "Composer Clips (bass lines, chords, arpeggios, ostinatos) follow the song's chords and key, and it can turn your own clips into ones that follow them too."
   - text: "Exports Track Data with loop and release-tail markers for playback through Unity and Unreal integrations, as well as audio, stems and MIDI."
   - text: "Instruments stack up to three shaped oscillators (sine, square, triangle, saw, noise), each with its own envelope, detune, phase and pan."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Built for retro-inspired game music, with 324 presets from beeper and pulse voices to fantasy-console sounds."

@@ -24,7 +24,7 @@ differentiators:
   - text: "Browses and installs free plugins from open community registries that any developer or distributor can publish to."
   - text: "Scans Ableton Live, Reaper and Studio One projects to list the plugins they need and which are missing."
   - text: "Free and open source (GPL-3.0), with no account, subscription or premium tier."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Scans every standard plugin folder on first launch, with no manual registration."

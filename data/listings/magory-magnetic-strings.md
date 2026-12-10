@@ -23,6 +23,7 @@ differentiators:
   - text: "Physically modelled strings: violin, viola, cello and bass as soloists, sections and ensembles."
   - text: "Also harp, viola d’amore, octobass, electric strings and extended bowing effects."
   - text: "No samples: each note is a modelled bow or finger on a string."
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Modelled bowing."

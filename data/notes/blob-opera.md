@@ -16,3 +16,4 @@ For data/listings/blob-opera.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Musical toys: Google calls it an experiment "anyone can enjoy, regardless of musical skills" and a way to "play four opera voices in real time". Facts from artsandculture.google.com, experiments.withgoogle.com, two Google blog posts, YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 29 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

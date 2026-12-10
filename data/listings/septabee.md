@@ -30,7 +30,7 @@ differentiators:
   - text: "Compiles new DSP code for your exact CPU as you patch, using the developer's own language, B++."
   - text: "Free early-access builds for Windows and Linux only, which the developer calls 'violently unfinished'."
   - text: "Supports custom and microtonal tunings and plays SoundFont (SF2) files; it doesn't load third-party plugins."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium

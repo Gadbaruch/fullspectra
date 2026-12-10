@@ -22,6 +22,7 @@ differentiators:
   - text: "Loops are played by drawing paths across the faces of a cube, and rotating the 'hypercube' replays them in eight variations of chords, speed and pitch."
   - text: "Snapshots of a loop go into a 3D cloud sorted by mood, energy and structure, where two can be merged into a new 'mutation'."
   - text: "Runs on phones and tablets as well as desktop, with Ableton Link for syncing with other apps."
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "A quantised loop machine is the core of every session."

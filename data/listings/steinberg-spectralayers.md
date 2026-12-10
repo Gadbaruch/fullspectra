@@ -22,7 +22,7 @@ differentiators:
   - text: "A spectral editor: sound is drawn as a picture you can select, cut and move by hand, as well as unmix with AI."
   - text: "Repairs noise, clicks, hum and bleed, and opens inside Cubase, Nuendo and other ARA 2 hosts, including on Windows on Arm."
   - text: "Sold in editions from Elements ($89.99) to Pro ($359.99) from one installer; only Pro has every unmix module."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: visual
     why: "Sound is shown and edited as a picture on a spectrogram, and you select and move parts of it by eye."

@@ -21,6 +21,7 @@ differentiators:
   - text: "A simplified eight-channel tracker for chiptune, with NES/Game Boy-style oscillators, four-operator FM and a sampler."
   - text: "Built-in reverb and delay routing, a piano-roll editor and WAV/MP3 export."
   - text: "The official music tool for the Pixelbox fantasy console."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "NES, FM and SNES-style voices."

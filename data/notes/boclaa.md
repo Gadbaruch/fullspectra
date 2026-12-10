@@ -17,3 +17,4 @@ For data/listings/boclaa.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Toys › VR & XR worlds (AR on iPhone/iPad and mixed/virtual reality on Quest). Covers both BOCLAA (iOS) and BOCLAA XR (Quest) as one product. Facts from the App Store and Meta Horizon Store pages, the developer's site and YouTube oEmbed.
 - 2026-12-10 removed the iPad AR screenshot (ui-2): a person is visible in the camera view, and images show only the product (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peers `korg-gadget-vr`, `movemusic-control`, `odio-spatial-soundscapes`, `ragnarock`, `synthspace`, `vinyl-reality` (batch 16 merge): still hold, `peers_checked` updated (Claude).

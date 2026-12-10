@@ -21,3 +21,4 @@ For data/listings/nash-audio-manhattan.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) 1bitdragon, chipforge, tinychip-workstation (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against peers added the same day (1bitdragon, chipforge, tinychip-workstation, isolated-frame-neuralbeat-studio, foreverloops-beats, mazetools-mutant, mazetools-soniface): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).

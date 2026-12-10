@@ -32,7 +32,7 @@ differentiators:
   - text: "Recreates Amiga ProTracker 2.3D for modern computers, keeping its four channels, 31 samples and MOD files."
   - text: "Imitates Amiga audio hardware: F12 switches between Amiga 500 and 1200 filtering, with Amiga stereo separation and timing modes."
   - text: "Can record samples straight from your audio input in its sampler screen, and a separate palette editor recolours the interface."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

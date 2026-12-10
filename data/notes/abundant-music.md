@@ -11,3 +11,4 @@ For data/listings/abundant-music.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Generative pieces: a procedural song generator.
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16 merge): still hold, `peers_checked` updated (Claude).

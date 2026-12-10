@@ -30,7 +30,7 @@ differentiators:
   - text: "A Connection Panel controls the other apps in a session, such as starting playback or switching patterns, from inside whichever app is open."
   - text: "Presets save the app connections plus each compatible app's own settings, so a multi-app rig reopens in one step."
   - text: "Free to download, with premium features by subscription or a $14.99 lifetime purchase and MIDI Learn as a $2.99 add-on."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

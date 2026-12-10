@@ -21,7 +21,7 @@ added: 2026-12-10
 differentiators:
   - text: "Makes no sound itself: it's a MIDI controller that turns the controls you build and move in 3D into MIDI for music software on a computer."
   - text: "Made for performing to an audience: whole-body movement drives your DAW, and passthrough lets you see the room and your gear."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "You stand inside a 3D layout of controls you've built and reach into it."

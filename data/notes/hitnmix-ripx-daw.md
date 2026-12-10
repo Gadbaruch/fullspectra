@@ -17,3 +17,4 @@ For data/listings/hitnmix-ripx-daw.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; one listing for RipX DAW and RipX DAW PRO, filed under Stem separation: hitnmix.com describes it as going "far beyond stem separation" with note-level extraction. Facts from hitnmix.com (home, /ripx-daw/, /ripx-daw-pro/, /changes/, /company-info/, artist pages). Demos checked with YouTube oEmbed (6). 2 official interface images added.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).

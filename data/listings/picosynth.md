@@ -31,6 +31,7 @@ differentiators:
   - text: "A toy modular synth: pixel-art gear wired with springy patch cables, limited to four speakers per rig."
   - text: "Saves rigs as easy-to-read text files and exports WAV for use in other software."
   - text: "Sold on Steam and on itch.io from $4.95, where the purchase includes a Linux build and a Steam key."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

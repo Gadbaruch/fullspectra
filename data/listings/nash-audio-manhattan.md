@@ -32,6 +32,7 @@ differentiators:
   - text: "Switches between vertical tracker-style and horizontal DAW-style editing, with score and piano-roll views of the same pattern."
   - text: "Comes with step-by-step coding tutorials built around pieces by New Order, John Williams, Max Richter and OutKast."
   - text: "Free, and runs as a standalone app or as a VST/AU plug-in inside a DAW."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

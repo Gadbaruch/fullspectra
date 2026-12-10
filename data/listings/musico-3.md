@@ -23,6 +23,7 @@ differentiators:
   - text: "A desktop app built around Strudel's pattern language, with a piano roll and a 'Sound Math' curve editor that each write editable code."
   - text: "Built-in step-by-step lessons and a categorised snippet library you preview before adding to a project."
   - text: "A themable retro-terminal workspace with ASCII companions, CRT effects and a plugin manager for themes, views and music packs."
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Edit a pattern while it plays and hear the change."

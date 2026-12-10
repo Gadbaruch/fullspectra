@@ -13,3 +13,4 @@ For data/listings/auxdemux-kiseleen.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) rytmik-studio (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).

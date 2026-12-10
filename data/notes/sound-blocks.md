@@ -12,3 +12,4 @@ For data/listings/sound-blocks.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: nazaray.co calls it 'A playground for making music' and Steam 'a playful music composition app designed for gamers and non-musicians'. Facts from the Steam API and news, nazaray.co, YouTube oEmbed and search results.
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

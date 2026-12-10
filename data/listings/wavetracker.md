@@ -23,6 +23,7 @@ differentiators:
   - text: "A free tracker built on drawn wavetables: sketch up to 100 waveforms and sequence them."
   - text: "Instrument macros, sample import and a deep list of effect commands."
   - text: "Built-in oscilloscope and piano-roll visualiser; exports WAV."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Small wavetable sounds."

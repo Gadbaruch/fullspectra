@@ -23,7 +23,7 @@ differentiators:
   - text: "More than 50 generators, each a separately composed system, in one free browser player with no ads or account."
   - text: "Composed by a human, Alex Bainter, rather than an AI."
   - text: "Player and generators are open source under the MIT licence on GitHub, and outside contributions are welcome."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "50+ hand-made generators that play music that never ends or repeats."

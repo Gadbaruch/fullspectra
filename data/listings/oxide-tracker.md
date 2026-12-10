@@ -22,6 +22,7 @@ differentiators:
   - text: "A chiptune tracker with an envelope-based instrument editor."
   - text: "Shape volume, duty cycle and smoothness over time for each instrument."
   - text: "Tween between notes to interpolate values."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "8-bit tracker."

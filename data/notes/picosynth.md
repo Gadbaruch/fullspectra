@@ -10,3 +10,4 @@ For data/listings/picosynth.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam calls it 'a toy modular synth kit giving you a playful way to create simple loops and beats'. Facts from the Steam API, johanpeitz.itch.io, apskeppet.se, YouTube oEmbed and search results.
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

@@ -33,7 +33,7 @@ differentiators:
   - text: "Echo cancellation lets you loop through the phone's own speaker without headphones, without the playing loop leaking into each new take."
   - text: "Eight tracks, each with half speed, double speed, reverse and 10-level undo, and lengths from 2× to 16× the base loop."
   - text: "A rebuild of a 2009 iPhone looper; after a free download it needs a lifetime purchase from $14.99 or a $2.99 monthly or $12.99 yearly plan."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

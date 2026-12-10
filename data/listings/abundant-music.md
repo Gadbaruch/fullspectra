@@ -23,6 +23,7 @@ differentiators:
   - text: "A procedural music generator that writes whole songs as MIDI files."
   - text: "Song, structure and harmony settings to steer the result."
   - text: "Made in 2013; open source; development on hold."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Whole songs generated."

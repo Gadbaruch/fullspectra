@@ -23,6 +23,7 @@ differentiators:
   - text: "A minimalist MIDI sequencer with no mouse input and an ASCII-style interface."
   - text: "Plays through SoundFonts; deliberately avoids studio emulation."
   - text: "Open source; the itch.io build supports the developer."
+peers_checked: 2026-12-10
 keywords:
   - k: minimal
     why: "Few features by design."

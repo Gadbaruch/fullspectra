@@ -16,3 +16,4 @@ For data/listings/topos.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Live coding (a browser live-coding environment). Facts from the GitHub README, topos.live, search results and YouTube oEmbed.
+- 2026-12-10 differentiators re-checked against new shelf peers `clavier-36`, `musico-3` (batch 16 merge): still hold, `peers_checked` updated (Claude).

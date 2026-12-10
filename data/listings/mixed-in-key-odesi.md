@@ -31,6 +31,7 @@ differentiators:
   - text: "A standalone sketchpad that hands you chord progressions, 138 bassline rhythms and drum patterns in your key, then exports the parts as MIDI and audio to finish in a DAW."
   - text: "Detects the key of an imported vocal or audio file so you can write chords, melody, bass and drums around it."
   - text: "Its chord, melody and bass tools were later rebuilt by Mixed In Key as the Captain Plugins for use inside a DAW."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

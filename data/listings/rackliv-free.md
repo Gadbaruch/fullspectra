@@ -22,6 +22,7 @@ differentiators:
   - text: "A free plugin host for playing virtual instruments live without a DAW."
   - text: "Layers and keyboard splits with MIDI controller support."
   - text: "For keyboard players and live performance."
+peers_checked: 2026-12-10
 keywords:
   - k: live
     why: "Made for stage use."

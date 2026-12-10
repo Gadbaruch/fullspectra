@@ -16,3 +16,4 @@ For data/listings/goldwave.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Audio editors: the developer calls it a "digital audio editor" for recording, editing, restoration and conversion. Facts from goldwave.com (product, buy, app, editor, features, release and about pages), read 2026-12-09.
+- 2026-12-10 differentiators re-checked against new shelf peers `acon-digital-acoustica-8`, `fxchainplayer`, `izotope-rx`, `ocenaudio`, `photosounder`, `rogue-amoeba-fission`, `twistedwave-audio-editor`, `wooji-juice-hokusai-audio-editor` (batch 16 merge): still hold, `peers_checked` updated (Claude).

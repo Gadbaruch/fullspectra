@@ -27,6 +27,7 @@ differentiators:
   - text: "Body movement controls sound through a webcam, Kinect or Leap Motion, as well as multitouch."
   - text: "The desktop Lab Edition places sound objects in a surround field up to 7.1 and records internally up to 7.1."
   - text: "Its Gridsynth draws drones and melodies as geometric visuals, beside a rhythm sequencer and a granular soundscape sampler."
+peers_checked: 2026-12-10
 keywords:
   - k: audiovisual
     why: "Every scene pairs sound with generated geometric visuals."

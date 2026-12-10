@@ -22,7 +22,7 @@ differentiators:
   - text: "Built for practising songs: next to the stems it shows chords, changes speed and key, and adds a metronome to play along with."
   - text: "Separation runs in the cloud and needs a connection, including its VST3, AU and AAX Stems plugin, which is not real-time."
   - text: "A free plan covers vocals, drums and bass with limited monthly uploads; Premium and Pro subscriptions unlock the rest."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "AI splits a song into vocals, drums, bass, guitars, keys, strings and more on its own."

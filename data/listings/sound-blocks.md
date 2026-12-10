@@ -31,6 +31,7 @@ differentiators:
   - text: "You compose by placing blocks of sound on a grid and wiring them together, so a song is a small machine that plays and loops along its connections."
   - text: "Control Blocks change speed, timing and randomisation along the path, and effects pedals shape the sound."
   - text: "In Early Access on Steam for Windows, Mac and Linux, after a Kickstarter campaign."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -22,6 +22,7 @@ differentiators:
   - text: "A modular sound design and generative music sandbox with 60+ devices."
   - text: "Wavetable synth, FDN reverb and a mastering suite among the modules."
   - text: "Hardware-inspired patching; DRM-free and offline."
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Patch with cables."

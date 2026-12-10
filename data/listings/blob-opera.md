@@ -23,7 +23,7 @@ differentiators:
   - text: "Four cartoon blobs sing opera: drag one up or down for pitch, forwards or back for the vowel, and the others harmonise around you."
   - text: "The voices come from a machine-learning model trained on 16 hours of a tenor, bass, mezzo-soprano and soprano, not from recordings."
   - text: "Free in the browser on Google Arts & Culture with no account, and the blobs can also perform songs on their own."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: playful
     why: "Four cartoon blobs on a stage that you drag around to make them sing."

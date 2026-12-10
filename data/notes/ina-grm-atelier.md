@@ -17,3 +17,4 @@ For data/listings/ina-grm-atelier.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16C), requested by Gad (sent the product link); filed under Modular & patching: INA grm calls it "Modular at its core, multichannel from the ground up", with processors and modulators "freely chainable and connectible"
 - 2026-12-10 7 demos added after YouTube oEmbed checks (2 official); 2 official interface images from grm.tools
+- 2026-12-10 differentiators re-checked against new shelf peers `neon-patcher`, `sigilgraph`, `silicon-droid-hexen` (batch 16 merge): still hold, `peers_checked` updated (Claude).

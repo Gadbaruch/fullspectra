@@ -23,6 +23,7 @@ differentiators:
   - text: "A groovebox inspired by Propellerhead’s ReBirth RB-338: two synths, a drum machine and effects."
   - text: "Song-mode sequencer to make whole tracks."
   - text: "Lo-fi 8-bit, 5.5 kHz audio, made in PICO-8."
+peers_checked: 2026-12-10
 keywords:
   - k: lo-fi
     why: "8-bit, 5.5 kHz."

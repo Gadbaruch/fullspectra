@@ -15,3 +15,4 @@ For data/listings/vinyl-reality.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under VR & XR worlds: the developer calls it a "simulation of DJing with vinyl in VR", like its shelf peer Tribe XR.
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16 merge): still hold, `peers_checked` updated (Claude).

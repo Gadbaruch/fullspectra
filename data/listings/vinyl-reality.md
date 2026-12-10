@@ -24,6 +24,7 @@ differentiators:
   - text: "Imports tracks and playlists from a Rekordbox collection and presses them onto virtual records whose grooves follow the track's structure."
   - text: "Records mixes to 32-bit WAV and streams them with four spectator cameras; Spout routing swaps live video with OBS, Resolume or TouchDesigner."
   - text: "A one-time purchase with community-made stages on mod.io and a Unity SDK for building your own."
+peers_checked: 2026-12-10
 keywords:
   - k: realistic
     why: "Every knob, fader and platter is recreated to move like the real thing, so skills carry over to real decks."

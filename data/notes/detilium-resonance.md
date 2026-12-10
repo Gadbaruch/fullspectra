@@ -15,3 +15,4 @@ For data/listings/detilium-resonance.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: Steam describes it as "a relaxing virtual handpan experience" for playing and unwinding, not producing. Facts from the Steam store API and search results (SteamDB, SteamPeaks, SteamWatch).
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

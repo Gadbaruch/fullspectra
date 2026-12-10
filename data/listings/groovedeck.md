@@ -22,6 +22,7 @@ differentiators:
   - text: "Free and built to be played from a game controller, from the couch or a Steam Deck."
   - text: "Step sequencing with per-step velocity, probability and trig conditions, plus a piano roll for melodies and scene-based arrangement."
   - text: "Still in Early Access, which its developers expect to last at least a year."
+peers_checked: 2026-12-10
 keywords:
   - k: hands-on
     why: "Every part, from step entry to the live Perform mode, runs from a gamepad."

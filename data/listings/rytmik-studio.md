@@ -26,6 +26,7 @@ differentiators:
   - text: "Each of its 16 voices is a wavetable synth that can play a short waveform you draw yourself, aimed at chiptune and synthwave."
   - text: "Songs go up to the Rytmik Cloud, where other users can play, rate, remix or co-write them under permissions you set."
   - text: "Sold on Steam in three generations, with two older, cheaper Rytmik editions still on sale; the current one has stayed in Early Access since 2017."
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Work happens in short clips of four instruments that you stack and chain into a song."

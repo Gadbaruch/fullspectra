@@ -23,7 +23,7 @@ differentiators:
   - text: "Sorts Universal Audio plugins by licence, matched from one exported UAD profile."
   - text: "An Insights dashboard charts the library by manufacturer, format and category, with a duplicate finder and an Intel/Apple Silicon column."
   - text: "Free with every feature since 1.4.0 on Mac and Windows; you register with an email."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Pick your DAW and it flags the plugin formats you can offload; UAD plugins are sorted by licence for you."

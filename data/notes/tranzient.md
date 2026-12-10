@@ -13,3 +13,4 @@ For data/listings/tranzient.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Live & looping: the developer describes it as "looping and music production in VR", with VR & XR worlds as a second shelf.
+- 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16 merge): still hold, `peers_checked` updated (Claude).

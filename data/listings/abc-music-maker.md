@@ -29,6 +29,7 @@ differentiators:
   - text: "Music is typed as ABC notation, a plain-text format, and the text and the piano roll stay in sync as you edit either."
   - text: "Imports .mid files and turns them into ABC text you can edit."
   - text: "Plays through a built-in DX7-style FM synth or SF2 soundfonts, or routes up to 16 MIDI channels to a DAW or hardware synth."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium

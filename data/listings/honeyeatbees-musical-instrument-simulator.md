@@ -30,6 +30,7 @@ differentiators:
   - text: "One app holds several instruments to play from the computer keys: piano, drum kit, marimba, bamboo flute and guitar fretboard, plus a metronome."
   - text: "A custom mode lets you load your own audio onto each button to make your own instrument."
   - text: "Instruments can play themselves from sheet music you type in the app's own format, and a built-in recorder saves takes to the desktop."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

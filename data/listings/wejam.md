@@ -30,6 +30,7 @@ differentiators:
   - text: "Jams happen live online: strangers or a private group of friends play together in real time, across browser, phone, PC and Switch."
   - text: "Made to be kid-safe and anonymous: there is no chat and no avatars in a session."
   - text: "Free in the browser and on phones; the Steam and Switch versions are paid. It has no import, export or MIDI."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -31,7 +31,7 @@ differentiators:
   - text: "One licence covers the Windows editor and GoldWave Infinity, a browser version for macOS, Linux, iOS and Android that works on the device."
   - text: "Sold as a $59 lifetime licence with free upgrades or $19 a year, with a fully working evaluation version."
   - text: "Extra tools beyond editing: an Expression Evaluator that builds sounds from formulas, text-to-speech, speech recognition, a CD reader and foot-pedal transcription."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

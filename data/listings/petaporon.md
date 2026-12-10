@@ -21,6 +21,7 @@ differentiators:
   - text: "A minimal browser piano roll with ten 16-bit instrument sets inspired by classic consoles."
   - text: "Compose and export straight to MP3."
   - text: "Over 200 ratings on itch.io."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "SNES-era sounds."

@@ -21,6 +21,7 @@ differentiators:
   - text: "A browser modular synth with draggable cables, inspired by Max/MSP and VCV Rack."
   - text: "Curated patches and templates to start from."
   - text: "Built from scratch with the Web Audio API."
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Cables between modules."

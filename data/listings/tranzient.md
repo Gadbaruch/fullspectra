@@ -26,6 +26,7 @@ differentiators:
   - text: "On PC it hosts VST3 instruments and effects, shows their interfaces inside VR and maps their parameters to the position and rotation of your hands."
   - text: "Its step sequencer triggers beat-synced visual effects and video clips as well as sounds, across 10+ built-in 3D environments."
   - text: "Friends can join a session over the internet to jam or watch, with voice chat (PC)."
+peers_checked: 2026-12-10
 keywords:
   - k: loop-based
     why: "Music is built from synced loops, one-shots and recorded clips launched in scenes."

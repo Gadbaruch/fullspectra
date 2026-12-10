@@ -18,3 +18,4 @@ For data/listings/owlplug.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Plugin managers: owlplug.com calls it "The Audio Plugin Manager" that "discovers and organizes your installed audio plugins, and lets you install new ones". Facts from owlplug.com (home, /download with 2.1.1 release notes), the GitHub README and LICENSE (raw.githubusercontent.com), and search results for KVR, MusicTech and Ecosyste.ms.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16 merge): still hold, `peers_checked` updated (Claude).

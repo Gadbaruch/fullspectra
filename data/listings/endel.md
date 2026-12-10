@@ -22,7 +22,7 @@ differentiators:
   - text: "Adapts the soundscape in real time to time of day, weather, heart rate, movement and location."
   - text: "Runs on iPhone, iPad, Mac, Apple Watch, Apple TV, Vision Pro, Android, Windows, the web and as an Alexa skill."
   - text: "A few classic soundscapes are free; Premium is a subscription or a $124.99 lifetime purchase, and Autoplay picks a mode for you."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Soundscapes are generated on the device and never repeat, from sound elements made by Endel's sound team."

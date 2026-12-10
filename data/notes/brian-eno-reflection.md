@@ -17,3 +17,4 @@ For data/listings/brian-eno-reflection.md. Never shown on the site.
 - 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces: generativemusic.com quotes Eno calling it "endless music" that "unfold[s] differently all the time"; the App Store calls it the "deluxe generative edition" of the album
 - 2026-12-07 generativemusic.com and the App Store page read; 2 interface images from the App Store; demos checked with YouTube oEmbed (3 verified, 1 official)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16 merge): still hold, `peers_checked` updated (Claude).

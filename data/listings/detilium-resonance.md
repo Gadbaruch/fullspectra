@@ -30,6 +30,7 @@ differentiators:
   - text: "Turns the computer keyboard into two virtual handpans, one per half of the keyboard, with separate soft and hard strike keys."
   - text: "A rack of delay, reverb, chorus, phaser and compressor, and a mixer that balances the handpans, the in-between notes and the scene's ambience."
   - text: "Records takes inside the app for playing back and saving, over pixel-art scenes that each bring their own ambient soundscape."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

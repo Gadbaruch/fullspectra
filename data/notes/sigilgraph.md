@@ -11,3 +11,4 @@ For data/listings/sigilgraph.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modular patching: a modular sound sandbox.
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16 merge): still hold, `peers_checked` updated (Claude).

@@ -28,6 +28,7 @@ differentiators:
   - text: "The same melody can also be played as a falling-notes rhythm game with 1 to 10 lanes."
   - text: "Has a piano roll and melody generator, imports and exports MIDI, and records any scene as video at any size."
   - text: "Free on Steam for Windows."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

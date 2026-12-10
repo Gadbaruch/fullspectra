@@ -30,7 +30,7 @@ differentiators:
   - text: "Each channel of its 16-step sequencer has its own length and tempo multiplier."
   - text: "Four send effects whose parameters are played and recorded from XY pads, plus master stutter, delay and compressor."
   - text: "Factory presets come from artists including Mouse on Mars, Hecq, Dead Fader and Machinedrum; patterns export as Ableton Live Sets."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

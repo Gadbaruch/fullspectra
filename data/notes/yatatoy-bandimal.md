@@ -14,3 +14,4 @@ For data/listings/yatatoy-bandimal.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Musical toys next to YATATOY's LOOPIMAL. Facts from the App Store page, Apple's developer story and yatatoy.com/bandimal (read 2026-12-10).
+- 2026-12-10 differentiators re-checked against new shelf peers `danielx-paint-composer`, `detilium-resonance`, `detune-triangles`, `dvdrum`, `goat-choir`, `honeyeatbees-musical-instrument-simulator`, `interval-studios-thicket-classic`, `kord`, `mix-universe`, `nanotone-synth`, `part-time-monkey-ballad`, `petaporon`, `picosynth`, `pucks-music-painter`, `sound-blocks`, `waporware-modular`, `wejam`, `wonktone`, `woodrow-the-old-piano` (batch 16 merge): still hold, `peers_checked` updated (Claude).

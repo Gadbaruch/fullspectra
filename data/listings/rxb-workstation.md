@@ -34,6 +34,7 @@ differentiators:
   - text: "Mixes through five fixed summing buses (drums, music, vox, FX, backing), with LUFS and true-peak metering and sidechain compression keyed from any pad."
   - text: "Eight backing-track lanes for stems share one timeline with the song sections, next to the pads."
   - text: "Runs fully offline with no account, and its factory sounds were synthesised by its own engine, cleared for commercial use."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

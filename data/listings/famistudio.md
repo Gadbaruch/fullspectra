@@ -23,6 +23,7 @@ differentiators:
   - text: "A NES music editor with a modern DAW-style piano roll instead of a tracker grid."
   - text: "Supports the NES expansion chips (VRC6, VRC7, FDS, MMC5, Namco 163, S5B, EPSM) and DPCM samples."
   - text: "Exports WAV, NSF, ROM and sound-engine code for NES homebrew."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "Real NES sound."

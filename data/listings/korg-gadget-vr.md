@@ -25,6 +25,7 @@ differentiators:
   - text: "Songs are built the Gadget way: clips of up to eight bars per track, arranged into scenes and edited on a piano roll with velocity and automation."
   - text: "There is no audio or MIDI export; songs stay in the app, and mirroring the headset to a screen is the way to perform them for others."
   - text: "An official KORG product, built on the interface of KORG Gadget for Nintendo Switch."
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "The gadgets and sequence monitors surround you in a 360° studio room."

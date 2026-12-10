@@ -24,7 +24,7 @@ differentiators:
   - text: "Started on iPhone and iPad as augmented reality: recorded sounds become objects you place in your room, with face and image tracking."
   - text: "Samples any audio or video you record, including your voice, then live-loops it in the scene."
   - text: "On Quest, real-time multiplayer lets friends make music in the same scene."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 keywords:
   - k: immersive
     why: "Sounds sit as objects around you in augmented, mixed or virtual reality."

@@ -22,6 +22,7 @@ differentiators:
   - text: "A music workstation that plays every note through models of the PS1 SPU and PS2 SPU2 chips."
   - text: "4-bit ADPCM grit, real voice limits and console-style reverb."
   - text: "Made for low-poly, PSX-style game soundtracks."
+peers_checked: 2026-12-10
 keywords:
   - k: lo-fi
     why: "PS1 grit."

@@ -16,3 +16,4 @@ For data/listings/movemusic-control.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Toys › VR & XR worlds (a Quest app played inside the headset). Facts from the Meta Horizon Store page, search results and YouTube oEmbed.
+- 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `korg-gadget-vr`, `odio-spatial-soundscapes`, `ragnarock`, `synthspace`, `vinyl-reality` (batch 16 merge): still hold, `peers_checked` updated (Claude).

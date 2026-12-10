@@ -15,3 +15,4 @@ For data/listings/silicon-droid-hexen.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Modular & patching: Steam calls it a "Virtual 3D Eurorack-style modular synthesizer" with 50+ modules, an environment like VCV Rack rather than a single fixed synth. Facts from the Steam API, Google Play, Steam news, MatrixSynth and YouTube oEmbed.
 - 2026-12-09 link check: silicondroid.com and its manual PDF did not answer, so `url` is the Steam page and those links were removed (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16 merge): still hold, `peers_checked` updated (Claude).

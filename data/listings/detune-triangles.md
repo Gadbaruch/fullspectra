@@ -32,6 +32,7 @@ differentiators:
   - text: "Position shapes the sound: left and right set the stereo pan, and distance or zooming out adds reverb and filtering."
   - text: "Import up to eight of your own WAV samples, with scale and key selection to keep it in harmony."
   - text: "Sold both on Steam (Windows, Mac) and on the App Store (iPhone, iPad)."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

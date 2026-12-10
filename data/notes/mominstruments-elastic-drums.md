@@ -15,3 +15,4 @@ For data/listings/mominstruments-elastic-drums.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Grooveboxes: a step-sequenced drum machine with mixer and effects, like Spark 2 and Patterning on the shelf. The App Store page used as the official source because the developer site redirects to a host that isn't allowed.
+- 2026-12-10 differentiators re-checked against new shelf peers `auxdemux-kiseleen`, `auxdemux-v-gr1d`, `fantasysynth`, `groovedeck`, `pizzaboss`, `rp-8`, `rxb-workstation`, `rytmik-studio`, `subverselab-ru-8` (batch 16 merge): still hold, `peers_checked` updated (Claude).

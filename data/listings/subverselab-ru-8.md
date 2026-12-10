@@ -22,6 +22,7 @@ differentiators:
   - text: "A drum machine designed to play rather than program: the groove runs as soon as you press play."
   - text: "Kits change the sound, sets change the rhythm, with A/B patterns and fills."
   - text: "Synthesized pads and MIDI drag-out."
+peers_checked: 2026-12-10
 keywords:
   - k: hands-on
     why: "Play, don’t program."

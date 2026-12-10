@@ -30,6 +30,7 @@ differentiators:
   - text: "Writes guitar tablature with a fretboard chord panel, and drum notation from drum-kit templates."
   - text: "Opens MusicXML and exports PDF, MIDI, MP3, WAV and images; a transcriber tool helps notate parts from a recording."
   - text: "Free for non-commercial home use, with paid licences for commercial use, on Windows, Mac, iOS and Android."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -22,6 +22,7 @@ differentiators:
   - text: "A chiptune music editor styled like a game-console music tool, on a five-line staff instead of a tracker grid."
   - text: "Four parts plus a chord-and-rhythm part, 50 tones, chord input and rhythm patterns."
   - text: "Exports WAV and MIDI for games or as a sketch for a full DAW."
+peers_checked: 2026-12-10
 keywords:
   - k: chiptune
     why: "8-bit sounds and limits."

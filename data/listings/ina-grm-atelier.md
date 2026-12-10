@@ -33,7 +33,7 @@ differentiators:
   - text: "Polyadic modulation: one modulator wired to several parameters runs a separate copy for each, so one Agitation moves every destination differently."
   - text: "Each module stores snapshots and can randomise its settings, morphing smoothly to the new state over up to five minutes."
   - text: "A from-scratch successor to INA grm's GRM Tools plugins, developed with GRM's electroacoustic composers; its processors reinvent classic GRM effects such as Comb, Band and Pitch."
-peers_checked: 2026-12-08
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: high

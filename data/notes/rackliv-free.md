@@ -10,3 +10,4 @@ For data/listings/rackliv-free.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Plugin hosts: a free live plugin host.
+- 2026-12-10 differentiators re-checked against new shelf peer `audiobus` (batch 16 merge): still hold, `peers_checked` updated (Claude).

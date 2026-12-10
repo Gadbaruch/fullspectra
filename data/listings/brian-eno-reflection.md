@@ -22,7 +22,7 @@ differentiators:
   - text: "The generative edition of one Eno album, Reflection (2017): no controls beyond pause, a sleep timer and audio output."
   - text: "Its harmony shifts with the time of day, and seasonal versions of the piece came as free updates for owners."
   - text: "Runs on iPhone, iPad, Apple TV and Apple silicon Macs, as a one-off $30.99 purchase."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Plays an endless, ever-changing version of Eno's piece instead of a fixed recording."

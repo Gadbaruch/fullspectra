@@ -16,3 +16,4 @@ For data/listings/woodrow-the-old-piano.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: the developer's page and Steam call it "a novelty musical toy and MIDI player" and "a standalone musical toy, and not a plugin". Facts from silicon.kiwi, the Steam store API and Steam news, YouTube oEmbed and search results.
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

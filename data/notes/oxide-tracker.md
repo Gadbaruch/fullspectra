@@ -13,3 +13,4 @@ For data/listings/oxide-tracker.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Trackers: a chiptune tracker with envelope instruments.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16 merge): still hold, `peers_checked` updated (Claude).

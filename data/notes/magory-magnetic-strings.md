@@ -10,3 +10,4 @@ For data/listings/magory-magnetic-strings.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Strings: modelled solo and orchestral strings.
+- 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16 merge): still hold, `peers_checked` updated (Claude).

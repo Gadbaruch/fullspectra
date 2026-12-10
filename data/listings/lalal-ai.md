@@ -22,7 +22,7 @@ differentiators:
   - text: "Runs in the browser and as apps for Mac, Windows, Linux, iOS and Android, with one minute balance shared across them."
   - text: "Processes on the company's servers by default; on Pro the desktop app and VST3/AU plugins can work offline with the local Lyra model."
   - text: "The free Starter plan gives previews only: downloading results needs a Lite ($90/year) or Pro plan, with extra minute packs on top."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Neural networks pull out vocals, drums, bass and up to ten stem types on their own."

@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source (MIT), and runs on your own computer on Windows and macOS, or from source on Linux."
   - text: "Bundles and downloads many separation models (MDX-Net, Demucs, VR architecture, MDX23C) that you can tune, chain and ensemble."
   - text: "GPU processing needs an Nvidia GTX 1060 6GB or better (a DirectML beta covers AMD and Intel on Windows); the Mac app isn't notarized."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-10
 keywords:
   - k: automatic
     why: "Drop in a song, pick a model, and it splits vocals and instruments on its own."

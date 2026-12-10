@@ -19,3 +19,4 @@ For data/listings/aas-strum-gs-2.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments → Strings with instrument [guitar] (Gad confirmed): AAS's press release says it "reproduces the sound of acoustic guitars and also the playing techniques of a guitar player", and the product page calls it "your new session guitarist". Facts from applied-acoustics.com (product, resources, 2015 press release). Demos checked with YouTube oEmbed (7). 2 official interface images.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16 merge): still hold, `peers_checked` updated (Claude).

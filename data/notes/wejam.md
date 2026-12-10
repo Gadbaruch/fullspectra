@@ -12,3 +12,4 @@ For data/listings/wejam.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: wejam.com and the Interaction Ideas portfolio call it a 'multiplayer music app/game', and Steam says it 'is not a pro-audio tool' (no import, export or MIDI). Facts from the Steam API, wejam.com, interactionideas.com, the App Store page, YouTube oEmbed and search results.
+- 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).

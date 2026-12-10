@@ -33,6 +33,7 @@ differentiators:
   - text: "Several people build the same song online at once, hearing it in sync, with proximity voice chat for singing or talking over the music."
   - text: "Songs, albums and loops are shared and remixed inside the app, with credit tracing back to the original creator."
   - text: "Sold on Steam as a game, with achievements, controller support and terrain, village and scenery building around the music."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

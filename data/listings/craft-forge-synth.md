@@ -30,6 +30,7 @@ differentiators:
   - text: "Plays through 128 General MIDI instruments whose waveform, ADSR envelope and harmonics can be reshaped in a Synthetic render mode."
   - text: "WAV and MP3 clips sit on lanes of a multitrack timeline under the step grid, trimmed with drag handles."
   - text: "Free on Steam in Early Access, with the developer saying the base version stays free; exports WAV only, up to 96 kHz."
+peers_checked: 2026-12-10
 industry_use: none found
 risk_label: none
 reality_confidence: medium

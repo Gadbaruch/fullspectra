@@ -18,3 +18,4 @@ For data/listings/rytmik-studio.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Workstations › Grooveboxes: Steam describes a step sequencer of "clips" of four instruments assembled into tracks, plus 16 wavetable synths; differentiators checked against every groovebox listing. Facts from the Steam store API (apps 657280, 375840, 432330), Steam news, rytmikultimate.com, KVR, Nintendo Life and YouTube oEmbed.
 - 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).
+- 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).

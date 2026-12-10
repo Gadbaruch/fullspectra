@@ -23,6 +23,7 @@ differentiators:
   - text: "Built for joystick input first: most actions are one button plus a direction, so a whole song can be tracked on a gamepad or handheld."
   - text: "Loads its own WCLAP and CLAP plugins, which can be written in any language that compiles to WebAssembly, including Pure Data."
   - text: "Open source (zlib), with free builds for desktop and ARM handhelds, a browser version with a touch gamepad, and a $4.99 Steam edition."
+peers_checked: 2026-12-10
 keywords:
   - k: low-level
     why: "Notes, velocities, instruments and effect values are typed into hex pattern columns."

@@ -24,6 +24,7 @@ differentiators:
   - text: "A Eurorack-style rack drawn in 3D that runs on Android phones, tablets and Chromebooks as well as Windows."
   - text: "Its 50+ modules include a built-in tape recorder for WAV export, an SP0256 speech-chip module and a Shoutcast internet-radio module."
   - text: "A standalone app with no plugin version; MIDI goes in and out through a module."
+peers_checked: 2026-12-10
 keywords:
   - k: modular
     why: "Patch 50+ modules (oscillators, filters, sequencers, effects) together with cables."

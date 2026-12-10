@@ -22,3 +22,4 @@ For data/listings/endel.md. Never shown on the site.
 - 2026-12-07 created and published by agent (thin shelves batch 3), requested by Gad; filed under Generative pieces on Gad's instruction: endless, self-generating soundscapes ("Soundscapes are endlessly generated on the device", endel.io FAQ), though Endel frames the product as wellness
 - 2026-12-07 endel.io home, about and technology pages and the App Store page (iPhone, Mac, Apple TV) read; 2 interface images from the App Store; demos checked with YouTube oEmbed (6 verified, 1 official)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).
+- 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16 merge): still hold, `peers_checked` updated (Claude).

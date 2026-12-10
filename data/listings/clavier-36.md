@@ -22,6 +22,7 @@ differentiators:
   - text: "Programs on a 2D grid evolve by local rules like a cellular automaton, and can rewrite themselves while running."
   - text: "Started as a rewrite of Orca but adds its own sampler and sine synth, so it makes sound by itself with sample-accurate timing."
   - text: "Plays in the browser today; the desktop build adds MIDI output to drive external synths."
+peers_checked: 2026-12-10
 keywords:
   - k: generative
     why: "Patterns emerge from programs that evolve over time on their own."

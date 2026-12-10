@@ -22,6 +22,7 @@ differentiators:
   - text: "Note entry, arranging and preset design all work from a game controller, with no piano roll; it's built to run on Steam Deck."
   - text: "Every track is a polyphonic 4-operator FM synth, and drum kits are made from an FM preset per key rather than samples."
   - text: "Sold on Steam with Steam Workshop and cloud saves; whole projects are only a few kilobytes."
+peers_checked: 2026-12-10
 keywords:
   - k: playful
     why: "Its maker wants making music to 'feel like a video game', with custom themes and animated backgrounds."
