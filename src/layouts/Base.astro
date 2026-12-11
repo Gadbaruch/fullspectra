@@ -37,6 +37,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#0C0F14" />
+    {/* Native Instruments affiliate sign-up (impact.com): their tag uses a non-standard `value` attribute. */}
+    <Fragment set:html={`<meta name="impact-site-verification" value="2456c035-7180-4a12-ad51-ce3e9c5d397f">`} />
     <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
