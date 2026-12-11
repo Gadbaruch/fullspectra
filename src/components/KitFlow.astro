@@ -1,0 +1,152 @@
+---
+// "Find my next tool": the four questions. Used in the home-page popup (KitPopup) and on /kit/.
+// Big tappable cards, one question per screen; single-choice steps move on by themselves.
+// Finishing goes to /kit/?<answers> (a shareable link). Matching: src/lib/kit-core.ts.
+import { GENRES, LEVELS, GOALS, BUDGETS, DEVICES } from '../lib/kit-core';
+interface Props { mode: 'popup' | 'page' }
+const { mode } = Astro.props;
+const steps = [
+  { n: 1, key: 'g', title: 'What do you make?', sub: 'Pick one or two.', opts: GENRES, multi: true },
+  { n: 2, key: 'l', title: 'How long have you been at it?', sub: '', opts: LEVELS, multi: false },
+  { n: 3, key: 'w', title: 'What are you after right now?', sub: '', opts: GOALS, multi: false },
+];
+---
+<div class="kf" data-kitflow data-mode={mode}>
+  <div class="kf-top">
+    <button type="button" class="kf-back" data-back hidden>‹ Back</button>
+    <span class="kf-dots" aria-hidden="true">{[1, 2, 3, 4].map((n) => <i data-dot={n} />)}</span>
+    <span class="mono kf-count" data-count>1 / 4</span>
+    {mode === 'popup' && <button type="button" class="kf-x" data-close aria-label="Close">×</button>}
+  </div>
+  {steps.map((s) => (
+    <section class="kf-step" data-step={s.n} hidden={s.n !== 1}>
+      <h2 class="kf-h">{s.title}</h2>
+      {s.sub && <p class="kf-sub">{s.sub}</p>}
+      <div class="kf-opts" data-key={s.key} data-multi={s.multi ? '2' : undefined}>
+        {s.opts.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span>{'hint' in o && o.hint && <small>{o.hint}</small>}</button>)}
+      </div>
+      {s.multi && <button type="button" class="rainbow kf-next" data-next disabled>Next</button>}
+    </section>
+  ))}
+  <section class="kf-step" data-step="4" hidden>
+    <h2 class="kf-h">Your budget for a tool?</h2>
+    <div class="kf-opts kf-opts--row" data-key="b">
+      {BUDGETS.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span></button>)}
+    </div>
+    <h3 class="kf-h kf-h--small">And you make music on…</h3>
+    <div class="kf-opts kf-opts--row" data-key="on" data-multi="5">
+      {DEVICES.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span></button>)}
+    </div>
+    <button type="button" class="rainbow kf-next" data-finish disabled>Show my kit</button>
+  </section>
+</div>
+
+<script>
+  import { toQuery, type Answers } from '../lib/kit-core';
+  type W = Window & { fsTrack?: (n: string, p?: Record<string, unknown>) => void };
+  const track = (n: string, p: Record<string, unknown>) => { try { (window as W).fsTrack?.(n, p); } catch {} };
+
+  // A first guess at the device, so most people skip a tap. They can change it.
+  function guessDevice(): string {
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
+    if (/Android/.test(ua)) return 'android';
+    if (/Mac/.test(ua)) return 'mac';
+    if (/Win/.test(ua)) return 'win';
+    if (/Linux|CrOS/.test(ua)) return 'linux';
+    return 'mac';
+  }
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-kitflow]')) {
+    const a: Answers = { g: [], l: '', w: '', b: '', on: [guessDevice()] };
+    let step = 1;
+    const ctx = () => ({ exp: root.dataset.exp ?? '', v: root.dataset.v ?? 'none', from: root.dataset.mode });
+    const $ = <T extends Element>(s: string) => root.querySelector<T>(s)!;
+    const pressed = (key: string) => [...root.querySelectorAll<HTMLButtonElement>(`[data-key="${key}"] .kf-opt[aria-pressed="true"]`)].map((b) => b.dataset.id!);
+    const sync = (key: string, ids: string[]) => root.querySelectorAll<HTMLButtonElement>(`[data-key="${key}"] .kf-opt`).forEach((b) => b.setAttribute('aria-pressed', String(ids.includes(b.dataset.id!))));
+    sync('on', a.on);
+
+    const show = (n: number) => {
+      step = n;
+      root.querySelectorAll<HTMLElement>('.kf-step').forEach((s) => (s.hidden = s.dataset.step !== String(n)));
+      root.querySelectorAll<HTMLElement>('[data-dot]').forEach((d) => d.classList.toggle('on', Number(d.dataset.dot) <= n));
+      $('[data-count]').textContent = `${n} / 4`;
+      $<HTMLButtonElement>('[data-back]').hidden = n === 1;
+      root.querySelector<HTMLElement>(`.kf-step[data-step="${n}"] .kf-opt`)?.focus({ preventScroll: true });
+      if (n > 1) track('Kit step', { ...ctx(), step: n });
+    };
+    const ready = () => {
+      $<HTMLButtonElement>('.kf-step[data-step="1"] [data-next]').disabled = a.g.length === 0;
+      $<HTMLButtonElement>('[data-finish]').disabled = !a.b || a.on.length === 0;
+    };
+
+    root.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      const opt = t.closest<HTMLButtonElement>('.kf-opt');
+      if (opt) {
+        const box = opt.closest<HTMLElement>('.kf-opts')!;
+        const key = box.dataset.key as keyof Answers;
+        const id = opt.dataset.id!;
+        if (step === 1 && a.g.length === 0 && key === 'g') track('Kit start', ctx());
+        if (box.dataset.multi) {
+          const max = Number(box.dataset.multi);
+          let ids = pressed(key);
+          ids = ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id].slice(-max);
+          (a[key] as string[]) = ids;
+          sync(key, ids);
+        } else {
+          (a[key] as string) = id;
+          sync(key, [id]);
+          if (key !== 'b') setTimeout(() => show(step + 1), 160); // single choice: move on by itself
+        }
+        ready();
+        return;
+      }
+      if (t.closest('[data-next]')) show(step + 1);
+      else if (t.closest('[data-back]')) show(step - 1);
+      else if (t.closest('[data-finish]')) {
+        const q = toQuery(a);
+        try { localStorage.setItem('fs-kit', q); } catch {}
+        track('Kit finish', { ...ctx(), g: a.g.join(','), l: a.l, w: a.w, b: a.b, on: a.on.join(',') });
+        const v = root.dataset.v ? `&v=${root.dataset.v}` : '';
+        location.href = `/kit/?${q}${v}&from=${root.dataset.mode}`;
+      } else if (t.closest('[data-close]')) {
+        track('Kit dismiss', { ...ctx(), at: step });
+        root.dispatchEvent(new CustomEvent('kit:close', { bubbles: true }));
+      }
+    });
+    root.addEventListener('kit:reset', () => { a.g = []; a.l = a.w = a.b = ''; ['g', 'l', 'w', 'b'].forEach((k) => sync(k, [])); ready(); show(1); });
+  }
+</script>
+
+<style is:global>
+  .kf { display: grid; gap: 14px; }
+  .kf-top { display: flex; align-items: center; gap: 12px; min-height: 30px; }
+  .kf-back { border: 0; background: none; color: var(--text-2b); font: 400 13px var(--font); cursor: pointer; padding: 4px 0; }
+  .kf-back:hover { color: var(--text-hi); }
+  .kf-dots { display: flex; gap: 5px; margin-left: auto; }
+  .kf-back:not([hidden]) ~ .kf-dots { margin-left: auto; }
+  .kf-dots i { width: 22px; height: 4px; border-radius: 2px; background: var(--border-4); transition: background .2s; }
+  .kf-dots i.on { background: linear-gradient(90deg, #8FDCFF, #C6B2FF 35%, #FFA8CC 65%, #FFC9A3); }
+  .kf-count { font-size: 10px; letter-spacing: 1px; color: var(--text-4); }
+  .kf-x { border: 0; background: none; color: var(--text-3b); font-size: 24px; line-height: 1; cursor: pointer; padding: 0 2px; }
+  .kf-x:hover { color: var(--text-hi); }
+  .kf-step { display: grid; gap: 12px; animation: kf-in .22s ease; }
+  .kf-step[hidden] { display: none; }
+  @keyframes kf-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .kf-step { animation: none; } }
+  .kf-h { margin: 0; font-size: 22px; font-weight: 300; color: var(--text-hi); }
+  .kf-h--small { font-size: 15px; margin-top: 6px; color: var(--text); }
+  .kf-sub { margin: -6px 0 0; font-size: 13.5px; color: var(--text-2b); }
+  .kf-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .kf-opts--row { display: flex; flex-wrap: wrap; }
+  .kf-opt { display: grid; gap: 2px; text-align: left; padding: 12px 14px; border: 0; border-radius: 10px; cursor: pointer; color: var(--text); font: 400 14.5px var(--font); background: linear-gradient(180deg, var(--btn-1), var(--btn-2)); box-shadow: inset 0 1px 0 var(--hl), 0 0 0 1px var(--border-5); transition: transform .12s, box-shadow .12s; }
+  .kf-opts--row .kf-opt { padding: 10px 14px; }
+  .kf-opt small { font-size: 12px; color: var(--text-3b); }
+  .kf-opt:hover { color: var(--text-hi); box-shadow: inset 0 1px 0 var(--hl), 0 0 0 1px var(--text-4); }
+  .kf-opt:active { transform: scale(.98); }
+  .kf-opt[aria-pressed='true'] { color: var(--text-hi); box-shadow: inset 0 1px 0 var(--hl), 0 0 0 2px #C6B2FF; }
+  .kf-next { height: 44px; justify-content: center; font-size: 14.5px; }
+  .kf-next:disabled { opacity: .45; cursor: default; filter: none; }
+  @media (max-width: 420px) { .kf-opt { padding: 11px 12px; font-size: 14px; } .kf-h { font-size: 20px; } }
+</style>

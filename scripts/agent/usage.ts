@@ -18,7 +18,7 @@ const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND ${
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');
 
-const [totals, pages, sources, searches, outbound, demos, pages28] = await Promise.all([
+const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, kitAnswers] = await Promise.all([
   sql(`SELECT count(), count(DISTINCT distinct_id) FROM events WHERE ${ev('$pageview')}`),
   sql(`SELECT properties.$pathname AS page, count(DISTINCT distinct_id), count() AS n FROM events WHERE ${ev('$pageview')} GROUP BY page ORDER BY n DESC LIMIT 500`),
   sql(`SELECT properties.$referring_domain AS src, count(DISTINCT distinct_id) AS v FROM events WHERE ${ev('$pageview')} GROUP BY src ORDER BY v DESC LIMIT 25`),
@@ -26,6 +26,9 @@ const [totals, pages, sources, searches, outbound, demos, pages28] = await Promi
   sql(`SELECT properties.slug AS slug, properties.kind AS kind, count(DISTINCT distinct_id), count() AS n FROM events WHERE ${ev('Outbound')} GROUP BY slug, kind ORDER BY n DESC LIMIT 500`),
   sql(`SELECT properties.slug AS slug, count() AS n FROM events WHERE ${ev('Demo')} GROUP BY slug ORDER BY n DESC LIMIT 500`),
   sql(`SELECT DISTINCT properties.$pathname FROM events WHERE ${ev('$pageview', 28)} AND properties.$pathname LIKE '/tools/%'`),
+  // Find my next tool: the funnel per A/B version, and what people answered.
+  sql(`SELECT properties.v AS v, event, count(DISTINCT distinct_id), count() FROM events WHERE event LIKE 'Kit %' AND ${since(days)} AND ${NOT_PEOPLE} GROUP BY v, event`),
+  sql(`SELECT properties.g, properties.l, properties.w, properties.b, properties.on, count() AS n FROM events WHERE ${ev('Kit view')} GROUP BY properties.g, properties.l, properties.w, properties.b, properties.on ORDER BY n DESC LIMIT 100`),
 ]);
 // Published listings, to find the ones nobody opened in 28 days.
 const dir = new URL('data/listings/', ROOT);
@@ -52,6 +55,14 @@ const report = {
   outbound: outbound.map((r) => ({ slug: str(r[0]), kind: str(r[1]), visitors: num(r[2]), clicks: num(r[3]), views: toolViews.get(str(r[0])) ?? 0 })),
   demo_plays: demos.map((r) => ({ slug: str(r[0]), plays: num(r[1]) })),
   unseen_listings_28d: published.filter((s) => !seen.has(s)),
+  // A/B test "kit-popup" (src/lib/experiments.ts): visitors per step and version. "none" = started from /kit/ or a shared link.
+  kit_funnel: Object.entries(kitEvents.reduce((m, r) => {
+    const v = str(r[0]) || 'none';
+    (m[v] ??= {})[str(r[1]).replace(/^Kit /, '')] = num(r[2]);
+    return m;
+  }, {} as Record<string, Record<string, number>>)).map(([version, steps]) => ({ version, ...steps,
+    finish_rate: steps.popup ? `${Math.round(100 * (steps.view ?? 0) / steps.popup)}% of those invited got a kit` : undefined })),
+  kit_answers: kitAnswers.map((r) => ({ makes: str(r[0]), level: str(r[1]), after: str(r[2]), budget: str(r[3]), on: str(r[4]), kits: num(r[5]) })),
 };
 await mkdir(OUT, { recursive: true });
 const file = join(OUT, `${today}.json`);

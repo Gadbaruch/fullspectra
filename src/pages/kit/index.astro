@@ -1,0 +1,137 @@
+---
+// "Find my next tool": the questions (no answers in the URL) or the visitor's kit (answers in the URL,
+// so a kit can be saved and shared). The kit is built in the browser from /kit/tools.json.
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import KitFlow from '../../components/KitFlow.astro';
+---
+<Base title="Find my next tool" description="Four quick taps about what you make, your level, what you're after and your budget, and Fullspectra puts together a small kit of music tools for you.">
+  <div id="kit-ask">
+    <PageHead title="Find my next tool" intro="Four quick taps about how you make music, and we'll put together a small kit: free tools to get today, ones worth paying for, and one wildcard." />
+    <div class="kit-ask-box"><KitFlow mode="page" /></div>
+  </div>
+
+  <div id="kit-out" hidden>
+    <header class="kit-head">
+      <p class="mono kit-kicker">YOUR KIT · YOU'RE A</p>
+      <h1 class="kit-type" id="kit-type"></h1>
+      <p class="kit-answers" id="kit-answers"></p>
+      <div class="kit-actions">
+        <button type="button" class="btn2" id="kit-share">Copy link to this kit</button>
+        <a class="btn2" href="/kit/" id="kit-again" style="text-decoration:none">Start over</a>
+      </div>
+      <p class="kit-msg" id="kit-msg" role="status"></p>
+    </header>
+    <p class="kit-loading" id="kit-loading">Picking your tools…</p>
+    <section class="kit-group" data-group="free" hidden><h2 class="sec">FREE · GET IT TODAY</h2><div class="kit-grid"></div></section>
+    <section class="kit-group" data-group="paid" hidden><h2 class="sec" id="kit-paid-h">WORTH PAYING FOR</h2><div class="kit-grid"></div></section>
+    <section class="kit-group" data-group="wild" hidden><h2 class="sec">WILDCARD · SOMETHING DIFFERENT</h2><div class="kit-grid"></div></section>
+    <p class="kit-none" id="kit-none" hidden>Nothing fits all of that yet. Try a bigger budget or another device, or <a href="/kit/">start over</a>.</p>
+    <p class="kit-foot">Picked by matching what you told us with each tool's sound, level, price and platforms. Nobody pays to be here. Links go to our listing pages, then straight to the developer.</p>
+  </div>
+</Base>
+
+<script>
+  import { buildKit, fromQuery, toQuery, why, producerType, GENRES, LEVELS, GOALS, BUDGETS, DEVICES, type KitTool, type Answers } from '../../lib/kit-core';
+  type W = Window & { fsTrack?: (n: string, p?: Record<string, unknown>) => void };
+  const track = (n: string, p: Record<string, unknown>) => { try { (window as W).fsTrack?.(n, p); } catch {} };
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const label = (list: { id: string; label: string }[], id: string) => list.find((x) => x.id === id)?.label ?? id;
+
+  const q = new URLSearchParams(location.search);
+  const a = fromQuery(q);
+  const v = /^[a-z]$/.test(q.get('v') ?? '') ? q.get('v')! : 'none';
+  const from = q.get('from') ?? 'link';
+  if (q.has('from')) { q.delete('from'); history.replaceState(null, '', `${location.pathname}?${q.toString().replace(/%2C/g, ',')}`); }
+
+  if (!a) {
+    if (q.toString()) document.getElementById('kit-ask')!.scrollIntoView();
+  } else {
+    document.getElementById('kit-ask')!.hidden = true;
+    document.getElementById('kit-out')!.hidden = false;
+    show(a);
+  }
+
+  async function show(a: Answers) {
+    const ctx = { exp: v === 'none' ? '' : 'kit-popup', v, from };
+    try { localStorage.setItem('fs-kit', toQuery(a)); } catch {}
+    document.getElementById('kit-type')!.textContent = producerType(a);
+    document.title = `${producerType(a)} · Your kit · Fullspectra`;
+    document.getElementById('kit-answers')!.textContent = [a.g.map((g) => label(GENRES, g)).join(' + '), label(LEVELS, a.l), label(GOALS, a.w), label(BUDGETS, a.b), a.on.map((d) => label(DEVICES, d)).join(', ')].join(' · ');
+
+    let tools: KitTool[] = [];
+    try { tools = await (await fetch('/kit/tools.json')).json(); } catch {}
+    document.getElementById('kit-loading')!.hidden = true;
+    const kit = buildKit(tools, a);
+    document.getElementById('kit-paid-h')!.textContent = kit.paidLabel.toUpperCase();
+    const groups: [string, KitTool[]][] = [['free', kit.free], ['paid', kit.paid], ['wild', kit.wild ? [kit.wild] : []]];
+    for (const [g, list] of groups) {
+      const sec = document.querySelector<HTMLElement>(`.kit-group[data-group="${g}"]`)!;
+      sec.hidden = list.length === 0;
+      sec.querySelector('.kit-grid')!.innerHTML = list.map((t) => `
+        <a class="kt" href="/tools/${esc(t.s)}/" data-kit-slug="${esc(t.s)}" data-kit-group="${g}">
+          ${t.img ? `<img src="${esc(t.img)}" alt="" loading="lazy">` : '<span class="kt-noimg" aria-hidden="true"></span>'}
+          <span class="kt-body">
+            <span class="kt-name">${esc(t.n)}</span>
+            <span class="kt-dev">${esc(t.d)}</span>
+            <span class="mono kt-why">${esc(why(t, a))}</span>
+            <span class="kt-sum">${esc(t.sum)}</span>
+          </span>
+        </a>`).join('');
+    }
+    const count = kit.free.length + kit.paid.length + (kit.wild ? 1 : 0);
+    document.getElementById('kit-none')!.hidden = count > 0;
+    track('Kit view', { ...ctx, g: a.g.join(','), l: a.l, w: a.w, b: a.b, on: a.on.join(','), tools: count });
+
+    document.getElementById('kit-out')!.addEventListener('click', (e) => {
+      const card = (e.target as HTMLElement).closest<HTMLElement>('[data-kit-slug]');
+      if (card) track('Kit click', { ...ctx, slug: card.dataset.kitSlug, group: card.dataset.kitGroup });
+    });
+    document.getElementById('kit-share')!.addEventListener('click', async () => {
+      const url = `${location.origin}/kit/?${toQuery(a)}`;
+      const msg = document.getElementById('kit-msg')!;
+      try {
+        if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ title: 'My Fullspectra kit', url });
+        else { await navigator.clipboard.writeText(url); msg.textContent = 'Link copied.'; }
+        track('Kit share', ctx);
+      } catch { msg.textContent = url; }
+    });
+    document.getElementById('kit-again')!.addEventListener('click', () => { try { localStorage.removeItem('fs-kit'); } catch {} track('Kit again', ctx); });
+  }
+</script>
+
+<style is:global>
+  /* Global: the kit's cards are drawn by the script, which scoped styles can't reach. */
+  .kit-ask-box { max-width: 560px; margin: 8px 0 40px; padding: 18px 20px 20px; border-radius: 14px; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-4); }
+  .kit-head { margin: 26px 0 26px; }
+  .kit-kicker { margin: 0; font-size: 10.5px; letter-spacing: 1.8px; color: var(--text-3b); }
+  .kit-type { margin: 6px 0 8px; font-size: clamp(30px, 6vw, 46px); font-weight: 200; line-height: 1.1; background: linear-gradient(90deg, #8FDCFF, #C6B2FF 35%, #FFA8CC 65%, #FFC9A3); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .kit-answers { margin: 0 0 14px; font-size: 14px; color: var(--text-2b); }
+  .kit-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .kit-msg { margin: 8px 0 0; font-size: 13px; color: var(--text-2b); word-break: break-all; }
+  .kit-msg:empty { display: none; }
+  .kit-loading { color: var(--text-3b); }
+  .kit-group { margin: 0 0 30px; }
+  .kit-group h2 { margin: 0 0 12px; font-weight: 400; }
+  .kit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .kt { display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; color: var(--text); text-decoration: none; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-2); transition: box-shadow var(--ease), transform var(--ease); }
+  .kt:hover { box-shadow: 0 0 0 1px var(--text-4), var(--shadow-card); transform: translateY(-2px); }
+  .kt img, .kt-noimg { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--p0); }
+  .kt-body { display: grid; gap: 4px; padding: 12px 14px 14px; }
+  .kt-name { font-size: 17px; font-weight: 400; color: var(--text-hi); }
+  .kt-dev { font-size: 13px; color: var(--text-3b); }
+  .kt-why { font-size: 10.5px; letter-spacing: .6px; color: #8EEBCB; text-transform: uppercase; margin-top: 2px; }
+  .kt-sum { font-size: 13.5px; color: var(--text-2b); line-height: 1.45; }
+  .kit-none { color: var(--text-2b); }
+  .kit-foot { margin: 10px 0 30px; font-size: 12.5px; color: var(--text-3b); max-width: 640px; }
+  @media (max-width: 900px) { .kit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) {
+    .kit-grid { grid-template-columns: 1fr; gap: 10px; }
+    .kt { flex-direction: row; }
+    .kt img, .kt-noimg { width: 104px; flex: 0 0 104px; aspect-ratio: auto; min-height: 100%; }
+    .kt-body { padding: 10px 12px 12px; }
+    .kt-name { font-size: 16px; }
+    .kt-sum { font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  }
+  @media (max-width: 560px) { .kit-ask-box { padding: 14px; margin-left: -4px; margin-right: -4px; } }
+</style>

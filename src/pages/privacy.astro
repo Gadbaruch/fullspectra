@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import { KIT_FORM_ID, WEB3FORMS_KEY, FLAG_ENDPOINT, POSTHOG_KEY } from '../config';
-const updated = '9 December 2026';
+const updated = '11 December 2026';
 ---
 <Base title="Privacy" description="What Fullspectra collects (very little), why, and how to reach us.">
   <PageHead title="Privacy" intro={`Fullspectra is a guide to music software. You don't need an account and we don't sell anything, so we collect very little. Last updated ${updated}.`} />
@@ -32,6 +32,8 @@ const updated = '9 December 2026';
       <p>The <a href="/interview/">interview page</a> is an optional chat with an AI interviewer (Anthropic's Claude) about how you find music software. Please don't share personal details; we remove anything that looks like an email address or phone number before saving. The answers are kept as a private issue in our GitHub repository and summarised once a week by our AI to improve Fullspectra. We never publish them with anything that identifies you, and you can stop at any time. Anthropic processes the chat to generate the questions, under its commercial terms, which don't allow training on it. The same spam protection as the + box applies.</p>
     </>)}
 
+    <h2>Find my next tool</h2>
+    <p>Your four answers stay in your browser, so the site can show your kit again, and in your kit's link. Whether you've seen the invitation is remembered there too, so it shows only once. We count, without knowing who you are, how many people start and finish it, which answers they pick and which tools they open, so we can make it better. We sometimes show two versions of the invitation to see which works; which one you saw is not stored.</p>
     <h2>AI assistants (MCP connector)</h2>
     <p>Our <a href="/ai/">connector for AI assistants</a> is read-only and needs no sign-in. It receives only what the assistant sends to look things up, such as search words, a tool name or a budget, and answers from our public listings. We don't store these requests or link them to anyone. It doesn't receive your conversation, your name or anything from your account.</p>
 

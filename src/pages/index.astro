@@ -4,6 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import Card from '../components/Card.astro';
 import ShelfList from '../components/ShelfList.astro';
 import ComingSoon from '../components/ComingSoon.astro';
+import KitPopup from '../components/KitPopup.astro';
 import { categories, href } from '../lib/taxonomy';
 import { getListings, under, topThree, countLabel } from '../lib/listings';
 import { getLists, listHref, HOME_LISTS, LIST_GROUP_LABEL } from '../lib/lists';
@@ -22,6 +23,8 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
 ---
 <Base title="Library" description={`A curated guide to ${total} music software tools: DAWs, synths, effects, utilities, toys and AI models, sorted by what they are and how they sound.`} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
+  <a class="kit-cta" href="/kit/"><span class="mono">NOT SURE WHERE TO START?</span> Find your next tool in 4 taps →</a>
+  <KitPopup />
   {topLists.length > 0 && (
     <section class="top-lists" aria-labelledby="top-lists-h">
       <div class="home-lists-top"><h2 class="sec" id="top-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>
@@ -52,6 +55,9 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
   )}
 </Base>
 <style>
+  .kit-cta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: -6px 0 22px; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 300; }
+  .kit-cta .mono { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
+  .kit-cta:hover { color: var(--text-hi); }
   .top-lists { margin: 4px 0 26px; }
   .top-lists h2 { margin: 0; font-weight: 400; }
   .top-lists ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
