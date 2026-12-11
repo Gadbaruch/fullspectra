@@ -1,0 +1,17 @@
+---
+// Everything free or with a free version (see isFree / hasFreeVersion in lib/listings.ts).
+import Collection from '../components/Collection.astro';
+import { getListings, isFree, hasFreeVersion } from '../lib/listings';
+const items = (await getListings()).filter((e) => hasFreeVersion(e.data));
+const full = items.filter((e) => isFree(e.data)).length;
+---
+<Collection
+  title="Free music software, plugins and DAWs"
+  h1="Free music software"
+  description={`${items.length} free music tools: synths, effects, DAWs, browser apps and code. See which are completely free and which only have a free version.`}
+  intro={`${items.length} tools you can use without paying: DAWs, synths, effects, browser toys and code. ${full} are completely free. The other ${items.length - full} have a free version, with paid extras.`}
+  note="The price on the right tells you which: “Free” and “Pay what you want” cost nothing; “Freemium” means a free version with limits. Free trials aren't included."
+  items={items}
+  lists={['free-studio', 'open-source-studio', 'never-made-music']}
+  more={{ url: '/browser/', label: 'Music tools that run in your browser' }}
+/>

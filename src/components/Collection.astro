@@ -1,0 +1,80 @@
+---
+// A page that cuts across the library (Free, In your browser): every matching tool, grouped by what
+// it is, with the shelf filter column. Static and at its own clean URL, so search engines can find it.
+// Each tool appears once, under its home category.
+import Base from '../layouts/Base.astro';
+import ShelfList from './ShelfList.astro';
+import ToolRow from './ToolRow.astro';
+import CategoryIcon from './CategoryIcon.astro';
+import { categories, href } from '../lib/taxonomy';
+import { isFree, type Listing } from '../lib/listings';
+import { getLists, listHref } from '../lib/lists';
+interface Props { title: string; h1: string; description: string; intro: string; note: string; items: Listing[]; headings?: Record<string, string>; lists: string[]; more: { url: string; label: string } }
+const { title, h1, description, intro, note, items, headings = {}, lists, more } = Astro.props;
+// Free tools first in each group; otherwise best known first, as on shelves.
+const groups = categories
+  .map((c) => ({ c, name: headings[c.slug] ?? c.name, items: items.filter((i) => i.data.category.split('/')[0] === c.slug).sort((a, b) => Number(isFree(b.data)) - Number(isFree(a.data))) }))
+  .filter((g) => g.items.length);
+const ordered = groups.flatMap((g) => g.items);
+const feels = [...new Set(items.flatMap((i) => i.data.keywords.map((k) => k.k)))];
+const related = (await getLists()).filter((l) => lists.includes(l.slug));
+let n = 0;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  description,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: ordered.length,
+    itemListElement: ordered.slice(0, 100).map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.data.name, url: new URL(href.tool(e.data.slug), Astro.site).toString() })),
+  },
+};
+---
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <nav aria-label="Path" class="path mono"><a class="crumb" href="/">LIBRARY</a><span aria-hidden="true">/</span></nav>
+  <header class="head">
+    <h1>{h1}</h1>
+    <p>{intro}</p>
+    <p class="note">{note}</p>
+    <nav class="jump" aria-label="Categories on this page">
+      {groups.map((g) => <a href={`#${g.c.slug}`} style={`--a:${g.c.accent}`}><CategoryIcon k={g.c.key} size={14} />{g.c.name} <span class="mono">{g.items.length}</span></a>)}
+    </nav>
+  </header>
+  <ShelfList items={items} mode="list">
+    {groups.map((g) => (
+      <section class="group" id={g.c.slug} data-pick-section aria-labelledby={`h-${g.c.slug}`}>
+        <h2 id={`h-${g.c.slug}`}><CategoryIcon k={g.c.key} size={18} />{g.name}</h2>
+        <div>{g.items.map((i) => <ToolRow item={i} index={n++} feels={feels} pick />)}</div>
+      </section>
+    ))}
+  </ShelfList>
+  <aside class="more">
+    <h2 class="sec">KEEP LOOKING</h2>
+    <ul>
+      <li><a href={more.url}>{more.label}</a></li>
+      {related.map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a></li>)}
+      <li><a href="/suggest/">Suggest a tool we're missing</a></li>
+    </ul>
+  </aside>
+</Base>
+<style>
+  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 11px; letter-spacing: 1.5px; }
+  .path span { color: var(--muted-2); }
+  .head { margin-bottom: 28px; max-width: 760px; }
+  h1 { margin: 0; font-weight: 200; font-size: 30px; letter-spacing: -.3px; line-height: 1.2; }
+  .head p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-2b); }
+  .head .note { font-size: 13.5px; color: var(--text-3); }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 13px; }
+  .jump a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+  .jump .mono { font-size: 10px; color: var(--text-3b); }
+  .group { margin-top: 30px; scroll-margin-top: 20px; }
+  .group[hidden] { display: none; }
+  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 19px; font-weight: 300; }
+  .more { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hair); }
+  .more h2 { font-weight: 400; margin: 0 0 10px; }
+  .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .more a { color: var(--text); text-decoration: none; font-size: 16px; font-weight: 300; }
+  .more a:hover { color: var(--text-hi); }
+  @media (max-width: 860px) { h1 { font-size: 25px; } }
+</style>

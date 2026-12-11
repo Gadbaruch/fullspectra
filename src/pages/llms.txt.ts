@@ -36,6 +36,8 @@ Rules worth knowing when you quote us:
 - [Sitemap](${SITE}/sitemap.xml)
 ${MCP_URL ? `- [MCP server](${MCP_URL}): Streamable HTTP, read-only, no sign-in. Tools: search_tools, get_tool, find_alternatives, compare_tools, current_sales, list_categories, list_feels.\n` : ''}
 ## Ways in
+- [Free music software](${SITE}/free/): free, or with a free version
+- [In your browser](${SITE}/browser/): tools that run in a web browser
 - [Feels](${SITE}/feels/): ${FEELS.join(', ')}. Each has a page, e.g. ${SITE}/feels/${FEELS[0]}/
 - [Developers](${SITE}/developers/)
 - Listing pages: ${SITE}/tools/<slug>/

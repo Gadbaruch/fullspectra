@@ -256,3 +256,8 @@ Gad's notes after testing the branch.
   digest to `~/.fullspectra/insights/` on Gad's Mac, never the public repo.
 - Model: Claude Opus 5.5 at low effort, capped at 20 interviews a day. Haiku 5.5 would cost far less
   if volume grows; Gad's call.
+
+## 2026-12-11 — Browser and Free pages (Gad)
+- `/browser/` (everything that runs in a web browser) and `/free/` (free, or with a free version) are real pages at clean URLs, so Google can find them. Filter links on the home page all point search engines to `/`, so they were invisible.
+- `/free/` leaves out subscriptions listed at $0, because most are only trials. Free tools come first in each group; the price label says which are completely free.
+- The **Free** link in the category bar opens `/free/` and still turns the Free filter on while browsing. **Browser** is a new link next to it.
