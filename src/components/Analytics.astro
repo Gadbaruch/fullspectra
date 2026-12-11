@@ -9,8 +9,8 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-out]');
     if (!a) return;
-    var host = ''; try { host = new URL(a.href).host.replace(/^www\./, ''); } catch (x) {}
-    fsTrack('Outbound', { kind: a.dataset.out, slug: a.dataset.slug || '', host: host });
+    var host = a.dataset.host || ''; if (!host) try { host = new URL(a.href).host.replace(/^www\./, ''); } catch (x) {}
+    fsTrack('Outbound', { kind: a.dataset.out, slug: a.dataset.slug || '', host: host, affiliate: a.dataset.aff || '' });
   }, true);
 </script>
 <script>

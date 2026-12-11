@@ -1,6 +1,6 @@
 # Builds the site and publishes it to GitHub Pages on every push to main, and nightly.
 # Nightly (and manual) runs first refresh sale prices from official stores (`npm run prices`,
-# see PLAN.md "Sale prices") and commit data/prices/ when it changed. A push made with the
+# see PLAN.md "Sale prices") and shop links (`npm run stores`, docs/affiliates.md), and commit data/prices/ and data/stores/ when they changed. A push made with the
 # workflow's own token doesn't start another run, so there's no loop.
 # Setup: repo Settings → Pages → Source: "GitHub Actions"; custom domain fullspectra.org.
 # Form keys: Settings → Secrets and variables → Actions → Variables:
@@ -43,11 +43,15 @@ jobs:
         run: |
           npx playwright install --with-deps chromium-headless-shell
           npm run prices
+      - name: Find shop links
+        if: github.event_name != 'push'
+        continue-on-error: true # writes nothing when something looks wrong; links hide after 45 days unseen
+        run: npm run stores
       - name: Commit prices
         if: github.event_name != 'push'
         continue-on-error: true
         run: |
-          git add data/prices
+          git add data/prices data/stores
           if git diff --cached --quiet; then echo "Prices unchanged"; exit 0; fi
           git -c user.name="fullspectra-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "Nightly prices $(date -u +%F)"

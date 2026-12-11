@@ -379,3 +379,9 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - Bots and AI agents are useful to know about, so `npm run visits` and `npm run usage` now label likely bots and report them in their own `bots` section; every other number is likely real people. Rules (screen size + behaviour, because cookieless PostHog gives no user agent): `scripts/agent/posthog.ts`. It's an estimate.
 - Visits tagged `utm_source=chatgpt.com` count as from ChatGPT even when it hides the referrer.
 - Not visible: AI assistants' page readers that don't run JavaScript. GitHub Pages gives no server logs; seeing them would need the site behind a proxy such as Cloudflare.
+
+## 29 Dec 2026: Affiliate links ready, and shop links that find themselves (Gad: "start phase 1")
+- **Affiliate links** (built 11 Dec, merged now) are still off: `data/affiliates.json` lists the programmes, and links change only once Gad's ID is in it. The label by the buttons, the footer line and the privacy section appear by themselves then. Never affects order or ranking; feeds, the AI connector and schema.org data keep plain links. How-to: `docs/affiliates.md`.
+- **Plugin Boutique links:** `npm run stores` adds an "also sold at" button to paid tools it finds there, nightly, checking maker, name and that it's for sale. Kept in `data/stores/`, never in the listings. Useful to visitors whether or not the shop pays us.
+- **Never a dearer shop:** the button hides when the shop asks clearly more than the best price we know. Waves is left out for that reason.
+- **App Store dropped** from the affiliate plan: Apple's programme lists music, TV, books and podcasts, not apps.

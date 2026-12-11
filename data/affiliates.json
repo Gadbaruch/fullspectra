@@ -1,0 +1,8 @@
+{
+  "programs": [
+    { "id": "waves", "name": "Waves", "hosts": ["waves.com"], "apply": "https://www.waves.com/affiliate-program", "params": {}, "deeplink": "" },
+    { "id": "plugin-boutique", "name": "Plugin Boutique", "hosts": ["pluginboutique.com"], "apply": "https://help.pluginboutique.com/hc/en-us/articles/6232502500756-Do-you-have-an-affiliate-program", "params": {}, "deeplink": "" },
+    { "id": "native-instruments", "name": "Native Instruments", "hosts": ["native-instruments.com"], "apply": "https://support.native-instruments.com/hc/en-us/articles/30557376134045-How-to-become-a-Native-Instruments-affiliate", "params": {}, "deeplink": "" },
+    { "id": "spitfire-audio", "name": "Spitfire Audio", "hosts": ["spitfireaudio.com"], "apply": "https://directory.tradedoubler.com/en/programs/366313-Spitfire-Audio", "params": {}, "deeplink": "" }
+  ]
+}
