@@ -9238,6 +9238,78 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-10"
+  },
+  {
+   "name": "FlipCraft 2",
+   "developer": "Mikey Audio",
+   "url": "https://mikey.audio/flipcraft2",
+   "why": "v2 covered by Synthtopia 2026-12-10: sample-chopping instrument with direct recording and stem separation",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/mikey-audio-flipcraft-2-direct-sampling-portable-kits/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "OPUS 55",
+   "developer": "FKFX Audio",
+   "url": "https://fkfxaudio.com/opus-55/",
+   "why": "first release covered by Synthtopia 2026-12-10: massive-unison synth; free mode in the download (check)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/fkfx-audio-opus-55-introduces-chorophonic-synthesis/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "BETTER",
+   "developer": "Sound Pro Academy",
+   "url": "https://soundproacademy.com/get/better/",
+   "why": "first release covered by Synthtopia 2026-12-10: free one-knob mix processor; download needs an account",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/sound-pro-academy-releases-better-a-free-one-knob-mix-processor/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Rhythmica",
+   "developer": "Conceptual Machines",
+   "url": "https://rhythmica.conceptualmachines.co.uk/",
+   "why": "first release covered by Synthtopia 2026-12-10: drum machine that resynthesises drum hits into editable layers",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/conceptual-machines-rhythmica-resynthesis-drum-machine/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Array Studio",
+   "developer": "Array Sounds",
+   "url": "https://soundtrackloops.com/array-studio/",
+   "why": "first release covered by Synthtopia 2026-12-10: loop-based DAW with video editing",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Loudener",
+   "developer": "Techivation",
+   "url": "https://techivation.com/loudener/",
+   "why": "first release covered by Sound on Sound: loudness plugin; free upgrade for M-Loudener and AI-Loudener owners",
+   "sources": [
+    "https://www.soundonsound.com/news/techivation-introduce-loudener"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-11"
   }
  ]
 }
