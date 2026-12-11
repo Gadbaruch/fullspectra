@@ -36,6 +36,7 @@ import KitFlow from '../../components/KitFlow.astro';
   type W = Window & { fsTrack?: (n: string, p?: Record<string, unknown>) => void };
   const track = (n: string, p: Record<string, unknown>) => { try { (window as W).fsTrack?.(n, p); } catch {} };
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const ACCENT: Record<string, string> = { workstations: 'ws', instruments: 'in', effects: 'fx', utilities: 'ut', toys: 'ty', code: 'co' };
   const label = (list: { id: string; label: string }[], id: string) => list.find((x) => x.id === id)?.label ?? id;
 
   const q = new URLSearchParams(location.search);
@@ -72,6 +73,7 @@ import KitFlow from '../../components/KitFlow.astro';
         <a class="kt" href="/tools/${esc(t.s)}/" data-kit-slug="${esc(t.s)}" data-kit-group="${g}">
           ${t.img ? `<img src="${esc(t.img)}" alt="" loading="lazy">` : '<span class="kt-noimg" aria-hidden="true"></span>'}
           <span class="kt-body">
+            ${t.k ? `<span class="mono kt-kind" style="--k:var(--${ACCENT[t.c.split('/')[0]] ?? 'text-3b'})">${esc(t.k)}</span>` : ''}
             <span class="kt-name">${esc(t.n)}</span>
             <span class="kt-dev">${esc(t.d)}</span>
             <span class="mono kt-why">${esc(why(t, a))}</span>
@@ -118,6 +120,7 @@ import KitFlow from '../../components/KitFlow.astro';
   .kt:hover { box-shadow: 0 0 0 1px var(--text-4), var(--shadow-card); transform: translateY(-2px); }
   .kt img, .kt-noimg { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--p0); }
   .kt-body { display: grid; gap: 4px; padding: 12px 14px 14px; }
+  .kt-kind { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--k); }
   .kt-name { font-size: 17px; font-weight: 400; color: var(--text-hi); }
   .kt-dev { font-size: 13px; color: var(--text-3b); }
   .kt-why { font-size: 10.5px; letter-spacing: .6px; color: #8EEBCB; text-transform: uppercase; margin-top: 2px; }

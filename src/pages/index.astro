@@ -19,12 +19,15 @@ const TOP_LISTS = 4;
 const topLists = homeLists.slice(0, TOP_LISTS);
 const moreLists = homeLists.slice(TOP_LISTS);
 const thumbs = (l: (typeof lists)[number]) => l.items.filter((i) => i.data.images[0]).slice(0, 3).map((i) => i.data.images[0].src);
+// The popup's picture mosaic: two well-known tools each from workstations, instruments and effects.
+const kitThumbs = full.filter((c) => ['workstations', 'instruments', 'effects'].includes(c.slug))
+  .flatMap((c) => under(all, c).filter((i) => i.data.images[0]).slice(0, 2).map((i) => i.data.images[0].src)).slice(0, 6);
 const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
 <Base title="Library" description={`A curated guide to ${total} music software tools: DAWs, synths, effects, utilities, toys and AI models, sorted by what they are and how they sound.`} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
   <PageHead title="Library" intro={intro} />
   <a class="kit-cta" href="/kit/"><span class="mono">NOT SURE WHERE TO START?</span> Find your next tool in 4 taps →</a>
-  <KitPopup />
+  <KitPopup thumbs={kitThumbs} />
   {topLists.length > 0 && (
     <section class="top-lists" aria-labelledby="top-lists-h">
       <div class="home-lists-top"><h2 class="sec" id="top-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>

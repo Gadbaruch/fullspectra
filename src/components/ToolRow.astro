@@ -11,6 +11,7 @@ import Price from './Price.astro';
 import Sale from './Sale.astro';
 import { href } from '../lib/taxonomy';
 import { keywordColor, tint } from '../lib/colors';
+import { kindOf, kindColor } from '../lib/kind';
 interface Props { item: Listing; index?: number; feels?: string[]; pick?: boolean /* a row in ShelfList mode 'list' */ }
 const { item, index, feels = [], pick = false } = Astro.props;
 const d = item.data;
@@ -20,11 +21,14 @@ const scene = sceneOf(d);
 const node = Astro.url.pathname.replace(/^\/|\/$/g, '');
 const at = (p: string) => node !== '' && (p === node || p.startsWith(node + '/'));
 const diffs = d.also_in.some(at) && !at(d.category) ? [] : d.differentiators;
+// What it is, unless the page is this exact shelf (where every row is the same kind).
+const kind = node === d.category ? '' : kindOf(d);
 ---
 <div class="row" data-pick={pick ? '' : undefined}
   data-i={index ?? 0} data-name={d.name.replace(/^\[|\]$/g, '').toLowerCase()} data-added={d.added.toISOString().slice(0, 10)} data-price={d.price_usd} data-price-eur={priceIn(d, 'EUR').value} data-opts={d.prices ? JSON.stringify(filterOpts(d)) : undefined} data-level={d.difficulty} data-runs={d.platforms.join(',')} data-fmt={d.formats.join(',')} data-feels={d.keywords.map((k) => k.k).join(',')} data-tags={tagsOf(d).join(',')} data-inst={d.instrument.join(',')} data-dev={devSlug(d.developer)} data-year={d.first_release.slice(0, 4)} data-scene={scene}>
   {img ? <img class="row-img row-img--photo" src={img.src} alt="" loading="lazy" /> : <span class="row-img" aria-hidden="true">PRODUCT IMAGE</span>}
   <div class="row-body">
+    {kind && <div class="mono row-kind" style={`--k:${kindColor(d.category)}`}>{kind}</div>}
     <div class="row-head">
       <a class="row-name row-link" href={href.tool(d.slug)}>{d.name}</a>
       <a class="row-dev" href={`/developers/#${devSlug(d.developer)}`} aria-label={`More from ${d.developer}`}>{d.developer}</a>
@@ -61,6 +65,7 @@ const diffs = d.also_in.some(at) && !at(d.category) ? [] : d.differentiators;
   .row-dev, .row-tag { position: relative; z-index: 1; }
   .row:hover .row-img--photo { box-shadow: none; }
   .row-img--photo { width: 100%; height: auto; max-height: 116px; object-fit: contain; object-position: left top; background: none; box-shadow: none; border-radius: 4px; }
+  .row-kind { margin: 0 0 4px; font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--k); }
   .row-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
   .row-dev { font-family: var(--mono); font-size: 10.5px; letter-spacing: .6px; text-transform: uppercase; color: var(--text-3b); text-decoration: none; }
   .row-dev:hover { color: var(--text-hi); }

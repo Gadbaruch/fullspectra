@@ -18,6 +18,7 @@ export interface KitTool {
   sub?: boolean;    // subscription
   img?: string;
   sum: string;      // one-line summary
+  k?: string;       // what it is (lib/kind.ts)
 }
 
 export interface Answers { g: string[]; l: string; w: string; b: string; on: string[] }

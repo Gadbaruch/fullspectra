@@ -267,3 +267,7 @@ Gad's notes after testing the branch.
 - **How it picks:** plain matching on listing data (Feels, shelf, level, price, platforms) in `src/lib/kit-core.ts`, in the browser from `/kit/tools.json`. No AI, no cost. Never ranked by money (affiliate status or sponsorship play no part).
 - **A/B test `kit-popup`** (`src/lib/experiments.ts`): the invitation's headline, A "Find your next tool" vs B "What kind of producer are you?". Variant picked at random when shown, nothing stored to remember it; events carry `exp`/`v` (Kit popup → open → step → finish → view → click / dismiss). Results per version: `npm run usage` → `kit_funnel` and `kit_answers`; the daily visits report shows each visitor's kit steps. End a test by setting `winner`.
 - **Privacy:** answers and "seen the invitation" stay in the visitor's browser (localStorage `fs-kit`, `fs-kit-seen`); the privacy page says so.
+- **11 Dec 2026, later (Gad):** the invitation is now a big centred window (bottom sheet on phones) with a mosaic of tool pictures, opening after ~4 s, instead of a small corner card. The A/B headline test continues unchanged.
+
+## 11 Dec 2026: every tool says what it is in mixed views (Gad)
+Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pages, kits) now show a short coloured line above each tool's name, e.g. "Wavetable synth plugin", "Groovebox app", "Music game · browser" (`src/lib/kind.ts`: from the home shelf, plus plugin / app / browser for instruments and effects). Hidden only on the tool's own shelf, where every row is the same kind.
