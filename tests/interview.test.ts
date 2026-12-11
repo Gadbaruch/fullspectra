@@ -1,5 +1,4 @@
 import { describe, it, expect } from 'vitest';
-// @ts-expect-error plain JS worker module
 import { handleInterview, redact, sign } from '../workers/flags/src/interview.js';
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
