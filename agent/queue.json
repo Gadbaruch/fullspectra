@@ -9310,6 +9310,54 @@
    "score": 5,
    "status": "queued",
    "added": "2026-12-11"
+  },
+  {
+   "name": "JP8k",
+   "developer": "Retrosynth",
+   "url": "https://mysynthesizers.online/JP8k-iPad-e.html",
+   "why": "first release covered by Synthtopia 2026-12-11: free browser synth inspired by the Roland JP-8000, built for touchscreens",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "DaCapo – Form Looper",
+   "developer": "Amos Elkana",
+   "url": "https://apps.apple.com/us/app/dacapo-form-looper/id6835469004",
+   "why": "first release covered by Synthtopia 2026-12-11: iPad looper built around song form",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/11/new-ipad-looper-dacapo-builds-live-arrangements-with-one-press-of-record/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Vaults",
+   "developer": "The Crow Hill Company",
+   "url": "https://thecrowhillcompany.com/vaults/",
+   "why": "named by BPB 2026-12-11 (new free addition Bell Drifts); check first how the Vaults instruments install, and whether it is one product or a content series; the url redirected to the shop page",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "REmatrix",
+   "developer": "Overloud",
+   "url": "https://www.overloud.com/products/rematrix",
+   "why": "named by Sound on Sound 2026-12-11 (new IR library); convolution reverb with a free Player edition",
+   "sources": [
+    "https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-11"
   }
  ]
 }
