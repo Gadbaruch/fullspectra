@@ -9358,6 +9358,429 @@
    "score": 1,
    "status": "queued",
    "added": "2026-12-11"
+  },
+  {
+   "name": "Viktor NV-1",
+   "developer": "Nikolay Tsenkov",
+   "url": "https://nicroto.github.io/viktor/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://nicroto.github.io/viktor/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "DX7 Synth JS",
+   "developer": "Matt Montag",
+   "url": "https://mmontag.github.io/dx7-synth-js/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://mmontag.github.io/dx7-synth-js/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Acid Machine 2",
+   "developer": "Errozero",
+   "url": "https://errozero.co.uk/acid-machine/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://errozero.co.uk/acid-machine/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "TANGUY",
+   "developer": "Luke Teaford",
+   "url": "http://tanguysynth.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "http://tanguysynth.com/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Web Modular",
+   "developer": "g200kg",
+   "url": "https://www.g200kg.com/docs/webmodular/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://www.g200kg.com/docs/webmodular/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Typedrummer",
+   "developer": "Kyle Stetz",
+   "url": "https://typedrummer.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://typedrummer.com/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "WebSynths Microtonal",
+   "developer": "WebSynths",
+   "url": "https://www.websynths.com/microtonal/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://www.websynths.com/microtonal/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "WebSynths Grooves",
+   "developer": "WebSynths",
+   "url": "https://www.websynths.com/grooves/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://www.websynths.com/grooves/",
+    "https://www.websynths.org/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "PIXELSYNTH",
+   "developer": "Olivia Jack",
+   "url": "https://ojack.xyz/PIXELSYNTH/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://ojack.xyz/PIXELSYNTH/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Roland50.studio",
+   "developer": "Yuri Suzuki / Roland",
+   "url": "https://roland50.studio/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://roland50.studio/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Elements",
+   "developer": "Chromatone",
+   "url": "https://elements.chromatone.center/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://elements.chromatone.center/",
+    "https://chromatone.center/practice/synth/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Multiplayer Piano",
+   "developer": "Brandon Lockaby",
+   "url": "https://multiplayerpiano.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://multiplayerpiano.com/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Online Sequencer",
+   "developer": "Jacob Morgan",
+   "url": "https://onlinesequencer.net/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://onlinesequencer.net/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Dotpiano",
+   "developer": "Alex Chen and Yotam Mann",
+   "url": "https://dotpiano.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://dotpiano.com/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Glitcher",
+   "developer": "unknown",
+   "url": "https://glitcher.vercel.app/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://glitcher.vercel.app/",
+    "https://www.websynths.org/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "106.js",
+   "developer": "unknown",
+   "url": "http://juno-106.js.org/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "http://juno-106.js.org/",
+    "https://www.websynths.org/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Drumhaus",
+   "developer": "Max Fung",
+   "url": "https://drumha.us/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://drumha.us/",
+    "https://github.com/notthetup/awesome-webaudio"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Sampulator",
+   "developer": "Joe Corcoran",
+   "url": "https://sampulator.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://sampulator.com/",
+    "https://www.musicradar.com/news/tech/10-of-the-best-ways-to-make-music-in-your-web-browser-490608"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Plink",
+   "developer": "Dinahmoe",
+   "url": "https://dinahmoelabs.com/plink/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://dinahmoelabs.com/plink/",
+    "https://www.musicradar.com/news/tech/10-of-the-best-ways-to-make-music-in-your-web-browser-490608"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Synth Kitchen",
+   "developer": "Ryan Morrow",
+   "url": "https://synth.kitchen/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://synth.kitchen/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Midi.city",
+   "developer": "Nathan Jaremko",
+   "url": "https://midi.city/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://midi.city/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "ToneMatrix",
+   "developer": "André Michelle / Audiotool",
+   "url": "https://tonematrix.audiotool.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://tonematrix.audiotool.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "jsfxr",
+   "developer": "Chris McCormick",
+   "url": "https://sfxr.me/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://sfxr.me/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "ChipTone",
+   "developer": "SFB Games",
+   "url": "https://sfbgames.itch.io/chiptone",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://sfbgames.itch.io/chiptone"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Splice Beatmaker",
+   "developer": "Splice",
+   "url": "https://splice.com/sounds/beatmaker",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://splice.com/sounds/beatmaker"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "aQWERTYon",
+   "developer": "NYU MusEDLab",
+   "url": "https://www.musedlab.org/aqwertyon/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://www.musedlab.org/aqwertyon/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "WebSID",
+   "developer": "Igor Zinken",
+   "url": "https://www.igorski.nl/application/websid/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://www.igorski.nl/application/websid/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Theremin",
+   "developer": "Femur Design",
+   "url": "https://femurdesign.com/theremin/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://femurdesign.com/theremin/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Omni",
+   "developer": "Femur Design",
+   "url": "https://femurdesign.com/omni/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://femurdesign.com/omni/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Touch Pianist",
+   "developer": "EarSlap",
+   "url": "https://touchpianist.com/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://touchpianist.com/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Multi-Touch Granular Sampler",
+   "developer": "Zya",
+   "url": "https://zya.github.io/granular/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://zya.github.io/granular/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "NeoSynth",
+   "developer": "NeoSynth",
+   "url": "https://neosynth.pro/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://neosynth.pro/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
+  },
+  {
+   "name": "Polyrhythm3",
+   "developer": "Anagramme",
+   "url": "https://poly.ozieblowski.dev/",
+   "why": "Browser instrument for the /browser/ page, which has only 3 instruments (Gad asked for 30–50, 11 Dec 2026). Page loaded on 11 Dec 2026. Check the shelf: Instruments if you can make a track with it, Toys if it's for play.",
+   "sources": [
+    "https://poly.ozieblowski.dev/",
+    "https://synth.playtronica.com/"
+   ],
+   "score": 12,
+   "status": "queued",
+   "added": "2026-12-11"
   }
  ]
 }
