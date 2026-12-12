@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-12",
  "checked": 150,
- "total": 1649,
- "items": []
+ "total": 1678,
+ "items": [
+  {
+   "url": "https://www.audinate.com/dante-virtual-soundcard",
+   "checked": "2026-12-12",
+   "status": 200,
+   "final": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/",
+   "slugs": [
+    "audinate-dante-virtual-soundcard"
+   ],
+   "fails": 0
+  }
+ ]
 }
