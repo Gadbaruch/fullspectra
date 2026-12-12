@@ -46,6 +46,8 @@ links:
     url: https://www.uaudio.com/products/luna-studio
   - label: LUNA Free
     url: https://www.uaudio.com/products/luna-free
+  - label: UA Universe (LUNA add-ons, beta)
+    url: https://universe.uaudio.com/
   - label: Help centre
     url: https://help.uaudio.com/hc/en-us/categories/25495792267028-LUNA-Recording-System
 images:
@@ -71,6 +73,10 @@ demos:
     source: "Audio Tech TV (YouTube)"
     official: false
 mentions:
+  - outlet: "Sound On Sound"
+    title: "Universal Audio reveal UA Universe beta"
+    url: https://www.soundonsound.com/news/universal-audio-reveal-ua-universe-beta
+    note: "News of a public beta for sharing LUNA Add-Ons, which users build from text prompts with an AI coding tool (12 Dec 2026)."
   - outlet: "Sound On Sound"
     title: "LUNA 3.0 and UAD Spark Studio from Universal Audio"
     url: https://www.soundonsound.com/news/luna-30-uad-spark-studio-universal-audio
