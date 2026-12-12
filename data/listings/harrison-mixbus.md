@@ -29,8 +29,8 @@ keywords:
     why: "Laid out like a Harrison analog console, with an EQ, compressor and knobs on every channel strip."
   - k: linear
     why: "A classic multitrack timeline for recording and editing, based on Ardour."
-  - k: mixing-focused
-    why: "Built-in console processing, bus summing and tape saturation aim it at mixing."
+  - k: warm
+    why: "Built-in console processing, bus summing and tape saturation colour the mix like an analog desk."
 industry_use: none found
 risk_label: none
 reality_confidence: high

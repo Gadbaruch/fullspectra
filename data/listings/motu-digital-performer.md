@@ -27,7 +27,7 @@ keywords:
     why: "Timeline, sequence and notation editors for detailed arranging."
   - k: immersive
     why: "DP12 adds Dolby Atmos mixing with a built-in renderer."
-  - k: film-scoring
+  - k: detailed
     why: "Long-standing tools for scoring to picture: chunks, streamers, markers and tempo mapping."
 industry_use: used by notable artists
 risk_label: none

@@ -21,8 +21,8 @@ added: 2026-12-07
 keywords:
   - k: loop-based
     why: "Songs are built from patterns in the Beat+Bassline editor, arranged in the Song Editor."
-  - k: beat-making
-    why: "Step sequencer, piano roll and sample tracks aimed at producing beats."
+  - k: lightweight
+    why: "Free and small; runs on modest Linux, Windows and macOS machines."
   - k: chiptune
     why: "Ships with Game Boy and NES-style synths among its built-in instruments."
 differentiators:

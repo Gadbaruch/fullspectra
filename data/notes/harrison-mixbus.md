@@ -22,3 +22,4 @@ For data/listings/harrison-mixbus.md. Never shown on the site.
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table, "From <cheapest>", and the platform price when filtering by Runs on), requested by Gad.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-12 audit: keyword not on the Feels list replaced (`mixing-focused` → `warm`); the build warned on it (Claude)

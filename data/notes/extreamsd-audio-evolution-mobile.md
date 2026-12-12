@@ -18,3 +18,4 @@ For data/listings/extreamsd-audio-evolution-mobile.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (audacity); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-12 audit: keywords not on the Feels list replaced (`mobile-first` → `lightweight`, `touch-based` → `hands-on`); the build warned on them (Claude)

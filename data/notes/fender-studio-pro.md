@@ -22,3 +22,4 @@ For data/listings/fender-studio-pro.md. Never shown on the site.
 - 2026-12-08 `price_from: true` (Gad: "anytime there are various prices on same product say From"); price_usd is already the cheapest edition/option in price_note, so the site now shows "From …".
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-12 audit: keyword not on the Feels list replaced (`guitar-focused` → `realistic`); the build warned on it (Claude)

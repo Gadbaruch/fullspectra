@@ -31,8 +31,8 @@ keywords:
     why: "Patterns from the Channel Rack are arranged as blocks in the Playlist."
   - k: playful
     why: "Step sequencer and piano roll invite quick, hands-on beat sketching."
-  - k: beat-making
-    why: "Built around programming drums and loops; the sampling and beat workflow reviewers recommend it for."
+  - k: detailed
+    why: "The piano roll and step sequencer give note-by-note control over drums and melodies."
 industry_use: staple
 risk_label: none
 reality_confidence: high

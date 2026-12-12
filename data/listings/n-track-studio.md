@@ -26,8 +26,8 @@ keywords:
     why: "A traditional multitrack timeline for recording, editing and mixing."
   - k: collaborative
     why: "Songtree lets users publish songs online and add their own parts to others' tracks."
-  - k: ai-assisted
-    why: "Version 11 adds an AI agent sidebar that edits the current song from chat."
+  - k: lightweight
+    why: "The same studio runs on phones and tablets as well as desktop computers."
 differentiators:
   - text: "The only DAW on this shelf that runs on Windows, Mac, Linux, iOS and Android with one project format."
   - text: "Songtree, an online space for building songs with other users."

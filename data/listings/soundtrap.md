@@ -27,8 +27,8 @@ keywords:
     why: "Make music online with others, on any device, in the same project."
   - k: loop-based
     why: "Up to 24,000+ loops and sound packs, refreshed every two weeks."
-  - k: beat-making
-    why: "A beatmaker, sampler and 808s for hip-hop and trap."
+  - k: educational
+    why: "Soundtrap for Education runs classes and assignments inside the same studio."
 industry_use: none found
 risk_label: none
 reality_confidence: high

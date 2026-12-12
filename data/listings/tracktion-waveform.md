@@ -23,8 +23,8 @@ keywords:
     why: "A single-screen timeline where editing, mixing and plug-ins all live on the tracks."
   - k: modular
     why: "Racks let you patch plug-ins and instruments into your own custom chains."
-  - k: ai-assisted
-    why: "Waveform 14 adds an assistant that edits the project from chat, and 14.1 can generate plug-ins."
+  - k: detailed
+    why: "Multichannel routing and patchable Racks give close control over signal flow."
 differentiators:
   - text: "Everything in one window, with Racks for patching your own chains."
   - text: "An AI assistant that edits the project from a chat box, using your own API key."

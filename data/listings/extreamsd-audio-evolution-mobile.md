@@ -25,9 +25,9 @@ peers_checked: 2026-12-09
 keywords:
   - k: linear
     why: "A desktop-style multitrack timeline and mixer for audio and MIDI."
-  - k: mobile-first
+  - k: lightweight
     why: "Built for phones and tablets rather than ported from a desktop DAW."
-  - k: touch-based
+  - k: hands-on
     why: "Editing, mixing and automation are designed for touchscreens."
 industry_use: none found
 risk_label: none

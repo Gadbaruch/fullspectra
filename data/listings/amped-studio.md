@@ -23,8 +23,8 @@ keywords:
     why: "Share a link and a friend can record into the same song."
   - k: loop-based
     why: "Original samples and style templates to build tracks from."
-  - k: ai-assisted
-    why: "An AI assistant generates compositions in a chosen style and tempo."
+  - k: lightweight
+    why: "Runs in a web browser, with nothing to install."
 differentiators:
   - text: "Supports VST3 plugins in the browser."
   - text: "An AI assistant generates a starting composition in a chosen style."

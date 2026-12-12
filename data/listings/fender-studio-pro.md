@@ -29,8 +29,8 @@ keywords:
     why: "A song timeline with a mastering Project page that links back to the songs."
   - k: loop-based
     why: "Clip launcher, Scratch Pads and pattern editing for trying ideas."
-  - k: guitar-focused
-    why: "Version 8 builds in Mustang and Rumble amp and effect modelling, and reviewers say it puts guitar at the centre."
+  - k: realistic
+    why: "Version 8 builds in Mustang and Rumble amp and effect modelling for recording guitar and bass."
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

@@ -29,7 +29,7 @@ keywords:
     why: "Built around recording, comping and editing audio on a timeline."
   - k: immersive
     why: "Built-in Dolby Atmos renderer and immersive panner in Studio and Ultimate."
-  - k: post-production
+  - k: detailed
     why: "Video tracks and timecode for sound-to-picture, dialogue and scoring work."
 industry_use: staple
 risk_label: none

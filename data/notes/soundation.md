@@ -18,3 +18,4 @@ For data/listings/soundation.md. Never shown on the site.
 - 2026-12-07 published by Claude (no approval step since 7 Dec 2026)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).
+- 2026-12-12 audit: keyword not on the Feels list replaced (`ai-assisted` → `lightweight`); the build warned on it (Claude)

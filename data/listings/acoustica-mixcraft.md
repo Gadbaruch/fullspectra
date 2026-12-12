@@ -30,8 +30,8 @@ keywords:
     why: "Ships with a library of over 7,500 loops, beds and samples to build songs from."
   - k: linear
     why: "A traditional multitrack timeline for recording and arranging."
-  - k: beginner-friendly
-    why: "Positioned by Acoustica as a balance of depth and ease for new music makers."
+  - k: high-level
+    why: "Pitched by Acoustica at new music makers, with loops and presets to start from."
 industry_use: none found
 risk_label: none
 reality_confidence: high

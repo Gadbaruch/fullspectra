@@ -28,8 +28,8 @@ keywords:
     why: "A timeline DAW built for editing to picture."
   - k: immersive
     why: "Dolby Atmos and other immersive formats for film, TV and games."
-  - k: post-production
-    why: "ADR, dialogue editing, the new Analyzer Track for dialogue intelligibility and game-audio middleware links."
+  - k: detailed
+    why: "ADR, dialogue editing, the Analyzer Track for dialogue intelligibility and game-audio middleware links."
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

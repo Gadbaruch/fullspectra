@@ -21,3 +21,4 @@ For data/listings/image-line-fl-studio.md. Never shown on the site.
 - 2026-12-08 prices moved into `prices` (rows may now give € only; the site estimates the other currency and marks it "≈"), requested by Gad.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-12 audit: keyword not on the Feels list replaced (`beat-making` → `detailed`); the build warned on it (Claude)

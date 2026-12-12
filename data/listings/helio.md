@@ -21,7 +21,7 @@ added: 2026-12-07
 keywords:
   - k: minimal
     why: "A minimalist, distraction-free interface by design."
-  - k: microtonal
+  - k: detailed
     why: "Supports exotic scales and microtonal temperaments."
   - k: experimental
     why: "Aims to \"encourage experimentation in underexplored areas in music\"."

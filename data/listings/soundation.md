@@ -23,8 +23,8 @@ keywords:
     why: "Invite people to co-create in real time and share projects by link."
   - k: loop-based
     why: "12,000 to 25,000+ loops and samples depending on plan."
-  - k: ai-assisted
-    why: "Gennie generates audio samples from text prompts."
+  - k: lightweight
+    why: "Runs in a web browser, with nothing to install."
 differentiators:
   - text: "Gennie generates samples from text prompts."
   - text: "A simple sampler turns audio into playable instruments."
