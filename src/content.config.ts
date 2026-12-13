@@ -230,7 +230,7 @@ const guides = defineCollection({
       demos: z.array(z.object({ id: z.enum(DEMO_IDS), caption: z.string().min(1), params: z.record(z.string(), z.string()).optional() })).max(3).default([]),
       key_terms: z.array(z.object({ term: z.string().min(1), plain: z.string().min(1) })).default([]),
       benefits: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).default([]),
-      famous: z.array(z.object({ artist: z.string().min(1), song: z.string().min(1), year: z.coerce.string().optional(), what: z.string().min(1), source: z.url() })).default([]),
+      famous: z.array(z.object({ artist: z.string().min(1), song: z.string().min(1), year: z.coerce.string().optional(), what: z.string().min(1), source: z.url(), search: z.string().optional() })).default([]),
       genres: z.array(z.object({ name: z.string().min(1), how: z.string().min(1) })).default([]),
       try_this: z.array(z.string().min(1)).default([]),
       choosing: z.array(z.string().min(1)).default([]),

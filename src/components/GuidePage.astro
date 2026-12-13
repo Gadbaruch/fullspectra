@@ -46,7 +46,8 @@ for (const k of s!.sub_shelves) add(pathOfNode(c.slug, s!.slug, k.slug), k.name)
 for (const k of c.shelves) add(pathOfNode(c.slug, k.slug), k.name);
 const more = related.slice(0, 6);
 
-const yt = (f: { artist: string; song: string }) => `https://www.youtube.com/results?search_query=${encodeURIComponent(`${f.artist} ${f.song}`)}`;
+// A scene-level example ("Dubstep producers · the wobble bass") gives its own `search`.
+const yt = (f: { artist: string; song: string; search?: string }) => `https://www.youtube.com/results?search_query=${encodeURIComponent(f.search ?? `${f.artist} ${f.song}`)}`;
 const toc = [
   g.demos.length && ['try', 'Try it'],
   ['basics', 'The basics'],

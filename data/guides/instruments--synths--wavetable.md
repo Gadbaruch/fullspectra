@@ -2,7 +2,7 @@
 path: instruments/synths/wavetable
 title: Wavetable synths
 summary: >-
-  A wavetable synth holds a row of different wave shapes and glides through them as you play, so the tone keeps changing. Here is how that works and what to listen for.
+  A wavetable synth glides through a row of wave shapes as you play, so the tone keeps moving. It's behind the growling basses of dubstep and drum and bass, and much of modern EDM.
 read_min: 7
 demos:
   - id: wavetable
@@ -31,15 +31,46 @@ benefits:
   - title: Still a normal synth
     text: After the oscillator come the usual filter, envelopes and LFOs, so everything you learn here carries over.
 famous:
+  - artist: Dubstep producers
+    song: The wobble bass
+    year: late 2000s
+    what: >-
+      Software wavetable synths, above all Native Instruments Massive (late 2006), let producers sweep through wavetables in real time with a tempo-synced LFO. MusicRadar credits Massive with helping spawn dubstep and hearing it everywhere from underground dubstep to chart EDM. Listen for basses that "talk" and wobble in time.
+    source: https://www.musicradar.com/music-tech/native-instruments-massive-synth-week-repub
+    search: dubstep wobble bass 2010
+  - artist: EDM and bass music
+    song: Growls, riddim and future-bass chords
+    year: 2014 on
+    what: >-
+      Xfer Records' Serum (2014) added a wavetable editor anyone could draw in, and became the go-to synth for EDM and bass music, as MusicRadar puts it. Countless dubstep, riddim and future-bass preset packs are made for it: those growling, shape-shifting basses are wavetables being swept and warped.
+    source: https://www.musicradar.com/music-tech/native-instruments-massive-synth-week-repub
+    search: riddim dubstep growl bass
+  - artist: Neurofunk drum and bass
+    song: The moving Reese bass
+    year: 2010s on
+    what: >-
+      The restless, tearing basses of neurofunk come from modulating wavetable position and warp, so every note keeps changing. MusicRadar's walkthrough builds one in Serum step by step.
+    source: https://musicradar.com/how-to/how-to-create-a-tearing-neurofunk-dnb-reese-sound-in-xfer-records-serum
+    search: neurofunk drum and bass reese bass
   - artist: Depeche Mode
     song: See You
     year: 1982
     what: >-
       A magazine report from the time credits the song's choir-like voices and bell sounds to the band's newly bought PPG Wave 2, one of the first wavetable synths.
     source: https://www.muzines.co.uk/articles/depeche-mode/4282
+  - artist: Michael McNabb
+    song: Dreamsong
+    year: 1978
+    what: >-
+      An early computer-music piece that used wavetable synthesis, made at Stanford before any wavetable synth was on sale. Listen for the voices and tones melting into each other.
+    source: https://en.wikipedia.org/wiki/Wavetable_synthesis
 genres:
-  - name: Dubstep and bass music
-    how: Wobbling, talking basses made by sweeping the wavetable position with an LFO or envelope.
+  - name: Dubstep and riddim
+    how: Wobbling, talking, growling basses made by sweeping the wavetable position with a tempo-synced LFO or envelope. It's the defining sound of the genre.
+  - name: Drum and bass (neurofunk)
+    how: Reese basses that tear and shift on every note, from modulated wavetable position and warp.
+  - name: Future bass
+    how: Big, wide supersaw-style chords from stacked, detuned wavetables, often with the position swept as they swell.
   - name: EDM and big-room
     how: Bright, wide leads and plucks layered from several moving wavetables.
   - name: 1980s synth-pop
@@ -128,7 +159,7 @@ Between neighbouring waves, most modern synths **interpolate**, which means they
 
 ## A short history
 
-German designer Wolfgang Palm developed wavetable synthesis in the late 1970s. His company PPG released the Wave 2 in 1981, and the improved Wave 2.2 and 2.3 followed; they were used by many synth-pop and electronic acts of the 1980s. Waldorf, which carried on the PPG ideas, released the Microwave in 1989, and Korg's Wavestation brought wave sequencing in the early 1990s. From the mid-2000s, software wavetable synths made the method a standard tool for bass music and electronic pop.
+German designer Wolfgang Palm developed wavetable synthesis in the late 1970s. His company PPG released the Wave 2 in 1981, and the improved Wave 2.2 and 2.3 followed; they were used by many synth-pop and electronic acts of the 1980s. Waldorf, which carried on the PPG ideas, released the Microwave in 1989, and Korg's Wavestation brought wave sequencing in the early 1990s. From the mid-2000s, software made it everyone's tool. Native Instruments' Massive (2006) could sweep wavetables in real time and became the bass synth of dubstep. Xfer Records' Serum (2014) let you see, draw and import your own wavetables, and became the go-to synth for EDM and bass music.
 
 ## Common mistakes
 
