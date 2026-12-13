@@ -1,0 +1,57 @@
+---
+// The link from a shelf to its beginner's guide: a wide, short banner under the intro, so it stands
+// out without pushing the tools far down.
+import type { Guide } from '../lib/guides';
+import { learnHref } from '../lib/guides';
+interface Props { guide: Guide; accent: string; name: string }
+const { guide, accent, name } = Astro.props;
+const g = guide.data;
+const bars = [0.35, 0.7, 0.5, 0.95, 0.6, 0.8, 0.4, 0.65, 0.3, 0.55, 0.85, 0.45];
+const extras = [g.demos.length ? `${g.demos.length === 1 ? 'A sound' : 'Sounds'} to play` : null, 'diagrams', g.famous.length ? 'famous songs' : null].filter(Boolean) as string[];
+---
+<a class="learn" href={learnHref(g.path)} style={`--acc:${accent}`}>
+  <span class="viz" aria-hidden="true">
+    {bars.map((h, i) => <span class="bar" style={`--h:${h};--d:${(i * 0.11).toFixed(2)}s`}></span>)}
+  </span>
+  <span class="txt">
+    <span class="kick mono">NEW HERE? · LEARN · {g.read_min} MIN READ</span>
+    <span class="ttl">{name}, explained from zero</span>
+    <span class="sub">{extras.join(', ').replace(/^./, (c) => c.toUpperCase())}, and where to start.</span>
+  </span>
+  <span class="go">Open the guide <span aria-hidden="true">→</span></span>
+</a>
+<style>
+  .learn {
+    position: relative; display: flex; align-items: center; gap: 22px; margin: -6px 0 24px; padding: 16px 20px;
+    text-decoration: none; color: var(--text); overflow: hidden;
+    background:
+      radial-gradient(120% 180% at 0% 50%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 60%),
+      linear-gradient(180deg, var(--p1), var(--p2));
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 45%, var(--border-2)), var(--shadow-card);
+    border-radius: var(--r-card);
+    transition: box-shadow var(--ease), transform var(--ease);
+  }
+  .learn::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--acc); }
+  .learn:hover { box-shadow: inset 0 0 0 1px var(--acc), var(--shadow-card-hover); transform: translateY(-1px); }
+  .learn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+  .viz { display: flex; align-items: center; gap: 4px; height: 52px; flex: none; }
+  .bar { width: 5px; height: calc(var(--h) * 100%); background: var(--acc); border-radius: 3px; opacity: .9; transform-origin: center; animation: pulse 1.6s ease-in-out var(--d) infinite alternate; }
+  @keyframes pulse { from { transform: scaleY(.45); } to { transform: scaleY(1); } }
+  @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  .txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+  .kick { font-size: 10.5px; letter-spacing: 1.4px; color: var(--acc); }
+  html[data-theme='light'] .kick { color: color-mix(in oklab, var(--acc) 45%, #000); }
+  .ttl { font-size: 21px; font-weight: 300; letter-spacing: -.2px; color: var(--text-hi); }
+  .sub { font-size: 13.5px; color: var(--text-2b); }
+  .go {
+    flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; font-size: 14px; font-weight: 500;
+    color: #0C0F14; background: var(--grad-button); border-radius: 999px; box-shadow: var(--shadow-btn); white-space: nowrap;
+  }
+  @media (max-width: 720px) {
+    .learn { flex-wrap: wrap; gap: 10px 14px; padding: 14px 16px; margin-top: -10px; }
+    .viz { height: 38px; gap: 3px; }
+    .bar { width: 4px; }
+    .ttl { font-size: 18px; }
+    .go { width: 100%; justify-content: center; height: 38px; }
+  }
+</style>

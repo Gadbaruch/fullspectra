@@ -1,0 +1,18 @@
+---
+// Beginner's guide for a shelf. "learn" is a reserved sub-shelf slug (see lib/taxonomy.ts).
+import GuidePage from '../../../components/GuidePage.astro';
+import { categories } from '../../../lib/taxonomy';
+import { getGuides } from '../../../lib/guides';
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return categories.flatMap((c) =>
+    c.shelves.flatMap((s) => {
+      const guide = guides.get(`${c.slug}/${s.slug}`);
+      return guide ? [{ params: { category: c.slug, shelf: s.slug }, props: { ctx: { category: c, shelf: s }, guide } }] : [];
+    }),
+  );
+}
+const { ctx, guide } = Astro.props;
+---
+<GuidePage ctx={ctx} guide={guide} />

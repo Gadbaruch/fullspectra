@@ -18,6 +18,7 @@ export const FEELS: readonly string[] = (raw as { feels: string[] }).feels;
 export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'report', 'developers', 'rss.xml', 'sitemap.xml', 'api', 'llms.txt', 'llms-full.txt', 'privacy', 'ai', 'interview', 'kit'];
 
 for (const c of categories) {
+  for (const s of c.shelves) if (s.sub_shelves.some((x) => x.slug === 'learn')) throw new Error(`taxonomy: "learn" is reserved for guides (${c.slug}/${s.slug})`);
   if (RESERVED.includes(c.slug)) throw new Error(`taxonomy: category slug "${c.slug}" collides with a reserved route`);
 }
 

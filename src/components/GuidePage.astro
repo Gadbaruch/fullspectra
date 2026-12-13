@@ -1,0 +1,295 @@
+---
+// A shelf's beginner's guide (/<category>/<shelf>[/<sub>]/learn/). Content: data/guides/*.md
+// (docs/guide-format.md). The tools stay one click away: the hero's main button goes back to the shelf.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHead from './PageHead.astro';
+import ToolRow from './ToolRow.astro';
+import Demo from './Demo.astro';
+import SoundDemo from './SoundDemo.astro';
+import type { Resolved } from '../lib/taxonomy';
+import { href } from '../lib/taxonomy';
+import { getListings, under, byKnown } from '../lib/listings';
+import { getGuides, learnHref, type Guide } from '../lib/guides';
+interface Props { ctx: Resolved; guide: Guide }
+const { ctx, guide } = Astro.props;
+const { category: c, shelf: s, sub: x } = ctx;
+const g = guide.data;
+const { Content } = await render(guide);
+const name = (x ?? s)!.name;
+const shelfUrl = x ? href.sub(c, s!, x) : href.shelf(c, s!);
+const items = under(await getListings(), c, s, x).filter((e) => !e.data.fixture || import.meta.env.DEV);
+
+// Hear it in real tools: one demo each from the best-known tools here, official ones first.
+const videos = [...items]
+  .sort(byKnown)
+  .map((e) => ({ e, d: [...e.data.demos].sort((a, b) => Number(b.official) - Number(a.official)).find((d) => d.kind !== 'short') }))
+  .filter((v) => v.d)
+  .slice(0, 4)
+  .map(({ e, d }) => ({ ...d!, title: `${e.data.name.replace(/^\[|\]$/g, '')}: ${d!.title}`, kind: 'video' as const }));
+
+// Good first picks: beginner level, free ones first, then the best known.
+const free = (e: (typeof items)[number]) => e.data.price_model === 'free' || e.data.price_model === 'open-source' || e.data.price_usd === 0;
+const lvl = { beginner: 0, intermediate: 1, advanced: 2, expert: 3 } as const;
+const picks = [...items]
+  .filter((e) => lvl[e.data.difficulty] <= 1)
+  .sort((a, b) => lvl[a.data.difficulty] - lvl[b.data.difficulty] || Number(free(b)) - Number(free(a)) || byKnown(a, b))
+  .slice(0, 5);
+
+// Other guides: the sub-shelves of this shelf (on a shelf guide), else siblings, then the category's other shelves.
+const guides = await getGuides();
+const pathOfNode = (...p: string[]) => p.join('/');
+const related: { name: string; url: string; summary: string }[] = [];
+const add = (p: string, n: string) => { const o = guides.get(p); if (o && o !== guide && !related.some((r) => r.url === learnHref(p))) related.push({ name: n, url: learnHref(p), summary: o.data.summary }); };
+if (x) add(pathOfNode(c.slug, s!.slug), s!.name);
+for (const k of s!.sub_shelves) add(pathOfNode(c.slug, s!.slug, k.slug), k.name);
+for (const k of c.shelves) add(pathOfNode(c.slug, k.slug), k.name);
+const more = related.slice(0, 6);
+
+const yt = (f: { artist: string; song: string }) => `https://www.youtube.com/results?search_query=${encodeURIComponent(`${f.artist} ${f.song}`)}`;
+const toc = [
+  g.demos.length && ['try', 'Try it'],
+  ['basics', 'The basics'],
+  g.key_terms.length && ['terms', 'Key words'],
+  g.benefits.length && ['why', 'Why use it'],
+  g.famous.length && ['heard', "Where you've heard it"],
+  g.genres.length && ['genres', 'Genres'],
+  g.try_this.length && ['exercise', 'First exercise'],
+  videos.length && ['tools', 'Hear the tools'],
+  (picks.length || g.choosing.length) && ['start', 'Where to start'],
+  g.further.length && ['more', 'Go deeper'],
+].filter(Boolean) as [string, string][];
+const kindLabel: Record<string, string> = { article: 'READ', video: 'WATCH', course: 'COURSE', docs: 'DOCS', tool: 'TRY', book: 'BOOK' };
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: `${g.title}: a beginner's guide`, description: g.summary,
+  about: name, educationalLevel: 'Beginner', timeRequired: `PT${g.read_min}M`, publisher: { '@type': 'Organization', name: 'Fullspectra' },
+};
+---
+<Base title={`${g.title}: a beginner's guide · ${c.name}`} description={g.summary} ctx={ctx} jsonLd={jsonLd}>
+  <PageHead ctx={ctx} title={name} crumbsOnly />
+  <div class="guide" style={`--acc:${c.accent}`}>
+    <header class="hero">
+      <div class="kick mono">BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
+      <h1>{g.title}</h1>
+      <p class="lede">{g.summary}</p>
+      <div class="cta">
+        <a class="btn-main" href={shelfUrl}>Browse {items.length} {name.toLowerCase()} {items.length === 1 ? 'tool' : 'tools'} <span aria-hidden="true">→</span></a>
+        {g.demos.length > 0 && <a class="btn-ghost" href="#try">Play the sounds ▸</a>}
+      </div>
+      <nav class="toc" aria-label="On this page">
+        {toc.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+      </nav>
+    </header>
+
+    {g.demos.length > 0 && (
+      <section id="try" class="block">
+        <h2 class="h">Try it: hear it in your browser</h2>
+        <p class="note">Everything here is made live by your browser, no files. Headphones help.</p>
+        <div class="demos">
+          {g.demos.map((d) => <SoundDemo id={d.id} caption={d.caption} params={d.params} />)}
+        </div>
+      </section>
+    )}
+
+    <section id="basics" class="block article">
+      <Content />
+    </section>
+
+    {g.key_terms.length > 0 && (
+      <section id="terms" class="block">
+        <h2 class="h">Key words you'll see</h2>
+        <dl class="terms">
+          {g.key_terms.map((t) => <div class="term"><dt>{t.term}</dt><dd>{t.plain}</dd></div>)}
+        </dl>
+      </section>
+    )}
+
+    {g.benefits.length > 0 && (
+      <section id="why" class="block">
+        <h2 class="h">Why people use it</h2>
+        <div class="cards">
+          {g.benefits.map((b, i) => <div class="card-b"><span class="num mono">{String(i + 1).padStart(2, '0')}</span><h3>{b.title}</h3><p>{b.text}</p></div>)}
+        </div>
+      </section>
+    )}
+
+    {g.famous.length > 0 && (
+      <section id="heard" class="block">
+        <h2 class="h">Where you've heard it</h2>
+        <ol class="famous">
+          {g.famous.map((f) => (
+            <li>
+              <div class="f-top"><span class="song">{f.song}</span><span class="artist">{f.artist}{f.year && <span class="mono yr"> · {f.year}</span>}</span></div>
+              <p>{f.what}</p>
+              <div class="f-links mono"><a href={yt(f)} rel="nofollow noopener" target="_blank">LISTEN ON YOUTUBE ↗</a><a href={f.source} rel="nofollow noopener" target="_blank">SOURCE ↗</a></div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    {g.genres.length > 0 && (
+      <section id="genres" class="block">
+        <h2 class="h">Genres where it matters</h2>
+        <div class="genres">
+          {g.genres.map((x) => <div class="genre"><span class="gname">{x.name}</span><span class="ghow">{x.how}</span></div>)}
+        </div>
+      </section>
+    )}
+
+    {g.try_this.length > 0 && (
+      <section id="exercise" class="block">
+        <h2 class="h">Your first exercise</h2>
+        <ol class="steps">{g.try_this.map((t) => <li>{t}</li>)}</ol>
+      </section>
+    )}
+
+    {videos.length > 0 && (
+      <section id="tools" class="block">
+        <h2 class="h">Hear the tools on this shelf</h2>
+        <Demo demos={videos} />
+      </section>
+    )}
+
+    {(picks.length > 0 || g.choosing.length > 0) && (
+      <section id="start" class="block">
+        <h2 class="h">Where to start</h2>
+        {g.choosing.length > 0 && (
+          <div class="choose">
+            <div class="sec">WHAT TO LOOK FOR</div>
+            <ul>{g.choosing.map((t) => <li>{t}</li>)}</ul>
+          </div>
+        )}
+        {picks.length > 0 && (
+          <div class="picks">
+            <div class="sec">GOOD FIRST PICKS FROM THIS SHELF</div>
+            <div class="rows">{picks.map((p, i) => <ToolRow item={p} index={i} />)}</div>
+          </div>
+        )}
+        <a class="btn-main wide" href={shelfUrl}>See all {items.length} {items.length === 1 ? 'tool' : 'tools'} in {name} <span aria-hidden="true">→</span></a>
+      </section>
+    )}
+
+    {g.further.length > 0 && (
+      <section id="more" class="block">
+        <h2 class="h">Go deeper</h2>
+        <ul class="further">
+          {g.further.map((l) => (
+            <li><a href={l.url} rel="noopener" target="_blank"><span class="kind mono">{kindLabel[l.kind]}</span><span class="fl">{l.label} ↗</span>{l.note && <span class="fn">{l.note}</span>}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {more.length > 0 && (
+      <section class="block">
+        <h2 class="h">More guides</h2>
+        <div class="more">
+          {more.map((m) => <a class="kidtile" href={m.url}><span class="mn">{m.name}</span><span class="ms">{m.summary}</span></a>)}
+        </div>
+      </section>
+    )}
+  </div>
+</Base>
+
+<style>
+  .guide { max-width: 860px; }
+  .hero { padding: 6px 0 8px; }
+  .kick { font-size: 11px; letter-spacing: 1.5px; color: var(--acc); }
+  html[data-theme='light'] .kick, html[data-theme='light'] .num { color: color-mix(in oklab, var(--acc) 45%, #000); }
+  h1 { margin: 10px 0 0; font-weight: 200; font-size: 40px; letter-spacing: -.5px; line-height: 1.1; }
+  .lede { margin: 14px 0 0; font-size: 18px; line-height: 1.6; color: var(--text-2); max-width: 720px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn-main, .btn-ghost { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; }
+  .btn-main { color: #0C0F14; background: var(--grad-button); box-shadow: var(--shadow-btn); }
+  .btn-ghost { color: var(--text); box-shadow: inset 0 0 0 1px var(--border-4); }
+  .btn-ghost:hover { box-shadow: inset 0 0 0 1px var(--acc); }
+  .btn-main.wide { margin-top: 18px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--hair); }
+  .toc a { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; color: var(--text-2); text-decoration: none; background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .toc a:hover { color: var(--text-hi); box-shadow: inset 0 0 0 1px var(--acc); }
+  .block { margin-top: 52px; scroll-margin-top: 20px; }
+  .h { margin: 0 0 16px; font-size: 24px; font-weight: 300; letter-spacing: -.2px; }
+  .note { margin: -8px 0 16px; font-size: 13px; color: var(--text-3b); }
+  .demos { display: grid; gap: 16px; }
+
+  /* Article body (Markdown) */
+  .article :global(h2) { margin: 40px 0 12px; font-size: 24px; font-weight: 300; letter-spacing: -.2px; }
+  .article :global(h2:first-child) { margin-top: 0; }
+  .article :global(h3) { margin: 24px 0 8px; font-size: 17px; font-weight: 500; }
+  .article :global(p), .article :global(li) { font-size: 16px; line-height: 1.75; color: var(--text-strong); }
+  .article :global(p) { margin: 0 0 14px; }
+  .article :global(ul), .article :global(ol) { padding-left: 22px; margin: 0 0 16px; }
+  .article :global(li) { margin-bottom: 6px; }
+  .article :global(strong) { color: var(--text-hi); font-weight: 500; }
+  .article :global(a) { color: var(--text-hi); text-decoration-color: var(--acc); text-underline-offset: 3px; }
+  .article :global(code) { font-family: var(--mono); font-size: 13.5px; padding: 1px 5px; background: var(--chip-off); border-radius: 4px; }
+  .article :global(pre) { margin: 0 0 18px; padding: 16px 18px; overflow-x: auto; background: var(--field-1) !important; box-shadow: inset 0 0 0 1px var(--border-2); border-radius: 6px; }
+  .article :global(pre code) { padding: 0; background: none; font-size: 13px; line-height: 1.6; }
+  .article :global(table) { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; display: block; overflow-x: auto; }
+  .article :global(th), .article :global(td) { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.55; }
+  .article :global(th) { font-weight: 500; color: var(--text-hi); border-bottom-color: var(--border-4); }
+  .article :global(td) { color: var(--text-strong); }
+  .article :global(.g-fig) { margin: 26px 0; padding: 18px; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: var(--r-card); }
+  .article :global(.g-fig svg) { display: block; width: 100%; height: auto; font-family: var(--font); }
+  .article :global(.g-fig figcaption) { margin-top: 12px; font-size: 13px; line-height: 1.55; color: var(--text-3b); }
+  .article :global(svg .ink) { fill: var(--text); stroke: var(--text); }
+  .article :global(svg text.ink), .article :global(svg text.dim), .article :global(svg text.acc) { stroke: none; }
+  .article :global(svg .dim) { fill: var(--text-3b); stroke: var(--text-4); }
+  .article :global(svg .acc) { fill: var(--acc); stroke: var(--acc); }
+  .article :global(svg .acc-fill) { fill: color-mix(in srgb, var(--acc) 18%, transparent); stroke: none; }
+  .article :global(svg .panel) { fill: var(--field-2); stroke: var(--border-4); }
+  .article :global(svg [fill='none']) { fill: none !important; }
+  html[data-theme='light'] .article :global(svg .acc) { fill: color-mix(in oklab, var(--acc) 60%, #000); stroke: color-mix(in oklab, var(--acc) 60%, #000); }
+
+  .terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin: 0; }
+  .term { padding: 14px 16px; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: var(--r-tile); }
+  dt { font-size: 15px; font-weight: 500; color: var(--text-hi); }
+  dd { margin: 5px 0 0; font-size: 13.5px; line-height: 1.55; color: var(--text-2b); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .card-b { padding: 18px; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: var(--r-tile); }
+  .num { font-size: 11px; color: var(--acc); letter-spacing: 1px; }
+  .card-b h3 { margin: 8px 0 6px; font-size: 16px; font-weight: 500; }
+  .card-b p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text-2b); }
+  .famous { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .famous li { padding: 16px 18px; box-shadow: inset 0 0 0 1px var(--border-2); border-left: 3px solid var(--acc); background: var(--field-1); }
+  .f-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .song { font-size: 17px; color: var(--text-hi); }
+  .artist { font-size: 14px; color: var(--text-2); }
+  .yr { font-size: 12px; color: var(--text-3); }
+  .famous p { margin: 6px 0 8px; font-size: 14.5px; line-height: 1.6; color: var(--text-strong); }
+  .f-links { display: flex; gap: 16px; font-size: 11px; letter-spacing: 1px; }
+  .f-links a { color: var(--text-2b); text-decoration: none; }
+  .f-links a:hover { color: var(--text-hi); }
+  .genres { display: grid; gap: 1px; background: var(--hair); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .genre { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 13px 16px; background: var(--bg); }
+  .gname { font-size: 15px; color: var(--text-hi); }
+  .ghow { font-size: 14px; line-height: 1.6; color: var(--text-2b); }
+  .steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
+  .steps li { counter-increment: s; position: relative; padding: 12px 16px 12px 54px; font-size: 15px; line-height: 1.6; color: var(--text-strong); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .steps li::before { content: counter(s); position: absolute; left: 14px; top: 11px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-size: 12px; color: #0C0F14; background: var(--acc); }
+  .choose ul { margin: 8px 0 22px; padding-left: 20px; }
+  .choose li { font-size: 15px; line-height: 1.65; color: var(--text-strong); margin-bottom: 4px; }
+  .picks .rows { margin-top: 8px; }
+  .further { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .further a { display: grid; grid-template-columns: 74px 1fr; gap: 2px 12px; padding: 12px 14px; text-decoration: none; box-shadow: inset 0 0 0 1px var(--border-2); background: var(--field-1); }
+  .further a:hover { box-shadow: inset 0 0 0 1px var(--acc); }
+  .kind { grid-row: span 2; align-self: start; font-size: 10px; letter-spacing: 1.2px; color: var(--acc); padding-top: 3px; }
+  .fl { font-size: 15px; color: var(--text-hi); }
+  .fn { font-size: 13px; color: var(--text-3b); line-height: 1.5; }
+  .more { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .more .kidtile { display: block; }
+  .mn { display: block; font-size: 15px; }
+  .ms { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.5; color: var(--text-3); }
+  @media (max-width: 720px) {
+    h1 { font-size: 30px; }
+    .lede { font-size: 16px; }
+    .block { margin-top: 40px; }
+    .h, .article :global(h2) { font-size: 21px; }
+    .article :global(.g-fig) { padding: 10px; margin: 20px -4px; overflow-x: auto; }
+    .article :global(.g-fig svg) { min-width: 560px; }
+    .article :global(.g-fig figcaption) { position: sticky; left: 0; max-width: calc(100vw - 48px); }
+    .genre { grid-template-columns: 1fr; gap: 4px; }
+    .btn-main, .btn-ghost { flex: 1 1 auto; justify-content: center; }
+  }
+</style>

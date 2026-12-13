@@ -1,0 +1,173 @@
+---
+// One interactive sound demo on a guide page. The engine (src/scripts/sound/) loads when the box
+// comes near the screen; audio starts only when the visitor presses Play.
+interface Props { id: string; caption: string; params?: Record<string, string> }
+const { id, caption, params } = Astro.props;
+const TITLES: Record<string, string> = {
+  synth: 'A simple synth', wavetable: 'Wavetable morph', analog: 'Analog-style bassline', fm: 'FM synthesis', additive: 'Build a tone from harmonics',
+  pluck: 'A modelled string', modular: 'Patch a tiny modular', velocity: 'Soft to hard: velocity layers', vowel: 'A synthetic voice', sampler: 'Chop a sample',
+  granular: 'Granular cloud', freeze: 'Freeze and smear', 'drum-machine': 'Step sequencer', 'kick-synth': 'Synthesise a kick', layers: 'Layer a sound',
+  chaos: 'Controlled chaos', reverb: 'Reverb', delay: 'Delay', distortion: 'Distortion, with an oscilloscope', amp: 'Amp and cabinet', compressor: 'Compressor',
+  eq: 'EQ and filters, with the curve', modulation: 'Modulation effects', stereo: 'Pan and stereo width', autotune: 'Pitch correction', 'fx-chain': 'An effects chain',
+  lofi: 'Lo-fi', 'channel-strip': 'A channel strip', analyzer: 'Spectrum and meters', send: 'Sends and returns', stems: 'A song in four stems',
+  loudness: 'Louder is not better', editor: 'Edit a waveform', arp: 'Arpeggiator', chords: 'Chord progressions', tracker: 'A tracker pattern',
+  'tiny-daw': 'A tiny arrangement', looper: 'Build a loop', 'tone-grid': 'Tone grid', generative: 'Loops that never line up', 'live-code': 'Live code a beat',
+  'web-audio-code': 'Code that makes sound', 'ai-pipeline': 'How an AI music model works',
+};
+---
+<div class="sd" data-sound-demo={id} data-params={JSON.stringify(params ?? {})}>
+  <div class="sd-top">
+    <button type="button" class="sd-play" data-play aria-pressed="false">
+      <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" class="i-play"><path d="M3 1.5 L10.5 6 L3 10.5 Z" fill="currentColor" /></svg>
+      <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" class="i-stop"><rect x="2" y="2" width="8" height="8" fill="currentColor" /></svg>
+      <span data-label>Play</span>
+    </button>
+    <div>
+      <div class="sd-title">{TITLES[id] ?? id}</div>
+      <p class="sd-cap">{caption}</p>
+    </div>
+  </div>
+  <div class="sd-ui" data-ui><p class="sd-loading mono">LOADING CONTROLS…</p></div>
+</div>
+
+<script>
+  import { Demo } from '../scripts/sound/core';
+  import { ENGINES } from '../scripts/sound/registry';
+  const mount = async (el: HTMLElement) => {
+    if (el.dataset.mounted) return;
+    el.dataset.mounted = '1';
+    const id = el.dataset.soundDemo!;
+    const load = ENGINES[id];
+    const ui = el.querySelector<HTMLElement>('[data-ui]')!;
+    if (!load) { ui.textContent = ''; return; }
+    if (!('AudioContext' in window)) { ui.innerHTML = '<p class="sd-hint">This browser can’t make sound with Web Audio.</p>'; return; }
+    const factory = await load();
+    ui.textContent = '';
+    const d = new Demo(el);
+    d.engine = factory(d);
+  };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); mount(e.target as HTMLElement); } }), { rootMargin: '400px' });
+  document.querySelectorAll<HTMLElement>('[data-sound-demo]').forEach((el) => io.observe(el));
+</script>
+
+<style is:global>
+  .sd { padding: 18px 18px 16px; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: var(--r-card); }
+  .sd.on { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 60%, var(--border-2)); }
+  .sd-top { display: flex; gap: 16px; align-items: flex-start; }
+  .sd-play { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px 0 16px; border: 0; border-radius: 999px; cursor: pointer; font: 500 14px var(--font); color: #0C0F14; background: var(--acc); box-shadow: var(--shadow-btn); }
+  .sd-play .i-stop, .sd-play[aria-pressed='true'] .i-play { display: none; }
+  .sd-play[aria-pressed='true'] .i-stop { display: block; }
+  .sd-play:focus-visible { outline: 2px solid var(--text-hi); outline-offset: 2px; }
+  .sd-title { font-size: 16px; color: var(--text-hi); padding-top: 2px; }
+  .sd-cap { margin: 4px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-2b); }
+  .sd-ui { margin-top: 14px; display: grid; gap: 12px; }
+  .sd-loading { font-size: 10px; letter-spacing: 1.2px; color: var(--text-4); margin: 0; }
+  .sd-controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: flex-end; }
+  .sd-slider { display: grid; gap: 4px; flex: 1 1 180px; min-width: 160px; max-width: 320px; font-size: 12.5px; color: var(--text-2); }
+  .sd-sl-top { display: flex; justify-content: space-between; gap: 8px; }
+  .sd-val { font-family: var(--mono); font-size: 11.5px; color: var(--text-3b); white-space: nowrap; }
+  .sd-slider input, .sd-tvol { width: 100%; accent-color: var(--acc); height: 22px; margin: 0; cursor: pointer; }
+  .sd-choice { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; flex-basis: 100%; }
+  .sd-lab { font-size: 12.5px; color: var(--text-3b); margin-right: 4px; }
+  .sd-chip { height: 30px; padding: 0 12px; border: 0; border-radius: 999px; cursor: pointer; font: 400 13px var(--font); color: var(--text-2); background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-3); }
+  .sd-chip:hover { color: var(--text-hi); }
+  .sd-chip[aria-pressed='true'] { color: #0C0F14; background: var(--acc); box-shadow: none; }
+  .sd-chip:focus-visible, .sd-cell:focus-visible, .tg:focus-visible, .sd-pad:focus-visible, .k:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+  .sd-canvas { display: block; width: 100%; background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-1); border-radius: 4px; }
+  .sd-viz { display: grid; gap: 8px; }
+  .sd-hint { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--text-3b); }
+  .sd-hint.err { color: var(--flag); }
+  .sd-meter { display: grid; grid-template-columns: 120px 1fr 70px; align-items: center; gap: 10px; }
+  .sd-bar { height: 8px; background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: 4px; overflow: hidden; }
+  .sd-bar span { display: block; height: 100%; width: 0; background: var(--acc); transition: width 60ms linear; }
+  .sd-keys { display: flex; position: relative; height: 92px; user-select: none; touch-action: none; }
+  .sd-keys .k { border: 0; padding: 0; cursor: pointer; }
+  .sd-keys .w { flex: 1; height: 100%; background: #E9ECF2; box-shadow: inset -1px 0 0 #9AA3B5; border-radius: 0 0 4px 4px; }
+  .sd-keys .b { width: 5.5%; height: 58%; margin: 0 -2.75%; z-index: 1; background: #1A1F29; border-radius: 0 0 3px 3px; }
+  .sd-keys .k.down { background: var(--acc); }
+  .sd-harm { display: flex; gap: 4px; height: 120px; align-items: stretch; }
+  .sd-hbar { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font: 10px var(--mono); color: var(--text-4); min-width: 0; }
+  .sd-hbar input { writing-mode: vertical-lr; direction: rtl; flex: 1; width: 100%; accent-color: var(--acc); margin: 0; }
+  .sd-patch { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sd-cable { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 12px; border: 0; border-radius: 999px; cursor: pointer; font: 13px var(--font); color: var(--text-3b); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-3); }
+  .sd-cable .jack { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--text-4); }
+  .sd-cable .wire { width: 26px; height: 2px; background: var(--border-4); border-radius: 1px; }
+  .sd-cable.on { color: var(--text-hi); box-shadow: inset 0 0 0 1px var(--acc); }
+  .sd-cable.on .wire { background: var(--acc); height: 3px; }
+  .sd-cable.on .jack { background: var(--acc); box-shadow: none; }
+  .sd-vel { display: flex; gap: 6px; height: 64px; align-items: flex-end; }
+  .sd-vel span { flex: 1; background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-3); border-radius: 2px; transition: background 80ms; }
+  .sd-vel span.on { background: var(--acc); }
+  .sd-pads { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+  .sd-pad { height: 54px; border: 0; border-radius: 6px; cursor: pointer; font: 12px var(--mono); color: var(--text-2); background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-4); touch-action: manipulation; }
+  .sd-pad:active { background: var(--acc); color: #0C0F14; }
+  .sd-grid { display: grid; grid-template-columns: 70px repeat(16, 1fr); gap: 3px; align-items: center; }
+  .sd-glab { font-size: 11.5px; color: var(--text-3b); white-space: nowrap; overflow: hidden; }
+  .sd-cell { height: 24px; border: 0; padding: 0; border-radius: 3px; cursor: pointer; background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .sd-cell.beat { background: var(--btn-2); }
+  .sd-cell[aria-pressed='true'] { background: var(--acc); box-shadow: none; }
+  .sd-cell.now { box-shadow: inset 0 0 0 2px var(--text-hi); }
+  .sd-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .sd-stage { display: inline-flex; align-items: center; gap: 2px; }
+  .sd-mv { width: 24px; height: 30px; border: 0; background: none; color: var(--text-4); cursor: pointer; font-size: 13px; }
+  .sd-mv:hover { color: var(--text-hi); }
+  .sd-route { display: grid; grid-template-columns: auto auto 1fr; gap: 12px; align-items: center; font-size: 13px; color: var(--text-2); }
+  .rt-tracks { display: grid; gap: 4px; }
+  .rt-tracks span { padding: 4px 10px; background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-3); border-radius: 3px; }
+  .rt-arrow { font-family: var(--mono); font-size: 11px; color: var(--text-3b); }
+  .rt-bus { padding: 10px 14px; box-shadow: inset 0 0 0 1px var(--acc); border-radius: 4px; color: var(--text-hi); }
+  .rt-bus small { color: var(--text-3b); }
+  .sd-stems, .sd-daw { display: grid; gap: 6px; }
+  .sd-track { display: flex; align-items: center; gap: 8px; }
+  .sd-tname { width: 60px; font-size: 13px; color: var(--text-2); }
+  .sd-ms { width: 30px; padding: 0; }
+  .sd-tvol { width: 80px; flex: none; }
+  .sd-lane { position: relative; flex: 1; display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; height: 26px; }
+  .sd-lane span { background: var(--field-1); }
+  .sd-lane span.clip { background: color-mix(in srgb, var(--acc) 45%, var(--field-2)); border-radius: 2px; }
+  .sd-lane i { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--text-hi); left: 0; }
+  .sd-notes { font: 22px var(--mono); color: var(--acc); min-height: 30px; }
+  .sd-chords { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sd-chords span { min-width: 72px; padding: 10px 12px; text-align: center; background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-3); border-radius: 4px; }
+  .sd-chords span.on { box-shadow: inset 0 0 0 2px var(--acc); }
+  .sd-chords b { display: block; font-size: 18px; font-weight: 400; color: var(--text-hi); }
+  .sd-chords small { font: 11px var(--mono); color: var(--text-3b); }
+  .sd-tracker { max-height: 190px; overflow: auto; font: 12.5px/1.6 var(--mono); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: 4px; scroll-behavior: smooth; }
+  .tr-head, .tr-row { display: grid; grid-template-columns: 40px repeat(3, minmax(110px, 1fr)); gap: 10px; padding: 0 10px; white-space: pre; }
+  .tr-head { position: sticky; top: 0; background: var(--field-2); color: var(--text-3b); font-size: 10.5px; letter-spacing: 1px; padding-top: 4px; padding-bottom: 4px; }
+  .tr-row { color: var(--text-2); }
+  .tr-row.beat span:first-child { color: var(--acc); }
+  .tr-row.now { background: color-mix(in srgb, var(--acc) 25%, transparent); color: var(--text-hi); }
+  .sd-looper { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .lp-bar { flex-basis: 100%; height: 6px; background: var(--field-1); border-radius: 3px; overflow: hidden; }
+  .lp-bar i { display: block; height: 100%; width: 0; background: var(--acc); }
+  .sd-tgrid { display: grid; grid-template-columns: repeat(16, 1fr); gap: 3px; }
+  .tg { aspect-ratio: 1; border: 0; padding: 0; border-radius: 3px; cursor: pointer; background: var(--field-2); box-shadow: inset 0 0 0 1px var(--border-2); }
+  .tg[aria-pressed='true'] { background: var(--acc); }
+  .tg.now { box-shadow: inset 0 0 0 1px var(--text-3); }
+  .tg.now[aria-pressed='true'] { background: var(--text-hi); }
+  .sd-code textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; font: 16px var(--mono); color: var(--text-hi); background: var(--field-1); border: 0; box-shadow: inset 0 0 0 1px var(--acc); border-radius: 4px; resize: vertical; }
+  .sd-code { display: grid; gap: 6px; }
+  .sd-examples { display: flex; flex-wrap: wrap; gap: 6px; }
+  .sd-examples .sd-chip { font-family: var(--mono); font-size: 12px; }
+  .sd-pre { margin: 0; padding: 12px 14px; overflow-x: auto; font: 12.5px/1.6 var(--mono); color: var(--text-strong); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-2); border-radius: 4px; }
+  .sd-steps { display: grid; gap: 6px; }
+  .sd-steps .st { padding: 10px 14px; font-size: 14px; background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-2); color: var(--text-3b); }
+  .sd-steps .st b { font-weight: 400; }
+  .sd-steps .st.done { color: var(--text-2); }
+  .sd-steps .st.on { box-shadow: inset 0 0 0 1px var(--acc); color: var(--text-hi); }
+  .sd-steps .st p { margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-strong); }
+  html[data-theme='light'] .sd-keys .b { background: #2A3140; }
+  @media (max-width: 720px) {
+    .sd { padding: 14px 12px; }
+    .sd-top { flex-direction: column; gap: 10px; }
+    .sd-slider { max-width: none; flex-basis: 100%; }
+    .sd-grid { grid-template-columns: 52px repeat(16, 1fr); gap: 2px; }
+    .sd-cell { height: 20px; }
+    .sd-meter { grid-template-columns: 90px 1fr 62px; }
+    .sd-route { grid-template-columns: 1fr; }
+    .sd-pads { grid-template-columns: repeat(4, 1fr); }
+    .sd-track { flex-wrap: wrap; }
+    .sd-lane { flex-basis: 100%; }
+  }
+</style>

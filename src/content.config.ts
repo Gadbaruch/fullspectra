@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { bothCurrencies } from './lib/currency';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { validateListingPath } from './lib/taxonomy';
+import { validateListingPath, resolvePath } from './lib/taxonomy';
 import { INSTRUMENTS } from './lib/filter-core';
 
 /** Bump together with docs/listing-schema.md. */
@@ -216,4 +216,30 @@ const lists = defineCollection({
   }),
 });
 
-export const collections = { listings, developers, lists };
+/** Beginner's guides ("Learn" pages), one per shelf and sub-shelf: data/guides/<cat>--<shelf>[--<sub>].md.
+ *  Format and rules: docs/guide-format.md. Demo ids must exist in src/scripts/sound/registry.ts. */
+export const DEMO_IDS = ['synth', 'wavetable', 'analog', 'fm', 'additive', 'pluck', 'modular', 'velocity', 'vowel', 'sampler', 'granular', 'drum-machine', 'kick-synth', 'layers', 'chaos', 'reverb', 'delay', 'distortion', 'amp', 'compressor', 'eq', 'modulation', 'stereo', 'autotune', 'freeze', 'fx-chain', 'lofi', 'channel-strip', 'analyzer', 'send', 'stems', 'loudness', 'editor', 'arp', 'chords', 'tracker', 'tiny-daw', 'looper', 'tone-grid', 'generative', 'live-code', 'web-audio-code', 'ai-pipeline'] as const;
+const guides = defineCollection({
+  loader: glob({ base: './data/guides', pattern: '*.md' }),
+  schema: z
+    .object({
+      path: z.string(),
+      title: z.string().min(1),
+      summary: z.string().min(1).max(260),
+      read_min: z.number().int().min(1).max(40),
+      demos: z.array(z.object({ id: z.enum(DEMO_IDS), caption: z.string().min(1), params: z.record(z.string(), z.string()).optional() })).max(3).default([]),
+      key_terms: z.array(z.object({ term: z.string().min(1), plain: z.string().min(1) })).default([]),
+      benefits: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).default([]),
+      famous: z.array(z.object({ artist: z.string().min(1), song: z.string().min(1), year: z.coerce.string().optional(), what: z.string().min(1), source: z.url() })).default([]),
+      genres: z.array(z.object({ name: z.string().min(1), how: z.string().min(1) })).default([]),
+      try_this: z.array(z.string().min(1)).default([]),
+      choosing: z.array(z.string().min(1)).default([]),
+      further: z.array(z.object({ label: z.string().min(1), url: z.url(), kind: z.enum(['article', 'video', 'course', 'docs', 'tool', 'book']).default('article'), note: z.string().optional() })).default([]),
+    })
+    .superRefine((d, ctx) => {
+      const r = resolvePath(d.path);
+      if (!r || !r.shelf) ctx.addIssue({ code: 'custom', path: ['path'], message: `guide path "${d.path}" is not a shelf or sub-shelf in data/taxonomy.json` });
+    }),
+});
+
+export const collections = { listings, developers, lists, guides };
