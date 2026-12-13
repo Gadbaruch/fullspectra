@@ -11,6 +11,8 @@ import type { Resolved } from '../lib/taxonomy';
 import { href } from '../lib/taxonomy';
 import { getListings, under, byKnown } from '../lib/listings';
 import { getGuides, learnHref, type Guide } from '../lib/guides';
+import { nodeColor } from '../lib/node-color';
+import ShelfIcon from './ShelfIcon.astro';
 interface Props { ctx: Resolved; guide: Guide }
 const { ctx, guide } = Astro.props;
 const { category: c, shelf: s, sub: x } = ctx;
@@ -68,9 +70,9 @@ const jsonLd = {
 ---
 <Base title={`${g.title}: a beginner's guide · ${c.name}`} description={g.summary} ctx={ctx} jsonLd={jsonLd}>
   <PageHead ctx={ctx} title={name} crumbsOnly />
-  <div class="guide" style={`--acc:${c.accent}`}>
+  <div class="guide" style={`--acc:${nodeColor(c, s, x)}`}>
     <header class="hero">
-      <div class="kick mono">BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
+      <div class="kick mono"><span class="g-ico" aria-hidden="true"><ShelfIcon k={c.key} slug={(x ?? s)!.slug} size={18} /></span>BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
       <h1>{g.title}</h1>
       <p class="lede">{g.summary}</p>
       <div class="cta">
@@ -196,7 +198,8 @@ const jsonLd = {
 <style>
   .guide { max-width: 860px; }
   .hero { padding: 6px 0 8px; }
-  .kick { font-size: 11px; letter-spacing: 1.5px; color: var(--acc); }
+  .kick { font-size: 11px; letter-spacing: 1.5px; color: var(--acc); display: flex; align-items: center; gap: 10px; }
+  .g-ico { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: color-mix(in srgb, var(--acc) 14%, var(--p1)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 40%, transparent); }
   html[data-theme='light'] .kick, html[data-theme='light'] .num { color: color-mix(in oklab, var(--acc) 45%, #000); }
   h1 { margin: 10px 0 0; font-weight: 200; font-size: 40px; letter-spacing: -.5px; line-height: 1.1; }
   .lede { margin: 14px 0 0; font-size: 18px; line-height: 1.6; color: var(--text-2); max-width: 720px; }

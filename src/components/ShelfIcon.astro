@@ -1,5 +1,5 @@
 ---
-// One line icon per first-level shelf, drawn like CategoryIcon (20×20, 1.3 stroke, currentColor,
+// One line icon per category below the top level (and per subcategory), drawn like CategoryIcon (20×20, 1.3 stroke, currentColor,
 // tinted with the category's accent). Unknown slugs fall back to the category icon, so a new
 // shelf in taxonomy.json never renders without one.
 import type { CatKey } from '../lib/taxonomy';
@@ -58,6 +58,22 @@ const D: Record<string, string> = {
   'web-audio-libraries': '<circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10 H18 M3.2 6 H16.8 M3.2 14 H16.8"/>',
   'audio-analysis-libraries': '<path d="M2 10 H3.5 L5 6 L7 14 L9 8 L10.5 10"/><circle cx="13.5" cy="11.5" r="3.5"/><path d="M16 14 L18.5 16.5"/>',
   'ai-music-models': '<circle cx="4" cy="5" r="1.5"/><circle cx="4" cy="15" r="1.5"/><circle cx="10" cy="10" r="1.8" fill="currentColor"/><circle cx="16" cy="5" r="1.5"/><circle cx="16" cy="15" r="1.5"/><path d="M5.3 5.8 L8.4 9 M5.3 14.2 L8.4 11 M11.6 9 L14.7 5.8 M11.6 11 L14.7 14.2 M4 6.5 V13.5 M16 6.5 V13.5"/>',
+  // Subcategories
+  'wavetable': '<path d="M2 15 L5 6 L8 15" opacity=".45"/><path d="M6 15 C7.5 9, 9 6, 10.5 6 S12.5 15, 14 15"/><path d="M12 15 V6 H15 V15 H18" opacity=".7"/><path d="M2 17.5 H18"/>',
+  'analog-style': '<circle cx="10" cy="10" r="7.5"/><path d="M10 10 L14.5 5.5"/><path d="M4.5 15.5 L5.5 14.5 M15.5 15.5 L14.5 14.5 M2.5 10 H4 M16 10 H17.5 M10 2.5 V4"/><circle cx="10" cy="10" r="1.2" fill="currentColor"/>',
+  'fm-additive': '<path d="M2 10 C3 5, 4 5, 5 10 S7 15, 8 10"/><path d="M8 10 C8.5 7, 9 7, 9.5 10 S10.5 13, 11 10 S12 7, 12.5 10 S13.5 13, 14 10 S15 7, 15.5 10 S16.5 13, 17 10"/><path d="M2 17 H18" opacity=".5"/>',
+  'physical-modelling': '<path d="M3 4 V16 M17 4 V16"/><path d="M3 10 C6 5, 8 5, 10 10 S14 15, 17 10"/><path d="M3 10 C6 15, 8 15, 10 10 S14 5, 17 10" opacity=".45"/>',
+  'modular-synths': '<rect x="2.5" y="3" width="6" height="14" rx="1"/><rect x="11.5" y="3" width="6" height="14" rx="1"/><circle cx="5.5" cy="7" r="1.2"/><circle cx="14.5" cy="13" r="1.2"/><path d="M5.5 8.2 C5.5 13, 9 15, 13.3 13.4"/>',
+  'keys': '<rect x="2.5" y="4" width="15" height="12" rx="1.5"/><path d="M6.25 4 V16 M10 4 V16 M13.75 4 V16"/><path d="M5 4 V10.5 H7.5 V4 M8.75 4 V10.5 H11.25 V4 M12.5 4 V10.5 H15 V4" fill="currentColor"/>',
+  'strings': '<path d="M14 2.5 L17.5 6"/><path d="M15.7 4.2 L8.5 11.4"/><path d="M8.5 11.4 C10 13, 9.5 15.5, 7.5 16.8 C5.5 18, 3 17, 2.6 15.2 C2.2 13.4, 3.8 12.5, 4.6 11.4 C5.6 10, 7 10, 8.5 11.4 Z"/><circle cx="6.2" cy="14" r="1.1"/>',
+  'winds': '<path d="M2.5 13.5 L15 6.5 C16.5 5.7, 18 7.2, 17.2 8.4 L5 15.5 C3.5 16.2, 1.8 14.5, 2.5 13.5 Z"/><circle cx="8" cy="11" r=".8" fill="currentColor"/><circle cx="10.6" cy="9.5" r=".8" fill="currentColor"/><circle cx="13.2" cy="8" r=".8" fill="currentColor"/>',
+  'percussion': '<path d="M5 3 H15 L13.5 17 H6.5 Z"/><path d="M5 3 C5 4.5, 15 4.5, 15 3"/><path d="M6 8 L14.5 13 M14 8 L5.5 13" opacity=".5"/>',
+  'voices': '<path d="M3 4.5 H17 A1.5 1.5 0 0 1 18.5 6 V12 A1.5 1.5 0 0 1 17 13.5 H9 L5.5 16.5 V13.5 H3 A1.5 1.5 0 0 1 1.5 12 V6 A1.5 1.5 0 0 1 3 4.5 Z"/><path d="M5 9 H6 M7.5 7.5 V10.5 M10 6.5 V11.5 M12.5 7.5 V10.5 M14.5 9 H15"/>',
+  'samplers': '<rect x="2.5" y="2.5" width="15" height="15" rx="2"/><path d="M5 6.5 H6 M7 5 V8 M8.5 4 V9 M10 5.5 V7.5 M11.5 6.5 H15" /><rect x="5" y="11" width="3" height="3.5" rx=".6"/><rect x="8.5" y="11" width="3" height="3.5" rx=".6" fill="currentColor"/><rect x="12" y="11" width="3" height="3.5" rx=".6"/>',
+  'granular': '<circle cx="4" cy="10" r="1.4" fill="currentColor"/><circle cx="7.5" cy="6.5" r="1"/><circle cx="7.5" cy="13" r="1.2" fill="currentColor"/><circle cx="11" cy="9.5" r=".8"/><circle cx="11.5" cy="15" r=".9"/><circle cx="11" cy="4" r="1.1" fill="currentColor"/><circle cx="14.5" cy="7" r=".7"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="17.5" cy="9" r=".6"/>',
+  'drum-kits': '<ellipse cx="7" cy="12" rx="4.5" ry="1.6"/><path d="M2.5 12 V15.5 C2.5 16.6, 11.5 16.6, 11.5 15.5 V12"/><path d="M12.5 6 H18.5 M15.5 6 V17"/><ellipse cx="15.5" cy="6" rx="3" ry=".9"/><path d="M4 3 L7 9.5"/>',
+  'drum-samplers': '<path d="M2.5 5 H3.5 M5 3 V7 M6.5 2 V8 M8 3.5 V6.5 M9.5 5 H17.5"/><rect x="2.5" y="10" width="4" height="7" rx=".8" fill="currentColor"/><rect x="8" y="10" width="4" height="7" rx=".8"/><rect x="13.5" y="10" width="4" height="7" rx=".8"/>',
+  'drum-synths': '<path d="M2 10 C3 3, 4 3, 5 10 C5.6 14, 6.4 14, 7 10 C7.4 7.5, 7.8 7.5, 8.2 10 C8.5 11.5, 8.8 11.5, 9.1 10 H18"/><path d="M11 6 H17 M11 14 H17" opacity=".45"/>',
 };
 const d = D[slug];
 ---

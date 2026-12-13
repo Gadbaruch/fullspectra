@@ -25,7 +25,7 @@ const tiles = s.sub_shelves.map((x) => ({ x, n: under(all, c, s, x).length })).f
 ---
 <Base title={`${s.name} · ${c.name}`} description={metaDesc} ctx={ctx}>
   <PageHead ctx={ctx} title={s.name} intro={intro} />
-  {guide && <LearnBanner guide={guide} accent={c.accent} name={s.name} />}
+  {guide && <LearnBanner guide={guide} ctx={ctx} />}
   {tiles.length > 0 && (
     <div class="grid-tiles">
       {tiles.map(({ x, n }) => <SubShelfTile url={href.sub(c, s, x)} name={x.name} desc={x.description} count={countLabel(n)} />)}

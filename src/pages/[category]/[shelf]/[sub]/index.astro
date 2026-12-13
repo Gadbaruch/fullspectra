@@ -21,6 +21,6 @@ const metaDesc = `${n} ${n === 1 ? 'tool' : 'tools'}${free ? ` (${free} free)` :
 ---
 <Base title={`${x.name} · ${s.name}`} description={metaDesc} ctx={ctx}>
   <PageHead ctx={ctx} title={x.name} intro={intro} />
-  {guide && <LearnBanner guide={guide} accent={c.accent} name={x.name} />}
+  {guide && <LearnBanner guide={guide} ctx={ctx} />}
   <ShelfList items={under(all, c, s, x)} category={c} />
 </Base>
