@@ -9207,11 +9207,12 @@
    "name": "Keyspike",
    "developer": "Kohina Audio",
    "url": "https://kohina.audio/keyspike/",
-   "why": "first release covered by BPB 2026-12-10: free multiband drum gate/envelope shaper (Win/Mac)",
+   "why": "first release covered by BPB 2026-12-10: free multiband drum gate/envelope shaper (Win/Mac); also Gearnews free plugins of the week 2026-12-13",
    "sources": [
-    "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/"
+    "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
+    "https://www.gearnews.com/keyspike-free-plugins/"
    ],
-   "score": 4,
+   "score": 5,
    "status": "queued",
    "added": "2026-12-10"
   },
@@ -9219,11 +9220,12 @@
    "name": "D'Orchestra",
    "developer": "Fangtooth Instruments",
    "url": "https://www.fangtoothinstruments.com/dorchestra",
-   "why": "first release covered by BPB 2026-12-10: free sampled Crumar Performer string machine, standalone plugin (no Kontakt)",
+   "why": "first release covered by BPB 2026-12-10: free sampled Crumar Performer string machine, standalone plugin (no Kontakt); also Synthtopia 2026-12-12",
    "sources": [
-    "https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/"
+    "https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/",
+    "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/"
    ],
-   "score": 4,
+   "score": 5,
    "status": "queued",
    "added": "2026-12-10"
   },
@@ -9781,6 +9783,44 @@
    "score": 12,
    "status": "queued",
    "added": "2026-12-11"
+  },
+  {
+   "name": "EarPark",
+   "developer": "Audified",
+   "url": "",
+   "why": "new listening-fatigue / break-timer utility plugin covered by Sound on Sound 2026-12-13",
+   "sources": [
+    "https://www.soundonsound.com/news/earpark-audified"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-13"
+  },
+  {
+   "name": "FUNDUS",
+   "developer": "Grosserd",
+   "url": "https://shop.grosserd.com/l/fundus",
+   "why": "new: 12 software synths for the TrimUI Brick / Brick Pro handheld ($6), covered by Synthtopia 2026-12-12; platform is a handheld game console, check the Runs on values",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/12/fundus-brings-12-retro-synths-to-the-trimui-brick-brick-pro/",
+    "https://shop.grosserd.com/l/fundus"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Relic",
+   "developer": "RiverFlux Audio",
+   "url": "https://shop.riverfluxaudio.com/l/Relic",
+   "why": "free collection of 22 effects sold as one product (v0.5.5 adds RF-37 tape and RF-3A leveller), covered by BPB 2026-12-13; one download, not a commercial bundle of separately sold plugins",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
+    "https://shop.riverfluxaudio.com/l/Relic"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-13"
   }
  ]
 }
