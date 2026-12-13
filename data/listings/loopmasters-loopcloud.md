@@ -8,7 +8,7 @@ category: utilities/sample-management
 platforms: [macOS, Windows, iOS, Android]
 platforms_note: "Desktop app for macOS and Windows that links to your DAW through the SYNC + SOUNDS plug-in · DRUM, PLAY and the new Listen plug-ins (VST, VST3, AU) · iOS and Android apps for browsing sounds and Inspire sessions away from the computer · install on up to 3 machines (Studio plan)"
 formats: [Standalone, VST3, AU]
-price_usd: 0
+price_usd: 10.95
 price_model: subscription
 price_note: "Subscription: Artist $10.95/mo, Studio $16.95/mo, Professional $24.95/mo; annual $109.95 / $169.95 / $249.95 · 14-day free trial (90 days through a DJ Mag offer at the time of writing) · monthly points let you download and keep sounds; your own library can be organised too"
 difficulty: beginner

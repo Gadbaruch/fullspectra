@@ -7,7 +7,7 @@ category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 12+ (Apple Silicon native) · Windows 10+ · Also VST2 · 64-bit only · needs internet to log in and download kits (offline up to 30 days) · Safari or Edge must be installed for the interface"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 0
+price_usd: 12.99
 price_model: subscription
 price_note: "Subscription only: Arcade $12.99/mo (7-day trial for new customers) · Output One $14.99/mo or $119.99/yr adds Co-Producer, Creator, Portal, Thermal and Movement (output.com, 7 Dec 2026) · music made while subscribed stays yours, royalty-free"
 difficulty: beginner

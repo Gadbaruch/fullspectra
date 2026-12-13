@@ -7,7 +7,7 @@ category: workstations/new-experimental
 platforms: [macOS, Windows]
 platforms_note: "macOS 11.6+ (Apple Silicon native) · Windows 10 / 11 · 8 GB RAM minimum · standalone app only: no third-party plugins (not even Output's own) · exports stems to any DAW · share link to a song page"
 formats: [Standalone]
-price_usd: 0
+price_usd: 9.99
 price_model: subscription
 price_note: "Subscription: Creator $9.99/mo (7-day trial; 'plans start at $8.33/mo' billed yearly) · included in Output One ($14.99/mo or $119.99/yr) and in Yamaha Creator Pass plans (output.com, 7 Dec 2026)"
 difficulty: beginner

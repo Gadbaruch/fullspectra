@@ -27,3 +27,4 @@ For data/listings/output-creator.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).

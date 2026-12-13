@@ -8,7 +8,9 @@ category: workstations/trackers
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows 8+, macOS 14+, Linux (glibc 2.34+) · hosts AU, LADSPA, LV2, VST and VST3 plug-ins · built-in Pure Data support"
 formats: [Standalone]
-price_usd: 0
+prices:
+  - { label: "Monthly", eur: 3 }
+  - { label: "Yearly", eur: 20 }
 price_model: subscription
 price_note: "Free demo · subscription for downloads and upgrades from €3/month or €20/year; versions you download stay yours (\"not rental software\") · source code on GitHub (GPL-2.0)"
 difficulty: advanced

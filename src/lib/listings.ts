@@ -206,8 +206,8 @@ export function priceLabel(d: Listing['data'], cur: Currency = 'USD') {
 
 /** Costs nothing: free, open source or pay what you want. */
 export const isFree = (d: Listing['data']) => d.price_usd === 0 && ['free', 'open-source', 'donation'].includes(d.price_model);
-/** Free, or with a free version to keep using. Subscriptions are left out: at $0 they're mostly just a trial. */
-export const hasFreeVersion = (d: Listing['data']) => isFree(d) || (d.price_usd === 0 && d.price_model === 'freemium');
+/** Free, or with a free version to keep using. A subscription at $0 has a free tier (schema rule since 13 Dec 2026: trial-only subscriptions carry their cheapest plan's price). */
+export const hasFreeVersion = (d: Listing['data']) => isFree(d) || (d.price_usd === 0 && (d.price_model === 'freemium' || d.price_model === 'subscription'));
 
 /** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */
 export function summaryOf(e: Listing): string {

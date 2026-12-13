@@ -7,7 +7,7 @@ category: utilities/sample-management
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (13+ recommended; Apple Silicon native) · Windows 10+ (display scaling 100%) · 64-bit only · needs a constant internet connection · goes on the master bus · Safari or Edge must be installed"
 formats: [VST3, AU, AAX]
-price_usd: 0
+price_usd: 9.99
 price_model: subscription
 price_note: "Subscription only: Co-Producer $9.99/mo (7-day trial for new customers) · Output One $14.99/mo or $119.99/yr adds Arcade, Creator, Portal, Thermal and Movement (output.com, 7 Dec 2026) · no credits; samples royalty-free"
 difficulty: beginner

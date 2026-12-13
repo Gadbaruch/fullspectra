@@ -108,7 +108,7 @@ What changed:
   - `category` → taxonomy slug path, e.g. `workstations/live-looping`, `instruments/synths/wavetable` (slugs in `data/taxonomy.json`). Must be filed at the deepest level that exists.
   - `platforms` → only `macOS, Windows, Linux, iOS, Android, Web, VR` (iPadOS counts as iOS). Details go in `platforms_note`.
   - `formats` → only `VST3, AU, AAX, CLAP, AUv3, LV2, Standalone, Library` (`Library` for Code items).
-  - `price` → `price_usd` (number: what it costs to start using it; freemium/subscription = 0), `price_model` (free · paid · freemium · subscription · donation · open-source), `price_note` (shown text). Optional `price_eur`: the developer's official euro list price (added 2026-12-07; no backfill needed, the site estimates euros as "≈€" when it's missing). Both are list prices, never sale prices.
+  - `price` → `price_usd` (number: what it costs to start using it; freemium = 0; subscription = 0 only with a free tier you can keep using, otherwise the cheapest plan's monthly list price — see the v14 addendum of 13 Dec 2026), `price_model` (free · paid · freemium · subscription · donation · open-source), `price_note` (shown text). Optional `price_eur`: the developer's official euro list price (added 2026-12-07; no backfill needed, the site estimates euros as "≈€" when it's missing). Both are list prices, never sale prices.
   - `difficulty` → `difficulty` (enum) + `difficulty_reason`.
   - `first_release` / `last_update` → `"YYYY"` or `"YYYY-MM"` strings, with optional `first_release_confidence` / `last_update_note`.
   - `keywords` → list of `{k, why}` (the "Why these keywords" text moves here).
@@ -295,6 +295,11 @@ What changed:
 
 Backfill steps for v13 → v14:
 1. `npm run tidy` (mechanical; done for every listing on 10 Dec 2026, which also set up the defaults for 91 developers with `--developers`). Listings below v13 got the layout too but keep their version until their own steps are done.
+
+### v14 addendum — 2026-12-13 — subscription prices (no version bump)
+What changed (Gad: "fix the wrong subscription price labels"):
+- A **subscription** listing gets `price_usd: 0` only when it has a free tier you can keep using (Jambl, Rocksmith+, AudioMaster). A free **trial** doesn't count: give the cheapest plan's monthly list price (or `prices` rows per plan). The site shows $0 subscriptions as "Free + subscription" and puts them on /free/, so a trial at $0 tells visitors it's free when it isn't.
+- Backfill: done on 13 Dec 2026 for all 20 subscription listings (judgement, from each `price_note`). Fixed: Output Arcade ($12.99), Output Co-Producer ($9.99), Output Creator ($9.99), Loopcloud ($10.95), Radium (€3/month, €20/year rows). No listing needs re-backfilling.
 
 ## Template for new entries
 ```
