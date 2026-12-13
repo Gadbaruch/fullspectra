@@ -1,5 +1,5 @@
 // Each category and subcategory gets its own colour, kept in its top-level family: the hue is spread
-// across a window around the family accent (shelves ±45°, subcategories ±18° around their parent),
+// across a window around the family accent (categories ±26°, subcategories ±9° around their parent, so no colour crosses into a neighbouring family),
 // with the accent's saturation and lightness. Deterministic from the taxonomy order.
 import type { Category, Shelf, SubShelf } from './taxonomy';
 
@@ -22,12 +22,12 @@ export function nodeColor(c: Category, s?: Shelf | null, x?: SubShelf | null): s
   if (!s) return c.accent;
   const [h, sat, l] = hexToHsl(c.accent);
   const si = c.shelves.findIndex((k) => k.slug === s.slug);
-  let hue = h + spread(si, c.shelves.length, 45);
+  let hue = h + spread(si, c.shelves.length, 26);
   let light = l + (si % 2 ? -4 : 3);
   if (x) {
     const xi = s.sub_shelves.findIndex((k) => k.slug === x.slug);
-    hue += spread(xi, s.sub_shelves.length, 18);
+    hue += spread(xi, s.sub_shelves.length, 9);
     light += xi % 2 ? -3 : 2;
   }
-  return hslToHex((hue + 360) % 360, Math.min(100, sat), Math.max(55, Math.min(85, light)));
+  return hslToHex((hue + 360) % 360, Math.min(100, sat), Math.max(58, Math.min(80, light)));
 }
