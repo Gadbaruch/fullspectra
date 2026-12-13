@@ -35,6 +35,34 @@ benefits:
   - title: Life in sustained notes
     text: Slight drift and detune keep pads and chords from sounding static.
 famous:
+  - artist: Synthwave
+    song: Steady 1980s synth basses
+    year: 2010s
+    what: >-
+      Synthwave recreates the sound of 1980s film and pop music with classic analog synths such as the Roland Jupiter-8 and Juno-106. Roland lists steady, repeating basslines, pads and many arpeggios as its typical parts, and names The Midnight and Carpenter Brut as pioneers. Listen for a pulsing bass that repeats under a bright, wide synth chord.
+    source: https://articles.roland.com/synthwave-essentials-for-the-jupiter-xm/
+    search: synthwave bassline synth example
+  - artist: Acid house
+    song: The squelchy TB-303 line
+    year: late 1980s
+    what: >-
+      The Roland TB-303 is a small bass synth whose resonant filter makes a squelchy, liquid sound when you turn its knobs while it plays. Phuture's "Acid Tracks" (1987) is often called the first acid house track, and the sound spread worldwide. Listen for a looping bass that squeals and bubbles as the filter moves.
+    source: https://en.wikipedia.org/wiki/Roland_TB-303
+    search: tb-303 acid house squelch examples
+  - artist: Synthwave
+    song: Steady 1980s synth basses
+    year: 2010s
+    what: >-
+      Synthwave looks back to the 1980s, using the sound of classic analog synths such as the Roland Jupiter-8 and Juno-106. Roland lists steady, repeating basslines, pads and many arpeggios as its typical parts, and names The Midnight and Carpenter Brut as pioneers. Listen for a pulsing bass that repeats under a bright, wide synth chord.
+    source: https://articles.roland.com/synthwave-essentials-for-the-jupiter-xm/
+    search: synthwave bassline synth example
+  - artist: Acid house
+    song: The squelchy TB-303 line
+    year: late 1980s
+    what: >-
+      The Roland TB-303 is a small bass synth whose resonant filter makes a squelchy, liquid sound when you turn its knobs while it plays. Phuture's "Acid Tracks" (1987) is often called the first acid house track, and the sound spread worldwide. Listen for a looping bass that squeals and bubbles as the filter moves.
+    source: https://en.wikipedia.org/wiki/Roland_TB-303
+    search: tb-303 acid house squelch examples
   - artist: Parliament
     song: Flash Light
     year: 1978

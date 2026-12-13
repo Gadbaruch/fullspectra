@@ -37,6 +37,34 @@ benefits:
   - title: Endless sound design
     text: Samplers and synths turn any sound into a drum, and any drum into something new.
 famous:
+  - artist: Early hip hop
+    song: The looped funk break
+    year: 1970s
+    what: >-
+      DJ Kool Herc played the same record on two turntables and switched between them to repeat the drum break, the short part where only the drums play. Hip hop DJs built the rhythm of their music on these breaks, from records like "Funky Drummer", "Apache" and "Think (About It)". Listen for a live, slightly loose funk drum pattern that keeps coming round.
+    source: https://en.wikipedia.org/wiki/Breakbeat
+    search: famous drum breaks hip hop funky drummer apache think
+  - artist: 1980s pop and rock
+    song: Gated reverb drums
+    year: 1980s
+    what: >-
+      Gated reverb adds a big reverb to the drums, then a gate cuts the tail off sharply. The result is a huge snare that stops dead, and it became a defining sound of 1980s pop. Phil Collins's "In the Air Tonight" is the best-known example. Listen for a drum hit that sounds like it is in a giant hall but ends abruptly.
+    source: https://en.wikipedia.org/wiki/Gated_reverb
+    search: gated reverb drums 80s examples
+  - artist: Early hip hop
+    song: The looped funk break
+    year: 1970s
+    what: >-
+      DJ Kool Herc played the same record on two turntables and switched between them to repeat the drum break, the short part where only the drums play. Hip hop DJs built the rhythm of their music on these breaks, from records like "Funky Drummer", "Apache" and "Think (About It)". Listen for a live, slightly loose funk drum pattern that keeps coming round.
+    source: https://en.wikipedia.org/wiki/Breakbeat
+    search: famous drum breaks hip hop funky drummer apache think
+  - artist: 1980s pop and rock
+    song: Gated reverb drums
+    year: 1980s
+    what: >-
+      Gated reverb adds a big reverb to the drums, then a gate cuts the tail off sharply. The result is a huge snare that stops dead, and it became a defining sound of 1980s pop. Phil Collins's "In the Air Tonight" is the best-known example. Listen for a drum hit that sounds like it is in a giant hall but ends abruptly.
+    source: https://en.wikipedia.org/wiki/Gated_reverb
+    search: gated reverb drums 80s examples
   - artist: The Winstons
     song: Amen, Brother
     year: 1969

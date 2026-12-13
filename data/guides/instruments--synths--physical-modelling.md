@@ -31,6 +31,12 @@ benefits:
   - title: Light on disk space
     text: A model is a recipe, not a library of recordings, so it needs very little storage.
 famous:
+  - artist: Kiasmos
+    song: II
+    year: 2024
+    what: >-
+      The duo mix minimal techno and ambient. Ólafur Arnalds says a hardware physical-modelling synth, the Nonlinear Labs C15, "found its way into several songs" on this second album. He adds that it took about a week of exploring before it sounded the way he wanted.
+    source: https://www.musicradar.com/news/kiasmos-interview
   - artist: David A. Jaffe
     song: May All Your Children Be Acrobats
     year: 1981

@@ -44,6 +44,13 @@ benefits:
     text: >-
       A lo-fi intro or breakdown makes the full-quality section after it feel bigger.
 famous:
+  - artist: Lo-fi hip hop
+    song: Dusty, hissy beats
+    year: 2010s to now
+    what: >-
+      Lo-fi hip hop is slow, relaxed beats with the imperfections left in on purpose: fuzzy, distorted sound and fake vinyl hiss. Nujabes and J Dilla are named as key influences, and 24-hour YouTube streams like Lofi Girl made it hugely popular. Listen for crackle and hiss under soft jazz chords.
+    source: https://en.wikipedia.org/wiki/Lo-fi_hip_hop
+    search: lofi hip hop radio beats to relax study to
   - artist: Portishead
     song: Dummy (album)
     year: 1994

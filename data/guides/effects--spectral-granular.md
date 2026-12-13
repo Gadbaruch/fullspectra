@@ -47,6 +47,19 @@ benefits:
     text: >-
       The same frequency-by-frequency approach is used to remove clicks, crackle, hum and noise.
 famous:
+  - artist: Early 1990s darkcore and jungle
+    song: The time-stretched vocal
+    year: 1993 on
+    what: >-
+      Early time-stretching changed a sound's length without changing its pitch, and pushed hard it left a grainy, ringing texture. MusicRadar points to the vocal on 4hero's 1993 EP "Journey From the Light" as the hallmark sound of early time-stretching, and to the stretched vocal on Double 99's "RipGroove" (1997). Listen for voices that sound gritty and slightly robotic.
+    source: https://musicradar.com/news/time-stretch-tracks
+    search: 4hero Journey From the Light time stretch
+  - artist: Fatboy Slim
+    song: The Rockafeller Skank
+    year: 1998
+    what: >-
+      Near the end, for over a minute, the whole track is time-stretched more and more until it grinds to a halt. Then the final chorus comes back.
+    source: https://musicradar.com/news/time-stretch-tracks
   - artist: Iannis Xenakis
     song: Analogique A-B
     year: 1959

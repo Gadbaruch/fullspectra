@@ -31,6 +31,19 @@ benefits:
   - title: An instrument that grows
     text: Add modules as you learn. Software modular lets you try thousands of modules before buying any hardware.
 famous:
+  - artist: West Coast experimental music
+    song: The Buchla sound
+    year: 1960s on
+    what: >-
+      Don Buchla's modular instruments shape sound mostly inside the oscillators, with frequency modulation, amplitude modulation and waveshaping, rather than mainly with a filter as Moog systems do. Early ones had touch plates in place of a keyboard. Morton Subotnick and Buffy Sainte-Marie both made 1960s albums with them.
+    source: https://en.wikipedia.org/wiki/Buchla_Electronic_Musical_Instruments
+    search: Buchla west coast synthesis
+  - artist: Kaitlyn Aurelia Smith
+    song: Euclid
+    year: 2015
+    what: >-
+      Like her 2014 album Tides, it was made only on a Buchla Music Easel, the instrument at the heart of all her live and studio work. A good way to hear what a single West Coast instrument can do on its own.
+    source: https://www.soundonsound.com/people/kaitlyn-aurelia-smith
   - artist: Morton Subotnick
     song: Silver Apples of the Moon
     year: 1967

@@ -41,6 +41,13 @@ benefits:
     text: >-
       A preset stores every effect and its order together, so a sound can be reused across songs.
 famous:
+  - artist: 1980s rock and pop guitarists
+    song: The rack rig
+    year: 1980s
+    what: >-
+      Many touring guitarists swapped pedals on the floor for racks of effects switched from one foot controller, with presets that gave instant access to any sound. Premier Guitar names Eddie Van Halen, Steve Vai, Steve Lukather and Andy Summers, and bands like Def Leppard, Journey and Toto, among users of Bob Bradshaw's rack systems. Listen for guitar parts that jump between very different sounds within one song.
+    source: https://www.premierguitar.com/gear/builder-profile-bob-bradshaw
+    search: 80s guitar rack rig
   - artist: Radiohead
     song: Everything in Its Right Place
     year: 2000

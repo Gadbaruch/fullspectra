@@ -37,6 +37,20 @@ benefits:
   - title: Becomes a sound of its own
     text: Very long, frozen or reversed reverbs turn a short note into a pad, a swell or a whole texture.
 famous:
+  - artist: Shoegaze
+    song: The wall of sound
+    year: late 1980s to now
+    what: >-
+      Shoegaze guitarists stack effects pedals, including reverb and delay, until guitars and vocals melt into a dense wash. The name comes from players looking down at their pedals on stage. My Bloody Valentine's Loveless (1991) is the album most often named as the peak of the style.
+    source: https://en.wikipedia.org/wiki/Shoegaze
+    search: my bloody valentine loveless shoegaze
+  - artist: Surf rock
+    song: Spring reverb twang
+    year: early 1960s
+    what: >-
+      Surf guitar runs through a "wet" spring reverb, first as a separate Fender unit and then built into Fender amps. Dick Dale's records made the sound famous. Listen for the splashy, "drippy" echo on every picked note.
+    source: https://en.wikipedia.org/wiki/Surf_music
+    search: dick dale misirlou surf guitar reverb
   - artist: The Harmonicats
     song: "Peg o' My Heart"
     year: 1947

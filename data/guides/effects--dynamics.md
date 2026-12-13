@@ -36,6 +36,20 @@ benefits:
   - title: Controls the loudest peaks
     text: A limiter stops sudden peaks from clipping, so a track can be louder overall without distorting.
 famous:
+  - artist: French house
+    song: The pump
+    year: 1990s to now
+    what: >-
+      In French house the kick drum leads. A compressor set to extreme settings pushes the rest of the track down every time the kick hits, so the music breathes in and out with the beat. Ableton notes that Daft Punk's albums Homework and Discovery got their pump from a cheap Alesis 3630 compressor, and that the style led to pop hits like Eric Prydz's "Call On Me".
+    source: https://www.ableton.com/en/blog/sidechain-compression-part-1/
+    search: daft punk homework sidechain pumping
+  - artist: Electronic dance music
+    song: Sidechain on the bass
+    year: 2000s to now
+    what: >-
+      In dance music the bassline is often sidechained to the kick drum. Each kick briefly lowers the bass, so the two don't clash and the track gets a pulsing, rhythmic feel. Listen for bass and pads that swell back up between kicks.
+    source: https://en.wikipedia.org/wiki/Dynamic_range_compression
+    search: edm sidechain pumping bass example
   - artist: The Beatles
     song: Tomorrow Never Knows
     year: 1966

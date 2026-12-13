@@ -37,6 +37,13 @@ benefits:
   - title: Glue and control
     text: Saturation gently squashes peaks, so a drum bus or a whole mix can feel more solid and even.
 famous:
+  - artist: Heavy metal
+    song: Loud, distorted guitars
+    year: late 1960s to now
+    what: >-
+      Heavy metal is built on loud, distorted electric guitar. Power chords played low with heavy distortion add extra low-end weight, which gives the style its crushing feel. Led Zeppelin, Black Sabbath and Deep Purple are named as the pioneers.
+    source: https://en.wikipedia.org/wiki/Heavy_metal_music
+    search: black sabbath paranoid guitar tone
   - artist: Jackie Brenston and his Delta Cats
     song: Rocket 88
     year: 1951

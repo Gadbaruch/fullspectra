@@ -35,6 +35,34 @@ benefits:
   - title: Small and light
     text: No sample library to install; just a few settings per sound.
 famous:
+  - artist: Hip hop and trap
+    song: The booming 808 kick
+    year: 1980s onward
+    what: >-
+      The Roland TR-808 makes its drums with circuits instead of recordings. Turning up the decay of its bass drum makes a long, deep boom, and producers tune it to play basslines, a trick Rick Rubin popularised. The New Yorker called the 808 the bedrock of today's youth culture soundtrack, especially trap. Listen for a low kick that rings on like a bass note.
+    source: https://en.wikipedia.org/wiki/Roland_TR-808
+    search: trap 808 bass kick explained
+  - artist: House and techno
+    song: The TR-909 kick and hats
+    year: late 1980s
+    what: >-
+      The Roland TR-909 mixes synthesized drums with sampled hi-hats and cymbals. Chicago house and Detroit techno producers took it up in the late 1980s, and the article names Frankie Knuckles, Derrick May and Jeff Mills among its users. Listen for a punchy kick on every beat with crisp hats between.
+    source: https://en.wikipedia.org/wiki/Roland_TR-909
+    search: roland tr-909 house techno classic tracks
+  - artist: Hip hop and trap
+    song: The booming 808 kick
+    year: 1980s onward
+    what: >-
+      The Roland TR-808 makes its drums with circuits instead of recordings. Turning up the decay of its bass drum makes a long, deep boom, and producers tune it to play basslines, a trick Rick Rubin popularised. The New Yorker called the 808 the bedrock of today's youth culture soundtrack, especially trap. Listen for a low kick that rings on like a bass note.
+    source: https://en.wikipedia.org/wiki/Roland_TR-808
+    search: trap 808 bass kick explained
+  - artist: House and techno
+    song: The TR-909 kick and hats
+    year: late 1980s
+    what: >-
+      The Roland TR-909 mixes synthesized drums with sampled hi-hats and cymbals. Chicago house and Detroit techno producers took it up in the late 1980s, and the article names Frankie Knuckles, Derrick May and Jeff Mills among its users. Listen for a punchy kick on every beat with crisp hats between.
+    source: https://en.wikipedia.org/wiki/Roland_TR-909
+    search: roland tr-909 house techno classic tracks
   - artist: Blondie
     song: Heart of Glass
     year: 1979

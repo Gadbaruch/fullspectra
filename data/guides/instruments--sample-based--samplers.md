@@ -34,6 +34,20 @@ benefits:
   - title: Fast sound design
     text: Reverse, re-pitch, filter and loop a recording and it turns into a pad, a bass or a texture.
 famous:
+  - artist: Chipmunk soul
+    song: Sped-up soul vocals
+    year: 2000s
+    what: >-
+      Chipmunk soul is a style of hip hop built on old vocal samples played back faster, so the voices sound high and squeaky. Kanye West made it famous on The College Dropout, Late Registration and Graduation, and Just Blaze, RZA and DJ Premier used it early. Listen for a soul singer whose voice is pitched up and looped as the hook.
+    source: https://en.wikipedia.org/wiki/Chipmunk_soul
+    search: chipmunk soul sample breakdown kanye
+  - artist: Chipmunk soul
+    song: Sped-up soul vocals
+    year: 2000s
+    what: >-
+      Chipmunk soul is a style of hip hop built on old vocal samples played back faster, so the voices sound high and squeaky. Kanye West made it famous on The College Dropout, Late Registration and Graduation, and Just Blaze, RZA and DJ Premier used it early. Listen for a soul singer whose voice is pitched up and looped as the hook.
+    source: https://en.wikipedia.org/wiki/Chipmunk_soul
+    search: chipmunk soul sample breakdown kanye
   - artist: Peter Gabriel
     song: Sledgehammer
     year: 1986

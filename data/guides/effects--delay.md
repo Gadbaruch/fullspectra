@@ -34,6 +34,13 @@ benefits:
   - title: Fills the gaps
     text: Echoes at the end of a phrase carry it into the silence before the next one.
 famous:
+  - artist: Dub reggae
+    song: Echo as an instrument
+    year: 1970s
+    what: >-
+      Jamaican engineers like King Tubby, Lee "Scratch" Perry and Scientist took reggae tracks apart and rebuilt them with echo and reverb. They treated the mixing desk as an instrument, and the Roland Space Echo was widely used for the delays. Listen for a single word or snare hit that repeats and fades away into the mix.
+    source: https://en.wikipedia.org/wiki/Dub_music
+    search: king tubby dub mix
   - artist: Elvis Presley
     song: Blue Moon of Kentucky
     year: 1954

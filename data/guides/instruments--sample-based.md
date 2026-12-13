@@ -34,6 +34,34 @@ benefits:
   - title: Textures nothing else makes
     text: Stretching, reversing and granular processing turn ordinary sounds into pads, drones and clouds.
 famous:
+  - artist: Hip hop
+    song: Beats built from other records
+    year: 1980s onward
+    what: >-
+      Sampling is one of the foundations of hip hop. Before samplers, DJs looped the drum breaks of records on two turntables for MCs to rap over, and samplers turned that into a studio technique. Listen for a short piece of an old record, often drums or a soul phrase, repeating under the vocals.
+    source: https://en.wikipedia.org/wiki/Sampling_(music)
+    search: hip hop sampling explained original vs sample
+  - artist: French house
+    song: Filtered disco loops
+    year: mid-1990s
+    what: >-
+      French house, also called filter house, builds tracks from loops of late 1970s and early 1980s disco records, with filter and phaser effects sweeping over them. Daft Punk, Cassius and Stardust were the first acts of the style to find success worldwide. Listen for a disco loop that sounds muffled, then slowly opens up and gets brighter.
+    source: https://en.wikipedia.org/wiki/French_house
+    search: french house filter disco loop sample
+  - artist: Hip hop
+    song: Beats built from other records
+    year: 1980s onward
+    what: >-
+      Sampling is one of the foundations of hip hop. Before samplers, DJs looped the drum breaks of records on two turntables for MCs to rap over, and samplers turned that into a studio technique. Listen for a short piece of an old record, often drums or a soul phrase, repeating under the vocals.
+    source: https://en.wikipedia.org/wiki/Sampling_(music)
+    search: hip hop sampling explained original vs sample
+  - artist: French house
+    song: Filtered disco loops
+    year: mid-1990s
+    what: >-
+      French house, also called filter house, builds tracks from loops of late 1970s and early 1980s disco records, with filter and phaser effects sweeping over them. Daft Punk, Cassius and Stardust were the first acts of the style to find success worldwide. Listen for a disco loop that sounds muffled, then slowly opens up and gets brighter.
+    source: https://en.wikipedia.org/wiki/French_house
+    search: french house filter disco loop sample
   - artist: The Beatles
     song: Strawberry Fields Forever
     year: 1967

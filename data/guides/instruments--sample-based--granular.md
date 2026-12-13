@@ -34,6 +34,19 @@ benefits:
   - title: Glitch and rhythm
     text: Large, sparse grains with randomness make stuttering, broken-up patterns.
 famous:
+  - artist: Film, game and ambient scores
+    song: Drifting granular atmospheres
+    year: 1990s on
+    what: >-
+      A granular instrument turns a recording into a cloud of tiny overlapping pieces, so even a single plucked cello note can become a long, drifting drone. Native Instruments notes these ethereal textures are now a defining sound of film and game scores, and of ambient electronic music. Listen for pads that shimmer and slowly change, with no clear start to each note.
+    source: https://www.native-instruments.com/blogs/blog/granular-synthesis
+    search: granular synthesis ambient drone
+  - artist: Monolake (Robert Henke)
+    song: Aligning the Daemon
+    year: 2012
+    what: >-
+      From the album Ghosts. Henke says the organ-like sound and the choir voices on this track are granular, made with the Granulator instrument he designed. Several pads on the album come from it too, with a lot of it on "Unstable Matter".
+    source: https://www.ableton.com/articles/monolake-ghosts-machine
   - artist: Iannis Xenakis
     song: Analogique A-B
     year: 1959

@@ -34,6 +34,27 @@ benefits:
   - title: Precise control of overtones
     text: Additive lets you set the level of each harmonic directly, or rebuild a recorded sound from its parts.
 famous:
+  - artist: 1980s pop and power ballads
+    song: The DX7 electric piano
+    year: 1983 on
+    what: >-
+      The Yamaha DX7's "E Piano 1" preset uses FM to copy the bell-like sound of a Rhodes electric piano. In 1986 it was on 40% of US number-one singles, and on 60% of R&B number ones. Listen for it in ballads by Whitney Houston, Phil Collins, Luther Vandross and Chicago.
+    source: https://en.wikipedia.org/wiki/Yamaha_DX7
+    search: DX7 E Piano 1 80s ballads
+  - artist: Sega Mega Drive / Genesis games
+    song: The FM sound chip
+    year: 1988 on
+    what: >-
+      The console made its music with a Yamaha FM chip, the YM2612. Composers such as Yuzo Koshiro wrote for it, and Streets of Rage 2 is a well-known example. Listen for the bright, slightly gritty tone; some games even built their sound around the chip's own distortion.
+    source: https://en.wikipedia.org/wiki/Yamaha_YM2612
+    search: Streets of Rage 2 soundtrack YM2612
+  - artist: Dubstep and bass music
+    song: The FM growl bass
+    year: 2010s
+    what: >-
+      In 2011 Skrillex said his best "monster bass sounds" came from the FM synth FM8, not from the wavetable synth many fans assumed. He also used Operator, the FM synth in Ableton Live. Listen for snarling basses whose tone keeps changing as the modulation moves.
+    source: https://www.musicradar.com/news/tech/interview-skrillex-on-ableton-live-plug-ins-production-and-more-510973
+    search: dubstep FM growl bass Skrillex
   - artist: Michael Jackson
     song: Beat It
     year: 1983

@@ -36,6 +36,20 @@ benefits:
   - title: Fixing and boosting real drums
     text: Drum replacement and layering add weight or consistency to drums recorded in a less-than-ideal room.
 famous:
+  - artist: Jungle and drum and bass
+    song: The chopped Amen break
+    year: early 1990s
+    what: >-
+      The Amen break is a few seconds of drumming from a 1969 record. British jungle and drum and bass producers sampled it again and again, changing its speed and pitch and putting its hits in a new order. Listen for fast, rolling drums with a crashing ride cymbal that shuffle into new patterns every bar.
+    source: https://en.wikipedia.org/wiki/Amen_break
+    search: amen break jungle chopped examples
+  - artist: Jungle and drum and bass
+    song: The chopped Amen break
+    year: early 1990s
+    what: >-
+      The Amen break is a few seconds of drumming from a 1969 record. British jungle and drum and bass producers sampled it again and again, changing its speed and pitch and putting its hits in a new order. Listen for fast, rolling drums with a crashing ride cymbal that shuffle into new patterns every bar.
+    source: https://en.wikipedia.org/wiki/Amen_break
+    search: amen break jungle chopped examples
   - artist: The Winstons
     song: Amen, Brother
     year: 1969

@@ -47,6 +47,20 @@ benefits:
     text: >-
       Many tools in this category also remove breaths, noise or room echo, or bundle EQ and compression set up for vocals.
 famous:
+  - artist: Trap and melodic rap
+    song: Auto-Tune as part of the voice
+    year: 2000s to now
+    what: >-
+      In rap, Auto-Tune is not hidden: it is set fast so the voice snaps from note to note and sounds a little robotic. T-Pain used it heavily in the late 2000s, and it came back in the mid-2010s, especially in trap, with artists like Future and Young Thug. Listen for sung-rapped lines where the pitch jumps cleanly between notes.
+    source: https://en.wikipedia.org/wiki/Auto-Tune
+    search: future young thug autotune trap vocals
+  - artist: Hyperpop
+    song: Pitched-up, processed voices
+    year: 2010s to now
+    what: >-
+      Hyperpop vocals are heavily processed: Auto-Tuned and pitch-shifted. A. G. Cook and 100 gecs drew on nightcore, with its fast pace and pitch-shifted vocals. Listen for voices that are bent and reshaped on purpose, far from a natural singing tone.
+    source: https://en.wikipedia.org/wiki/Hyperpop
+    search: 100 gecs hyperpop pitched vocals
   - artist: Cher
     song: Believe
     year: 1998

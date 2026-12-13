@@ -33,6 +33,13 @@ benefits:
   - title: A gentle start to programming
     text: You hear the result of every change at once, which makes learning feel like playing an instrument.
 famous:
+  - artist: Algorave performers
+    song: Live-coded dance sets
+    year: 2012 on
+    what: >-
+      Performers write and change code on stage while people dance, usually with visuals alongside. Mixmag notes the beats can jump from drum and bass one minute to four-to-the-floor the next, and names performers such as DJ_Dave and digital selves, using tools like TidalCycles and Sonic Pi. Listen for patterns that keep shifting as each line of code changes.
+    source: https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview
+    search: algorave live coding set
   - artist: Adrian Ward and Alex McLean (Slub)
     song: Slub
     year: 2000

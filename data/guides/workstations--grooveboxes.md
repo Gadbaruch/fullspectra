@@ -37,6 +37,20 @@ benefits:
   - title: Fewer choices
     text: A limited set of sounds and steps keeps you finishing ideas instead of scrolling presets.
 famous:
+  - artist: Hip hop beatmakers
+    song: Pad-played beats on the MPC
+    year: late 1980s onward
+    what: >-
+      The Akai MPC put a sampler and sequencer behind a 4x4 grid of rubber pads. Producers cut samples into small pieces, put each on its own pad and played them by hand, without needing a studio. DJ Shadow, J Dilla and Kanye West all made well-known records on it. Listen for chopped samples and drums that feel played, not programmed.
+    source: https://en.wikipedia.org/wiki/Akai_MPC
+    search: mpc beat making hip hop chopping samples
+  - artist: Hip hop beatmakers
+    song: Pad-played beats on the MPC
+    year: late 1980s onward
+    what: >-
+      The Akai MPC put a sampler and sequencer behind a 4x4 grid of rubber pads. Producers cut samples into small pieces, put each on its own pad and played them by hand, without needing a studio. DJ Shadow, J Dilla and Kanye West all made well-known records on it. Listen for chopped samples and drums that feel played, not programmed.
+    source: https://en.wikipedia.org/wiki/Akai_MPC
+    search: mpc beat making hip hop chopping samples
   - artist: DJ Shadow
     song: Endtroducing.....
     year: 1996

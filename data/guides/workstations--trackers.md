@@ -33,6 +33,34 @@ benefits:
   - title: A living scene
     text: Chiptune and demoscene communities share songs and techniques, and many old module files can still be opened and studied.
 famous:
+  - artist: The demoscene
+    song: Module music
+    year: late 1980s onward
+    what: >-
+      Tracker music began in Amiga game music but was soon dominated by demoscene musicians, who made the soundtracks for "demos", real-time graphics shows made by small teams. Songs were saved as module files that hold the notes and the sounds together. Listen for short sampled instruments, fast arpeggios and four busy channels.
+    source: https://en.wikipedia.org/wiki/Demoscene
+    search: amiga demoscene module music
+  - artist: Chiptune
+    song: Square waves and fast arpeggios
+    year: 1980s onward
+    what: >-
+      Chiptune uses the sounds of old game consoles and computers, often written in trackers like FamiTracker or LittleSoundDJ on the Game Boy. Old sound chips could play only a few notes at once, so composers fake chords with very quick arpeggios. Listen for buzzy square waves and chords that flutter.
+    source: https://en.wikipedia.org/wiki/Chiptune
+    search: chiptune tracker music famitracker lsdj
+  - artist: The demoscene
+    song: Module music
+    year: late 1980s onward
+    what: >-
+      Tracker music began in Amiga game music but was soon dominated by demoscene musicians, who made the soundtracks for "demos", real-time graphics shows made by small teams. The same tracker music also turned up in many games of the late 1980s to early 2000s, such as Lemmings and Jazz Jackrabbit. Listen for short sampled instruments looping in tight, busy patterns.
+    source: https://en.wikipedia.org/wiki/Demoscene
+    search: amiga demoscene module music
+  - artist: Chiptune
+    song: Square waves and fast arpeggios
+    year: 1980s onward
+    what: >-
+      Chiptune uses the sounds of old game consoles and computers, often written in trackers like FamiTracker or LittleSoundDJ on the Game Boy. Old sound chips could play only a few notes at once, so composers fake chords with very quick arpeggios. Listen for buzzy square waves and chords that flutter.
+    source: https://en.wikipedia.org/wiki/Chiptune
+    search: chiptune tracker music famitracker lsdj
   - artist: Calvin Harris
     song: I Created Disco
     year: 2007

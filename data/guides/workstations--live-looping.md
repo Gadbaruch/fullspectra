@@ -31,6 +31,19 @@ benefits:
   - title: Performance you can see
     text: Audiences watch a song being built from nothing, which makes the process part of the show.
 famous:
+  - artist: Solo singer-songwriters
+    song: The one-person loop-pedal band
+    year: 2000s on
+    what: >-
+      Roland and DigiTech loop pedals reached shops in 2001, and singers began building whole arrangements alone on stage, one recorded layer at a time. Wikipedia lists Ed Sheeran, KT Tunstall, Howie Day, Kimbra and Andrew Bird among artists known for the technique. Listen for songs that start bare and grow layer by layer.
+    source: https://en.wikipedia.org/wiki/Live_looping
+    search: loop pedal live performance singer songwriter
+  - artist: Beatboxers
+    song: Mouth-only loop sets
+    what: >-
+      Beatboxers record short loops of their own voice and stack them into a full track. Two-time UK Beatbox Champion Beardyman builds whole a cappella arrangements live this way, with nearly every sound coming from his mouth.
+    source: https://en.wikipedia.org/wiki/Beardyman
+    search: beatbox live looping
   - artist: KT Tunstall
     song: Black Horse and the Cherry Tree
     year: 2004
