@@ -19,7 +19,7 @@ last_update: "2026-12"
 last_update_note: "December 2026 update (v1.9.8 on the product page): redrawn interface, Sound Map view, hits and slices, smarter search, undo/redo, four languages (product page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only sample manager on this shelf offered as a CLAP plugin, alongside VST3, AU, AAX and standalone, for a one-time $39.99."
+  - text: "The only sample manager in this category offered as a CLAP plugin, alongside VST3, AU, AAX and standalone, for a one-time $39.99."
   - text: "Tags your own folders and Splice, Loopcloud and LANDR downloads by type, genre, label, key and tempo, and slices single hits out of loops."
   - text: "Sounds from ADSR's own store can be bought inside the plugin with credits, from 100 for $9 or a plan from $4.99 a month."
 peers_checked: 2026-12-09

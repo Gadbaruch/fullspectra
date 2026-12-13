@@ -18,7 +18,7 @@ last_update: "2026-02"
 last_update_note: "v1.4.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only model of the Neve 33609 diode-bridge compressor on this shelf."
+  - text: "The only model of the Neve 33609 diode-bridge compressor in this category."
   - text: "Compressor and limiter in one unit, aimed at smooth bus compression."
 peers_checked: 2026-12-09
 keywords:

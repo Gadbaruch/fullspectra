@@ -110,9 +110,9 @@ further:
     note: Free recordings of marimba, vibraphone, xylophone and other percussion, note by note.
 ---
 
-## What's on this shelf
+## What's in this category
 
-Percussion is everything you hit, shake or scrape. This shelf covers orchestral percussion, mallet instruments, timpani, cinematic ensemble drums and hand percussion from around the world. Drum kits, the kind a band drummer sits behind, live on the Drums & percussion shelf.
+Percussion is everything you hit, shake or scrape. This category covers orchestral percussion, mallet instruments, timpani, cinematic ensemble drums and hand percussion from around the world. Drum kits, the kind a band drummer sits behind, live in the Drums & percussion category.
 
 The family splits in two:
 

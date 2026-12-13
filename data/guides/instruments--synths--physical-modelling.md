@@ -61,7 +61,7 @@ try_this:
 choosing:
   - Many models are designed for one family (strings, mallets, winds, membranes). Pick the family you need.
   - Expressive models shine with velocity, pressure or MPE controllers; check what the instrument responds to.
-  - If you want a convincing piano, violin or flute rather than an invented object, look at the Real instruments shelf.
+  - If you want a convincing piano, violin or flute rather than an invented object, look at the Real instruments category.
   - Physical models can be heavy on CPU when you play many notes; test it on your computer.
   - Some models act as effects too, letting any audio "excite" the resonator.
 further:
@@ -95,7 +95,7 @@ further:
 
 A real instrument makes sound in two steps: something **starts** a vibration (a finger plucks, a bow rubs, a stick strikes, breath blows), and something **rings** (a string, a column of air, a wooden bar, a drum skin). Physical modelling synths simulate those two steps with maths. Instead of recording a guitar, they calculate how a string of a certain length, tension and material would move.
 
-This shelf holds synths built on models of vibrating objects that aren't one specific real instrument: resonators, strings, membranes, plates and stranger things. (Models that aim to be a convincing piano or violin are on the Real instruments shelf.)
+This category holds synths built on models of vibrating objects that aren't one specific real instrument: resonators, strings, membranes, plates and stranger things. (Models that aim to be a convincing piano or violin are in the Real instruments category.)
 
 ## How it works
 

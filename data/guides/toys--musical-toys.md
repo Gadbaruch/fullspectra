@@ -163,7 +163,7 @@ Most toys rely on a few tricks so that beginners cannot sound "wrong".
 
 ## A short history
 
-Playful music software is older than most people think. Nintendo's *Mario Paint* (1992) hid a small composer inside a painting game. The Japanese artist Toshio Iwai spent years making interactive pieces where images and sound were the same thing; his Nintendo DS title *Electroplankton* (2005) had no goal at all, and his Tenori-on (2007), made with Yamaha, put a grid of light-up buttons in your hands. Björk's *Biophilia* (2011) turned an album into a set of apps you could play with. Once browsers gained a proper sound engine (the Web Audio API, from around 2011), grid and drawing toys moved onto ordinary web pages, which is where most of this shelf lives today.
+Playful music software is older than most people think. Nintendo's *Mario Paint* (1992) hid a small composer inside a painting game. The Japanese artist Toshio Iwai spent years making interactive pieces where images and sound were the same thing; his Nintendo DS title *Electroplankton* (2005) had no goal at all, and his Tenori-on (2007), made with Yamaha, put a grid of light-up buttons in your hands. Björk's *Biophilia* (2011) turned an album into a set of apps you could play with. Once browsers gained a proper sound engine (the Web Audio API, from around 2011), grid and drawing toys moved onto ordinary web pages, which is where most of this category lives today.
 
 ## How to get the most out of them
 

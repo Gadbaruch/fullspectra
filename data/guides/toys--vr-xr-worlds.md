@@ -107,7 +107,7 @@ further:
 
 A VR music world is a piece of software you enter by wearing a headset. Instead of looking at a screen with knobs on it, you stand inside a space where instruments float around you. You strike a drum by swinging your arm, pull a sound closer with your hand, or walk across a stage to hear it from another angle.
 
-XR (extended reality) is the wider family. Some headsets let you see your real room and add virtual objects to it, so a glowing synth can sit on your actual desk. Others close off the room entirely. This shelf includes both, plus a few worlds made mostly for watching and listening rather than playing.
+XR (extended reality) is the wider family. Some headsets let you see your real room and add virtual objects to it, so a glowing synth can sit on your actual desk. Others close off the room entirely. This category includes both, plus a few worlds made mostly for watching and listening rather than playing.
 
 ## How sound works in a headset
 

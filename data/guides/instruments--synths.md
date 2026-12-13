@@ -2,7 +2,7 @@
 path: instruments/synths
 title: Synths
 summary: >-
-  A synth makes sound from scratch instead of playing back a recording. Here is how the basic recipe works, and how the five families on this shelf differ.
+  A synth makes sound from scratch instead of playing back a recording. Here is how the basic recipe works, and how the five families in this category differ.
 read_min: 8
 demos:
   - id: synth
@@ -86,7 +86,7 @@ try_this:
   - Set the amp envelope's attack to about one second and play a chord. It now fades in like a string section.
   - Route an LFO to the cutoff at a slow rate. The sound now opens and closes by itself. Save it as your first patch.
 choosing:
-  - Decide which family you're after first. The sub-shelves (wavetable, analog-style, FM and additive, physical modelling, modular) each have their own character.
+  - Decide which family you're after first. The subcategories (wavetable, analog-style, FM and additive, physical modelling, modular) each have their own character.
   - If you're new, look for a clear layout where the oscillator, filter and envelopes are visible on one screen.
   - Check the presets. A good spread of categories (bass, pad, lead, keys) teaches you how sounds are built.
   - Check polyphony if you want chords, and CPU use if your computer is older; some synths are heavy.
@@ -165,7 +165,7 @@ Most synths, whatever their type, follow the same path. Something makes a raw to
 
 This "rich wave, then filter" method is called **subtractive synthesis**, because you start with a lot and take away. Almost every synth includes some version of it, even when its oscillators work very differently.
 
-## The families on this shelf
+## The families in this category
 
 The difference between synth types is mostly in the first box: how the raw tone is made.
 

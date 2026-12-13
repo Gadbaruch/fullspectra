@@ -19,7 +19,7 @@ last_update: "2026-11"
 last_update_note: "SplitEQ 2 released 17 November 2026; the original SplitEQ launched in November 2021"
 added: 2026-12-08
 differentiators:
-  - text: "The only EQ on this shelf that splits a sound into transient and tonal layers (Eventide's patented Structural Split) and EQs each layer separately."
+  - text: "The only EQ in this category that splits a sound into transient and tonal layers (Eventide's patented Structural Split) and EQs each layer separately."
   - text: "Six dynamic bands with six sidechain options, plus Global Dynamics for the transient and tonal layers that run before or after the EQ."
   - text: "Bands can be panned: each targets left, right, mid, side or a continuous pan/width position."
   - text: "Tracking Bypass switches off processing in every instance at once for low-latency recording."

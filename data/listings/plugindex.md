@@ -29,14 +29,14 @@ last_update_note: "Version 1.4.x (the help pages mention 1.4.16); dated release 
 added: 2026-12-09
 keywords:
   - k: visual
-    why: "Plugins appear as product images on shelves, sorted into categories and makers automatically."
+    why: "Plugins appear as product images on virtual shelves, sorted into categories and makers automatically."
   - k: hands-on
     why: "A click, a hot key or a Stream Deck key loads a plugin onto the selected track; dozens of DAW commands can be mapped to keys."
   - k: detailed
     why: "A monthly library check lists plugins that won't load, duplicates, disk space and plugins that still need Rosetta."
 differentiators:
   - text: "Loads the chosen plugin onto the selected track in 13 DAWs, including Ableton Live, Logic Pro, Pro Tools, FL Studio, Cubase, Bitwig and REAPER."
-  - text: "Shows plugins as images on shelves, in a full window, a Sidecar beside the DAW, a Mini panel or a Ring that circles the cursor."
+  - text: "Shows plugins as images on categories, in a full window, a Sidecar beside the DAW, a Mini panel or a Ring that circles the cursor."
   - text: "Pro adds a remote: browse and load plugins from an iPad or any browser on the same Wi-Fi, plus Stream Deck and SoundFlow control."
   - text: "Doesn't install or update plugins or keep licence keys; it only deletes a plugin when you press Delete, and then to the Trash."
 peers_checked: 2026-12-10
@@ -66,7 +66,7 @@ links:
     url: https://plugindex.app/legal/terms
 images:
   - src: /images/tools/plugindex/ui-1.webp
-    alt: "Plugindex full window: effect plugins shown as images on shelves, with category and maker filters on the left"
+    alt: "Plugindex full window: effect plugins shown as images on categories, with category and maker filters on the left"
     source: "Image: DE Productions LLC (Plugindex)"
     permission: "official site, https://plugindex.app/ (assets/shapes-full-shelves.jpg), downloaded 2026-12-09"
   - src: /images/tools/plugindex/ui-2.webp

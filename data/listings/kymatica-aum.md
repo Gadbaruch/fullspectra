@@ -19,7 +19,7 @@ last_update: "2025-11"
 last_update_note: "1.4.8 (23 Nov 2025, App Store)"
 added: 2026-12-07
 differentiators:
-  - text: "The only iPad-only host on this shelf, for AUv3 instruments and effects."
+  - text: "The only iPad-only host in this category, for AUv3 instruments and effects."
   - text: "A mixer-style hub with Ableton Link sync and multitrack recording."
 peers_checked: 2026-12-10
 keywords:

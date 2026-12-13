@@ -139,7 +139,7 @@ These tools don't change your audio. They sit on a channel or on the master outp
 - **Loudness meters (LUFS)** estimate how loud music *feels*. Two songs can have the same peak and sound very different in volume, because one is packed with sound and the other has space. LUFS readings come in three speeds: momentary (the last 0.4 seconds), short-term (3 seconds) and integrated (the whole song).
 - **Spectrum analysers** draw a curve from low frequencies (bass, on the left) to high (cymbals and air, on the right). They help you spot a build-up of mud, a whistling resonance or missing top end.
 - **Stereo and phase meters** show whether left and right channels work together. If they cancel each other out, parts of your mix can disappear when a phone or a club plays it in mono.
-- **Other analysis**: tuners, key and tempo detectors, and sound-level meters for your room all live on this shelf too.
+- **Other analysis**: tuners, key and tempo detectors, and sound-level meters for your room all live in this category too.
 
 <figure class="g-fig">
 <svg viewBox="0 0 640 260" role="img" aria-label="Diagram: two waveforms side by side. On the left, a dynamic master whose peaks sometimes reach the ceiling while most of the wave stays lower. On the right, a squashed master where almost every peak touches the ceiling.">

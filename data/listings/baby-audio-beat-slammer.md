@@ -18,7 +18,7 @@ last_update: "2023-12"
 last_update_note: "v1.0 (shown in the interface)"
 added: 2026-12-07
 differentiators:
-  - text: "One of four free plugins on this shelf, using IHNY-2's compression algorithm."
+  - text: "One of four free plugins in this category, using IHNY-2's compression algorithm."
   - text: "One XY pad sets compression and dry/wet together; nearly every other control is removed."
   - text: "Made to pump and smash on purpose, not to be subtle."
 peers_checked: 2026-12-09

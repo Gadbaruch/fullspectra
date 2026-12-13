@@ -28,7 +28,7 @@ keywords:
   - k: modular
     why: "The developer describes it as a spatial modular experience built from interchangeable cubes."
 differentiators:
-  - text: "Runs on Apple Vision Pro, while the others on this shelf, apart from Odio, run on Meta Quest, SteamVR and PlayStation VR headsets."
+  - text: "Runs on Apple Vision Pro, while the others in this category, apart from Odio, run on Meta Quest, SteamVR and PlayStation VR headsets."
   - text: "You build a song as a sculpture, stacking sample cubes in drum, synth, bass and FX sets onto a numbered sequencer frame."
   - text: "Can record your voice with the headset microphone and use it as a sample in the piece."
 peers_checked: 2026-12-10

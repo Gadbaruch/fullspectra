@@ -63,7 +63,7 @@ const cats = categories.map((c) => ({ key: c.key, name: c.name, color: c.accent 
     const fs = data.feels.filter((f) => words.some((w) => f.startsWith(w))).slice(0, 8);
     const ps = data.places.filter((p) => p.name.toLowerCase().includes(t)).slice(0, 6);
     shortcuts.innerHTML = [
-      ...ps.map((p) => `<a class="sc" href="${p.url}"><span class="mono" style="--a:${p.color}">SHELF</span>${esc(p.path)}</a>`),
+      ...ps.map((p) => `<a class="sc" href="${p.url}"><span class="mono" style="--a:${p.color}">CATEGORY</span>${esc(p.path)}</a>`),
       ...fs.map((f) => `<a class="sc" href="/feels/${encodeURIComponent(f)}/"><span class="mono">FEEL</span><span class="kw" style="${tint('#9FB6FF')}">${esc(f)}</span></a>`),
     ].join('');
   }

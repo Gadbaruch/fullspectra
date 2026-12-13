@@ -130,7 +130,7 @@ further:
 
 ## What lo-fi effects do
 
-"Lo-fi" is short for low fidelity: sound that is less than perfect. Most audio gear is built to capture sound as cleanly as possible. The effects on this shelf do the opposite on purpose. They add the flaws of old tape, worn records, cheap samplers, telephones and radios: wobble, hiss, crackle, dull highs and crunchy digital grit.
+"Lo-fi" is short for low fidelity: sound that is less than perfect. Most audio gear is built to capture sound as cleanly as possible. The effects in this category do the opposite on purpose. They add the flaws of old tape, worn records, cheap samplers, telephones and radios: wobble, hiss, crackle, dull highs and crunchy digital grit.
 
 Think of a photo filter that adds grain, faded colours and scratches. The picture is the same, but it now feels like it came out of an old shoebox. Lo-fi effects do that for sound.
 

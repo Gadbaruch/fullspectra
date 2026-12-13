@@ -108,7 +108,7 @@ further:
 
 A **sampler** is an instrument that plays recordings. Load a sound, press a key, and you hear it. That sounds simple, but it opens a huge range of music: a single piano note spread across the keyboard, a drum hit on a pad, a vocal phrase chopped into pieces, or a whole loop locked to your song's tempo.
 
-This shelf covers samplers for your own sounds and instruments built on sample libraries, including vocal-chop and phrase tools.
+This category covers samplers for your own sounds and instruments built on sample libraries, including vocal-chop and phrase tools.
 
 ## Mapping: one recording, many keys
 

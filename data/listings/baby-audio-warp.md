@@ -20,7 +20,7 @@ last_update: "2024-12"
 last_update_note: "v1.0"
 added: 2026-12-07
 differentiators:
-  - text: "The only free plugin on this shelf."
+  - text: "The only free plugin in this category."
   - text: "Varispeed with a Stretch knob that moves pitch independently of time."
   - text: "Also runs on iPhone and iPad as an AUv3."
 peers_checked: 2026-12-09

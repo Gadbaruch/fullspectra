@@ -18,7 +18,7 @@ last_update: "2022-05"
 last_update_note: "v1.33 brought a new resizable UI and VST3 (BPB, May 2022); later fixes up to v1.37 are undated on the freeware page"
 added: 2026-12-07
 differentiators:
-  - text: "One of four free plugins on this shelf."
+  - text: "One of four free plugins in this category."
   - text: "Upward and downward compression on three bands at once, blended in with one Depth knob."
   - text: "Based on a popular 'over the top' Ableton preset."
 peers_checked: 2026-12-09

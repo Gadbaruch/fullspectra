@@ -107,7 +107,7 @@ further:
 
 Most synths come with their parts already connected: oscillator into filter into amplifier. A **modular synth** comes in pieces. Each piece, called a **module**, does one job, and you connect them yourself with **patch cables**. It's a bit like a box of building bricks: the same set can become a bass synth, a drum machine, a strange drone or a patch that plays itself.
 
-On this shelf you'll find software modular environments, recreations of famous modular and semi-modular instruments, and patchable synths built from modules.
+On this category you'll find software modular environments, recreations of famous modular and semi-modular instruments, and patchable synths built from modules.
 
 ## How it works
 

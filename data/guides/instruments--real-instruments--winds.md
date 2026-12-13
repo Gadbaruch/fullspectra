@@ -116,9 +116,9 @@ further:
     note: Lessons on writing for woodwinds and brass in an orchestra.
 ---
 
-## What's on this shelf
+## What's in this category
 
-Wind instruments make sound from the player's breath. This shelf has the two big families:
+Wind instruments make sound from the player's breath. This category has the two big families:
 
 - **Woodwinds**: flute and piccolo (air blown across an edge), clarinet and saxophone (a single reed), oboe and bassoon (a double reed). The saxophone is made of brass but counts as a woodwind because it uses a reed.
 - **Brass**: trumpet, French horn, trombone and tuba. The player buzzes their lips into a mouthpiece, and valves or a slide change the length of the tube.

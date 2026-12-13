@@ -45,7 +45,7 @@ benefits:
       A harmoniser or doubler turns one take into backing vocals or a wider, thicker lead.
   - title: Cleans and shapes the voice
     text: >-
-      Many tools on this shelf also remove breaths, noise or room echo, or bundle EQ and compression set up for vocals.
+      Many tools in this category also remove breaths, noise or room echo, or bundle EQ and compression set up for vocals.
 famous:
   - artist: Cher
     song: Believe
@@ -127,7 +127,7 @@ further:
 
 ## What these tools do
 
-Your voice is a pitch (the note) carried by a tone (the character that makes it yours). The tools on this shelf work on one or both. Some quietly fix a note that was a little flat. Some push the voice to the nearest note so hard that it jumps in steps, a sound that became famous in its own right. Others add harmonies, change the character of the voice, or make a synth "speak".
+Your voice is a pitch (the note) carried by a tone (the character that makes it yours). The tools in this category work on one or both. Some quietly fix a note that was a little flat. Some push the voice to the nearest note so hard that it jumps in steps, a sound that became famous in its own right. Others add harmonies, change the character of the voice, or make a synth "speak".
 
 Think of it like photo editing for the voice: anything from a subtle touch-up that no one notices to a filter that is the whole point of the picture.
 

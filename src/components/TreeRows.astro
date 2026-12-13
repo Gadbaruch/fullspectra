@@ -14,7 +14,7 @@ const subsOf = (s: NonNullable<typeof shelf>) => s.sub_shelves.filter((x) => (su
 const kids = shelf ? subsOf(shelf) : [];
 const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.name.toLowerCase()}`;
 ---
-<nav aria-label="Shelves" class="tree tree-2 desk">
+<nav aria-label="Categories" class="tree tree-2 desk">
   <div class="wrap tree-inner">
     <span aria-hidden="true" class="elbow"></span>
     {c.shelves.map((s) => {
@@ -24,7 +24,7 @@ const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.nam
   </div>
 </nav>
 {shelf && kids.length > 0 && (
-  <nav aria-label="Sub-shelves" class="tree tree-3 desk">
+  <nav aria-label="Subcategories" class="tree tree-3 desk">
     <div class="wrap tree-inner">
       <span aria-hidden="true" class="elbow elbow-3"></span>
       <a class="shelf small" href={href.shelf(c, shelf)} aria-current={!sub ? 'page' : undefined} style={on(!sub) ?? 'color:var(--text-2b)'}>All</a>

@@ -147,7 +147,7 @@ const jsonLd = {
 
     {videos.length > 0 && (
       <section id="tools" class="block">
-        <h2 class="h">Hear the tools on this shelf</h2>
+        <h2 class="h">Hear the tools in this category</h2>
         <Demo demos={videos} />
       </section>
     )}
@@ -163,7 +163,7 @@ const jsonLd = {
         )}
         {picks.length > 0 && (
           <div class="picks">
-            <div class="sec">GOOD FIRST PICKS FROM THIS SHELF</div>
+            <div class="sec">GOOD FIRST PICKS FROM THIS CATEGORY</div>
             <div class="rows">{picks.map((p, i) => <ToolRow item={p} index={i} />)}</div>
           </div>
         )}

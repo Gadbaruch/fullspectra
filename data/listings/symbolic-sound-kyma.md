@@ -30,7 +30,7 @@ keywords:
   - k: hardware-like
     why: "It runs on its own dedicated sound computer rather than your laptop's processor."
 differentiators:
-  - text: "The only environment on this shelf that computes sound on a dedicated audio processor sold by its maker, so it needs that hardware."
+  - text: "The only environment in this category that computes sound on a dedicated audio processor sold by its maker, so it needs that hardware."
   - text: "Besides signal-flow patching, it has a Timeline for sounds that change over time and a Multigrid for switching and blending sounds live."
   - text: "Includes Capytalk, a reactive language for controller parameters, and Hidden Markov Models that generate new sequences from MIDI files."
 peers_checked: 2026-12-10

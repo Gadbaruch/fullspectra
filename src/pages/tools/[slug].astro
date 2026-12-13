@@ -252,13 +252,13 @@ const jsonLd = {
       </div>
       <aside class="g-aside" data-pagefind-ignore>
         <section class="block">
-          <h2 class="h2">ALTERNATIVES · SAME SHELF</h2>
+          <h2 class="h2">ALTERNATIVES · SAME CATEGORY</h2>
           {alts.length ? alts.map(({ item: x, shared }) => (
             <a class="mini" href={href.tool(x.slug)} style="text-decoration:none;color:inherit">
               {x.e.data.images[0] ? <img class="mini-img" src={x.e.data.images[0].src} alt="" loading="lazy" style="object-fit:contain;padding:3px" /> : <span class="mini-img"></span>}
               <span style="flex:1;min-width:0"><span style="display:block;font-size:14px">{x.name}</span><span style="display:block;font-size:12px;color:var(--text-3)">{x.e.data.developer}{shared.length > 0 && ` · shares ${shared.join(', ')}`}</span></span>
             </a>
-          )) : <p class="none">Nothing else on this shelf yet.</p>}
+          )) : <p class="none">Nothing else in this category yet.</p>}
         </section>
         <section class="block">
           <h2 class="h2">RELATED · OTHER CATEGORIES</h2>

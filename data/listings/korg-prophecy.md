@@ -20,7 +20,7 @@ last_update_note: "Version 1.5 (180 new programs) dates from 2022 per press sear
 added: 2026-12-08
 tags: [emulation]
 differentiators:
-  - text: "The only hardware recreation on this shelf: KORG's own model of its 1995 Prophecy and its MOSS engine, with five of the seven original oscillator types."
+  - text: "The only hardware recreation in this category: KORG's own model of its 1995 Prophecy and its MOSS engine, with five of the seven original oscillator types."
   - text: "Brass, reed and plucked-string models sit beside analog-style, VPM, cross/ring/sync and comb-filtered noise oscillators."
   - text: "Each oscillator can pass through a CLIP or RESO wave shaper blended with the dry signal, plus amp feedback."
   - text: "Built on a solo synth: Mono mode is kept, with polyphony, unison with detune and spread, and an arpeggiator added."

@@ -22,7 +22,7 @@ last_update_note: "iWAVESTATION 1.2.2 on the App Store (27 Jan, after 1.2.1 of 2
 added: 2026-12-08
 tags: [emulation]
 differentiators:
-  - text: "The only wave-sequencing synth on this shelf: each source steps through a timed chain of PCM waves, cross-fading from one to the next."
+  - text: "The only wave-sequencing synth in this category: each source steps through a timed chain of PCM waves, cross-fading from one to the next."
   - text: "KORG's own recreation of its 1990 WAVESTATION: about 1,500 programs, 700+ waveforms and 55 effects, expansion-card sounds included."
   - text: "Four sources are mixed and morphed with a vector joystick, and a random sequence engine generates new sounds on demand."
   - text: "Also sold as iWAVESTATION for iPad and iPhone, a standalone and AUv3 app that also works as a gadget inside KORG Gadget."

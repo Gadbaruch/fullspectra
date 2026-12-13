@@ -118,7 +118,7 @@ further:
 
 Imagine listening to someone talk on a train. When they whisper you lean in; when they shout you lean back. Dynamics tools do that leaning for you, automatically. They watch how loud a sound is and turn it up or down, many times a second.
 
-This shelf covers several related tools:
+This category covers several related tools:
 
 - **Compressors** turn down the loud parts, so the sound is more even.
 - **Limiters** are extreme compressors that stop anything going above a set level.

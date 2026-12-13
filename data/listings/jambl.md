@@ -21,7 +21,7 @@ added: 2026-12-06
 differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
   - text: Turns each session into a music video, auto-edited to your beat.
-  - text: One of three apps on this shelf made for Android phones as well as iPhone.
+  - text: One of three apps in this category made for Android phones as well as iPhone.
 peers_checked: 2026-12-10
 tags: [funky-design]
 keywords:

@@ -124,7 +124,7 @@ further:
 
 Most music is played back on two speakers, left and right (or the two sides of your headphones). If a sound comes equally from both, you hear it in the middle. If it comes more from one side, it seems to move that way. This picture of where everything sits, from left to right and from narrow to wide, is called the **stereo image**.
 
-It's like a band on a stage. The singer stands in the centre, the guitarist off to one side, the keyboards on the other. The tools on this shelf let you arrange that stage, make it bigger or smaller, and check that it still works when someone plays it on a single speaker.
+It's like a band on a stage. The singer stands in the centre, the guitarist off to one side, the keyboards on the other. The tools in this category let you arrange that stage, make it bigger or smaller, and check that it still works when someone plays it on a single speaker.
 
 ## How it works
 

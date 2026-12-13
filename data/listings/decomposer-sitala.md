@@ -19,7 +19,7 @@ last_update: "2026-12"
 last_update_note: "v2.1.3 released 3 Dec 2026 (decomposer.de): pitch snapping, self-contained REAPER projects, kit switching via MIDI"
 added: 2026-12-07
 differentiators:
-  - text: "The only drum sampler on this shelf with an iPhone and iPad version, as a standalone app and AUv3 plug-in."
+  - text: "The only drum sampler in this category with an iPhone and iPad version, as a standalone app and AUv3 plug-in."
   - text: "A $20 licence for version 2, with the older version 1 still offered free."
   - text: "Sixteen pads with six knobs each; every sound is analysed so the same knobs adapt to it."
 peers_checked: 2026-12-09

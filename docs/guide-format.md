@@ -6,6 +6,8 @@ The shelf page itself only gets a one-line link under its intro, so the tools ke
 Files: `data/guides/<category>--<shelf>[--<sub>].md` (e.g. `effects--reverb.md`,
 `instruments--synths--wavetable.md`). Markdown body + YAML frontmatter, validated at build.
 
+Visitor-facing text says **category** and **subcategory**, never "shelf" (except EQ shelves).
+
 ## Who it's for
 
 A total beginner: someone who has just opened a DAW, or has never heard the word "sidechain".

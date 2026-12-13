@@ -82,11 +82,11 @@ try_this:
   - Turn on reverse for one slice and shorten another. You now have a new phrase from the same recording.
   - Try a long, soft sound with loop points set in its middle, and hold a key down. It becomes a pad.
 choosing:
-  - "Decide what you need: a sampler for your own sounds, or a ready-made instrument library? This shelf has both kinds, and granular tools too."
+  - "Decide what you need: a sampler for your own sounds, or a ready-made instrument library? This category has both kinds, and granular tools too."
   - Check slicing tools, if you chop phrases or vocals; they save a lot of time.
   - Look at the time-stretching options if you work with loops at different tempos.
   - For big libraries, check disk space and whether the instrument loads in the free player or needs a full version.
-  - Real acoustic instruments are on the Real instruments shelf, and drum kits on Drums & percussion.
+  - Real acoustic instruments are in the Real instruments category, and drum kits on Drums & percussion.
 further:
   - label: Sampler (musical instrument) — Wikipedia
     url: https://en.wikipedia.org/wiki/Sampler_(musical_instrument)
@@ -157,18 +157,18 @@ At its simplest, a sampler plays a recording when you press a key. The key where
 
 On top of playback, most samplers work like a synth: the sample passes through a **filter**, an **amplifier** with an **envelope**, and LFOs, so you can soften, shape and animate it. **Loop points** let part of the sample repeat while you hold a key, so a short recording can sustain forever.
 
-## What's on this shelf
+## What's in this category
 
 - **Samplers** play and mangle your own sounds: one-shots, vocal chops, phrases and loops, plus ready-made instrument libraries. Many offer slicing, time-stretching and reverse.
 - **Granular** instruments break a recording into thousands of tiny pieces, called **grains**, and rebuild it as clouds, drones and frozen textures.
 
-Realistic acoustic instruments built from samples have their own shelf (Real instruments), and so do drum kits and drum samplers (Drums & percussion).
+Realistic acoustic instruments built from samples have their own category (Real instruments), and so do drum kits and drum samplers (Drums & percussion).
 
 ## Samples or synthesis?
 
 Both can make almost any sound, so the choice is mostly about where you start. Samples are best when you want the detail of a real thing: the breath in a flute, the scrape of a string, the character of an old record. Synthesis is best when you want control and movement: a filter sweep, a sound that morphs over a long note, a bass that sits exactly where you want it.
 
-Many producers use both. A sampled piano chord might sit next to a synth bass, or a recorded hit might be layered with a synthetic tail. The Hybrid shelf is full of instruments that do exactly that.
+Many producers use both. A sampled piano chord might sit next to a synth bass, or a recorded hit might be layered with a synthetic tail. The Hybrid category is full of instruments that do exactly that.
 
 ## A short history
 

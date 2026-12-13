@@ -18,7 +18,7 @@ last_update: "2026"
 last_update_note: "v1.6.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "One of two free delays on this shelf; it comes with Komplete Start."
+  - text: "One of two free delays in this category; it comes with Komplete Start."
   - text: "Three algorithms with a filter and phaser on the repeats."
 peers_checked: 2026-12-09
 keywords:

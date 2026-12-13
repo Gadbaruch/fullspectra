@@ -22,7 +22,7 @@ last_update: "2026-03"
 last_update_note: "Version 9.1.20.0 on 25 Mar 2026 (adds support for the voice Futaba Kominato), from cevio.jp downloads; Song Editor released 29 Jan 2021, Talk Editor 12 Mar 2021"
 added: 2026-12-08
 differentiators:
-  - text: Runs on Windows 11 only; every other tool on this shelf also runs on macOS.
+  - text: Runs on Windows 11 only; every other tool in this category also runs on macOS.
   - text: Has a separate Talk Editor and talk voices for speech, alongside the Song Editor for singing.
 peers_checked: 2026-12-09
 keywords:

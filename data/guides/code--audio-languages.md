@@ -60,7 +60,7 @@ famous:
     source: https://en.wikipedia.org/wiki/Laptop_orchestra
 genres:
   - name: Experimental and electroacoustic
-    how: Composers build sounds and processes that no off-the-shelf instrument provides.
+    how: Composers build sounds and processes that no off-the-category instrument provides.
   - name: IDM and glitch
     how: Custom patches generate rhythms and textures that shift in ways hand-programming can't easily match.
   - name: Algorithmic and generative music

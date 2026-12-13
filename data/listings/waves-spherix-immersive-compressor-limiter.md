@@ -17,7 +17,7 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The only dynamics plugins on this shelf made for immersive 7.1.4 and 7.1.2 beds, such as Dolby Atmos."
+  - text: "The only dynamics plugins in this category made for immersive 7.1.4 and 7.1.2 beds, such as Dolby Atmos."
   - text: "Linked and grouped channel control across the bed."
 peers_checked: 2026-12-09
 keywords:

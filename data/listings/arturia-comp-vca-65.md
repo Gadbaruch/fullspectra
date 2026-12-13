@@ -18,7 +18,7 @@ last_update: "2026-02"
 last_update_note: "v1.7.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only model of the dbx 165 on this shelf; the other dbx models here are of the 160."
+  - text: "The only model of the dbx 165 in this category; the other dbx models here are of the 160."
   - text: "Snappy VCA compression aimed at drums, bass and rhythm busses."
 peers_checked: 2026-12-09
 keywords:

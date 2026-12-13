@@ -116,9 +116,9 @@ further:
     note: The idea behind modelled strings and guitars, including the plucked-string method.
 ---
 
-## What's on this shelf
+## What's in this category
 
-Strings are instruments where the sound starts as a vibrating string. On this shelf you'll find three groups:
+Strings are instruments where the sound starts as a vibrating string. On this category you'll find three groups:
 
 - **Bowed strings**: violin, viola, cello and double bass, as full orchestral sections or as solo players.
 - **Harp**: plucked, with a long ringing tone.

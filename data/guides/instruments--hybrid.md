@@ -68,8 +68,8 @@ choosing:
   - Check what kinds of engines are included (samples, wavetable, granular, FM) and whether you can load your own samples.
   - Look at the modulation and macro system; it decides how alive the sounds can be.
   - Large sample-based hybrids need disk space; check the download size.
-  - If you mostly want realistic instruments, the Real instruments shelf may suit you better.
-  - Pure synthesis instruments live on the Synths shelf.
+  - If you mostly want realistic instruments, the Real instruments category may suit you better.
+  - Pure synthesis instruments live in the Synths category.
 further:
   - label: Sample-based synthesis — Wikipedia
     url: https://en.wikipedia.org/wiki/Sample-based_synthesis
@@ -126,7 +126,7 @@ The most common hybrid technique is **layering**. Several sounds play from the s
 <figcaption>Three layers with different shapes over time. The recorded attack gives the start its realism; the synth body and noise carry the rest of the note.</figcaption>
 </figure>
 
-Other hybrid approaches you'll meet on this shelf:
+Other hybrid approaches you'll meet in this category:
 
 - **Samples as oscillators.** A recording replaces the synth's oscillator and then goes through the usual filter, amplifier and LFOs. Early workstations and ROMplers worked this way.
 - **Multi-engine instruments.** Several different engines (sample, wavetable, granular, FM) in one instrument, sharing modulation and effects.
@@ -137,7 +137,7 @@ Other hybrid approaches you'll meet on this shelf:
 
 Hybrid sounds are easier to use once you can pick out their parts. Play a single note from a hybrid preset and listen closely to three moments. The very start often carries the recorded detail: a breath, a bow scrape, a hammer, a pluck. The middle shows what the synthesis is doing: a filter slowly opening, a wavetable shifting, a gentle pitch drift. The tail reveals the effects and any noise or texture layer fading out.
 
-Then do the same with the layers switched on one at a time, as in the demo above. You'll often find that one layer you barely noticed is what makes the sound feel real, and another that seemed important can go without much loss. That habit, listening to parts before the whole, is the most useful skill for this shelf.
+Then do the same with the layers switched on one at a time, as in the demo above. You'll often find that one layer you barely noticed is what makes the sound feel real, and another that seemed important can go without much loss. That habit, listening to parts before the whole, is the most useful skill for this category.
 
 ## A short history
 

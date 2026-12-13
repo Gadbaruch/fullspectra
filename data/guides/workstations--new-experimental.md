@@ -69,7 +69,7 @@ genres:
   - name: AI-assisted production
     how: Generating sketches, splitting stems or extending ideas, then editing the result by hand.
 try_this:
-  - Pick one free tool from this shelf that works in a way you haven't tried before.
+  - Pick one free tool from this category that works in a way you haven't tried before.
   - Spend ten minutes with it without watching a tutorial, just to feel how it thinks.
   - Make the shortest complete thing you can, even 30 seconds, and export or record it.
   - Make the same idea in your usual tool and compare. Notice what each one pushed you towards.
@@ -104,12 +104,12 @@ further:
   - label: Learning Music (Ableton)
     url: https://learningmusic.ableton.com/
     kind: course
-    note: Free lessons on beats, chords and structure that help with any tool on this shelf.
+    note: Free lessons on beats, chords and structure that help with any tool in this category.
 ---
 
-## What this shelf is
+## What this category is
 
-Most DAWs today share the same shape: tracks stacked on a left-to-right **timeline**, a mixer, plugins. This shelf collects workstations that try something else. Some are young projects still finding their form; others are deliberately unusual. What they share is a different answer to the question "how should someone make music on a computer?"
+Most DAWs today share the same shape: tracks stacked on a left-to-right **timeline**, a mixer, plugins. This category collects workstations that try something else. Some are young projects still finding their form; others are deliberately unusual. What they share is a different answer to the question "how should someone make music on a computer?"
 
 Think of it as the difference between writing with a word processor and writing on index cards you can shuffle. Both make text, but they lead to different kinds of writing.
 
@@ -172,7 +172,7 @@ A classic DAW fixes every sound at a point in time. Experimental workstations of
 
 ## Where to start
 
-If you are a total beginner, look for tools on this shelf marked as beginner-level: small studios with a limited set of sounds, or chord-first tools that keep everything in key. They make it easy to finish something on day one. If you already use a DAW, try one tool that works in a completely different way from yours, such as a branching score or a generative system. Even if you go back to your usual setup, you will often bring one new habit with you.
+If you are a total beginner, look for tools in this category marked as beginner-level: small studios with a limited set of sounds, or chord-first tools that keep everything in key. They make it easy to finish something on day one. If you already use a DAW, try one tool that works in a completely different way from yours, such as a branching score or a generative system. Even if you go back to your usual setup, you will often bring one new habit with you.
 
 ## A short history
 

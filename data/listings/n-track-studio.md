@@ -29,7 +29,7 @@ keywords:
   - k: lightweight
     why: "The same studio runs on phones and tablets as well as desktop computers."
 differentiators:
-  - text: "The only DAW on this shelf that runs on Windows, Mac, Linux, iOS and Android with one project format."
+  - text: "The only DAW in this category that runs on Windows, Mac, Linux, iOS and Android with one project format."
   - text: "Songtree, an online space for building songs with other users."
 peers_checked: 2026-12-09
 tags: [ai]

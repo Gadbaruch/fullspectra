@@ -154,7 +154,7 @@ Between neighbouring waves, most modern synths **interpolate**, which means they
 - **Classic stepped tables.** Early digital hardware jumped from wave to wave with a slightly gritty, stepped quality. Some synths copy that character on purpose.
 - **Smooth modern tables.** Software synths glide continuously and often show the table as a 3D picture you can watch move.
 - **Tables from audio.** Many synths can chop a recording, such as a spoken word or a guitar note, into single cycles and turn it into a table.
-- **Wave sequencing and vector synthesis.** Related ideas found on this shelf: stepping through a sequence of waves in time, or crossfading between four sources with a joystick.
+- **Wave sequencing and vector synthesis.** Related ideas found in this category: stepping through a sequence of waves in time, or crossfading between four sources with a joystick.
 - **Warp modes.** Extra controls that squeeze, fold or sync the current wave, giving many more shapes from one table.
 
 ## A short history

@@ -18,7 +18,7 @@ last_update: "2026-02"
 last_update_note: "v1.8.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Trident A-Range model on this shelf, with its preamp and EQ."
+  - text: "The only Trident A-Range model in this category, with its preamp and EQ."
   - text: "A channel strip for tonal shaping rather than surgical EQ."
 peers_checked: 2026-12-13
 keywords:

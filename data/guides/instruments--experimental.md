@@ -68,7 +68,7 @@ genres:
   - name: Electronic and club music
     how: Neural timbre transfer and generative tools as sources for strange basses, vocals and hits.
 try_this:
-  - Pick one free experimental instrument from this shelf and read its short manual first; these tools often work differently from anything else.
+  - Pick one free experimental instrument from this category and read its short manual first; these tools often work differently from anything else.
   - Feed it something simple, like a hummed melody or a single note, and listen to what comes out.
   - Change one control at a time, and note what each does. Many of these instruments don't follow the oscillator–filter layout.
   - Record a minute of output, then cut out the best few seconds. Treat it like a field recording.
@@ -108,7 +108,7 @@ further:
 
 ## What it is
 
-This shelf is for instruments that make sound **outside conventional synthesis**. They don't fit neatly with oscillators and filters, or with playing back recordings. Some use **neural networks**, computer models that learn from recordings. Some turn **pictures into sound**. Some are built on **chaotic** or **generative** systems that behave a little like living things. And some are simply strange, one-off ideas.
+This category is for instruments that make sound **outside conventional synthesis**. They don't fit neatly with oscillators and filters, or with playing back recordings. Some use **neural networks**, computer models that learn from recordings. Some turn **pictures into sound**. Some are built on **chaotic** or **generative** systems that behave a little like living things. And some are simply strange, one-off ideas.
 
 What they have in common is that you usually can't predict exactly what you'll hear. That's both the challenge and the appeal.
 

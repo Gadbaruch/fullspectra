@@ -489,8 +489,8 @@
       "name": "Effects",
       "accent": "#FF8FC0",
       "card_description": "Audio processors, from clean to wild.",
-      "intro": "Tools that shape audio after it is made, from reverb and saturation to spectral processing. Clean, coloured and plain strange options sit on the same shelf.",
-      "hint": "Clean, coloured and plain strange options sit on the same shelf.",
+      "intro": "Tools that shape audio after it is made, from reverb and saturation to spectral processing. Clean, coloured and plain strange options sit side by side.",
+      "hint": "Clean, coloured and plain strange options sit side by side.",
       "shelves": [
         {
           "slug": "reverb",

@@ -27,7 +27,7 @@ keywords:
   - k: lush
     why: "Brassy, wide polyphonic pads are its home ground."
 differentiators:
-  - text: "One of four free synths on this shelf, and open source."
+  - text: "One of four free synths in this category, and open source."
   - text: "Carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift."
   - text: "Runs on Linux, as CLAP and LV2."
 peers_checked: 2026-12-09

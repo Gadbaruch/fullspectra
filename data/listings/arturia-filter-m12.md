@@ -18,7 +18,7 @@ last_update: "2026-02"
 last_update_note: "v1.8.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Oberheim Matrix-12 filter on this shelf, with its many filter modes."
+  - text: "The only Oberheim Matrix-12 filter in this category, with its many filter modes."
   - text: "Built for deep creative filtering with modulation, not mix EQ."
 peers_checked: 2026-12-09
 keywords:

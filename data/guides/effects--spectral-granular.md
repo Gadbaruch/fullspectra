@@ -91,7 +91,7 @@ choosing:
   - Live input or recorded buffer? Some tools process sound as it passes; others capture a sample first and let you scan through it.
   - Look at the interface. Spectral tools often show a moving picture of the sound, which makes it easier to see what you are changing.
   - Spectral processing adds delay (latency) and some smearing on sharp sounds. That's fine for textures but matters on drums.
-  - Repair tools on this shelf (de-click, de-noise, de-crackle) use the same spectral ideas for cleaning rather than creating.
+  - Repair tools in this category (de-click, de-noise, de-crackle) use the same spectral ideas for cleaning rather than creating.
 further:
   - label: Granular synthesis — Sound on Sound
     url: https://www.soundonsound.com/techniques/granular-synthesis
@@ -125,7 +125,7 @@ further:
 
 ## What these effects do
 
-Most effects treat sound as one continuous stream: they make it louder, darker, or longer. The effects on this shelf take it apart first. **Granular** effects cut it into thousands of tiny slices called grains. **Spectral** effects split it into hundreds or thousands of narrow frequency bands. Once the pieces are separate, you can rearrange, freeze, stretch or scatter them, then put them back together.
+Most effects treat sound as one continuous stream: they make it louder, darker, or longer. The effects in this category take it apart first. **Granular** effects cut it into thousands of tiny slices called grains. **Spectral** effects split it into hundreds or thousands of narrow frequency bands. Once the pieces are separate, you can rearrange, freeze, stretch or scatter them, then put them back together.
 
 Think of a photograph. A granular effect cuts it into confetti and throws it in the air. A spectral effect separates its colours and lets you change each one on its own.
 
@@ -263,7 +263,7 @@ A spectral effect uses a calculation called the **FFT** (fast Fourier transform)
 <figcaption>A spectral effect sees sound as a grid of frequencies over time. Freezing holds one slice; other effects blur, shift, gate or rearrange the cells.</figcaption>
 </figure>
 
-Working on that grid, a spectral effect can hold one slice forever (freeze), smear slices together into a wash (blur), keep only the loudest bands (a ghostly, thin sound), move bands up or down (strange, metallic pitch shifts), or remove the quiet bands where noise lives. That last trick is why many noise-reduction and de-click tools sit on this shelf too.
+Working on that grid, a spectral effect can hold one slice forever (freeze), smear slices together into a wash (blur), keep only the loudest bands (a ghostly, thin sound), move bands up or down (strange, metallic pitch shifts), or remove the quiet bands where noise lives. That last trick is why many noise-reduction and de-click tools sit in this category too.
 
 ## A short history
 

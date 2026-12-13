@@ -110,7 +110,7 @@ further:
     note: How singers' ranges are measured and the names of the main voice types.
 ---
 
-## What's on this shelf
+## What's in this category
 
 Two kinds of instrument live here:
 

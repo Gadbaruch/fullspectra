@@ -22,7 +22,7 @@ added: 2026-12-08
 differentiators:
   - text: Stacks up to six kick pads, or spreads them over the keyboard, plays them in sequence or tunes the stack to the notes you play.
   - text: Each pad has its own distortion (20 models) and three-band graphic EQ, feeding four FX units with over 30 effect types.
-  - text: Costs $49; the Altered Labs machines ($9) are the only desktop drum synths on this shelf that cost less.
+  - text: Costs $49; the Altered Labs machines ($9) are the only desktop drum synths in this category that cost less.
 peers_checked: 2026-12-09
 keywords:
   - k: gritty

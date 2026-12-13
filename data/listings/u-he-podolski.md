@@ -19,7 +19,7 @@ last_update: "2021-08"
 last_update_note: "v1.2.3 (rev. 12092, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
-  - text: "One of four free synths on this shelf, CPU-light and maintained since 2005."
+  - text: "One of four free synths in this category, CPU-light and maintained since 2005."
   - text: "One oscillator with an arpeggiator and 16-step sequencer."
 peers_checked: 2026-12-09
 keywords:

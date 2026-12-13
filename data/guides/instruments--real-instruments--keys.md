@@ -132,7 +132,7 @@ further:
     note: The Hohner keyboard behind many funk riffs, and how its struck strings work.
 ---
 
-## What's on this shelf
+## What's in this category
 
 Everything here is played from a keyboard, but the machines behind the keys are very different. An acoustic piano is a wooden box of strings. A Rhodes is closer to a set of tuning forks with a guitar pickup. A Hammond organ is a row of spinning wheels and a motor. Because the mechanisms differ, so does the sound, and so does the way people play them.
 
@@ -210,7 +210,7 @@ Electric pianos replace the soundboard with a pickup and an amplifier. In a **Rh
 
 ## Organs and tape keyboards
 
-An organ doesn't fade like a piano: a note sounds at full volume until you let go. The **Hammond** organ, introduced in 1935, makes each pitch with a spinning metal tonewheel. **Drawbars** mix in different harmonics, from deep and flute-like to bright and buzzy. Most players run it through a **Leslie** rotary speaker, whose spinning horn creates the swirl, and switch between slow and fast speeds to lift a phrase. Other organs on this shelf include pipe organs, recorded in churches, and the thinner, reedy "combo" organs of 1960s pop.
+An organ doesn't fade like a piano: a note sounds at full volume until you let go. The **Hammond** organ, introduced in 1935, makes each pitch with a spinning metal tonewheel. **Drawbars** mix in different harmonics, from deep and flute-like to bright and buzzy. Most players run it through a **Leslie** rotary speaker, whose spinning horn creates the swirl, and switch between slow and fast speeds to lift a phrase. Other organs in this category include pipe organs, recorded in churches, and the thinner, reedy "combo" organs of 1960s pop.
 
 The **Mellotron**, a tape keyboard first sold in 1963, has a strip of tape under each key, recorded from a real flute, string section or choir. A held note lasts only a few seconds before the tape runs out. Its slightly wobbly, breathy sound became part of late-1960s psychedelic and progressive rock.
 

@@ -21,7 +21,7 @@ differentiators:
   - text: "Its interface is a 3D model of a hardware unit you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
   - text: "Five bands, each with its own pan, Haas delay and detune, and a switch to process the whole band or only its Side signal."
   - text: "An Advanced Spatial section mixes asymmetric harmonics, comb filtering, micro reflections and phase decorrelation from four simple controls."
-  - text: "The only Windows-only tool on this shelf: a 64-bit VST3 with no macOS, AU or AAX build."
+  - text: "The only Windows-only tool in this category: a 64-bit VST3 with no macOS, AU or AAX build."
 peers_checked: 2026-12-10
 keywords:
   - k: spacey

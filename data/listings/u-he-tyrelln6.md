@@ -20,7 +20,7 @@ last_update: "2025-03"
 last_update_note: "v3.0.0 beta (rev. 16976, 18 Mar 2025): Apple Silicon, CLAP"
 added: 2026-12-07
 differentiators:
-  - text: "One of four free synths on this shelf, from an Amazona hardware concept that was never built."
+  - text: "One of four free synths in this category, from an Amazona hardware concept that was never built."
   - text: "Loopable envelopes and a twin filter related to an early Diva."
 peers_checked: 2026-12-09
 keywords:

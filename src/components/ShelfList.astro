@@ -185,7 +185,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
       {mode !== 'rows' && <slot />}
       {mode === 'rows' && items.length > 0 && <div data-rows>{items.map((i, idx) => <ToolRow item={i} index={idx} feels={feels} />)}</div>}
       <p class="empty" data-empty hidden>No tools match these filters. <button type="button" class="ghost" data-clear style="padding:0;color:var(--text)">Clear filters</button></p>
-      {mode === 'rows' && items.length === 0 && <p class="empty">Nothing on this shelf yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
+      {mode === 'rows' && items.length === 0 && <p class="empty">Nothing in this category yet. <a href="/suggest/">Know a tool that belongs here?</a></p>}
     </div>
   </div>
 </div>

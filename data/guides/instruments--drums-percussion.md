@@ -85,7 +85,7 @@ try_this:
   - Copy the pattern and change one thing in the second copy (an extra kick, an open hat, a small fill on the last beat). Real drummers vary their patterns.
   - Swap the kit for a different one (acoustic, then 808, then a sampled break) without changing the notes, and hear how the genre changes.
 choosing:
-  - "Know which sub-shelf you need: drum kits (ready-made, realistic), drum samplers (your own sounds) or drum synths (electronic, shaped from scratch)."
+  - "Know which subcategory you need: drum kits (ready-made, realistic), drum samplers (your own sounds) or drum synths (electronic, shaped from scratch)."
   - Look at the included grooves or patterns. They are a fast way to learn and to sketch ideas.
   - Check the mixer. Kits with separate outputs for each piece give you much more control.
   - Mind the size. Detailed acoustic kits can be very large on disk; synths and samplers are often small.
@@ -114,7 +114,7 @@ further:
 
 ## What it is
 
-Drums do two jobs at once: they keep time and they set the feel. A slow, heavy kit, a fast, tight one or a cold machine beat can make the same chords sound like three different songs. This shelf gathers every kind of software that makes drums, from realistic recorded kits to synthesised electronic ones.
+Drums do two jobs at once: they keep time and they set the feel. A slow, heavy kit, a fast, tight one or a cold machine beat can make the same chords sound like three different songs. This category gathers every kind of software that makes drums, from realistic recorded kits to synthesised electronic ones.
 
 ## Three ways to make drums
 
@@ -139,7 +139,7 @@ Drums do two jobs at once: they keep time and they set the feel. A slow, heavy k
 <text class="dim" font-size="12" x="527" y="146" text-anchor="middle">Sounds like:</text>
 <text class="dim" font-size="12" x="527" y="166" text-anchor="middle">electronic, adjustable</text>
 </svg>
-<figcaption>The three sub-shelves: recorded, loaded or built. Many producers mix all three in one beat.</figcaption>
+<figcaption>The three subcategories: recorded, loaded or built. Many producers mix all three in one beat.</figcaption>
 </figure>
 
 - **Drum kits** are complete instruments built from recordings of real drummers hitting real drums, often in famous studios. Every piece is recorded at many strengths, with several takes, from several microphones (close mics on each drum, overhead mics above the kit, and room mics further away). Many include libraries of grooves played by drummers, which you can drag into your song.

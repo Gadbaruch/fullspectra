@@ -119,7 +119,7 @@ further:
 
 In an **analog** synth, sound is made by electrical circuits: a voltage that rises and falls smoothly, shaped by more circuits. The classic instruments of the 1970s and 1980s worked this way, and their sound became the reference for what a "synth" is.
 
-This shelf holds software and hardware that **copy or follow that design**: some are careful recreations of one famous instrument, others are new designs in the same spirit. Software versions are digital underneath, but they model the behaviour of the old circuits. String machines, the warm ensemble-string keyboards of the 1970s, live here too.
+This category holds software and hardware that **copy or follow that design**: some are careful recreations of one famous instrument, others are new designs in the same spirit. Software versions are digital underneath, but they model the behaviour of the old circuits. String machines, the warm ensemble-string keyboards of the 1970s, live here too.
 
 ## How it works
 

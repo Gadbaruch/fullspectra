@@ -22,7 +22,7 @@ differentiators:
   - text: "Played with one button: you hit space on the seventh beat of each bar while the game throws swing, polyrhythms and odd meters at you."
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
-  - text: "Has a Linux version (via Steam), which most games on this shelf don't."
+  - text: "Has a Linux version (via Steam), which most games in this category don't."
 peers_checked: 2026-12-09
 keywords:
   - k: playful

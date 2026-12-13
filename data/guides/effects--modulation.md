@@ -180,7 +180,7 @@ Many tools add **feedback**, sending the output back into the input, which makes
 
 ## A short history
 
-Before plug-ins, movement came from machines. The Leslie speaker, built by Don Leslie in the 1940s, spins a horn and a drum inside a cabinet so the sound literally travels around the room. Flanging began in studios in the 1960s: two tape machines played the same recording, and an engineer slowed one slightly by pressing on the reel's flange (its rim), creating the whoosh heard on records like "Itchycoo Park". In the 1970s, pedals and amps put these sounds in a box: phaser pedals such as the MXR Phase 90, and Roland's JC-120 amplifier and Boss CE-1 pedal for chorus. Synths like the Roland Juno series later had chorus built in, which is a big part of their sound. Software versions of all of these, and many new designs, are what you'll find on this shelf.
+Before plug-ins, movement came from machines. The Leslie speaker, built by Don Leslie in the 1940s, spins a horn and a drum inside a cabinet so the sound literally travels around the room. Flanging began in studios in the 1960s: two tape machines played the same recording, and an engineer slowed one slightly by pressing on the reel's flange (its rim), creating the whoosh heard on records like "Itchycoo Park". In the 1970s, pedals and amps put these sounds in a box: phaser pedals such as the MXR Phase 90, and Roland's JC-120 amplifier and Boss CE-1 pedal for chorus. Synths like the Roland Juno series later had chorus built in, which is a big part of their sound. Software versions of all of these, and many new designs, are what you'll find in this category.
 
 ## Common mistakes
 

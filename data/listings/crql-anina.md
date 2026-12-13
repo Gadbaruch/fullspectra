@@ -26,7 +26,7 @@ keywords:
     why: "Its Delta mode keeps only what it removes, so the same plugin isolates resonances and can be used for vocoding."
 differentiators:
   - text: "A spectral resonance suppressor whose Delta mode plays only what it removes, so it also isolates resonances and, with sidechain input, vocodes."
-  - text: "One of two free plugins on this shelf, and one of two that run on Linux, as VST3 and CLAP."
+  - text: "One of two free plugins in this category, and one of two that run on Linux, as VST3 and CLAP."
   - text: "Freeze holds the current suppression curve in place, so you can hear exactly what is being taken out."
 industry_use: none found
 risk_label: none

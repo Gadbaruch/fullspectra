@@ -43,7 +43,7 @@ links:
     url: https://kamisakalab.itch.io/fdsynthesizer
 images:
   - src: /images/tools/kamisaka-lab-fdsynthesizer/interface.webp
-    alt: "FDSynthesizer harmonics editor: red harmonic bars and shelf and parametric controls in a retro window"
+    alt: "FDSynthesizer harmonics editor: red harmonic bars and category and parametric controls in a retro window"
     source: "Image: Kamisaka Lab (itch.io page)"
     permission: "official page, https://kamisakalab.itch.io/fdsynthesizer, downloaded 2026-12-09"
 demos:

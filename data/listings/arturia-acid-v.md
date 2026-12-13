@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v1.1.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Roland TB-303 model on this shelf, with a 64-step polymetric sequencer."
+  - text: "The only Roland TB-303 model in this category, with a 64-step polymetric sequencer."
   - text: "Three modulators and 17 effects added on top of the 303."
 peers_checked: 2026-12-09
 keywords:

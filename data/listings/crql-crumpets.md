@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Shifts formants in the cepstral domain, separating formant and harmonic content before shifting, with several ways to set the cutoff between them."
   - text: "Separate formant shift for mid and side, plus a cepstral gate."
-  - text: "One of two tools on this shelf that run on Linux, as VST3 and CLAP, at £13."
+  - text: "One of two tools in this category that run on Linux, as VST3 and CLAP, at £13."
 industry_use: none found
 risk_label: none
 reality_confidence: high

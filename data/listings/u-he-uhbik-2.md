@@ -20,7 +20,7 @@ last_update_note: "v2.0.0 (rev. 19684, 15 Oct 2025): new GUI, modulation, Compre
 added: 2026-12-07
 differentiators:
   - text: "Ten separate effect plug-ins sharing one modulation system, rather than one rack."
-  - text: "The only package on this shelf with surround support up to 7.1."
+  - text: "The only package in this category with surround support up to 7.1."
   - text: "Runs on Linux and as CLAP."
 peers_checked: 2026-12-09
 keywords:

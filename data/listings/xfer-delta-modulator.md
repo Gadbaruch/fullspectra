@@ -18,7 +18,7 @@ last_update: "2020"
 last_update_note: "macOS v1.06 adds Big Sur support (so late 2020 or later); exact date not stated"
 added: 2026-12-07
 differentiators:
-  - text: "The only free plugin on this shelf."
+  - text: "The only free plugin in this category."
   - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
 peers_checked: 2026-12-09
 keywords:

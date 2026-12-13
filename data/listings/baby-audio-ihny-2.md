@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "One node on an XY pad sets compression and dry/wet together, with autogain keeping the level steady."
   - text: "A Tweak panel opens attack, release, ratio, punch and harmonics when you want more than the pad."
-  - text: "Also runs on iPhone and iPad as an AUv3, which few plugins on this shelf do."
+  - text: "Also runs on iPhone and iPad as an AUv3, which few plugins in this category do."
 peers_checked: 2026-12-09
 tags: [funky-design]
 keywords:

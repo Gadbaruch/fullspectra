@@ -102,7 +102,7 @@ further:
   - label: "Q: What's the difference between saturation and distortion? — Sound on Sound"
     url: https://www.soundonsound.com/sound-advice/q-whats-difference-between-saturation-and-distortion
     kind: article
-    note: A short, clear answer to the most common beginner question on this shelf.
+    note: A short, clear answer to the most common beginner question in this category.
   - label: Saturation strategies — Sound on Sound
     url: https://www.soundonsound.com/techniques/saturation-strategies
     kind: article

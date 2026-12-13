@@ -24,7 +24,7 @@ keywords:
   - k: cold
     why: "Precise, modern-sounding control rather than vintage colour."
 differentiators:
-  - text: "The only model of elysia's alpha, a discrete Class A mastering compressor, on this shelf."
+  - text: "The only model of elysia's alpha, a discrete Class A mastering compressor, in this category."
   - text: "Version 2 models the alpha's built-in Lehle transformer."
 peers_checked: 2026-12-09
 tags: [emulation]

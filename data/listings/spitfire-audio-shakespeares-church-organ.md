@@ -18,7 +18,7 @@ last_update: "2025-05"
 last_update_note: "no dated update found"
 added: 2026-12-07
 differentiators:
-  - text: "The only pipe organ on this shelf: Holy Trinity Church, Stratford-upon-Avon."
+  - text: "The only pipe organ in this category: Holy Trinity Church, Stratford-upon-Avon."
   - text: "Recorded with the Royal Shakespeare Company."
 peers_checked: 2026-12-09
 keywords:

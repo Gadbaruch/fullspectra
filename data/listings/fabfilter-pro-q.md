@@ -20,7 +20,7 @@ last_update_note: "v4.13 (installer dated June 2026); Pro-Q 4 itself launched 12
 added: 2026-12-07
 differentiators:
   - text: "Up to 24 bands with dynamic and spectral-dynamic modes, drawn on a large spectrum display."
-  - text: "The only EQ on this shelf that handles Dolby Atmos up to 9.1.6."
+  - text: "The only EQ in this category that handles Dolby Atmos up to 9.1.6."
   - text: "Zero latency, linear phase or Natural Phase, plus EQ Match; also runs as AUv3 on iPad."
 peers_checked: 2026-12-09
 keywords:

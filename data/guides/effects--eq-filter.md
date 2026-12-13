@@ -21,7 +21,7 @@ key_terms:
     plain: How wide or narrow a band is. High Q affects a narrow slice; low Q a broad region.
   - term: High-pass / low-pass filter
     plain: A high-pass lets highs through and removes lows; a low-pass lets lows through and removes highs.
-  - term: Shelf
+  - term: Category
     plain: Raises or lowers everything above (high shelf) or below (low shelf) a frequency, like tilting the sound.
   - term: Bell (peak)
     plain: A boost or cut shaped like a hill or valley around one frequency.
@@ -96,7 +96,7 @@ further:
   - label: "EQ: what do all those knobs do? — Sound on Sound"
     url: https://www.soundonsound.com/sound-advice/eq-what-do-all-those-knobs-do
     kind: article
-    note: A plain tour of filters, shelves and bells and what each control does.
+    note: A plain tour of filters, categories and bells and what each control does.
   - label: "EQ: how and when to use it — Sound on Sound"
     url: https://www.soundonsound.com/techniques/eq-how-when-use-it
     kind: article

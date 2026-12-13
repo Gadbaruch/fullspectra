@@ -18,7 +18,7 @@ last_update: "2026-02"
 last_update_note: "v1.7.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only model of the 1950s Gates STA-Level tube compressor on this shelf."
+  - text: "The only model of the 1950s Gates STA-Level tube compressor in this category."
   - text: "Made for smooth, coloured compression on bass and vocals rather than clean control."
 peers_checked: 2026-12-09
 keywords:

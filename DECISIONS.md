@@ -2,6 +2,9 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 13 Dec 2026: "shelf" becomes "category" everywhere visitors read it (Gad)
+Visitors didn't know what a shelf was, and the word clashes with EQ shelves. Every visible use now says category (or subcategory): page text, guides, listing differentiators ("the only … in this category"), aria labels. EQ terms (high shelf, low shelf) stay. Code, routes and data keys still say shelf; that's internal. The listing skill now tells new listings to write "in this category".
+
 ## 2026-12-09 — First exception to the add-on rule: OFFSCRIPT Plugin Viewer
 Gad: "its a utility, we should have it" about OFFSCRIPT Plugin Viewer, a Max for Live device that hosts VST plugins inside Live's device view.
 - **Listed** as `offscript-plugin-viewer`, first under Workstations › Plugin hosts, then moved the same day to Utilities › Routing at Gad's request ("move it to utilities").

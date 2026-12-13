@@ -19,7 +19,7 @@ last_update: "2025-03"
 last_update_note: "1.2.0 (3 Mar 2025): Spatial Audio in immersive mode, resizable volume, fixes for visionOS 2 (App Store version history)"
 added: 2026-12-07
 differentiators:
-  - text: "The only synth on this shelf made for Apple Vision Pro: sounds appear as comets orbiting in your room or in an immersive galaxy."
+  - text: "The only synth in this category made for Apple Vision Pro: sounds appear as comets orbiting in your room or in an immersive galaxy."
   - text: "Played with eye-and-pinch gestures, a floating keyboard, a step sequencer or a MIDI/MPE controller, and MIDI out drives other instruments."
   - text: "Built on Moog's Anisotropic Synth Engine from the Animoog apps, which moves through timbres on X, Y and Z axes."
 peers_checked: 2026-12-09

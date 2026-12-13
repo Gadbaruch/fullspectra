@@ -20,7 +20,7 @@ last_update: "2023-02"
 last_update_note: "JACK2 1.9.22 released 2 Feb 2023 (changelog on GitHub); 1.9.23 listed as work in progress"
 added: 2026-12-07
 differentiators:
-  - text: "The only routing tool on this shelf that runs on Linux, macOS and Windows, carrying both audio and MIDI between programs and the audio interface."
+  - text: "The only routing tool in this category that runs on Linux, macOS and Windows, carrying both audio and MIDI between programs and the audio interface."
   - text: "A sound server with no interface of its own: you set sample rate, buffer and driver and patch apps by hand, usually in QjackCtl, Cadence or a DAW."
   - text: "Free and open source since 2002 (GPL server, LGPL library); on modern Linux desktops PipeWire can stand in as a JACK-compatible server."
 peers_checked: 2026-12-09

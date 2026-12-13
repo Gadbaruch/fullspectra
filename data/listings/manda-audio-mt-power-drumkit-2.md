@@ -20,7 +20,7 @@ last_update: "2026-07"
 last_update_note: "v2.1.5.1, 23 Jul 2026 (powerdrumkit.com version history, Mac VST3); the download page already shows v2.1.5.3, undated"
 added: 2026-12-07
 differentiators:
-  - text: "The only drum kit on this shelf with a Linux build (native VST3), alongside Windows and macOS."
+  - text: "The only drum kit in this category with a Linux build (native VST3), alongside Windows and macOS."
   - text: "Free in full: a donation only removes the start screen shown by the free version."
   - text: "A single rock-leaning kit whose samples come pre-processed with compression and EQ, rather than a library of kits to choose from."
 peers_checked: 2026-12-09

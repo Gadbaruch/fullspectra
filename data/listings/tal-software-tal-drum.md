@@ -19,7 +19,7 @@ last_update: "2026-12"
 last_update_note: "4.2.0 on 4 Dec 2026 (changelog on the product page); public beta 0.9.32 on 7 Mar 2022; KVR reported the release on 13 Apr 2022 (search result)"
 added: 2026-12-08
 differentiators:
-  - text: Unlike the other plug-ins on this shelf, it runs on Linux as well as macOS and Windows, and comes as a CLAP plug-in.
+  - text: Unlike the other plug-ins in this category, it runs on Linux as well as macOS and Windows, and comes as a CLAP plug-in.
   - text: A lo-fi resampler lowers its internal sample rate and bit depth, next to a 'Vintage AK4I Cycle' time-stretch mode for drum loops.
   - text: Loads Battery 4 kits and REX (rx2) loop files, and slices loops onto pads with BPM detection.
 peers_checked: 2026-12-09

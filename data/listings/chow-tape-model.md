@@ -21,7 +21,7 @@ last_update: "2023-11"
 last_update_note: "v2.11.4, 5 Nov 2023 (GitHub Releases and App Store). v2.11.0 (Jul 2022) added CLAP. Repo last pushed Apr 2025; no newer release found (8 Dec 2026)."
 added: 2026-12-08
 differentiators:
-  - text: "The only open-source plugin on this shelf, and free on every platform it runs on, including Linux and iPhone or iPad."
+  - text: "The only open-source plugin in this category, and free on every platform it runs on, including Linux and iPhone or iPad."
   - text: "A physical model of how tape magnetises, from a 2019 DAFx research paper, with a choice of solver modes."
   - text: "Sets the tape's physics directly: head gap, tape thickness, spacing, azimuth and speed, plus a section for worn, degraded tape."
 peers_checked: 2026-12-09

@@ -84,7 +84,7 @@ try_this:
   - Play the same note fast eight times. If it sounds robotic, look for a round-robin or "variations" setting and turn it on.
   - Add a little reverb on a send. Real instruments are almost always heard in a room, so a dry library can sound like it's in a cupboard.
 choosing:
-  - Start with the sub-shelf you need (keys, strings, winds, percussion or voices), then decide between sampled and modelled.
+  - Start with the subcategory you need (keys, strings, winds, percussion or voices), then decide between sampled and modelled.
   - Check the size on disk and how much memory it needs. Big orchestral libraries can need hundreds of gigabytes.
   - Check which player it runs in. Some need a separate free player plugin, others have their own.
   - Look at how articulations are switched (keyswitches, separate patches or MIDI channels) and whether it suits the way you write.
@@ -118,7 +118,7 @@ further:
 
 ## What it is
 
-The instruments on this shelf try to sound and behave like something you could walk up to and touch: a grand piano, a Hammond organ, a string section, a saxophone, a choir. You play them from a MIDI keyboard or draw notes in your DAW, and they answer with the sound of the real thing.
+The instruments in this category try to sound and behave like something you could walk up to and touch: a grand piano, a Hammond organ, a string section, a saxophone, a choir. You play them from a MIDI keyboard or draw notes in your DAW, and they answer with the sound of the real thing.
 
 There are two ways to get there. A **sampled** instrument plays back recordings. A **modelled** instrument calculates the sound in real time from a description of how the instrument works. Many modern instruments mix the two.
 
@@ -177,12 +177,12 @@ The cost of all this realism is size. A detailed piano can be tens of gigabytes,
 
 A modelled instrument has no recordings, or only very small ones. It simulates the parts: a hammer hitting a string, a bow dragging across it, air pushing through a reed. Because the sound is calculated, every note can be slightly different, and changes between notes can be smooth: a modelled saxophone can slide, growl and swell under your breath or mod wheel. Modelled instruments are usually small on disk and quick to load. The trade-off is that they can sound less like one particular famous instrument in one particular room.
 
-## The sub-shelves
+## The subcategories
 
 - **Keys**: acoustic pianos, electric pianos such as the Rhodes and Wurlitzer, organs, the Clavinet and tape keyboards like the Mellotron.
 - **Strings**: orchestral sections and solo strings, harps, guitars and basses.
 - **Winds**: woodwinds (flute, clarinet, oboe, bassoon, saxophone) and brass (trumpet, horn, trombone, tuba).
-- **Percussion**: tuned mallets, timpani, orchestral and hand percussion. Drum kits live on the Drums & percussion shelf.
+- **Percussion**: tuned mallets, timpani, orchestral and hand percussion. Drum kits live in the Drums & percussion category.
 - **Voices**: choirs that sing vowels or words, and vocal synthesizers that sing the lyrics you type.
 
 ## A short history

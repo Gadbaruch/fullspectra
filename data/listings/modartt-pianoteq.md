@@ -31,7 +31,7 @@ keywords:
   - k: vintage
     why: "Packs model 17th- to 19th-century keyboards and classic electric pianos and clavinets."
 differentiators:
-  - text: "The only keys listing on this shelf that runs on Linux, iPhone and iPad as well as macOS and Windows."
+  - text: "The only keys listing in this category that runs on Linux, iPhone and iPad as well as macOS and Windows."
   - text: "One modelling engine plays more than 20 instrument packs, from grand pianos and electric pianos to harpsichords, harps, vibraphones and steelpans."
   - text: "A licence bought on the iOS App Store also unlocks the desktop versions."
 peers_checked: 2026-12-09

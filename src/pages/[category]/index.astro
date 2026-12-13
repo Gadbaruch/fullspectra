@@ -25,7 +25,7 @@ const empty = c.shelves.filter((s) => under(all, c, s).length === 0);
         return <Card url={href.shelf(c, s)} name={s.name} desc={s.description} count={countLabel(items.length)} tops={topThree(items)} icon={c.key} shelf={s.slug} items={items} />;
       })}
     </div>
-    {full.length === 0 && <p class="nothing">Nothing in {c.name} yet. We’re still filling these shelves.</p>}
+    {full.length === 0 && <p class="nothing">Nothing in {c.name} yet. We’re still filling these categories.</p>}
     <ComingSoon items={empty.map((s) => ({ name: s.name, url: href.shelf(c, s) }))} />
   </ShelfList>
   <style>.nothing { margin: 0; padding: 30px 0; border-top: 1px solid var(--hair); color: var(--text-3); font-size: 15px; }</style>

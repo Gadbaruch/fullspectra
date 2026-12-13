@@ -19,7 +19,7 @@ last_update: "2025-10"
 last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Farfisa combo organ on this shelf."
+  - text: "The only Farfisa combo organ in this category."
   - text: "Tone tabs and modelled effects as on the original."
 peers_checked: 2026-12-09
 keywords:

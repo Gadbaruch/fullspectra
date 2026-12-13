@@ -20,7 +20,7 @@ last_update_note: "Release year shown; later update dates not found. KVR lists v
 added: 2026-12-09
 tags: [emulation]
 differentiators:
-  - text: "IK's model of the Empirical Labs Distressor, a 1990s VCA compressor; no other tool on this shelf models it."
+  - text: "IK's model of the Empirical Labs Distressor, a 1990s VCA compressor; no other tool in this category models it."
   - text: "Eight ratio curves from 1:1 (colour with no compression) to MAX (brickwall), each with its own fixed threshold, so you drive the input instead of setting a threshold."
   - text: "An Optical mode, a GB mode for heavy distortion-style squashing, and Dist 2 / Dist 3 switches that add 2nd (tube-like) or 3rd (tape-like) harmonics with a tone control."
   - text: "Sidechain high-pass and band-pass filters, mid/side or left/right modes and a dry/wet knob on one hardware-style panel."

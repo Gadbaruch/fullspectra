@@ -117,7 +117,7 @@ further:
 
 ## What it is
 
-A drum synth makes each hit from scratch, with the same building blocks as any synthesizer: oscillators (tones), noise (hiss) and envelopes (shapes over time). Nothing is a recording, so every part of the sound is adjustable: how high the kick starts, how long it booms, how bright the hat is, how much rattle the snare has. On this shelf you'll find open-ended drum synths, dedicated kick designers and software versions of classic drum machines.
+A drum synth makes each hit from scratch, with the same building blocks as any synthesizer: oscillators (tones), noise (hiss) and envelopes (shapes over time). Nothing is a recording, so every part of the sound is adjustable: how high the kick starts, how long it booms, how bright the hat is, how much rattle the snare has. On this category you'll find open-ended drum synths, dedicated kick designers and software versions of classic drum machines.
 
 ## How the classic drums are made
 

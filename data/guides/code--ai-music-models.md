@@ -135,7 +135,7 @@ further:
 
 An AI music model is a program that learned to do something with sound by studying many examples, rather than being written step by step. Show a model thousands of songs with their separate vocal tracks and it can learn to pull vocals out of new songs. Show it many recordings paired with text descriptions and it can learn to produce audio from a description.
 
-On this shelf you will find models you can download, run or build on: text-to-music generators, stem separators, audio-to-MIDI converters and models that change one sound into another. They are usually used through code or a simple web interface, and most need a reasonably powerful computer.
+On this category you will find models you can download, run or build on: text-to-music generators, stem separators, audio-to-MIDI converters and models that change one sound into another. They are usually used through code or a simple web interface, and most need a reasonably powerful computer.
 
 ## How it works
 
@@ -186,7 +186,7 @@ wav = model.generate(["warm lo-fi piano with soft rain, 80 bpm"])
 audio_write("sketch", wav[0].cpu(), model.sample_rate, strategy="loudness")
 ```
 
-Note the licences: the AudioCraft code is MIT-licensed, but the MusicGen weights are released under CC BY-NC 4.0, which does not allow commercial use. That split between code and weights is common, and it is why listings on this shelf show both.
+Note the licences: the AudioCraft code is MIT-licensed, but the MusicGen weights are released under CC BY-NC 4.0, which does not allow commercial use. That split between code and weights is common, and it is why listings in this category show both.
 
 ## The main kinds
 

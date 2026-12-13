@@ -19,7 +19,7 @@ last_update: "2026-08"
 last_update_note: "2.2.2 on the App Store (28 Aug 2026): scrolling panel on iOS, waveform position indicator, faster preset browser; the product page lists 2.2.2 as the current version. 2.2.1 (12 Jun 2026) added audio input recording, sample trim and a 22-type filter menu, the update described on the Audio Damage blog (15 Jun 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "The only granular instrument on this shelf with a Linux build (CLAP, VST3, LV2), and it also runs on Mac, Windows and iPad."
+  - text: "The only granular instrument in this category with a Linux build (CLAP, VST3, LV2), and it also runs on Mac, Windows and iPad."
   - text: "Layers up to 100 grains per voice with two virtual analogue oscillators and noise."
   - text: "A perpetual licence with no DRM; the iPad version is a separate $14.99 App Store purchase."
 peers_checked: 2026-12-09

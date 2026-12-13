@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A tape construction kit: set the good (saturation, compression) and the bad (hiss, flutter) qualities yourself."
   - text: "Delay and flanger modes use the virtual tape heads."
-  - text: "The only paid plugin on this shelf that runs on Linux."
+  - text: "The only paid plugin in this category that runs on Linux."
 peers_checked: 2026-12-09
 keywords:
   - k: warm

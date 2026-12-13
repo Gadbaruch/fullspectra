@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v1.6.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only vocoder on this shelf: 16 bands with a built-in synth."
+  - text: "The only vocoder in this category: 16 bands with a built-in synth."
   - text: "Patch bay routing, 11 effects and a sample player."
 peers_checked: 2026-12-09
 keywords:

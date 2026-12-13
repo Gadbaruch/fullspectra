@@ -19,7 +19,7 @@ last_update: "2021-02"
 last_update_note: "v1.0 released 31 Jan 2021 (Steam, itch devlog); v1.0.3 on 7 Feb 2021 is the latest itch.io devlog entry. Meta and Steam build dates not found. A free open alpha ran in 2020"
 added: 2026-12-07
 differentiators:
-  - text: "The only VR instrument on this shelf: you build a Eurorack-style system of 30+ modules floating around you and patch it with your hands."
+  - text: "The only VR instrument in this category: you build a Eurorack-style system of 30+ modules floating around you and patch it with your hands."
   - text: "Runs standalone on Meta Quest headsets as well as on PC VR through Steam, with no DAW or computer plugin involved."
   - text: "Patches can be shared online, and you can browse other users' creations at random; multichannel recording captures what you make."
 peers_checked: 2026-12-09

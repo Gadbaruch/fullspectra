@@ -21,7 +21,7 @@ last_update: "2026-11"
 last_update_note: Pico store v77.4.4 (2 Nov 2026); Meta Quest store shows v77.6.3 (undated); Steam Early Access launched 29 Oct 2026.
 added: 2026-12-06
 differentiators:
-  - text: The only patching environment on this shelf you play in VR, building with your hands in 3D space instead of on a screen.
+  - text: The only patching environment in this category you play in VR, building with your hands in 3D space instead of on a screen.
   - text: Built for multiplayer, so several people can patch and jam in the same world at the same time.
   - text: A patch can be a whole world, with physics, games and reactive visuals alongside the sound.
 peers_checked: 2026-12-10

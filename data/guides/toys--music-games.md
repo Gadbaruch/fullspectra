@@ -109,7 +109,7 @@ further:
 
 A music game is a game where the music is not just background: it is the thing you play. In most of them you watch notes come towards you and press, strike or step at exactly the right moment. In others you mix tracks, build songs or learn a real instrument while the game listens.
 
-A simple everyday comparison is clapping along at a concert. You hear the beat, predict when the next one will land and clap on it. A rhythm game measures how close you got, many times a second, and turns that into a score. Other music games care less about precision and more about expression, discovery or learning, and this shelf includes those too. What they share is that you can only do well by listening.
+A simple everyday comparison is clapping along at a concert. You hear the beat, predict when the next one will land and clap on it. A rhythm game measures how close you got, many times a second, and turns that into a score. Other music games care less about precision and more about expression, discovery or learning, and this category includes those too. What they share is that you can only do well by listening.
 
 ## How the game judges you
 

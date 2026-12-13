@@ -21,7 +21,7 @@ added: 2026-12-08
 differentiators:
   - text: "Scores you on a real instrument, a MIDI keyboard, a pad controller or a drum kit, rather than on a screen or game controller."
   - text: "Its lessons follow a structured learning path for drums, keys and finger drumming, with song lessons from popular tracks."
-  - text: "Sold as a subscription, with monthly or yearly plans after a 7-day free trial, unlike most games on this shelf."
+  - text: "Sold as a subscription, with monthly or yearly plans after a 7-day free trial, unlike most games in this category."
 peers_checked: 2026-12-09
 keywords:
   - k: educational
