@@ -21,10 +21,10 @@ last_update: "2026-11"
 last_update_note: "v1.1.1, 27 Nov 2026 (GitHub Releases); v1.1.0 (Oct 2026) rewrote event handling for better automation. Repo created Dec 2013; v0.5 announced June 2014 (Rekkerd)."
 added: 2026-12-08
 differentiators:
-  - text: "The only free, open-source synth in this category, and the only one that runs on Linux."
+  - text: "Free and open source under GPL-3.0, with builds for macOS, Windows and Linux."
   - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
   - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Modelled on the 1983 Yamaha DX7 and loads its original patches."

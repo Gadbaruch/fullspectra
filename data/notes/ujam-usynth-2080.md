@@ -11,3 +11,4 @@ For data/listings/ujam-usynth-2080.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: a preset synth for synthwave.
 - 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (viktor-nv-1, tanguy): still hold; `peers_checked` updated (Claude).

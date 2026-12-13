@@ -30,6 +30,7 @@ keywords:
     why: "The original's single panel of knobs and toggles above a keyboard, in black or clear."
   - k: evolving
     why: "Parameter Animator steps the filter, pitch mod and oscillator levels over time."
+peers_checked: 2026-12-13
 industry_use: none found
 risk_label: none
 reality_confidence: high

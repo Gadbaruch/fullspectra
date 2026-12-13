@@ -1,0 +1,21 @@
+# TANGUY: curator notes
+
+For data/listings/tanguy.md. Never shown on the site.
+
+## Pending keywords
+- monophonic → suggest: new (a feature, not a Feel; probably not needed)
+- web audio / browser → suggest: none (platform Web covers it)
+
+## Missing / to check
+- Demos: no YouTube video of TANGUY found (searches for TANGUY / tanguysynth on youtube.com return unrelated artists named Tanguy).
+- Reddit not searched (reddit.com blocked for the search tool). Instagram/TikTok not searched.
+- Image: no official screenshot exists (site, GitHub repo and luketeaford.com checked; the repo's only images are the wood and stone panel textures). The image is a headless-Chrome render of the official site's own files (HTML, CSS, JS, Basic Acid preset) downloaded from tanguysynth.com, because the live http page was blocked in headless Chrome. Typekit fonts may differ slightly from the live page.
+- https://tanguysynth.com doesn't respond; the listing links the http site.
+- The GitHub repo was restarted in March 2025 ("Restart", "2.0.0-alpha.0", "WIP simplification"); if a v2 goes live, update last_update and the image.
+- Firefox issues are per the 2014–2016 manual; current browser behaviour not tested.
+- The Playtronica collection tags it "additive"; the developer doesn't use that word, so it's not used.
+- Used by: none found (not expected for a 2014 hobby web synth; no SOS / MusicRadar search hits).
+- Differentiators: "One of four free synths in this category" on ob-xf, u-he-podolski and u-he-tyrelln6 no longer holds with TANGUY (free, open source) added; the count already looked off (4 `free` + 2 `open-source` + 5 `donation` before this). Peer listings not edited by this agent.
+
+## History
+- 2026-12-13 created and published by agent (found via the Playtronica Web Synths Collection, link sent by Gad). Filed under Instruments › Synths › Analog-style: the GitHub README calls it "a two oscillator monosynth built with Web Audio" that mimics "the pleasing characteristics of analogue synthesizers"; it's a playable subtractive synth for making tracks, not a toy. Checked all 86 published listings on the shelf: none runs on Web, but viktor-nv-1 (Web, same shelf) was being written in the same batch, so the browser differentiator avoids "the only". Facts from tanguysynth.com (home, manual, HTTP headers), the GitHub repo via API (created 2014-08-01, GPL-3.0, commits), luketeaford.com, Synthtopia (26 Aug 2014) and synth.playtronica.com.

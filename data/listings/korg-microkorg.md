@@ -22,7 +22,7 @@ differentiators:
   - text: "KORG's own software version of its 2002 microKORG virtual-analogue synth."
   - text: "Keeps the hardware's vocoder, with per-band level and pan, playable from any audio you route in."
   - text: "Swaps sounds with a hardware microKORG or microKORG S over MIDI."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: hardware-like
     why: "Recreates the original's engine, programs and vocoder, and talks to the hardware."

@@ -11,3 +11,4 @@ For data/listings/audimancy-chips.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: a small chiptune synth.
+- 2026-12-13 differentiators re-checked against new shelf peers (viktor-nv-1, tanguy): still hold; `peers_checked` updated (Claude).

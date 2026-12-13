@@ -9371,8 +9371,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "viktor-nv-1"
   },
   {
    "name": "DX7 Synth JS",
@@ -9384,8 +9385,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "dx7-synth-js"
   },
   {
    "name": "Acid Machine 2",
@@ -9397,8 +9399,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "acid-machine-2"
   },
   {
    "name": "TANGUY",
@@ -9410,8 +9413,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "tanguy"
   },
   {
    "name": "Web Modular",
@@ -9423,8 +9427,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "webmodular"
   },
   {
    "name": "Typedrummer",
@@ -9436,8 +9441,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "typedrummer"
   },
   {
    "name": "WebSynths Microtonal",

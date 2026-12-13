@@ -24,3 +24,4 @@ For data/listings/korg-opsix-native.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `sugar-bytes-aparillo` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: image from korg.com (Claude)
+- 2026-12-13 differentiators re-checked against new shelf peers (dx7-synth-js): still hold; `peers_checked` updated (Claude).

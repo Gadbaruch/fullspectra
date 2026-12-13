@@ -20,7 +20,7 @@ differentiators:
   - text: "West Coast-style synth after Buchla and Serge: complex oscillators with waveshaping and FM, plus a nine-type noise source."
   - text: "Modular-style modulation with no cables: every source is pre-wired to every destination, set from one Modulation window."
   - text: "Three built-in effects (Colour, Time, Space) treated as part of the instrument, plus a generative polyphonic arpeggiator and MPE."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: experimental
     why: "West Coast synthesis built for exploration."

@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Start with one oscillator and one filter, understand every knob, then add more."
 how_picked: "Ordered from first lesson to first big synth: a free course, simple one-page synths where nothing is hidden, a semi-modular to learn signal flow, then synths that show you what they're doing. Most are free."
-updated: 2026-12-08
+updated: 2026-12-13
 sections:
   - heading: First lesson
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "Free model of Oberheim's SEM: two oscillators, one filter and two envelopes on one small panel."
       - tool: nektar-bolt
         why: "No filter: two knobs shape the harmonics in the oscillator, so you hear exactly how overtones build a tone."
+      - tool: tanguy
+        why: "A free two-oscillator monosynth in a browser tab, with a manual written as a beginner's guide to synth programming and over 100 presets to take apart."
   - heading: Follow the signal
     picks:
       - tool: korg-arp-2600

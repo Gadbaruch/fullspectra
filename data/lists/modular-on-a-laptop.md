@@ -3,8 +3,8 @@ title: "Modular on a laptop: virtual racks and patchers"
 status: approved
 group: sound-design
 premise: "The patch-cable way of making sound, on the computer you already have."
-how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Five of them start free."
-updated: 2026-12-09
+how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Six of them start free."
+updated: 2026-12-13
 sections:
   - heading: Racks of modules
     picks:
@@ -22,6 +22,8 @@ sections:
     picks:
       - tool: u-he-bazillecm
         why: "Free, on one page: two digital oscillators with FM and phase distortion, a filter and a 16-step sequencer, all patched with cables."
+      - tool: webmodular
+        why: "Free in a browser tab: two each of oscillators, filters, amps, envelopes and LFOs on one panel, patched by dragging cables. A patch can be shared as a link."
       - tool: u-he-ace
         why: "Pre-wired so it makes sound straight away, with cables to reroute anything. A carefully chosen set of modules keeps it clear."
       - tool: xils-lab-xils-3-le

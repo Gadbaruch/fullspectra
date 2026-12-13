@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Open a tab and make music: full DAWs, shared sessions, trackers and drum machines."
 how_picked: "Everything here runs in a web browser with no download. We went past the beginner apps in our Start here list to the ones you can do real work in, and all are free or have a free plan."
-updated: 2026-12-09
+updated: 2026-12-13
 sections:
   - heading: A whole studio in a tab
     picks:
@@ -38,4 +38,6 @@ sections:
         why: "A free, open-source tracker you can play from a gamepad, or from an on-screen gamepad on a phone, with built-in synths and SFZ sample instruments."
       - tool: pizzaboss
         why: "A pizza-shaped groovebox that teaches as you go."
+      - tool: acid-machine-2
+        why: "Two 303-style acid synths and a drum machine with five kits, pattern banks and a song mode. It records WAV and opens old ReBirth song files."
 ---

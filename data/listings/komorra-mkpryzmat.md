@@ -27,6 +27,7 @@ keywords:
     why: "Feedback and cross-modulation."
   - k: detailed
     why: "223 parameters."
+peers_checked: 2026-12-13
 industry_use: none found
 risk_label: none
 reality_confidence: high

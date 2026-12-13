@@ -28,6 +28,7 @@ keywords:
     why: "Classic subtractive tone."
   - k: lightweight
     why: "Small and simple."
+peers_checked: 2026-12-13
 industry_use: none found
 risk_label: none
 reality_confidence: high

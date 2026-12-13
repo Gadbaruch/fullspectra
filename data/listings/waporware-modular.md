@@ -22,7 +22,7 @@ differentiators:
   - text: "A modular synth toy built in PICO-8: patch oscillators, envelopes and mixers."
   - text: "A sandbox for learning modular ideas and DSP basics."
   - text: "Includes a tracker-style sequencer."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-13
 keywords:
   - k: modular
     why: "Patch with cables."

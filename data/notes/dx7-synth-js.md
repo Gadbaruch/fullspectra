@@ -1,0 +1,22 @@
+# DX7 Synth JS: curator notes
+
+For data/listings/dx7-synth-js.md. Never shown on the site.
+
+## Pending keywords
+- fm / dx7 → suggest: new (function, covered by the category)
+- web / browser → suggest: none (it's the Web platform)
+
+## Missing / to check
+- first_release: the GitHub repo was created 30 Jan 2015 (initial commit dated 30 Nov 2014, possibly made before the repo went public); the developer's blog post is 4 Jan 2016. 2015-01 used, confidence medium.
+- On the live page (13 Dec 2026) the preset menu showed only "Init" until the page's first UI update; after that all 32 ROM1A voices appeared and E.PIANO 1 was selected. In normal use any click does this, but check in a real browser.
+- MIDI: the page logged "MIDI not initialized" in a headless browser (no MIDI devices); the blog post says MIDI devices must be connected before the browser starts. Not tested with hardware.
+- Demos: no YouTube video found that shows this tool (searched youtube.com twice). The developer's post links none.
+- Mentions: no review or news article found (searched synthtopia, cdm, kvraudio, musicradar, rekkerd, gearnews, bedroomproducersblog). Kept the Playtronica collection page and an HN comment.
+- Reddit not reachable from search in this session (domain blocked); sentiment unknown.
+- Image: the README image (images/yamaha-dx-7.png) is a photo of the hardware DX7, not the tool, so not used. Screenshot of the live page taken with the headless browser instead.
+- Used by: none found; not expected.
+- Developer entry: Matt Montag has no entry in data/developers.yaml (checked, not edited).
+
+## History
+- 2026-12-13 created and published by agent; found via Playtronica's web synth collection (synth.playtronica.com). Filed under Instruments › Synths › FM & additive: README calls it "DX7 FM synthesis using the Web Audio and Web MIDI API" and "a high-level emulation of DX7"; it's a playable polyphonic synth you could make a track with, so not Toys. Facts from the GitHub repo (README, LICENSE.txt, src/config.js, src/app.js, src/midi.js, commit history), the live page, the developer's post (mattmontag.com/?p=1705, 4 Jan 2016), synth.playtronica.com/dx7/ and HN item 38064856. Peers checked: all 17 listings on the shelf (none other runs on Web).
+- 2026-12-13 Hacker News comment removed from mentions by the lead (a user comment, not an outlet).

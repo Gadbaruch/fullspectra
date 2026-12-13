@@ -30,7 +30,7 @@ keywords:
 differentiators:
   - text: "Keeps the hardware's quirks: drain the battery, circuit-bend it, play it through a tiny speaker."
   - text: "Also runs on iPhone and iPad as an AUv3, and standalone."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: none found
 risk_label: none

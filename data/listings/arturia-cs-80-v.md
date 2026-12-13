@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Yamaha CS-80 model here, keeping its ribbon controller and polyphonic aftertouch."
   - text: "Brassy, cinematic polysynth sounds, with added modulation and effects."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: lush
     why: "Big, cinematic polysynth pads and brass."

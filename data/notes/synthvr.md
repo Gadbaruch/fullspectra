@@ -16,3 +16,4 @@ For data/listings/synthvr.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Modular synths (Toys test, see Missing): Steam and itch call it "a modular synthesizer environment built from the ground up for virtual reality", "based on the Eurorack standard". Facts from the Steam, Meta Horizon Store and itch.io pages, YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 19 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).

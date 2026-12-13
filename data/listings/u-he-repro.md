@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Two synths in one: a monophonic Pro-One-style Repro-1 and a Prophet-5-style Repro-5."
   - text: "Component-level modelling that keeps the originals' quirks."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

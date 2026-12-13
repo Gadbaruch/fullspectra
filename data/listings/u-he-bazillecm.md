@@ -20,9 +20,9 @@ last_update: "2021-08"
 last_update_note: "v1.0.1 (rev. 12185, 10 Aug 2021)"
 added: 2026-12-07
 differentiators:
-  - text: "The only free synth in this category: a compact Bazille on one page."
+  - text: "The only free plugin in this category: a compact Bazille on one page."
   - text: "A 16-step sequencer with morphable snapshots."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: experimental
     why: "Patchable PD, FM and fractal-resonance oscillators."

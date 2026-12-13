@@ -16,3 +16,4 @@ For data/listings/fantasysynth.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Grooveboxes: the developer calls it "an FM based Groovebox" with per-track pattern libraries and a multitrack arranger, a production tool rather than a game despite the game-style controls. Facts from the Steam API, store page and Steam news.
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).

@@ -23,3 +23,4 @@ For data/listings/unfiltered-audio-lion.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (audio-damage-phosphor-3, nektar-bolt); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sugar-bytes-aparillo); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (dx7-synth-js): still hold; `peers_checked` updated (Claude).

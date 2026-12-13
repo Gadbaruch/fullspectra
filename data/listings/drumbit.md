@@ -26,9 +26,9 @@ keywords:
   - k: hands-on
     why: "Every step, volume, pitch and pan is set right on the grid, with a keyboard mode for fast editing."
 differentiators:
-  - text: "The only browser groovebox here: free, with a 16-step grid."
+  - text: "A free browser drum machine with a 16-step grid and four patterns, playable without an account."
   - text: "Share patterns in the drumbit Club."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-13
 tags: []
 industry_use: none found
 risk_label: none

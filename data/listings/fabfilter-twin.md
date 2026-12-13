@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four oscillators and filters taken from FabFilter's filter plugins."
   - text: "Drag any modulation source onto any control; supports MPE and runs as AUv3 on iPad."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Analog-modelled oscillators with drift; FabFilter pitches it on vintage sound."

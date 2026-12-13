@@ -22,7 +22,7 @@ differentiators:
   - text: "Four oscillators you can play stacked as one voice, spread as four-voice poly, in unison or as a chord."
   - text: "Software can go far past the 1981 hardware: up to 128 voices and 16-voice unison."
   - text: "An eight-route virtual patch panel and two multi-effects on top of the original circuit."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Models KORG's 1981 Mono/Poly."

@@ -24,7 +24,7 @@ differentiators:
   - text: "A 14x15 routing matrix shows every connection as a patch cable; patching can be toggled on or off."
   - text: "Two VCOs, two LFOs, sample and hold, ring mod and noise, shared across both units without patching."
   - text: "Runs in a DAW or as a PLUG-OUT on SYSTEM-1, SYSTEM-1m and SYSTEM-8, with mapped hardware controls."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: modular
     why: "Semi-modular routing with a patch matrix."

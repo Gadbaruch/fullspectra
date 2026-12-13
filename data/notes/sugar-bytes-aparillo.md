@@ -12,3 +12,4 @@ For data/listings/sugar-bytes-aparillo.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under FM & additive: a cinematic FM synth.
 - 2026-12-09 differentiators re-checked against new shelf peer `korg-opsix-native` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (dx7-synth-js): still hold; `peers_checked` updated (Claude).

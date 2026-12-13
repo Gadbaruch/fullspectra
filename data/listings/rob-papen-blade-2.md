@@ -21,7 +21,7 @@ differentiators:
   - text: "Additive mode morphs between four additive waves, which you can draw or analyse from a sample."
   - text: "Arpeggiator with extra rows for XY pad position, plus ratcheting."
   - text: "Adds an analogue-style oscillator, noise, 32 filter types and three multi-effects."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: experimental
     why: "Harmonic control by XY pad rather than a standard subtractive layout."

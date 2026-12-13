@@ -28,3 +28,4 @@ For data/listings/audiomodern-playbeat-4.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiator 2 rewritten: "The only one here with a standalone app on both Windows and iPad" no longer holds now that rxb-workstation (standalone on Windows and iPad) is on the shelf; now says it runs as a plug-in and standalone on desktop and iPad (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).

@@ -22,7 +22,7 @@ differentiators:
   - text: "Emulates the 1971 Minimoog Model D: three oscillators, a ladder-style filter and two envelopes on one panel."
   - text: "Adds what the original lacked: polyphony and unison, presets, MPE and a delay."
   - text: "Also sold as separate modules inside Cherry Audio's Voltage Modular system."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Models the 1971 Minimoog Model D."

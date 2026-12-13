@@ -1,0 +1,20 @@
+# Viktor NV-1: curator notes
+
+For data/listings/viktor-nv-1.md. Never shown on the site.
+
+## Pending keywords
+- virtual analog → suggest: none (it's the shelf, not a Feel)
+- patch sharing by URL → suggest: social (used)
+
+## Missing / to check
+- Image is our own screenshot of the live web app (headless Chromium, 13 Dec 2026), not a developer-made image. The only official images found are the site's social cards (images/cards/twitter-card.jpg), which show the older 2015–16 panel without the arpeggiator, compressor panel and voices knob, so they weren't used.
+- The live footer credits "UNIVERSLESS Ltd" and an overlay advertises UNIVERSLESS-1 ("the sequel to NV-1", free beta). Consider listing UNIVERSLESS-1 separately once it's out of beta.
+- Version 2.0.0 (arpeggiator) is marked "unreleased" in the README but merged and deployed to the site (gh-pages, Feb 2026); the arpeggiator shows in the live app.
+- Web MIDI browser support today not tested; Synthtopia (2015) and the developer said Chrome and Safari worked then. Safari no longer ships Web MIDI, so only "such as Chrome" is stated.
+- Ask.audio article ("The Viktor NV-1 Synth Will Blow You Away…") returned 403; not used. Electronic Beats and Product Hunt pages seen in search only.
+- Reddit not reachable from this session (search domain blocked); no sentiment recorded.
+- Video t9y3RRTsRW8 (Serbian/Croatian demo) failed oEmbed, left out.
+- Used by: none found (no SOS / MusicRadar search hits for the name).
+
+## History
+- 2026-12-13 created and published by agent (found via synth.playtronica.com). Filed under Instruments › Synths › Analog-style: the developer calls it a "Synthesizer built on the Web Audio API", Synthtopia's launch post calls it a multi-oscillator virtual analog synth with a Moog-inspired design, and the panel is a classic subtractive layout (3 oscillators, mixer, noise, low-pass filter, two ADSRs, LFO). It's playable with a MIDI keyboard, so it's an instrument, not a toy. No other web-only tool on this shelf (86 peers checked, all desktop plug-ins). Facts from nicroto.github.io/viktor (page source and live app), GitHub (README release history, commits, MIT licence), CDM and gearnews (Aug 2017), Synthtopia (Sep 2015), Experiments with Google, YouTube oEmbed.

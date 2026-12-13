@@ -12,3 +12,4 @@ For data/listings/cherry-audio-atomika.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Analog-style: a vintage Soviet synth recreation.
 - 2026-12-09 differentiators re-checked against new shelf peers (cherry-audio-sh-max, cherry-audio-yellowjacket, ujam-usynth-2080, ujam-vox-humana, imaginando-tv3, tal-pha, xils-lab-polym); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (soraboy, audimancy-chips, tom-trnk-deimos, chiptune-anatomy-punk-console, mika-micro, chip-o-tronic, aconite-lich); still hold, `vs` updated (Claude).
+- 2026-12-13 differentiators re-checked against new shelf peers (viktor-nv-1, tanguy): still hold; `peers_checked` updated (Claude).
