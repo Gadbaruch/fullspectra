@@ -16,3 +16,4 @@ For data/listings/groovedeck.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam tags it Simulation/Indie, but it's a music tool: the developer calls it "a free, early access beat machine" with drum machines, synths, samplers and step sequencers, so it's filed under Grooveboxes. Facts from the Steam API, store page and Steam news.
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).

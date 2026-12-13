@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Minimoog Model D monosynth."
   - text: "Arturia adds polyphony, modulation and effects."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Ladder-filter analog tone."

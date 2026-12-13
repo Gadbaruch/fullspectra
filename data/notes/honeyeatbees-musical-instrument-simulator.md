@@ -17,3 +17,4 @@ For data/listings/honeyeatbees-musical-instrument-simulator.md. Never shown on t
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (typedrummer): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).

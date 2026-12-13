@@ -1,0 +1,22 @@
+# Chromatone Elements: curator notes
+
+For data/listings/chromatone-elements.md. Never shown on the site.
+
+## Pending keywords
+- multilayered / layered → suggest: new (the developer's own word: "multilayered polyphonic synthesizer")
+- colour-coded notes / synesthesia → suggest: visual (already used)
+
+## Missing / to check
+- Shelf: filed under Synths › Analog-style with the other subtractive browser synths (TANGUY, Viktor NV-1), because three of its four layers are oscillator or noise sources through a resonant filter with filter and amplitude envelopes. It is not modelled on a hardware synth, and one layer (String) is Karplus–Strong, so Synths › Physical modelling is the alternative.
+- Name: the page title and og:title say "Elements by Chromatone", og:site_name "Chromatone Elements", the PWA manifest "Elements Synth" and Chromatone's own synthesis page "Elements synth". Listed as "Chromatone Elements" to tell it apart from Mutable Instruments Elements and MacBeth Elements.
+- Developer: no Chromatone entry in data/developers.yaml yet (first listing). Author "Denis Starov" from the app's meta author tag; Thailand from the chromatone GitHub org and the davay42 profile. chromatone.center itself names no person.
+- Features read from the live app (info panel, UI), the source on GitHub (elements/*.js, composables) and the README/CHANGELOG: six voices, four layers (Round: sine/triangle; Fat: band-limited saw/square; String: Karplus–Strong; Noise: white/pink noise through a band-pass), Pingpong delay and SRVB reverb, Web MIDI input with a MIDI channel control, computer and on-screen keyboard, scale choice (tonal library), oscilloscope and FFT. Envelope and vibrato times are scaled by 15/BPM in the code. The "Sampler" layer exists in the code but is commented out. Settings persist in localStorage; no presets, sequencer, audio recording or MIDI out found in the UI.
+- Not tested with a real MIDI controller.
+- Demos: YouTube searches ("Chromatone Elements synth", "chromatone elements polyphonic synth elementary.js") found no video of this app; the Chromatone channel (@chromatone.center) exists but no Elements video surfaced. demos left empty.
+- Mentions: only the Playtronica/Chromatone Web Synths Collection entry. No coverage found on CDM, Synthtopia or the other outlet groups (searches return MacBeth and Mutable Instruments Elements instead).
+- Reddit, Instagram, TikTok: not searched. Equipboard: not checked (not expected for a free web app).
+- Used by: none found.
+- ui-1 is the official og:image (shows the keyboard and scope; a "Chromatone" tooltip at the bottom right). ui-2 is our screenshot of the current v0.6.1 interface.
+
+## History
+- 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Instruments › Synths › Analog-style: the developer calls it a "multilayered polyphonic synthesizer web-app" and lists it on its Synthesis practice page; it's a playable MIDI synth you could record a part from, so Instruments, not Toys. Differentiators checked against all 88 analog-style listings (closest peers: TANGUY and Viktor NV-1, the other free browser synths; SubBoomBass 2 also has Karplus–Strong, so no "only" claim on the string layer). Facts from elements.chromatone.center (page meta, manifest, live app), github.com/chromatone/elements (README, CHANGELOG, package.json, source, API: created 2024-11-09, MIT, last push 2026-11-11), chromatone.center/practice/synth/ and synth.playtronica.com/elements.

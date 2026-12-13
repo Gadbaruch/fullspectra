@@ -22,7 +22,7 @@ differentiators:
   - text: "The software twin of Roland's 2014 AIRA SYSTEM-1, built with Analog Circuit Behavior modelling."
   - text: "Twelve oscillator types including Super Saw, Super Square, FM and Vowel, plus sub oscillator and noise."
   - text: "Works as an editor and librarian for SYSTEM-1 and SYSTEM-1m hardware."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: bright
     why: "Super Saw and Super Square oscillators."

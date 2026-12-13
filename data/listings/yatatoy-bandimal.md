@@ -31,7 +31,7 @@ differentiators:
   - text: "Melodies are composed on a kalimba-style bar laid out on pentatonic scales, so any note combination stays in tune."
   - text: "Nine animals act as a band, each with its own melody, effect and loop speed, over a beat section that mixes hi-hats, snares and kicks."
   - text: "Songs are saved to a collection inside the app, and it runs offline with no ads."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -108,16 +108,6 @@ mentions:
     url: https://www.aalto.fi/en/news/student-wins-major-award-with-mobile-music-app
     note: "University news on its student's Apple Design Award for BANDIMAL."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@YATATOYDOTCOM
   sentiment: "4.7 out of 5 from 2,308 US App Store ratings; won a 2018 Apple Design Award."
 ---
 

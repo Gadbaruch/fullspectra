@@ -22,7 +22,7 @@ differentiators:
   - text: "A claymation choir of mountain goats sings the chords you pick."
   - text: "16 chord bells including borrowed and colour chords, in any key."
   - text: "Saves the progression as MIDI for any DAW."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: playful
     why: "Singing goats."

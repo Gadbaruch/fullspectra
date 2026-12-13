@@ -31,7 +31,7 @@ differentiators:
   - text: "Each tile sets both a sound and a dance move, so every loop is also an animation of the animal playing it."
   - text: "A paid iPhone and iPad app with no browser version, made for young children (App Store age rating 4+)."
   - text: "Several animals can loop together, building a small multitrack piece from tiles."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -96,16 +96,6 @@ mentions:
     url: https://www.techlearning.com/resources/explore-rhythm-and-melody-with-fun-music-app
     note: "Teacher resource; notes that creations can't be saved or shared."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@YATATOYDOTCOM
   sentiment: "App Store reviews (4.6 from 386 US ratings) love the animation; the recurring wish is a way to save and share loops."
 ---
 

@@ -13,3 +13,4 @@ For data/listings/detune-triangles.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Musical toys: DETUNE calls it 'a creative sound toy'. Facts from the Steam API and news, detune.co.jp, the US App Store page, YouTube oEmbed and search results.
 - 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (typedrummer): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).

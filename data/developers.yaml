@@ -2733,6 +2733,17 @@ yatatoy:
   about: "Studio making playful apps for kids, including LOOPIMAL, BANDIMAL and MIXIMAL; the App Store seller is YATATOY Oy."
   checked: false
   source: https://www.yatatoy.com/
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@YATATOYDOTCOM
 
 planeta:
   name: Planeta

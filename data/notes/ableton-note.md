@@ -25,3 +25,4 @@ For data/listings/ableton-note.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 audit re-check: price ($6.99 App Store), platforms, formats, last update (v2.1.2, 22 Oct) unchanged (Claude)
 - 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).

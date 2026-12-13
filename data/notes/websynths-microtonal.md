@@ -1,0 +1,23 @@
+# WebSynths Microtonal: curator notes
+
+For data/listings/websynths-microtonal.md. Never shown on the site.
+
+## Pending keywords
+- microtonal / alternative tunings → suggest: new (the product's core; closest Feel used: experimental)
+
+## Missing / to check
+- Developer: Mitch Wells, from the page's `author` and `copyright` meta tags ("© 2014-2021 Mitch Wells"); the visible page names only "WebSynths". YouTube channel @miatch ("Mitch Wells") exists but wasn't used. WebSynths is a new developer; developers.yaml has no entry (run `npm run tidy -- --developers`; Grooves shares it).
+- first_release "2014" from the copyright line; Gearnews covered it in March 2016 and a 2015 Synthtopia comment linked it (search snippet, not opened). Launch date not found.
+- last_update 2022-12 from the Last-Modified header of microtonal-66.js (4 Dec 2022); a server date, not a changelog. Page modified 23 Jan 2022 (WordPress meta).
+- Preset count: the page says "over 130"; the preset menu lists 136. Gearnews (2016) said 137.
+- "Two others" in the tuning differentiator = "the celestial tuning system" and "keraly sequence" (read from the pitch-system menu); not explained on the page.
+- Mobile: the developer calls it "mobile-first"; not tested on a phone. MIDI not tested with a controller.
+- Filed under Synths › Analog-style as a subtractive VA synth (MusicRadar calls it a "VA synthesizer"); it models no specific hardware. Microtonal synths have no shelf of their own; Instruments › Experimental was the alternative.
+- DJ Mag 2017 piece: only its meta description was read (body didn't load in headless browser). It's about "Websynths", the synth that is now Microtonal (2017 was before Grooves).
+- Ask.Audio "WebSynths Is A Free Browser Modular Synth That Sounds Incredible" turned up in search but its URL returns 404; not used.
+- Vintage Synth Explorer article: no date found on the page.
+- Demos: only the Beat Theory Music Ed. intro (linked from the official page). No official Microtonal video found on @websynths via search. Reddit, Instagram, TikTok not searched. Equipboard: nothing found in search.
+- Used by: none found (one SOS / MusicTech / Attack / Equipboard search for "websynths").
+
+## History
+- 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Instruments › Synths › Analog-style: the developer describes it as "a FREE browser-based synthesizer" with 3 oscillators, 2 filters, LFOs, envelopes and effects (subtractive), and MusicRadar calls it a VA synth; playable with MIDI and recordable, so it's a tool, not a toy. Same shelf as the browser synths TANGUY and Viktor NV-1. Differentiators checked against all 88 analog-style listings; none mentions microtonal tuning, but no "only" claim was made since many plug-ins support microtuning without saying so in their listings. Facts from websynths.com/microtonal/ (page text, meta, app menus), the official share image, MusicRadar, DJ Mag (meta), Gearnews, Vintage Synth Explorer and YouTube oEmbed.

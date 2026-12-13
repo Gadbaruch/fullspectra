@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Circuit-simulation modelling that uses a lot of CPU for a convincingly analogue sound."
   - text: "Mix and match oscillators, filters and envelopes from different classic synths."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: staple
 risk_label: none

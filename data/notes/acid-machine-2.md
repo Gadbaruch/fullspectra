@@ -23,3 +23,4 @@ For data/listings/acid-machine-2.md. Never shown on the site.
 
 ## History
 - 2026-12-13 created and published by agent from a link found via synth.playtronica.com (sent by the coordinator for Gad). Filed under Workstations › Grooveboxes: the developer's page says "Create acid techno in your browser with 2 simulated 303 synths and a drum machine", with pattern banks, a song sequencer and WAV recording, so it's a sequenced drum+synth box you can make a track with, not a toy. Closest peer: rp-8 (also ReBirth-style); differentiators compared against all 23 grooveboxes listings. Facts from errozero.co.uk/acid-machine/ (page meta), the live app (UI, About page, app code), the official screenshot, FACT, CDM, MusicRadar, Mixmag and YouTube oEmbed.
+- 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).

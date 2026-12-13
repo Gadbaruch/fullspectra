@@ -9455,8 +9455,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "websynths-microtonal"
   },
   {
    "name": "WebSynths Grooves",
@@ -9468,8 +9469,9 @@
     "https://www.websynths.org/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "websynths-grooves"
   },
   {
    "name": "PIXELSYNTH",
@@ -9481,8 +9483,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "pixelsynth"
   },
   {
    "name": "Roland50.studio",
@@ -9494,8 +9497,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "roland50-studio"
   },
   {
    "name": "Elements",
@@ -9507,8 +9511,9 @@
     "https://chromatone.center/practice/synth/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "chromatone-elements"
   },
   {
    "name": "Multiplayer Piano",
@@ -9520,8 +9525,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "multiplayer-piano"
   },
   {
    "name": "Online Sequencer",

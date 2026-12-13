@@ -16,3 +16,4 @@ For data/listings/typedrummer.md. Never shown on the site.
 
 ## History
 - 2026-12-13 created and published by agent (found via synth.playtronica.com). Filed under Musical toys: the site calls it "an instrument for making ascii beats" and Playtronica tags it "Type your drum loops"; it is one looping line of up to 102 characters at a fixed tempo, with no export (share link only), so it's for play rather than making tracks. Typatone (same shelf) is the melodic text counterpart. Facts from typedrummer.com (page and its script), kylestetz.com, synth.playtronica.com, GitHub API, YouTube oEmbed and search results. No existing shelf differentiator is made untrue.
+- 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).

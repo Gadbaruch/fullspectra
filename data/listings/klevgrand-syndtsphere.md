@@ -30,7 +30,7 @@ keywords:
     why: "One sphere plus glide, pitch-bend, legato and a ping-pong delay."
   - k: visual
     why: "The sphere shows how much of each nearby preset is in the current sound."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

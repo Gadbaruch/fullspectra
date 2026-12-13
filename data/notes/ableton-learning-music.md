@@ -23,3 +23,4 @@ For data/listings/ableton-learning-music.md. Never shown on the site.
 - 2026-12-10 audit: re-verified against learningmusic.ableton.com; free in the browser with no sign-up, no dated update shown; no changes (Claude)
 - 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (typedrummer): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).

@@ -22,7 +22,7 @@ differentiators:
   - text: "A software bass synth from Moog itself: two layers, each with two oscillators and a sub with its own filter."
   - text: "Two Moog-style resonant filters per layer, and a third filter only for the sub-oscillator."
   - text: "Each layer has three LFOs, three envelopes and two random generators for modulation."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Moog-style ladder filters and a dedicated sub for round low end."

@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of the 1981 JUPITER-8, built with its Analog Circuit Behavior modelling."
   - text: "Keeps the original's split and dual modes, arpeggiator and cross-mod, with a resizable v2 interface."
   - text: "Also loads into a SYSTEM-8 hardware synth as a PLUG-OUT."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "Model of a 1981 Roland polysynth."

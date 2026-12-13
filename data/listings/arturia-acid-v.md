@@ -18,9 +18,9 @@ last_update: "2025-10"
 last_update_note: "v1.1.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Roland TB-303 model in this category, with a 64-step polymetric sequencer."
+  - text: "Arturia's model of the Roland TB-303, with a 64-step polymetric sequencer."
   - text: "Three modulators and 17 effects added on top of the 303."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Built around the squelchy, distorted 303 bass line sound."
