@@ -3,7 +3,7 @@ schema_version: 14
 name: "Voltage Amps"
 slug: waves-voltage-amps
 developer: Waves
-category: effects/saturation-distortion
+category: effects/amp-sims
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 99
@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Seven newly designed guitar and bass amps rather than models of existing ones."
   - text: "Over 400 artist presets."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: gritty
     why: "Classic and modern amp drive."

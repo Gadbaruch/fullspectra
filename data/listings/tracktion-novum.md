@@ -43,7 +43,15 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.tracktion.com/
-images: []
+images:
+  - src: /images/tools/tracktion-novum/ui-1.webp
+    alt: "Novum main window: preset list, layered spectral display, timbre slots and grain controls"
+    source: "Image: Tracktion / Dawesome"
+    permission: "official site, https://www.tracktion.com/products/novum (assets.tracktion.com/img/products/novum/novum-hero.jpg), downloaded 2026-12-13"
+  - src: /images/tools/tracktion-novum/ui-2.webp
+    alt: "Novum grain controls: size, density, jitter and the grain position dial"
+    source: "Image: Tracktion / Dawesome"
+    permission: "official site, https://www.tracktion.com/products/novum (assets.tracktion.com/img/products/novum/novum-feature-granular.jpg), downloaded 2026-12-13"
 demos:
   - title: "Novum - an overview"
     youtube_id: "gqE3kIGdvjQ"

@@ -3,7 +3,7 @@ schema_version: 14
 name: "bx_console SSL 4000 E"
 slug: brainworx-bx-console-ssl-4000-e
 developer: "Brainworx"
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]
@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "An SSL 4000 E channel strip approved by SSL, with filters, EQ, compressor, gate/expander and console drive."
   - text: "Tolerance Modeling gives each instance slightly different component values, like the channels of a real desk."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Scheps Omni Channel 2"
 slug: waves-scheps-omni-channel
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A modular channel strip with reorderable modules: preamp/saturation, EQ, compressor, de-esser, gate and more."
   - text: "Andrew Scheps' go-to combinations as starting points."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: warm
     why: "Preamp saturation and analogue-style EQ."

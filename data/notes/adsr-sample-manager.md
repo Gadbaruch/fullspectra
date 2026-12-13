@@ -20,3 +20,4 @@ For data/listings/adsr-sample-manager.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Sample management: ADSR's page title is "sample management software and plugin for Mac & Windows" and its FAQ calls it "a sample organizer, sample browser and sample finder in one plugin and app". Facts from the product page and the credits/plans page on adsrsounds.com. Demos checked with YouTube oEmbed (7).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-13 audit re-check: version 1.9.8 added to last_update_note (product page); price ($39.99), platforms, formats (VST3/AU/AAX/CLAP/Standalone), credits pricing unchanged (Claude)

@@ -53,7 +53,7 @@ stores:
   - label: "Google Play"
     url: https://play.google.com/store/apps/details?id=com.deflemask.mobile
   - label: "itch.io (Windows)"
-    url: https://deflemask.itch.io/windows
+    url: https://pareidolabs.itch.io/windows-deflemask
 links:
   - label: "Developer"
     url: https://www.deflemask.com/

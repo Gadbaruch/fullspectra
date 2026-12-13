@@ -23,3 +23,4 @@ For data/listings/vital.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (tonecraft-tokyo-locus-wave); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
+- 2026-12-13 critic: added Standalone to formats (ships a standalone app); price note gains Basic's 25 wavetables and 5 text-to-wavetable requests/day (vital.audio); differentiators rewritten: spectral warping is shared with Minimal Audio Current on this shelf, so now free full synth, text/audio-to-wavetable, Linux + standalone (Claude)

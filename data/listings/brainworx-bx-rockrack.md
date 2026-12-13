@@ -3,7 +3,7 @@ schema_version: 14
 name: "bx_rockrack V3"
 slug: brainworx-bx-rockrack
 developer: "Brainworx"
-category: effects/saturation-distortion
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]
@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Eight guitar amps in one plugin, from Brainworx's amp-modelling work."
   - text: "Runs in any DAW, while many of Brainworx's single-amp models are UAD-only."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

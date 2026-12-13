@@ -17,8 +17,8 @@ difficulty: advanced
 difficulty_reason: "GarageBand users feel at home quickly, but the full feature set (Flex, Smart Tempo, Atmos, scripting) is deep."
 first_release: "1993"
 first_release_confidence: medium
-last_update: "2026-11"
-last_update_note: "Logic Pro 13.0 for Mac (5 Nov 2026) and Logic Pro for iPad 4.0 (18 Nov 2026), per the App Store version history"
+last_update: "2026-12"
+last_update_note: "Logic Pro 13.0.1 for Mac (about 9 Dec 2026; 13.0 was 5 Nov 2026) and Logic Pro for iPad 4.0 (18 Nov 2026), per the App Store version history"
 added: 2026-12-07
 differentiators:
   - text: "Apple's DAW for Mac and iPad, with Session Players, Chord ID and Stem Splitter."

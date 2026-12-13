@@ -3,7 +3,7 @@ schema_version: 14
 name: "JC-120 Jazz Chorus"
 slug: roland-jc-120
 developer: Roland
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "Mac (Apple Silicon native) and Windows plugin through Roland Cloud · internet needed to authenticate"
 formats: [VST3, AU, AAX]
@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of its JC-120 Jazz Chorus amp (1975), known for its clean tone and stereo chorus."
   - text: "Both channels, vibrato and chorus, with selectable stereo modes and tempo sync for modern sessions."
   - text: "Speaker simulation with several mics, positions and distances plus room ambience; also used on keys and drums."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: transparent
     why: "Known for an ultra-clean amp tone."

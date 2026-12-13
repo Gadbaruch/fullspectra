@@ -43,7 +43,15 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.vsl.co.at/products/synchron/percussion-2
-images: []
+images:
+  - src: /images/tools/vienna-symphonic-library-synchron-percussion-ii/ui-1.webp
+    alt: "Synchron Player with the Musser vibraphone: beater, articulation and motor switches, Perform sliders"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official site, https://www.vsl.co.at/products/synchron/percussion-2 (synchronpercussionii_gui_mallets_700x513.png), downloaded 2026-12-13; shows Synchron Player 1.1, as on the product page"
+  - src: /images/tools/vienna-symphonic-library-synchron-percussion-ii/ui-2.webp
+    alt: "Synchron Player with the Waldteufel (friction drum) loaded and the preset browser open"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official site, https://www.vsl.co.at/products/synchron/percussion-2 (synchronpercussionii_gui_orchpercussion_700x517.png), downloaded 2026-12-13; shows Synchron Player 1.1, as on the product page"
 demos:
   - title: "Synchron Percussion II – Introduction & Overview"
     youtube_id: "YdyNP55t0rs"

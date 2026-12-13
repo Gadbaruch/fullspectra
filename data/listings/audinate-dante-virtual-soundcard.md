@@ -41,11 +41,11 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://www.audinate.com/dante-virtual-soundcard
+url: https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/
 stores: []
 links:
   - label: "Developer"
-    url: https://www.audinate.com/dante-virtual-soundcard
+    url: https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/
   - label: "User guide (PDF, v4.5)"
     url: https://dev.audinate.com/GA/dvs/userguide/pdf/latest/AUD-MAN-DanteVirtualSoundcard_4.5.x-v1.0.pdf
 images:

@@ -22,3 +22,4 @@ For data/listings/acoustica-mixcraft.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
 - 2026-12-12 audit: keyword not on the Feels list replaced (`beginner-friendly` → `high-level`); the build warned on it (Claude)
+- 2026-12-13 audit re-check: price ($39/$79/$149, rent-to-own from $8/month), platforms (Windows only), formats, last update (10.6, no date published) unchanged (Claude)

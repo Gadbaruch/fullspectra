@@ -3,7 +3,7 @@ schema_version: 14
 name: "GTR Solo"
 slug: waves-gtr-solo
 developer: Waves
-category: effects/saturation-distortion
+category: effects/amp-sims
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 49
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A streamlined amp suite: 10 amps, 13 stomps and 10 cabinets."
   - text: "Made for simple direct-recording tone."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -17,7 +17,7 @@ difficulty_reason: "Play chords on a keyboard and it voices and strums them like
 first_release: "2015-03"
 first_release_confidence: high
 last_update: "2026-01"
-last_update_note: "v2.4.6, 19 Jan 2026 (AAS installers page): VST3 SDK update, NKS support, MIDI program change fixes"
+last_update_note: "v2.4.6, 19 Jan 2026 (AAS installers page): MIDI program changes in VST3 hosts, reverb fix at higher sample rates"
 added: 2026-12-07
 differentiators:
   - text: "Play a chord on the keyboard and it voices it the way a guitarist would on the fretboard, then strums or picks it."

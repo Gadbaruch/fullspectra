@@ -4,7 +4,7 @@ name: "32Classic Channel Strip"
 slug: harrison-32classic-channel-strip
 developer: Harrison Audio
 developer_note: "US console maker (now part of Solid State Logic) behind Mixbus"
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15 or later · Windows 10 or later · mono, stereo and up to 16 channels · Linux no longer supported · VST2 also offered"
 formats: [VST3, AU, AAX]
@@ -22,6 +22,7 @@ differentiators:
   - text: "Models the channel strip of Harrison’s 32 Series console: four-band EQ, filters, compressor and gate."
   - text: "A Drive control adds the console preamp’s transformer saturation."
   - text: "Compressor with Comp, Level and Limit modes; reorder gate, compressor and EQ."
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Classic console sound."

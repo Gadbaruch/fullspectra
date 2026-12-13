@@ -48,7 +48,11 @@ links:
     url: https://acondigital.com/blog/remix-released
   - label: "Manual (PDF)"
     url: https://acondigital.com/docs/Remix_en_779d9a760f.pdf
-images: []
+images:
+  - src: /images/tools/acon-digital-remix/ui-1.webp
+    alt: "Remix plug-in: gain faders, meters and sensitivity knobs for vocals, piano, bass and drums"
+    source: "Image: Acon Digital"
+    permission: "official video thumbnail, https://www.youtube.com/watch?v=mQZZLrOH8f0 (Acon Digital), downloaded 2026-12-13; cropped to the plug-in window"
 demos:
   - title: "Introduction to Acon Digital Remix"
     youtube_id: "mQZZLrOH8f0"

@@ -8,17 +8,17 @@ platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 49
 price_model: paid
-price_note: "€49 on Minimal Audio's store (USD assumed equal) · free trial · also in All Access, Minimal Audio's rent-to-own plan for its whole catalogue (€15/month)"
+price_note: "$49 / €49 list (KVR, Plugin Boutique; Minimal Audio's site blocks automated checks) · free trial · also in All Access, Minimal Audio's rent-to-own plan for its whole catalogue (€15/month)"
 difficulty: intermediate
 difficulty_reason: "Drawing filter shapes is quick; morphing between paths takes some exploring."
-first_release: "2022-09"
+first_release: "2022-07"
 first_release_confidence: high
-last_update: "2022-09"
-last_update_note: "No later version noted on the page"
+last_update: "2026"
+last_update_note: "KVR lists version 1.6.0 (Universal 2 on Mac) in December 2026; its date wasn't found; year = when it was confirmed listed. Launched 27 Jul 2022 (KVR news)"
 added: 2026-12-08
 differentiators:
   - text: "You draw several EQ curves and a Morph knob moves between them, so the filter shape itself animates."
-  - text: "Seven filter types with shift, pinch, spread and scale controls that move all the bands at once."
+  - text: "Seven filter types, each band routable to stereo, left, right, mid or side, with Shift, Pinch, Spread and Scale moving all bands at once."
   - text: "Series or parallel routing and over 100 presets."
 peers_checked: 2026-12-09
 keywords:

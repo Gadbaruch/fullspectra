@@ -22,3 +22,4 @@ For data/listings/ableton-live.md. Never shown on the site.
 - 2026-12-08 prices moved into `prices` (one row per edition/platform; the site shows a price table and works out "From"), requested by Gad.
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-13 audit re-check: last update 2026-10 → 2026-12 (Live 12.4.17 bugfix, 10 Dec 2026, release notes); price_note now mentions the 20% Live 12 sale until Live 13; EUR list prices, platforms, formats unchanged (USD not shown to our region, kept) (Claude)

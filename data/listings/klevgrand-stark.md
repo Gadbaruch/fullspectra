@@ -4,7 +4,7 @@ name: "STARK"
 slug: klevgrand-stark
 developer: Klevgrand
 developer_note: "Swedish maker of plugins and iOS apps, including OneShot, DAW Cassette and Brusfri"
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon native) and Windows 7 SP1+ · iPad app as AUv3 and standalone"
 formats: [VST3, AU, AAX, AUv3, Standalone]
@@ -22,7 +22,7 @@ differentiators:
   - text: "Amp, cabinet and room are Klevgrand's own algorithms, with no convolution or impulse responses."
   - text: "12 amps, 10 cabinets and six rooms that can be mixed freely, plus a drag-and-drop pedalboard."
   - text: "Includes a version of Klevgrand's Brusfri noise reducer, and runs on iPad as well."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: warm
     why: "Amp models with clean and overdrive channels."

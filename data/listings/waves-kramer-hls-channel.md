@@ -3,7 +3,7 @@ schema_version: 14
 name: "Kramer HLS Channel"
 slug: waves-kramer-hls-channel
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models a vintage Helios console channel, developed with Eddie Kramer."
   - text: "Preamp and EQ with high-end presence and fat low boosts."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

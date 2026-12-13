@@ -26,3 +26,4 @@ For data/listings/apple-mainstage.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)
 - 2026-12-10 differentiators re-checked against new shelf peer `audiobus` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 audit re-check: last update → 2026-12 (5.0.1, about 9 Dec 2026, "4d ago" on the Mac App Store); added macOS 26.1+ to platforms_note; price $29.99 unchanged (Claude)

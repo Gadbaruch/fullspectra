@@ -556,6 +556,13 @@
           ]
         },
         {
+          "slug": "amp-sims",
+          "name": "Amp & cab sims",
+          "description": "Guitar and bass amps, cabinets and pedalboards in software.",
+          "intro": "Software amps for guitar and bass: models and captures of real amplifiers, the cabinets and mics in front of them, and the pedals before them. Single-amp models sit beside full rigs you can build a whole tone in.",
+          "sub_shelves": []
+        },
+        {
           "slug": "dynamics",
           "name": "Dynamics",
           "description": "Compressors, limiters, gates and transient shapers.",
@@ -596,6 +603,13 @@
               "dev": "FabFilter"
             }
           ]
+        },
+        {
+          "slug": "channel-strips",
+          "name": "Channel strips",
+          "description": "A console channel in one plugin: preamp, EQ, dynamics.",
+          "intro": "One plugin per track that works like a mixing-desk channel: preamp or drive, EQ, compressor and gate in a fixed or reorderable chain. Models of famous consoles sit beside modern strips built from scratch.",
+          "sub_shelves": []
         },
         {
           "slug": "modulation",

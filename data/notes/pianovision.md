@@ -23,3 +23,4 @@ For data/listings/pianovision.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (odio-spatial-soundscapes); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (korg-gadget-vr, vinyl-reality); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peers `boclaa`, `movemusic-control` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 critic: no errors found; price, Plus tiers, features and headsets match pianovision.com (site names Quest 2/3/3S, not Pro: Pro kept from the Meta store, recheck); images show the current app (Claude)

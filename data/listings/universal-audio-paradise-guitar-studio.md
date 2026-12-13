@@ -4,7 +4,7 @@ name: "Paradise Guitar Studio 2"
 slug: universal-audio-paradise-guitar-studio
 developer: Universal Audio
 developer_note: "California maker of the UAD plugins, Apollo interfaces and LUNA, known for its hardware emulations"
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "Runs natively on macOS and Windows; no UA hardware needed"
 formats: [VST3, AU, AAX]
@@ -23,7 +23,7 @@ differentiators:
   - text: "15 UAD amp models, including JCM800, Rectifier and 'block letter' high-gain models added in v2."
   - text: "Over 50 curated cab and mic pairings and 30+ pedals and studio effects, 1176 compression included."
   - text: "Smart Search finds presets from a description of an artist or tone, across 500+ curated chains."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: realistic
     why: "Models of specific amps, cabs and pedals."

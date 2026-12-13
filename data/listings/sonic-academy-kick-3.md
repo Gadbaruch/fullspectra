@@ -47,7 +47,11 @@ links:
     url: https://www.sonicacademy.com/products/kick-3/tutorials
   - label: "Preset packs"
     url: https://www.sonicacademy.com/products/kick-3/presets
-images: []
+images:
+  - src: /images/tools/sonic-academy-kick-3/ui-1.webp
+    alt: "KICK 3.5 main view: pitch envelope over the kick waveform, layers, macros and limiter"
+    source: "Image: Sonic Academy"
+    permission: "official video thumbnail, https://www.youtube.com/watch?v=5iikML0j1B4 (Sonic Academy), downloaded 2026-12-13; cropped to the plug-in window (right edge cut in the original)"
 demos:
   - title: "KICK 3.5 Walkthrough: Every New Feature Explained!"
     youtube_id: "5iikML0j1B4"

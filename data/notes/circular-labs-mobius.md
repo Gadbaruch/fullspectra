@@ -11,7 +11,7 @@ For data/listings/circular-labs-mobius.md. Never shown on the site.
 - Formats: the launch forum post (search result) mentions standalone and VST3; KVR (search result) also lists AU. AU kept but unconfirmed.
 - Source code: not confirmed public, so not tagged open-source.
 - first_release: KVR reported version 1.26 on 24 May 2006 (search result); the first release may be earlier.
-- Images: none (developer site unreachable).
+- Images: two screenshots from the official Mobius 3 manual (mobius-looper.github.io/doc-main, linked from mobiuslooper.com) added 2026-12-13. circularlabs.com now only redirects to www.mobiuslooper.com (check whether `url` should move there). No full main-window screenshot found yet.
 - Demos: all community videos; only the first shows version 3, the rest show Mobius 2.
 - reality_confidence medium: free beta from a one-person developer, site unreadable from here.
 - Risk label kept at "none": long-running free software by a known developer, but downloads could not be checked from here.
@@ -27,3 +27,4 @@ For data/listings/circular-labs-mobius.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `mixvibes-remixlive` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tranzient); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 audit: image added (official manual, mobius-looper.github.io) (Claude)

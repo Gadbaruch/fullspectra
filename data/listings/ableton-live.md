@@ -13,13 +13,13 @@ prices:
   - { label: "Intro", usd: 99, eur: 79, note: "16 tracks" }
   - { label: "Standard", usd: 349, eur: 279 }
   - { label: "Suite", usd: 749, eur: 599, note: "adds Max for Live and every instrument" }
-price_note: "List prices on ableton.com, 8 Dec 2026 · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
+price_note: "List prices on ableton.com, 8 Dec 2026 (20% off from 10 Nov 2026 until Live 13 is released, with a free upgrade to Live 13) · Suite also on a rent-to-own plan · 30-day free trial · Live Lite comes free with many controllers"
 difficulty: advanced
 difficulty_reason: "Clips and loops get you going quickly, but arranging, warping, racks and Max for Live take a long time to master."
 first_release: "2001-10"
 first_release_confidence: high
-last_update: "2026-10"
-last_update_note: "Live 12.4.16 (30 Oct 2026, ableton.com release notes); Live 13 is in public beta and on pre-order, release announced for early 2027"
+last_update: "2026-12"
+last_update_note: "Live 12.4.17 bugfix release (10 Dec 2026, ableton.com release notes); Live 13 is in public beta and on pre-order, release announced for early 2027"
 added: 2026-12-07
 differentiators:
   - text: "A Session grid for launching clips live next to the Arrangement timeline."

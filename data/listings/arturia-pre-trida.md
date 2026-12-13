@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pre TridA"
 slug: arturia-pre-trida
 developer: Arturia
-category: effects/eq-filter
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 49
@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Trident A-Range model on this shelf, with its preamp and EQ."
   - text: "A channel strip for tonal shaping rather than surgical EQ."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: warm
     why: "Console colour."

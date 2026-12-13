@@ -6,7 +6,7 @@ For data/listings/vienna-symphonic-library-synchron-percussion-ii.md. Never show
 - none
 
 ## Missing / to check
-- Images: none. The product page is script-rendered and its screenshot filenames on cdn2.vsl.co.at are unknown (the page data comes from cdn1.vsl.co.at / VSL's API, which is not reachable from this session). Add one when the page data can be read.
+- Images: two official Synchron Player screenshots from the product page (found via the page data at www.vsl.co.at/api/pages/products/synchron/percussion-2) added 2026-12-13. They show Player 1.1; swap for newer shots if VSL updates the page.
 - Price: SOS (May 2021) prices used; current €465 Standard seen only in search results; Full Library current price not seen.
 - System requirements, mic-position counts and installed sizes per edition not read from VSL (search results say Standard 4 mics, Full 7 mics).
 - Search results mention MIDI loops for the taikos and timpani; not confirmed at source.
@@ -19,3 +19,4 @@ For data/listings/vienna-symphonic-library-synchron-percussion-ii.md. Never show
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
+- 2026-12-13 audit: image added (official product page, vsl.co.at) (Claude)

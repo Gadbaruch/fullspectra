@@ -3,7 +3,7 @@ schema_version: 14
 name: "SSL G-Channel"
 slug: waves-ssl-g-channel
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The SSL G Series channel strip, licensed from Solid State Logic."
   - text: "Adaptive-Q four-band EQ, compressor/limiter and expander/gate."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

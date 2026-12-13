@@ -49,7 +49,11 @@ links:
     url: https://musedlab.org/groovepizza
   - label: "MusEDLab blog posts on the Groove Pizza"
     url: https://wp.nyu.edu/musedlab/tag/groove-pizza/
-images: []
+images:
+  - src: /images/tools/groove-pizza/ui-1.webp
+    alt: "Groove Pizza: circular 16-slice drum grid with shapes, step grid, volume, BPM, swing and slices sliders"
+    source: "Image: NYU Music Experience Design Lab"
+    permission: "official site, https://www.musedlab.org/groovepizza/ (img/groovepizza-interface-20261014.png), downloaded 2026-12-13"
 demos:
   - title: "Groove Pizza - Introduction"
     youtube_id: "8cKPVDETbCI"

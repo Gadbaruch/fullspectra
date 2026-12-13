@@ -48,7 +48,11 @@ links:
     url: https://www.vsl.co.at/products/synchron/woodwinds
   - label: "Manual"
     url: https://www.vsl.co.at/instruments/synchron/woodwinds
-images: []
+images:
+  - src: /images/tools/vienna-symphonic-library-synchron-woodwinds/ui-1.webp
+    alt: "Synchron Player with Oboe 1 loaded: articulations, mic mix and performance controls"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official site, https://www.vsl.co.at/products/synchron/woodwinds (cdn2.vsl.co.at/products/grafiken-final/synchron-series/woodwinds/vsl_synchronwoodwinds_gui_flow_oboe1.jpg), downloaded 2026-12-13"
 demos:
   - title: "Synchron Woodwinds: Walkthrough Part I - Soloists"
     youtube_id: "Vd7GRJDw7S4"

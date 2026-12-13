@@ -8,7 +8,7 @@ For data/listings/tracktion-novum.md. Never shown on the site.
 ## Missing / to check
 - Last update: version history not found; last_update set to the launch year as a placeholder.
 - Release date: Synthtopia launch article 3 Jul 2022; a search result says June 2022. Medium confidence.
-- Images: interface images are on assets.tracktion.com, which the proxy refused (403). None saved.
+- Images: two official interface images from the product page added 2026-12-13.
 - Standalone: not listed on the product page; formats exclude it.
 - Expansion packs (from $29) not listed individually.
 - Used by: none sourced.
@@ -20,3 +20,4 @@ For data/listings/tracktion-novum.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (ebbandflow-lanes) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).
+- 2026-12-13 audit: image added (official product page, tracktion.com) (Claude)

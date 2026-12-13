@@ -6,7 +6,7 @@ For data/listings/feelyoursound-chordpotion.md. Never shown on the site.
 - none
 
 ## Missing / to check
-- Images: none. Every interface screenshot on feelyoursound.com is hosted on fys.ams3.cdn.digitaloceanspaces.com, which is not reachable from this session. Add one when that host is allowed.
+- Images: one official screenshot from the product page added 2026-12-13. It shows v2.2.0 (current is 2.6) and is small (600×360); the larger file chordpotion_screenshot_2.2.png returns 403. Swap for a newer one if the developer publishes it.
 - Current version number not on the product page; v2.6.0 (Dec 2025) is the newest seen, from KVR via search results.
 - Mention dates for Mix, MusicRadar and Ask.Audio not seen; those pages were not read (search results only).
 - Product page testimonials (Mix, YouTube commenters, customers) are not "used by".
@@ -22,3 +22,4 @@ For data/listings/feelyoursound-chordpotion.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (almamplayer, skynr-midi, hand-link, auxdemux-kollatz, melodizer, midinous, pocketdial, zaneh-piano-trainer, armonymaker, imitone, tram-sequencer, signls); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-13 audit: image added (official product page, feelyoursound.com) (Claude)

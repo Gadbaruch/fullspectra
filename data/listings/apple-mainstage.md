@@ -5,7 +5,7 @@ slug: apple-mainstage
 developer: Apple
 category: workstations/plugin-hosts
 platforms: [macOS]
-platforms_note: "Mac only · hosts Audio Units · shares Logic Pro's instruments and effects"
+platforms_note: "Mac only (macOS 26.1 or later) · hosts Audio Units · shares Logic Pro's instruments and effects"
 formats: [Standalone]
 price_usd: 29.99
 price_model: paid
@@ -14,8 +14,8 @@ difficulty: intermediate
 difficulty_reason: "Familiar if you know Logic; designing concerts, layouts and patches takes some time."
 first_release: "2009"
 first_release_confidence: medium
-last_update: "2026-11"
-last_update_note: "MainStage 5.0 (18 Nov 2026, Mac App Store)"
+last_update: "2026-12"
+last_update_note: "MainStage 5.0.1 (about 9 Dec 2026, Mac App Store version history; 5.0 was 18 Nov 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Plays Logic's instruments and effects live, organised as concerts of patches."

@@ -7,7 +7,7 @@ For data/listings/dreamtonics-instrument-x.md. Never shown on the site.
 
 ## Missing / to check
 - Filed under Real instruments › Winds as one listing, as Gad decided: 11 of the 15 launch instruments are woodwinds, brass or saxophones; the four solo strings sit in the same platform (instrument includes bowed-strings). Strings would be the alternative shelf.
-- Images: none. dreamtonics.com and ix.docs.dreamtonics.com both answer with a Cloudflare check, and store images are not used. Add official interface images when the site is reachable.
+- Images: one image from the official Dreamtonics video thumbnail added 2026-12-13, cropped above the title text. dreamtonics.com still answers with a Cloudflare check; add a full official screenshot when it can be read.
 - Facts come from Plugin Boutique (feature list, system requirements, prices), Sound On Sound news, and search results (Production Expert, Attack, Sonicstate, Rekkerd); the developer page and docs were not read.
 - Brass Collection price ($249) and single-instrument price ($99) are from launch coverage seen in search results, not a page read here.
 - Platforms: Plugin Boutique's system requirements list Windows and macOS only; standalone use is stated in the product copy ("can run in your DAW or standalone").
@@ -20,3 +20,4 @@ For data/listings/dreamtonics-instrument-x.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-13 audit: image added (official video thumbnail, Dreamtonics YouTube) (Claude)

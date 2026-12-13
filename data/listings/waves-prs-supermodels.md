@@ -3,7 +3,7 @@ schema_version: 14
 name: "PRS SuperModels"
 slug: waves-prs-supermodels
 developer: Waves
-category: effects/saturation-distortion
+category: effects/amp-sims
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 129
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models three PRS guitar amps, including the rare Blue Sierra/V9."
   - text: "Made with Paul Reed Smith."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

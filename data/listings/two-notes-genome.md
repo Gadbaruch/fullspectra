@@ -4,7 +4,7 @@ name: "GENOME"
 slug: two-notes-genome
 developer: Two notes
 developer_note: "French maker of Torpedo cab simulators, Captor load boxes and DynIR virtual cabinets"
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows, iOS]
 platforms_note: "Mac and Windows, standalone and plugin · separate iOS version · free Two notes account required"
 formats: [Standalone, VST3, AU, AAX]
@@ -22,7 +22,7 @@ differentiators:
   - text: "Two notes' DynIR cabinets: eight mics per cabinet, dual miking and thousands of mic positions."
   - text: "24 amps in the full version, built from AI captures with modelled tone stacks (TSM-Ai), plus 49 pedals and 17 studio effects."
   - text: "Free GENOME Intro tier with four amps, 14 pedals and five cabinets, not time-limited."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: realistic
     why: "Amp captures and detailed cabinet miking aim at real amp tones."

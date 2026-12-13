@@ -3,7 +3,7 @@ schema_version: 14
 name: "TONEX"
 slug: ik-multimedia-tonex
 developer: IK Multimedia
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "Standalone and plug-in on Mac and Windows; the Modeler (capture) runs on both · same Tone Models play on IK's TONEX pedals and TONEX Board"
 formats: [Standalone, VST3, AU, AAX]
@@ -27,7 +27,7 @@ differentiators:
   - text: "A Tone Model is a snapshot of one setting of the gear, adjusted with gain and EQ, rather than a model of the whole circuit."
   - text: "Built-in access to ToneNET, where users share Tone Models and presets; the free edition downloads them without limit."
   - text: "The same Tone Models and rigs load on IK's TONEX pedals and TONEX Board, to play without a computer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: realistic
     why: "Tone Models are captures of real amps, cabinets and drive pedals."

@@ -45,7 +45,7 @@ export const LEVELS: (Opt & { ok: KitTool['l'][]; prefer: KitTool['l']; word: st
 
 export const GOALS: (Opt & Weights & { noun: string })[] = [
   { id: 'sound', label: 'A new sound', hint: 'Synths, samplers, wild effects', noun: 'sound hunter', shelves: ['instruments/', 'effects/spectral-granular', 'effects/modulation'] },
-  { id: 'mix', label: 'Better mixes', hint: 'EQ, compression, space, loudness', noun: 'mix fixer', shelves: ['effects/dynamics', 'effects/eq-filter', 'utilities/metering-analysis', 'utilities/mastering-assistants', 'effects/stereo-imaging', 'effects/reverb'] },
+  { id: 'mix', label: 'Better mixes', hint: 'EQ, compression, space, loudness', noun: 'mix fixer', shelves: ['effects/dynamics', 'effects/eq-filter', 'effects/channel-strips', 'utilities/metering-analysis', 'utilities/mastering-assistants', 'effects/stereo-imaging', 'effects/reverb'] },
   { id: 'block', label: 'Get unstuck', hint: 'Ideas, happy accidents', noun: 'block breaker', feels: ['generative', 'playful', 'chaotic', 'automatic'], shelves: ['toys/', 'utilities/midi-tools', 'instruments/experimental', 'workstations/new-experimental'], tags: ['generative'] },
   { id: 'live', label: 'Play live & jam', hint: 'Hands on, in the moment', noun: 'live jammer', feels: ['live', 'real-time', 'hands-on', 'loop-based'], shelves: ['workstations/live-looping', 'workstations/grooveboxes'] },
   { id: 'home', label: 'A place to make music', hint: 'A DAW or a groovebox', noun: 'studio builder', shelves: ['workstations/full-daws', 'workstations/browser-daws', 'workstations/grooveboxes', 'workstations/trackers'] },

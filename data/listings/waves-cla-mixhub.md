@@ -3,7 +3,7 @@ schema_version: 14
 name: "CLA MixHub"
 slug: waves-cla-mixhub
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Mix up to 64 tracks from one plugin window."
   - text: "Channel strips modelled on Chris Lord-Alge's own SSL console."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

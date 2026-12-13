@@ -50,7 +50,11 @@ links:
     url: https://feelyoursound.com/chordpotion-tutorials/
   - label: "Free preset packages"
     url: https://feelyoursound.com/packages/
-images: []
+images:
+  - src: /images/tools/feelyoursound-chordpotion/ui-1.webp
+    alt: "ChordPotion window: chord and three melody rows with patterns, octave, speed and FX slots"
+    source: "Image: FeelYourSound"
+    permission: "official site, https://feelyoursound.com/chordpotion (fys.ams3.cdn.digitaloceanspaces.com/img/chordpotion_screenshot_2.2_small.png), downloaded 2026-12-13; shows v2.2.0, the screenshot the developer currently uses"
 demos:
   - title: "ChordPotion 2 quickstart tutorial"
     youtube_id: "iSxJ5x7EImI"

@@ -19,3 +19,4 @@ For data/listings/algonaut-atlas-2.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: algonaut.audio's headline is "Artificial intelligence sorts your samples" ("Let our AI find and organize all your drum sounds"). Facts from algonaut.audio (home, what's new, changelist, purchase) and search results. Demos checked with YouTube oEmbed (6). 1 official image (cropped).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-13 audit re-check: price ($99 list, $49 sale, $19 upgrade), last update (2.6.2 latest in changelist, undated) unchanged; platforms/formats not shown on the pages fetched, kept as listed (Claude)

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Abbey Road EMI TG12345 Channel"
 slug: waves-abbey-road-tg12345
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the EMI TG12345 console channel from Abbey Road, used on Beatles and Pink Floyd recordings."
   - text: "Mic preamp, EQ, compressor/limiter and spread in one channel."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

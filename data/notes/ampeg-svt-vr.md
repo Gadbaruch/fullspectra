@@ -28,3 +28,5 @@ For data/listings/ampeg-svt-vr.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (antelope-audio-reel-to-reel); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nimble-misstortion-2, plasmatic-cogg, direktdsp-fuzzboy, replicat-dolos); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-13 audit re-check: price, platforms, formats, last update unchanged ($75 list, on sale $24.99; v1.6.0, 28 Jan 2026) (Claude)
+- 2026-12-13 audit (taxonomy): moved from effects/saturation-distortion to the new effects/amp-sims shelf; differentiators re-checked against the new shelf (Claude).

@@ -16,7 +16,7 @@ difficulty_reason: "Point it at your sample folders and it tags them for you; se
 first_release: "2018-07"
 first_release_confidence: high
 last_update: "2026-12"
-last_update_note: "December 2026 update: redrawn interface, Sound Map view, hits and slices, smarter search, undo/redo, four languages (product page)"
+last_update_note: "December 2026 update (v1.9.8 on the product page): redrawn interface, Sound Map view, hits and slices, smarter search, undo/redo, four languages (product page)"
 added: 2026-12-07
 differentiators:
   - text: "The only sample manager on this shelf offered as a CLAP plugin, alongside VST3, AU, AAX and standalone, for a one-time $39.99."

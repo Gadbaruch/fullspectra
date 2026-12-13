@@ -10,7 +10,7 @@ platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · 64-bit on
 formats: [VST3, AU, AAX]
 price_usd: 129
 price_model: paid
-price_note: "€129 list on Minimal Audio's store (about $129; €64.50 on sale when checked) · free trial · also in All Access, Minimal Audio's rent-to-own plan (€15/month)"
+price_note: "€129 list on Minimal Audio's store ($129 list on KVR and Plugin Boutique) · free trial · also in All Access, Minimal Audio's rent-to-own plan (€15/month)"
 difficulty: beginner
 difficulty_reason: "Add it to a vocal, set the scale and pick a preset; MIDI and sidechain modes are optional."
 first_release: "2025-10"

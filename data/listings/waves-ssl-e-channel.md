@@ -3,7 +3,7 @@ schema_version: 14
 name: "SSL E-Channel"
 slug: waves-ssl-e-channel
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The SSL 4000 E-Series channel strip, licensed from Solid State Logic."
   - text: "Four-band EQ, compressor/limiter, expander/gate and filters."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

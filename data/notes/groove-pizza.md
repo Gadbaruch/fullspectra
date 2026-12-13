@@ -7,7 +7,7 @@ For data/listings/groove-pizza.md. Never shown on the site.
 - maths / geometry → suggest: educational
 
 ## Missing / to check
-- Images: none yet. The page's share image (s3.amazonaws.com) is a logo, so it was not used. The official page at musedlab.org redirects to www.musedlab.org, which is not on this session's network allowlist, so its screenshots could not be checked. Next step: allow www.musedlab.org, or take a screenshot of the live app if Gad allows that as an official source.
+- Images: official interface screenshot from www.musedlab.org/groovepizza/ added 2026-12-13.
 - Category: filed as a toy (play and learning). It can export MIDI, so someone could make a track with it. Workstations › Grooveboxes is the alternative.
 - Developer credits come from search-result text of the musedlab.org page (www.musedlab.org blocked); first_release: MusEDLab says v1.0 was written in 2015 and v2.0 development began January 2016 and launched in 2016.
 - A separate "Groove Pizza" site (groovepizza.squarespace.com) describes a drum machine with USB MIDI output; not checked whether it is the same team or a hardware spin-off.
@@ -23,3 +23,4 @@ For data/listings/groove-pizza.md. Never shown on the site.
 - 2026-12-09 peer re-check: Woodrow the Old Piano, Resonance (Detilium), DvDrum and Musical Instrument Simulator joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (wejam, mix-universe, picosynth, sound-blocks, part-time-monkey-ballad, detune-triangles, danielx-paint-composer): still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `yatatoy-bandimal` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 audit: image added (official page, musedlab.org) (Claude)

@@ -27,3 +27,4 @@ For data/listings/valhalla-shimmer.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against valhalladsp.com; added Windows version (1.2.2) to the last update note; price, platforms and formats unchanged (Claude)
+- 2026-12-13 critic: differentiators were not distinctive on this shelf (pitch-shifted feedback is shared by Eventide ShimmerVerb, Crystalline, Luminance…; 'first commercial plugin' is trivia); rewritten from the interface (flat nine-knob panel, three mode menus, semitone Shift). Version 1.3.0 Mac / 1.2.2 Win confirmed on KVR (Claude)

@@ -4,7 +4,7 @@ name: "80 Series"
 slug: lindell-80-series
 developer: "Lindell Audio"
 developer_note: "Studio hardware and plug-in brand; the 80 Series uses Brainworx's Tolerance Modeling Technology and is sold through Plugin Alliance"
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]
@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Models British console modules from a hand-wired vintage desk: preamp/EQs, a diode-bridge compressor/limiter and a line amp."
   - text: "Several modules sold together rather than a single channel strip."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

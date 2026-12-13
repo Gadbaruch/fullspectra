@@ -4,7 +4,7 @@ name: "Amped Omni"
 slug: ml-sound-lab-amped-omni
 developer: ML Sound Lab
 developer_note: "Finnish maker of guitar software: the Amped amp sims, MIKKO cab sims and impulse responses"
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "Standalone and VST3 on Windows and macOS · AU and AAX on Mac only (no Windows AAX) · licence activated with a computer-specific request key · system requirements not published on the product page"
 formats: [Standalone, VST3, AU, AAX]
@@ -25,6 +25,7 @@ differentiators:
   - text: "12 amps, from the F Deluxe and VX30 '64 combos to PV Block Letter and BGNR Uber heads, modelled with machine learning plus tone-stack modelling."
   - text: "Cabinets use ML Sound Lab's Dynamic IR Technology, with movable microphones and a mix of speakers."
   - text: "AAX runs on Mac only; on Windows it is VST3 and standalone."
+peers_checked: 2026-12-13
 keywords:
   - k: realistic
     why: "Models of real guitar amps with miked cabinets, aiming at amp-in-a-room tones."

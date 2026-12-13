@@ -11,3 +11,4 @@ For data/listings/harrison-32classic-channel-strip.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Multi-FX: a console channel strip.
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-13 audit (taxonomy): moved from effects/multi-fx to the new effects/channel-strips shelf; differentiators re-checked against the new shelf (Claude).

@@ -34,3 +34,4 @@ For data/listings/lindell-80-series.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (xln-audio-db-30-drum-butter); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-13 audit (taxonomy): moved from effects/multi-fx to the new effects/channel-strips shelf; differentiators re-checked against the new shelf (Claude).

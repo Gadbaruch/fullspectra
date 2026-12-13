@@ -3,7 +3,7 @@ schema_version: 14
 name: "Lifeline Console"
 slug: excite-audio-lifeline-console
 developer: Excite Audio
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows"
 formats: [VST3, AU, AAX]
@@ -21,6 +21,7 @@ differentiators:
   - text: "Five modules in a chain: Pre, EQ, Comp, Mod and Wear, each with several analogue models."
   - text: "Wear adds tape, cassette and vinyl artefacts; Mod adds wobble and movement."
   - text: "A clean-to-vintage X/Y control blends the overall character."
+peers_checked: 2026-12-13
 keywords:
   - k: vintage
     why: "Analogue and tape character."

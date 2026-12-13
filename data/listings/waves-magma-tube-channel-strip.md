@@ -3,7 +3,7 @@ schema_version: 14
 name: "Magma Tube Channel Strip"
 slug: waves-magma-tube-channel-strip
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149
@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A channel strip with Waves' Magma tube sound: compression, gating, EQ and saturation."
   - text: "Coloured rather than clean."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: warm
     why: "Rich tube character."

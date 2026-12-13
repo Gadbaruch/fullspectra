@@ -3,7 +3,7 @@ schema_version: 14
 name: "AmpliTube 5"
 slug: ik-multimedia-amplitube-5
 developer: IK Multimedia
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "Standalone and plugin on Mac and Windows (AU on Mac only) · separate AmpliTube apps for iPhone and iPad"
 formats: [Standalone, VST3, AU, AAX]
@@ -24,7 +24,7 @@ differentiators:
   - text: "VIR cabinets: hundreds of impulse responses per speaker let you move each microphone in three dimensions."
   - text: "Includes amp and pedal models made with brands such as Fender, Orange and Mesa/Boogie."
   - text: "Loads TONEX tone models, IK's captures of real amps and pedals, inside its signal chain."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: realistic
     why: "Models of real amps, pedals, cabinets, mics and rooms, many made with the original brands."

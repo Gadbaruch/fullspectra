@@ -18,7 +18,7 @@ last_update: "2026-11"
 last_update_note: "v6.0.1 adds the Sól reverb mode (Valhalla DSP blog, 24 Nov 2026)"
 added: 2026-12-06
 differentiators:
-  - text: "One of three free reverbs on this shelf."
+  - text: "Free, and as much a delay as a reverb: Delay and Warp controls turn its modes into long, endless feedback echoes."
   - text: "23 modes for both reverb and endless feedback echoes, with new modes added nearly every year."
 peers_checked: 2026-12-09
 keywords:

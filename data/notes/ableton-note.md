@@ -23,3 +23,4 @@ For data/listings/ableton-note.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): fantasysynth, groovedeck joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peers (rxb-workstation); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-13 audit re-check: price ($6.99 App Store), platforms, formats, last update (v2.1.2, 22 Oct) unchanged (Claude)

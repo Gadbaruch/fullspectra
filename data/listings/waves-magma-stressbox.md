@@ -17,16 +17,16 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "One knob that moves from 'intimate' to 'explosive', combining compression and character processing."
-  - text: "Part of Waves' Magma line."
+  - text: "One knob runs both ways: expansion to the left, aggressive compression to the right, plus input, output and mix."
+  - text: "Its expansion side sharpens transients and shortens room and reverb tails, so it can dry up a roomy recording as well as push it forward."
 peers_checked: 2026-12-09
 keywords:
-  - k: gritty
-    why: "Explosive, pushed dynamics at the top end of the knob."
+  - k: aggressive
+    why: "Turned right, heavy compression pushes the room sound forward and makes a source explode."
   - k: warm
     why: "Magma's analogue character."
-  - k: lush
-    why: "Intimate, close sound at low settings."
+  - k: lightweight
+    why: "One main knob, with input, output and mix."
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -82,4 +82,4 @@ used_by: []
 ---
 
 ## Summary
-A one-knob dynamics tool that shapes 'musical tension and feel' in real time, from intimate to explosive, combining compression and character processing from Waves' Magma line. For producers who want fast, characterful dynamics.
+A one-knob dynamics tool from Waves' Magma line that shapes 'musical tension and feel': turn it left for expansion, which tightens transients and shortens room tails, or right for aggressive compression that adds punch and size. For producers who want fast, characterful dynamics.

@@ -4,7 +4,7 @@ name: "SVT-VR"
 slug: ampeg-svt-vr
 developer: "Ampeg"
 developer_note: "US bass amplifier maker; the SVT-VR plug-in is sold through Plugin Alliance and includes a Brainworx effects rack"
-category: effects/saturation-distortion
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]
@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Models Ampeg's own SVT-VR 300-watt tube bass amp with its 8x10 cabinet, made under the Ampeg name."
   - text: "A Brainworx rack adds a noise gate, power soak and other tools around the amp."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

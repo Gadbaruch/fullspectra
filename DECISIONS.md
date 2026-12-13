@@ -271,3 +271,8 @@ Gad's notes after testing the branch.
 
 ## 11 Dec 2026: every tool says what it is in mixed views (Gad)
 Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pages, kits) now show a short coloured line above each tool's name, e.g. "Wavetable synth plugin", "Groovebox app", "Music game · browser" (`src/lib/kind.ts`: from the home shelf, plus plugin / app / browser for instruments and effects). Hidden only on the tool's own shelf, where every row is the same kind.
+
+## 2026-12-13 — Two new Effects shelves: Amp & cab sims, Channel strips (by the agent loop, Sunday categorisation)
+- Multi-FX had grown to 86 tools, a catch-all where two clear kinds of tool sat side by side with creative multi-effects: guitar/bass amp simulators (8, and 6 more filed under Saturation & distortion) and console channel strips (14, plus Trident A-Range in EQ & filter). Visitors look for both by name, and neither shelf compared like with like.
+- New shelves `effects/amp-sims` ("Amp & cab sims", after Saturation & distortion) and `effects/channel-strips` ("Channel strips", after EQ & filter). 14 + 15 listings moved; differentiators re-checked against the new shelves (all still true), `peers_checked` set. Pedal-style distortions (Dirt, Fuzzboy, MDMX, Crushstation) stay in Saturation; console EQs and bus compressors stay in EQ / Dynamics.
+- Listing URLs don't change and no shelf was renamed, so no redirects. Kind labels ("Amp sim", "Channel strip"), shelf icons and the "Better mixes" kit (adds Channel strips) updated. Multi-FX goes from 86 to 63.

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Renaissance Channel"
 slug: waves-renaissance-channel
 developer: Waves
-category: effects/multi-fx
+category: effects/channel-strips
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 129
@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Renaissance EQ, compression and gating with a double-precision audio path."
   - text: "Separate sidechains for the gate and the compressor."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 keywords:
   - k: transparent
     why: "Clean, double-precision processing."

@@ -56,7 +56,11 @@ links:
     url: https://dreamtonics.com/instrument-x/
   - label: "Documentation"
     url: https://ix.docs.dreamtonics.com/en/home
-images: []
+images:
+  - src: /images/tools/dreamtonics-instrument-x/ui-1.webp
+    alt: "Instrument X arrangement view: brass tracks with notes and the instrument panel showing a French horn"
+    source: "Image: Dreamtonics"
+    permission: "official video thumbnail, https://www.youtube.com/watch?v=azSkH1OlaDI (Dreamtonics Co., Ltd.), downloaded 2026-12-13; cropped to the top half above the title overlay"
 demos:
   - title: "Instrument X: Launch Video"
     youtube_id: "azSkH1OlaDI"

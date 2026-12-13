@@ -3,7 +3,7 @@ schema_version: 14
 name: "Guitar Rig 7 Pro"
 slug: native-instruments-guitar-rig
 developer: Native Instruments
-category: effects/multi-fx
+category: effects/amp-sims
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · standalone or plug-in · free Guitar Rig 7 Player with a smaller set of effects"
 formats: [VST3, AU, AAX, Standalone]
@@ -29,7 +29,7 @@ differentiators:
   - text: "A drag-and-drop rack of amps, cabinets, pedals and studio effects that works on any sound."
   - text: "Amps modelled by machine learning (Intelligent Circuit Modeling), alongside its classic amp, cabinet and effect models."
   - text: "Runs standalone as well as a plugin, with a free Player version."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-13
 tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none

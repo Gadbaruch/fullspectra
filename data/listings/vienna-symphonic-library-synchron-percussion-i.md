@@ -46,7 +46,11 @@ links:
     url: https://www.vsl.co.at/products/synchron/percussion-1
   - label: "Manual"
     url: https://www.vsl.co.at/instruments/synchron/percussion-i
-images: []
+images:
+  - src: /images/tools/vienna-symphonic-library-synchron-percussion-i/ui-1.webp
+    alt: "Synchron Player with the Kolberg bass drum: beater and sound switches, Control tab and Key Info window"
+    source: "Image: Vienna Symphonic Library"
+    permission: "official site, https://www.vsl.co.at/products/synchron/percussion-1 (sy_perc_bd_key_info_control_1000x637.jpg), downloaded 2026-12-13; shows Synchron Player 1.1, as on the product page"
 demos:
   - title: "Vienna Symphonic Library: Synchron Percussion I - Synchron Player"
     youtube_id: "caEYu5jzNiM"

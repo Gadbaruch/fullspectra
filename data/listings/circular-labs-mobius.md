@@ -48,7 +48,15 @@ links:
     url: http://www.circularlabs.com/
   - label: "Download"
     url: http://www.circularlabs.com/download2/download.html
-images: []
+images:
+  - src: /images/tools/circular-labs-mobius/ui-1.webp
+    alt: "Mobius 3 main window: loop radar, beat flasher, Stop/Tap buttons, tempo and track strips (annotated, from the manual)"
+    source: "Image: Circular Labs"
+    permission: "official docs, https://mobius-looper.github.io/doc-main/transport/transport-control/ (transport-overview.png), downloaded 2026-12-13; callout labels are the manual's own"
+  - src: /images/tools/circular-labs-mobius/ui-2.webp
+    alt: "Mobius 3 session editor: track list and parameter tree"
+    source: "Image: Circular Labs"
+    permission: "official docs, https://mobius-looper.github.io/doc-main/session/session-edit/ (session-overview.png), downloaded 2026-12-13"
 demos:
   - title: "Möbius 3 - Setup and Basic Live Looping using the Behringer FCB1010"
     youtube_id: "28f_HPM1Cm0"

@@ -7,10 +7,10 @@ developer_note: "Matt Tytel's company (he also made the open-source Helm synth)"
 category: instruments/synths/wavetable
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15+ (Intel and Apple Silicon) · Windows 10+ · Ubuntu 18.04+ · 64-bit, OpenGL 3+ · Also VST2"
-formats: [VST3, AU, CLAP, LV2]
+formats: [VST3, AU, CLAP, LV2, Standalone]
 price_usd: 0
 price_model: freemium
-price_note: "Basic free (full synth, 75 presets) · Plus $25 · Pro $80 · or $5/month subscription that builds store credit"
+price_note: "Basic free (full synth, 75 presets, 25 wavetables, 5 text-to-wavetable requests a day) · Plus $25 · Pro $80 · or $5/month subscription that builds store credit"
 licence: "Binaries under Vital Audio's EULA; source of an earlier version is GPL-3.0 (github.com/mtytel/vital)"
 difficulty: intermediate
 difficulty_reason: "Animated controls and drag-and-drop modulation make it easy to start; spectral warping and the wavetable editor go deep."
@@ -20,8 +20,9 @@ last_update: "2026-04"
 last_update_note: "1.6.0 early access for Pro owners (Vital forum, 16 Apr 2026); no public changelog"
 added: 2026-12-07
 differentiators:
-  - text: "Spectral warping bends a sound's harmonics directly."
-  - text: "The full synth is free; turn samples or typed text into wavetables."
+  - text: "The free Basic edition is the whole synth (three wavetable oscillators, a sampler, all effects); paid tiers add presets, wavetables and skins."
+  - text: "Type a phrase and it becomes a wavetable, or drop in audio to make one."
+  - text: "Runs on Linux and as a standalone app as well as a plugin."
 peers_checked: 2026-12-09
 keywords:
   - k: evolving

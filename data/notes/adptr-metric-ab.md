@@ -16,3 +16,4 @@ For data/listings/adptr-metric-ab.md. Never shown on the site.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).
+- 2026-12-13 audit re-check: price ($140 list, Plugin Alliance; $39.99 sale), platforms (macOS 13–26, Windows 10–11), formats, last update (1.5.0, 29 Jul 2026) unchanged (Claude)

@@ -14,3 +14,4 @@ For data/listings/minimal-audio-morph-eq.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sinevibes-cluster, polyverse-supermodal, uvi-shade); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).
+- 2026-12-13 critic: first release 2022-07 (KVR news 27 Jul 2022), not 2022-09; last update was 'no later version' but KVR lists v1.6.0, so 2026 (year confirmed); price note now cites $49 from KVR instead of 'USD assumed'; filter-type differentiator now names the per-band L/R/M/S routing (manual) (Claude)

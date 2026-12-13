@@ -17,8 +17,8 @@ last_update: "2025"
 last_update_note: "v1.3.0 Mac / 1.2.2 Windows per product page; exact date unknown"
 added: 2026-12-06
 differentiators:
-  - text: "Pitch shifting in the feedback path for the rising 'shimmer' effect."
-  - text: "Valhalla's first commercial plugin."
+  - text: "One flat panel: nine knobs (mix, shift, feedback, diffusion, size, cuts, modulation) and three mode menus for reverb, pitch and colour."
+  - text: "Shift sets the feedback pitch interval in semitones, so tails can climb by octaves, fifths or any other interval."
 peers_checked: 2026-12-09
 keywords:
   - k: spacey
