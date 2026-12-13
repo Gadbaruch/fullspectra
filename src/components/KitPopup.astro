@@ -76,7 +76,9 @@ const exp = EXPERIMENTS['kit-popup'];
   .kit-dlg { width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 18px; color: var(--text); background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-4), var(--shadow-pop); overflow: auto; }
   .kit-dlg[open] { animation: kit-pop .28s cubic-bezier(.2, .9, .3, 1.2); }
   @keyframes kit-pop { from { transform: scale(.94) translateY(10px); } to { transform: none; } } /* no fade: visible even if animations don't run */
-  .kit-dlg::backdrop { background: var(--scrim); backdrop-filter: blur(4px); }
+  /* No backdrop blur: blurring the whole home page behind it made scrolling crawl (13 Dec 2026). */
+  .kit-dlg::backdrop { background: rgba(6, 8, 12, .7); }
+  html[data-theme='light'] .kit-dlg::backdrop { background: rgba(20, 24, 33, .45); }
   .kit-intro { position: relative; }
   .kit-intro[hidden], .kit-dlg-in[hidden] { display: none; }
   .kit-x { position: absolute; z-index: 2; top: 10px; right: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, .45); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
