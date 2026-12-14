@@ -20,3 +20,4 @@ For data/listings/cableguys-driveshaper.md. Never shown on the site.
 - 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue). Queue name "DriveShaper 2"; Cableguys' store name is "DriveShaper 2" (a ShaperBox 3 module also sold alone), so it follows the PanShaper 4 / TimeShaper 3 precedent.
 - 2026-12-14 filed under Saturation & distortion: Cableguys calls it "the ultimate distortion toolkit", a distortion effect with 12 waveshaping styles.
 - 2026-12-14 differentiators written after reading all 64 live listings in effects/saturation-distortion (closest: fabfilter-saturn, ohm-force-ohmicide-s, minimal-audio-rift, output-thermal, izotope-trash, waves-multimod-rack, brainworx-bx-saturator). No peer's "the only…" claim is affected.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).

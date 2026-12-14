@@ -2081,9 +2081,9 @@
     "https://www.synthtopia.com/content/2026/12/07/orthrus-a-two-layer-sampler-with-cross-sculpting-now-available/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: release planned 14 Dec 2026"
+   "slug": "sinai-audio-orthrus"
   },
   {
    "name": "First Circuit",
@@ -2133,9 +2133,9 @@
     "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "slug": "eva-instruments-nearizer-fx"
   },
   {
    "name": "DBridge",
@@ -2159,9 +2159,9 @@
     "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "slug": "acustica-audio-vista"
   },
   {
    "name": "MY DRUM CORE Lite",
@@ -2201,9 +2201,9 @@
     "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "slug": "feddsp-boroz"
   },
   {
    "name": "Revolt Patchable Synth",
@@ -2241,9 +2241,9 @@
     "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "slug": "godlike-loops-loft-piano"
   },
   {
    "name": "GUM",
@@ -4021,9 +4021,9 @@
     "https://bedroomproducersblog.com/2025/02/13/minimal-audio-wave-shifter/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: developer site returned 403"
+   "slug": "minimal-audio-wave-shifter"
   },
   {
    "name": "MegaMod",
@@ -9866,6 +9866,32 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-13"
+  },
+  {
+   "name": "Upsizer FX",
+   "developer": "EVA Instruments",
+   "url": "https://evainstruments.com/products/upsizer-fx/",
+   "why": "EVA Instruments plugin, VST3/AU/AAX, $19 list; found while listing Nearizer FX (BPB 2026-12-06)",
+   "sources": [
+    "https://evainstruments.com/products/upsizer-fx/",
+    "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Virtual Stage FX",
+   "developer": "EVA Instruments",
+   "url": "https://evainstruments.com/products/virtual-stage-fx/",
+   "why": "EVA Instruments plugin (earlier credited to Splash Sound), VST3/AU/AAX, v1.2, $17 list; found while listing Nearizer FX (BPB 2026-12-06)",
+   "sources": [
+    "https://evainstruments.com/products/virtual-stage-fx/",
+    "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
   }
  ]
 }

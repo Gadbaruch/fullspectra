@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
 how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Freeze and smear
     picks:
@@ -36,4 +36,6 @@ sections:
         why: "BT's hybrid synth: six engines including spectral wavetables and subharmonics share one signal path. Built for cinematic sound design."
       - tool: photosounder
         why: "Shows a sound as a spectrogram you paint, blur and erase like a picture, and plays any imported image back as sound."
+      - tool: sinai-audio-orthrus
+        why: "A two-layer sampler where one sound imprints its tone on the other or carves and gates it by frequency; Frozen Sieve holds a note's harmonics after it ends."
 ---

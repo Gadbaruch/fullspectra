@@ -17,3 +17,4 @@ For data/listings/sinevibes-drift.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent from the scout queue (free release covered by Bedroom Producers Blog and CDM on 9 Dec 2026). Filed under Effects › Modulation: the developer calls it a "wind turbulence simulator" whose chaos signals modulate pitch, filter, flanger, level and pan (modulation movement, like Sinevibes Switch on the same shelf). Differentiators checked against all 37 modulation listings; no "only" claim made. Facts from sinevibes.com/drift/, sinevibes.com/updates/, the official screenshot, BPB, CDM, Synthtopia, Rekkerd, KVR (2011) and YouTube oEmbed.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `instant-audio-tetrasonic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `minimal-audio-wave-shifter`: still hold; `peers_checked` updated (agent loop).

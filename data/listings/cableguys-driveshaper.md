@@ -22,6 +22,7 @@ differentiators:
   - text: "You draw the drive amount as a curve synced to beats and bars, so distortion pulses in rhythm instead of sitting at one setting."
   - text: "Up to three bands, each with its own distortion style, drawn LFO and envelope follower; LFOs can restart on MIDI notes or audio transients."
   - text: "Grip keeps quiet tails such as reverb from being pushed up, and Accent and Tone set the level and EQ of only the distorted part."
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Clipping, rectifying and wavefolding styles."

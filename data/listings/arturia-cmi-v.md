@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Fairlight CMI Series IIx, the first commercial digital sampling system."
   - text: "Adds additive and sequencing features."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: lo-fi
     why: "The grainy 8-bit Fairlight sample sound."

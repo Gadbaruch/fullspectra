@@ -1,0 +1,20 @@
+# Loft Piano: curator notes
+
+For data/listings/godlike-loops-loft-piano.md. Never shown on the site.
+
+## Pending keywords
+- late-night → suggest: meditative (not applied)
+- soft / felt → suggest: warm (applied as warm)
+
+## Missing / to check
+- Godlike Loops has no entry in data/developers.yaml yet; add one (site https://godlikeloops.com/, kind indie, source the product page). Socials are in the listing until then.
+- Bedroom Producers Blog article returned a bot challenge, so it was not read; the mention uses the headline and date from search results only. BPB's search summary (AU/VST3, macOS 11+, Windows 10/11, 25 presets, XY repeats) matches the developer page.
+- Product page offers a "Watch the demo" link, but it is a self-hosted MP4 (loop demo), not YouTube; no official YouTube video found. Only one independent YouTube video (AnDerington) found.
+- First release month from the product page's datePublished (2026-11-30); BPB covered it 2026-12-02.
+- Download goes through a $0 WooCommerce checkout order; unclear whether an account or email is required. Not tested (no logins).
+- What the three sampled pianos are (makes, recording) is not stated on the product page.
+- Reddit not searchable from this run; no sentiment recorded. Famous use: none found (new free tool).
+- Not a Kontakt library: a different paid "Loft Piano" by Echo Sound Works is a Kontakt 6 library; don't confuse them.
+
+## History
+- 2026-12-14 created and published by agent loop (listings task) from queue. Scope: a real VST3/AU plugin per the developer page ("Windows 10/11 x64 VST3 · macOS 11+ Universal VST3 / AU", installer, no activation), not a single-host add-on. Filed under Instruments › Real instruments › Keys (`instrument: piano`): developer describes it as a free "upright piano" with "three sampled pianos", sitting in its VST PLUGINS shop section; the lo-fi and repeat effects are on top of a sampled piano, with no synthesis blend, so not Hybrid. Differentiators compared with all 25 keys listings in this category (Pianoteq, Dussek, GUM, Snapshot Piano, OneTrick KEYS, Arturia, Waves, Spitfire, GForce, AAS); no peer "only" claim is affected.

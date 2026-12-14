@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Abbey Road's tape-based Artificial Double Tracking, created for the Beatles."
   - text: "Two modelled tape machines with varispeed and wow and flutter."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

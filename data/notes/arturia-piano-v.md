@@ -26,3 +26,4 @@ For data/listings/arturia-piano-v.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (gforce-m-tron-mkii); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (crow-hill-gum, smokestack-sounds-snapshot-piano, gforce-m-tron-pro-iv); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `godlike-loops-loft-piano`: still hold; `peers_checked` updated (agent loop).

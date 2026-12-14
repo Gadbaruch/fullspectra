@@ -1,0 +1,23 @@
+# Wave Shifter: curator notes
+
+For data/listings/minimal-audio-wave-shifter.md. Never shown on the site.
+
+## Pending keywords
+- sci-fi / high-tech (developer: "high-tech sound effects"; Negativist video on sci-fi sound design) → suggest: cinematic, or new
+- metallic / inharmonic (ring mod and frequency shift sidebands) → suggest: new
+- rhythmic (manual: "rhythmic movement"; SOS on synced treatments for loops) → suggest: new
+
+## Missing / to check
+- 2026-12-14 (parent run): the developer page https://www.minimal.audio/products/wave-shifter loaded in the browser: "a warped frequency modulator", €49, official video P3ID1DCoKZw; url confirmed. Earlier in the run minimal.audio returned HTTP 403 to the fetch tool (bot protection); the Wayback copy could not be fetched this run. Facts come from the official manual (manual.minimal.audio), the official support article, Plugin Boutique, KVR and the reviews. Check list price, trial and system requirements on the official page when reachable.
+- List price $49 from SOS, CDM, BPB, rekkerd.org and KVR; Plugin Boutique showed only €49.81 (likely localised incl. VAT), so no euro price given.
+- System requirements (macOS 10.11+, Windows 10+, internet for activation) from Plugin Boutique; BPB says 64-bit only and lists VST2.
+- Free trial: a search summary mentioned a 7-day trial but no page read this run confirmed it; left out.
+- All Access is $15/month per BPB (other listings call it rent-to-own); not re-checked on the official page.
+- last_update: KVR lists v1.4.0; the date wasn't found.
+- Second image is the manual's annotated screenshot (numbered callouts); swap for a clean official screenshot if wanted.
+- Reddit not reachable by our search tool; sentiment unknown. Instagram/TikTok: nothing checked beyond the developer channels already on the developer entry.
+- Famous use: SOS review and general searches only; none found. MusicTech news page (403) not read.
+- Developer entry lists Discord as none-found, while ripple-phaser's listing links an official Discord; worth reconciling on the developer entry.
+
+## History
+- 2026-12-14 created and published by agent loop (listings task) from queue. Filed under Effects > Modulation: Sound On Sound labels it a "Modulation plug-in", the manual describes it as modulating the input signal (frequency shift, ring mod, amp mod), and the peer native-instruments-freak (ring mod + frequency shifter) sits in the same category; Plugin Boutique sells it under Effects > Frequency Shifter. Alternative considered: Spectral & granular. Differentiators written after reading all 39 effects/modulation peers.

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only pipe organ in this category: Holy Trinity Church, Stratford-upon-Avon."
   - text: "Recorded with the Royal Shakespeare Company."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "A historic organ in a Grade I listed church."

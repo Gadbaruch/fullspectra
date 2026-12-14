@@ -18,3 +18,4 @@ For data/listings/nathan-blair-halo-3d-pan.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16C), requested by Gad (sent the product link); filed under Stereo imaging: the developer calls it "a binaural panning plugin" for placing sound in 3D on headphones (the shelf covers stereo placement; binaural panners Panagement 2 and others already sit here)
 - 2026-12-10 3 demos added after YouTube oEmbed checks; 2 official interface images from the Gumroad product pages
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `eva-instruments-nearizer-fx`: still hold; `peers_checked` updated (agent loop).

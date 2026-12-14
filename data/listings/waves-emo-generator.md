@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A signal generator rather than a meter, for testing and ringing out systems."
   - text: "Works alone or inside the eMotion LV1 mixer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: minimal
     why: "One job."

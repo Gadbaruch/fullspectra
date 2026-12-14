@@ -15,3 +15,4 @@ For data/listings/cableguys-panshaper.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (lewitt-space-replicator, fiedler-audio-dolby-atmos-composer); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `nathan-blair-halo-3d-pan` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 price confirmed from Cableguys' store data ($29 / €29), no longer assumed from € (agent loop)
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `eva-instruments-nearizer-fx`: still hold; `peers_checked` updated (agent loop).

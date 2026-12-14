@@ -21,3 +21,4 @@ For data/listings/waves-emo-generator.md. Never shown on the site.
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (izotope-tonal-balance-control-3); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `acustica-audio-vista`: still hold; `peers_checked` updated (agent loop).

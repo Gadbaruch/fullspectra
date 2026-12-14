@@ -15,3 +15,4 @@ For data/listings/izotope-tonal-balance-control-3.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by Claude from the discovery report, requested by Gad; filed under Metering & analysis: a tonal-balance meter with target curves.
 - 2026-12-09 differentiators re-checked against new shelf peers (zplane-tonic-2, sonnox-listenhub); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `acustica-audio-vista`: still hold; `peers_checked` updated (agent loop).

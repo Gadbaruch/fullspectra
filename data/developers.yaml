@@ -5646,3 +5646,46 @@ instant-audio:
   about: "A United Plugins brand built jointly by its FireSonic, JMG Sound and SounDevice Digital teams; makes the Quick channel strips, BassRift and Tetrasonic."
   checked: false
   source: https://unitedplugins.com/InstantAudio
+
+sinai-audio:
+  name: Sinai Audio
+  site: https://sinaiaudio.com/
+  kind: indie
+  based: Poole, Dorset, UK
+  about: Makes Orthrus, a two-layer sampler where one sound sculpts the other.
+  checked: false
+  source: https://sinaiaudio.com/
+
+acustica-audio:
+  name: Acustica Audio
+  site: https://www.acustica-audio.com/
+  kind: company
+  about: Makes plugins sampled from hardware, and VISTA, a free lab for measuring plugins and outboard gear.
+  checked: false
+  source: https://www.acustica-audio.com/shop/products/VISTA
+
+feddsp:
+  name: fedDSP
+  site: https://feddsp.com/
+  kind: company
+  based: Sheffield, UK
+  about: fedDSP Ltd; makes saturation, dynamics and other mixing plugins.
+  checked: false
+  source: https://feddsp.com/
+
+godlike-loops:
+  name: Godlike Loops
+  site: https://godlikeloops.com/
+  kind: indie
+  about: Sample-pack label that also makes VST3/AU plugins, such as the free Loft Piano.
+  checked: false
+  source: https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/
+
+eva-instruments:
+  name: EVA Instruments
+  site: https://evainstruments.com/
+  kind: indie
+  based: Marbella, Spain
+  about: Makes one-knob mixing effects (Nearizer FX, Upsizer FX, Virtual Stage FX); also publishes as Splash Sound.
+  checked: false
+  source: https://evainstruments.com/

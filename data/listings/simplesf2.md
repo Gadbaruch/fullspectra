@@ -22,6 +22,7 @@ differentiators:
   - text: "Plays SF2 and SFZ SoundFonts in any DAW."
   - text: "Filter, two envelopes and glide; follows MIDI program changes for General MIDI files."
   - text: "Optional paid unlock for 16 channels and effects."
+peers_checked: 2026-12-14
 keywords:
   - k: lightweight
     why: "A small player."

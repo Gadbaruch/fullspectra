@@ -1,0 +1,26 @@
+# BOROZ: curator notes
+
+For data/listings/feddsp-boroz.md. Never shown on the site.
+
+## Pending keywords
+- dense / density → suggest: covered by `warm` + `gritty` (new Feel `dense` if it recurs)
+- punchy → suggest: new (not on the Feels list)
+- parallel → not a Feel (routing feature)
+- transformer → not a Feel (feature); covered by `warm`
+
+## Missing / to check
+- Developer has no entry in data/developers.yaml yet (fedDSP, https://feddsp.com; fedDSP Ltd, Sheffield, UK, company no. 16604307 per the site footer; small team led by Federico Telesca per search results, not read directly). Community places/channels are in the listing for now (first listing for this developer).
+- Discord invite (discord.gg/2tDkaqrtR) taken from the current feddsp.com page; not opened.
+- System minimums (Windows 10+, macOS 10.13+) from Sound On Sound's news, not fedDSP's page. Apple Silicon/Intel native and three activations from fedDSP's FAQ.
+- Code signing / notarisation of the installers not checked; risk_label left at none because fedDSP is a registered UK company with an established catalogue (~25 products, regular press coverage).
+- No version number or changelog found; last_update = launch month.
+- YouTube: no BOROZ video found (searched youtube.com for "fedDSP BOROZ" and "BOROZ plugin"); fedDSP's channel not browsed. Add an official demo when one appears.
+- Reddit not searchable from this run (domain blocked for the search tool); sentiment not recorded.
+- Used by: fedDSP's product page shows testimonials (Kelvin Swaby, Sam Winfield & Tom Millar, Sam Bloor) about fedDSP plugins in general, not BOROZ, so none listed.
+- The KVR forum thread (https://www.kvraudio.com/forum/viewtopic.php?t=635770) is fedDSP's own press release with no replies; not used as a mention.
+- Equipboard not checked.
+
+## History
+- 2026-12-14 created and published by agent loop (listings task) from queue (BPB 3 Dec 2026). Official page found: https://feddsp.com/products/boroz/ (free, "Get free").
+- 2026-12-14 filed under Saturation & distortion: fedDSP lists it under "Saturation" in its site menu and titles the page "Free Saturation And Character Plugin"; the compression stage is one of three character stages, so Dynamics was not used.
+- 2026-12-14 differentiators written after reading all 65 live listings in effects/saturation-distortion (closest: waves-manny-marroquin-distortion, black-box-hg-2, soundtoys-decapitator, native-instruments-dirt, sinevibes-corrosion, plasmatic-cogg, newfangled-audio-obliterate). No peer's "the only…" claim is affected (chow-tape-model's open-source claim holds: BOROZ is free but closed source).

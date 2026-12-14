@@ -14,3 +14,4 @@ For data/listings/eventide-tricerachorus.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `instant-audio-tetrasonic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `minimal-audio-wave-shifter`: still hold; `peers_checked` updated (agent loop).

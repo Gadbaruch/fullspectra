@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A plain VU meter for average levels and gain staging."
   - text: "Nothing but the meter."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: visual
     why: "Classic VU display."

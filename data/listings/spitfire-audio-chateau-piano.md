@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The 1901 Steinway B from Château d'Hérouville, which Spitfire says is heard on Elton John, Bowie and Fleetwood Mac albums."
   - text: "8 signals and 37 presets."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "A 1901 Steinway B from Château d’Hérouville."

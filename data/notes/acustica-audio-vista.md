@@ -1,0 +1,26 @@
+# VISTA: curator notes
+
+For data/listings/acustica-audio-vista.md. Never shown on the site.
+
+## Pending keywords
+- scientific / measurement → suggest: detailed (already used)
+- scriptable, agent-ready (measurement CLI, agent integration being validated on Windows) → suggest: new, or low-level
+- automated measurement campaigns → suggest: automatic (left out: it automates measurement runs, it doesn't make decisions for you)
+
+## Missing / to check
+- Scope check: standalone app, measures any VST3 plugin plus external hardware through an audio interface; not limited to Acustica products, needs no particular host. In scope.
+- New developer: no `acustica-audio` entry in data/developers.yaml yet (site https://www.acustica-audio.com/; kind, founded, based and size not researched this run).
+- Plugin formats it can load: VST3 is documented (BPB, KVR update notes); AU/VST2/CLAP loading not confirmed. KVR thread says Universal Audio, IK Multimedia and Neyrinck plugins are untested.
+- macOS 13.4 minimum is from Acustica's KVR thread; the product page says only "macOS (Apple Silicon)".
+- No official demo video found; the Acustica YouTube channel showed no VISTA video in search. Only demo is Zany Pro's (verified via oEmbed).
+- Manuals are in a Box folder linked from the product page; download packages (~272 MB Win, ~266 MB Mac per BPB) are Box zips, not linked here.
+- Community: Acustica's official socials not visible in the product page HTML (likely rendered by script); X link from Acustica's KVR post, YouTube from search results. Discord, Instagram, TikTok: none found. Reddit not searchable (blocked to search tool).
+- Gearspace thread "Acustica Audio presents VISTA A FREE Advanced Audio Measurement Laboratory" seen in search, not read.
+- Used by: none found (tool released 2 Dec 2026; no Sound On Sound, MusicTech, Mix with the Masters or Equipboard results).
+- Equipboard page: none found.
+- Other images on the product page: SKY-DSK-6.webp is a SKY SA-1A banner, not VISTA, so not used.
+
+## History
+- 2026-12-14 created and published by agent loop (listings task) from queue. Source lead: Bedroom Producers Blog, 4 Dec 2026.
+- 2026-12-14 filed under Utilities > Metering & analysis: Acustica calls it "a free, advanced audio measurement laboratory" for analysing, comparing and characterising plugins and hardware; BPB groups it with OD Examer and Plugindoctor. Standalone, works with any VST3 plugin, so not a single-host add-on.
+- 2026-12-14 differentiators written after reading all 15 live peers in this category (adptr-metric-ab, brainworx-bx-meter, izotope-tonal-balance-control-3, sonnox-listenhub, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, zplane-tonic-2); every peer is paid, so "the only free tool" holds. No peer differentiator is made untrue.

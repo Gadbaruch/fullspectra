@@ -11,3 +11,4 @@ For data/listings/dussek.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Keys: modelled pianos and harpsichords.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `godlike-loops-loft-piano`: still hold; `peers_checked` updated (agent loop).

@@ -20,6 +20,7 @@ differentiators:
   - text: "A spectral resynthesis sampler: any recording is rebuilt from thousands of harmonics."
   - text: "Reshape only one band, one stereo side, the quiet partials or one slice of time."
   - text: "Aimed at film, trailer and game sound design."
+peers_checked: 2026-12-14
 keywords:
   - k: cinematic
     why: "Trailer sound design."

@@ -21,3 +21,4 @@ For data/listings/crql-uzu.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiator rewritten: no longer "the only" CLAP plug-in in Modulation, since Instant Audio Tetrasonic also ships as CLAP (agent loop)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `instant-audio-tetrasonic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `minimal-audio-wave-shifter`: still hold; `peers_checked` updated (agent loop).
