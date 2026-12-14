@@ -9910,6 +9910,147 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-14"
+  },
+  {
+   "name": "Patchyard",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/instruments/patchyard/",
+   "why": "modular instrument and effects rack (100+ modules, plugin host), desktop + iOS AUv3, Early Access; Synthtopia 2026-12-14",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/audiothing-introduces-patchyard-modular-instrument-and-effects-rack/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "CRUX: Synth & Sampler",
+   "developer": "Marek Dendes",
+   "url": "https://apps.apple.com/us/app/crux-synth-sampler/id6799144050",
+   "why": "new iOS/iPadOS synth + sampler, six engines, AUv3, $14.99; Synthtopia 2026-12-14",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/crux-combines-six-synthesis-engines-multisampling-deep-modulation-in-ios-synth/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-14",
+   "new_maker": true
+  },
+  {
+   "name": "JoySynth",
+   "developer": "Eric Polley",
+   "url": "https://ericpolley.com/joysynth",
+   "why": "game-controller music workstation, Windows/Android, $9.49 with demo (v1.1.1); Synthtopia 2026-12-13",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/",
+    "https://erpolley.itch.io/joysynth"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-14",
+   "new_maker": true
+  },
+  {
+   "name": "loadNgo",
+   "developer": "fedDSP",
+   "url": "https://feddsp.com/products/loadngo/",
+   "why": "free two-slot guitar cab IR blender (VST3/AU/AAX, free licence with account); BPB 2026-12-14",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "VORLAN",
+   "developer": "AdHd Audio Tools",
+   "url": "https://audiotools.se/downloads/vorlan/",
+   "why": "free hybrid synth (wavetable, granular, 6-op FM), VST3/AU/AAX, pay-what-you-want; BPB 2026-12-14",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-14",
+   "new_maker": true
+  },
+  {
+   "name": "Eloy Drums",
+   "developer": "Bogren Digital",
+   "url": "https://bogrendigital.com/products/eloy-drums",
+   "why": "drum instrument plugin (not Kontakt), new free edition with two kits (link the #free section first); BPB 2026-12-14",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/",
+    "https://bogrendigital.com/products/eloy-drums#free"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-14",
+   "new_maker": true
+  },
+  {
+   "name": "PSP N20",
+   "developer": "PSPaudioware",
+   "url": "https://www.pspaudioware.com/products/psp-n2o",
+   "why": "semi-modular multi-effects plugin reintroduced as v1.1 (VST/VST3/AU/AAX); SOS 2026-12-14",
+   "sources": [
+    "https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Strange Eight",
+   "developer": "Strange Software",
+   "url": "https://strange.software/products/strange-eight",
+   "why": "macOS mixing desk for Elektron Digitakt/Digitone via Overbridge, $49.99 intro, 14-day trial; Synthtopia 2026-12-14",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-14",
+   "new_maker": true
+  },
+  {
+   "name": "MySynthesizers.online",
+   "developer": "Retrosynth",
+   "url": "https://mysynthesizers.online/",
+   "why": "browser synth editors, sound engines and 64-track MIDI DAW (same maker as queued JP8k); Synthtopia 2026-12-13",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Stem Splitter (soundtools.app)",
+   "developer": "unknown",
+   "url": "https://soundtools.app/stem-splitter/",
+   "why": "added with + by a visitor",
+   "sources": [
+    "https://soundtools.app/stem-splitter/"
+   ],
+   "score": 2,
+   "status": "skipped",
+   "reason": "added with + by a visitor; anonymous operator (no named developer or imprint), unnamed separation model, part of an SEO tool network",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Vocal Remover (vocalremover.me)",
+   "developer": "unknown",
+   "url": "https://vocalremover.me/",
+   "why": "added with + by a visitor",
+   "sources": [
+    "https://vocalremover.me/"
+   ],
+   "score": 2,
+   "status": "skipped",
+   "reason": "added with + by a visitor; same anonymous operator as soundtools.app, no named developer, unnamed model, SEO tool network",
+   "added": "2026-12-14"
   }
  ]
 }

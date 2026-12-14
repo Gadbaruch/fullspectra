@@ -1,26 +1,26 @@
 {
- "date": "2026-12-13",
- "listings": 1401,
+ "date": "2026-12-14",
+ "listings": 1461,
  "leaves": 56,
  "empty_leaves": 0,
  "thin_leaves": 0,
- "crowded_leaves": 7,
- "with_image_pct": 97,
- "with_demo_pct": 89,
- "with_mention_pct": 73.9,
+ "crowded_leaves": 8,
+ "with_image_pct": 97.1,
+ "with_demo_pct": 88.7,
+ "with_mention_pct": 74.7,
  "with_community_pct": 100,
- "with_store_pct": 18.3,
- "with_used_by_pct": 15.8,
- "with_eur_price_pct": 24.8,
- "open_questions_avg": 4.5,
+ "with_store_pct": 18.5,
+ "with_used_by_pct": 15.4,
+ "with_eur_price_pct": 25.3,
+ "open_questions_avg": 4.7,
  "stale_90d_pct": 0,
  "old_schema": 2,
  "low_confidence": 0,
  "critic_reviewed_7d": 16,
  "critic_errors_per_listing_7d": 1.63,
  "broken_links": 0,
- "queued": 217,
- "added_7d": 1401,
+ "queued": 154,
+ "added_7d": 1449,
  "leaves_detail": {
   "empty": [],
   "thin": [],
@@ -31,7 +31,8 @@
    "effects/saturation-distortion",
    "effects/dynamics",
    "effects/eq-filter",
-   "effects/multi-fx"
+   "effects/multi-fx",
+   "toys/musical-toys"
   ]
  }
 }

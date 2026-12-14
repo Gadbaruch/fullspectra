@@ -72,7 +72,12 @@ demos:
     youtube_id: "8AIZyMvI7rg"
     source: "Tensorpunk (YouTube)"
     official: true
-mentions: []
+mentions:
+  - outlet: Synthtopia
+    title: "Tensorpunk Releases VAELIS Neural Resampler For Sound Design, DJ Performance"
+    url: https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/
+    date: "2026-12"
+    note: "Release news: a locally run resampler built on Stable Audio 3 diffusion models, with a DJ mode for whole tracks."
 ---
 
 ## Summary
