@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you open a project and nothing comes. Start from a suggestion instead of a blank page."
 how_picked: "Each one gives you something to react to: a chord progression, a riff, a sample that fits, a patch built from a sound you like. You still choose what stays. Two are free."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Chords and melodies
     picks:
@@ -28,6 +28,8 @@ sections:
         why: "Give it a short audio clip and an AI model builds an editable patch from it. A start when you know the sound you want but not how to make it."
       - tool: toontrack-ezdrummer-3
         why: "Drop in audio or MIDI from your song and Bandmate suggests drum grooves that fit; Song Creator turns one into a whole song's drum part."
+      - tool: xln-audio-life
+        why: "Record any sound, with its phone app or from a track in your DAW, and it slices it into a kit and generates a beat you steer with Density, Syncopation and Symmetry dials."
   - heading: Away from the DAW
     picks:
       - tool: ableton-note

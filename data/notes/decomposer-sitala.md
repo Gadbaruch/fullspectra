@@ -17,3 +17,4 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum samplers: decomposer.de calls it "a drum plugin and standalone app" with "Sixteen pads ... Drag and drop". Priced at the current model ($20 for v2, v1 free) per Gad. Facts from decomposer.de/sitala/ and the App Store. Demos checked with YouTube oEmbed (5). 2 official interface images.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `xln-audio-life`: still hold; `peers_checked` updated (agent loop).

@@ -29,3 +29,4 @@ For data/listings/brainworx-bx-subsynth.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).

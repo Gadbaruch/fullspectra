@@ -18,3 +18,4 @@ For data/listings/godlike-loops-loft-piano.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent loop (listings task) from queue. Scope: a real VST3/AU plugin per the developer page ("Windows 10/11 x64 VST3 · macOS 11+ Universal VST3 / AU", installer, no activation), not a single-host add-on. Filed under Instruments › Real instruments › Keys (`instrument: piano`): developer describes it as a free "upright piano" with "three sampled pianos", sitting in its VST PLUGINS shop section; the lo-fi and repeat effects are on top of a sampled piano, with no synthesis blend, so not Hybrid. Differentiators compared with all 25 keys listings in this category (Pianoteq, Dussek, GUM, Snapshot Piano, OneTrick KEYS, Arturia, Waves, Spitfire, GForce, AAS); no peer "only" claim is affected.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-wurlybird-140b`: still hold; `peers_checked` updated (agent loop).

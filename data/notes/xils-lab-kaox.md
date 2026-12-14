@@ -1,0 +1,19 @@
+# KaoX: curator notes
+
+For data/listings/xils-lab-kaox.md. Never shown on the site.
+
+## Pending keywords
+- bell-like / punchy FM tones → suggest: bright (not used: only seen in search summaries, not a page read)
+
+## Missing / to check
+- Date of version 1.0.3 (current on XILS-lab's store; 1.0.3.1 on KVR) not found; `last_update` is the release month.
+- Apple Silicon: XILS-lab's store lists Intel and Apple Silicon; Plugin Boutique's page still says M1 support is "coming soon" and lists macOS 10.9+ / Windows 32-bit, so its page looks out of date.
+- XILS-lab's product page has an "Interesting Facts" block (Stevie Wonder, Vangelis as early users of "the original unit") about the hardware it's inspired by, not KaoX; not used.
+- Dates for the MusicRadar news piece and the KVR news item not read (both look like April 2021 launch news).
+- Reddit sentiment not gathered (reddit.com not reachable by our search tool); community left to the developer entry.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Equipboard (item page has no artist usage); none found. Video series (Mix with the Masters, Pensado's Place etc.) not searched separately.
+- Difficulty: chose advanced (two layers of eight-operator FM plus analogue and chaos sections); MusicRadar calls the FM matrix easy to use, so intermediate is arguable.
+- Filed under FM & additive rather than Analog-style: the core is the GS1-style FM engine; the analogue section is secondary.
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue, Instruments / Synth). Filed under instruments/synths/fm-additive: XILS-lab's page leads with FM synthesis (8 operators, FM algorithm matrix) inspired by an FM synth; MusicRadar calls it "an intriguing hybrid take on FM synthesis"; Gearnews and MusicRadar name the Yamaha GS1 as its model. Differentiators checked against all 19 live listings in the category (air-music-technology-loom-ii, arturia-cz-v, arturia-dx7-v, arturia-synclavier-v, audio-damage-phosphor-3, cherry-audio-harmonia, dexed, dx7-synth-js, gforce-halogen-fm, isivisi-slurp, korg-opsix-native, native-instruments-fm8, nektar-bolt, opna-fm-synth, psorvia-fm, rob-papen-blade-2, sugar-bytes-aparillo, unfiltered-audio-lion, waves-flow-motion-fm-synth). Facts from xils-lab.com/store/kaox/, kvraudio.com/marketplace/kaox-by-xils-lab, pluginboutique.com KaoX page, gearnews.com launch article, musicradar.com review, synthtopia.com launch article, equipboard.com/items/xils-lab-kaox, YouTube oEmbed.

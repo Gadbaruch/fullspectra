@@ -14,3 +14,4 @@ For data/listings/sugar-bytes-aparillo.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (isivisi-slurp, opna-fm-synth); still hold, `vs` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (dx7-synth-js): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-harmonia`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `xils-lab-kaox`: still hold; `peers_checked` updated (agent loop).

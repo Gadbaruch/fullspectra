@@ -1,0 +1,20 @@
+# Spectre: curator notes
+
+For data/listings/wavesfactory-spectre.md. Never shown on the site.
+
+## Pending keywords
+- enhancer / exciter → suggest: new (or leave to the category; not a Feel as such)
+- harmonic → suggest: warm
+- multiband → suggest: new (feature, probably not a Feel)
+
+## Missing / to check
+- USD price: Wavesfactory and Plugin Boutique (from here) show only euros (€99 / €100.65 incl. tax at PB). The $99 regular price comes from Rekkerd's sale post (2 Mar 2026), not an official page; confirm on a US view of the developer or Plugin Boutique.
+- Category: the developer calls it a "multiband saturation enhancer" that works like a graphical parametric EQ; Plugin Boutique files it under Enhancer. Filed under Saturation & distortion by its core function (saturation); EQ & filter is a plausible `also_in` (Gad's call).
+- Only one official image (light-theme UI); a dark-mode screenshot (added in v1.5.5) wasn't found on the developer site.
+- Developer-site testimonials (Jack Ruston credited "Judas Priest", Jonas Westling "Paul McCartney", Antonio Escobar "John Legend") not used: roles not stated and they are developer testimonials.
+- Other leads not yet read: Manon Grandjean (MusicRadar interview), Teezio (Equipboard), Ian Shepherd (SOS feature) per search summaries.
+- Reddit not searchable with our tools (blocked to our user agent); community sentiment not recorded.
+- Not checked against /lists/ (agent loop writes only the listing files).
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue, Effects / Enhancer). Filed under effects/saturation-distortion: developer page title "Multiband Saturation Enhancer" and description ("applies saturation just where you want it", ten saturation algorithms, parallel five-band EQ). Differentiators checked against all 67 live listings in the category (antelope-audio-reel-to-reel, arturia-dist-coldfire, arturia-dist-opamp-21, arturia-dist-tube-culture, arturia-pre-1973, arturia-pre-v76, arturia-tape-j-37, baby-audio-taip, black-box-hg-2, brainworx-bx-saturator, brainworx-bx-subsynth, cableguys-driveshaper, chow-tape-model, direktdsp-fuzzboy, elysia-karacter, eventide-crushstation, fabfilter-saturn, feddsp-boroz, ik-multimedia-tape-machine-24, ik-multimedia-tape-machine-440, ik-multimedia-tape-machine-80, ik-multimedia-tape-machine-99, izotope-plasma, izotope-trash, kiive-tape-face, minimal-audio-rift, native-instruments-dirt, native-instruments-driver, native-instruments-kolor, neold-wunderlich, newfangled-audio-obliterate, nimble-misstortion-2, ohm-force-ohmicide-s, output-thermal, plasmatic-cogg, replicat-dolos, sinevibes-corrosion, softube-harmonics, softube-tape, soundtoys-decapitator, soundtoys-radiator, u-he-satin, unfiltered-audio-dent-2, universal-audio-vibe-analog-machines, waves-abbey-road-j37, waves-abbey-road-saturator, waves-aphex-vintage-aural-exciter, waves-berzerk-distortion, waves-cobalt-saphira, waves-greg-wells-tonecentric, waves-kramer-master-tape, waves-loair, waves-magma-bb-tubes, waves-manny-marroquin-distortion, waves-maserati-hmx, waves-maxxbass, waves-mdmx-distortion-modules, waves-multimod-rack, waves-nls-non-linear-summer, waves-oneknob-driver, waves-renaissance-bass, waves-rogue-brutewall, waves-rogue-overdrive, waves-rogue-pre-focus, waves-submarine, waves-vitamin-sonic-enhancer, xfer-8-bit-shaper); no "only" claims made. Facts from wavesfactory.com/audio-plugins/spectre/ (description, changelog, system requirements, JSON-LD formats and €99 price), pluginboutique.com product page, Rekkerd (intro post 24 Jan 2018; sale post 2 Mar 2026 for $99 regular), Gearnews NAMM 2018 post, Sound On Sound review (Sep 2018) and three SOS Inside Track features (BTS 'Fake Love' Aug 2018, Metro Boomin Apr 2023, KPop Demon Hunters Oct 2025), MusicRadar review (Jun 2018), YouTube oEmbed for all demos.

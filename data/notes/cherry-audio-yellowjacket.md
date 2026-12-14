@@ -16,3 +16,4 @@ For data/listings/cherry-audio-yellowjacket.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peers (chromatone-elements, websynths-microtonal): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `106-js`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `websid`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `gforce-minimonsta2`: still hold; `peers_checked` updated (agent loop).

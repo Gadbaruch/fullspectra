@@ -5375,8 +5375,9 @@
     "https://www.musicradar.com/news/xils-lab-kaox-takes-a-classic-fm-synth-and-mixes-things-up-with-a-little-extra-chaos"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "xils-lab-kaox"
   },
   {
    "name": "Minimonsta2",
@@ -5389,8 +5390,9 @@
     "https://www.musicradar.com/news/gforce-minimonsta2-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "gforce-minimonsta2"
   },
   {
    "name": "Life",
@@ -5403,8 +5405,9 @@
     "https://www.soundonsound.com/news/xln-audio-release-life-plug"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "xln-audio-life"
   },
   {
    "name": "Wurlybird 140B",
@@ -5417,8 +5420,9 @@
     "https://www.musicradar.com/news/cherry-audio-wurlybird-140b"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-wurlybird-140b"
   },
   {
    "name": "SKYE Dynamics",
@@ -5475,8 +5479,9 @@
     "https://www.gearnews.com/namm-2018-wavesfactory-announces-spectre-multi-band-enhancer/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "wavesfactory-spectre"
   },
   {
    "name": "Harmonics",
@@ -5489,8 +5494,9 @@
     "https://www.gearnews.com/softube-harmonics-five-distortions-in-one-with-intelligent-signal-analysis/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "softube-harmonics"
   },
   {
    "name": "Al Schmitt",

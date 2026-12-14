@@ -17,3 +17,4 @@ For data/listings/ohm-force-ohmicide-s.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam's Ohmicide (app 279280) is the 2014 edition of the legacy plugin; listed under the current product, Ohmicide[S]. Filed under Saturation & distortion: Ohm Force describes Ohmicide as multi-band distortion. Facts from ohmforce.com home page, Gearnews, KVR, MusicRadar, the Steam API and YouTube oEmbed.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).

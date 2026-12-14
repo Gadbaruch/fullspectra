@@ -29,3 +29,4 @@ For data/listings/xfer-8-bit-shaper.md. Never shown on the site.
 - 2026-12-10 critic: differentiator 'one of only two free plugins on this shelf' was false (Chow Tape Model, Obliterate, Cogg, Fuzzboy, Misstortion 2 are free too; Vibe is freemium); replaced (Claude, audit)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).

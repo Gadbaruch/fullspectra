@@ -10,3 +10,4 @@ For data/listings/nimble-kick.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum samplers: a hardstyle kick sampler.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `xln-audio-life`: still hold; `peers_checked` updated (agent loop).

@@ -1,0 +1,23 @@
+# Minimonsta2: curator notes
+
+For data/listings/gforce-minimonsta2.md. Never shown on the site.
+
+## Pending keywords
+- fat → suggest: warm
+- fierce / searing (developer copy) → suggest: aggressive (not used; the developer pitches range, not one character)
+
+## Missing / to check
+- USD list price: KVR product page and Synthtopia (Mar 2023) give $129.99; a search snippet of Plugin Boutique showed $119.99 regular, but the Plugin Boutique page fetched here showed only €121.99. Using $129.99 (KVR) and €121.99 (GForce store, shown struck through beside a €48.79 sale price).
+- Last update: KVR lists v1.3 with no date; the latest dated update found is v1.0.2 (KVR news, April 2023). Find the v1.3 date.
+- First release 28 Feb 2023 from Sound On Sound news and the Gearnews review (both 28 Feb 2023).
+- GForce page oddities: "Over 460 NEW Patches" in one block vs "Over 800 presets, including 300+ new presets" in the feature list (SOS, Gearnews agree on 800 total); "per SEM" in the velocity/aftertouch copy looks pasted from the SEM page.
+- Rick Wakeman collection and Minimonsta1 collection seen in the official browser screenshot; not stated in page text.
+- Not endorsed by Moog: GForce's legal notice says the Minimoog names imply no affiliation.
+- Used by: Equipboard's Minimonsta2 page lists 21 artists, but the cited sources (Rick Wakeman testimonial, Billy Currie 2006 album notes, Gareth Jones in Mix, SOS mentions for Martin Doherty and Emile Haynie, deadmau5 stream showing "Minimonsta_vstwin_x64") all predate 2023 and concern the original Minimonsta. Not counted; no primary sources read. Pensado, MWTM, Tape Notes searches not run.
+- Community sentiment: Reddit not reachable from search; KVR forum thread (viewtopic.php?t=593956) not read.
+- MusicRadar news and MusicTech news (musictech.com/news/gear/gforce-minimoog-inspired-synth-minimonsta2/) not fetched; MusicRadar title from search results, date not confirmed.
+- Peers: no peer's differentiator claims "the only" Model D model; arturia-mini-v and cherry-audio-miniverse are the other Model D models in the category. Peers' peers_checked not updated by this run (agent loop was limited to the new files).
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue, Instruments / Synth). Filed under Instruments › Synths › Analog-style: GForce describes it as recreating the Minimoog Model D ("True to the original Model D®") with added features; same category as GForce's other vintage synth models. Differentiators checked against all 92 live listings in the category (106-js, aconite-lich, air-music-technology-iona, arturia-acid-v, arturia-cs-80-v, arturia-jun-6-v, arturia-jup-8-v, arturia-jup-8000-v, arturia-matrix-12-v, arturia-memory-v, arturia-mini-v, arturia-minibrute-v, arturia-op-xa-v, arturia-prophet-5-v, arturia-pure-sub, arturia-sem-v, arturia-solina-v, arturia-synthx-v, arturia-vocoder-v, audimancy-chips, baby-audio-ba-1, brainworx-bx-oberhausen, cherry-audio-atomika, cherry-audio-crumar-spirit, cherry-audio-elka-x, cherry-audio-memorymode-2, cherry-audio-miniverse, cherry-audio-novachord-solovox, cherry-audio-octave-cat, cherry-audio-pentaphonic, cherry-audio-pro-soloist, cherry-audio-quadra, cherry-audio-sh-max, cherry-audio-synthesizer-expander-module, cherry-audio-yellowjacket, chip-o-tronic, chiptune-anatomy-punk-console, chromatone-elements, d16-lush-2, fabfilter-one, fabfilter-twin, gforce-axxess, gforce-novation-bass-station, gforce-oberheim-matrix-12, gforce-oberheim-ob-1, gforce-oberheim-ob-x, gforce-oberheim-sem, gforce-oberheim-tvs-pro, gforce-prophet-5, imaginando-tv3, isla-electronics-vanix, klevgrand-syndtsphere, korg-arp-odyssey, korg-microkorg, korg-mono-poly, korg-multi-poly-native, korg-polysix, korg-ps-3300, mika-micro, moog-mariana, native-instruments-superstarsaw, ob-xf, rob-papen-subboombass-2, roland-juno-106, roland-juno-60, roland-jupiter-4, roland-jupiter-8, roland-jx-3p, roland-sh-101, roland-system-1, roland-system-8, roland-tb-303, soraboy, steinberg-retrologue-2, sugar-bytes-unique, tal-pha, tanguy, tom-trnk-deimos, u-he-diva, u-he-podolski, u-he-repro, u-he-tyrelln6, ujam-usynth-2080, ujam-vox-humana, viktor-nv-1, waldorf-streichfett, waves-element-2, websid, websynths-microtonal, xils-lab-polykb-iii, xils-lab-polym, xils-lab-xils-505). Facts from gforcesoftware.com/product/minimonsta2/, KVR product page, Plugin Boutique product page, Sound On Sound news, Gearnews review, Synthtopia news and Equipboard; videos checked with YouTube oEmbed.
+- 2026-12-14 review: dropped "Rick Wakeman collection" from a differentiator (seen only in a preset-browser screenshot, not in GForce's text) (agent loop).
