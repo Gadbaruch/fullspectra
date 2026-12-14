@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import PageHead from '../components/PageHead.astro';
+import HomeHero from '../components/HomeHero.astro';
 import Card from '../components/Card.astro';
 import ShelfList from '../components/ShelfList.astro';
 import ComingSoon from '../components/ComingSoon.astro';
@@ -18,11 +18,11 @@ const TOP_LISTS = 4;
 const topLists = homeLists.slice(0, TOP_LISTS);
 const moreLists = homeLists.slice(TOP_LISTS);
 const thumbs = (l: (typeof lists)[number]) => l.items.filter((i) => i.data.images[0]).slice(0, 3).map((i) => i.data.images[0].src);
-const intro = `A curated library of ${total} music tools, from DAWs and synths to effects, utilities, code and odd little toys, sorted by how they sound and feel. Every listing links to demos, reviews and the developer’s own page.`;
 ---
 <Base title="Library" description={`A curated guide to ${total} music software tools: DAWs, synths, effects, utilities, toys and AI models, sorted by what they are and how they sound.`} jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: "Fullspectra", url: Astro.site?.toString(), potentialAction: { "@type": "SearchAction", target: `${Astro.site}search/?q={query}`, "query-input": "required name=query" } }}>
-  <PageHead title="Library" intro={intro} />
-  <a class="kit-cta" href="/kit/"><span class="mono">NOT SURE WHERE TO START?</span> Find your next tool in 4 taps →</a>
+  <HomeHero all={all} target={topLists.length > 0 ? '#top-lists-h' : '#library'}>
+    <a class="kit-cta" href="/kit/"><span class="mono">NOT SURE WHERE TO START?</span> Find your next tool in 4 taps →</a>
+  </HomeHero>
   {topLists.length > 0 && (
     <section class="top-lists" aria-labelledby="top-lists-h">
       <div class="home-lists-top"><h2 class="sec" id="top-lists-h">LISTS</h2><a class="mono all" href="/lists/">ALL {lists.length} LISTS →</a></div>
@@ -36,6 +36,7 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
       ))}</ul>
     </section>
   )}
+  <div id="library"></div>
   <ShelfList items={all} mode="cards">
     <div class="grid-cards">
       {full.map((c) => {
@@ -53,7 +54,7 @@ const intro = `A curated library of ${total} music tools, from DAWs and synths t
   )}
 </Base>
 <style>
-  .kit-cta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: -6px 0 22px; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 300; }
+  .kit-cta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; justify-content: center; margin: 2px 0 0; color: var(--text); text-decoration: none; font-size: 15px; font-weight: 300; }
   .kit-cta .mono { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
   .kit-cta:hover { color: var(--text-hi); }
   .top-lists { margin: 4px 0 26px; }

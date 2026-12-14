@@ -93,3 +93,14 @@ html[data-theme='light'] .li-beam path { stroke: #F7F5F0; }
   :is(a, button, summary, .li-host):hover .li-obj, :is(a, button, summary, .li-host):hover .li-beam path { animation: none; }
   :is(a, button, summary, .li-host):hover .li-beam path { opacity: 0; }
 }
+
+/* Logo hover (header and home): a wave of weight runs along the letters with a shine through them,
+   like a band lighting up on a spectrograph. Letters carry --w (their weight) and --i (their index). */
+.logo-wave:hover .logo {
+  background: linear-gradient(100deg, transparent 42%, rgba(255,255,255,.95) 50%, transparent 58%) 0 0 / 300% 100% no-repeat, var(--grad-logo);
+  -webkit-background-clip: text; background-clip: text; animation: logo-shine 1.6s cubic-bezier(.4,0,.2,1) 1 both;
+}
+.logo-wave:hover .logo > span { animation: logo-weight 1.5s ease-in-out calc(var(--i) * 70ms) 1; }
+@keyframes logo-shine { 0% { background-position: 0% 0, 0 0; } 60%, 100% { background-position: 100% 0, 0 0; } }
+@keyframes logo-weight { 0%, 100% { font-weight: var(--w); } 22% { font-weight: 800; } 50% { font-weight: 200; } }
+@media (prefers-reduced-motion: reduce) { .logo-wave:hover .logo, .logo-wave:hover .logo > span { animation: none; } }

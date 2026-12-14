@@ -1,0 +1,93 @@
+---
+// The home page opening: the wordmark inside a slowly turning 3D line figure, one line on what the
+// site is, then the two ways in (the six categories, and a few Feels) and a nudge to scroll.
+import CategoryIcon from './CategoryIcon.astro';
+import KeywordTag from './KeywordTag.astro';
+import { categories, href, FEELS } from '../lib/taxonomy';
+import type { Listing } from '../lib/listings';
+import { under } from '../lib/listings';
+import { LOGO, letterStyle } from '../lib/logo';
+import { figure, HOME_FIGURE as F } from '../lib/figure';
+interface Props { all: Listing[]; target: string }
+const { all, target } = Astro.props;
+const cats = categories.map((c) => ({ c, n: under(all, c).length })).filter((x) => x.n > 0);
+const SHOW_FEELS = ['warm', 'glitchy', 'lush', 'spacey', 'lo-fi', 'cinematic', 'playful'].filter((k) => FEELS.includes(k));
+const [back, mid, front] = figure(F.a, F.b, F.c, F.seed, F.ph);
+---
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero-fig" aria-hidden="true">
+    <svg viewBox="-100 -100 200 200" data-fig>
+      <defs><linearGradient id="hero-grad" gradientUnits="userSpaceOnUse" x1="-90" y1="0" x2="90" y2="0"><stop offset="0" /><stop offset=".28" /><stop offset=".52" /><stop offset=".76" /><stop offset="1" /></linearGradient></defs>
+      <path d={back} class="f-back" /><path d={mid} class="f-mid" /><path d={front} class="f-front" />
+    </svg>
+  </div>
+  <h1 id="hero-h" class="hero-logo logo-wave"><span class="sr-only">Fullspectra</span><span class="logo" aria-hidden="true">{[...LOGO].map((ch, i) => <span style={letterStyle(i)}>{ch}</span>)}</span></h1>
+  <p class="hero-intro">A guide to {all.length} music tools. Browse by what a tool is, or by how it sounds and feels. Every listing links to demos, reviews and the developer’s own page; we never host downloads.</p>
+  <nav class="hero-cats" aria-label="Categories">
+    {cats.map(({ c, n }) => (
+      <a href={href.category(c)} class="hero-cat"><CategoryIcon k={c.key} size={40} /><span class="hc-name">{c.name}</span><span class="hc-n mono">{n}</span></a>
+    ))}
+  </nav>
+  <div class="hero-feels"><span class="mono hf-lab">OR BY SOUND</span>{SHOW_FEELS.map((k) => <KeywordTag k={k} link large />)}<a class="hf-all" href="/feels/">all {FEELS.length} →</a></div>
+  <slot />
+  <a class="hero-cue" href={target}>Browse the library <span aria-hidden="true">↓</span></a>
+</section>
+<script>
+  import { figure, HOME_FIGURE as F } from '../lib/figure';
+  // Turn the figure slowly, only while it's on screen, and not at all with reduced motion.
+  const svg = document.querySelector<SVGSVGElement>('.hero-fig [data-fig]');
+  if (svg && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const paths = [...svg.querySelectorAll('path')];
+    let ph: number = F.ph, last = 0, on = true, raf = 0;
+    const tick = (t: number) => {
+      if (t - last > 50) { last = t; ph += 0.0035; figure(F.a, F.b, F.c, F.seed, ph).forEach((d, i) => paths[i].setAttribute('d', d)); }
+      raf = on ? requestAnimationFrame(tick) : 0;
+    };
+    new IntersectionObserver(([e]) => { on = e.isIntersecting; if (on && !raf) raf = requestAnimationFrame(tick); }).observe(svg);
+  }
+</script>
+<style>
+  .hero { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 30px 0 6px; margin-bottom: 18px; }
+  .hero-fig { position: absolute; left: 0; right: 0; top: 0; height: 330px; display: flex; justify-content: center; pointer-events: none; opacity: .55; }
+  .hero-fig svg { width: 330px; height: 330px; overflow: visible; }
+  .hero-fig path { fill: none; stroke: url(#hero-grad); stroke-linecap: round; }
+  .f-back { stroke-width: .63; opacity: .22; } .f-mid { stroke-width: .81; opacity: .5; } .f-front { stroke-width: 1.08; opacity: .95; }
+  .hero-fig stop:nth-child(1) { stop-color: #6FD3FF; } .hero-fig stop:nth-child(2) { stop-color: #B79CFF; } .hero-fig stop:nth-child(3) { stop-color: #FF8FC0; }
+  .hero-fig stop:nth-child(4) { stop-color: #FFB98F; } .hero-fig stop:nth-child(5) { stop-color: #F2E28A; }
+  :global(html[data-theme='light']) .hero-fig stop:nth-child(1) { stop-color: #1A8CC4; } :global(html[data-theme='light']) .hero-fig stop:nth-child(2) { stop-color: #6E4FE0; }
+  :global(html[data-theme='light']) .hero-fig stop:nth-child(3) { stop-color: #D03C80; } :global(html[data-theme='light']) .hero-fig stop:nth-child(4) { stop-color: #DD6C2E; }
+  :global(html[data-theme='light']) .hero-fig stop:nth-child(5) { stop-color: #B08C08; }
+  .hero-logo { position: relative; margin: 42px 0 0; font-weight: inherit; line-height: 1; }
+  .hero-logo .logo { font-size: 60px; letter-spacing: 12px; margin-right: -12px; }
+  .hero-intro { position: relative; margin: 0; max-width: 640px; font-size: 16px; font-weight: 300; line-height: 1.6; color: var(--text-2); }
+  .hero-cats { position: relative; width: 100%; margin-top: 14px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: 1px solid var(--border-1); border-radius: 12px; overflow: hidden;
+    background: color-mix(in srgb, var(--p1) 80%, transparent); backdrop-filter: blur(2px); }
+  .hero-cat { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 8px 14px; color: var(--text); text-decoration: none; border-right: 1px solid var(--border-1); transition: background var(--ease); }
+  .hero-cat:last-child { border-right: 0; }
+  .hero-cat:hover { background: var(--hover); }
+  .hc-name { font-size: 15px; }
+  .hc-n { font-size: 10.5px; letter-spacing: 1px; color: var(--text-3b); }
+  .hero-feels { position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+  .hf-lab { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); margin-right: 4px; }
+  .hf-all { font-size: 13px; color: var(--text-2b); text-decoration: none; padding: 0 6px; }
+  .hf-all:hover { color: var(--text-hi); }
+  .hero-cue { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 4px; font-size: 12px; color: var(--text-3b); text-decoration: none; }
+  .hero-cue:hover { color: var(--text-hi); }
+  .hero-cue span { animation: cue 2.4s ease-in-out infinite; }
+  @keyframes cue { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+  @media (prefers-reduced-motion: reduce) { .hero-cue span { animation: none; } }
+  @media (max-width: 860px) {
+    .hero-cats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hero-cat:nth-child(3n) { border-right: 0; }
+    .hero-cat:nth-child(-n+3) { border-bottom: 1px solid var(--border-1); }
+  }
+  @media (max-width: 720px) {
+    .hero { padding-top: 14px; gap: 14px; }
+    .hero-fig { height: 240px; opacity: .4; } .hero-fig svg { width: 240px; height: 240px; }
+    .hero-logo { margin-top: 30px; }
+    .hero-logo .logo { font-size: 30px; letter-spacing: 5px; margin-right: -5px; }
+    .hero-intro { font-size: 15px; }
+    .hero-cat { padding: 12px 4px 10px; gap: 6px; }
+    .hc-name { font-size: 13px; }
+  }
+</style>
