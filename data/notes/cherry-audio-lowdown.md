@@ -1,0 +1,15 @@
+# Lowdown: curator notes
+
+For data/listings/cherry-audio-lowdown.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Developer page doesn't name the Taurus (trademark); identification from Synthtopia's headline.
+- No review found (Sound On Sound, MusicRadar, MusicTech searched); MusicRadar Must Have 2022 badge shown on the developer page.
+- Latest version and date not found.
+- Famous use: none sourced found in this run's searches.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style: emulation of a dual-oscillator analog bass pedal synth (developer copy).

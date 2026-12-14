@@ -26,7 +26,7 @@ differentiators:
   - text: "KORG's own recreation of its 1990 WAVESTATION: about 1,500 programs, 700+ waveforms and 55 effects, expansion-card sounds included."
   - text: "Four sources are mixed and morphed with a vector joystick, and a random sequence engine generates new sounds on demand."
   - text: "Also sold as iWAVESTATION for iPad and iPhone, a standalone and AUv3 app that also works as a gadget inside KORG Gadget."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: evolving
     why: "Wave sequences change the timbre step by step as a note holds."

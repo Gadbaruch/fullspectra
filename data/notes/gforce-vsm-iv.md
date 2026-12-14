@@ -1,0 +1,15 @@
+# VSM IV: curator notes
+
+For data/listings/gforce-vsm-iv.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price $129.99 from a Rekkerd/search summary; GForce's store showed only EUR from here. Confirm.
+- Sampled, not modelled; tag `emulation` kept as it recreates specific machines.
+- Second image (patch browser) available on the developer page if wanted.
+- Famous use: none sourced found in this run's searches.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style, beside Solina V, Streichfett and PS-3300: string machines are filed with analog synth emulations.

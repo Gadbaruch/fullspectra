@@ -14,3 +14,4 @@ For data/listings/rob-papen-vecto.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (moog-animoog-galaxy) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).

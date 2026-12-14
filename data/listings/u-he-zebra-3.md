@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Modules appear only when added, with wavetable or additive oscillators shaped by splines."
   - text: "Physical-modelling and modal resonators, 13 filter models and 1,200+ presets."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: evolving
     why: "Spline-drawn waveforms and MSEG curves morph over time."

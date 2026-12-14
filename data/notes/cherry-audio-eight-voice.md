@@ -1,0 +1,14 @@
+# Eight Voice: curator notes
+
+For data/listings/cherry-audio-eight-voice.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch price was $29 per search summary; current list $39 on cherryaudio.com.
+- Latest version and date not found.
+- Famous use: none sourced found in this run's searches.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style: emulation of the Oberheim Eight Voice analog polysynth.

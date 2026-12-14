@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Three synth engines and 2D wavetables, built for quick patch-making."
   - text: "CPU-friendly, with XY pads and a step sequencer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: lush
     why: "Two oscillators with up to 16× unison."

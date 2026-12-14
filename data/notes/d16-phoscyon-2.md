@@ -15,3 +15,4 @@ For data/listings/d16-phoscyon-2.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/synths/analog-style: D16 files it under Instruments and describes it as an emulation of the "303 silver box", like peers roland-tb-303 and arturia-acid-v on this shelf.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dco-106`, `cherry-audio-eight-voice`, `cherry-audio-lowdown`, `gforce-vsm-iv`: still hold; `peers_checked` updated (agent loop).

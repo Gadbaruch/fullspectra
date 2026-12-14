@@ -1,0 +1,15 @@
+# Dreamsynth: curator notes
+
+For data/listings/cherry-audio-dreamsynth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: Wavetable vs Analog-style is a judgement call (it uses PCM single-cycle waves and vector-style A/B mixing, not wavetable scanning).
+- MusicTech review month not confirmed (2022).
+- Gearnews gave $39 at launch; current list $49.
+- Famous use: none sourced found in this run's searches.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under wavetable, beside SQ80 V and Prophet VS V: hybrid PCM + analog-style oscillators with A/B wave mixing. Could also sit in Analog-style.

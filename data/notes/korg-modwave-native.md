@@ -1,0 +1,15 @@
+# modwave native: curator notes
+
+For data/listings/korg-modwave-native.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- $199 list from launch coverage (MusicRadar, Synthtopia); KORG's page shows no price. Confirm current list price.
+- last_update 2026 from the KORG page banner about updated native plug-ins; no version number found.
+- Platforms note inherited from KORG developer entry (macOS 12+ / Windows 11) is from opsix native; check for modwave native.
+- Famous use: none sourced found in this run's searches.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under wavetable: developer calls it a wavetable synthesizer.

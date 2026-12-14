@@ -5618,8 +5618,9 @@
     "https://www.musicradar.com/news/cherry-audios-dco-106-synth-plugin-is-a-juiced-up-juno-106-that-wont-put-the-squeeze-on-your-wallet"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-dco-106"
   },
   {
    "name": "Eight Voice",
@@ -5632,8 +5633,9 @@
     "https://www.synthtopia.com/content/2021/03/15/cherry-audio-releases-eight-voice-polyphonic-synth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-eight-voice"
   },
   {
    "name": "modwave native",
@@ -5646,8 +5648,9 @@
     "https://www.musicradar.com/news/korg-modwave-native-synth-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "korg-modwave-native"
   },
   {
    "name": "Lowdown",
@@ -5660,8 +5663,9 @@
     "https://www.musicradar.com/news/cherry-audio-lowdown-bass-synth-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-lowdown"
   },
   {
    "name": "VSM IV",
@@ -5674,8 +5678,9 @@
     "https://www.gearnews.com/gforce-software-vsm-iv-virtual-string-machine/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "gforce-vsm-iv"
   },
   {
    "name": "Dreamsynth",
@@ -5688,8 +5693,9 @@
     "https://www.musicradar.com/news/cherry-audio-dreamsynth-80s-hybrid"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-dreamsynth"
   },
   {
    "name": "VS - Visual Synthesizer 2",
