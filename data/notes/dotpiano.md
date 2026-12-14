@@ -19,3 +19,4 @@ For data/listings/dotpiano.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/). Filed under Toys › Musical toys: the developers call it "a visual musical instrument that lives on the web" for playing and sharing songs by link, a play/visualiser toy rather than a production tool. Differentiators checked against every musical-toys listing (34); closest peers Patatap (key-triggered sounds with animations) and Multiplayer Piano (browser piano, live multiplayer). Facts from dotpiano.com (live app and About text in its JS bundle), yotammann.info/dotpiano, kottke.org (Oct 2017), synth.playtronica.com/dotpiano and YouTube oEmbed.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `aqwertyon`, `femur-theremin`, `touch-pianist`: still hold; `peers_checked` updated (Claude).

@@ -21,7 +21,7 @@ differentiators:
   - text: "One of two plugins in this category that run on Linux, and the only paid one."
   - text: "Feedback, feedforward or blended detection in one compressor."
   - text: "Simpler 'views' hide the controls you don't need."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Starts from the character of classic analogue compressors."

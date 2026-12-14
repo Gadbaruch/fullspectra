@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
 how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity is the free way in."
-updated: 2026-12-08
+updated: 2026-12-14
 sections:
   - heading: Hiss, hum and rumble
     picks:
@@ -32,6 +32,8 @@ sections:
     picks:
       - tool: fabfilter-pro-g
         why: "A gate and expander for cleaning bleed off drum close mics and noise off live tracks, with side-chain filtering you can audition."
+      - tool: keyspike
+        why: "A multiband gate for close drum mics: it detects each hit itself and opens only the bands you choose, so a snare's body rings on while the cymbal bleed closes. Free."
       - tool: waves-inphase
         why: "Lines up multi-miked recordings (kick in and out, snare top and bottom, DI and amp) with delay, polarity and phase-shift filters and a waveform display."
       - tool: steinberg-spectralayers-pro

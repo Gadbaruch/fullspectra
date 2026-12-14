@@ -19,9 +19,9 @@ last_update: "2023-11"
 last_update_note: "iOS v1.2 (App Store, 15 Nov 2023)"
 added: 2026-12-07
 differentiators:
-  - text: "One of three free plugins here: a one-button chorus from Super VHS."
+  - text: "Free: a one-button chorus from Super VHS."
   - text: "Darker and more detuned than the Juno chorus that inspired it; also runs as AUv3 on iOS."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [minimal]
 keywords:
   - k: lush

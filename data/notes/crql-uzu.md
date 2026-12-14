@@ -17,3 +17,5 @@ For data/listings/crql-uzu.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Modulation: CRQL sells it as "the frequency domain phaser". Image is a frame from the official product video on crql.works.
 - 2026-12-09 differentiators re-checked against new shelf peers `eventide-instant-phaser-mk-ii`, `eventide-tricerachorus`, `sinevibes-switch` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiator rewritten after new shelf peers (Sinevibes Drift / Keyspike) made a count or "only" claim untrue: "The only tool in this category with Linux builds, and the only one available as CLAP." → "Has Linux builds, and is the only one in this category available as CLAP." (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).

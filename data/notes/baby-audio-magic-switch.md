@@ -22,3 +22,5 @@ For data/listings/baby-audio-magic-switch.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (crql-uzu); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiator rewritten after new shelf peers (Sinevibes Drift / Keyspike) made a count or "only" claim untrue: "One of three free plugins here: a one-button chorus from Super VHS." → "Free: a one-button chorus from Super VHS." (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).

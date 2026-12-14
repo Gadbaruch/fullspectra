@@ -19,9 +19,9 @@ last_update: "2023-11"
 last_update_note: "iOS v1.1 (App Store, 14 Nov 2023)"
 added: 2026-12-07
 differentiators:
-  - text: "One of three free plugins here: Super VHS's pitch-wobble algorithm."
+  - text: "Free: Super VHS's pitch-wobble algorithm on its own."
   - text: "From natural instrument drift to warped tape; also runs as AUv3 on iOS."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: lo-fi
     why: "Heavy settings make tracks audibly out of tune, VHS-style."

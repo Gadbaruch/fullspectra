@@ -17,9 +17,9 @@ last_update: "2025"
 last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
 differentiators:
-  - text: "One of three free plugins here: Valhalla's flanger."
+  - text: "Free: Valhalla's flanger."
   - text: "Eleven algorithms, including through-zero and barberpole flanging."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: spacey
     why: "Detuning and doubling that widen and float sounds."

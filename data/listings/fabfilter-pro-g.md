@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Gate and expander styles for clean, vocal, guitar, upward and ducking uses in one plugin."
   - text: "Full side-chain filtering with audition, external triggering and channel linking."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: transparent
     why: "Matt Schaeffer calls it transparent and utilitarian; tuned to minimise artefacts."

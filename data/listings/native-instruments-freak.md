@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A ring modulator and frequency shifter with a tunable oscillator."
   - text: "A Radio mode mimics tuning through broadcasts."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: experimental
     why: "Ring modulation, frequency shifting and a radio-broadcast mode."

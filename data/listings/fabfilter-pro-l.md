@@ -22,7 +22,7 @@ differentiators:
   - text: "Eight limiting algorithms with up to 32x oversampling."
   - text: "Full loudness metering with targets for streaming and broadcast."
   - text: "Unity-gain monitoring, so you hear the limiting without the jump in level."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: transparent
     why: "Its main pitch: loudness without obvious pumping or distortion."

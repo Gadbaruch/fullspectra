@@ -26,8 +26,9 @@ keywords:
     why: "Imitates a phaser by carving the spectrum instead of shifting phase, with Blur and large block sizes for smeared sound design."
 differentiators:
   - text: "Phases in the frequency domain: it cuts 512 to 8192 notches into the spectrum's magnitudes instead of using all-pass stages or delays."
-  - text: "The only tool in this category with Linux builds, and the only one available as CLAP."
+  - text: "Has Linux builds, and is the only one in this category available as CLAP."
   - text: "A Blur control and block sizes up to 8192 smear the sound, so it doubles as a spectral sound-design effect; expect latency."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

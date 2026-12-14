@@ -23,6 +23,7 @@ differentiators:
   - text: "An OTT-style three-band compressor with upward and downward strength controls, per-band thresholds and an external sidechain input with a Listen mode."
   - text: "The only free plugin in this category with a native Linux build (CLAP, VST3, LV2), and the only tool here with both Linux and iOS versions."
   - text: "A large scrolling waveform shows input against output, above in, threshold and out meters for each band."
+peers_checked: 2026-12-14
 keywords:
   - k: aggressive
     why: "Heavy upward and downward multiband squashing that makes sounds louder and denser."

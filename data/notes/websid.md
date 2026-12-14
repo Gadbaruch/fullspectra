@@ -1,0 +1,25 @@
+# WebSID: curator notes
+
+For data/listings/websid.md. Never shown on the site.
+
+## Pending keywords
+- 8-bit / C64 / SID → suggest: chiptune (used)
+- arpeggiated → suggest: new (no Feel; covered in a differentiator)
+
+## Missing / to check
+- Developer: no developers.yaml entry for igorski / Igor Zinken (first listing). Spelled `igorski` as on his site, YouTube and KVR (VSTSID "by igorski"); Igor Zinken named by CDM, MusicRadar and Experiments with Google. Run `npm run tidy -- --developers` if a second igorski listing (VSTSID, Efflux) is added.
+- WebSID itself is not open source (no igorski/websid repo on GitHub); only VSTSID is (igorski/VSTSID, MIT). price_model left as free.
+- last_update 2025-05 from the Last-Modified header of assets/js/application.js (30 May 2025); a server date, not a changelog.
+- MIDI browsers: the help page says Chrome or Edge; the /apps/websid page says Chrome, Edge or Firefox. Not tested with a controller.
+- "Record and overlay recordings": wording from the developer's addendum; not tested whether it records notes or audio. Save/share not tested.
+- WebTIA: 16 steps, kick/snare/hat, four patterns, from the in-app help; 16 step buttons visible in the screenshot.
+- Lower keyboard as "bass": inferred from the developer's demo description (pulse-width bass lines) and the help ("left channels free for drum and bass"); both keyboards are polyphonic per the help.
+- Mobile: developer claims full mobile support; not tested on a phone.
+- Demo gJpTHpgnd2s (Mamotreco) found via YouTube search, verified by oEmbed only; content not watched.
+- Bedroom Producers Blog (?p=32160) behind a bot check; not read. BPB's 2018 VSTSID article and Rekkerd's VSTSID news exist but are about the plug-in.
+- Reddit not searchable here; Instagram, TikTok not searched. Equipboard not checked.
+- Used by: none found (no Sound On Sound / MusicTech / Equipboard search done beyond the general searches; nothing turned up).
+- Screenshot ui-2: the transport bar (fixed at the bottom of the window) overlaps the drum panel; that's how the app renders.
+
+## History
+- 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad asked for 30–50). Filed under Instruments › Synths › Analog-style rather than Toys: the developer says the added sequencer, recording, saving, sharing and MIDI turned "what was once a toy into a larger application", and you can make a track with it. Other chip synths (Chips, SoRaBoy, Chip-o-tronic) sit on the same shelf. Differentiators checked against all 91 analog-style listings: none has twin keyboards with SID-style auto-arpeggio or a built-in drum step sequencer among the browser synths; no "only" claims made. Facts from igorski.nl (app, /apps/websid, /case/websid, in-app help), Experiments with Google, MusicRadar, CDM, MATRIXSYNTH, Synthtopia, GitHub API and YouTube oEmbed. Screenshots taken with headless Chrome (cookies rejected).

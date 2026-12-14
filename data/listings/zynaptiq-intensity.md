@@ -20,6 +20,7 @@ differentiators:
   - text: "Brings out detail and loudness like HDR in photos, with one main control; not a compressor (no threshold, ratio or pumping)."
   - text: "Three algorithms, a bias curve, mid/side modes and an optional soft-knee saturating limiter."
   - text: "Version 2 adds low-latency algorithms and up to 16 channels for immersive mixes."
+peers_checked: 2026-12-14
 keywords:
   - k: detailed
     why: "Pulls out detail and clarity."

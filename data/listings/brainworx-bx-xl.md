@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A mid/side limiter that splits the mid into low and high bands, so low end, centre top and sides are limited separately."
   - text: "Saturation (XL) controls on each band for extra loudness."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

@@ -46,3 +46,4 @@ For data/listings/arturia-acid-v.md. Never shown on the site.
 - 2026-12-13 differentiators re-checked against new shelf peers (viktor-nv-1, tanguy): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peers (chromatone-elements, websynths-microtonal): "the only Roland TB-303 model in this category" no longer held (roland-tb-303 is here too) and was rewritten; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `106-js`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `websid`: still hold; `peers_checked` updated (Claude).

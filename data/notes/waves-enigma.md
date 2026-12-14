@@ -30,3 +30,4 @@ For data/listings/waves-enigma.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
 - 2026-12-10 critic: first_release 2013 was wrong: KVR's Waves v5.0 news (8 Jul 2004) already lists Enigma getting tempo sync; set 2004 (low, it is older) (Claude, audit)
 - 2026-12-10 critic: Feel glitchy didn't fit (no stutter or buffer effects); replaced with evolving (Claude, audit)
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).

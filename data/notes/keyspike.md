@@ -1,0 +1,22 @@
+# Keyspike: curator notes
+
+For data/listings/keyspike.md. Never shown on the site.
+
+## Pending keywords
+- drum gating / bleed removal → suggest: new (the product's core use; no Feel covers it)
+- multiband → suggest: new (closest Feel used: detailed)
+
+## Missing / to check
+- Developer: Kohina Audio is new; developers.yaml has no entry. Community and developer note are in the listing for now (run `npm run tidy -- --developers` once there's a second listing). Facts: brand of Lindfors Productions, Helsinki (page footer); KVR developer page says founded by Joel Lindfors.
+- Price model set to `donation` (pay what you want, €0 allowed, all features at €0), as for other pay-what-you-want listings. Only euro prices published; USD 0 since €0 is an option.
+- Platforms: the developer page says Windows 10 or 11; one search summary said Windows 11 only (not used). CLAP not offered. Download sizes (BPB): ~4.7 MB Windows, ~27.6 MB macOS.
+- Images: both from the official product page. ui-1 is the demo video's poster image cropped to the plugin; the orange arrow of the poster slightly overlaps the plugin's left edge (no cleaner official full-window screenshot found). The page's share image (keyspike-1200x630.png) shows the window cut off on the right, so not used.
+- Keyword `transparent` rests on the Linear phase and Delta controls (seen in the UI image; Delta also in BPB/Rekkerd); the developer doesn't describe the sound as transparent.
+- Gearnews article date shows only "13 December"; year from context (2026, Keyspike released Nov 2026).
+- KVR forum and Gearspace announcement threads exist (seen in search: kvraudio.com/forum/viewtopic.php?t=635793, gearspace.com thread 1472039); not opened, not linked. KVR product page https://www.kvraudio.com/product/keyspike-by-kohina-audio named on the KVR developer page but not opened.
+- Reddit not searchable with the tools here; Instagram/TikTok not searched. No Discord, forum or socials on the developer site; the YouTube channel is the designer's own (posted the official demo).
+- Used by: none found; general search turned up nothing (product is three weeks old). SOS / MusicTech / Equipboard not searched separately beyond the general queries.
+- Only one demo video found (the official one). Mentions: SOS, MusicRadar, CDM, KVR news not found in search.
+
+## History
+- 2026-12-14 created and published by agent from the scout queue ("first release covered by BPB 2026-12-10; also Gearnews free plugins of the week 2026-12-13"). Filed under Effects › Dynamics: the developer calls it "a multiband envelope shaper and gate" and the Dynamics shelf is "compressors, limiters, gates and transient shapers" (no sub-shelves). Differentiators checked against all 95 dynamics listings; closest peers are Devious Machines Duck 2 (drawn volume curves, multiband, MIDI/sidechain trigger), Unfiltered Audio G8 (MIDI in and out, still the only one with MIDI out) and the transient shapers (Bus TRANSIENT, Trans-X, Transient Designer Plus). No "only" claims made. Keyspike makes the "One of four free plugins in this category" lines on xfer-ott, baby-audio-beat-slammer / native-instruments-supercharger / techivation-t-de-esser-2 out of date (not edited here; flagged to the caller). Facts from kohina.audio/keyspike/ and /changes, Bedroom Producers Blog, Gearnews, Rekkerd.org, KVR developer page and YouTube oEmbed.

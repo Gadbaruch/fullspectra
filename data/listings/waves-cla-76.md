@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Two versions, 'Bluey' and 'Blacky', modelled from Chris Lord-Alge's own 1176 units."
   - text: "Includes the aggressive 'all buttons in' mode."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

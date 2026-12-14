@@ -33,6 +33,7 @@ differentiators:
   - text: "A 16 by 16 grid step sequencer: columns are steps, rows are notes of a pentatonic scale over three octaves, played by one sine tone at a fixed 120 BPM."
   - text: "The pattern is stored in the page link, so Share copies a link that opens the same grid for anyone, with no account."
   - text: "An Open Studio button leads to Audiotool's free browser studio, where ToneMatrix is also a device with MIDI, presets and effects."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

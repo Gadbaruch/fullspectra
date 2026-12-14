@@ -27,3 +27,5 @@ For data/listings/valhalla-space-modulator.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against valhalladsp.com; free download, v1.2.8 Mac / 1.1.6 Windows, platforms and formats unchanged; no changes (Claude)
+- 2026-12-14 differentiator rewritten after new shelf peers (Sinevibes Drift / Keyspike) made a count or "only" claim untrue: "One of three free plugins here: Valhalla's flanger." → "Free: Valhalla's flanger." (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).

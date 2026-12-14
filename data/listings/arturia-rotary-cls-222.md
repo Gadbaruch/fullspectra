@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only rotary speaker in this category, modelled on the Dynacord CLS-222."
   - text: "Tube saturation, and it also runs standalone."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Tube saturation."

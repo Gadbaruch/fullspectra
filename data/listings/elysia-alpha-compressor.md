@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The only model of elysia's alpha, a discrete Class A mastering compressor, in this category."
   - text: "Version 2 models the alpha's built-in Lehle transformer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

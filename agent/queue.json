@@ -5212,8 +5212,9 @@
     "https://cdm.link/sinevibes-drift-plug-in-free/"
    ],
    "score": 9,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sinevibes-drift"
   },
   {
    "name": "Tetrasonic",
@@ -9213,8 +9214,9 @@
     "https://www.gearnews.com/keyspike-free-plugins/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "keyspike"
   },
   {
    "name": "D'Orchestra",
@@ -9714,8 +9716,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "aqwertyon"
   },
   {
    "name": "WebSID",
@@ -9727,8 +9730,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "websid"
   },
   {
    "name": "Theremin",
@@ -9740,8 +9744,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "femur-theremin"
   },
   {
    "name": "Omni",
@@ -9766,8 +9771,9 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "touch-pianist"
   },
   {
    "name": "Multi-Touch Granular Sampler",

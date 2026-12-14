@@ -27,7 +27,7 @@ differentiators:
   - text: "The only gate here with MIDI in and out: trigger it from notes, or send its triggers to an instrument."
   - text: "A cycle mode turns it into a stutter, AM or tremolo effect."
   - text: "Four filtered sidechain inputs."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
