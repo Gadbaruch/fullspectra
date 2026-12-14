@@ -289,3 +289,7 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 ## 2026-12-13 — Subscription prices (Gad)
 - Gad asked to fix subscriptions shown as "Free + subscription" when they only had a trial. The schema said "subscription = 0", so every subscription looked free.
 - Now: $0 only with a free tier you can keep using; otherwise the cheapest plan's monthly price. Five listings fixed (Output Arcade, Co-Producer, Creator; Loopcloud; Radium). The three with a real free tier (Jambl, Rocksmith+, AudioMaster) stay at $0 and now show on /free/. Rule in `docs/listing-schema.md` (v14 addendum) and the listing skill.
+
+## 2026-12-14 — Sale prices: Shopify, WooCommerce and Steam readers (by the agent loop)
+- Three new generic readers in `npm run prices`, plain JSON, no browser: Shopify (`/products/<handle>.js`: price and compare-at price), WooCommerce Store API (price and regular price, simple products only) and Steam's store API (initial and final price, US and Italian storefronts; ids from listings' Steam links, like the App Store). Developers' own stores and official platform stores only; robots.txt checked; one request per product, spaced out.
+- First stores: Plugin Alliance (36 listings), Valhalla DSP, Output, Scaler, Tensorpunk, GForce, plus every listing with a Steam link. A product is mapped only when the store's regular price matches our list price.

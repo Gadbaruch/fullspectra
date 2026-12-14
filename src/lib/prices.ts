@@ -5,7 +5,7 @@
 export type Cur = 'USD' | 'EUR';
 export interface Amounts { regular: number; current: number }
 export interface Reading {
-  source: 'appstore' | 'fastspring';
+  source: 'appstore' | 'fastspring' | 'shopify' | 'woocommerce' | 'steam';
   /** Shown to visitors: "babyaud.io", "App Store". */
   store: string;
   url: string;
@@ -90,6 +90,50 @@ export function parseFastSpring(data: FsData): { currency: string; items: Record
     }
   }
   return { currency: data.currency ?? '', items };
+}
+
+// ---------- Shopify (the developer's own store: /products/<handle>.js) ----------
+
+interface ShopifyVariant { id: number; price: number; compare_at_price?: number | null }
+
+/** Regular and current price of one variant (by id; the first when none is given). Prices are in cents. */
+export function parseShopify(json: { variants?: ShopifyVariant[] }, variantId?: number): Amounts | undefined {
+  const v = variantId ? json.variants?.find((x) => x.id === variantId) : json.variants?.[0];
+  if (!v || typeof v.price !== 'number' || !(v.price > 0)) return undefined;
+  return { regular: round2(Math.max(v.price, v.compare_at_price ?? 0) / 100), current: round2(v.price / 100) };
+}
+
+// ---------- WooCommerce (Store API: /wp-json/wc/store/v1/products?slug=<slug>) ----------
+
+interface WooProduct { slug: string; type?: string; prices?: { price: string; regular_price: string; currency_code: string; currency_minor_unit: number; price_range?: unknown } }
+
+/** Price of a simple product from a Store API response; undefined for variable products or $0. */
+export function parseWoo(json: WooProduct[], slug: string): { currency: string; amounts: Amounts } | undefined {
+  const p = json.find((x) => x.slug === slug);
+  const pr = p?.prices;
+  if (!p || !pr || p.type !== 'simple' || pr.price_range) return undefined;
+  const m = 10 ** pr.currency_minor_unit;
+  const current = Number(pr.price) / m;
+  const regular = Math.max(Number(pr.regular_price) / m, current);
+  if (!(current > 0)) return undefined;
+  return { currency: pr.currency_code, amounts: { regular: round2(regular), current: round2(current) } };
+}
+
+// ---------- Steam (official store API: appdetails?filters=price_overview) ----------
+
+/** App ids from store links like https://store.steampowered.com/app/1035180/Name/. */
+export function steamIds(urls: string[]): string[] {
+  return [...new Set(urls.flatMap((u) => /store\.steampowered\.com\/app\/(\d+)/.exec(u)?.[1] ?? []))];
+}
+
+/** Regular (initial) and current (final) price per app id, in one currency. Free or missing apps are left out. */
+export function parseSteam(json: Record<string, { success?: boolean; data?: { price_overview?: { currency: string; initial: number; final: number } } | unknown[] }>): Record<string, { currency: string; amounts: Amounts }> {
+  const out: Record<string, { currency: string; amounts: Amounts }> = {};
+  for (const [id, r] of Object.entries(json ?? {})) {
+    const po = r?.success && r.data && !Array.isArray(r.data) ? r.data.price_overview : undefined;
+    if (po && po.initial > 0) out[id] = { currency: po.currency, amounts: { regular: round2(po.initial / 100), current: round2(po.final / 100) } };
+  }
+  return out;
 }
 
 // ---------- robots.txt ----------

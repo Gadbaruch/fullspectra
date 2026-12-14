@@ -1,29 +1,128 @@
 {
-  "_about": "Where `npm run prices` reads sale prices. App Store apps need no entry: their ids come from each listing's `stores` links. FastSpring: one public product page of the developer that loads their FastSpring Store Builder; `products` maps listing slug → FastSpring product path. `countries` picks the storefront read for each currency.",
-  "fastspring": [
-    {
-      "store": "babyaud.io",
-      "page": "https://babyaud.io/tekno",
-      "countries": { "USD": "US", "EUR": "IT" },
-      "products": {
-        "baby-audio-atoms": "atoms",
-        "baby-audio-ba-1": "BA-1",
-        "baby-audio-comeback-kid": "comeback-kid",
-        "baby-audio-crystalline": "crystalline",
-        "baby-audio-grainferno": "Grainferno",
-        "baby-audio-humanoid": "Humanoid",
-        "baby-audio-hyperwarp": "hyperwarp",
-        "baby-audio-i-heart-ny": "i-heart-ny",
-        "baby-audio-ihny-2": "ihny-2",
-        "baby-audio-parallel-aggressor": "parallel-aggressor",
-        "baby-audio-smooth-operator-pro": "smooth-operator-pro",
-        "baby-audio-spaced-out": "spaced-out",
-        "baby-audio-subculture": "subculture",
-        "baby-audio-super-vhs": "super-vhs",
-        "baby-audio-taip": "taip",
-        "baby-audio-tekno": "Tekno",
-        "baby-audio-transit-2": "transit-2"
-      }
-    }
-  ]
+ "_about": "Where `npm run prices` reads sale prices. App Store apps need no entry: their ids come from each listing's `stores` links. FastSpring: one public product page of the developer that loads their FastSpring Store Builder; `products` maps listing slug → FastSpring product path. `countries` picks the storefront read for each currency. Shopify and WooCommerce: `site` is the developer's own store; `products` maps listing slug → Shopify handle (`handle#variantId` when the product has several variants) or WooCommerce product slug; `currency` is the store's own currency, the only one read. Mapped by the stores task: listing URL → store product, kept only when the store's regular price matches the listing's list price. Steam needs no entry: app ids come from listings' Steam links.",
+ "fastspring": [
+  {
+   "store": "babyaud.io",
+   "page": "https://babyaud.io/tekno",
+   "countries": {
+    "USD": "US",
+    "EUR": "IT"
+   },
+   "products": {
+    "baby-audio-atoms": "atoms",
+    "baby-audio-ba-1": "BA-1",
+    "baby-audio-comeback-kid": "comeback-kid",
+    "baby-audio-crystalline": "crystalline",
+    "baby-audio-grainferno": "Grainferno",
+    "baby-audio-humanoid": "Humanoid",
+    "baby-audio-hyperwarp": "hyperwarp",
+    "baby-audio-i-heart-ny": "i-heart-ny",
+    "baby-audio-ihny-2": "ihny-2",
+    "baby-audio-parallel-aggressor": "parallel-aggressor",
+    "baby-audio-smooth-operator-pro": "smooth-operator-pro",
+    "baby-audio-spaced-out": "spaced-out",
+    "baby-audio-subculture": "subculture",
+    "baby-audio-super-vhs": "super-vhs",
+    "baby-audio-taip": "taip",
+    "baby-audio-tekno": "Tekno",
+    "baby-audio-transit-2": "transit-2"
+   }
+  }
+ ],
+ "shopify": [
+  {
+   "store": "plugin-alliance.com",
+   "site": "https://www.plugin-alliance.com/",
+   "currency": "USD",
+   "products": {
+    "ampeg-svt-vr": "svt-vr",
+    "apogee-clearmountain-domain": "clearmountain-domain",
+    "black-box-hg-2": "hg-2",
+    "brainworx-bx-aura": "bx_aura",
+    "brainworx-bx-clipper": "bx_clipper",
+    "brainworx-bx-console-ssl-4000-e": "bx_console-ssl-4000-e",
+    "brainworx-bx-crispytuner": "bx_crispytuner",
+    "brainworx-bx-delay-2500": "bx_delay-2500",
+    "brainworx-bx-digital": "bx_digital-v3",
+    "brainworx-bx-dyneq": "bx_dyneq-v2",
+    "brainworx-bx-glue": "bx_glue",
+    "brainworx-bx-limiter-true-peak": "bx_limiter-true-peak",
+    "brainworx-bx-masterdesk": "brainworx-bx_masterdesk-pro",
+    "brainworx-bx-mastering-studio": "bx_mastering-studio",
+    "brainworx-bx-meter": "bx_meter",
+    "brainworx-bx-oberhausen": "bx_oberhausen",
+    "brainworx-bx-pulsar": "brainworx-bx_pulsar",
+    "brainworx-bx-refinement": "bx_refinement-v3",
+    "brainworx-bx-rockrack": "bx_rockrack-v3",
+    "brainworx-bx-rooms": "bx_rooms",
+    "brainworx-bx-saturator": "bx_saturator-v2",
+    "brainworx-bx-stereomaker": "bx_stereomaker",
+    "brainworx-bx-subsynth": "bx_subsynth",
+    "brainworx-bx-tonebox": "bx_tonebox",
+    "brainworx-bx-townhouse-buss-compressor": "bx_townhouse-buss-compressor",
+    "brainworx-bx-xl": "bx_xl-v3",
+    "elysia-alpha-compressor": "elysia-alpha-compressor-v2",
+    "elysia-karacter": "karacter",
+    "kiive-tape-face": "tape-face",
+    "lindell-80-series": "80-series",
+    "neold-warble": "warble",
+    "neold-wunderlich": "wunderlich",
+    "shadow-hills-mastering-compressor": "mastering-compressor",
+    "unfiltered-audio-dent-2": "dent-2",
+    "unfiltered-audio-g8": "g8",
+    "vertigo-vsc-2": "vsc-2"
+   }
+  }
+ ],
+ "woocommerce": [
+  {
+   "store": "valhalladsp.com",
+   "site": "https://valhalladsp.com/",
+   "currency": "USD",
+   "products": {
+    "valhalla-delay": "valhalladelay",
+    "valhalla-futureverb": "valhallafutureverb",
+    "valhalla-plate": "valhalla-plate",
+    "valhalla-room": "valhalla-room",
+    "valhalla-shimmer": "valhalla-shimmer",
+    "valhalla-ubermod": "valhalla-uber-mod",
+    "valhalla-vintageverb": "valhalla-vintage-verb"
+   }
+  },
+  {
+   "store": "gforcesoftware.com",
+   "site": "https://www.gforcesoftware.com/",
+   "currency": "EUR",
+   "products": {
+    "gforce-prophet-5": "sequential-prophet-5"
+   }
+  },
+  {
+   "store": "output.com",
+   "site": "https://output.com/",
+   "currency": "USD",
+   "products": {
+    "output-movement": "movement",
+    "output-portal": "portal",
+    "output-thermal": "thermal"
+   }
+  },
+  {
+   "store": "scalermusic.com",
+   "site": "https://scalermusic.com/",
+   "currency": "USD",
+   "products": {
+    "scaler-music-liquify": "scaler-liquify",
+    "scaler-music-scaler-3": "scaler-3"
+   }
+  },
+  {
+   "store": "tensorpunk.com",
+   "site": "https://tensorpunk.com/",
+   "currency": "USD",
+   "products": {
+    "tensorpunk-mace": "mace"
+   }
+  }
+ ]
 }

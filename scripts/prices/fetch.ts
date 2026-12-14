@@ -1,10 +1,10 @@
 // Nightly sale-price reader: `npm run prices`. Reads official stores only and writes
 // data/prices/current.json (+ App Store history). Never edits listings. Each source fails on its own:
 // a failed source keeps its last reading, which stops counting after FRESH_DAYS.
-// Flags: --only=appstore|fastspring   --dry (print, don't write)
+// Flags: --only=appstore|fastspring|shopify|woocommerce|steam   --dry (print, don't write)
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import {
-  APPSTORE_COUNTRY, appStoreIds, parseAppStore, parseFastSpring, recordPrice, robotsAllows,
+  APPSTORE_COUNTRY, appStoreIds, parseAppStore, parseFastSpring, parseShopify, parseSteam, parseWoo, recordPrice, robotsAllows, steamIds,
   type Cur, type History, type PricesFile, type Reading,
 } from '../../src/lib/prices.ts';
 
@@ -22,7 +22,7 @@ const readJson = async <T,>(u: URL, fallback: T): Promise<T> => {
   try { return JSON.parse(await readFile(u, 'utf8')) as T; } catch { return fallback; }
 };
 
-interface ListingInfo { slug: string; url: string; price_usd?: number; price_eur?: number; appIds: string[] }
+interface ListingInfo { slug: string; url: string; price_usd?: number; price_eur?: number; appIds: string[]; steamIds: string[] }
 
 async function listings(): Promise<ListingInfo[]> {
   const dir = new URL('data/listings/', ROOT);
@@ -32,7 +32,7 @@ async function listings(): Promise<ListingInfo[]> {
     const top = (k: string) => new RegExp(`^${k}:\\s*(.+)$`, 'm').exec(fm)?.[1].trim().replace(/^["']|["']$/g, '');
     const num = (k: string) => (top(k) !== undefined ? Number(top(k)) : undefined);
     if (top('fixture') === 'true') continue;
-    out.push({ slug: top('slug') ?? f.replace(/\.md$/, ''), url: top('url') ?? '', price_usd: num('price_usd'), price_eur: num('price_eur'), appIds: appStoreIds(fm.match(/https:\/\/apps\.apple\.com\/\S+/g) ?? []) });
+    out.push({ slug: top('slug') ?? f.replace(/\.md$/, ''), url: top('url') ?? '', price_usd: num('price_usd'), price_eur: num('price_eur'), appIds: appStoreIds(fm.match(/https:\/\/apps\.apple\.com\/\S+/g) ?? []), steamIds: steamIds(fm.match(/https:\/\/store\.steampowered\.com\/app\/\S+/g) ?? []) });
   }
   return out;
 }
@@ -116,10 +116,70 @@ async function fastSpring(src: FsSource, list: ListingInfo[]): Promise<Record<st
   }
 }
 
+// ---------- Shopify, WooCommerce (JSON the developer's own store publishes; one request per product) ----------
+interface JsonSource { store: string; site: string; currency: Cur; products: Record<string, string> }
+
+function warnDrift(slug: string, l: ListingInfo | undefined, store: string, cur: Cur, a: { regular: number }) {
+  const ours = cur === 'USD' ? l?.price_usd : l?.price_eur;
+  if (ours !== undefined && ours !== a.regular) console.warn(`  ~ list price drift ${slug} ${cur}: listing ${ours}, ${store} regular ${a.regular}`);
+}
+
+async function jsonStore(kind: 'shopify' | 'woocommerce', src: JsonSource, list: ListingInfo[]): Promise<Record<string, Reading[]>> {
+  const probe = kind === 'shopify' ? '/products/x.js' : '/wp-json/wc/store/v1/products';
+  if (!(await robotsOk(new URL(probe, src.site).href))) throw new Error(`${src.site} is disallowed by robots.txt`);
+  const out: Record<string, Reading[]> = {};
+  for (const [slug, key] of Object.entries(src.products)) {
+    const [handle, variant] = key.split('#');
+    const url = kind === 'shopify' ? new URL(`/products/${handle}.js`, src.site) : new URL(`/wp-json/wc/store/v1/products?slug=${encodeURIComponent(handle)}`, src.site);
+    try {
+      let res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' } });
+      if (res.status === 429) { await sleep(60_000); res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/json' } }); } // Shopify throttles bursts
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      let a;
+      if (kind === 'shopify') a = parseShopify(json, variant ? Number(variant) : undefined);
+      else {
+        const w = parseWoo(json, handle);
+        if (w && w.currency !== src.currency) throw new Error(`expected ${src.currency}, got ${w.currency}`);
+        a = w?.amounts;
+      }
+      if (!a) throw new Error('no price');
+      const l = list.find((x) => x.slug === slug);
+      out[slug] = [{ source: kind, store: src.store, url: l?.url || src.site, checked: today, prices: { [src.currency]: a } }];
+      warnDrift(slug, l, src.store, src.currency, a);
+    } catch (e) { console.warn(`  ! ${src.store}: ${handle} for ${slug}: ${(e as Error).message}`); }
+    await sleep(kind === 'shopify' ? 2500 : 1500);
+  }
+  return out;
+}
+
+// ---------- Steam (official store API; ids from each listing's store links) ----------
+async function steam(list: ListingInfo[]): Promise<Record<string, Reading[]>> {
+  const ids = [...new Set(list.flatMap((l) => l.steamIds))];
+  const byCur: Partial<Record<Cur, ReturnType<typeof parseSteam>>> = {};
+  for (const [cur, cc] of [['USD', 'us'], ['EUR', 'it']] as Array<[Cur, string]>) {
+    const got: ReturnType<typeof parseSteam> = {};
+    for (let i = 0; i < ids.length; i += 50) {
+      const res = await fetch(`https://store.steampowered.com/api/appdetails?appids=${ids.slice(i, i + 50).join(',')}&cc=${cc}&filters=price_overview`, { headers: { 'user-agent': UA } });
+      if (!res.ok) throw new Error(`Steam ${cc}: HTTP ${res.status}`);
+      for (const [id, p] of Object.entries(parseSteam(await res.json()))) if (p.currency === cur) got[id] = p;
+      await sleep(1500);
+    }
+    byCur[cur] = got;
+  }
+  const out: Record<string, Reading[]> = {};
+  for (const l of list) for (const id of l.steamIds) {
+    const r: Reading = { source: 'steam', store: 'Steam', url: `https://store.steampowered.com/app/${id}/`, checked: today, prices: {} };
+    for (const cur of ['USD', 'EUR'] as Cur[]) { const p = byCur[cur]?.[id]; if (p) r.prices[cur] = p.amounts; }
+    if (Object.keys(r.prices).length) (out[l.slug] ??= []).push(r);
+  }
+  return out;
+}
+
 // ---------- main ----------
 const prev = await readJson<PricesFile>(OUT, { updated: '', listings: {} });
 const history = await readJson<History>(HIST, {});
-const sources = await readJson<{ fastspring: FsSource[] }>(new URL('data/prices/sources.json', ROOT), { fastspring: [] });
+const sources = await readJson<{ fastspring: FsSource[]; shopify?: JsonSource[]; woocommerce?: JsonSource[] }>(new URL('data/prices/sources.json', ROOT), { fastspring: [] });
 const list = await listings();
 const next: Record<string, Reading[]> = {};
 // Start from the previous readings; each source that succeeds replaces its own.
@@ -142,6 +202,25 @@ if (!only || only === 'fastspring') {
     try {
       const r = await fastSpring(src, list);
       replace(r, (x) => !(x.source === 'fastspring' && x.store === src.store));
+      console.log(`${src.store}: ${Object.keys(r).length} listings`);
+    } catch (e) { failures++; console.error(`${src.store} failed, keeping old readings: ${(e as Error).message}`); }
+  }
+}
+if (!only || only === 'steam') {
+  try {
+    const r = await steam(list);
+    replace(r, (x) => x.source !== 'steam');
+    console.log(`Steam: ${Object.keys(r).length} listings`);
+  } catch (e) { failures++; console.error(`Steam failed, keeping old readings: ${(e as Error).message}`); }
+}
+for (const kind of ['shopify', 'woocommerce'] as const) {
+  if (only && only !== kind) continue;
+  for (const src of sources[kind] ?? []) {
+    try {
+      const r = await jsonStore(kind, src, list);
+      // A product that failed tonight keeps its last reading (it stops counting after FRESH_DAYS).
+      for (const slug of Object.keys(r)) if (next[slug]) next[slug] = next[slug].filter((x) => !(x.source === kind && x.store === src.store));
+      for (const [slug, rs] of Object.entries(r)) (next[slug] ??= []).push(...rs);
       console.log(`${src.store}: ${Object.keys(r).length} listings`);
     } catch (e) { failures++; console.error(`${src.store} failed, keeping old readings: ${(e as Error).message}`); }
   }
