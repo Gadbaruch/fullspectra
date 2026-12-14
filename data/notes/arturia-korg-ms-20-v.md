@@ -26,3 +26,4 @@ For data/listings/arturia-korg-ms-20-v.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (warsaw-wave-revolt); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 checked against new shelf peers (synth-kitchen): differentiators still hold, no change.

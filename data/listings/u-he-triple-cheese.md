@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A free instrument in which three comb filters generate the sound, with no oscillators."
   - text: "Won the 2006 KVR Developer Challenge."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [funky-design]
 keywords:
   - k: experimental

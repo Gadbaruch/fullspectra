@@ -22,7 +22,7 @@ differentiators:
   - text: A standalone app with no plug-in version that turns images into sound and sounds into editable images.
   - text: Seven rooms in one app, including an image sequencer, a sample editor and a 24-track Montage room for arranging and mixing.
   - text: Runs on macOS only; the Windows version was still in testing in November 2026.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: visual
     why: "You paint and transform images that become sound in the Image Synth and Image Filter."

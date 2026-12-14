@@ -21,7 +21,7 @@ differentiators:
   - text: "KORG's own circuit-modelled MS-20 (Component Modeling Technology), from the maker of the 1978 original."
   - text: "Includes the MS-20's external signal processor, so audio can be patched in and processed."
   - text: "V2 adds two multi-effects and 250 presets to the hardware panel."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: aggressive
     why: "Known for its screaming, self-oscillating high- and low-pass filters."

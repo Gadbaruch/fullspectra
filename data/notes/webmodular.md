@@ -20,3 +20,4 @@ For data/listings/webmodular.md. Never shown on the site.
 
 ## History
 - 2026-12-13 created and published by agent (link from coordinator, found via synth.playtronica.com). Filed under Instruments › Synths › Modular synths: the developer calls it a "Modular Synthesizer written in HTML5+Javascript", with a fixed set of modules (2VCO / 2VCF / 2VCA / 2ENV / 2LFO, ring, noise, S&H) patched by cable. It's a playable synth, not an open patching environment like VCV Rack or Max (Workstations › Modular & patching), so it sits with the ARP 2600 / MS-20 style instruments. Facts from g200kg.com/docs/webmodular (page and webmodular.js), the webmodular2 GitHub repo, KVR, Synthtopia, rekkerd.org, Bedroom Producers Blog (title from search), YouTube oEmbed.
+- 2026-12-14 checked against new shelf peer Synth Kitchen (also a browser modular): "The only browser synth in this category" no longer true; rewritten as "Runs on a web page with no install or account…".

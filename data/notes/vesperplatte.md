@@ -12,3 +12,4 @@ For data/listings/vesperplatte.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Experimental: a texture and drone synth.
 - 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).
+- 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.

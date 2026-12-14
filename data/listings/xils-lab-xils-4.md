@@ -23,7 +23,7 @@ differentiators:
   - text: "Patched with two pin matrices instead of cables, over 1,100 possible connections per patch."
   - text: "Includes a model of the EMS 256 analogue polyphonic sequencer, usable as a modulation source."
   - text: "Two joystick vector controllers, each driving up to 32 modulation targets."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: modular
     why: "Everything connects to everything through pin matrices."

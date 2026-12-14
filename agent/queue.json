@@ -9623,8 +9623,9 @@
     "https://www.musicradar.com/news/tech/10-of-the-best-ways-to-make-music-in-your-web-browser-490608"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "plink"
   },
   {
    "name": "Synth Kitchen",
@@ -9635,8 +9636,9 @@
     "https://synth.kitchen/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "synth-kitchen"
   },
   {
    "name": "Midi.city",
@@ -9647,8 +9649,9 @@
     "https://midi.city/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "midi-city"
   },
   {
    "name": "ToneMatrix",
@@ -9659,8 +9662,9 @@
     "https://tonematrix.audiotool.com/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "tonematrix"
   },
   {
    "name": "jsfxr",
@@ -9671,8 +9675,9 @@
     "https://sfxr.me/"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "jsfxr"
   },
   {
    "name": "ChipTone",
@@ -9683,8 +9688,9 @@
     "https://sfbgames.itch.io/chiptone"
    ],
    "score": 12,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "chiptone"
   },
   {
    "name": "Splice Beatmaker",

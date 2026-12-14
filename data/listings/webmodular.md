@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2018-04"
 last_update_note: "webmodular.js last modified 19 Apr 2018 (server date), page dated 2 Jan 2017; no changelog. A separate rewrite, Web Modular 2, was put on GitHub in Oct–Nov 2025"
 added: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: modular
     why: "Nothing sounds until you drag patch cables between the modules' jacks."
@@ -28,7 +29,7 @@ keywords:
   - k: minimal
     why: "A small fixed set of modules on one panel, rather than a rack you fill."
 differentiators:
-  - text: "The only browser synth in this category: it runs on a web page with no install, sound generated in JavaScript."
+  - text: "Runs on a web page with no install or account, its sound generated in JavaScript."
   - text: "A fixed panel of two VCOs, VCFs, VCAs, envelopes and LFOs plus ring mod, noise and sample and hold, patched by dragging cables."
   - text: "Plays melodies typed as MML text, and a patch with its melody can be saved and shared as a URL."
   - text: "Can be played from other web pages through g200kg's WebMidiLink protocol."

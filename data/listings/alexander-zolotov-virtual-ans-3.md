@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2025-10"
 last_update_note: "iOS v3.0.4, 3 Oct 2025 (App Store version history): better 32-bit WAV export, JPEG orientation, new example files. Version 3.0 came out in June 2019 (CDM, Synthtopia). First release is the earliest dated article seen (Synthtopia, Sep 2013); older versions existed."
 added: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 differentiators:
   - text: "Recreates the ANS, Evgeny Murzin's 1938–1958 Soviet photoelectronic synthesizer, on which music is drawn as a spectrogram played by banks of pure tones."

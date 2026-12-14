@@ -27,3 +27,4 @@ For data/listings/softube-modular.md. Never shown on the site.
 - 2026-12-10 critic: industry_use was staple with only two independent sources (Devine's line is a Softube endorsement); set to used by notable artists (Claude, audit)
 - 2026-12-10 critic: last_update 2020 was stale: Softube release notes show 2.6.41 (Aug 2026) (Claude, audit)
 - 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 checked against new shelf peers (synth-kitchen): differentiators still hold, no change.

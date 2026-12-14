@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Component-modelled Doepfer modules, with optional Buchla, Intellijel, 4ms and Mutable modules."
   - text: "Works as an effect as well as an instrument."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

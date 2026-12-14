@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The 1960s Moog modular systems that started modular synthesis."
   - text: "A large set of modules to patch freely."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "Models the 1960s Moog modular."
