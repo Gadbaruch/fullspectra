@@ -1,7 +1,7 @@
 # Agent loop
 
 Claude keeps Fullspectra growing and healthy on its own, from Gad's Mac, through the Claude
-desktop app's **Scheduled** tasks. Five tasks (plus "Fix Fullspectra flags"), one shared rulebook:
+desktop app's **Scheduled** tasks. Six tasks (plus "Fix Fullspectra flags"), one shared rulebook:
 
 | Task | When | What | Playbook |
 |---|---|---|---|
@@ -9,6 +9,7 @@ desktop app's **Scheduled** tasks. Five tasks (plus "Fix Fullspectra flags"), on
 | Listings | hourly 07:05–00:05 | researches ~6 queued tools per run and publishes them (~100/day) | `tasks/listings.md` |
 | Audit | 03:45 nightly | build/tests, broken links, re-verifies facts; Sundays improves the category tree | `tasks/audit.md` |
 | Stores | Mondays 05:00 | adds official-store price readers so the nightly price check sees more discounts | `tasks/stores.md` |
+| Makers | 01:30 nightly | goes looking for developers we don't list yet (GitHub topics, Hugging Face, plugin-format directories, Show HN, itch.io, App Store charts, empty shelves; a different pair of sources each weekday) and queues their best tools | `tasks/makers.md` |
 | Retro | Saturdays 05:30 | finds mistakes that keep getting through, changes the rules that let them (max 3 a week, Tier A), reviews earlier changes and reverts the ones that didn't help, points the scout at search misses and empty shelves | `tasks/retro.md` |
 
 **How it improves itself.** Every night the audit's *critic* re-reviews 8 random listings with

@@ -73,8 +73,9 @@ current from the news. Follow `agent/LOOP.md` first.
 ```
 - Before adding: check it isn't already listed (`data/listings/`, by name and developer) or
   already in the queue (any status). Same product, different spelling = duplicate.
-- `score`: +3 new release in the last 30 days, +1 per distinct outlet naming it, +1 if the
-  developer is already listed, +1 if it fills a shelf with < 8 tools. Higher goes first.
+- `score`: +3 new release in the last 30 days, +1 per distinct outlet naming it, +2 if the
+  developer has no listing yet (a new maker; set `"new_maker": true`), +1 if it fills a shelf with
+  < 8 tools. New makers are found on purpose by the makers task (`tasks/makers.md`). Higher goes first.
 - Never queue: presets/expansions/sample packs, single-host add-ons (Max/Reaktor/VCV patches,
   Kontakt-only libraries, factory devices), bundles, upgrades, courses, cracked/leaked software.
 - Statuses: `queued` → `claimed` (optional) → `listed` (with `slug`) | `skipped` (with `reason`) | `duplicate`.

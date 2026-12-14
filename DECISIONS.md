@@ -298,3 +298,7 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - The visits report showed almost nobody enters through the home page (ChatGPT and Google send people straight to listings, Feels pages and /free/), so the popup reached 1–2 people a day. Gad asked to try showing it on whatever page a visitor enters first.
 - Now: `KitPopup` sits in `Base.astro`; same rules as before (4 s after arrival, once per browser, never over another open dialog, not with `?add`/`?curator`). Pages opt out with `kitPopup={false}`: /kit/, /suggest/, /report/, /privacy/, /subscribed/, /interview/ and 404.
 - The "Kit popup" event now carries `page` (the path it opened on), so results can be split by entry page. The A/B test on the headline continues unchanged.
+
+## 2026-12-14 — A makers task to find developers we don't list yet (Gad)
+- Gad asked for a run that looks for more new makers. New nightly task **Makers** (01:30, `agent/tasks/makers.md`): rotates through discovery sources the news feeds miss (GitHub topics, Hugging Face, awesome lists, KVR, CLAP/LV2 directories, Show HN, JUCE showcase, itch.io, Apple's music charts, shelves with < 8 tools), checks each maker has an official home and is alive, and queues their 1–3 most distinct tools (`new_maker: true`). Memory in `agent/state/makers.json`.
+- Queue scoring now favours new makers: +2 if the developer has no listing yet, replacing the +1 for an already-listed developer.
