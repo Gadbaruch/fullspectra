@@ -9539,7 +9539,8 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
+   "slug": "online-sequencer",
    "added": "2026-12-11"
   },
   {
@@ -9552,7 +9553,8 @@
     "https://synth.playtronica.com/"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
+   "slug": "dotpiano",
    "added": "2026-12-11"
   },
   {
@@ -9565,7 +9567,8 @@
     "https://www.websynths.org/"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
+   "slug": "glitcher",
    "added": "2026-12-11"
   },
   {
@@ -9578,7 +9581,8 @@
     "https://www.websynths.org/"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
+   "slug": "106-js",
    "added": "2026-12-11"
   },
   {
@@ -9591,7 +9595,8 @@
     "https://github.com/notthetup/awesome-webaudio"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
+   "slug": "drumhaus",
    "added": "2026-12-11"
   },
   {
@@ -9604,7 +9609,8 @@
     "https://www.musicradar.com/news/tech/10-of-the-best-ways-to-make-music-in-your-web-browser-490608"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "skipped",
+   "reason": "sampulator.com is a two-line placeholder page (no app) on 14 Dec 2026; no other official version found. Developer is Steven Doyle (@stevespaced), not Joe Corcoran.",
    "added": "2026-12-11"
   },
   {

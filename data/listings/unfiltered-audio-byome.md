@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A modular effects environment: chain any of 40 Unfiltered Audio modules in your own order."
   - text: "Modulate any module with LFOs, envelopes and other sources."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

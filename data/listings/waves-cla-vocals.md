@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's vocal chain on faders: bass, treble, compression, reverb, delay and pitch effects."
   - text: "Each fader has a few preset flavours."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: bright
     why: "Radio-ready, bright rock vocal sound."

@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Supports VST3 plugins in the browser."
   - text: "An AI assistant generates a starting composition in a chosen style."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [ai]
 industry_use: none found
 risk_label: none

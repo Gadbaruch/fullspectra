@@ -11,3 +11,4 @@ For data/listings/ujam-finisher-retro.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Multi-FX: one-knob vintage effect chains.
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `glitcher`: still hold; `peers_checked` updated (Claude).

@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source, and one of two plugins in this category that run on Linux."
   - text: "One effect per instance, picked from the Surge XT synth's full list, including a tape model by Jatin Chowdhury."
   - text: "Also available as CLAP, LV2 and standalone."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: experimental
     why: "Goes beyond the basics, e.g. Jatin Chowdhury's tape model with hysteresis and loss controls."

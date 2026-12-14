@@ -16,3 +16,4 @@ For data/listings/auxdemux-v-gr1d.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `mominstruments-elastic-drums` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `drumhaus`: still hold; `peers_checked` updated (Claude).

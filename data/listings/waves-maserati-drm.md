@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 'Drum Slammer' from Tony Maserati."
   - text: "Recreates his chain on records by Rob Thomas, Sting and David Bowie."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Slamming drums."

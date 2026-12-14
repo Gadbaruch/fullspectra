@@ -30,6 +30,7 @@ differentiators:
   - text: "Plays one chosen note, or follows the notes of a MIDI clip when MIDI mode is on."
   - text: "Two views: Classic puts everything on one knob, Advanced opens envelope, wavetable, filter, sub, FX and a multiband Finish stage."
   - text: "Grew out of a set of Ableton Live racks, which come with every licence; the plugin itself runs in any VST3 or AU host."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

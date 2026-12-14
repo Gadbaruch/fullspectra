@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "The whole song is saved in the page address, so sharing is copying a link."
   - text: "The original that JummBox and UltraBox build on."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [open-source]
 industry_use: none found
 risk_label: none

@@ -14,3 +14,4 @@ For data/listings/mika-micro.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Analog-style: a small subtractive synth.
 - 2026-12-13 differentiators re-checked against new shelf peers (viktor-nv-1, tanguy): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peers (chromatone-elements, websynths-microtonal): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `106-js`: still hold; `peers_checked` updated (Claude).

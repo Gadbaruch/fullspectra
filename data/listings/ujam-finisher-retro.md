@@ -20,6 +20,7 @@ differentiators:
   - text: "50 vintage-flavoured effect modes (tape, phaser, lo-fi, old echoes and more) behind one big knob."
   - text: "Each mode combines several effects; Color and Mode controls change the flavour."
   - text: "Part of UJAM's Finisher series of one-knob effects."
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "Old-school effect chains."

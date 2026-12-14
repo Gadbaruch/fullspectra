@@ -26,3 +26,4 @@ For data/listings/groove-pizza.md. Never shown on the site.
 - 2026-12-13 audit: image added (official page, musedlab.org) (Claude)
 - 2026-12-13 differentiators re-checked against new shelf peers (typedrummer): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `dotpiano`: still hold; `peers_checked` updated (Claude).

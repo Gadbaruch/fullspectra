@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "An infinite canvas instead of a timeline: drop audio, lyrics, images and notes on a board."
   - text: "An assistant called sous chef offers ideas you can keep or discard."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: []
 industry_use: none found
 risk_label: none

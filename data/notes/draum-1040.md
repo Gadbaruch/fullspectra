@@ -10,3 +10,4 @@ For data/listings/draum-1040.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Browser DAWs: a retro web MIDI sequencer.
+- 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).

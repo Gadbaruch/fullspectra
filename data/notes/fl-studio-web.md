@@ -19,3 +19,4 @@ For data/listings/fl-studio-web.md. Never shown on the site.
 - 2026-12-07 approved by Gad (batch approval of the browser DAW drafts)
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).

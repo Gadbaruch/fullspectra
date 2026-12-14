@@ -31,6 +31,7 @@ differentiators:
   - text: "A playhead scans a black-and-white picture and plays a sine tone wherever it meets light pixels: height sets the pitch and brightness the loudness."
   - text: "Load one of a dozen built-in pictures or upload your own, then tile, space, rotate, invert or re-contrast it, or paint strokes over it, to change what plays."
   - text: "Spreads 5 to 200 sine tones over one of ten scales from any start note and octave; free in the browser, with no recording, export or MIDI."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

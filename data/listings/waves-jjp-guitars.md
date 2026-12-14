@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Jack Joseph Puig's guitar chain from records by the Rolling Stones, Beck and Panic! at the Disco."
   - text: "A guitar-only multi-effect."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Parallel drive."

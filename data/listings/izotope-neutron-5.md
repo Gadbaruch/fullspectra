@@ -22,7 +22,7 @@ differentiators:
   - text: "Mix Assistant listens to a track and builds a processing chain with a few macro controls to adjust it."
   - text: "Unmask and the EQ's masking meter compare two tracks and cut the frequencies where one hides the other."
   - text: "Ten modules, such as EQ, compressor, exciter, clipper and phase, in one chain or as separate plugins."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: automatic
     why: "Mix Assistant analyses audio and suggests settings for you."

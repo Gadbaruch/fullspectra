@@ -30,7 +30,7 @@ keywords:
 differentiators:
   - text: "Everyone works live in the same session, with cursors on screen and chat."
   - text: "No files to save or send."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: []
 industry_use: none found
 risk_label: none

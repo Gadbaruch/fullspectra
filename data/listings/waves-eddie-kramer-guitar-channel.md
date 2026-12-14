@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eddie Kramer's electric guitar chain from records by the Beatles and the Rolling Stones."
   - text: "Aimed at classic rock guitar."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Classic rock guitar drive."

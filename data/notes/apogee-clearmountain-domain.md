@@ -36,3 +36,4 @@ For data/listings/apogee-clearmountain-domain.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (ujam-finisher-retro, harrison-32classic-channel-strip, excite-audio-lifeline-console); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
 - 2026-12-13 audit re-check: price, platforms, formats, last update unchanged ($149 list, on sale $99.99; v1.4.0, 30 Sep 2026) (Claude)
+- 2026-12-14 differentiators re-checked against new shelf peer `glitcher`: still hold; `peers_checked` updated (Claude).
