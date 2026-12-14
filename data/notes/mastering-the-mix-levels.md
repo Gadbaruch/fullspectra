@@ -1,0 +1,17 @@
+# LEVELS: curator notes
+
+For data/listings/mastering-the-mix-levels.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update set to Nov 2018 (LEVELS 2.0 overview video upload date); later point releases likely, but no dated changelog found.
+- macOS minimum version: product page says only "Apple Silicon Native".
+- First release: July 2016 from Production Expert's "now available" (15 Jul 2016); Shopify product created Mar 2016.
+- MusicTech review date not read.
+- Industry use: none found (no dedicated search). Testimonials on the product page are customer quotes, not sourced artist use.
+- Sale price at the time of reading ($37-ish / €35.95 / £29); list price used.
+
+## History
+- 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue). Filed under Metering & analysis: developer calls it an "audio metering & loudness plugin". Peers' differentiators read (16): none broken.

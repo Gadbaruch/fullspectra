@@ -21,7 +21,7 @@ differentiators:
   - text: "Two-layer semi-modular synth: oscillators, filters and effects are routed freely within each layer."
   - text: "Many synthesis types: VA, additive, wavetable, wavescanning, FM, phase and ring modulation, modelling and SFZ samples."
   - text: "Runs as an instrument or as an effect plugin on incoming audio."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: detailed
     why: "Deep semi-modular routing and modulation."

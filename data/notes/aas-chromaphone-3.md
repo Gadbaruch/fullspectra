@@ -12,3 +12,4 @@ For data/listings/aas-chromaphone-3.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Physical modelling: modelled percussion and resonating objects.
 - 2026-12-09 differentiators re-checked against new shelf peers `aas-string-studio-vs-3`, `audio-modeling-swam-percussion-designer`, `madrona-labs-kaivo`, `rhizomatic-plasmonic`, `soule-dsp-resonarium`, `tabs-labs-sculptor` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).

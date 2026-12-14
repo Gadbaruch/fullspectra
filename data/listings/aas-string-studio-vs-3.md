@@ -22,7 +22,7 @@ differentiators:
   - text: Replaces a synth's oscillators with modelled strings that can be bowed, plucked or hammered, then runs them through filters and envelopes like a subtractive synth.
   - text: Two layers can be stacked or split across the keyboard, each with its own string oscillator and soundboard.
   - text: Supports Scala files for alternative tunings.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Modelled string and soundboard resonance give its tones an acoustic body."

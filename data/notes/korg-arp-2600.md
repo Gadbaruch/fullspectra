@@ -22,3 +22,4 @@ For data/listings/korg-arp-2600.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mkpryzmat); still hold, `vs` updated (Claude).
 - 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 checked against new shelf peers (synth-kitchen): differentiators still hold, no change.
+- 2026-12-14 differentiators re-checked against new shelf peer `sugar-bytes-factory`: still hold; `peers_checked` updated (agent loop).

@@ -1,0 +1,17 @@
+# ZENOLOGY Pro: curator notes
+
+For data/listings/roland-zenology-pro.md. Never shown on the site.
+
+## Pending keywords
+- versatile → not on the Feels list (thousands of tones across genres)
+
+## Missing / to check
+- Lifetime Key price: $229 from rekkerd (Mar 2023) and Roland Cloud's own Analog Icons bundle page (which may be a promo); Roland's product page doesn't print it. Recheck in Roland Cloud Manager.
+- Shelf: Hybrid (PCM samples layered with virtual analog synthesis, like the D-50, JD-800 and M1 here). Synths › Analog-style is the alternative.
+- Latest version number and date: not printed on Roland's pages.
+- Community: Roland developer entry (no Discord, forum or subreddit found); not rechecked for this product.
+- Industry use: none found (one MusicRadar/SOS-style search only; no dedicated artist search this run).
+- Mentions: Gearnews launch article not opened (date unknown).
+
+## History
+- 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue, named by 3 outlets). Filed under Hybrid: Roland describes layered PCM waves and virtual analog in one ZEN-Core engine. Peers' differentiators read: none claims anything ZENOLOGY Pro breaks.

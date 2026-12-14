@@ -30,7 +30,7 @@ differentiators:
   - text: "Free and open source under the GPL."
   - text: "Built on coupled string waveguides: four model banks excited by impulses, noise, a step sequence or a sampler."
   - text: "Declared feature-complete: the developer fixes bugs but adds no new features."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: []
 industry_use: none found
 risk_label: use at your own risk

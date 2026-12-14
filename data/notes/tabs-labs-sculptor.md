@@ -17,3 +17,4 @@ For data/listings/tabs-labs-sculptor.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Synths › Physical modelling: tabs labs says "No samples. Every sound is simulated: lungs, vocal folds, tongue and lips." Images from sculptor.yoink.media, one a frame from its product video.
 - 2026-12-09 differentiators re-checked against new shelf peer `physical-audio-tetrad` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (horror-engine, crodr, punk-labs-onetrick-chonk, cardamomflower-koipond); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).

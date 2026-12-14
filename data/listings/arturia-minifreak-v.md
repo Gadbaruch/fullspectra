@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The software twin of Arturia's MiniFreak hardware synth."
   - text: "Two digital engines with wavetable, granular and physical-model modes through analog-style filters, plus a 64-step sequencer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: experimental
     why: "Arturia pitches it as 'Master the chaos'."

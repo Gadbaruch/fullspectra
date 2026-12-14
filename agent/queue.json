@@ -5256,8 +5256,9 @@
     "https://www.soundonsound.com/news/ik-multimedia-releases-lurssen-mastering-console"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "14 Dec 2026: ikmultimedia.com robots.txt disallows ClaudeBot"
   },
   {
    "name": "LEVELS",
@@ -5270,8 +5271,9 @@
     "https://www.musicradar.com/news/blackbox-standalone-mastering-plugin-could-be-the-ideal-solution-for-producers-of-all-levels"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "mastering-the-mix-levels"
   },
   {
    "name": "Harvest",
@@ -5298,8 +5300,9 @@
     "https://www.musicradar.com/news/roland-zenology-pro-2"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "roland-zenology-pro"
   },
   {
    "name": "Harmonia",
@@ -5327,8 +5330,9 @@
     "https://www.synthtopia.com/content/2023/07/12/physical-audio-intros-modus-physical-modelling-synthesizer/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "physical-audio-modus"
   },
   {
    "name": "Lounge Lizard Session",
@@ -5341,8 +5345,9 @@
     "https://cdm.link/free-plug-ins-in-magazines-lounge-lizard-session-in-keys-audio-damage-pulse-modulator-in-computer-music/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "duplicate",
+   "added": "2026-12-09",
+   "reason": "14 Dec 2026: lighter edition of Lounge Lizard EP-5, already listed (aas-lounge-lizard-ep-5)"
   },
   {
    "name": "Factory",
@@ -5355,8 +5360,9 @@
     "https://www.gearnews.com/sugar-bytes-factory-safari-ticket-wilderness-sound/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sugar-bytes-factory"
   },
   {
    "name": "KaoX",

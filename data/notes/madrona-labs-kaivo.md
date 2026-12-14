@@ -17,3 +17,4 @@ For data/listings/madrona-labs-kaivo.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Physical modelling: Madrona calls it "a semi-modular software synthesizer that combines ... granular synthesis and physical modeling", with FDTD resonator and body models. Facts from madronalabs.com (product, about) and search results. Demos checked with YouTube oEmbed (7). 1 official interface image.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).

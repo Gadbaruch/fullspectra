@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When a mix sounds off and you can't say why, these make the problem visible or audible."
 how_picked: "Each one points at a specific problem: level, balance against reference tracks, clashing frequencies, harshness, phase, or a room you can't trust. Some also fix what they find."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Compare
     picks:
@@ -20,8 +20,8 @@ sections:
         why: "One analyser for stereo position, frequency spread and peak/RMS level, for checking balance and stereo image."
       - tool: brainworx-bx-meter
         why: "Peak and RMS side by side with the dynamic range between them, in left/right or mid/side, so over-compression is easy to spot."
-      - tool: waves-vu-meter
-        why: "A plain VU meter for average level while tracking and mixing, to keep headroom and gain staging sensible."
+      - tool: mastering-the-mix-levels
+        why: "Pick a target such as Spotify and every meter (true peak, LUFS, dynamic range, stereo field, bass space) turns red when it breaks it; all green means nothing to fix."
   - heading: Clashes and mud
     picks:
       - tool: waves-curves-resolve

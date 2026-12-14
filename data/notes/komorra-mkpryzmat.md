@@ -12,3 +12,4 @@ For data/listings/komorra-mkpryzmat.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modular synths: a routing synth with an audio-rate matrix.
 - 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 checked against new shelf peers (synth-kitchen): differentiators still hold, no change.
+- 2026-12-14 differentiators re-checked against new shelf peer `sugar-bytes-factory`: still hold; `peers_checked` updated (agent loop).

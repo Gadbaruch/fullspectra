@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A ready-made simulation of masses and springs set vibrating by a virtual bow, with no structure to build."
   - text: "Six main controls and a randomiser, MPE-ready; also runs as AUv3 on iOS."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [funky-design]
 keywords:
   - k: evolving

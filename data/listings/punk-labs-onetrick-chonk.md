@@ -16,6 +16,7 @@ first_release_confidence: low
 last_update: "2024-07"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
+peers_checked: 2026-12-14
 instrument: [bass]
 differentiators:
   - text: "A physically modelled electric bass monosynth using digital waveguides."

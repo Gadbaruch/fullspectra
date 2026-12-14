@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source, and the only instrument in this category that runs on Linux."
   - text: "Two layers of three oscillators from 12 types, with MPE, microtuning and OSC built in."
   - text: "Ships with 2,800+ patches; also CLAP and LV2."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: cold
     why: "Openly digital in character: the team calls it a digital synth that makes no bones about it."

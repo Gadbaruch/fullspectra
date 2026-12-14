@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
+peers_checked: 2026-12-14
 tags: [open-source]
 differentiators:
   - text: "Nine physical models of horror instruments (bowed metal, glass, spring tank, hurdy-gurdy wheel) on one resonant box."

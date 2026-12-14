@@ -24,7 +24,7 @@ differentiators:
   - text: "New strikes interact with a body that is still ringing, so rolls, flams and buzzes build up as they do on a real drum."
   - text: "Seven macros and MIDI CC reshape the instrument's materials and body while you play."
   - text: "Early-adopter price of $/€149 until 6 Apr 2027, then $/€249, with a 15-day free trial."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: experimental
     why: "Audio Modeling pitches it as reaching from realistic percussion to sounds that can't exist physically."

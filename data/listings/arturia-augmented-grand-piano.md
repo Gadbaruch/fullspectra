@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled grand piano with a morph between the acoustic and synthetic layers."
   - text: "Goes from a straight piano to granular, processed textures."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: realistic
     why: "Recorded grand piano as the base layer."

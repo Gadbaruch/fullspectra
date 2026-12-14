@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Sound packs still added (Pulse Noir, Oct 2025)"
 added: 2026-12-09
+peers_checked: 2026-12-14
 instrument: [percussion, mallets]
 differentiators:
   - text: "A physically modelled percussion synth: a mallet or noise excites pairs of resonators (strings, plates, membranes, tubes, beams)."

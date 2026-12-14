@@ -16,3 +16,4 @@ For data/listings/audio-modeling-swam-percussion-designer.md. Never shown on the
 ## History
 - 2026-12-07 created and published by agent, requested by Gad; filed under Physical modelling: product page calls it "an innovative percussion synthesizer powered by Audio Modeling's Vibrational Modeling technology" and "a modal synthesis instrument", not a realism-first SWAM instrument. Facts from audiomodeling.com (product page and launch post), the YouTube demo page (early-adopter end date) and oEmbed.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).

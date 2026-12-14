@@ -18,3 +18,4 @@ For data/listings/synthvr.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 19 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 differentiators re-checked against new shelf peers (webmodular): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 checked against new shelf peers (synth-kitchen): differentiators still hold, no change.
+- 2026-12-14 differentiators re-checked against new shelf peer `sugar-bytes-factory`: still hold; `peers_checked` updated (agent loop).

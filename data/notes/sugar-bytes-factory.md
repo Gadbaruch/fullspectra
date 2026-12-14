@@ -1,0 +1,18 @@
+# Factory: curator notes
+
+For data/listings/sugar-bytes-factory.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD desktop price: Sugar Bytes' page shows only €129 (read 2026-12-14).
+- First release: 2016 from MusicRadar's review date (Sep 2016) and the screenshots' file dates (Nov 2016); exact launch month not read.
+- Desktop 1.1.4 date: changelog undated.
+- Shelf: Modular synths (developer calls it a "Liquid Modular Synthesizer"; routing is a matrix, no cables). Synths › Wavetable or Hybrid are alternatives.
+- Images from 2016; the plug-in looks the same in the official trailer, but current-version match not checked.
+- Community: Sugar Bytes developer entry. Industry use: none found (no dedicated search).
+- Amazona review date not read.
+
+## History
+- 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue). Filed under Modular synths: developer's own description "Liquid Modular Synthesizer". Peers' differentiators read: no claim broken (bazillecm "only free plugin" still holds; Factory's desktop is paid).
