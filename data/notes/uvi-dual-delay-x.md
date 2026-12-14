@@ -1,0 +1,19 @@
+# Dual Delay X: curator notes
+
+For data/listings/uvi-dual-delay-x.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Standalone: UVI's spec list includes "Stand-alone" among formats; no mention of needing UVI Workstation or Falcon (Falcon 2.8 also ships an enhanced Dual Delay X as an internal effect, but this plug-in is standalone). VST2 is listed as "VST" (covered by the developer's platforms_note).
+- Last update: KVR timeline shows 1.1.5 (Aug 2023); the screenshots on UVI's current page (uploaded Nov 2025) show 1.0.0_x64 in the footer, so they may predate the latest build. No changelog found on uvi.net.
+- No official UVI demo video found on YouTube (searched; the product page only links to third-party walkthroughs: UDi Audio, Higher Hz, 2probeats, Emlyn In The Mix, NorrinRadd22).
+- USD price: $59 from KVR's product page; UVI's own page shows only €59.
+- Reddit: not reachable from the search tool this run; sentiment is from the KVR launch thread only.
+- Used by: only UVI's own testimonial (Maor "Megatone" Levi). Sound On Sound, MusicTech, Mix, Tape Op, Attack and Equipboard (item page has no artist entries) searched: nothing else.
+- Instagram/TikTok: nothing searched beyond web results; nothing found.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Delay: UVI lists it under Effects and calls it "Intuitive Delay With A Spin", a dual-channel delay.
+- 2026-12-14 lead: Megatone testimonial moved from used_by to used_by_note (developer testimonials alone don't count, same call as DCO-106 and Jura).

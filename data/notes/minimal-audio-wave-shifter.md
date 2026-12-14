@@ -21,3 +21,4 @@ For data/listings/minimal-audio-wave-shifter.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent loop (listings task) from queue. Filed under Effects > Modulation: Sound On Sound labels it a "Modulation plug-in", the manual describes it as modulating the input signal (frequency shift, ring mod, amp mod), and the peer native-instruments-freak (ring mod + frequency shifter) sits in the same category; Plugin Boutique sells it under Effects > Frequency Shifter. Alternative considered: Spectral & granular. Differentiators written after reading all 39 effects/modulation peers.
+- 2026-12-14 differentiators re-checked against new shelf peers (d16-syntorus-2); still hold (agent loop).

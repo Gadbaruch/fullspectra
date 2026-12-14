@@ -21,7 +21,7 @@ differentiators:
   - text: "Eight synth engines, each layering a resonator, a wavetable or analog oscillator and a resynth/sampler."
   - text: "Intelligent randomisers and a MakeKit button for new kits, plus Remix and auto-fill controls."
   - text: "Sequencer with probability, rolls, swing and humanise; everything exports as MIDI by drag and drop."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: glitchy
     why: "Remix and fill tools that break patterns up."

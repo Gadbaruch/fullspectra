@@ -5828,8 +5828,9 @@
     "https://www.synthtopia.com/content/2015/06/26/softube-intros-heartbeat-drum-synth-inspired-by-classic-drum-machines/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "softube-heartbeat"
   },
   {
    "name": "LoFi Piano",
@@ -5842,8 +5843,9 @@
     "https://www.musicradar.com/news/steinberg-free-lofi-piano-instrument"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "single-host add-on: HALion / HALion Sonic VST Sound library (steinberg.net, 14 Dec 2026)"
   },
   {
    "name": "Echorec",
@@ -5856,8 +5858,9 @@
     "https://www.gearnews.com/pulsar-echorec-is-this-the-best-binson-echorec-plug-in-yet/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "pulsar-audio-echorec"
   },
   {
    "name": "Dual Delay X",
@@ -5870,8 +5873,9 @@
     "https://www.gearnews.com/uvi-dual-delay-x-plugin/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "uvi-dual-delay-x"
   },
   {
    "name": "PSP stompDelay",
@@ -5884,8 +5888,9 @@
     "https://www.gearnews.com/psp-stompdelay-takes-infinite-tape-loop/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "psp-audioware-psp-stompdelay"
   },
   {
    "name": "Modley",
@@ -5898,8 +5903,9 @@
     "https://www.gearnews.com/klevgrand-modley-is-a-modular-delay-plug-in-with-lots-of-inserts/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-modley"
   },
   {
    "name": "Syntorus 2",
@@ -5912,8 +5918,9 @@
     "https://www.synthtopia.com/content/2010/01/07/d16-group-intros-syntorus-analog-chorus-effect/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "d16-syntorus-2"
   },
   {
    "name": "Snapback",

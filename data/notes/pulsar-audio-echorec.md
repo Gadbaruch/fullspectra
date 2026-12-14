@@ -1,0 +1,20 @@
+# Echorec: curator notes
+
+For data/listings/pulsar-audio-echorec.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price: Pulsar's site shows only € (€99 list); $89 is KVR Marketplace's list price (launch was $109 per rekkerd.org 2019). Plugin Boutique shows €100.65 list. Check a USD price on Pulsar's own store.
+- Trial length: Pulsar's page says 14 days now; 2019 coverage said 30 days. Using the current page.
+- Windows minimum: Pulsar's page says Windows 10/11; Plugin Boutique still lists Windows 7 SP1 and macOS 10.9. Using Pulsar's page.
+- Pulsar's page mentions a "Vocal mode" (slapback and pure saturation); not described in reviews, left out of the listing. Check whether it is a preset group or a control.
+- Reddit sentiment: reddit.com not reachable by the search tool this run; nothing recorded. KVR has no user reviews.
+- Instagram / TikTok: not searched beyond the developer channel already in developers.yaml.
+- Used by: Fort Romeau from MusicTech (read in browser). SOS, MusicRadar, MusicTech, Mix, Tape Op, Attack searched; Equipboard has no artist entries; Mix with the Masters / Pensado / Tape Notes / Produce Like A Pro: nothing found. Pulsar's page quotes Andrew Scheps, Dan Austin and John Nathaniel (developer testimonials only, not used).
+- Equipboard says "available since May 2021", which conflicts with the April 2019 launch coverage (Gearnews, rekkerd.org); 2019-04 used.
+- The new mono-to-stereo configuration (v1.7.15) isn't described on Pulsar's page yet.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Delay: Pulsar calls it a "Tube-Driven Magnetic Disk Delay" and Plugin Boutique sells it in Effects › Delay.

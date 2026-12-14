@@ -1,0 +1,22 @@
+# Modley: curator notes
+
+For data/listings/klevgrand-modley.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: Klevgrand labels it "Multi-FX Delay" and calls it "a modulation delay" and "a delay playground"; gearnews calls it a modular delay. Filed under Delay (the delay loop is the core; the modules serve it). Alternative: Effects › Multi-FX.
+- `modular` Feel: chosen because building the signal path from modules is the product's core (press calls it a "modular delay"); drop it if it reads as a stretch.
+- iPad price $6.99 (US App Store, 14 Dec 2026) may be a sale: launch coverage gave $15.99 (MusicRadar) or $19.99 (Gearnews) as the regular iPad price. Desktop $59.99 on klevgrand.com (KVR still shows $29.99 intro price, outdated).
+- Desktop formats: Klevgrand says "AAX, AU, VST"; VST3 taken from KVR's format list. No desktop standalone mentioned. Whether the iPad app also runs standalone: not checked.
+- Desktop v1.1.5 release date unknown (not on the product page or KVR). The iOS app is at 1.1.2 (Feb 2021) and the 1.1 additions were desktop-only at announcement; whether the iPad version has the Bitcrusher and Stereoid is unknown.
+- Module count: launch coverage says 15 modules; the MusicRadar review counts 16 in the menu; 1.1 added two more. Count left out of the listing.
+- Desktop image shows v1.0.0 (official product page hero); the iPad image is also v1.0.0. No newer official screenshot found; the layout appears unchanged in 1.1 (update video not checked frame by frame).
+- Reddit: search on reddit.com was refused by the search tool this run; sentiment comes from the MusicRadar review and Synthtopia comments. Instagram/TikTok: nothing searched beyond the web results; nothing found.
+- Mentions not read this run (search results only): MusicTech launch news, MusicRadar launch news, Rekkerd launch news, KVR forum thread.
+- Used by: none found (Sound On Sound site search, MusicTech/MusicRadar/Mix/Tape Op/Attack search, Mix with the Masters / Pensado / Tape Notes / Produce Like A Pro on YouTube, Equipboard item page with no artist entries).
+- Equipboard page exists (https://equipboard.com/items/klevgrand-modley) with no artists; not linked.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Delay: Klevgrand's product page calls it "a modulation delay" and "a delay playground", with effect modules inserted into the delay signal (its label "Multi-FX Delay" makes Multi-FX the alternative).

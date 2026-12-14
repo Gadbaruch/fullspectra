@@ -11,3 +11,4 @@ For data/listings/punk-labs-onetrick-simian.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum synths: a Simmons-style drum synth.
+- 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).

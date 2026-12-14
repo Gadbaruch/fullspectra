@@ -22,3 +22,4 @@ For data/listings/minimal-audio-cluster-delay.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
 - 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.
+- 2026-12-14 differentiators re-checked against new shelf peers (pulsar-audio-echorec, uvi-dual-delay-x, psp-audioware-psp-stompdelay, klevgrand-modley); still hold (agent loop).

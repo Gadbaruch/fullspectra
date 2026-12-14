@@ -19,3 +19,4 @@ For data/listings/audio-damage-replicant-3.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/delay: developer's shop tags it "Delay, Effect, Plugin" and describes a tempo-synced capture-and-repeat (beat-slicing and stutter) effect, like shelf peers Klevgrand Parrot and Sinevibes Skew.
+- 2026-12-14 differentiators re-checked against new shelf peers (pulsar-audio-echorec, uvi-dual-delay-x, psp-audioware-psp-stompdelay, klevgrand-modley); still hold (agent loop).

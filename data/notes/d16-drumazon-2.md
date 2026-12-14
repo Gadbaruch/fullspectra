@@ -14,3 +14,4 @@ For data/listings/d16-drumazon-2.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers `audio-damage-axon-3`, `bram-bos-ruismaker`, `rob-papen-punch-bd`, `sonic-academy-kick-3`, `sonic-charge-microtonic` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (audiothing-latin-percussion); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (dwam-drummer-without-a-mother, fell-analog-head, punk-labs-onetrick-simian, punk-labs-onetrick-cryptid, punk-labs-onetrick-urchin, tekit-audio-syntik-dr); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).

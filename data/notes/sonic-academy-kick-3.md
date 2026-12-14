@@ -19,3 +19,4 @@ For data/listings/sonic-academy-kick-3.md. Never shown on the site.
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Drum synths: KVR lists it as a kick drum synthesizer plug-in and Sonic Academy's page title is "KICK 3 Drum VST Plugin". Developer site blocked by a bot check, so facts come from KVR, MusicTech, Attack, Gearnews and search results. Demos checked with YouTube oEmbed (8).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit: image added (official video thumbnail, Sonic Academy YouTube) (Claude)
+- 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).

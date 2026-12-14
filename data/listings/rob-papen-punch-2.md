@@ -23,7 +23,7 @@ differentiators:
   - text: "Slice pads chop a loop equally, by detection or by tempo, with a granular mode and MIDI export of the slices."
   - text: "Eight grooves and breaks of four tracks each, combined live from an on-screen audition keyboard."
   - text: "A distortion with 19 types on every pad, four FX slots with 31 types, and a master EQ, compressor and limiter."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: loop-based
     why: "Slices loops and REX files across pads and plays built-in grooves and breaks."

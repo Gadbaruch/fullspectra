@@ -1,0 +1,18 @@
+# PSP stompDelay: curator notes
+
+For data/listings/psp-audioware-psp-stompdelay.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version: PSP's download filenames say 1.1.3; KVR lists 1.1.4. No date found for either; last_update "2024" inferred from macOS 15 Sequoia support on the developer page (Plugin Boutique still lists macOS 10.12–13). Confirm.
+- Price: $69 on the developer page with no strikethrough; KVR news (2016) gives $69 as the regular price after a $49 intro. MusicRadar's 2016 review states $83 (likely a converted/tax price). Plugin Boutique shows €70.15.
+- Reddit not searchable from this run (search tool blocks reddit.com); sentiment taken from KVR's release thread instead. Equipboard cites an r/AudioProductionDeals thread, not read.
+- Community: PSP's site shows no Discord, forum or subreddit; channels taken from the product page footer. developers.yaml `pspaudioware` has no community yet; this is its second listing, so `npm run tidy -- --developers` may move the channels up.
+- Related: PSP's free stepDelay (formerly cmDelay, given away with Computer Music) is a separate, simpler product; not listed here.
+- Used by: none found (SOS, MusicRadar, MusicTech, Tape Op, Attack, Mix searches; Equipboard item page has no artist entries). PSP's page quotes John Kurzweg (Creed, Godsmack producer) praising it, with no record named.
+- Peers: psp-audioware-psp-285 and the other delay listings were not given `peers_checked` (this run was told not to edit other listings); no peer has an "only…" claim this tool breaks.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Delay: PSP calls it "a creative delay plug-in" and Plugin Boutique files it under Effects › Delay.
