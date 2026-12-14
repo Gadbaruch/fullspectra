@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Steam Early Access release 28 Jul 2026; no update notes found on Steam"
 added: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: scale-locked
     why: "The developer promises you 'will never play a wrong note': keys are remapped to the chosen scale and chord."

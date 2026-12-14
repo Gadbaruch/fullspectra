@@ -18,3 +18,4 @@ For data/listings/mpe-keys.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under MIDI tools: the developer calls it "a MIDI keyboard and piano visualizer with VOLT, a built-in MPE synth", with MIDI in/out, chord pads and MIDI/sheet export. Facts from christophek.de/MPEKeys (product page, prices, release notes), the Steam store API and page, and YouTube oEmbed. Images from the developer's own page.
 - 2026-12-09 differentiators checked against all 25 live listings on the shelf plus the two added in the same Steam round (Claude).
 - 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `polyrhythm-3`: still hold; `peers_checked` updated (Claude).

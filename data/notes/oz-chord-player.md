@@ -14,3 +14,4 @@ For data/listings/oz-chord-player.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under MIDI tools: Steam calls it "a very simple tool for playing chords" to find chords for a melody, with MIDI export. Facts from the Steam store API, page and news.
 - 2026-12-09 differentiators checked against all 25 live listings on the shelf plus the two added in the same Steam round (Claude).
 - 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer `polyrhythm-3`: still hold; `peers_checked` updated (Claude).

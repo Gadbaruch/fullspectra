@@ -27,3 +27,4 @@ For data/listings/borderlands-granular.md. Never shown on the site.
 - 2026-12-07 facts rechecked against borderlands-granular.com (/app/, changelog) and the US App Store page: url and links → https; last_update_note dated (25 Nov 2026) and the 2.1.4 fixes named; Apple Vision and Files app added to platforms_note; official Google Group forum and Instagram, X and Facebook channels added; price, first release (1.0, 16 Oct 2012), seller and iPadOS 15.0+ confirmed
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); awards not mentioned (Gad accepted the default)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 differentiators re-checked against new shelf peer `zya-granular-sampler`: still hold; `peers_checked` updated (Claude).

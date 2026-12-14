@@ -22,7 +22,7 @@ differentiators:
   - text: "Two engines per layer: a granular oscillator and a spectral oscillator that resynthesises samples from their partials."
   - text: "Import your own samples into either engine, or use 570 included samples."
   - text: "Arpeggiator, polyphonic LFOs and new filters added in version 2, with 570+ presets."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: evolving
     why: "Granular and spectral engines turn samples into moving pads."

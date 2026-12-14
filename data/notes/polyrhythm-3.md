@@ -1,0 +1,18 @@
+# Polyrhythm 3: curator notes
+
+For data/listings/polyrhythm-3.md. Never shown on the site.
+
+## Pending keywords
+- polyrhythm / metronome → suggest: none (function, not a Feel)
+
+## Missing / to check
+- The README calls it "an alpha of the new release", still in testing; the live site is the polyrhythm3 build. reality_confidence medium for that reason.
+- First release: repo created 1 Jul 2021 (first commit Jun 2021); medium confidence.
+- Queue listed the developer as "Anagramme"; GitHub user Angramme's profile names "Kacper" and links ozieblowski.dev, which gives Kacper Ozieblowski.
+- Instrument sounds (instrument block) not checked one by one.
+- Shelf: MIDI tools (exports MIDI, generates rhythms). A metronome could also suit a practice-tool shelf if one is added.
+- No mentions or demos found. Reddit not reachable.
+- Used by: none found.
+
+## History
+- 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Utilities › MIDI tools: the developer describes it as a "polyrhythm generator / metronome" with MIDI export, a rhythm utility rather than an instrument. Differentiators checked against all 31 MIDI tools listings (Stochas has polyrhythm layers but is a plug-in sequencer). Facts from poly.ozieblowski.dev (page and live app), GitHub Angramme/polyrhythm3 (README, commits, MIT licence) and ozieblowski.dev.

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "LOAM 0.3.0: redesigned Live and Edit views, Denoise mode with up to three passes, 24 refined factory presets (date not shown)"
 added: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: evolving
     why: "Turns samples into textures that keep changing; Variation sets how often the sources switch, with reverse, pan and pitch adding movement."

@@ -5602,3 +5602,30 @@ mancing-dolecules:
   checked: false
   source: https://apps.apple.com/us/app/everyday-looper-loop-station/id6746701451
 
+
+femur-design:
+  name: Femur Design
+  site: https://femurdesign.com/
+  kind: indie
+  size: solo
+  about: Luke Phillips's studio for browser instruments and musical apps (Theremin, Omni, BlokDust).
+  checked: false
+  source: https://femurdesign.com/
+
+zya:
+  name: ZYA
+  site: https://zya.github.io/granular/
+  kind: indie
+  size: solo
+  about: Ehsan Ziya's name for his Web Audio experiments, including a multi-touch granular sampler.
+  checked: false
+  source: https://github.com/zya
+
+kacper-ozieblowski:
+  name: Kacper Ozieblowski
+  site: https://ozieblowski.dev/
+  kind: indie
+  size: solo
+  about: Independent developer of an open-source polyrhythm metronome for the browser.
+  checked: false
+  source: https://ozieblowski.dev/
