@@ -28,3 +28,4 @@ For data/listings/arturia-rev-lx-24.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
 - 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.
+- 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.

@@ -20,3 +20,4 @@ For data/listings/minimal-audio-swarm-reverb.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/reverb: Minimal Audio calls it "a creative dual-stage reverberator" and Plugin Boutique lists it under Effects > Reverb.
+- 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.

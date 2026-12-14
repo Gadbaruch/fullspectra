@@ -23,7 +23,7 @@ differentiators:
   - text: Every channel has its own step length, rate and swing, with per-step pitch, chance, repeat and timing-offset lanes.
   - text: Ends in a built-in mastering chain (mid/side EQ, bus compressor, maximiser and clipper), with an SP-1200-style crusher on each channel.
   - text: Drum and pattern randomizers build new kits from your own sample folders and new grooves by genre.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: automatic
     why: "The Drum Randomizer fills all 36 sample layers in one click, and pattern generation writes grooves by genre."

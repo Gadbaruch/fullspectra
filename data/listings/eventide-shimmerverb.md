@@ -21,7 +21,7 @@ differentiators:
   - text: "A large reverb with two parallel pitch shifters in the feedback, for the 'shimmer' sound Eno and Lanois made with Eventide hardware."
   - text: "Feedback can run to infinity, with a three-band crossover to pick which frequencies feed back."
   - text: "Freeze, tempo-synced pre-delay and the H9-style Hotswitch to jump between two settings."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: spacey
     why: "Huge, pitch-shifted tails."

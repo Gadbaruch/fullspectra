@@ -21,7 +21,7 @@ differentiators:
   - text: "Models three spring tanks from guitar and instrument amps, and you can shake the virtual springs."
   - text: "A drive section, filter, envelope and mod matrix around the tank."
   - text: "Runs on Linux and as CLAP."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: dark
     why: "Notably low-mid focused, even for a spring (Computer Music)."

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2021"
 last_update_note: "Tutorial series with Tony Visconti published Oct 2021"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Built with producer Tony Visconti around the Hansa studio hall where he recorded Bowie's “Heroes”."
   - text: "Three virtual mics: a close mic and two you can move around the room."

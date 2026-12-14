@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2021-04"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A small algorithmic reverb with a soft neumorphic interface."
   - text: "Freeze mode for drones and noise floors."

@@ -1,0 +1,18 @@
+# Spacerek: curator notes
+
+For data/listings/d16-spacerek.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price: d16.pl shows €79 only; `price_usd` set to 79 "assumed from €" as on the other D16 listings. rekkerd.org reported a 2024 sale of "$49 instead of $85" (KVR Marketplace, not read; page 403), so the store dollar price may be $85.
+- Release month: KVR, Gearnews, MusicRadar and BPB launch pieces date from early Nov 2020 (from search results; BPB review URL dated 2020-11-04).
+- Last update: v1.2.2 from the KVR SilverLine news (Feb 2023, from search result, not read); D16 changelog lists 1.2.3 with no date.
+- No official D16 video found on the product page; demos are Plugin Boutique, Music Marketing TV, Groove3 and a Spanish review, all checked via oEmbed 15 Dec 2026.
+- Used by: none. d16.pl quotes "p0gman" (artist testimonial on the developer page, not counted). Equipboard's D16 brand page lists 1 artist for Spacerek, but the item page returned 403; not read. Searched SOS, MusicTech, MusicRadar, Attack, Equipboard.
+- Reddit not reachable from the search tool; sentiment not recorded.
+- Only one official image is a product screenshot (the other two on d16.pl are banner photos, not used).
+
+## History
+- 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Reverb: D16 lists it under Effects as a "Virtual Space Reverb".

@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the Abbey Road Studio Two echo chamber with its speakers and mics."
   - text: "Adds the studio's S.T.E.E.D. tape echo setup for surging delay cascades."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

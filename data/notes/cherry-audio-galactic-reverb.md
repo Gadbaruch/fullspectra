@@ -1,0 +1,18 @@
+# Galactic Reverb: curator notes
+
+For data/listings/cherry-audio-galactic-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: cherryaudio.com shows $19 with no sale mark (15 Dec 2026); 2022 launch coverage said $19 intro then $29 regular. Cherry Audio often runs site-wide sales; recheck whether $19 is now the list price. Equipboard shows retailer prices from about $9.
+- Last update: KVR lists v1.4.0; no date found. Product page system requirements still mention macOS 13 Ventura.
+- Demo length: product page says 30 days; some 2022 coverage said 7 days. Using the product page.
+- No official Cherry Audio video for Galactic found in search; only independent demos.
+- Reddit not reachable by the search tool this run; no sentiment recorded.
+- Used by: SOS, MusicTech, Mix, Attack, Equipboard searched; nothing found.
+- Plugin Boutique and other store pages not checked; only Cherry Audio's own store linked.
+
+## History
+- 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Reverb: Cherry Audio calls it "an algorithmic reverb plugin" and sells it under Effects.

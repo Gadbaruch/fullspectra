@@ -2057,7 +2057,7 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "reason": "rechecked 15 Dec 2026: still no official page found"
   },
   {
    "name": "KRUSIS",
@@ -2109,7 +2109,7 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "reason": "rechecked 15 Dec 2026: still no official page found"
   },
   {
    "name": "PSOrvia FM",
@@ -2177,7 +2177,7 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "reason": "rechecked 15 Dec 2026: still no official page found"
   },
   {
    "name": "Feedback Emulator",
@@ -2190,7 +2190,7 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no official page found"
+   "reason": "rechecked 15 Dec 2026: still no official page found"
   },
   {
    "name": "BOROZ",
@@ -5933,8 +5933,9 @@
     "https://www.musicradar.com/music-tech/plugins/cableguys-new-snapback-plugin-puts-a-secret-trick-of-pro-producers-at-your-fingertips"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cableguys-snapback"
   },
   {
    "name": "Neoverb",
@@ -5947,8 +5948,9 @@
     "https://www.gearnews.com/izotope-neoverb-a-automated-reverb-plug-in-with-blending-eq-and-modulation/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "izotope-neoverb"
   },
   {
    "name": "Galactic Reverb",
@@ -5961,8 +5963,9 @@
     "https://www.musicradar.com/news/cherry-audio-galactic-reverb-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-galactic-reverb"
   },
   {
    "name": "XenoVerb",
@@ -5989,8 +5992,9 @@
     "https://www.gearnews.com/ik-multimedia-fame-studio-reverb/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ik-multimedia-fame-studio-reverb"
   },
   {
    "name": "Spacerek",
@@ -6003,8 +6007,9 @@
     "https://www.musicradar.com/news/sick-of-complex-reverb-plugins-d16-thinks-that-spacerek-could-be-the-answer"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "d16-spacerek"
   },
   {
    "name": "Rift Filter Lite",
@@ -6017,8 +6022,9 @@
     "https://www.gearnews.com/minimal-audio-rift-filter-lite-get-this-awesome-filter-plug-in-for-free/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "duplicate",
+   "added": "2026-12-09",
+   "reason": "covered by the Rift listing (minimal-audio-rift; Filter & Feedback Lite come with it), 15 Dec 2026"
   },
   {
    "name": "TAL-Filter 2",

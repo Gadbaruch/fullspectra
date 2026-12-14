@@ -1,0 +1,19 @@
+# Snapback: curator notes
+
+For data/listings/cableguys-snapback.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: Cableguys calls it "the instant drum layering effect" and Plugin Boutique sells it under Effects › Drum FX, but Effects has no drum shelf; filed in Drum samplers next to Waves InTrigger Drum Replacer, where a buyer looking for drum layering/replacement would look. Effects › Dynamics is the alternative.
+- USD price: Cableguys' page showed only € (€49) from here; $49 is the regular price in launch coverage (Oct 2024). Confirm on a US storefront.
+- macOS minimum: Cableguys' page says 10.15+; SOS launch news said 10.13+. Using the current page.
+- Latency: Gearspace users report ~27 ms base latency plus the length of the snapback sample; not on Cableguys' page, left out.
+- Reddit: reddit.com not reachable by the search tool this run; sentiment from Gearspace/KVR threads only (via search summaries).
+- KVR product page and rekkerd.org blocked fetches this run. Equipboard page needs JavaScript; not read.
+- Used by: SOS, MusicTech, MusicRadar, Attack, Mix searched; nothing sourced. Developer testimonials only.
+- Instagram / TikTok: not searched beyond the developer's channels.
+
+## History
+- 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue; named by Synthtopia, MusicRadar, Sound on Sound). Filed under Drum samplers (see Missing): developer describes a drum layering effect that triggers samples from detected hits.

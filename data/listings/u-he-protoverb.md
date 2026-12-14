@@ -22,7 +22,7 @@ differentiators:
   - text: "Free 'research-ware' that builds up as many room resonances as possible, the opposite of most algorithmic reverbs."
   - text: "Two randomise buttons and a shareable settings code."
   - text: "Runs on Linux."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [funky-design]
 keywords:
   - k: experimental

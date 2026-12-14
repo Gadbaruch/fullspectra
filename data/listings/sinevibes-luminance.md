@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2025-03"
 last_update_note: "Version 2.1; KORG version updated Mar 2025"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A shimmer reverb: an 8x8 delay network with a granular pitch shifter that bends the tail up or down."
   - text: "Pitch set in semitones, with a low-pass filter to tame the shimmer."

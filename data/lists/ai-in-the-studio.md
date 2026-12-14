@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "AI that does a job in your session: builds a mix chain, cleans a vocal, finds a sample, sings a demo."
 how_picked: "Each tool here uses AI or machine learning for a specific task inside a normal production workflow, and leaves the result for you to edit. Tools that generate whole songs are in our open AI models list."
-updated: 2026-12-14
+updated: 2026-12-15
 sections:
   - heading: Mixing helpers
     picks:
@@ -12,6 +12,8 @@ sections:
         why: "Mix Assistant listens to a track and builds a processing chain with a few macro controls, and Unmask cuts the frequencies where two tracks hide each other."
       - tool: izotope-nectar-5
         why: "Vocal Assistant builds a full vocal chain from what it hears. Moments transcribes the lyrics so you can put effects on single words in ARA hosts."
+      - tool: izotope-neoverb
+        why: "Reverb Assistant listens to the track and sets up a blend of three reverb engines from a size, style and tone you pick; Unmask carves the tail around the dry sound."
       - tool: izotope-ozone
         why: "Master Assistant listens and builds a starting mastering chain toward a genre or reference."
       - tool: landr-mastering-plugin

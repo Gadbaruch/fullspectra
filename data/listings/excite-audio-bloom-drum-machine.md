@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Sold on Excite Audio’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Samples of classic hardware drum machines combined into ready-made beats."
   - text: "Four macros per preset reshape the groove; patterns play from single keys."

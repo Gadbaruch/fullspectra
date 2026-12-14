@@ -19,8 +19,8 @@ last_update_note: "v1.0.1 (2026-07-29, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
   - text: "Built on a feedback delay network, for smooth tails and vast atmospheres."
-  - text: "Also runs as a standalone app on Mac and Windows, which no other reverb in this category does."
-peers_checked: 2026-12-14
+  - text: "Also runs as a standalone app on Mac and Windows, as few reverbs in this category do."
+peers_checked: 2026-12-15
 keywords:
   - k: spacey
     why: "Vast underwater-style atmospheres."

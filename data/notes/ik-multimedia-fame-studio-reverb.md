@@ -1,0 +1,17 @@
+# FAME Studio Reverb: curator notes
+
+For data/listings/ik-multimedia-fame-studio-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD list price: $99.99 seen at Plugin Boutique only; Full Compass and Musician's Friend still show $149.99 (the launch regular price). IK's EU store shows €99.99 excl. VAT with no sale mark (2026-12-15). Confirm the current US list price on IK's US store.
+- Last update date not found; IK's current images are T-RackS 6 module renders, so "2024" is the T-RackS 6 era, low confidence.
+- MusicRadar review date: page says "last updated 15 November 2022"; first publication may be earlier (Computer Music magazine).
+- Reddit not reachable from the research tools; community sentiment not checked. KVR forum threads (2021–2025) mention a T-RackS 6 position-selector bug and a wish for mono room mics: not read in full.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Production Expert, Equipboard (page blocked fetch, 403). Nothing sourced for a notable artist.
+- Mic count per space: read from IK's interface images (Studio A live room shows Mono 1, Mono 2 and Wet L/R faders; Chamber shows only wet and dry).
+
+## History
+- 2026-12-15 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Reverb: IK and Plugin Boutique both describe it as a reverb (Plugin Boutique section Reverb). Facts from IK's product page (read in the browser), Sound On Sound, MusicRadar, Gearnews, rekkerd.org and Production Expert. Differentiators written against the 58 reverb peers incl. Spitfire AIR Studios Reverb and Waves Abbey Road Chambers (other studio-room reverbs), so no "only" claims.

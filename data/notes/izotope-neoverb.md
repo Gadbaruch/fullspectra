@@ -1,0 +1,18 @@
+# Neoverb: curator notes
+
+For data/listings/izotope-neoverb.md. Never shown on the site.
+
+## Pending keywords
+- intelligent / AI-powered → suggest: automatic
+
+## Missing / to check
+- EUR list price not read (store shown in USD from the agent's region).
+- Trial length: an iZotope video description says 10 days; the product page only says "Try for free".
+- Used by: none found (SOS, MusicTech, MusicRadar, Mix searches). Equipboard has an item page (blocked to fetch, 403) that per search reportedly counts 3 artists; names and sources not read.
+- Reddit not searchable this run (blocked to the research tool); no sentiment recorded.
+- KVR product page blocked (403); not linked.
+- iZotope's site now says "together with Boris FX" (footer, "iZotope - BorisFX" title); developers.yaml still says part of Native Instruments.
+- Older mentions call a "Neoverb Pro" (iZotope video "Getting Started With Neoverb Pro"); the store sells only Neoverb at $99. Not listed separately.
+
+## History
+- 2026-12-15 created and published by agent from the scout queue (Plugin Boutique catalogue, Effects / Reverb). Filed under Effects › Reverb: iZotope's "at a glance" says Product type "AI reverb plugin", Category "Reverb". Facts from izotope.com/products/neoverb and the release notes page (v1.5.0, 19 Nov 2026; v1.0 launch Oct 2020 per MusicRadar and Gearnews, 2 Oct 2020). Tagged ai: Reverb Assistant and AI-powered EQ per the developer.
