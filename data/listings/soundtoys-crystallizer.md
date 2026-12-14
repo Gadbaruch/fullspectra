@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Based on the Eventide H3000's Reverse Shift 'Crystal Echoes', which Soundtoys' founders worked on."
   - text: "Reversed, pitch-shifted slices fed back into shimmering textures."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: glitchy
     why: "Old-school resample-and-crossfade pitch shifting with audible artefacts, by design."

@@ -1,0 +1,19 @@
+# UNVEIL: curator notes
+
+For data/listings/zynaptiq-unveil.md. Never shown on the site.
+
+## Pending keywords
+- de-reverb / dereverberation → no Feel (a function, not a sound); covered by the shelf and summary
+- clean-up / restoration → transparent
+
+## Missing / to check
+- Sources read 14 Dec 2026: zynaptiq.com UNVEIL overview, specifications, testimonials and downloads (change log) pages; Sound On Sound (Jul 2013), MusicRadar (Jul 2012), MusicTech (Aug 2012), Mix launch news (Mar 2012) and Mix's Elvis gospel album article (Aug 2018), via page metadata and text; Production Expert (Aug 2023) title and date only. YouTube oEmbed for every demo. KVR product page returned a bot check (not used). Reddit not reachable to our tools: sentiment not recorded.
+- Price: page shows "USD 269 / EUR 279" crossed with a Black Friday price of USD 69 / EUR 69 that ended 30 Nov 2026; the 269/279 is taken as list.
+- Formats: VST 2.4, VST 3, AU, AAX Native (incl. AudioSuite) on macOS; VST 2.4, VST 3, AAX on Windows; no CLAP. Older 32-bit builds (incl. RTAS) on request.
+- last_update: the change log's latest entry is 1.9.0 (Dec 2022); no later version seen.
+- used_by: Ed Seay is independent (Mix). Frank Morrone and Bryan Loren come from Zynaptiq's own testimonials page (a third, Morris "Kode" Mingo, left out). Only one independent source, so industry_use stays "used by notable artists", not staple.
+- Shelf: no de-reverb shelf exists; filed with the spectral restoration tools (Waves X-Noise, Z-Noise, X-Click) in Spectral & granular. Pitch & vocal (where Waves Clarity Vx DeReverb Pro sits) is the alternative, but UNVEIL isn't vocal-only.
+- Image: the official product screenshot; version shown not stated (UI looks unchanged since v1.5 videos).
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/spectral-granular: Zynaptiq calls it a "de-mixing based plug-in" for de-reverberation and signal focusing, which sits with the spectral restoration tools on this shelf.

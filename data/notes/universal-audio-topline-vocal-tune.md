@@ -1,0 +1,18 @@
+# Topline Vocal Tune: curator notes
+
+For data/listings/universal-audio-topline-vocal-tune.md. Never shown on the site.
+
+## Pending keywords
+- hard-tune / robotic vocal effect → no Feel yet (nearest: none; not `glitchy`)
+
+## Missing / to check
+- Sources read: uaudio.com product page and its product JSON (price $99 compare-at, $59 sale, 14 Dec 2026), UA press release (2 June 2026), Sound On Sound, Gearnews, Production Expert, MusicRadar (8 Sept 2026; the older "takes on Auto-Tune" URL now redirects there), YouTube oEmbed for every demo. help.uaudio.com FAQ returned 403 (not used); KVR news article seen in search only.
+- Formats: SOS says VST3, AU, AAX; MusicRadar also says VST (VST2). Not confirmed on a UA page, so VST2 left out.
+- No euro list price found on UA's US store.
+- Latency figure: no number published (KVR noted the same).
+- Stores: Avid Marketplace has a page (avid.com/plugins/uad-topline-vocal-tune), not read; add if confirmed as an official store.
+- used_by: none found (searched SOS, MusicTech, MusicRadar, Mix, Tape Op, Equipboard). Equipboard has a page for Topline Vocal Suite, not this plug-in. Reddit not searchable with our tools; community sentiment unknown.
+- Topline Vocal Suite (UA's full vocal chain with this tuner, $199–$399 per different outlets) is a separate product, not listed.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/pitch-vocal: UA calls it "a new native vocal pitch correction plug-in", like peers Waves Tune Real-Time and bx_crispytuner.

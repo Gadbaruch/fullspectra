@@ -3,7 +3,6 @@ schema_version: 14
 name: "Loudener"
 slug: techivation-loudener
 developer: Techivation
-developer_note: "Maker of intelligent mixing plugins such as T-De-Esser and AI-Loudener"
 category: effects/dynamics
 platforms: [macOS, Windows]
 platforms_note: "macOS 12 Monterey or later (Intel and Apple Silicon); Windows 7 or later. Also VST2 (64/32-bit on Windows); AAX needs Pro Tools 11 or later"
@@ -69,13 +68,6 @@ mentions:
     date: "2026-12"
     note: "Launch news with intro price, trial and upgrade terms."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "None found."

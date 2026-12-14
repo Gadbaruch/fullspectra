@@ -28,6 +28,10 @@ sections:
         why: "One fader that reduces background noise between and under words in real time. Made for dialogue, podcast and broadcast clean-up."
       - tool: waves-clarity-vx-dereverb
         why: "Takes the room out of voice recorded in an untreated space, for a vocal or interview recorded somewhere that echoes."
+  - heading: Room
+    picks:
+      - tool: zynaptiq-unveil
+        why: "Turns the room reverb down inside any recording, mono, stereo or surround, from location dialogue to whole mixes. Ed Seay used it to isolate Elvis Presley's vocals (Mix)."
   - heading: Bleed and phase
     picks:
       - tool: fabfilter-pro-g

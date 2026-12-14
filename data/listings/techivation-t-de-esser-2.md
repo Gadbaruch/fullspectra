@@ -3,7 +3,6 @@ schema_version: 14
 name: "T-De-Esser 2"
 slug: techivation-t-de-esser-2
 developer: Techivation
-developer_note: "Maker of intelligent mixing plugins such as T-De-Esser and AI-Loudener"
 category: effects/dynamics
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS (Intel and Apple Silicon), Windows and iPadOS (AUv3)"
@@ -56,13 +55,6 @@ mentions:
     date: "2024-07"
     note: "Free plugin roundup."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---

@@ -21,3 +21,4 @@ For data/listings/unfiltered-audio-specops.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (bleass-granulizer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (imaginando-grfx); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-emergence, hvoya-audio-ribs, the-seeker-resonate); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer zynaptiq-unveil (de-reverb); all still hold

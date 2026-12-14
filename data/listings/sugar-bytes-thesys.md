@@ -5,7 +5,6 @@ slug: sugar-bytes-thesys
 developer: Sugar Bytes
 category: utilities/midi-tools
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.13 or higher (Intel and Apple Silicon) · Windows 7 or higher, 64-bit · iPad app (AUv3, standalone) needs iPadOS 17.6 or later"
 formats: [VST3, AU, AAX, AUv3, Standalone]
 prices:
   - { label: "Desktop", platforms: [macOS, Windows], usd: 99, note: "plug-in and standalone, Sugar Bytes store" }

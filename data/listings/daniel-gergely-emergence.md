@@ -16,6 +16,7 @@ first_release_confidence: low
 last_update: "2023-02"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
+peers_checked: 2026-12-14
 differentiators:
   - text: "A real-time granular effect with four independent grain streams and up to 600 grains."
   - text: "Modulation from LFOs, macros and the audio itself, plus randomisation with locks."

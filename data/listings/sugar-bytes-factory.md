@@ -5,7 +5,6 @@ slug: sugar-bytes-factory
 developer: Sugar Bytes
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.13 or higher (Intel and Apple Silicon) · Windows 7 or higher, 64-bit · iPad app (AUv3, standalone) needs iPadOS 17.6 or later"
 formats: [VST3, AU, AAX, AUv3, Standalone]
 prices:
   - { label: "Desktop", platforms: [macOS, Windows], eur: 129, note: "plug-in and standalone, Sugar Bytes store" }

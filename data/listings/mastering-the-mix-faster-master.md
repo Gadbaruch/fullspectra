@@ -5,7 +5,6 @@ slug: mastering-the-mix-faster-master
 developer: "Mastering The Mix"
 category: utilities/mastering-assistants
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15 or higher (Apple Silicon native) · Windows 10 or higher · 64-bit hosts"
 formats: [VST3, AU, AAX]
 price_usd: 77
 price_eur: 72.95

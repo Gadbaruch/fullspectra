@@ -88,23 +88,6 @@ mentions:
     url: https://djtechtools.com/2016/02/17/splice-beatmaker-allows-easy-drum-sample-testing/
     date: "2016-02"
     note: "Launch news framing it as a quick way to test Splice samples in a beat, with starter patterns from KSHMR, KRNE and Lex Luger."
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.com/invite/splice
-      note: "linked from splice.com"
-    - type: Forum
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/channel/UCb8xLPa5RP8TnCsU7E5ASKQ
-    - label: "Instagram"
-      url: https://www.instagram.com/splice/
-    - label: "TikTok"
-      url: https://www.tiktok.com/@splicemusic
-    - label: "Facebook"
-      url: https://www.facebook.com/Splice
 used_by: []
 used_by_note: "None found. The featured starter beats are credited on the page to artists including KRNE, KSHMR, Dot Da Genius, Lex Luger and Pegboard Nerds; they were made for Splice as demos, so they aren't listed as use."
 ---

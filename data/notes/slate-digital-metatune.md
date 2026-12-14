@@ -1,0 +1,20 @@
+# MetaTune: curator notes
+
+For data/listings/slate-digital-metatune.md. Never shown on the site.
+
+## Pending keywords
+- hard-tune / auto-tune effect → glassy (Slate's own guide describes the hard-tuned sound as glassy and quantized)
+- doubler → no Feel; covered in differentiators
+
+## Missing / to check
+- Sources read: slatedigital.com/meta-tune/ (price, Complete Access prices, FAQ formats VST/VST3/AU/AAX, features, Discord link in footer), Sound On Sound review (Dec 2021) and news (Oct 2021), Gearnews launch news (1 Oct 2021, $199 launch price, macOS 10.12+/Windows 8+, iLok), MusicRadar launch news (1 Oct 2021, datePublished), YouTube oEmbed for each demo, Discord invite API (server "Complete Access").
+- Current system requirements: the product page FAQ points to a requirements block that isn't in the served HTML. A Slate support article title (March 2025) announces machine-based licence activation, so iLok may no longer be needed; not read in full.
+- last_update: no MetaTune changelog found; "2026" is the product page refresh, not a confirmed software update.
+- Low-latency mode: the GUI shows a Low Latency switch; SOS measured about 280 ms extra latency with Note Stabilizer on.
+- used_by: Slate's page quotes Damien Lewis (Grammy-nominated engineer) praising the interface, but that's an endorsement, not a sourced use on a record; Equipboard item page returned a bot check (403). industry_use: none found.
+- Reddit: not reachable from our search tool; no sentiment recorded.
+- Developer: the Slate footer links an official Discord (discord.gg/DxsszgRUX5, "Complete Access" server), while slate-digital-mo-tt says Discord none-found; developers.yaml slate-digital has no community yet.
+- Plugin Boutique also sells it (pluginboutique.com/products/15799-MetaTune); not added as a store.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/pitch-vocal: Slate files it under "Pitch Correction" and calls it an automatic tuner plugin, like shelf peers Waves Tune Real-Time and Little AlterBoy.

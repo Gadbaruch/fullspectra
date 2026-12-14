@@ -1412,6 +1412,25 @@ sound-particles:
   about: Nuno Fonseca's 3D-audio company; makes Sound Particles, SkyDust and spatial plugins.
   checked: false
   source: https://www.mixonline.com/business/view-from-the-top-nuno-fonseca-ceo-founder-sound-particles
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Facebook group
+        status: official
+        url: https://www.facebook.com/groups/soundparticles/
+        note: Linked from soundparticles.com, 2026-12-07
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCW_iEL_jS5oSf5wcafNMn5Q
+      - label: Instagram
+        url: https://www.instagram.com/soundparticles/
+      - label: Facebook
+        url: https://www.facebook.com/SoundParticles
+      - label: X
+        url: https://www.twitter.com/soundparticles
+      - label: LinkedIn
+        url: https://www.linkedin.com/company/sound-particles/
 
 soundation:
   name: Soundation
@@ -1784,6 +1803,14 @@ universal-audio:
   checked: true
   source: https://www.uaudio.com/blogs/press/0927_hq_relocation
   note: Scotts Valley, California; makes Apollo and Volt interfaces and UAD plug-ins
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 valhalla-dsp:
   name: Valhalla DSP
@@ -2071,6 +2098,10 @@ dreamtonics:
   about: Voice technology company behind Synthesizer V and Vocoflex; founder and CEO Kanru Hua.
   checked: false
   source: https://www.soundonsound.com/news/dreamtonics-upcoming-synthesizer-v-studio-2-pro
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@DreamtonicsCoLtd
 
 existential-audio:
   name: Existential Audio
@@ -2639,6 +2670,23 @@ splice:
   about: "Sample subscription and music-creation platform founded by Steve Martocci and Matt Aimonetti."
   checked: false
   source: https://splice.com/innovation/timeline
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.com/invite/splice
+        note: linked from splice.com
+      - type: Forum
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCb8xLPa5RP8TnCsU7E5ASKQ
+      - label: Instagram
+        url: https://www.instagram.com/splice/
+      - label: TikTok
+        url: https://www.tiktok.com/@splicemusic
+      - label: Facebook
+        url: https://www.facebook.com/Splice
 
 steven-slate-drums:
   name: Steven Slate Drums
@@ -2726,6 +2774,14 @@ nyu-musedlab:
   about: "NYU's Music Experience Design Lab, building beginner-friendly tools for music learning such as the Groove Pizza."
   checked: false
   source: https://wp.nyu.edu/musedlab/
+  community:
+    places:
+      - type: Forum
+        status: none-found
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 yatatoy:
   name: YATATOY
@@ -3908,6 +3964,7 @@ sugar-bytes:
         status: none-found
       - type: Subreddit
         status: none-found
+  platforms_note: macOS 10.13 or higher (Intel and Apple Silicon) · Windows 7 or higher, 64-bit · iPad app (AUv3, standalone) needs iPadOS 17.6 or later
 
 ocenaudio-team:
   name: ocenaudio team
@@ -4548,6 +4605,15 @@ techivation:
   about: Maker of mixing plugins including T-De-Esser, M-Clarity and AI-Loudener.
   checked: false
   source: https://techivation.com/
+  note: Maker of intelligent mixing plugins such as T-De-Esser and AI-Loudener
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 wavesfactory:
   name: Wavesfactory
@@ -4557,6 +4623,14 @@ wavesfactory:
   about: Maker of Trackspacer, Quantum and other mixing plugins, plus Kontakt libraries.
   checked: false
   source: https://www.wavesfactory.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 slate-digital:
   name: Slate Digital
@@ -4565,6 +4639,19 @@ slate-digital:
   about: Plugin company known for console and tape emulations and the Complete Access subscription.
   checked: false
   source: https://slatedigital.com/
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.gg/DxsszgRUX5
+        note: Slate's Complete Access server, linked in the site footer
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@SlateDigitalTV
 
 modeaudio:
   name: ModeAudio
@@ -4664,7 +4751,7 @@ leapwing-audio:
   name: Leapwing Audio
   site: https://www.leapwingaudio.com/
   kind: company
-  about: "Plugin maker (CenterOne, StageOne, DynOne, RootOne, LimitOne, UltraVox)."
+  about: "Plugin maker (CenterOne, StageOne, DynOne, RootOne, LimitOne, UltraVox, Al Schmitt)."
   checked: false
   source: https://www.leapwingaudio.com/product/ultravox
 
@@ -4700,6 +4787,7 @@ mastering-the-mix:
         url: https://www.facebook.com/masteringthemixlondon/
       - label: X
         url: https://twitter.com/masteringthemix
+  platforms_note: macOS 10.15 or higher (Apple Silicon native) · Windows 10 or higher · 64-bit hosts
 
 ml-sound-lab:
   name: ML Sound Lab

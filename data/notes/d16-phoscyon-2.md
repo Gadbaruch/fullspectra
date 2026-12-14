@@ -1,0 +1,17 @@
+# Phoscyon 2: curator notes
+
+For data/listings/d16-phoscyon-2.md. Never shown on the site.
+
+## Pending keywords
+- acid / squelchy → gritty
+- 303 → vintage (no instrument field for synth emulations)
+
+## Missing / to check
+- Sources read: d16.pl/phoscyon2 (features, requirements, reviews and artist quotes), the official changelog (latest 2.1.0, undated), MusicRadar, MusicTech and Gearnews reviews and Rekkerd 2.1.0 news (dates from page metadata), YouTube oEmbed for every demo. KVR product page returned a bot page (not used); launch date 29 Aug 2022 is from the KVR news item via search results, matching Gearnews's 29 Aug 2022 review.
+- USD price: d16.pl shows € only; $119 comes from Plugin Boutique, Sweetwater and KVR Marketplace search results (pages not opened).
+- used_by: Robert Babicz's line is a quote on D16's own product page (developer source, like softube-harmonics). Other quotes there (Kai Tracid, Zardonic, Maor Levi, Thomas Schumacher) are praise or may be about Phoscyon 1, so not used. Richie Hawtin said in a MusicRadar interview (c. 2014) he went back to D16 Phoscyon for an album, and Adana Twins mention using Phoscyon (MusicRadar), but both predate version 2: not used.
+- Community: d16.pl links a forum (d16.pl/forum), but it reads "Forum temporarily disabled" (14 Dec 2026), so developers.yaml's Forum none-found stays. Reddit not searchable from here (blocked domain).
+- Equipboard has an item page for Phoscyon 2 (https://equipboard.com/items/d16-group-phoscyon-2), not opened.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/synths/analog-style: D16 files it under Instruments and describes it as an emulation of the "303 silver box", like peers roland-tb-303 and arturia-acid-v on this shelf.

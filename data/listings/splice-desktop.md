@@ -79,23 +79,6 @@ mentions:
     title: "Similar Sounds comes to Splice's desktop app, find sounds with ease"
     url: https://rekkerd.org/similar-sounds-comes-to-splices-desktop-app-find-sounds-with-ease/
     note: "News on the Similar Sounds search feature."
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.com/invite/splice
-      note: "linked from splice.com"
-    - type: Forum
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/channel/UCb8xLPa5RP8TnCsU7E5ASKQ
-    - label: "Instagram"
-      url: https://www.instagram.com/splice/
-    - label: "TikTok"
-      url: https://www.tiktok.com/@splicemusic
-    - label: "Facebook"
-      url: https://www.facebook.com/Splice
 used_by: []
 used_by_note: "None found for the desktop app itself. Press coverage of hit songs built on Splice loops concerns the Splice Sounds catalogue, not this app."
 ---

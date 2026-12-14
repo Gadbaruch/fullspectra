@@ -131,9 +131,6 @@ community:
       status: none-found
     - type: Subreddit
       status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@DreamtonicsCoLtd
 used_by: []
 ---
 

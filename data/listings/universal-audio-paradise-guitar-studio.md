@@ -69,13 +69,6 @@ mentions:
     date: "2025-12"
     note: "Launch news for version 1."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "Alex Lifeson and Yvette Young are quoted on UA's page; developer testimonials, not credited uses, so not listed."

@@ -1,0 +1,20 @@
+# Al Schmitt: curator notes
+
+For data/listings/leapwing-al-schmitt.md. Never shown on the site.
+
+## Pending keywords
+- polish / finishing → transparent
+- echo chamber → lush (or spacey)
+
+## Missing / to check
+- Sources read: leapwingaudio.com product page and its WooCommerce store data (€149 regular, no sale), the official manual PDF, Sound On Sound review (May 2021), MusicTech review (22 Mar 2021), Mixonline review (12 Apr 2021), Gearnews and Rekkerd launch news (10 Feb 2021), MusicRadar Leapwing interview (3 Jul 2025, via search summary and date only), YouTube oEmbed for every demo.
+- USD price: $159 comes from MusicTech and Mixonline (MSRP) and Adorama; Leapwing's own store shows euros only.
+- Formats: the product page says AAX Native, VST3 and AU and shows a VST2 icon; the (older) manual says VST, VST3, AAX, AU and macOS 10.10+. VST2 left out of `formats` until confirmed on the current download.
+- last_update: no changelog found; 2021-05 is the date by which all six profiles were reviewed, not a version date.
+- used_by: none found. SOS, MusicTech, MusicRadar, Mixonline, Tape Op searches turned up reviews only. Equipboard (equipboard.com/items/leapwing-audio-al-schmitt) sat behind a bot check, not read. Al Schmitt co-developed the plugin; that is not a sourced use on a record.
+- Reddit / community: no product-specific threads looked up in this run; Leapwing community inherits from developers.yaml.
+- Shelf: Sound On Sound files the review under Preamps / Channel Strips; filed in Multi-FX because each profile includes reverb ("echo") as well as EQ and dynamics, next to the Waves signature chains (CLA, JJP, Butch Vig). Effects › Channel strips is the alternative.
+- Tape Op review exists (tapeop.com/reviews/gear/145/al-schmitt-signature-plugin), not read.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/multi-fx: Leapwing calls it "an innovative audio processor for mixing and mastering" with per-instrument chains of harmonics, EQ, compression and echo, like the Waves signature chains already on this shelf.

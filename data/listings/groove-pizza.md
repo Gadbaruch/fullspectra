@@ -81,13 +81,6 @@ mentions:
     url: https://education.sa.gov.au/our-learning-sa/learning-home-activities/arts/groove-pizza
     note: "Set as a learning-at-home arts activity for school students."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: "MusEDLab blog"
       url: https://wp.nyu.edu/musedlab/

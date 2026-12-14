@@ -58,13 +58,6 @@ mentions:
     date: "2013-08"
     note: "Review."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 ---

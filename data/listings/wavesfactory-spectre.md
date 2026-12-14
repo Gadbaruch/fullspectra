@@ -104,13 +104,6 @@ mentions:
     url: https://rekkerd.org/wavesfactory-updates-spectre-sound-shaping-plugin-to-v1-5-incl-vst3-support/
     note: "Update news: per-band saturation and channel modes, de-emphasis and VST3."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: https://www.youtube.com/user/wavesfactory

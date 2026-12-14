@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.0.1 on CRQL's downloads page (checked 9 Dec 2026); its release date isn't shown. Official trailer and tutorial posted 16 Nov 2026."
 added: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: experimental
     why: "Rebuilds any input from a bank of up to 1024 wavetable oscillators, so instruments come back as synth-like re-imaginings rather than processed copies."

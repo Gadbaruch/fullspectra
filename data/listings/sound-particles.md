@@ -90,25 +90,6 @@ mentions:
     title: "View From the Top: Nuno Fonseca, CEO/Founder, Sound Particles"
     url: https://www.mixonline.com/business/view-from-the-top-nuno-fonseca-ceo-founder-sound-particles
     note: "Interview with the founder on the company and its film-industry roots."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Facebook group
-      status: official
-      url: https://www.facebook.com/groups/soundparticles/
-      note: "Linked from soundparticles.com, 2026-12-07"
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/channel/UCW_iEL_jS5oSf5wcafNMn5Q
-    - label: "Instagram"
-      url: https://www.instagram.com/soundparticles/
-    - label: "Facebook"
-      url: https://www.facebook.com/SoundParticles
-    - label: "X"
-      url: https://www.twitter.com/soundparticles
-    - label: "LinkedIn"
-      url: https://www.linkedin.com/company/sound-particles/
 used_by:
   - who: "David Acord (supervising sound editor, Skywalker Sound)"
     what: "Used it on Star Wars: The Rise of Skywalker to build the electrical storm elements of Palpatine's Force lightning (interview on the developer's blog)"

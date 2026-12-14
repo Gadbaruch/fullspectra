@@ -63,15 +63,6 @@ mentions:
     url: https://www.musicradar.com/news/slate-digital-mo-tt-plugin-ableton-live-ott
     date: "2021-11"
     note: "Launch news."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels: []
 used_by: []
 ---
 

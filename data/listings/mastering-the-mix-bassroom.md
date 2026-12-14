@@ -5,7 +5,6 @@ slug: mastering-the-mix-bassroom
 developer: "Mastering The Mix"
 category: effects/eq-filter
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15 or higher (Apple Silicon native) · Windows 10 or higher · 64-bit hosts"
 formats: [VST3, AU, AAX]
 price_usd: 76
 price_eur: 72.95

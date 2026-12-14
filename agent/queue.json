@@ -4081,9 +4081,10 @@
     "https://www.soundonsound.com/news/universal-audio-release-uad-topline-vocal-tune"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "rechecked 9 Dec 2026: site rate-limited (429)",
+   "slug": "universal-audio-topline-vocal-tune"
   },
   {
    "name": "JX-3P",
@@ -4912,9 +4913,10 @@
     "https://www.musicradar.com/news/sound-particles-skydust-3d-spatial-audio-interview"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: JavaScript-only page"
+   "reason": "rechecked 9 Dec 2026: JavaScript-only page",
+   "slug": "sound-particles-skydust-3d"
   },
   {
    "name": "Model 5000",
@@ -5513,8 +5515,9 @@
     "https://www.soundonsound.com/news/leapwing-release-al-schmitt-plug"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "leapwing-al-schmitt"
   },
   {
    "name": "MetaTune",
@@ -5527,8 +5530,9 @@
     "https://www.soundonsound.com/news/slate-metatune-now-available"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "slate-digital-metatune"
   },
   {
    "name": "UNVEIL",
@@ -5541,8 +5545,9 @@
     "https://www.soundonsound.com/reviews/zynaptiq-unveil"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "zynaptiq-unveil"
   },
   {
    "name": "GroundControl",
@@ -5584,8 +5589,9 @@
     "https://www.synthtopia.com/content/2022/09/05/d16-intros-the-definitive-303-emulation-phoscyon-2/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "d16-phoscyon-2"
   },
   {
    "name": "Jura",

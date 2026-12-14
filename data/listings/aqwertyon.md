@@ -103,13 +103,6 @@ mentions:
     url: https://www.musictechhelper.com/blog/tool-aqwertyon
     note: "A music-education blog recommending it for composition, improvisation and theory lessons, especially on Chromebooks with no MIDI keyboard."
 community:
-  places:
-    - type: Forum
-      status: none-found
-    - type: Discord
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: "MusEDLab blog"
       url: https://wp.nyu.edu/musedlab/
