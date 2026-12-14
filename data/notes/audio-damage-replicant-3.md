@@ -1,0 +1,21 @@
+# Replicant 3: curator notes
+
+For data/listings/audio-damage-replicant-3.md. Never shown on the site.
+
+## Pending keywords
+- stutter → glitchy
+- beat-repeat / buffer-slicing → glitchy (or a new keyword if more slicers arrive)
+- rhythmic → no Feel yet; suggest adding if it keeps coming up
+
+## Missing / to check
+- Sources read: audiodamage.com product page (via the store's product JSON at /products/ad056-replicant-3.json; the HTML page returned HTTP 429 to the fetch tool twice), US App Store page, CDM, MusicRadar, Rekkerd.org, KVR product page, YouTube oEmbed for each demo. Ask.Audio launch article returned 403 (not used).
+- Price: the store shows $39 with no compare-at (sale) price, so treated as the list price; launch price was $69 (CDM, MusicRadar, Rekkerd). KVR shows £56. Re-check whether $39 is a permanent price cut.
+- iPad: App Store reads $4.99 on 14 Dec 2026 (MusicRadar quoted $2.99 at launch).
+- last_update: App Store version history dates 3.1.0 (28 Feb) and 3.1.1 (4 Mar) without a year; probably 2026 (App Store omits the current year) but not confirmed, so last_update stays 2023-03 (3.0.7).
+- Images are from March 2023 (pre-3.1 preset manager); the main panel looks unchanged.
+- used_by: Equipboard lists Andy Gill, Junkie XL and Paul Epworth for the original Replicant, not version 3; Gill's quote (Premier Guitar, 2019) predates v3. Not used.
+- No official Audio Damage video for Replicant 3 found; one more candidate ("Glitch Percussion Made Easy", S1gns Of L1fe, l6z9l1kwkpw) not confirmed to show this product.
+- Shelf: the store tags it Delay, Effect, Plugin; its own copy calls it a "beat-slicing and stutter plugin". Multi-FX (where iZotope Stutter Edit 2 sits) is the alternative.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/delay: developer's shop tags it "Delay, Effect, Plugin" and describes a tempo-synced capture-and-repeat (beat-slicing and stutter) effect, like shelf peers Klevgrand Parrot and Sinevibes Skew.

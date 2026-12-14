@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Seven spring reverb types in one plugin."
   - text: "Part of Waves' Magma line."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -22,7 +22,7 @@ added: 2026-12-08
 differentiators:
   - text: "Bandmate suggests grooves from audio or MIDI you drop in, and Song Creator turns one into a song-length drum part (Superior Drummer 3 shares both)."
   - text: "A compact 15 GB core library: seven kits recorded by Michael Ilbert at Hansa Studios in Berlin, in three rooms."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic kits recorded at Hansa Studios."

@@ -11,3 +11,4 @@ For data/listings/klevgrand-parrot.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Delay: a sampling repeater and stutter effect.
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.

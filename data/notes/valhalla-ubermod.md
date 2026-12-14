@@ -29,3 +29,4 @@ For data/listings/valhalla-ubermod.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, v1.2.8 Mac / 1.1.6 Windows, platforms and formats unchanged; no changes (Claude)
+- 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.

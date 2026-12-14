@@ -23,3 +23,4 @@ For data/listings/five12-numerology.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) foreverloops-beats, isolated-frame-neuralbeat-studio, mazetools-mutant, mazetools-soniface (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.

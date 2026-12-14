@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "One of two free delays in this category; it comes with Komplete Start."
   - text: "Three algorithms with a filter and phaser on the repeats."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: transparent
     why: "Modern mode gives clean, precise repeats."

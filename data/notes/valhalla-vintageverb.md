@@ -27,3 +27,4 @@ For data/listings/valhalla-vintageverb.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (antares-vocal-reverb, nugen-audio-paragon, wave-alchemy-pulse, modeaudio-airspace); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (auburn-sounds-selene, audimancy-church); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against valhalladsp.com; last update 2025 → 2024-03 (developer page dates v4.0.5 to 15 Mar 2024); price, platforms and formats unchanged (Claude)
+- 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.

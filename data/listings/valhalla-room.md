@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Twelve algorithms designed around how we hear space rather than a physical model."
   - text: "Separate early and late controls, with a set of darker modes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: transparent
     why: "True-stereo algorithmic reverb designed for natural spaces."

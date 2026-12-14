@@ -25,3 +25,4 @@ For data/listings/native-instruments-psyche-delay.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (d16-repeater, uvi-relayer, aas-objeq-delay-2, izotope-cascadia); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
+- 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.

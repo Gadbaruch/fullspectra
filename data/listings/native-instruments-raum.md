@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "One of three free reverbs in this category; it comes with NI's Komplete Start."
   - text: "Three modes, Grounded, Airy and Cosmic, with pre-delay feedback and Freeze."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: spacey
     why: "Huge Cosmic-mode washes and an infinite Freeze."

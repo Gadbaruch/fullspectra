@@ -18,3 +18,4 @@ For data/listings/mazetools-mutant.md. Never shown on the site.
 - 2026-12-09 link check: the Google Play developer page returned 404, so it was removed; Android stays per the developer site (Claude).
 - 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).
+- 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.

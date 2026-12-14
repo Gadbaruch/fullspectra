@@ -1,0 +1,22 @@
+# Swarm Reverb: curator notes
+
+For data/listings/minimal-audio-swarm-reverb.md. Never shown on the site.
+
+## Pending keywords
+- pumping (developer: "pumping spaces", from the ducker) → suggest: new, or leave to the ducker differentiator
+- coarse / grainy (Sound On Sound's description of its character) → suggest: gritty (not used; one reviewer's view)
+- ambience → suggest: spacey
+
+## Missing / to check
+- Sources read: the official product page (minimal.audio returns 403 to our fetcher; read via the Wayback Machine copy dated 3 Dec 2026: list price $49, Black Friday price $24.50, All Access $15/month with 4 months to own, system requirements, VST / AU / AAX, changelog 1.0.0 to 1.5.0, manual and Discord links); Plugin Boutique product page (€49.81 shown, 64-bit AU/VST/VST3/AAX, macOS 10.9+); Sound On Sound review and release news; MusicRadar review; CDM hands-on; Attack Magazine release news. The interface image downloaded directly from minimal.audio's asset path.
+- The developer's page lists macOS 10.11+ incl. Apple silicon, Windows 10+, 64-bit, online activation only, matching the developer entry's platforms_note, so the listing inherits it. 2023 release news said macOS 10.9+ and also listed VST2; formats kept to VST3/AU/AAX as the current FAQ states.
+- Euro list price not published by the developer (Plugin Boutique shows €49.81, likely a currency conversion); price_eur left out.
+- last_update: version 1.5.0 date not found (changelog on the page has no dates).
+- MusicTech review (8/10 per search snippet) and MusicTech's KVR product page were not readable (403); not used as mentions.
+- Famous use: a MusicTech interview with LSDREAM and CloZee about their album LSZEE reportedly mentions Swarm Reverb (search snippet only; page blocked: https://musictech.com/features/interviews/lsdream-clozee-interview-lszee-album/). Not added to used_by until read.
+- Reddit not searchable from this session.
+- Community: the listing inherits Minimal Audio's developer entry. That entry marks Discord "none-found", but the product page footer links https://discord.com/invite/wnZ9UG6nXg (other Minimal Audio listings carry it themselves); the developer entry should be updated.
+- Difficulty: intermediate chosen; Cluster Delay and Ripple Phaser are filed beginner. Reviewers call it intuitive.
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/reverb: Minimal Audio calls it "a creative dual-stage reverberator" and Plugin Boutique lists it under Effects > Reverb.

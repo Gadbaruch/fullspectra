@@ -12,3 +12,4 @@ For data/listings/audimancy-church.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Reverb: a small reverb with freeze.
+- 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.

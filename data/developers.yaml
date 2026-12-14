@@ -5690,3 +5690,38 @@ eva-instruments:
   about: Makes one-knob mixing effects (Nearizer FX, Upsizer FX, Virtual Stage FX); also publishes as Splash Sound.
   checked: false
   source: https://evainstruments.com/
+
+adhd-audio-tools:
+  name: AdHd Audio Tools
+  site: https://audiotools.se/
+  kind: indie
+  based: Sweden
+  about: Swedish plugin maker behind the VORLAN synth and the free Leveling Tool.
+  checked: false
+  source: https://audiotools.se/downloads/vorlan/
+
+marek-dendes:
+  name: Marek Dendes
+  site: https://blog.dendy.sk/
+  kind: indie
+  size: solo
+  about: Independent iOS developer (publishes as Dendy) behind the CRUX synth and sampler.
+  checked: false
+  source: https://blog.dendy.sk/post/crux
+
+eric-polley:
+  name: Eric Polley
+  site: https://ericpolley.com/
+  kind: indie
+  size: solo
+  about: Independent developer of JoySynth, a music workstation played with a game controller.
+  checked: false
+  source: https://ericpolley.com/joysynth
+
+bogren-digital:
+  name: Bogren Digital
+  site: https://bogrendigital.com/
+  kind: company
+  about: Plugin and drum-instrument maker behind Eloy Drums, recorded with producer Jens Bogren.
+  checked: false
+  source: https://bogrendigital.com/products/eloy-drums

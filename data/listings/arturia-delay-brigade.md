@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Electro-Harmonix Memory Man bucket-brigade pedal."
   - text: "Darkening repeats with chorus and vibrato."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: lo-fi
     why: "Arturia calls it an iconic lo-fi delay."

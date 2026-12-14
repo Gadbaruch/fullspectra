@@ -16,3 +16,4 @@ For data/listings/izotope-cascadia.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
 - 2026-12-10 critic: last_update was 2025; iZotope's release notes show 1.1.0 (Jul 2025) and 1.2.0 (19 Nov 2026), set to 2026-11 (Claude, audit)
 - 2026-12-10 critic: price_note now says the trial is 10 days (Claude, audit)
+- 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Five delay modes and a dual delay for two lines."
   - text: "Seven modulation effects and ducking."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Analog and Tape modes with modulated, darker repeats."

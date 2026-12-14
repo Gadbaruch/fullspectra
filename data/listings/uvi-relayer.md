@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2025"
 last_update_note: "Still sold and updated"
 added: 2026-12-09
+peers_checked: 2026-12-14
 differentiators:
   - text: "A multi-tap delay where every tap gets its own time, gain, pan and two effect sends, drawn as bars."
   - text: "Swing, warp and transform tools reshape the tap pattern quickly."

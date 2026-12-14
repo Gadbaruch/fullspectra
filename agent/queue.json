@@ -1705,7 +1705,7 @@
    "score": 5,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: announced, not released yet"
+   "reason": "rechecked 14 Dec 2026: announced, not released yet"
   },
   {
    "name": "JD-800",
@@ -4957,9 +4957,9 @@
     "https://www.synthtopia.com/content/2017/07/27/audio-damage-brings-instant-autechre-replicant-2-to-ios/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "slug": "audio-damage-replicant-3"
   },
   {
    "name": "ORANGE VOCODER IV",
@@ -5078,9 +5078,9 @@
     "https://www.musicradar.com/news/minimal-audio-swarm-reverb"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: developer site returned 403"
+   "slug": "minimal-audio-swarm-reverb"
   },
   {
    "name": "Tverb",
@@ -9932,9 +9932,10 @@
     "https://www.synthtopia.com/content/2026/12/14/crux-combines-six-synthesis-engines-multisampling-deep-modulation-in-ios-synth/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-14",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "crux-synth-sampler"
   },
   {
    "name": "JoySynth",
@@ -9946,9 +9947,10 @@
     "https://erpolley.itch.io/joysynth"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-14",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "joysynth"
   },
   {
    "name": "loadNgo",
@@ -9971,9 +9973,10 @@
     "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-14",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "adhd-vorlan"
   },
   {
    "name": "Eloy Drums",
@@ -9985,9 +9988,10 @@
     "https://bogrendigital.com/products/eloy-drums#free"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-14",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "bogren-digital-eloy-drums"
   },
   {
    "name": "PSP N20",
@@ -10010,9 +10014,10 @@
     "https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-14",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "Hardware-specific software: a mixing desk that only works with Elektron Digitakt/Digitone via Overbridge; out of scope like n/vision Editor (14 Dec 2026)"
   },
   {
    "name": "MySynthesizers.online",

@@ -23,7 +23,7 @@ differentiators:
   - text: "Multi-sampled rock and pop kits (148+ in the full version) mixed and processed the way they appear on records."
   - text: "Groove AI listens to your song and suggests drum MIDI grooves from a library of 2,400+."
   - text: "A full multi-channel mixer with mic routing, plus per-drum tuning, velocity and envelope controls."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: realistic
     why: "Sampled acoustic kits with articulations and room mics."

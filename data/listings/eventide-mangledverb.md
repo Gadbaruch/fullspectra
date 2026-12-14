@@ -25,7 +25,7 @@ differentiators:
   - text: "A Ribbon control sweeps between two settings of any knobs, playable from MIDI or automation, and HotSwitch jumps to a second stored setting."
   - text: "Wobble detunes the tail, and Mix Lock keeps the wet/dry mix fixed while browsing presets."
   - text: "Also sold as an iPhone and iPad app that runs standalone or as an AUv3."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "The reverb runs into a distortion stage, from soft clipping to overdrive."

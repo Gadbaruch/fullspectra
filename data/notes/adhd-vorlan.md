@@ -1,0 +1,23 @@
+# VORLAN: curator notes
+
+For data/listings/adhd-vorlan.md. Never shown on the site.
+
+## Pending keywords
+- versatile → suggest: new (multi-engine synth: subtractive, wavetable, granular, FM)
+- deep basses → suggest: dark (not added; the developer names basses as one use among several)
+
+## Missing / to check
+- data/developers.yaml has no entry for "AdHd Audio Tools" (build will warn). Facts for one: site https://audiotools.se/, kind indie, based Sweden (About page: "a plugin maker from Sweden"), founded/size unknown (site archive starts Feb 2017), also makes Leveling Tool (free).
+- First release: the 1.0.0 date isn't given; changelog lists 1.0.1 published 29 Nov 2026 and the page's images were uploaded in Nov 2026, so 2026-11 (medium).
+- OS minimums not stated by the developer (only "a compatible 64-bit DAW").
+- Minimum price on "Name your price" isn't stated; BPB says entering 0 works. Download needs an email and first name.
+- Demos: none found. YouTube search for "VORLAN synthesizer" returned only an unrelated 1998 trance track called "Vorlan" (Power Source).
+- Mentions: only BPB found. KVR product page (https://www.kvraudio.com/product/vorlan-by-adhd-audio-tools) lists it as Synth (Hybrid), free, v1.0.1, no news or reviews. Searches of Synthtopia, Rekkerd, Gearnews, MusicRadar, CDM found nothing. Reddit blocked for the search tool.
+- Community: the developer site (header, footer, About) has no social or community links; none found.
+- Famous use: not searched beyond the general sweep; brand-new tool, none found.
+- "glassy" Feel is a judgement from the FM engine's keys focus; recheck when demos appear.
+- reality_confidence medium: working download page and KVR entry, but a small developer with one independent mention so far.
+- Sources read: developer product page, developer About page, BPB article (14 Dec 2026), KVR product page, YouTube oEmbed (x936-lix7TU, unrelated), audiotools.se robots.txt (allows).
+
+## History
+- 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/hybrid: developer calls it "A multi-engine synthesizer" combining oscillators/wavetables, six-operator FM and granular sampling of your own audio; KVR files it as "Synth (Hybrid)" and BPB calls it a hybrid synth.

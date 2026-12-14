@@ -18,3 +18,4 @@ For data/listings/manda-audio-mt-power-drumkit-2.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent, requested by Gad (batch 3, thin shelves). Filed under Drum kits: Manda Audio calls it "a free drum sampler offering the powerful, high-quality sounds of an acoustic, realistic drum kit". Facts from powerdrumkit.com (features, download, donate, version history, legal notice) and YouTube oEmbed for every demo; images checked visually.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 checked against new shelf peers (bogren-digital-eloy-drums): differentiators still hold, no change.

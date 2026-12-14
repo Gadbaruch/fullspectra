@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "An early-1980s digital hall reverb recreated with Softube, keeping the grainy 12-bit converter character."
   - text: "A display shows the reverb's shape."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: none found
 risk_label: none

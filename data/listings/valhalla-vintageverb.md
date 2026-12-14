@@ -30,7 +30,7 @@ keywords:
 differentiators:
   - text: "22 modes and three colour eras (1970s, 1980s, Now) of classic digital reverb."
   - text: "Choose how much vintage converter colour to keep."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: staple
 risk_label: none

@@ -28,3 +28,4 @@ For data/listings/valhalla-delay.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-parrot); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, platforms and formats unchanged; last update note now cites the developer page (v3.0.5, 20 May 2025, was KVR 27 May) (Claude)
+- 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.

@@ -19,3 +19,4 @@ For data/listings/spitfire-audio-hammers.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peers (steven-slate-drums-ssd-5); still hold, `vs` updated (Claude).
 - 2026-12-08 differentiators re-checked against new shelf peers (bfd-player); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).
+- 2026-12-14 checked against new shelf peers (bogren-digital-eloy-drums): differentiators still hold, no change.

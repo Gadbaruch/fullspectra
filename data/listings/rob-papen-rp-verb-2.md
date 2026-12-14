@@ -22,7 +22,7 @@ differentiators:
   - text: "A Reverser section that flips the reverb tail, synced to tempo or triggered by the input."
   - text: "Ten reverb models plus early reflections, ensemble chorus, distortion and EQ in one chain."
   - text: "Envelope follower, envelope and LFO can modulate the reverb."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Dense, dark reverb models."

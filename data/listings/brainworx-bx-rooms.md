@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "TrueSpace gives a continuous range of space types rather than a fixed list."
   - text: "Mid/side filtering and panning of the reverb's centre and width."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: []
 industry_use: "none found"
 risk_label: none
