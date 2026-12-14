@@ -25,7 +25,7 @@ differentiators:
   - text: "12 amps, from the F Deluxe and VX30 '64 combos to PV Block Letter and BGNR Uber heads, modelled with machine learning plus tone-stack modelling."
   - text: "Cabinets use ML Sound Lab's Dynamic IR Technology, with movable microphones and a mix of speakers."
   - text: "AAX runs on Mac only; on Windows it is VST3 and standalone."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: realistic
     why: "Models of real guitar amps with miked cabinets, aiming at amp-in-a-room tones."

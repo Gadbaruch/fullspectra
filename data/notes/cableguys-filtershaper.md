@@ -1,0 +1,19 @@
+# FilterShaper XL: curator notes
+
+For data/listings/cableguys-filtershaper.md. Never shown on the site.
+
+## Pending keywords
+- dual filter → not a Feel (feature)
+- massively modulatable → covered by `evolving`
+
+## Missing / to check
+- Prices: $79 / €79 read from Cableguys' own store data (the page's product payload lists both currencies); the rendered page shows €79. Both are official, nothing converted.
+- first_release is the original FilterShaper 1.0 (KVR Audio news, 16 May 2008, Windows VST only). FilterShaper XL itself launched 4 Sep 2023 (Attack Magazine, Sound On Sound 6 Sep 2023) as the successor to FilterShaper 3, which is no longer sold.
+- MusicTech and Reddit not checked (MusicTech blocks fetch tools).
+- Used by: only John Nathaniel's quote on Cableguys' page. Other artists on the page (Showtek, Andy Moor, Robert Babicz and more) appear as avatars without quotes, so not listed. No independent sourced use found in SOS / MusicRadar / MusicTech searches.
+- Not a ShaperBox module: ShaperBox 3 has the smaller FilterShaper Core 3 ($39 / €39), which is not listed separately.
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue). Queue name "FilterShaper XL"; current Cableguys name and store name is "FilterShaper XL" (v1.0.6), slug kept as cableguys-filtershaper per the Shaper slug style.
+- 2026-12-14 filed under EQ & filter: Cableguys calls it a dual filter plugin ("two powerful filters, multistage drive" and modulation); a creative modulated filter, like Volcano 3 and Filterverse on the same shelf.
+- 2026-12-14 differentiators written after reading all 70 live listings in effects/eq-filter (closest: fabfilter-volcano, polyverse-filterverse, uvi-shade, soundtoys-filterfreak, waves-metafilter, sinevibes-cluster, filterkasten). No peer's "the only…" claim is affected.

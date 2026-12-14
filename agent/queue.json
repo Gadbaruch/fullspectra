@@ -4276,9 +4276,10 @@
     "https://www.soundonsound.com/reviews/steinberg-groove-agent"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: Steinberg pages blocked by robots/JavaScript-only"
+   "reason": "14 Dec 2026: already listed",
+   "slug": "steinberg-groove-agent-6"
   },
   {
    "name": "Drumazon 2",
@@ -4861,9 +4862,10 @@
     "https://www.musicradar.com/how-to/how-to-get-started-with-audio-damage-quanta"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "14 Dec 2026: already listed",
+   "slug": "audio-damage-quanta-2"
   },
   {
    "name": "SubBoomBass 2",
@@ -5041,9 +5043,10 @@
     "https://www.gearnews.com/audio-damage-axon-2-drum-synth-driven-artificial-intelligence/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "14 Dec 2026: already listed",
+   "slug": "audio-damage-axon-3"
   },
   {
    "name": "Forbidden Planet",
@@ -5199,8 +5202,9 @@
     "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "tonegrid"
   },
   {
    "name": "Drift v3",
@@ -5225,8 +5229,9 @@
     "https://www.soundonsound.com/news/instant-audio-release-tetrasonic"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "instant-audio-tetrasonic"
   },
   {
    "name": "Sonification Tools 3",
@@ -5307,8 +5312,9 @@
     "https://www.musicradar.com/news/cherry-audio-harmonia"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-harmonia"
   },
   {
    "name": "Modus",
@@ -5433,8 +5439,9 @@
     "https://www.soundonsound.com/news/cableguys-release-filtershaper-xl"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cableguys-filtershaper"
   },
   {
    "name": "DriveShaper 2",
@@ -5447,8 +5454,9 @@
     "https://www.musicradar.com/news/heres-how-you-can-get-cableguys-delicious-driveshaper-distortion-plugin-for-free"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cableguys-driveshaper"
   },
   {
    "name": "Spectre",
@@ -9313,8 +9321,9 @@
     "https://www.soundonsound.com/news/techivation-introduce-loudener"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "techivation-loudener"
   },
   {
    "name": "JP8k",

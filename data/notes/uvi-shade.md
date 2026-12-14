@@ -13,3 +13,4 @@ For data/listings/uvi-shade.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `crql-anina` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (wavesfactory-trackspacer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-filtershaper`: still hold; `peers_checked` updated (agent loop).

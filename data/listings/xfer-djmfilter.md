@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "One of two free plugins in this category."
   - text: "One knob in the style of a club mixer filter: left for low-pass, right for high-pass, centre for untouched."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [minimal]
 keywords:
   - k: minimal

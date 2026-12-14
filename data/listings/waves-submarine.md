@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A subharmonic generator using Waves' Organic ReSynthesis."
   - text: "Two generators for deeper sub on kicks and bass."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: dark
     why: "Deep sub bass."

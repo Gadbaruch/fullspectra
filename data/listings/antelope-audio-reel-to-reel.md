@@ -29,6 +29,7 @@ keywords:
     why: "Soft tape saturation."
   - k: hardware-like
     why: "Reels, VU meter and switches."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

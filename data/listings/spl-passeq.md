@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A passive mastering EQ with different frequencies for boost and cut: 72 points per channel."
   - text: "Six bands with 12 switchable frequencies each."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

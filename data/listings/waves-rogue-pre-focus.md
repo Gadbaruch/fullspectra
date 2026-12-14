@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Six analogue preamps, each from a different rare hardware circuit."
   - text: "Part of Waves' Rogue series."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -12,3 +12,4 @@ For data/listings/wavesfactory-trackspacer.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under EQ & filter: frequency-dependent sidechain EQ.
 - 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-filtershaper`: still hold; `peers_checked` updated (agent loop).

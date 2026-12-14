@@ -35,6 +35,7 @@ keywords:
   - k: playful
     why: "UA calls it a sandbox of analog toys, drawn as illustrated machines."
 tags: [emulation]
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

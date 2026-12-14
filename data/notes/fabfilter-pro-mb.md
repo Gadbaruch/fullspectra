@@ -28,3 +28,4 @@ For data/listings/fabfilter-pro-mb.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (zynaptiq-intensity, klevgrand-richter, devious-machines-duck-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `keyspike`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).

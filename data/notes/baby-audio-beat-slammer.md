@@ -26,3 +26,4 @@ For data/listings/baby-audio-beat-slammer.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (techivation-t-de-esser-2, slate-digital-mo-tt, tone-empire-model-5000); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiator rewritten after new shelf peers (Sinevibes Drift / Keyspike) made a count or "only" claim untrue: "One of four free plugins in this category, using IHNY-2's compression algorithm." → "Free, and uses IHNY-2's compression algorithm." (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `keyspike`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).

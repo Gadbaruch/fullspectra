@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Learns the audio and offers a personalised resonance-suppression curve."
   - text: "Works dynamically on mixes, vocals and instruments."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: transparent
     why: "Resonance suppression that keeps the tone."

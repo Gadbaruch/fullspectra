@@ -13,3 +13,4 @@ For data/listings/direktdsp-fuzzboy.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Saturation & distortion: a fuzz pedal plugin.
 - 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).

@@ -33,6 +33,7 @@ differentiators:
   - text: "Free and open source under the MIT licence, with the JavaScript source on GitHub."
   - text: "Plays bundled MIDI files (jazz standards, Chopin, Rachmaninoff) through the current patch, so you can hear a sound in a full piece."
   - text: "Edited patches are saved in the browser's own storage over the 32 factory voices; there is no SysEx file import."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

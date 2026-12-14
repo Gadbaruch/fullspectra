@@ -8,8 +8,9 @@ platforms: [macOS, Windows]
 platforms_note: "Windows 7+ (VST2, VST3, AAX) · macOS 10.15+ (VST2, VST3, AU, AAX) · runs inside ShaperBox 3"
 formats: [VST3, AU, AAX]
 price_usd: 29
+price_eur: 29
 price_model: paid
-price_note: "€29 as a ShaperBox 3 module (USD assumed from €) · also in the ShaperBox bundles · free trial"
+price_note: "$29 / €29 as a ShaperBox 3 module (Cableguys store data, checked 14 Dec 2026) · also in the ShaperBox bundles · free trial"
 difficulty: intermediate
 difficulty_reason: "You draw curves for playback time; simple to start, deep once you mix bands and triggers."
 first_release: "2017-04"
@@ -55,10 +56,10 @@ demos:
     youtube_id: "PmX8UY8q6oA"
     source: "Cableguys (YouTube)"
     official: true
-  - title: "TimeShaper tutorial"
+  - title: "A Tour of ShaperBox 3"
     youtube_id: "FNdsl4q17Sk"
-    source: "Cableguys (YouTube)"
-    official: true
+    source: "Dan Worrall (YouTube)"
+    official: false
 mentions:
   - outlet: "Sound On Sound"
     title: "Cableguys TimeShaper"

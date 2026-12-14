@@ -22,7 +22,7 @@ differentiators:
   - text: "Amp, cabinet and room are Klevgrand's own algorithms, with no convolution or impulse responses."
   - text: "12 amps, 10 cabinets and six rooms that can be mixed freely, plus a drag-and-drop pedalboard."
   - text: "Includes a version of Klevgrand's Brusfri noise reducer, and runs on iPad as well."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Amp models with clean and overdrive channels."

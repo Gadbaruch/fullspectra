@@ -5629,3 +5629,20 @@ kacper-ozieblowski:
   about: Independent developer of an open-source polyrhythm metronome for the browser.
   checked: false
   source: https://ozieblowski.dev/
+
+tonegrid:
+  name: ToneGrid
+  site: https://www.tonegrid.net/
+  kind: indie
+  size: small
+  about: Team led by Christian Berlovan and Mickaël that makes the free ToneGrid guitar rig.
+  checked: false
+  source: https://www.tonegrid.net/
+
+instant-audio:
+  name: Instant Audio
+  site: https://unitedplugins.com/InstantAudio
+  kind: company
+  about: "A United Plugins brand built jointly by its FireSonic, JMG Sound and SounDevice Digital teams; makes the Quick channel strips, BassRift and Tetrasonic."
+  checked: false
+  source: https://unitedplugins.com/InstantAudio

@@ -15,3 +15,6 @@ For data/listings/cableguys-timeshaper.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (eventide-tricerachorus, eventide-instant-phaser-mk-ii, sinevibes-switch); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sync-audio-megamod); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 price confirmed from Cableguys' store data ($29 / €29), no longer assumed from € (agent loop)
+- 2026-12-14 demo FNdsl4q17Sk re-credited to Dan Worrall per YouTube oEmbed (was marked Cableguys, official) (agent loop)
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `instant-audio-tetrasonic`: still hold; `peers_checked` updated (agent loop).

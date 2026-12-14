@@ -1,0 +1,22 @@
+# DriveShaper 2: curator notes
+
+For data/listings/cableguys-driveshaper.md. Never shown on the site.
+
+## Pending keywords
+- dynamic → covered by `real-time`
+- multiband → not a Feel (feature)
+
+## Missing / to check
+- Prices: $39 / €39 read from Cableguys' own store data (product "DriveShaper 2"; the page payload lists both currencies); the rendered page shows €39. Both official, nothing converted.
+- The product page header says just "DriveShaper"; the store, the screenshots (driveshaper-2.png) and ShaperBox 3's module list call it DriveShaper 2. Exact DriveShaper 2 release month not checked (arrived with ShaperBox 3; PanShaper/TimeShaper listings give 2022).
+- first_release: KVR Audio news 23 Dec 2020 (DriveShaper for ShaperBox 2.3); Sound On Sound's news is dated Apr 2021.
+- Mentions are of version 1 (ShaperBox 2); no review of DriveShaper 2 found.
+- MusicTech review (Mar 2021) is from search results and Cableguys' page; musictech.com blocks fetch tools, so the review wasn't read directly.
+- Used by: Zedd is quoted on Cableguys' page, but only as excitement about the release and Cableguys plugins in general, not as use of DriveShaper, so not listed. The Chainsmokers, Richard Devine and Jordan Rudess appear as avatars without quotes. Hybrid Minds (MusicTech "Plug-ins I Actually Use") mention ShaperBox 2, not DriveShaper; page blocked, not read.
+- Demo FNdsl4q17Sk is Dan Worrall's "A Tour of ShaperBox 3" (embedded on Cableguys' DriveShaper page). Note: TimeShaper's listing credits the same id to "Cableguys (YouTube)" as official; oEmbed says the channel is Dan Worrall.
+- Reddit not checked.
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue). Queue name "DriveShaper 2"; Cableguys' store name is "DriveShaper 2" (a ShaperBox 3 module also sold alone), so it follows the PanShaper 4 / TimeShaper 3 precedent.
+- 2026-12-14 filed under Saturation & distortion: Cableguys calls it "the ultimate distortion toolkit", a distortion effect with 12 waveshaping styles.
+- 2026-12-14 differentiators written after reading all 64 live listings in effects/saturation-distortion (closest: fabfilter-saturn, ohm-force-ohmicide-s, minimal-audio-rift, output-thermal, izotope-trash, waves-multimod-rack, brainworx-bx-saturator). No peer's "the only…" claim is affected.

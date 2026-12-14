@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Based on a preamp pedal, with four modes and eight character switches."
   - text: "Parallel processing and mid/side routing built in."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Amp-like grit."

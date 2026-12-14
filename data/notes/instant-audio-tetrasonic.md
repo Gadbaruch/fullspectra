@@ -1,0 +1,18 @@
+# Tetrasonic: curator notes
+
+For data/listings/instant-audio-tetrasonic.md. Never shown on the site.
+
+## Pending keywords
+- harmoniser / doubler / octaver → suggest: none (functions, not Feels; covered in differentiators)
+
+## Missing / to check
+- USD list price: United Plugins' store showed only EUR (€79) from this session; the USD switch didn't change the price. $79 is from Rekkerd's launch news ("79 USD/EUR"); Sound On Sound's news gives $86 / £66 / €79. Recheck the store in USD.
+- Formats: the official page lists VST, VST3, AU, AAX and CLAP; Sound On Sound and Rekkerd mention no CLAP, and Plugin Boutique lists VST, VST3, AAX. CLAP taken from the developer page.
+- Shelf alternatives: the developer calls it a chorus that blurs the line with "a harmoniser and a creative multi-FX"; Plugin Boutique files it under Multi-Effect. Filed under Modulation by its headline ("Chorus, Finally Reinvented") and manual ("four-voice ensemble processor for chorus, doubling, octave layers and harmonies"). Effects › Pitch & vocal or Multi-FX would be the alternatives.
+- Used by: the product page shows endorsement quotes from Eddie Grey (LA composer) and Jimmy Deer (United Plugins artist pages); they don't say how or on what the plugin was used, so not recorded as "used by".
+- No reviews yet (released 7 Dec 2026). MusicRadar, MusicTech, Gearnews, KVR, BPB searched: nothing beyond SOS and Rekkerd. Reddit and independent YouTube demos: nothing found.
+- Instant Audio community: only United Plugins' channels found (YouTube, Facebook, X, KVR). No Discord or forum found.
+- Peer check: crql-uzu's differentiator "the only one in this category available as CLAP" no longer holds (Tetrasonic has CLAP).
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Sound on Sound news). Filed under Effects › Modulation: developer headline "Chorus, Finally Reinvented", the manual calls it a four-voice ensemble processor for chorus, doubling, octave layers and harmonies; harmonising and multi-FX are secondary roles (alternatives noted above). Differentiators checked against all 38 live Modulation listings (closest: arturia-efx-refract, minimal-audio-flex-chorus, native-instruments-choral, eventide-tricerachorus, native-instruments-flair). Facts from unitedplugins.com/Tetrasonic (product page, tooltips for requirements), /Tetrasonic/documentation, /InstantAudio, Plugin Boutique, Sound On Sound and Rekkerd news, YouTube oEmbed. Images: official product gallery images from unitedplugins.com. New developer entry instant-audio added to developers.yaml.

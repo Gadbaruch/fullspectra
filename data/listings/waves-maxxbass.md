@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Creates harmonics so bass is heard even on small speakers."
   - text: "Psychoacoustic, rather than boosting the low end itself."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Fuller bass perception."

@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the Revox PR99 MkII, a compact rack-mount stereo recorder Studer built in the 1980s, used in broadcast and location recording."
   - text: "Almost no low-end 'head bump', from the PR99's hybrid discrete and op-amp circuit with a very linear frequency response."
   - text: "Runs at 7.5 or 15 ips, picked with push buttons, and has no play LF EQ, unlike IK's 80, 24 and 440 models."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: vintage
     why: "Models a 1980s Revox/Studer stereo recorder."

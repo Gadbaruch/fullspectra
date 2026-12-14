@@ -8,8 +8,9 @@ platforms: [macOS, Windows]
 platforms_note: "Windows and macOS · VST2, VST3, AU and AAX · runs inside ShaperBox 3"
 formats: [VST3, AU, AAX]
 price_usd: 29
+price_eur: 29
 price_model: paid
-price_note: "€29 as a ShaperBox 3 module (USD assumed from €) · also in the ShaperBox bundles · free trial"
+price_note: "$29 / €29 as a ShaperBox 3 module (Cableguys store data, checked 14 Dec 2026) · also in the ShaperBox bundles · free trial"
 difficulty: intermediate
 difficulty_reason: "Draw pan curves per band; the envelope followers and triggers add options."
 first_release: "2016-03"

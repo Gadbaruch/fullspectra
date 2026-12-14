@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Five saturation styles modelled on studio hardware, with a tone control and mix knob."
   - text: "A Punish button for full distortion."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: staple
 risk_label: none

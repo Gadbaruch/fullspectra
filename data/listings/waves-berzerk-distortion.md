@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Ten original distortion shapes with feedback, dynamics and mid-side options."
   - text: "A 'Go Berzerk!' button randomises everything."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: gritty
     why: "Intense distortion."

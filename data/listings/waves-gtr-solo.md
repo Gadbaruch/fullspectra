@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A streamlined amp suite: 10 amps, 13 stomps and 10 cabinets."
   - text: "Made for simple direct-recording tone."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

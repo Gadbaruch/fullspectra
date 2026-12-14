@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "The Mäag EQ4's Air Band: a very high boost for openness on vocals and mixes."
   - text: "Five bands plus the Air Band, modelled on the hardware."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

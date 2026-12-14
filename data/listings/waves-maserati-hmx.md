@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A harmonic enhancer made for keyboards and pads."
   - text: "Tony Maserati's chain from records by John Legend and Jason Mraz."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Harmonic richness for keys."

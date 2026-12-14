@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Models Ampeg's own SVT-VR 300-watt tube bass amp with its 8x10 cabinet, made under the Ampeg name."
   - text: "A Brainworx rack adds a noise gate, power soak and other tools around the amp."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

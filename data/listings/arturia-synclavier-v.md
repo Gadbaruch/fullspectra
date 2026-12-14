@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Synclavier, combining additive synthesis, FM and sampling."
   - text: "Triples the original's sound generation."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: glassy
     why: "Bright, digital additive and FM tones."

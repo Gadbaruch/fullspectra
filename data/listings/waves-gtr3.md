@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "25 guitar amps, 7 bass amps, 29 cabs and 26 stompboxes."
   - text: "Originally co-developed with Paul Reed Smith."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

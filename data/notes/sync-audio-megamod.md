@@ -11,3 +11,4 @@ For data/listings/sync-audio-megamod.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Modulation: a modulation host for other plugins.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinevibes-drift`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) `instant-audio-tetrasonic`: still hold; `peers_checked` updated (agent loop).

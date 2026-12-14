@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Neve 1073 preamp and EQ together."
   - text: "Drive it for saturation, or use it for gentle colour."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 keywords:
   - k: warm
     why: "Arturia pitches it for warming up digital signals."

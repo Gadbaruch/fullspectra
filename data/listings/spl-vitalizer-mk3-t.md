@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A psychoacoustic program EQ that adds clarity, loudness and bass weight rather than cutting or boosting bands."
   - text: "Tube modelling, a stereo expander, LC-EQ and mid/side options."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-14
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -1,0 +1,17 @@
+# Loudener: curator notes
+
+For data/listings/techivation-loudener.md. Never shown on the site.
+
+## Pending keywords
+- thick / density → suggest: none (covered by the Loud–Thick differentiator)
+
+## Missing / to check
+- Brand new (launched 8 Dec 2026): no reviews, Reddit threads or independent demos found yet. Re-check mentions and demos in a few weeks.
+- Version number not stated on the product page.
+- The intro sale ends 25 Dec 2026 (Mix Online says through 25 Dec; Sound On Sound says until 26 Dec); list price $129 is what's stored.
+- No euro price published.
+- Used by: none found (Sound On Sound and general search; product too new).
+- Whether M-Loudener and AI-Loudener stay on sale alongside it isn't stated.
+
+## History
+- 2026-12-14 created and published by agent loop from queue (Sound on Sound news). Filed under Effects › Dynamics: Techivation calls it a "loudness enhancer" plug-in, the same shelf as loudness peers OneKnob Louder, MaxxVolume, INTENSITY 2 and the L-series maximizers. Differentiators checked against all 96 live effects/dynamics listings (closest: waves-oneknob-louder, waves-maxxvolume, zynaptiq-intensity, waves-l1/l2/l4-ultramaximizer, brainworx-bx-clipper, mastering-the-mix-limiter); no peer mentions a headroom-recovery mode or a zero-latency live mode. Facts from techivation.com/loudener (14 Dec 2026), Sound On Sound news (11 Dec 2026) and Mix Online (8 Dec 2026). Images from the official product page. Demo checked with YouTube oEmbed (Techivation channel).

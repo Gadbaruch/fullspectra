@@ -28,6 +28,7 @@ keywords:
     why: "A short set of sliders."
   - k: aggressive
     why: "Fifteen algorithms, many of them harsh."
+peers_checked: 2026-12-14
 industry_use: none found
 risk_label: none
 reality_confidence: high

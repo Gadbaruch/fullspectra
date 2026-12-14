@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six operators plus noise and filter operators in a free-routing matrix."
   - text: "Loads Yamaha DX patches; an Easy Edit page hides the maths."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-14
 keywords:
   - k: glassy
     why: "Bells, electric pianos and bright DX-style tones."
