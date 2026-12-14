@@ -16,6 +16,8 @@ sections:
         why: "An open-source DAW (the Basic installer is free) whose chord tools suggest progressions from a scale you pick."
       - tool: mixed-in-key-odesi
         why: "A standalone sketchpad that hands you chord progressions, bassline rhythms and drum patterns in your key, and finds the key of an acapella to write around. Exports MIDI to your DAW."
+      - tool: audiomodern-chordjam
+        why: "Every note you play comes out as a new chord from the scales and voicings you allow, and a robot sequencer writes progressions for you to keep or reroll. Drags out as MIDI."
       - tool: basic-pitch
         why: "Free. Sing or play a phrase into it and it writes the notes out as MIDI, chords and pitch bends included. Turns a voice memo into something you can build on."
   - heading: Sounds that fit

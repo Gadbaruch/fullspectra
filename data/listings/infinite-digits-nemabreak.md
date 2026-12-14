@@ -21,7 +21,7 @@ added: 2026-12-09
 differentiators:
   - text: "Stacks up to 12 kinds of operation (retrigger, tunnel, cloud, tape stop, bitcrush…) on each clip, in order, each with its own chance and step pattern."
   - text: "Operations stay separate from slices, so one chain can be swapped onto another sample, and renders can be captured back in and sliced again."
-  - text: "The only tool in this category with Linux builds (standalone and VST3)."
+  - text: "Runs on Linux as well as macOS and Windows (standalone and VST3)."
   - text: "The free edition has every feature but caps a project at three source files; the full licence is $19 one-time."
 peers_checked: 2026-12-14
 keywords:

@@ -21,3 +21,4 @@ For data/listings/output-arcade.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).
 - 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinai-audio-orthrus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).

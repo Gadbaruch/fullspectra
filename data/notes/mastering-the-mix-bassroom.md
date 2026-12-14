@@ -1,0 +1,23 @@
+# BASSROOM: curator notes
+
+For data/listings/mastering-the-mix-bassroom.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the Feels list)
+
+## Missing / to check
+- Free or paid: Bedroom Producers Blog (28 Oct 2026) reported a time-limited free giveaway via an email pop-up on the REFERENCE page; the article now says the offer has ended. The developer's product page (14 Dec 2026) shows it as a paid product (regular price £59, Christmas sale £29) with a free trial, so it is listed as paid.
+- Price: regular (compare-at) prices read from the developer's Shopify store for US ($76) and Germany (€72.95), and £59 on the UK page, 14 Dec 2026. Launch price was £49 (Gearnews, MusicRadar, June 2019). The sale price was not used.
+- Last update: the developer's changelog (Zendesk) is behind a bot check and was not read. A search summary of it gives 1.0.9 on 19 Dec 2023 and a later 1.1.0 (authorisation update, undated); KVR's marketplace page lists 1.1.4 with no date. `last_update` set to 2023-12 as the latest dated release; probably later.
+- First release: Shopify product created 4 May 2019; launch news on Gearnews and MusicRadar dated 5 June 2019. Set to 2019-06.
+- MusicTech review: the page blocks the research tools (403). Title and URL from search results; the "10/10 Excellence Award" is as quoted on the developer's page. Date not confirmed (likely 2019).
+- "Transparent" keyword rests on the developer's own claim (manual: filters with minimal phase and transient distortion); a KVR forum tester reported audible pre-ringing at high Q.
+- Used by: Scott Rosser read in Sound On Sound Inside Track (Sep 2022). Dirty South and Gary Noble are testimonials on the developer's product page (same practice as FASTER MASTER). Not counted as staple because only one use is independent. Searched SOS, MusicTech, MusicRadar, Attack, Gearnews, Rekkerd, BPB; Mix with the Masters, Pensado's Place, Equipboard and Tape Op not searched separately.
+- Reddit: blocked for the research tools; sentiment taken from KVR (one user review, one forum critique, via fetch and search summary) and developer-page customer reviews.
+- Classification alternative: Utilities > Mastering assistants (it suggests EQ moves from targets). Kept on EQ & filter because it is an EQ you set yourself; the targets are a guide.
+- VST2 and 32-bit builds were listed at launch (Gearnews 2019); the current requirements list only 64-bit VST3, AU and AAX.
+- Images: the presets and reference images are cropped from developer composites; the reference image keeps the developer's tutorial callouts.
+
+## History
+- 2026-12-14 created and published by agent loop from queue (scout). Filed under effects/eq-filter: the developer's page title calls it a "Low-End Mastering EQ Plugin" and the manual calls it "a final mix and mastering EQ"; five EQ bands you adjust yourself, with suggested targets.
+- 2026-12-14 differentiators checked against all 71 live listings on effects/eq-filter (closest: waves-curves-aq, fabfilter-pro-q EQ Match, unfiltered-audio-bass-mint, baby-audio-subculture). No peer "the only" / "one of two" claim is affected.

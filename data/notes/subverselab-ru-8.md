@@ -17,3 +17,4 @@ For data/listings/subverselab-ru-8.md. Never shown on the site.
 - 2026-12-13 differentiators re-checked against new shelf peers (acid-machine-2): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `drumhaus`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) splice-beatmaker: still hold; `peers_checked` updated (Claude, agent loop).

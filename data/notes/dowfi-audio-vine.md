@@ -16,3 +16,4 @@ For data/listings/dowfi-audio-vine.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Samplers: dowfi sells it as "One-shots and loops. One playable pool" and calls it a "randomized sampler".
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinai-audio-orthrus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).

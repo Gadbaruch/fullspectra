@@ -21,3 +21,4 @@ For data/listings/infinite-digits-nemabreak.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinai-audio-orthrus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: rewrote "the only tool in this category with Linux builds" (simplesf2 on this shelf also runs on Linux); `peers_checked` updated (Claude, agent loop).

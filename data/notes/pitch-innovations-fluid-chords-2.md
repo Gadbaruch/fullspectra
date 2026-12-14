@@ -14,3 +14,4 @@ For data/listings/pitch-innovations-fluid-chords-2.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer(s) koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `polyrhythm-3`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-chordjam: rewrote the chord-bending line (Chordjam also bends chords via MPE; Fluid Chords includes its own synth and sampler); `peers_checked` updated (Claude, agent loop).

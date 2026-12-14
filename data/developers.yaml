@@ -1575,7 +1575,8 @@ steinberg:
       - type: Discord
         status: none-found
       - type: Forum
-        status: none-found
+        status: official
+        url: https://forums.steinberg.net/
       - type: Subreddit
         status: none-found
     channels:

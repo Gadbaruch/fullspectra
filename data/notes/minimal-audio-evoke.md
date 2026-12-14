@@ -19,3 +19,4 @@ For data/listings/minimal-audio-evoke.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).
 - 2026-12-13 critic: price_note quoted a sale price (€64.50) as if current; now list price only ($129 per KVR/Plugin Boutique). Facts, image, Feels, category otherwise ok; minimal.audio blocks automated checks (403), so checked via KVR (Claude)
+- 2026-12-14 differentiators re-checked against new shelf peer(s) dreamtonics-vocoflex: still hold; `peers_checked` updated (Claude, agent loop).

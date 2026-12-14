@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "AI that does a job in your session: builds a mix chain, cleans a vocal, finds a sample, sings a demo."
 how_picked: "Each tool here uses AI or machine learning for a specific task inside a normal production workflow, and leaves the result for you to edit. Tools that generate whole songs are in our open AI models list."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Mixing helpers
     picks:
@@ -32,6 +32,8 @@ sections:
         why: "Version 7 adds amps modelled with NI's machine-learning Intelligent Circuit Modeling, in a rack that works on any sound. A free Player version has a smaller set."
   - heading: Instruments and assistants
     picks:
+      - tool: dreamtonics-vocoflex
+        why: "An AI model gives any vocal the timbre of a voice learned from a short recording, keeping the words and melody. Blend voices for backing vocals or new characters."
       - tool: dreamtonics-synthesizer-v-studio-2-pro
         why: "Type lyrics onto notes and AI voice models sing them, with control over pitch, timing and vibrato. For demo vocals without a singer. Voices are bought separately."
       - tool: apple-logic-pro

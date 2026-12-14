@@ -16,3 +16,4 @@ For data/listings/koding-nights-mugen.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) mpe-keys, oz-chord-player, tranczmeq-melody-explorer (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `polyrhythm-3`: still hold; `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-chordjam: still hold; `peers_checked` updated (Claude, agent loop).

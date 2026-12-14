@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Take a record, a loop or a sound from your phone and turn it into something new."
 how_picked: "Tools for each step of a flip: pulling parts out of a mix, chopping them onto pads, bending time and pitch, and giving the result old-sampler grit. Two are free."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Pull it apart
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "Finds the best parts of a song for you, syncs them to your tempo and key, and puts them on 32 pads."
       - tool: infinite-digits-nemabreak
         why: "Slice a loop, then stack retriggers, tape stops, reverses and bitcrush on each slice with their own odds and step patterns; capture the result and slice it again."
+      - tool: audiomodern-loopmix
+        why: "Load up to six loops and it cuts each into steps you can rearrange, reverse, repeat and repitch by hand or at random, then drag out as audio or MIDI."
       - tool: rxb-workstation
         why: "Place slice markers by hand, automatically or at equal divisions, commit the chops straight to its 16 pads and time-stretch or repitch them, all without touching the source file."
   - heading: Stretch and repitch

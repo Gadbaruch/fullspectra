@@ -24,3 +24,4 @@ For data/listings/izotope-nectar-5.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-altitude); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-klattsch, max-pollack-repitch, melodrumatic); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: image from izotope.com (Claude)
+- 2026-12-14 differentiators re-checked against new shelf peer(s) dreamtonics-vocoflex: still hold; `peers_checked` updated (Claude, agent loop).

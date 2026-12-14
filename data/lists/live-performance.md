@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Software built for the stage: loopers, plugin hosts that switch songs without gaps, decks, and the tech that keeps everyone in time."
 how_picked: "Each tool is designed to be played in front of people, not just to record: fast switching, set lists, controller and pedal control, or live sync between players."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Loop and launch
     picks:
@@ -24,8 +24,8 @@ sections:
         why: "A Windows host for live musicians with set lists, fast song switching and shared racks. There's a free Lite version."
       - tool: audio-modeling-camelot
         why: "Plugin host, set-list manager, score reader, backing-track player and MIDI router in one app, on Mac, Windows and iPad."
-      - tool: arctone-studio
-        why: "Layers the plugins you own into patches, with set lists and gapless patch changes for the stage."
+      - tool: steinberg-vst-live
+        why: "Each song in the set list holds its instruments, backing tracks, lyrics and chords, plus DMX lighting, video and camera cues, and a monitor mixer sends each player their own mix."
   - heading: Decks and live edits
     picks:
       - tool: native-instruments-traktor-pro

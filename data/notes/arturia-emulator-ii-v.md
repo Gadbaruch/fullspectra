@@ -21,3 +21,4 @@ For data/listings/arturia-emulator-ii-v.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-vine); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (komorra-mksamplestorm, simplesf2); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinai-audio-orthrus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).

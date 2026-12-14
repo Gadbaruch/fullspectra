@@ -10,3 +10,4 @@ For data/listings/crash-united-klattsch.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Pitch & vocal: a retro singing speech synth.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) dreamtonics-vocoflex: still hold; `peers_checked` updated (Claude, agent loop).

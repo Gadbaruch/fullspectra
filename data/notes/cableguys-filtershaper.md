@@ -17,3 +17,4 @@ For data/listings/cableguys-filtershaper.md. Never shown on the site.
 - 2026-12-14 created and published by agent loop from queue (Plugin Boutique catalogue). Queue name "FilterShaper XL"; current Cableguys name and store name is "FilterShaper XL" (v1.0.6), slug kept as cableguys-filtershaper per the Shaper slug style.
 - 2026-12-14 filed under EQ & filter: Cableguys calls it a dual filter plugin ("two powerful filters, multistage drive" and modulation); a creative modulated filter, like Volcano 3 and Filterverse on the same shelf.
 - 2026-12-14 differentiators written after reading all 70 live listings in effects/eq-filter (closest: fabfilter-volcano, polyverse-filterverse, uvi-shade, soundtoys-filterfreak, waves-metafilter, sinevibes-cluster, filterkasten). No peer's "the only…" claim is affected.
+- 2026-12-14 differentiators re-checked against new shelf peer(s) mastering-the-mix-bassroom: still hold; `peers_checked` updated (Claude, agent loop).

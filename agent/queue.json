@@ -4156,9 +4156,10 @@
     "https://www.soundonsound.com/news/steinberg-release-vst-live-pro-2"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: Steinberg pages blocked by robots/JavaScript-only"
+   "reason": "rechecked 9 Dec 2026: Steinberg pages blocked by robots/JavaScript-only",
+   "slug": "steinberg-vst-live"
   },
   {
    "name": "Bloom Drum Machine",
@@ -4337,9 +4338,10 @@
     "https://www.gearnews.com/audiomodern-loopmix-is-an-advanced-real-time-loop-plugin-for-any-genre/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: developer site returned 403"
+   "reason": "rechecked 9 Dec 2026: developer site returned 403",
+   "slug": "audiomodern-loopmix"
   },
   {
    "name": "Comprexxor",
@@ -4502,9 +4504,10 @@
     "https://www.gearnews.com/mastering-the-mix-bassroom-gets-your-bottom-end-in-shape/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "rechecked 9 Dec 2026: site rate-limited (429)",
+   "slug": "mastering-the-mix-bassroom"
   },
   {
    "name": "Vocoflex",
@@ -4517,9 +4520,10 @@
     "https://www.musicradar.com/news/dreamtonics-vocoflex"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: developer site returned 403"
+   "reason": "rechecked 9 Dec 2026: developer site returned 403",
+   "slug": "dreamtonics-vocoflex"
   },
   {
    "name": "Dawesome MYTH",
@@ -5565,8 +5569,9 @@
     "https://www.synthtopia.com/content/2021/05/29/audiomodern-intros-chordjam-realtime-compositional-assistant/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiomodern-chordjam"
   },
   {
    "name": "Phoscyon 2",
@@ -9725,9 +9730,10 @@
     "https://splice.com/sounds/beatmaker"
    ],
    "score": 12,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-11",
-   "reason": "14 Dec 2026: page read once, then Splice served a Cloudflare bot check, so no clean screenshot of the current UI (the only official images are 2016 blog GIFs); retry next run"
+   "reason": "14 Dec 2026: page read once, then Splice served a Cloudflare bot check, so no clean screenshot of the current UI (the only official images are 2016 blog GIFs); retry next run",
+   "slug": "splice-beatmaker"
   },
   {
    "name": "aQWERTYon",

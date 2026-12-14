@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v1 rewrite announced 6 Jan 2026 (built Nov–Dec 2025); latest GitHub commit 2 Nov 2026 (dependency update), live on 14 Dec 2026"
 added: 2026-12-14
+peers_checked: 2026-12-14
 keywords:
   - k: hardware-like
     why: "Laid out like a hardware drum machine, inspired by classic Roland boxes, with knobs, faders and a row of step pads."

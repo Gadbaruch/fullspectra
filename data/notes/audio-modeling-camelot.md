@@ -30,3 +30,4 @@ For data/listings/audio-modeling-camelot.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (rackliv-free); still hold, `vs` updated (Claude).
 - 2026-12-10 audit: keyword `live-performance` (not on the Feels list) → `live`, the shared Feel with the same meaning (mechanical)
 - 2026-12-10 differentiators re-checked against new shelf peer `audiobus` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
