@@ -12,7 +12,7 @@ import { href } from '../lib/taxonomy';
 import { getListings, under, byKnown } from '../lib/listings';
 import { getGuides, learnHref, type Guide } from '../lib/guides';
 import { nodeColor } from '../lib/node-color';
-import ShelfIcon from './ShelfIcon.astro';
+import GuideIcon from './GuideIcon.astro';
 interface Props { ctx: Resolved; guide: Guide }
 const { ctx, guide } = Astro.props;
 const { category: c, shelf: s, sub: x } = ctx;
@@ -72,7 +72,7 @@ const jsonLd = {
   <PageHead ctx={ctx} title={name} crumbsOnly />
   <div class="guide" style={`--acc:${nodeColor(c, s, x)}`}>
     <header class="hero">
-      <div class="kick mono"><span class="g-ico" aria-hidden="true"><ShelfIcon k={c.key} slug={(x ?? s)!.slug} size={18} /></span>BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
+      <div class="kick mono"><span class="g-ico" aria-hidden="true"><GuideIcon size={20} color={nodeColor(c, s, x)} /></span>BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
       <h1>{g.title}</h1>
       <p class="lede">{g.summary}</p>
       <div class="cta">

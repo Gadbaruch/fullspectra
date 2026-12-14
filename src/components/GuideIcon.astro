@@ -1,0 +1,7 @@
+---
+// The sign for "learn": an academy hat, drawn like the category icons (LineIcon), in the shelf's colour.
+import LineIcon from './LineIcon.astro';
+interface Props { size?: number; color: string }
+const { size = 20, color } = Astro.props;
+---
+<LineIcon bold="M10 3.5 L19 8 L10 12.5 L1 8 Z" thin="M5 10 V14.3 C7.5 16.4, 12.5 16.4, 15 14.3 V10 M17 9 V14.5 M16.2 16.5 L17 14.5 L17.8 16.5" size={size} color={color} />

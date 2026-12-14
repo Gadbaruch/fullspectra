@@ -1,18 +1,25 @@
 ---
 import type { CatKey } from '../lib/taxonomy';
+import LineIcon from './LineIcon.astro';
 interface Props { k: CatKey; size?: number; color?: string }
 const { k, size = 20 } = Astro.props;
 const C = { ws: '#6FD3FF', in: '#B79CFF', fx: '#FF8FC0', ut: '#8EEBCB', ty: '#F2E28A', co: '#FFB98F' }[k];
 const col = Astro.props.color ?? C;
-// Drawn in currentColor; the hue goes in --a so light mode can darken it (base.css).
+// [bold line that says what it is, hairline details], on a 20 × 20 grid.
+const ICON: Record<CatKey, [string, string]> = {
+  // Workstations: a window with clips on lanes
+  ws: ['M4 4 H16 A2 2 0 0 1 18 6 V14 A2 2 0 0 1 16 16 H4 A2 2 0 0 1 2 14 V6 A2 2 0 0 1 4 4 Z M5 6.35 H10 M9.5 13.65 H15', 'M2 8.7 H18 M2 11.3 H18 M12.5 6.35 H15 M5 10 H7.5'],
+  // Instruments: keys
+  in: ['M6 4 V10 M10 4 V10 M14 4 V10', 'M2 4 H18 V16 H2 Z M6 10 V16 M10 10 V16 M14 10 V16'],
+  // Effects: a knob in its scale
+  fx: ['M10 6.5 A4.5 4.5 0 1 1 9.99 6.5 Z M10 11 L12.6 8.4', 'M3.4 16.6 A9 9 0 1 1 16.6 16.6'],
+  // Utilities: a level meter
+  ut: ['M5 17 V9 M10 17 V4.5 M15 17 V12', 'M2.5 17.5 H17.5 M3.8 7 H6.2 M8.8 2.5 H11.2 M13.8 10 H16.2'],
+  // Toys: a spinning top
+  ty: ['M3.5 9 C6 6.6, 14 6.6, 16.5 9 L10 17 Z', 'M10 2.5 V7.2 M7 19 H13 M1.8 11.5 C1.4 10.5, 1.4 9.5, 1.8 8.5 M18.2 11.5 C18.6 10.5, 18.6 9.5, 18.2 8.5'],
+  // Code: a patch cable between two jacks
+  co: ['M4 13 C4 5.5, 16 14.5, 16 7', 'M2 15 A2 2 0 1 0 6 15 A2 2 0 1 0 2 15 Z M14 5 A2 2 0 1 0 18 5 A2 2 0 1 0 14 5 Z'],
+};
+const [bold, thin] = ICON[k];
 ---
-<svg width={size} height={size} viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style={`--a:${col}`}>
-  {k === 'ws' && <Fragment><rect x="2" y="3" width="16" height="14" rx="2.5" /><path d="M2 8 H18 M2 12.5 H18 M8 3 V17" /><rect x="10" y="4.5" width="5" height="2.5" rx="1" fill="currentColor" stroke="none" /><rect x="4" y="9.3" width="3" height="2.2" rx="1" fill="currentColor" stroke="none" /></Fragment>}
-  {k === 'in' && <Fragment><rect x="2" y="9" width="16" height="9" rx="2" /><path d="M6 9 V14 M10 9 V14 M14 9 V14" /><path d="M2 5 C4 1.5, 6 1.5, 8 5 S12 8.5, 14 5 S17 2, 18 3.5" /></Fragment>}
-  {k === 'fx' && <Fragment><circle cx="10" cy="11" r="5.5" /><path d="M10 11 L13 7.8" /><path d="M3.2 16.5 A8.5 8.5 0 1 1 16.8 16.5" /></Fragment>}
-  {/* Utilities: a wrench */}
-  {k === 'ut' && <path d="M11.37 10.47 L5.12 16.72 A1.3 1.3 0 0 1 3.28 14.88 L9.53 8.63 A4.5 4.5 0 0 1 15.44 2.44 L13.15 4.73 L15.27 6.85 L17.56 4.56 A4.5 4.5 0 0 1 11.37 10.47 Z" />}
-  {k === 'co' && <Fragment><path d="M7 5 L2.5 10 L7 15 M13 5 L17.5 10 L13 15" /><path d="M11.2 3.5 L8.8 16.5" /></Fragment>}
-  {/* Toys: a spinning top */}
-  {k === 'ty' && <Fragment><path d="M10 2.2 V5.6" /><path d="M3.4 9.4 C5 6.2, 15 6.2, 16.6 9.4 L10.9 16.6 Q10 17.7 9.1 16.6 Z" /><path d="M5.3 11.8 C8.2 13, 11.8 13, 14.7 11.8" /><path d="M4.2 18.6 H6.6 M13.4 18.6 H15.8" /></Fragment>}
-</svg>
+<LineIcon bold={bold} thin={thin} size={size} color={col} />

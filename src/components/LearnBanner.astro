@@ -5,7 +5,7 @@ import type { Guide } from '../lib/guides';
 import { learnHref } from '../lib/guides';
 import type { Resolved } from '../lib/taxonomy';
 import { nodeColor } from '../lib/node-color';
-import ShelfIcon from './ShelfIcon.astro';
+import GuideIcon from './GuideIcon.astro';
 interface Props { guide: Guide; ctx: Resolved }
 const { guide, ctx } = Astro.props;
 const { category: c, shelf: s, sub: x } = ctx;
@@ -15,7 +15,7 @@ const g = guide.data;
 const extras = [g.demos.length ? `${g.demos.length === 1 ? 'A sound' : 'Sounds'} to play` : null, 'diagrams', g.famous.length ? 'famous songs' : null].filter(Boolean) as string[];
 ---
 <a class="learn" href={learnHref(g.path)} style={`--acc:${accent}`}>
-  <span class="ico" aria-hidden="true"><ShelfIcon k={c.key} slug={(x ?? s)!.slug} size={30} /></span>
+  <span class="ico" aria-hidden="true"><GuideIcon size={32} color={accent} /></span>
   <span class="txt">
     <span class="kick mono">NEW HERE? · LEARN · {g.read_min} MIN READ</span>
     <span class="ttl">{name}, explained from zero</span>
@@ -37,7 +37,7 @@ const extras = [g.demos.length ? `${g.demos.length === 1 ? 'A sound' : 'Sounds'}
   .learn::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--acc); }
   .learn:hover { box-shadow: inset 0 0 0 1px var(--acc), var(--shadow-card-hover); transform: translateY(-1px); }
   .learn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
-  /* The category's own icon on a tile in its own colour (nodeColor). No animation. */
+  /* The guide sign (an academy hat) on a tile in the shelf's colour (nodeColor); it turns when the banner is hovered. */
   .ico { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; color: var(--acc);
     background: color-mix(in srgb, var(--acc) 14%, var(--p1)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 40%, transparent); }
   html[data-theme='light'] .ico { color: color-mix(in oklab, var(--acc) 55%, #000); }
@@ -53,7 +53,7 @@ const extras = [g.demos.length ? `${g.demos.length === 1 ? 'A sound' : 'Sounds'}
   @media (max-width: 720px) {
     .learn { flex-wrap: wrap; gap: 10px 14px; padding: 14px 16px; margin-top: -10px; }
     .ico { width: 44px; height: 44px; border-radius: 12px; }
-    .ico :global(svg) { width: 24px; height: 24px; }
+    .ico :global(.li) { transform: scale(.78); }
     .ttl { font-size: 18px; }
     .go { width: 100%; justify-content: center; height: 38px; }
   }

@@ -73,3 +73,23 @@ html[data-theme='light'] [style*="--c:"] { color: color-mix(in oklab, var(--c) 5
 
 /* Kind labels coloured by --k (tool rows, list picks, kit): darken in light mode like --a. */
 html[data-theme='light'] :is(.row-kind, .pick-kind, .kt-kind) { color: color-mix(in oklab, var(--k) 45%, #000); }
+
+/* Line icons (LineIcon.astro): a small 3D wire object. Three copies of the icon stacked in depth,
+   tilted a little; the link around it turns it on hover and a bright point runs along the bold line. */
+.li { display: inline-block; flex: none; width: var(--s); height: var(--s); perspective: calc(var(--s) * 3); vertical-align: middle; }
+.li-obj { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(14deg) rotateY(-20deg); }
+.li-l { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.li-l1 { opacity: .38; transform: translateZ(calc(var(--s) * -.1)); }
+.li-l2 { opacity: .16; transform: translateZ(calc(var(--s) * -.2)); }
+.li-beam path { stroke: #fff; stroke-dasharray: 8 92; stroke-dashoffset: 100; opacity: 0; }
+:is(a, button, summary, .li-host):hover .li-obj { animation: li-sway 5s ease-in-out infinite; }
+:is(a, button, summary, .li-host):hover .li-l1 { transform: translateZ(calc(var(--s) * -.18)); }
+:is(a, button, summary, .li-host):hover .li-l2 { transform: translateZ(calc(var(--s) * -.36)); }
+:is(a, button, summary, .li-host):hover .li-beam path { opacity: .85; animation: li-beam 2.6s linear infinite; }
+html[data-theme='light'] .li-beam path { stroke: #F7F5F0; }
+@keyframes li-sway { 0%, 100% { transform: rotateX(14deg) rotateY(-20deg); } 50% { transform: rotateX(-12deg) rotateY(28deg); } }
+@keyframes li-beam { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  :is(a, button, summary, .li-host):hover .li-obj, :is(a, button, summary, .li-host):hover .li-beam path { animation: none; }
+  :is(a, button, summary, .li-host):hover .li-beam path { opacity: 0; }
+}
