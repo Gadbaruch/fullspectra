@@ -12,3 +12,4 @@ For data/listings/klevgrand-speldosa.md. Never shown on the site.
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Percussion: a sampled music box.
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers `ample-percussion-cloudrum`, `eastwest-hollywood-fantasy-percussion`, `eastwest-stormdrum-3`, `orchestral-tools-berlin-percussion` and the rest of the shelf (khosso, Tom Holkenborg percussion, Gentle Vibes, VSL): still hold, `vs` updated (Claude).
+- 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.

@@ -1,0 +1,15 @@
+# Jura: curator notes
+
+For data/listings/air-music-technology-jura.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- List price $149.99 from launch coverage (Rekkerd/Plugin Boutique, May 2023); Native Instruments' store shows $149 regular. AIR's own page hid the price during its Dec 2026 sale.
+- Last update / current version not shown on AIR's page; check KVR or the AIR changelog.
+- Used by: AIR's page quotes testimonials from Rik Simpson (Coldplay producer), Jonas Westling and Pete Boxsta Martin; not added (testimonials as a source are an open question for Gad, same as Iona/DCO-106). No independent source found (SOS, MusicTech, Equipboard searched).
+- Polyphony and Unison/Chord voice modes are mentioned in launch coverage but not on AIR's current page.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Analog-style: AIR describes it as the authentic sound of the 1982 synth (Juno-60 per press).

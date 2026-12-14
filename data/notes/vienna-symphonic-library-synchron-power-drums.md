@@ -18,3 +18,4 @@ For data/listings/vienna-symphonic-library-synchron-power-drums.md. Never shown 
 - 2026-12-09 differentiators re-checked against new shelf peers (bfd-player) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `getgood-drums-modern-and-massive-2` (batch 15B): still hold, peer added to `vs` (Claude).
 - 2026-12-14 checked against new shelf peers (bogren-digital-eloy-drums): differentiators still hold, no change.
+- 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.

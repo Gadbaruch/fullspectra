@@ -20,7 +20,7 @@ last_update: "2024-08"
 last_update_note: "Stable 1.3.4 (GitHub, 11 Aug 2024); nightly builds continue (latest seen 29 Nov 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "Free and open source, and the only instrument in this category that runs on Linux."
+  - text: "Free and open source, with Linux packages (deb, RPM, OBS) alongside Mac and Windows."
   - text: "Two layers of three oscillators from 12 types, with MPE, microtuning and OSC built in."
   - text: "Ships with 2,800+ patches; also CLAP and LV2."
 peers_checked: 2026-12-14

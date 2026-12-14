@@ -10,3 +10,4 @@ For data/listings/ample-sound-china-traditional-percussion.md. Never shown on th
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Percussion: sampled Chinese percussion.
+- 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.

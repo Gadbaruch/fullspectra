@@ -1,0 +1,14 @@
+# SR-88: curator notes
+
+For data/listings/audiothing-sr-88.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price $29 from KVR's product page (search result, not read in full) and 2016 launch coverage ($29 regular); AudioThing's page hid prices during its holiday sale. Confirm.
+- Used by: Equipboard reportedly lists Neil Arthur (Blancmange) with a quote about the plugin; not read this run. Read https://equipboard.com/items/audiothing-sr-88 and its cited primary source before adding.
+- Shelf: Drum kits (fixed sampled kit, ready to play); AudioThing's Latin Percussion sits in Drum synths.
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Drum kits: AudioThing calls it a sample-based plugin emulation of an 80s analog drum machine.

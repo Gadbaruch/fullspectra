@@ -22,3 +22,4 @@ For data/listings/crux-synth-sampler.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/hybrid: developer calls it "a multi-engine polyphonic synthesiser" whose six engines include a 512-zone MultiSampler with SFZ/SF2 import and a recorder that maps takes into sampler programs; no general Synths shelf exists, and comparable multi-engine synth-samplers (Pigments, Phase Plant, Falcon) are in Hybrid.
+- 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.

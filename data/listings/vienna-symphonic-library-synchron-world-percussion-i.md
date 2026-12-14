@@ -23,6 +23,7 @@ differentiators:
   - text: "Covers three regional ensembles rather than an orchestral section: West Africa (djembes, sabar, talking drums), the Middle East (daf, darabuka, tombak) and Brazil (surdos, cuíca, pandeiro)."
   - text: "Over 500 MIDI loops of traditional grooves played by Ibou Ba, Hamidreza Ojaghi and Luis Ribeiro, per instrument and for whole ensembles set up as Vienna Ensemble projects."
   - text: "Its Standard Library is a 3 GB download with three close-mic options (condenser, tube, dynamic); the room and surround mics come only with the Full Library."
+peers_checked: 2026-12-14
 keywords:
   - k: realistic
     why: "Hand-played instruments recorded with several strokes, rolls and velocity crossfades on Synchron Stage Vienna."

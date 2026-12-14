@@ -5604,8 +5604,9 @@
     "https://www.musicradar.com/news/air-music-jura-juno-synth-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "air-music-technology-jura"
   },
   {
    "name": "DCO-106",
@@ -5708,8 +5709,9 @@
     "https://www.synthtopia.com/content/2021/06/16/imaginando-intros-midi-controllable-vs-visual-synthesizer/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "makes visuals, not sound (VJ / visual synthesizer), not music software (same call as Maxwell) (14 Dec 2026)"
   },
   {
    "name": "Bassynth",
@@ -5722,8 +5724,9 @@
     "https://www.synthtopia.com/content/2019/09/04/wave-alchemy-introduces-bassynth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "Kontakt Player library (single-host add-on), out of scope (14 Dec 2026)"
   },
   {
    "name": "TAL-NoiseMaker",
@@ -5750,8 +5753,9 @@
     "https://www.gearnews.com/audio-damage-continua-is-a-luscious-morphing-virtual-analog-polysynth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audio-damage-continua"
   },
   {
    "name": "Attracktive",
@@ -5764,8 +5768,9 @@
     "https://bedroomproducersblog.com/2023/09/01/tracktion-attracktive/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "tracktion-attracktive"
   },
   {
    "name": "Skaka",
@@ -5778,8 +5783,9 @@
     "https://www.gearnews.com/klevgrand-skaka-shaker-percussion-instrument-with-intelligent-grooves/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-skaka"
   },
   {
    "name": "Oberheim DMX",
@@ -5792,8 +5798,9 @@
     "https://www.soundonsound.com/news/gforce-unveil-oberheim-dmx"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "gforce-oberheim-dmx"
   },
   {
    "name": "SR-88",
@@ -5806,8 +5813,9 @@
     "https://www.synthtopia.com/content/2016/06/15/audiothing-turns-80s-sound-master-memory-rhythm-sr-88-drum-machine-into-a-plugin/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiothing-sr-88"
   },
   {
    "name": "Heartbeat",

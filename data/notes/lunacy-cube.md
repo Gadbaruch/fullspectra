@@ -22,3 +22,4 @@ For data/listings/lunacy-cube.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (nakst-apricot); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-14 differentiators re-checked against new shelf peer `roland-zenology-pro`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.

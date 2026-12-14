@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-09
+updated: 2026-12-14
 sections:
   - heading: Sample and chop
     picks:
@@ -36,6 +36,8 @@ sections:
         why: "An 808-inspired drum machine for €9: a kick that stretches into a long boom, drive on every voice."
       - tool: xln-audio-db-30-drum-butter
         why: "A drum multi-effect whose Boom module adds a pitched low-end layer, next to compression, saturation and space, all scaled by one Magnitude slider."
+      - tool: gforce-oberheim-dmx
+        why: "The official recreation of the 1981 Oberheim DMX, the drum machine heard across early hip hop and electro, with MIDI files of classic patterns."
   - heading: Where it comes together
     picks:
       - tool: image-line-fl-studio

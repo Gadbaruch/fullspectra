@@ -15,3 +15,4 @@ For data/listings/orchestral-tools-berlin-percussion.md. Never shown on the site
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Percussion (orchestral percussion): Orchestral Tools describes "a full set of pitched and unpitched orchestral percussion", "sampled in situ for a balanced, natural sound out of the box" and "a true, authentic, and immediate representation of your composition". Facts from orchestraltools.com/berlin-percussion (incl. its product data: €399), YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.

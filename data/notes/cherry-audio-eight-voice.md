@@ -12,3 +12,4 @@ For data/listings/cherry-audio-eight-voice.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style: emulation of the Oberheim Eight Voice analog polysynth.
+- 2026-12-14 peers checked against new tools in this category (Jura, Continua): no claim broken.

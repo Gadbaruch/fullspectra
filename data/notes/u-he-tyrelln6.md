@@ -46,3 +46,4 @@ For data/listings/u-he-tyrelln6.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `websid`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `gforce-minimonsta2`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dco-106`, `cherry-audio-eight-voice`, `cherry-audio-lowdown`, `gforce-vsm-iv`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-14 peers checked against new tools in this category (Jura, Continua): no claim broken.

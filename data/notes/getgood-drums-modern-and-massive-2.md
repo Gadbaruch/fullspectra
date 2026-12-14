@@ -15,3 +15,4 @@ For data/listings/getgood-drums-modern-and-massive-2.md. Never shown on the site
 ## History
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Instruments › Drums & percussion › Drum kits: GGD calls it "an all-new virtual instrument" for "Rock And Metal Drum Production" with a full sampled kit, mixer and grooves. Facts from ggd.co (product page, requirements), search results (GearGods) and YouTube oEmbed.
 - 2026-12-14 checked against new shelf peers (bogren-digital-eloy-drums): differentiators still hold, no change.
+- 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.

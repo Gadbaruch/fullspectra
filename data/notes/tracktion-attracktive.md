@@ -1,0 +1,15 @@
+# Attracktive: curator notes
+
+For data/listings/tracktion-attracktive.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats and Linux from launch coverage (Synthtopia, BPB, Sep 2023); Tracktion's page says "cross-platform" without a format list. Confirm current formats and OS minimums.
+- Shelf: filed in Hybrid beside BioTek 3 (same engine, sample + synthesis packs); Plugin Boutique files it under Samplers. A sound-pack player could also sit in Sample-based › Samplers.
+- Scope: in scope as a standalone free plugin usable in any host; its packs are add-ons and aren't listed.
+- Used by: none found (Equipboard page exists, no artist entries seen in search).
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Hybrid: Tracktion calls it a free, cross-platform player for its sound packs, built on BioTek.

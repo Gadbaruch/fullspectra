@@ -22,3 +22,4 @@ For data/listings/eastwest-hollywood-fantasy-percussion.md. Never shown on the s
 - 2026-12-09 differentiators re-checked against new shelf peers (klevgrand-speldosa) after merging main; still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (orchestral-tools-khosso); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
+- 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.

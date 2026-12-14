@@ -1,0 +1,13 @@
+# Continua: curator notes
+
+For data/listings/audio-damage-continua.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reviews (2020) mention a chorus and delay alongside the reverb and 5 or 8 drive algorithms; the current product page doesn't list the effects. Check the manual.
+- Used by: none found (SOS, MusicTech, Equipboard searched).
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Analog-style: Audio Damage calls it a virtual analog synthesizer.

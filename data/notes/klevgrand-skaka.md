@@ -1,0 +1,16 @@
+# Skaka: curator notes
+
+For data/listings/klevgrand-skaka.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Images are App Store screenshots (official store, iPad version): klevgrand.com loads its product images by script and no image URL was reachable from the page. Swap for a desktop screenshot from klevgrand.com when reachable.
+- Desktop formats: page says "AU VST AAX"; VST3 assumed from the VST label (Klevgrand ships VST3). Confirm; also whether the desktop has a standalone app (formats list Standalone for the iPad app).
+- iPad price $4.99 may be a sale; launch iPad price was $9.99 intro (2020 coverage).
+- Shelf: filed in Real instruments › Percussion (hand percussion, "as played by a human being"); could also sit in Drums & percussion.
+- Used by: none found (SOS, MusicTech, Equipboard searched).
+
+## History
+- 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Real instruments › Percussion: Klevgrand says it creates shaker patterns "as played by a human being".
