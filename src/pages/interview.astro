@@ -6,7 +6,7 @@ import PageHead from '../components/PageHead.astro';
 import { FLAG_ENDPOINT, TURNSTILE_SITEKEY } from '../config';
 const endpoint = FLAG_ENDPOINT && TURNSTILE_SITEKEY ? `${FLAG_ENDPOINT.replace(/\/$/, '')}/interview` : undefined;
 ---
-<Base title="Help shape Fullspectra" description="A 5–10 minute chat about how you find music software. It helps us match producers with the right tools." noindex>
+<Base kitPopup={false} title="Help shape Fullspectra" description="A 5–10 minute chat about how you find music software. It helps us match producers with the right tools." noindex>
   <PageHead title="Help shape Fullspectra" intro="A 5–10 minute chat about how you find and choose music software. An AI interviewer asks the questions, one at a time. Stop whenever you like." />
   {endpoint ? (
     <div class="iv" id="iv" data-endpoint={endpoint} data-sitekey={TURNSTILE_SITEKEY}>

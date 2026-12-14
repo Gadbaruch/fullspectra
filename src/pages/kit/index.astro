@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import KitFlow from '../../components/KitFlow.astro';
 ---
-<Base title="Find my next tool" description="Four quick taps about what you make, your level, what you're after and your budget, and Fullspectra puts together a small kit of music tools for you.">
+<Base kitPopup={false} title="Find my next tool" description="Four quick taps about what you make, your level, what you're after and your budget, and Fullspectra puts together a small kit of music tools for you.">
   <div id="kit-ask">
     <PageHead title="Find my next tool" intro="Four quick taps about how you make music, and we'll put together a small kit: free tools to get today, ones worth paying for, and one wildcard." />
     <div class="kit-ask-box"><KitFlow mode="page" /></div>

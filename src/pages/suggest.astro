@@ -4,7 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import { WEB3FORMS_KEY } from '../config';
 const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a browser toy, a library or a model. Curators review every suggestion; we only list tools we can link to at the developer or an official store.';
 ---
-<Base title="Suggest a tool" description={intro}>
+<Base kitPopup={false} title="Suggest a tool" description={intro}>
   <PageHead title="Suggest a tool" intro={intro} />
   <form class="suggest" action={WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined} method="post" data-suggest>
     {WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}

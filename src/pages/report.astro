@@ -12,7 +12,7 @@ const kinds = [
   ['other', 'Something else'],
 ];
 ---
-<Base title="Report a problem" description={intro}>
+<Base kitPopup={false} title="Report a problem" description={intro}>
   <PageHead title="Report a problem" intro={intro} />
   <form class="report" action={action} method="post" data-report>
     {!FLAG_ENDPOINT && WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}

@@ -4,7 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import { KIT_FORM_ID, WEB3FORMS_KEY, FLAG_ENDPOINT, POSTHOG_KEY } from '../config';
 const updated = '11 December 2026';
 ---
-<Base title="Privacy" description="What Fullspectra collects (very little), why, and how to reach us.">
+<Base kitPopup={false} title="Privacy" description="What Fullspectra collects (very little), why, and how to reach us.">
   <PageHead title="Privacy" intro={`Fullspectra is a guide to music software. You don't need an account and we don't sell anything, so we collect very little. Last updated ${updated}.`} />
   <div class="doc">
     <h2>The short version</h2>

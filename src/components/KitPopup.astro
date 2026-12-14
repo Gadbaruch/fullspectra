@@ -1,15 +1,20 @@
 ---
-// The home page's invitation to "Find my next tool": a big centred window (a bottom sheet on phones)
-// that opens a few seconds after arrival, once per browser (`fs-kit-seen`). "Let's go" turns it into
+// The invitation to "Find my next tool": a big centred window (a bottom sheet on phones) that opens a
+// few seconds after a visitor's first page, whichever page that is (it's in Base.astro; pages opt out
+// with `kitPopup={false}`), once per browser (`fs-kit-seen`). Until 14 Dec 2026 it was on the home page only. "Let's go" turns it into
 // the four questions in place; "Just browsing", ×, Esc or a click outside closes it.
 // Its headline is an A/B test (src/lib/experiments.ts). `?kit=1` shows it again, for checking.
 import KitFlow from './KitFlow.astro';
 import { EXPERIMENTS } from '../lib/experiments';
-interface Props { thumbs: string[] }
-const { thumbs } = Astro.props;
+import { categories } from '../lib/taxonomy';
+import { getListings, under } from '../lib/listings';
+// The picture mosaic: two well-known tools each from workstations, instruments and effects.
+const all = await getListings();
+const thumbs = categories.filter((c) => ['workstations', 'instruments', 'effects'].includes(c.slug))
+  .flatMap((c) => under(all, c).filter((i) => i.data.images[0]).slice(0, 2).map((i) => i.data.images[0].src)).slice(0, 6);
 const exp = EXPERIMENTS['kit-popup'];
 ---
-<dialog class="kit-dlg" id="kit-dlg" aria-labelledby="kit-intro-t" data-variants={JSON.stringify(exp.variants)} data-winner={exp.winner ?? ''}>
+<dialog class="kit-dlg" id="kit-dlg" data-pagefind-ignore aria-labelledby="kit-intro-t" data-variants={JSON.stringify(exp.variants)} data-winner={exp.winner ?? ''}>
   <div class="kit-intro" id="kit-intro">
     <button type="button" class="kit-x" data-intro-close aria-label="Close">×</button>
     <div class="kit-mosaic" aria-hidden="true">{thumbs.map((src, i) => <img data-src={src} alt="" style={`--i:${i}`} />)}</div>
@@ -40,7 +45,7 @@ const exp = EXPERIMENTS['kit-popup'];
   if (force || (!busy && !store('fs-kit-seen') && !store('fs-kit'))) {
     const variants = JSON.parse(dlg.dataset.variants!) as Record<string, { title: string; sub: string }>;
     const v = dlg.dataset.winner || pick(Object.keys(variants));
-    const ctx = { exp: 'kit-popup', v, from: 'popup' };
+    const ctx = { exp: 'kit-popup', v, from: 'popup', page: location.pathname };
     flow.dataset.exp = 'kit-popup';
     flow.dataset.v = v;
     document.getElementById('kit-intro-t')!.textContent = variants[v].title;
