@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
 how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Record and arrange
     picks:
@@ -18,6 +18,8 @@ sections:
         why: "A minimal, distraction-free piano roll with tools for reworking melodies and chords, arpeggiators and microtonal tunings. Also runs on iOS and Android."
       - tool: stochas
         why: "A step sequencer where every note has a probability: whether, when and how loud it plays. Four layers for polyrhythms, sending MIDI to any instrument."
+      - tool: musescore-studio
+        why: "Sheet music on a virtual page: enter notes by mouse, keyboard or MIDI, play them back through a mixer, then print or export to MusicXML, MIDI and PDF."
   - heading: Instruments
     picks:
       - tool: surge-xt
@@ -32,8 +34,6 @@ sections:
         why: "41 modelled pianos, harpsichords and harps with no samples."
   - heading: Effects
     picks:
-      - tool: surge-xt-effects
-        why: "Surge XT's effects as their own plugin, one per instance on any audio track: delays, reverbs, distortion, EQs, modulation and a tape model."
       - tool: paulxstretch
         why: "Extreme time-stretching: a few seconds of sound become hours of slow drift, then a chain of spectral stages reshapes it. For drones, pads and long textures."
       - tool: chow-tape-model

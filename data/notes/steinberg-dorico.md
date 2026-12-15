@@ -1,0 +1,15 @@
+# Dorico: curator notes
+
+For data/listings/steinberg-dorico.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No Notation & scoring category exists yet; filed next to Crescendo, the other notation editor. Move all of them if one is added.
+- Black Friday-style "Save up to 50%" banner on steinberg.net; the prices used are the ones labelled Full version. US dollar prices not seen.
+- First release October 2016 is from Wikipedia.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under New & experimental because Crescendo, the notation editor already listed, sits there.

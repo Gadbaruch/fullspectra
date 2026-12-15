@@ -1,0 +1,15 @@
+# KITE Sampler: curator notes
+
+For data/listings/solid-grid-systems-kite.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No independent coverage found yet.
+- First release is the App Store date (6 May 2026); desktop and Android dates not found.
+- feedback.kitesampler.com is a feedback board rather than a user forum.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers next to TAIL, by the same maker.

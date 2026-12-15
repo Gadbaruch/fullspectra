@@ -13,3 +13,4 @@ For data/listings/photosounder.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Audio editors: the site title is "Image-sound editor & synthesizer" and Steam calls it "a spectral audio editor and synthesizer". Facts from photosounder.com, its changelog, the Steam API and YouTube oEmbed.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).

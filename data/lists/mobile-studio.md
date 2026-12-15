@@ -3,8 +3,8 @@ title: "Studio on an iPad or phone"
 status: approved
 group: tech
 premise: "Record, sample, sequence and mix on the device in your pocket, with real DAWs, hosts and plugins."
-how_picked: "Tools that run natively on iPad or phone and go beyond toys: multitrack recording, plugin hosting, sampling and mixing. Four of them also run on Android."
-updated: 2026-12-09
+how_picked: "Tools that run natively on iPad or phone and go beyond toys: multitrack recording, plugin hosting, sampling and mixing. Five of them also run on Android."
+updated: 2026-12-15
 sections:
   - heading: Record and arrange
     picks:
@@ -28,8 +28,8 @@ sections:
         why: "Generates and sequences drum grooves on iPad as standalone, AUv3 or AUv3 MIDI FX, with packs that move between iPad and desktop."
       - tool: trambustissimo-tacta-percussion
         why: "A six-voice drum synth and sequencer for iPhone and iPad with parameter locks, song mode and AUv3."
-      - tool: auxdemux-kiseleen
-        why: "A pocket acid sequencer that can drive a TD-3."
+      - tool: solid-grid-systems-kite
+        why: "Chop your own sounds, map them across keys and sequence a beat, then open the same project on a computer. The free version holds five samples per project."
   - heading: Hosts, synths and mixing
     picks:
       - tool: kymatica-aum

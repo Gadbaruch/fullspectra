@@ -19,3 +19,4 @@ For data/listings/steinberg-spectralayers-pro.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (izotope-rx, wooji-juice-hokusai-audio-editor); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).

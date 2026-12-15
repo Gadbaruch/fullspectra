@@ -1,0 +1,17 @@
+# MuseScore Studio: curator notes
+
+For data/listings/musescore-studio.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- musescore.org asks AI crawlers to stay out (robots.txt), so it was not read; facts come from the GitHub repository, its releases and Scoring Notes.
+- Official places checked for an image: the GitHub repository and the official YouTube videos (only zoomed-in frames). Swap the Scoring Notes picture if an official full screenshot turns up.
+- First release is version 1.0, February 2011, per Wikipedia; earlier test versions date from 2008.
+- No Notation & scoring category exists yet; filed next to Crescendo.
+- Famous use: web search found teachers and arrangers on musescore.com and opensource.com, nothing used here.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under New & experimental because Crescendo, the notation editor already listed, sits there.

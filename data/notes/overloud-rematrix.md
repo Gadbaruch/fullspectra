@@ -1,0 +1,16 @@
+# REmatrix: curator notes
+
+For data/listings/overloud-rematrix.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sale price €119 shown next to the €239 list price ("Holiday deals").
+- The site calls REmatrix Player free but says you get it by buying a library; a free sample library (Rafa Sardina Spaces Free) also exists. Not listed as freemium until that is clear.
+- Official compatibility page says VST; VST3 is from the KVR product title.
+- Last update is the maker-wide February 2026 compatibility news; no version number found.
+- Reddit could not be searched; KVR threads not read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: Overloud lists it under Reverb plug-ins.

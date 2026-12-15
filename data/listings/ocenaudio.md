@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "3.22.3 (24 Nov 2026): safer saving, spectrogram and crash fixes"
 added: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: lightweight
     why: "Built to open and edit hours-long files instantly, with slow tasks running in the background."

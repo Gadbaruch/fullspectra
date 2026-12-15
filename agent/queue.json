@@ -5162,9 +5162,10 @@
    "why": "fills thin shelf utilities/stem-separation (scorecard 2026-12-09: 2 tools, 0 queued)",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: no product image found"
+   "reason": "already listed",
+   "slug": "lalal-ai"
   },
   {
    "name": "Moises",
@@ -9086,8 +9087,9 @@
     "https://vegascreativesoftware.com/sound-forge/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "boris-fx-sound-forge"
   },
   {
    "name": "MPE Drift",
@@ -9122,8 +9124,9 @@
     "https://musescore.org/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "musescore-studio"
   },
   {
    "name": "Dorico",
@@ -9134,8 +9137,9 @@
     "https://www.steinberg.net/dorico/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "steinberg-dorico"
   },
   {
    "name": "Sibelius",
@@ -9147,7 +9151,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "reason": "checked 15 Dec 2026: avid.com answers automated requests with a bot challenge; the iPad app page (App Store) is readable"
   },
   {
    "name": "SOVRANA",
@@ -9483,8 +9488,9 @@
     "https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "overloud-rematrix"
   },
   {
    "name": "Viktor NV-1",
@@ -10171,8 +10177,9 @@
     "https://tailsampler.com/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "solid-grid-systems-kite"
   },
   {
    "name": "text2vox",
@@ -10183,8 +10190,9 @@
     "https://www.audialmusic.ai/downloads"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "audial-text2vox"
   }
  ]
 }

@@ -6118,3 +6118,28 @@ ginger-audio:
         url: https://www.instagram.com/gingeraudiouk/
       - label: Facebook
         url: https://www.facebook.com/GingerAudio1/
+
+musescore:
+  name: MuseScore
+  site: https://musescore.org/
+  kind: open-source
+  about: "Open-source notation project started by Werner Schweer, now developed by Muse Group, which also runs Audacity."
+  checked: false
+  source: https://en.wikipedia.org/wiki/MuseScore
+
+boris-fx:
+  name: Boris FX
+  site: https://borisfx.com/
+  kind: company
+  about: "Visual effects software maker that bought Sound Forge, Acid Pro and Vegas Pro from MAGIX, and then iZotope, in 2026."
+  checked: false
+  source: https://www.mixonline.com/business/boris-fx-acquires-vegas-pro-sound-forge-acid-pro-from-magix
+
+overloud:
+  name: Overloud
+  site: https://www.overloud.com/
+  kind: company
+  based: Modena, Italy
+  about: "Plug-in brand of Almateq, known for the TH-U guitar software, reverbs and Gem effects."
+  checked: false
+  source: https://www.overloud.com/

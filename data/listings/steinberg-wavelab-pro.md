@@ -21,7 +21,7 @@ differentiators:
   - text: "Built for mastering: an Audio Montage for albums, a batch processor and DDP and loudness tools."
   - text: "Version 13 adds a Dolby Atmos mastering environment."
   - text: "Also sold as a cheaper Elements edition (€99.99) with a smaller feature set."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: detailed
     why: "Sample-accurate and spectral editing."

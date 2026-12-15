@@ -1,0 +1,17 @@
+# Sound Forge: curator notes
+
+For data/listings/boris-fx-sound-forge.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US dollar price of Sound Forge Plus not shown on the official pages here (retailer Motion Media: $399.95).
+- The store page opens in euros from Italy.
+- First release year from Wikipedia ("developed in 1992" by Sonic Foundry).
+- Famous use: a Tape Op interview names an engineer who uses Sound Forge (search result); the page text could not be read, so it is not used.
+- Demo videos are in Portuguese; no English or official video of the 2026 version found.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Audio editors: Boris FX calls it audio editing software and says it is not a DAW.
