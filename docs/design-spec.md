@@ -37,7 +37,7 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 - **Category bar item:** icon (20px stroke, category colour) + name; current = category colour + 2px bottom inset line.
 - **Shelf / sub-shelf row item:** text 13px / 12px; current = category colour + 1px bottom line. A small corner connector at the row start shows the hierarchy.
 - **Path:** mono 11px uppercase crumbs separated by `/`, each clickable.
-- **Shelf card (15 Dec 2026):** name 20px/500 + count · wide drawing of what the tools do (`src/lib/prints.ts`) · one sentence, 14px/400 · three best-known tools as captioned pictures. Hover plays the drawing. On phones: a compact row, text left, drawing right.
+- **Shelf card (15 Dec 2026):** name 20px/500 + count · wide drawing of what the tools do (`src/lib/prints.ts`) · one sentence, 14px/400 · three best-known tools as captioned pictures. Hover plays the drawing's own motion once (`src/styles/prints.css`). On phones: a compact row, text left, drawing right.
 - **Sub-shelf tile:** the same card, smaller, without the tools.
 - **Category panel (home):** icon + name 24px/500 + count · one sentence · every shelf as a direct link with its icon.
 - **Sheet:** cards sit edge to edge, divided by 1px hairlines; no radius, gradient or shadow.

@@ -66,8 +66,9 @@ cd "$WT"
   edited `/tools/<slug>/` pages, their shelf page with its filters, any changed category, keyword
   or redirect), plus the buttons and links on them (Visit developer, stores, demos, alternatives).
   Look for console errors, broken images or layout, and sideways scrolling.
-- Data-only pushes that change no page (queue, `agent/state/`, run logs, playbooks) need only the
-  deploy check.
+- Pushes that only touch `reports/` or `agent/` start no deploy (each deploy empties the host's
+  image cache), so there is nothing to wait for. Other data-only pushes that change no page need only
+  the deploy check.
 - Fix anything broken and push again (then QA that push). Log what you checked in the run report:
   `QA: <pages>, desktop + 375 px — ok` or what was fixed.
 

@@ -1,6 +1,8 @@
 ---
 // The wide drawing on a shelf card: what the tools on that shelf do to sound (src/lib/prints.ts).
+// Pointing at (or tabbing to) the card plays the drawing's own short motion once (src/styles/prints.css).
 // Falls back to the shelf's small icon when a new shelf has no print yet.
+import '../styles/prints.css';
 import { printFor, PW, PH } from '../lib/prints';
 import type { Category } from '../lib/taxonomy';
 import ShelfIcon from './ShelfIcon.astro';
@@ -11,6 +13,19 @@ const body = printFor(slug);
 <span class="print" style={`--k:${cat.accent}`} aria-hidden="true">
   {body ? <svg viewBox={`0 0 ${PW} ${PH}`} set:html={body} /> : <ShelfIcon k={cat.key} slug={slug} size={56} />}
 </span>
+<script>
+  // Plays to the end even if the pointer leaves, so it never snaps back halfway.
+  const play = (e: Event) => {
+    const card = (e.target as Element).closest?.('a, button');
+    if (!card || card.contains((e as PointerEvent).relatedTarget as Node | null)) return; // still inside the same card
+    card.querySelectorAll('.print:not(.play)').forEach((p) => {
+      p.classList.add('play');
+      Promise.allSettled(p.getAnimations({ subtree: true }).map((a) => a.finished)).then(() => p.classList.remove('play'));
+    });
+  };
+  document.addEventListener('pointerover', (e) => { if (e.pointerType === 'mouse') play(e); });
+  document.addEventListener('focusin', (e) => { if ((e.target as Element).matches(':focus-visible')) play(e); });
+</script>
 <style>
   .print { --ink: var(--k); display: block; position: relative; }
   :global(html[data-theme='light']) .print { --ink: color-mix(in oklab, var(--k) 58%, #000); }

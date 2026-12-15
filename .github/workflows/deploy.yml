@@ -11,6 +11,8 @@ name: Deploy
 on:
   push:
     branches: [main]
+    # Run logs and agent state change no page. Each deploy also empties the host's image cache.
+    paths-ignore: ['reports/**', 'agent/**']
   schedule:
     - cron: '17 3 * * *' # 03:17 UTC
   workflow_dispatch:

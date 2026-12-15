@@ -1,0 +1,98 @@
+/* Motion for the shelf drawings (src/lib/prints.ts). Nothing moves until .print gets .play, and every
+   move starts and ends on the resting drawing. --t start, --s length, --x/--y distance, --r angle,
+   --k scale, --o origin. Loaded by ShelfPrint.astro, which also adds and removes .play. */
+@property --ink { syntax: '<color>'; inherits: true; initial-value: #888; }
+@property --print-dim { syntax: '<color>'; inherits: true; initial-value: #566178; }
+
+.print .a-ghost { opacity: 0; }
+/* Dash lengths follow pathLength only when strokes scale with the drawing. */
+.print svg path.a-run { vector-effect: none; fill: none; stroke: var(--text-hi); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 9 200; stroke-dashoffset: 9; opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .print.play [class*='a-'] { animation: var(--s, .6s) ease-in-out var(--t, 0s) 1; transform-box: fill-box; transform-origin: center; }
+  .print.play [class*='a-'][style*='--o'] { transform-box: view-box; transform-origin: var(--o); }
+  .print.play .a-flash { animation-name: pr-flash; }
+  .print.play .a-pop, .print.play .a-kick { animation-name: pr-pop; }
+  .print.play .a-kick { --k: .88; animation-iteration-count: 2; animation-duration: .75s; }
+  .print.play .a-hit { animation-name: pr-hit; }
+  .print.play .a-ring { animation-name: pr-ring; }
+  .print.play .a-run { animation-name: pr-run; animation-timing-function: linear; }
+  .print.play .a-sweep { animation-name: pr-sweep; animation-timing-function: linear; }
+  .print.play .a-lap { animation-name: pr-lap; animation-timing-function: linear; }
+  .print.play .a-slide { animation-name: pr-slide; }
+  .print.play .a-shift, .print.play .a-bow { animation-name: pr-shift; }
+  .print.play .a-drop { animation-name: pr-drop; }
+  .print.play .a-bounce { animation-name: pr-bounce; }
+  .print.play .a-near { animation-name: pr-near; animation-timing-function: linear; }
+  .print.play .a-look, .print.play .a-sway { animation-name: pr-look; }
+  .print.play .a-lift { animation-name: pr-lift; }
+  .print.play .a-from, .print.play .a-settle { animation-name: pr-from; }
+  .print.play .a-tune { animation-name: pr-tune; }
+  .print.play .a-swell { animation-name: pr-swell; }
+  .print.play .a-knee { animation-name: pr-knee; }
+  .print.play .a-rows { animation-name: pr-rows; }
+  .print.play .a-buzz { animation-name: pr-buzz; }
+  .print.play .a-spin { animation-name: pr-spin; }
+  .print.play .a-turn { animation-name: pr-turn; }
+  .print.play .a-tilt { animation-name: pr-tilt; }
+  .print.play .a-beat, .print.play .a-echo { animation-name: pr-beat; }
+  .print.play .a-bloom { animation-name: pr-bloom; }
+  .print.play .a-dip { animation-name: pr-dip; }
+  .print.play .a-drive { animation-name: pr-drive; }
+  .print.play .a-note { animation-name: pr-note; }
+  .print.play .a-thump { animation-name: pr-thump; }
+  .print.play .a-vibe { animation-name: pr-vibe; }
+  .print.play .a-crush { animation-name: pr-crush; animation-timing-function: step-end; }
+  .print.play .a-meter { animation-name: pr-meter; transform-origin: bottom; }
+  .print.play .a-load { animation-name: pr-load; transform-origin: left; }
+  .print.play .a-squeeze { animation-name: pr-squeeze; transform-origin: left; }
+  .print.play .a-wide { animation-name: pr-wide; }
+  .print.play .a-filter { animation-name: pr-filter; }
+  .print.play .a-vowel { animation-name: pr-vowel; }
+  .print.play .a-blink { animation-name: pr-blink; animation-timing-function: step-end; }
+  .print.play .a-open { animation-name: pr-open; }
+}
+
+/* Light: the ink goes to full light and back, like the logo. */
+@keyframes pr-flash { 35% { --ink: var(--text-hi); --print-dim: var(--k); } }
+@keyframes pr-hit { 0%, 100% { opacity: 0; } 18% { opacity: .85; } }
+@keyframes pr-ring { 0% { opacity: .7; transform: scale(1); } 100% { opacity: 0; transform: scale(var(--k)); } }
+@keyframes pr-run { 0% { opacity: 1; stroke-dashoffset: 9; } 90% { opacity: 1; } 100% { opacity: 0; stroke-dashoffset: -100; } }
+@keyframes pr-blink { 0%, 50% { opacity: 0; } 25%, 75% { opacity: 1; } }
+@keyframes pr-open { 0%, 100% { opacity: 1; } 25%, 70% { opacity: 0; } }
+/* Travel */
+@keyframes pr-sweep { 0% { opacity: .9; transform: none; } 95% { opacity: .9; } 100% { opacity: 0; transform: translateX(var(--x)); } }
+@keyframes pr-lap { 42% { transform: translateX(var(--x)); } 42.01% { transform: translateX(var(--y)); } }
+@keyframes pr-slide { to { transform: translateX(var(--x)); } }
+@keyframes pr-shift { 45% { transform: translate(var(--x, 0px), var(--y, 0px)); } }
+@keyframes pr-drop { 35% { transform: translateY(var(--y)); } 65% { transform: translateY(calc(var(--y) * -.2)); } }
+@keyframes pr-bounce { 0%, 100% { animation-timing-function: cubic-bezier(.5, 0, 1, .6); } 50% { transform: translateY(var(--y)); animation-timing-function: cubic-bezier(0, .4, .5, 1); } }
+@keyframes pr-near { 48% { opacity: 1; } 55% { transform: translate(var(--x), var(--y)); opacity: 0; } 55.01% { transform: translate(calc(var(--x) * -.8), calc(var(--y) * -.8)); opacity: 0; } 70% { opacity: 1; } }
+@keyframes pr-look { 25% { transform: translateX(calc(var(--x) * -1)); } 70% { transform: translateX(var(--x)); } }
+@keyframes pr-lift { 25% { transform: translateY(var(--y)); } 60% { transform: translate(var(--x), var(--y)); } 85% { transform: translateY(var(--y)); } }
+@keyframes pr-from { 30% { transform: translate(var(--x), var(--y)); } }
+@keyframes pr-tune { 35% { transform: translateY(var(--y)); } 50% { transform: translateY(var(--y)); } 60%, 100% { transform: none; } }
+@keyframes pr-swell { 30% { transform: translateY(var(--y)); } 70% { transform: translateY(calc(var(--y) * -1)); } }
+@keyframes pr-knee { 30% { transform: translate(-13px, 14.6px); } 50% { transform: none; } 75% { transform: translate(14px, -6.2px); } }
+@keyframes pr-rows { 0%, 19% { transform: none; } 20%, 39% { transform: translateY(16px); } 40%, 59% { transform: translateY(32px); } 60%, 79% { transform: translateY(-32px); } 80%, 99% { transform: translateY(-16px); } }
+@keyframes pr-buzz { 8%, 24%, 40%, 56%, 72% { transform: translateY(var(--y)); } 16%, 32%, 48%, 64%, 80% { transform: translateY(calc(var(--y) * -1)); } }
+/* Turn */
+@keyframes pr-spin { to { transform: rotate(var(--r)); } }
+@keyframes pr-turn { 50% { transform: rotate(var(--r)); } }
+@keyframes pr-tilt { 20% { transform: rotate(var(--r)) scaleY(.75); } 45% { transform: rotate(calc(var(--r) * -.5)) scaleY(.9); } 70% { transform: rotate(calc(var(--r) * .25)); } }
+/* Grow and shrink */
+@keyframes pr-pop { 35% { transform: scale(var(--k)); } }
+@keyframes pr-beat { 30% { transform: scaleY(var(--k)); } 65% { transform: scaleY(calc(1 + (1 - var(--k)) * .3)); } }
+@keyframes pr-bloom { 30% { transform: scaleY(1.25); --ink: var(--text-hi); } }
+@keyframes pr-dip { 45% { transform: scaleY(var(--k)); } }
+@keyframes pr-drive { 40% { transform: scaleY(var(--k)); } 75% { transform: scaleY(1.06); } }
+@keyframes pr-note { 15% { transform: scaleY(1.2); --ink: var(--text-hi); } 60% { transform: scaleY(.55); } }
+@keyframes pr-thump { 12%, 50% { transform: scale(var(--k)); } 32% { transform: none; } 75% { transform: scale(.98); } }
+@keyframes pr-vibe { 10% { transform: scaleY(-1); } 22% { transform: scaleY(.9); } 34% { transform: scaleY(-.75); } 47% { transform: scaleY(.65); } 60% { transform: scaleY(-.2); } 80% { transform: scaleY(.8); } }
+@keyframes pr-crush { 15% { transform: scaleY(.75); } 30% { transform: scaleY(.5); } 60% { transform: scaleY(.75); } 80% { transform: none; } }
+@keyframes pr-meter { 20% { transform: scaleY(var(--k)); } 45% { transform: scaleY(1.08); } 65% { transform: scaleY(calc(var(--k) + .25)); } }
+@keyframes pr-load { 0% { transform: scaleX(1); } 1% { transform: scaleX(.1); } }
+@keyframes pr-squeeze { 45% { transform: scaleX(.72); } }
+@keyframes pr-wide { 35% { transform: scaleX(1.05); --ink: var(--text-hi); } }
+@keyframes pr-filter { 40% { transform: scaleY(.55) skewX(8deg); } 75% { transform: scaleY(1.05); } }
+@keyframes pr-vowel { 30% { transform: scaleY(.55) skewX(14deg); } 65% { transform: scaleY(.9) skewX(-12deg); } }

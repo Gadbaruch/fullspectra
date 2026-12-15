@@ -32,6 +32,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         document.documentElement.dataset.cur = c;
         if (localStorage.getItem('fs-theme') === 'light') document.documentElement.dataset.theme = 'light';
       } catch (e) {}
+      // The host answers about 1 in 1,000 uncached images with a passing 503: ask again, twice at most.
+      addEventListener('error', function (e) {
+        var i = e.target, n;
+        if (!i || i.tagName !== 'IMG' || !i.src || new URL(i.src).origin !== location.origin) return;
+        n = +(i.dataset.retry || 0) + 1;
+        if (n > 2) return;
+        i.dataset.retry = n;
+        var src = i.src;
+        setTimeout(function () { if (i.src === src) i.src = src.split('?')[0] + '?retry=' + n; }, n * 600);
+      }, true);
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
