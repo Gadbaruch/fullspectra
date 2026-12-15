@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Write a few lines, hear them, change them while they play. All free and open source."
 how_picked: "Languages and environments where code is the instrument, from browser tabs you can try now to the sound engines underneath them. Every pick is free and open source."
-updated: 2026-12-08
+updated: 2026-12-15
 sections:
   - heading: Start in a browser tab
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "A small, readable language designed with beginners and audiences in mind: a line like new sample kick starts a part. Try it in the browser Playground."
       - tool: gibber
         why: "Live codes music and 3D visuals together in JavaScript, with code annotations that animate as the patterns play."
+      - tool: walzer
+        why: "Write a song in a few lines of JavaScript and hear each edit at the next bar; drag clips on the timeline and the code changes with them."
   - heading: Patterns, live
     picks:
       - tool: tidalcycles

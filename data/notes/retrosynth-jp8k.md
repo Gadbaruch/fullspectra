@@ -15,3 +15,4 @@ For data/listings/retrosynth-jp8k.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: the page calls it a virtual analog synthesizer. Screenshot taken from the live page. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).

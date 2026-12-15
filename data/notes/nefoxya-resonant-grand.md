@@ -1,0 +1,16 @@
+# Resonant Grand: curator notes
+
+For data/listings/nefoxya-resonant-grand.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found (YouTube searched 15 Dec 2026). The official listening room has audio for all 18 presets.
+- The maker says high CPU use was reported, especially on macOS; v13 is meant to cut it and may change the tone. Recheck then.
+- Bedroom Producers Blog also covered it, but its article pages answer with a bot check, so it was not read or cited.
+- The repository name is spelled "ResonantGand".
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "A physically modelled concert grand for your keyboard and your DAW" (README). Risk label set because the Mac build is not notarized and the maker is new.

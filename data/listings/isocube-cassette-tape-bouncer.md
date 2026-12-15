@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Steam release 25 Feb 2026 (version 1.0 in the screenshots); no later updates found"
 added: 2026-12-09
+peers_checked: 2026-12-15
 tags: [emulation]
 differentiators:
   - text: "An offline Windows app that bounces a whole WAV file through a model of a mid-80s three-head cassette deck, rather than a plugin."

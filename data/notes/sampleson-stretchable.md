@@ -1,0 +1,15 @@
+# Stretchable: curator notes
+
+For data/listings/sampleson-stretchable.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Percussion mode: inferred from the "Perc only" demo and the "Perc mode" switch in the interface; there is no manual to confirm the details.
+- A comment in the page source still says "Free for personal and commercial use", but the visible page sells it at $59 / $29.
+- No independent review found yet.
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "a modeled grand piano" with "a level of realism" as a stated aim (product page).

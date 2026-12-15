@@ -10223,9 +10223,10 @@
     "https://www.synthtopia.com/content/2026/12/14/sampleson-stretchable-turns-a-modeled-grand-piano-into-an-infinite-sustain-instrument/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sampleson-stretchable"
   },
   {
    "name": "Tape Theory",
@@ -10236,9 +10237,10 @@
     "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "modbap-tape-theory"
   },
   {
    "name": "Resonant Grand",
@@ -10251,9 +10253,10 @@
     "https://github.com/cyrcule/ResonantGand"
    ],
    "score": 7,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "nefoxya-resonant-grand"
   },
   {
    "name": "eMOTION",
@@ -10266,7 +10269,8 @@
    "score": 6,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "15 Dec 2026: the Movement ROMs came from the original designer, but it also bundles Nascom BASIC and dozens of vintage games whose rights are not stated; needs a decision"
   },
   {
    "name": "Atoma",
@@ -10277,9 +10281,10 @@
     "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mirak-audio-atoma"
   },
   {
    "name": "VoiceCanvas",
@@ -10304,8 +10309,9 @@
     "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "baby-audio-ba-connect"
   },
   {
    "name": "Mix VOCALS",
@@ -10404,9 +10410,10 @@
     "https://github.com/DominikScholz/walzer"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "walzer"
   },
   {
    "name": "yabridge",
@@ -11403,9 +11410,10 @@
     "https://apps.apple.com/us/app/id6830418753"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audiokit-pro-super-c80"
   },
   {
    "name": "Minimoog Model D",

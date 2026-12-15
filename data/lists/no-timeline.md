@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "No left-to-right arrangement. Type it, patch it or loop it, and change it while it plays."
 how_picked: "Each one replaces the timeline with something else: a pattern you write as code, a canvas you patch, or a grid that loops. Most are free and open source, and some run in a browser tab."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Type it
     picks:
@@ -26,6 +26,8 @@ sections:
         why: "Pure Data with a modern interface, also as a plugin inside your DAW. Build sequencers and synths from objects and cords; free and open source."
       - tool: cycling-74-max
         why: "A blank canvas for building your own instruments and sequencers. Autechre did generative parts of 'Reniform Puls' in Max (Sound On Sound)."
+      - tool: mirak-audio-atoma
+        why: "Wire synths, sequencers, effects and your own plugins on one canvas, then switch patches or glide between four scenes without cutting the sound."
   - heading: Loop it
     picks:
       - tool: patterning-3

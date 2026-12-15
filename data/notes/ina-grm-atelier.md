@@ -19,3 +19,4 @@ For data/listings/ina-grm-atelier.md. Never shown on the site.
 - 2026-12-10 7 demos added after YouTube oEmbed checks (2 official); 2 official interface images from grm.tools
 - 2026-12-10 differentiators re-checked against new shelf peers `neon-patcher`, `sigilgraph`, `silicon-droid-hexen` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against Patchyard: still true (agent loop).
+- 2026-12-15 differentiators checked against the new Atoma, BA-Connect (agent loop).

@@ -1,0 +1,15 @@
+# BA-Connect: curator notes
+
+For data/listings/baby-audio-ba-connect.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- **Recheck on 23 February 2027:** version 1.0 comes out, the beta turns into a trial and the price becomes $129 (change price_model to paid).
+- No plugin hosting: neither the product page nor the manual (both read 15 Dec 2026) mentions it.
+- Could also sit in Synths › Modular synths; filed as an environment because it makes full arrangements.
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: "Open-World Music Lab", "standalone micro-DAW" and instrument plugin (product page). Price set to free while the beta is free and fully working, as with Dublive.

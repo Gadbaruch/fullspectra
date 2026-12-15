@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v4.3.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Yamaha CS-80 model here, keeping its ribbon controller and polyphonic aftertouch."
+  - text: "A Yamaha CS-80 model for Windows as well as Mac, as a plugin or app, with its ribbon controller and polyphonic aftertouch."
   - text: "Brassy, cinematic polysynth sounds, with added modulation and effects."
 peers_checked: 2026-12-15
 keywords:

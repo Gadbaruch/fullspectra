@@ -21,3 +21,4 @@ For data/listings/mirack.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against Patchyard: still true (agent loop).
+- 2026-12-15 differentiators checked against the new Atoma, BA-Connect (agent loop).

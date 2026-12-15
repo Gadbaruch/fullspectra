@@ -333,7 +333,9 @@ baby-audio:
         url: https://babyaud.io/knowledge-base
         note: Baby Audio knowledge base and support
       - type: Discord
-        status: none-found
+        status: official
+        url: https://discord.gg/babyaudio
+        note: Invite from babyaud.io, 15 Dec 2026
       - type: Subreddit
         status: none-found
     channels:
@@ -6224,3 +6226,51 @@ tim-exile:
   about: "Electronic musician who made The Finger, The Mouth and Flesh with Native Instruments before releasing tools independently."
   checked: false
   source: https://musictech.com/reviews/plug-ins/tim-exile-finalist-review/
+
+nefoxya:
+  name: Nefoxya
+  site: https://github.com/cyrcule
+  kind: open-source
+  about: "Maker of Resonant Grand, an open-source modelled piano."
+  checked: false
+  source: https://github.com/cyrcule/ResonantGand
+
+sampleson:
+  name: Sampleson
+  site: https://sampleson.com/
+  kind: indie
+  about: "Makes modelled pianos, electric pianos and other instruments that avoid large sample libraries."
+  checked: false
+  source: https://sampleson.com/stretchable.html
+
+modbap:
+  name: Modbap
+  site: https://www.modbap.com/
+  kind: company
+  about: "Makes Eurorack modules and, since 2026, the oneTHNG series of one-knob plugins."
+  checked: false
+  source: https://in.modbap.com/plugins/onethng/tape/
+
+mirak-audio:
+  name: Mirak Audio
+  site: https://mirak.io/
+  kind: indie
+  about: "Makes Atoma, Oria, Not Drums, Grain Fields and Add9 for macOS and Windows."
+  checked: false
+  source: https://mirak.io/
+
+audiokit-pro:
+  name: AudioKit Pro
+  site: https://audiokitpro.com/
+  kind: indie
+  about: "Makes synth and drum machine apps for iPhone, iPad and Mac; from the team behind the open-source AudioKit framework."
+  checked: false
+  source: https://audiokitpro.com/superc80/
+
+dominik-scholz:
+  name: Dominik Scholz
+  site: https://github.com/DominikScholz
+  kind: open-source
+  about: "Developer of Walzer, an open-source way to write songs in JavaScript."
+  checked: false
+  source: https://github.com/DominikScholz/walzer

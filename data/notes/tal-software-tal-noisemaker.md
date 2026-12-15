@@ -15,3 +15,4 @@ For data/listings/tal-software-tal-noisemaker.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: TAL calls it a "virtual analog synthesizer".
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).

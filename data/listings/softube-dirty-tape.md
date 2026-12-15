@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2022-01"
 last_update_note: "Released Jan 2022"
 added: 2026-12-09
+peers_checked: 2026-12-15
 differentiators:
   - text: "A “tape dirt machine”: two knobs for Drive and Dirt, from clean to flutter, dropouts and wobble."
   - text: "De-coupled stereo mode so left and right wobble separately."

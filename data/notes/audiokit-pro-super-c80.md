@@ -1,0 +1,15 @@
+# Super C80: curator notes
+
+For data/listings/audiokit-pro-super-c80.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the App Store data says 4 December 2026, its version history lists 1.0 on 30 November.
+- The maker says it is not affiliated with Yamaha.
+- Recheck the price when the intro offer ends; AudioKit Pro runs long sales.
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Synths › Analog-style: "Epic analog synth", "inspired by the Yamaha CS-80" (product page).

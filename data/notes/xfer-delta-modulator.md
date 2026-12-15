@@ -19,3 +19,5 @@ For data/listings/xfer-delta-modulator.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (softube-dirty-tape, xln-audio-rc-20-retro-color); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (crash-united-funkloch); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-15 differentiator corrected: iZotope Vinyl in the same category is also free (agent loop).
+- 2026-12-15 differentiators checked against the new oneTHNG: Tape Theory (agent loop).

@@ -13,3 +13,4 @@ For data/listings/isocube-cassette-tape-bouncer.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Lo-fi & degrade: the developer calls it "a digital approximation" of a mid-80s cassette deck and says "tape bouncing is degradation of the original signal", added for its artefacts. Facts from the Steam API.
+- 2026-12-15 differentiators checked against the new oneTHNG: Tape Theory (agent loop).

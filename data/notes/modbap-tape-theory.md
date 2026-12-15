@@ -1,0 +1,15 @@
+# oneTHNG: Tape Theory: curator notes
+
+For data/listings/modbap-tape-theory.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No video of Tape Theory found, only one for the first plugin in the series. The product page has audio demos with a bypass switch.
+- The 72-hour free offer may have ended; its start time is not shown.
+- Recheck the price in January, after the launch offer.
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: the developer describes tape wear (wow, flutter, dropouts), and says it is not a delay.

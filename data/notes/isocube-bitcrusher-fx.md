@@ -13,3 +13,4 @@ For data/listings/isocube-bitcrusher-fx.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Lo-fi & degrade: the developer calls it "a bitcrusher with effects" for "giving audio grit", digital breakup and aliasing. Facts from the Steam API and the itch.io page.
+- 2026-12-15 differentiators checked against the new oneTHNG: Tape Theory (agent loop).

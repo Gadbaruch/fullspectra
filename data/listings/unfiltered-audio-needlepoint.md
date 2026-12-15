@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Physically models the record, stylus and turntable instead of looping noise samples."
   - text: "Also runs as AUv3 on iOS."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: []
 industry_use: "none found"
 risk_label: none

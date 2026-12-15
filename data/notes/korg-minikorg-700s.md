@@ -14,3 +14,4 @@ For data/listings/korg-minikorg-700s.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: KORG describes it as a faithful reproduction of the analog hardware.
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).

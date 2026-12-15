@@ -1,0 +1,16 @@
+# Atoma: curator notes
+
+For data/listings/mirak-audio-atoma.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the changelog was read only in part; December 2026 is the earliest coverage found.
+- Mirak Audio is a new maker. Who is behind it, and whether the installers are signed, is not stated on the pages read.
+- Preset count: the site says 229, Synthtopia 196 (an earlier version), so the listing gives none.
+- "3D" here means binaural stereo; no surround output is mentioned.
+- Used by: released this month; none turned up in the pages read. The full outlet-by-outlet search was not run, and Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: "modular spatial workstation", "one open modular canvas" (product page).

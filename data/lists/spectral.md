@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
 how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
-updated: 2026-12-14
+updated: 2026-12-15
 sections:
   - heading: Freeze and smear
     picks:
@@ -34,6 +34,8 @@ sections:
         why: "Adds a spectral resynthesis oscillator (and a granular one) to Serum's visual wavetable editing, so a sample can be reshaped inside the synth."
       - tool: spitfire-audio-phoenix
         why: "BT's hybrid synth: six engines including spectral wavetables and subharmonics share one signal path. Built for cinematic sound design."
+      - tool: sampleson-stretchable
+        why: "A grand piano modelled from its spectrum, hammer noise included, so one slider can stretch a played note from natural decay to endless sustain."
       - tool: photosounder
         why: "Shows a sound as a spectrogram you paint, blur and erase like a picture, and plays any imported image back as sound."
       - tool: sinai-audio-orthrus
