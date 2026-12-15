@@ -309,3 +309,9 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Landing:** the line figure is much smaller and the six categories sit in one row (three across on phones, where the figure is hidden). The headline is the tagline; the wordmark stays in the header only. Category cards became panels listing every shelf as a direct link; a shelf with no match for the current filters is dimmed.
 - **"Best known" is now based on use on record:** `rank`, then industry staple, then notable use, then number of sourced users, then name. Only two listings had a rank, so it had been alphabetical in practice. Affects shelf order, card tools and guide picks.
 - **Look:** cards are sheets divided by single hairlines (no shadows, gradients or gaps); headings and names are weight 500 and card text 400 instead of 200/300; tracked mono capitals are dropped on these pages' headings. `also_in` tools no longer count twice in the home total.
+
+## 15 Dec 2026: rows and listing pages in the same style as the cards
+- **Tool rows:** the summary's first sentence is shown whole instead of one or two cut-off lines; the points under it skip what the sentence already says. Every picture sits in the same 16:10 frame so names line up.
+- **Listing page:** price, platforms, formats and Visit developer sit in one panel near the top (on phones straight under the name, before the description). Each feel is shown once, beside its reason, instead of as tags at the top and again as "why these keywords" further down. Alternatives moved out of the right column to full-width picture cards at the end.
+- **Labels:** the tracked mono capitals are gone from the whole site (filters, paths, footer, lists, guides, Feels), replaced by sentence case.
+- "Industry use: none found" is no longer shown as a detail; "Used by" already says it.

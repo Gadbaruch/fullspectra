@@ -10,9 +10,11 @@ const col = GRAD.scene[n];
   <span class="scene-lab">{SCENE_LABELS[n]}</span>
 </span>
 <style>
-  .scene { display: inline-flex; align-items: flex-end; gap: 7px; margin-top: 6px; font-size: 12px; color: var(--text-2b); }
+  .scene { display: inline-flex; align-items: flex-end; gap: 7px; margin-top: 6px; font-size: 13px; color: var(--text-2b); }
   .scene--big { margin: 0; font-size: inherit; color: inherit; }
   .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; padding-bottom: 1px; }
   .bars i { width: 3px; border-radius: 1px; background: var(--hover); }
   .bars i.on { background: var(--a); }
+  html[data-theme='light'] .bars i { background: var(--border-4); }
+  html[data-theme='light'] .bars i.on { background: color-mix(in oklab, var(--a) 50%, #000); }
 </style>

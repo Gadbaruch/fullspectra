@@ -5,7 +5,7 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
 <footer class="foot">
   <div class="wrap foot-main">
     <form class="news" id="newsletter" action={kitAction} method="post" data-newsletter={kitAction ? undefined : 'off'}>
-      <div class="sec" style="margin-bottom:8px">NEWSLETTER</div>
+      <div class="sec" style="margin-bottom:8px">Newsletter</div>
       <div class="big">New tools, once a week.</div>
       <div class="small">The new tools, free releases and strange experiments we added this week.</div>
       <div class="news-row">
@@ -15,14 +15,14 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
       <p class="news-msg" role="status" aria-live="polite"></p>
     </form>
     <div class="suggest">
-      <div class="sec" style="margin-bottom:8px">SUGGEST NEW</div>
+      <div class="sec" style="margin-bottom:8px">Suggest a tool</div>
       <div class="big">Know a tool we’re missing?</div>
       <div class="small">Send a link. Curators review every suggestion.</div>
       <a href="/suggest/" class="btn2" style="height:40px;margin-top:14px;padding:0 18px;text-decoration:none">Suggest a tool</a>
     </div>
   </div>
   <div class="wrap foot-line">
-    <span>FULLSPECTRA · ALL THE MUSIC SOFTWARE, ORGANISED FOR HUMANS.</span><a href="/free/" class="foot-link">FREE</a><a href="/browser/" class="foot-link">IN YOUR BROWSER</a><a href="/lists/" class="foot-link">LISTS</a><a href="/developers/" class="foot-link">ALL DEVELOPERS</a><a href="/kit/" class="foot-link">FIND MY NEXT TOOL</a><a href="/interview/" class="foot-link">HELP SHAPE FULLSPECTRA</a><a href="/report/" class="foot-link">REPORT A PROBLEM</a><a href="/ai/" class="foot-link">USE WITH AI</a><a href="/privacy/" class="foot-link">PRIVACY</a><span>WE NEVER HOST DOWNLOADS. ALL LINKS GO TO THE DEVELOPER.</span>
+    <span>Fullspectra: all the music software, organised for humans.</span><a href="/free/" class="foot-link">Free</a><a href="/browser/" class="foot-link">In your browser</a><a href="/lists/" class="foot-link">Lists</a><a href="/developers/" class="foot-link">All developers</a><a href="/kit/" class="foot-link">Find my next tool</a><a href="/interview/" class="foot-link">Help shape Fullspectra</a><a href="/report/" class="foot-link">Report a problem</a><a href="/ai/" class="foot-link">Use with AI</a><a href="/privacy/" class="foot-link">Privacy</a><span>We never host downloads. Links go to the developer and official stores.</span>
   </div>
 </footer>
 <script>
@@ -39,12 +39,12 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
   .foot-main { padding-top: 36px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-end; }
   .news { flex: 1 1 520px; }
   .suggest { flex: 0 1 360px; }
-  .big { font-size: 18px; font-weight: 300; }
+  .big { font-size: 18px; font-weight: 400; }
   .small { margin-top: 4px; font-size: 13px; color: var(--text-2b); }
   .news-row { display: flex; gap: 8px; margin-top: 14px; max-width: 520px; }
   .news-row input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 14px; font-weight: 300; }
   .news-msg { margin: 10px 0 0; font-size: 13px; color: var(--ut); min-height: 1em; }
   .foot-link { color: var(--text-3b); text-decoration: none; }
   .foot-link:hover { color: var(--text-hi); }
-  .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--text-3b); border-top: 1px solid var(--hair); }
+  .foot-line { padding-top: 14px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 13px; font-weight: 400; color: var(--text-3b); border-top: 1px solid var(--hair); }
 </style>

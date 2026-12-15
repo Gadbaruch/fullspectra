@@ -72,7 +72,7 @@ const jsonLd = {
   <PageHead ctx={ctx} title={name} crumbsOnly />
   <div class="guide" style={`--acc:${nodeColor(c, s, x)}`}>
     <header class="hero">
-      <div class="kick mono"><span class="g-ico" aria-hidden="true"><GuideIcon size={20} color={nodeColor(c, s, x)} /></span>BEGINNER'S GUIDE · {g.read_min} MIN READ{g.demos.length ? ' · WITH SOUND' : ''}</div>
+      <div class="kick"><span class="g-ico" aria-hidden="true"><GuideIcon size={20} color={nodeColor(c, s, x)} /></span>Beginner's guide, {g.read_min} min read{g.demos.length ? ', with sound' : ''}</div>
       <h1>{g.title}</h1>
       <p class="lede">{g.summary}</p>
       <div class="cta">
@@ -159,13 +159,13 @@ const jsonLd = {
         <h2 class="h">Where to start</h2>
         {g.choosing.length > 0 && (
           <div class="choose">
-            <div class="sec">WHAT TO LOOK FOR</div>
+            <div class="sec">What to look for</div>
             <ul>{g.choosing.map((t) => <li>{t}</li>)}</ul>
           </div>
         )}
         {picks.length > 0 && (
           <div class="picks">
-            <div class="sec">GOOD FIRST PICKS FROM THIS CATEGORY</div>
+            <div class="sec">Good first picks from this category</div>
             <div class="rows">{picks.map((p, i) => <ToolRow item={p} index={i} />)}</div>
           </div>
         )}
@@ -198,11 +198,11 @@ const jsonLd = {
 <style>
   .guide { max-width: 860px; }
   .hero { padding: 6px 0 8px; }
-  .kick { font-size: 11px; letter-spacing: 1.5px; color: var(--acc); display: flex; align-items: center; gap: 10px; }
+  .kick { font-size: 15px; font-weight: 400; color: var(--acc); display: flex; align-items: center; gap: 10px; }
   .g-ico { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: color-mix(in srgb, var(--acc) 14%, var(--p1)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 40%, transparent); }
   html[data-theme='light'] .kick, html[data-theme='light'] .num { color: color-mix(in oklab, var(--acc) 45%, #000); }
-  h1 { margin: 10px 0 0; font-weight: 200; font-size: 40px; letter-spacing: -.5px; line-height: 1.1; }
-  .lede { margin: 14px 0 0; font-size: 18px; line-height: 1.6; color: var(--text-2); max-width: 720px; }
+  h1 { margin: 10px 0 0; font-weight: 500; font-size: 40px; letter-spacing: -.025em; line-height: 1.1; }
+  .lede { margin: 14px 0 0; font-size: 18px; font-weight: 400; line-height: 1.6; color: var(--text-2); max-width: 720px; }
   .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .btn-main, .btn-ghost { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; }
   .btn-main { color: #0C0F14; background: var(--grad-button); box-shadow: var(--shadow-btn); }
@@ -213,16 +213,16 @@ const jsonLd = {
   .toc a { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; color: var(--text-2); text-decoration: none; background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-2); }
   .toc a:hover { color: var(--text-hi); box-shadow: inset 0 0 0 1px var(--acc); }
   .block { margin-top: 52px; scroll-margin-top: 20px; }
-  .h { margin: 0 0 16px; font-size: 24px; font-weight: 300; letter-spacing: -.2px; }
+  .h { margin: 0 0 16px; font-size: 24px; font-weight: 500; letter-spacing: -.3px; }
   .note { margin: -8px 0 16px; font-size: 13px; color: var(--text-3b); }
   .demos { display: grid; gap: 16px; }
   .demos > * { min-width: 0; }
 
   /* Article body (Markdown) */
-  .article :global(h2) { margin: 40px 0 12px; font-size: 24px; font-weight: 300; letter-spacing: -.2px; }
+  .article :global(h2) { margin: 40px 0 12px; font-size: 24px; font-weight: 500; letter-spacing: -.3px; }
   .article :global(h2:first-child) { margin-top: 0; }
   .article :global(h3) { margin: 24px 0 8px; font-size: 17px; font-weight: 500; }
-  .article :global(p), .article :global(li) { font-size: 16px; line-height: 1.75; color: var(--text-strong); }
+  .article :global(p), .article :global(li) { font-size: 16px; font-weight: 400; line-height: 1.75; color: var(--text-strong); }
   .article :global(p) { margin: 0 0 14px; }
   .article :global(ul), .article :global(ol) { padding-left: 22px; margin: 0 0 16px; }
   .article :global(li) { margin-bottom: 6px; }

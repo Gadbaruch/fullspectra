@@ -11,15 +11,15 @@ const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a 
     <input type="hidden" name="subject" value="Fullspectra: new tool suggestion" />
     <input type="hidden" name="from_name" value="Fullspectra suggest form" />
     <label>
-      <span class="sec">LINK</span>
+      <span class="sec">Link</span>
       <input type="url" name="url" required placeholder="https://developer.com/the-tool" />
     </label>
     <label>
-      <span class="sec">WHY IT BELONGS <span class="opt-l">OPTIONAL</span></span>
+      <span class="sec">Why it belongs <span class="opt-l">optional</span></span>
       <textarea name="note" rows="4" maxlength="1000" placeholder="What it is, what it feels like, where you found it…"></textarea>
     </label>
     <label>
-      <span class="sec">YOUR EMAIL <span class="opt-l">OPTIONAL · ONLY TO REPLY</span></span>
+      <span class="sec">Your email <span class="opt-l">optional, only to reply</span></span>
       <input type="email" name="email" autocomplete="email" placeholder="you@studio.com" />
     </label>
     <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
@@ -41,7 +41,7 @@ const intro = 'Send a link to a music tool we’re missing: a plugin, an app, a 
 <style>
   .suggest { max-width: 620px; display: flex; flex-direction: column; gap: 20px; }
   label { display: flex; flex-direction: column; }
-  .opt-l { margin-left: 8px; color: var(--text-3b); }
+  .opt-l { margin-left: 8px; font-weight: 400; color: var(--text-3b); }
   input, textarea { padding: 11px 14px; border: 0; border-radius: 10px; outline: none; background: linear-gradient(180deg, var(--field-1), var(--field-2)); box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--border-5); color: var(--text); font-family: var(--font); font-size: 15px; font-weight: 300; resize: vertical; }
   input:focus, textarea:focus { box-shadow: inset 0 1px 2px var(--inset), 0 0 0 1px var(--text-3b); }
   input::placeholder, textarea::placeholder { color: var(--text-3b); }

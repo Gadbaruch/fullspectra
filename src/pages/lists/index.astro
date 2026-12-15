@@ -13,7 +13,7 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
   <nav class="jump" aria-label="Themes">{groups.map((x) => <a href={`#${x.g}`}>{x.label} <span class="mono">{x.lists.length}</span></a>)}</nav>
   {groups.map((x) => (
   <section class="grp" id={x.g} aria-labelledby={`h-${x.g}`}>
-  <h2 class="sec" id={`h-${x.g}`}>{x.label.toUpperCase()}</h2>
+  <h2 class="sec" id={`h-${x.g}`}>{x.label}</h2>
   <ul class="lists">
     {x.lists.map((l) => (
       <li class="li">
@@ -22,7 +22,7 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
         <div class="li-thumbs" aria-hidden="true">
           {l.items.slice(0, 6).map((e) => e.data.images[0] ? <img src={e.data.images[0].src} alt="" loading="lazy" /> : <span></span>)}
         </div>
-        <p class="li-meta mono">{l.items.length} TOOLS{l.data.status === 'draft' && ' · DRAFT'}</p>
+        <p class="li-meta">{l.items.length} tools{l.data.status === 'draft' && ' (draft)'}</p>
       </li>
     ))}
   </ul>
@@ -30,23 +30,23 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
   ))}
 </Base>
 <style>
-  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -6px 0 26px; font-size: 14px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -6px 0 26px; font-size: 14px; font-weight: 400; }
   .jump a { color: var(--text-2b); text-decoration: none; }
   .jump a:hover { color: var(--text-hi); }
-  .jump .mono { font-size: 10px; color: var(--text-4); }
+  .jump .mono { font-family: var(--font); font-size: 12px; color: var(--text-3b); }
   .grp { margin-bottom: 34px; scroll-margin-top: 16px; }
-  .grp h2 { margin: 0 0 12px; font-weight: 400; }
-  .lists { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
-  .li { position: relative; padding: 20px; border-radius: var(--r-tile); background: linear-gradient(160deg, var(--p0), var(--p2)); box-shadow: inset 0 0 0 1px var(--border-2); transition: box-shadow .2s; }
-  .li:hover { box-shadow: inset 0 0 0 1px var(--muted-2); }
-  .li-title { font-size: 20px; font-weight: 300; line-height: 1.3; color: var(--text); text-decoration: none; }
+  .grp h2 { margin: 0 0 12px; font-size: 20px; }
+  .lists { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1px; }
+  .li { position: relative; padding: 20px; display: flex; flex-direction: column; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); transition: background var(--ease); }
+  .li:hover { background: var(--p0); }
+  .li-title { font-size: 19px; font-weight: 500; letter-spacing: -.2px; line-height: 1.3; color: var(--text); text-decoration: none; }
   .li-title::after { content: ''; position: absolute; inset: 0; }
   .li:hover .li-title { color: var(--text-hi); }
   .li:has(.li-title:focus-visible) { outline: 2px solid var(--text-2b); outline-offset: 3px; }
   .li-title:focus-visible { outline: none; }
-  .li-premise { margin: 8px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-2b); }
-  .li-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 16px; }
+  .li-premise { margin: 8px 0 16px; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: var(--text-2); }
+  .li-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: auto; }
   .li-thumbs img, .li-thumbs span { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; border-radius: 3px; background: var(--p2); }
-  .li-meta { margin: 12px 0 0; font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); }
+  .li-meta { margin: 12px 0 0; font-size: 13px; font-weight: 400; color: var(--text-3b); }
   @media (max-width: 720px) { .lists { grid-template-columns: 1fr; } }
 </style>

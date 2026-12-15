@@ -24,7 +24,7 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 
 ### Type
 - Manrope 200/300/400/500. Body 300, card text 400. Page titles and card names 500 (page title 32px; home headline up to 44px); listing name 200, 44px.
-- JetBrains Mono 300/400 for small-caps labels: 10–11px, letter-spacing 1.5–2.5px, uppercase.
+- Labels and section headings are sentence case in Manrope 500 (14px in the filter column, 19–22px on pages). JetBrains Mono is only for code and for the numbers on sliders; no tracked capitals (since 15 Dec 2026).
 - Logo: Manrope 300, 22px, letter-spacing 5px, gradient text.
 - **Accessibility:** thin type on dark needs checking at real sizes (WCAG AA). Don't go below weight 300 for text under 18px.
 
@@ -45,7 +45,7 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 - **Keyword tag (on rows and listing):** same tint recipe, 22–26px high, not clickable on rows in MVP (clickable to keyword page later).
 - **Checkbox option:** 13px box; checked fills with the group colour.
 - **Range slider:** stops as click targets; rail shows the gradient at 22% opacity; the selected range shows it at full strength (clip-path); two white thumbs with a 2px ring in their position's colour; end labels below; value text tinted with the colour at the middle of the range.
-- **Tool row:** grid `180px | 1fr | 250px`, 30px vertical padding, hairline separators, whole row clickable.
+- **Tool row (15 Dec 2026):** grid `200px | 1fr | 150px`, hairline separators, whole row clickable. Picture in a fixed 16:10 frame, shown whole · name 21px/500 + maker · the summary's first sentence, complete · up to two things that set it apart (points the sentence already makes are skipped) · feels · price 19px/500, level, reach, platforms. Curated list picks use the same layout.
 - **Community tile:** type + OFFICIAL / UNOFFICIAL / NONE FOUND badge + one-line note; official = mint outline; none found = 50% opacity.
 - **Buttons:** primary = rainbow; secondary = slate raised; ghost = text only; icon button 38px.
 
@@ -53,14 +53,14 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 - Max content width 1320px, side padding 32px.
 - Home and category grids: `repeat(auto-fill, minmax(240px, 1fr))`, gap 16px.
 - Shelf page: `240px filter column | list`, gap 44px.
-- Listing page: top `1.25fr | 1fr`, gap 48px; lower `1.6fr | 1fr`, gap 64px.
+- Listing page: `1.2fr | 1fr`, gap 56px, two independent columns; then alternatives and similar tools as picture sheets across the full width. Right column: kind, name 40px/500, maker, summary (first sentence larger), one panel with price, platforms and Visit developer/stores, what sets it apart, each feel with its reason, details.
 
 ## Mobile
 - Header: logo, search icon.
 - Category bar: horizontally scrollable icons.
 - Shelf and sub-shelf rows collapse into one "Browse" control (or the path itself) that opens the tree; the cards on each page still navigate.
 - Filter column becomes a "Filters" button opening a full-height sheet with the same sections; active labels stay above the list.
-- Tool rows stack: image, then text, then the meta table.
+- Tool rows: small picture beside name, price and level; the sentence below at full width, then one differentiator and the feels. Listing page: picture, name, price panel, description, then the rest.
 
 ## Copy
 Short, plain, a bit of personality, no hype. Category/shelf descriptions and intros are drafted in `data/taxonomy.json`.

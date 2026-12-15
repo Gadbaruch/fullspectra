@@ -23,9 +23,9 @@ import KitFlow from '../../components/KitFlow.astro';
       <p class="kit-msg" id="kit-msg" role="status"></p>
     </header>
     <p class="kit-loading" id="kit-loading">Picking your tools…</p>
-    <section class="kit-group" data-group="free" hidden><h2 class="sec">FREE · GET IT TODAY</h2><div class="kit-grid"></div></section>
-    <section class="kit-group" data-group="paid" hidden><h2 class="sec" id="kit-paid-h">WORTH PAYING FOR</h2><div class="kit-grid"></div></section>
-    <section class="kit-group" data-group="wild" hidden><h2 class="sec">WILDCARD · SOMETHING DIFFERENT</h2><div class="kit-grid"></div></section>
+    <section class="kit-group" data-group="free" hidden><h2 class="sec">Free, get it today</h2><div class="kit-grid"></div></section>
+    <section class="kit-group" data-group="paid" hidden><h2 class="sec" id="kit-paid-h">Worth paying for</h2><div class="kit-grid"></div></section>
+    <section class="kit-group" data-group="wild" hidden><h2 class="sec">Wildcard, something different</h2><div class="kit-grid"></div></section>
     <p class="kit-none" id="kit-none" hidden>Nothing fits all of that yet. Try a bigger budget or another device, or <a href="/kit/">start over</a>.</p>
     <p class="kit-foot">Picked by matching what you told us with each tool's sound, level, price and platforms. Nobody pays to be here. Links go to our listing pages, then straight to the developer.</p>
   </div>
@@ -114,7 +114,7 @@ import KitFlow from '../../components/KitFlow.astro';
   .kit-msg:empty { display: none; }
   .kit-loading { color: var(--text-3b); }
   .kit-group { margin: 0 0 30px; }
-  .kit-group h2 { margin: 0 0 12px; font-weight: 400; }
+  .kit-group h2 { margin: 0 0 12px; font-size: 20px; }
   .kit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .kt { display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; color: var(--text); text-decoration: none; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-2); transition: box-shadow var(--ease), transform var(--ease); }
   .kt:hover { box-shadow: 0 0 0 1px var(--text-4), var(--shadow-card); transform: translateY(-2px); }

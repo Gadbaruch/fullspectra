@@ -11,7 +11,7 @@ interface DemoItem { title: string; youtube_id: string; source: string; official
 interface Props { demos: DemoItem[] }
 const { demos } = Astro.props;
 const thumb = (id: string) => (existsSync(join(process.cwd(), 'public/thumbs/yt', `${id}.jpg`)) ? `/thumbs/yt/${id}.jpg` : undefined);
-const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.source.toUpperCase() + (d.official ? ' · OFFICIAL' : ''), short: d.kind === 'short', thumb: thumb(d.youtube_id) }));
+const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.source + (d.official ? ' · official' : ''), short: d.kind === 'short', thumb: thumb(d.youtube_id) }));
 ---
 <div class="demo-strip" data-demos={JSON.stringify(feed)}>
   {demos.length > 2 && (
@@ -26,14 +26,14 @@ const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.sou
         <button type="button" class="facade" data-open={i} aria-label={`Play ${d.short ? 'short' : 'video'}: ${d.title}`}>
           {d.thumb && <img class="poster" src={d.thumb} alt="" loading="lazy" decoding="async" />}
           <span class="play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2.5 L11.5 7 L4 11.5 Z" fill="var(--text)" /></svg></span>
-          <span class="hint mono">{d.short ? 'SHORT' : 'VIDEO'}</span>
+          {d.short && <span class="hint">Short</span>}
         </button>
         <div class="demo-title">{d.title}</div>
-        <div class="mono demo-src">{d.source}</div>
+        <div class="demo-src">{d.source}</div>
       </div>
     ))}
   </div>
-  <p class="mono yt-note">Preview images from YouTube · videos play from YouTube when you press play</p>
+  <p class="yt-note">Videos play from YouTube when you press play.</p>
 
   <dialog class="feed" aria-label="Demo videos">
     <div class="feed-inner">
@@ -42,7 +42,7 @@ const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.sou
         <button type="button" class="nav-btn" data-close aria-label="Close">✕</button>
       </div>
       <div class="feed-stage" data-stage></div>
-      <div class="feed-meta"><div data-title class="demo-title"></div><div data-src class="mono demo-src"></div></div>
+      <div class="feed-meta"><div data-title class="demo-title"></div><div data-src class="demo-src"></div></div>
       <div class="feed-nav">
         <button type="button" class="nav-btn" data-step="-1" aria-label="Previous demo">↑</button>
         <button type="button" class="nav-btn" data-step="1" aria-label="Next demo">↓</button>
@@ -123,10 +123,10 @@ const feed = demos.map((d) => ({ id: d.youtube_id, title: d.title, source: d.sou
   .demo-card .facade:has(.poster) .hint { color: #E6EAF2; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
   .demo-card .facade:hover .play { background: var(--hover-2); }
   .demo-strip .play { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--hover); box-shadow: inset 0 0 0 1px var(--muted-2); transition: background var(--ease); }
-  .demo-card .hint { position: absolute; left: 10px; bottom: 8px; font-size: 9px; letter-spacing: 1.5px; color: var(--text-3b); }
-  .demo-title { margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-strong); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .demo-src { font-size: 9.5px; color: var(--text-3b); margin-top: 2px; letter-spacing: .3px; }
-  .yt-note { margin: 10px 0 0; font-size: 9.5px; letter-spacing: .5px; color: var(--text-4); }
+  .demo-card .hint { position: absolute; left: 10px; bottom: 8px; font-size: 12px; font-weight: 500; color: var(--text-3b); }
+  .demo-title { margin-top: 8px; font-size: 14px; font-weight: 500; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .demo-src { font-size: 13px; font-weight: 400; line-height: 1.35; color: var(--text-3b); margin-top: 3px; }
+  .yt-note { margin: 12px 0 0; font-size: 12.5px; font-weight: 400; color: var(--text-3b); }
 
   /* The player stays dark in both themes. */
   dialog.feed { --text: #E6EAF2; --text-strong: #D5DBE5; --text-nav: #C9D1DF; --text-2b: #9AA3B5; --text-3b: #858EA0; --border-2: #2A3140; --hover: rgba(255,255,255,.06); --hover-2: rgba(255,255,255,.12); color-scheme: dark; }

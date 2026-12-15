@@ -21,7 +21,7 @@ const cats = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at
 const metaDesc = clipText(`${Keyword} music software: ${items.length} ${items.length === 1 ? 'plugin or app that sounds and feels' : 'plugins and apps that sound and feel'} ${keyword}${cats ? ` in ${cats}` : ''}. Each with demos, prices and where to get it.`);
 ---
 <Base title={`${Keyword} music software & plugins`} description={metaDesc}>
-  <nav aria-label="Path" class="path mono"><a class="crumb" href="/">LIBRARY</a><span aria-hidden="true">/</span><a class="crumb" href="/feels/">FEELS</a><span aria-hidden="true">/</span></nav>
+  <nav aria-label="Path" class="path"><a class="crumb" href="/">Library</a><span aria-hidden="true">/</span><a class="crumb" href="/feels/">Feels</a></nav>
   <div class="head">
     <h1><span class="dot" style={`background:${keywordColor(keyword)}`}></span>{keyword}</h1>
     <p>{intro}</p>
@@ -37,17 +37,17 @@ const metaDesc = clipText(`${Keyword} music software: ${items.length} ${items.le
   ))}
 </Base>
 <style>
-  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 11px; letter-spacing: 1.5px; }
+  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 14px; font-weight: 400; }
   .path span { color: var(--muted-2); }
   .head { margin-bottom: 26px; max-width: 760px; }
-  h1 { margin: 0; display: flex; align-items: center; gap: 14px; font-weight: 200; font-size: 30px; }
+  h1 { margin: 0; display: flex; align-items: center; gap: 14px; font-weight: 500; font-size: 32px; letter-spacing: -.6px; }
   .dot { width: 10px; height: 10px; border-radius: 50%; }
-  .head p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-2b); }
-  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 13px; }
+  .head p { margin: 10px 0 0; font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--text-2b); }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 14px; font-weight: 400; }
   .jump a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
-  .jump .mono { font-size: 10px; color: var(--text-3b); }
+  .jump .mono { font-family: var(--font); font-size: 12px; color: var(--text-3b); }
   .group { margin-top: 30px; scroll-margin-top: 20px; }
-  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 19px; font-weight: 300; }
+  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 22px; font-weight: 500; }
   .group h2 a { color: var(--text); text-decoration: none; }
-  .group h2 .mono { font-size: 11px; color: var(--text-3b); }
+  .group h2 .mono { font-family: var(--font); font-weight: 400; font-size: 15px; color: var(--text-3b); }
 </style>

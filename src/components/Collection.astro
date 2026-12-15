@@ -32,7 +32,7 @@ const jsonLd = {
 };
 ---
 <Base title={title} description={description} jsonLd={jsonLd}>
-  <nav aria-label="Path" class="path mono"><a class="crumb" href="/">LIBRARY</a><span aria-hidden="true">/</span></nav>
+  <nav aria-label="Path" class="path"><a class="crumb" href="/">Library</a></nav>
   <header class="head">
     <h1>{h1}</h1>
     <p>{intro}</p>
@@ -50,7 +50,7 @@ const jsonLd = {
     ))}
   </ShelfList>
   <aside class="more">
-    <h2 class="sec">KEEP LOOKING</h2>
+    <h2 class="sec">Keep looking</h2>
     <ul>
       <li><a href={more.url}>{more.label}</a></li>
       {related.map((l) => <li><a href={listHref(l.slug)}>{l.data.title}</a></li>)}
@@ -59,10 +59,10 @@ const jsonLd = {
   </aside>
 </Base>
 <style>
-  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 11px; letter-spacing: 1.5px; }
+  .path { display: flex; gap: 8px; margin-bottom: 8px; font-size: 14px; font-weight: 400; }
   .path span { color: var(--muted-2); }
   .head { margin-bottom: 28px; max-width: 760px; }
-  h1 { margin: 0; font-weight: 200; font-size: 30px; letter-spacing: -.3px; line-height: 1.2; }
+  h1 { margin: 0; font-weight: 500; font-size: 32px; letter-spacing: -.6px; line-height: 1.2; }
   .head p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-2b); }
   .head .note { font-size: 13.5px; color: var(--text-3); }
   .jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 13px; }
@@ -70,7 +70,7 @@ const jsonLd = {
   .jump .mono { font-size: 10px; color: var(--text-3b); }
   .group { margin-top: 30px; scroll-margin-top: 20px; }
   .group[hidden] { display: none; }
-  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 19px; font-weight: 300; }
+  .group h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 22px; font-weight: 500; }
   .more { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hair); }
   .more h2 { font-weight: 400; margin: 0 0 10px; }
   .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }

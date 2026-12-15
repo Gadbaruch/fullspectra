@@ -216,6 +216,19 @@ export const isFree = (d: Listing['data']) => d.price_usd === 0 && ['free', 'ope
 /** Free, or with a free version to keep using. A subscription at $0 has a free tier (schema rule since 13 Dec 2026: trial-only subscriptions carry their cheapest plan's price). */
 export const hasFreeVersion = (d: Listing['data']) => isFree(d) || (d.price_usd === 0 && (d.price_model === 'freemium' || d.price_model === 'subscription'));
 
+/** The summary's first sentence: what the tool is, whole rather than cut off. `rest` is what follows it. */
+export function splitSummary(e: Listing): { lead: string; rest: string } {
+  const s = summaryOf(e).replace(/\s+/g, ' ').trim();
+  // Very short openers ("A spectral phaser plugin.") keep the next sentence too. A sentence ends at . ! or ? before a space and a capital; not after "e.g.", "vs." or an initial ("J. Chowning").
+  for (const m of s.matchAll(/[.!?]["”’)]?(?= ["“‘(]?[A-Z0-9])/g)) {
+    const end = m.index + m[0].length;
+    if (end < 60 || /(?:\b(?:e\.g|i\.e|vs|feat|approx|no|dr|mr|ms|st|inc|ltd)|\b[A-Z])\.$/i.test(s.slice(0, end))) continue;
+    return { lead: s.slice(0, end), rest: s.slice(end + 1) };
+  }
+  return { lead: s, rest: '' };
+}
+export const leadOf = (e: Listing) => splitSummary(e).lead;
+
 /** The public summary: the text under `## Summary`, up to the next heading or the curator marker. */
 export function summaryOf(e: Listing): string {
   return e.body?.match(/##\s*Summary\s+([\s\S]*?)(?=\n##\s|\n<!--|$)/)?.[1].trim() ?? '';

@@ -57,7 +57,7 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
   <PageHead title="Feels" intro={intro} />
 
   <section aria-labelledby="h-broad">
-    <h2 id="h-broad" class="mono sec">ACROSS THE LIBRARY</h2>
+    <h2 id="h-broad" class="sec">Across the library</h2>
     <div class="broad">
       {broad.map((b) => (
         <a class="tile" href={b.url} style={`--a:${b.col}`}>
@@ -69,21 +69,21 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
           </span>
           <span class="t-name"><i class="dot"></i>{b.name}</span>
           <span class="t-desc">{b.desc}</span>
-          <span class="t-n mono">{b.items.length} {b.items.length === 1 ? 'tool' : 'tools'} →</span>
+          <span class="t-n">{b.items.length} {b.items.length === 1 ? 'tool' : 'tools'} →</span>
         </a>
       ))}
     </div>
   </section>
 
   <section aria-labelledby="h-top">
-    <h2 id="h-top" class="mono sec">MOST COMMON FEELS</h2>
+    <h2 id="h-top" class="sec">Most common feels</h2>
     <ol class="top">
       {top.map((f) => (
         <li>
           <a href={`/feels/${f.k}/`} style={`--a:${keywordColor(f.k)};--w:${Math.max(6, Math.round((f.n / max) * 100))}%`}>
             <span class="f-name">{f.k}</span>
             <span class="bar" aria-hidden="true"><i></i></span>
-            <span class="mono f-n">{f.n}</span>
+            <span class="f-n">{f.n}</span>
           </a>
         </li>
       ))}
@@ -99,7 +99,7 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
   </section>
 
   <section aria-labelledby="h-shelves">
-    <h2 id="h-shelves" class="mono sec">BY CATEGORY</h2>
+    <h2 id="h-shelves" class="sec">By category</h2>
     <p class="sub">The most common feels in each category; open one to see them all.</p>
     <div class="cats">
       {shelves.map((g) => (
@@ -123,7 +123,7 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
 
 <style>
   section { margin-bottom: 44px; }
-  .sec { margin: 0 0 14px; font-size: 11px; font-weight: 400; letter-spacing: 1.6px; color: var(--text-3b); }
+  .sec { margin: 0 0 14px; font-size: 20px; color: var(--text-hi); }
   .sub { margin: -6px 0 16px; font-size: 13px; color: var(--text-3); }
 
   .broad { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
@@ -133,34 +133,34 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
   .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); height: 64px; background: var(--p0); }
   .thumbs img, .thumbs .blank { width: 100%; height: 64px; object-fit: cover; display: block; }
   .thumbs img + img, .thumbs img + .blank, .thumbs .blank + img, .thumbs .blank + .blank { border-left: 1px solid var(--hair); }
-  .t-name { display: flex; align-items: center; gap: 9px; padding: 14px 16px 0; font-size: 17px; font-weight: 300; }
+  .t-name { display: flex; align-items: center; gap: 9px; padding: 14px 16px 0; font-size: 18px; font-weight: 500; }
   .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--a); flex: none; }
-  .t-desc { padding: 6px 16px 0; font-size: 13px; line-height: 1.45; color: var(--text-2b); flex: 1; }
-  .t-n { padding: 12px 16px 14px; font-size: 11px; color: var(--text-3b); }
+  .t-desc { padding: 6px 16px 0; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-2); flex: 1; }
+  .t-n { padding: 12px 16px 14px; font-size: 13px; font-weight: 400; color: var(--text-3b); }
   .tile:hover .t-n { color: var(--text); }
 
   .top { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 32px; }
   .top a { display: grid; grid-template-columns: 150px minmax(0, 1fr) 32px; align-items: center; gap: 12px; padding: 7px 0; text-decoration: none; color: var(--text); border-bottom: 1px solid var(--hair); }
   .top a:hover .f-name { color: var(--text-hi); }
-  .f-name { font-size: 15px; font-weight: 300; }
+  .f-name { font-size: 15px; font-weight: 400; }
   .bar { height: 4px; border-radius: 2px; background: var(--hover); overflow: hidden; }
   .bar i { display: block; width: var(--w); height: 100%; background: var(--a); opacity: .75; }
-  .f-n { font-size: 11px; color: var(--text-3b); text-align: right; }
+  .f-n { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--text-3b); text-align: right; }
   .more { margin-top: 14px; }
   .more summary { cursor: pointer; font-size: 13px; color: var(--text-2); }
   .more summary:hover { color: var(--text-hi); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-  .n { margin-left: 7px; font-family: var(--mono); font-size: 10px; opacity: .6; }
+  .n { margin-left: 7px; font-size: 12px; opacity: .7; }
 
   .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 28px 40px; }
-  h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 6px; font-size: 16px; font-weight: 300; }
+  h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 6px; font-size: 16px; font-weight: 500; }
   h3 a { color: var(--text); }
   h3 a:hover { color: var(--text-hi); }
   .cat ul { list-style: none; margin: 0; padding: 0; }
   .cat li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--hair); }
   .shelf { font-size: 14px; color: var(--text); }
   .shelf:hover { color: var(--text-hi); }
-  .shelf .mono { margin-left: 8px; font-size: 10px; color: var(--text-3b); }
+  .shelf .mono { margin-left: 8px; font-family: var(--font); font-size: 12px; color: var(--text-3b); }
   .sf { display: flex; flex-wrap: wrap; gap: 5px; }
   .sf .kw { height: 24px; padding: 0 9px; font-size: 12px; }
 

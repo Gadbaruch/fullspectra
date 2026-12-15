@@ -58,7 +58,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   <div class="layout">
     <aside id="filters" class="filters" aria-label="Filters" data-filters>
       <div class="sheet-head">
-        <span class="sec" style="margin:0">FILTERS</span>
+        <span class="sec" style="margin:0">Filters</span>
         <button type="button" class="iconbtn" data-close-filters aria-label="Close filters">
           <svg width="13" height="13" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2 L8 8 M8 2 L2 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"></path></svg>
         </button>
@@ -66,7 +66,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
       <div class="filters-body">
         {feels.length > 0 && (
           <div role="group" aria-label="Feels">
-            <div class="sec">FEELS</div>
+            <div class="sec">Feels</div>
             <div class="chips">
               {feels.map((f) => (
                 <button type="button" class="chip" aria-pressed="false" data-feel={f} data-col={keywordColor(f)} style="height:26px;padding:0 9px">{f}</button>
@@ -77,7 +77,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
 
         {instOptions.length > 1 && (
           <div role="group" aria-label="Instrument">
-            <div class="sec">INSTRUMENT</div>
+            <div class="sec">Instrument</div>
             {instOptions.map((v) => (
               <button type="button" class="opt" aria-pressed="false" data-inst={v} style="width:100%"><span class="box" set:html={check} />{INSTRUMENT_LABEL[v]}</button>
             ))}
@@ -85,7 +85,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
         )}
 
         <div role="group" aria-label="Tags">
-          <div class="sec">TAGS</div>
+          <div class="sec">Tags</div>
           <div class="chips">
             {TAGS.filter((t) => !(TAG_FEEL[t] && feels.includes(TAG_FEEL[t]))).map((t) => (
               <button type="button" class="chip" aria-pressed="false" data-tag={t} data-col={TAG_COLOR[t]} style="height:26px;padding:0 9px">{TAG_LABEL[t]}</button>
@@ -98,8 +98,8 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
           return (
             <div role="group" aria-label={sl.label} data-slider={sl.key} data-n={n}>
               <div style="display:flex;justify-content:space-between;align-items:baseline">
-                <div class="sec" title={sl.help}>{sl.label.toUpperCase()}</div>
-                <div class="slider-val" data-val data-any={sl.any} style="font-size:12px;color:var(--text-2b)">{sl.any}</div>
+                <div class="sec" title={sl.help}>{sl.label}</div>
+                <div class="slider-val" data-val data-any={sl.any} style="font-size:13px;font-weight:400;color:var(--text-2b)">{sl.any}</div>
               </div>
               <div class="track">
                 <span class="rail" style={`background:${sl.grad};opacity:0.22`}></span>
@@ -116,7 +116,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
         })}
 
         <div role="group" aria-label="Runs on">
-          <div class="sec">RUNS ON</div>
+          <div class="sec">Runs on</div>
           {RUNS.map((r) => (
             <button type="button" class="opt" aria-pressed="false" data-runs={r} style="width:100%"><span class="box" set:html={check} />{RUNS_LABEL[r] ?? r}</button>
           ))}
@@ -124,7 +124,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
 
         {showFormat && (
           <div role="group" aria-label="Format">
-            <div class="sec">FORMAT</div>
+            <div class="sec">Format</div>
             {fmtOptions.map((f) => (
               <button type="button" class="opt" aria-pressed="false" data-fmt={f} style="width:100%"><span class="box" set:html={check} />{f}</button>
             ))}
@@ -134,7 +134,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
         {devs.length > 1 && (
           <div role="group" aria-label="Developers" class="devs" data-devs>
             <div style="display:flex;justify-content:space-between;align-items:baseline">
-              <div class="sec">DEVELOPERS</div>
+              <div class="sec">Developers</div>
               <div class="mono dev-total">{devs.length}</div>
             </div>
             {devs.length > DEV_SHOWN && (
@@ -178,7 +178,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
             <select data-sort aria-label="Sort tools">
               {Object.entries(SORTS).map(([k, v]) => <option value={k}>{v}</option>)}
             </select>
-            <span aria-hidden="true">▾</span>
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" /></svg>
           </span>
         </label>}
       </div>
@@ -199,11 +199,11 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 44px; align-items: start; }
   .filters-body { display: flex; flex-direction: column; gap: 26px; padding-top: 2px; }
   .chips { display: flex; flex-wrap: wrap; gap: 5px; }
-  .ends { display: flex; justify-content: space-between; margin: 2px 8px 0; font-family: var(--mono); font-size: 10px; color: var(--text-3b); }
+  .ends { display: flex; justify-content: space-between; margin: 2px 8px 0; font-size: 12px; font-weight: 400; color: var(--text-3b); }
   .active { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 18px; }
-  .list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; margin: 4px 0 6px; font-size: 13px; color: var(--text-3); }
+  .list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; margin: 4px 0 14px; font-size: 14px; font-weight: 400; color: var(--text-2b); }
   .count-wrap { display: inline-flex; align-items: center; gap: 14px; white-space: nowrap; }
-  .free-switch { display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px 0 6px; border: 0; border-radius: 14px; background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-3); color: var(--text-2b); font: 300 13px var(--font); cursor: pointer; transition: color var(--ease), box-shadow var(--ease); }
+  .free-switch { display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px 0 6px; border: 0; border-radius: 14px; background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-3); color: var(--text-2b); font: 400 13px var(--font); cursor: pointer; transition: color var(--ease), box-shadow var(--ease); }
   .free-switch:hover { color: var(--text-hi); }
   .free-switch .sw { position: relative; width: 26px; height: 16px; border-radius: 8px; background: var(--hover); transition: background var(--ease); }
   .free-switch .sw i { position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--text-3); transition: transform var(--ease), background var(--ease); }
@@ -212,9 +212,9 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .free-switch[aria-pressed='true'] .sw i { transform: translateX(10px); background: #4FD8C8; }
   .sort { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
   .sort-wrap { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--text-nav); }
-  .sort select { appearance: none; border: 0; background: none; color: var(--text-nav); font: inherit; padding: 2px 14px 2px 2px; margin-right: -12px; cursor: pointer; }
+  .sort select { appearance: none; field-sizing: content; border: 0; background: none; color: var(--text-nav); font: inherit; padding: 2px 14px 2px 2px; margin-right: -12px; cursor: pointer; }
   .sort select option { background: var(--field-2); color: var(--text); }
-  .sort-wrap span { pointer-events: none; font-size: 11px; }
+  .sort-wrap svg { pointer-events: none; }
   .dev-total { font-size: 10px; color: var(--text-3b); }
   .dev-search { display: flex; align-items: center; gap: 8px; height: 30px; margin: 2px 0 6px; padding: 0 10px; border-radius: 8px; color: var(--text-3); background: var(--field-1); box-shadow: inset 0 0 0 1px var(--border-3); }
   .dev-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: none; color: var(--text); font: 300 13px var(--font); }

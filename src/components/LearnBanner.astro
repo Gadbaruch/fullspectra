@@ -1,60 +1,38 @@
 ---
-// The link from a shelf to its beginner's guide: a wide, short banner under the intro, so it stands
-// out without pushing the tools far down.
+// The link from a shelf to its beginner's guide: a wide, short strip under the intro with the shelf's
+// drawing, so it stands out without pushing the tools far down.
 import type { Guide } from '../lib/guides';
 import { learnHref } from '../lib/guides';
 import type { Resolved } from '../lib/taxonomy';
-import { nodeColor } from '../lib/node-color';
-import GuideIcon from './GuideIcon.astro';
+import ShelfPrint from './ShelfPrint.astro';
 interface Props { guide: Guide; ctx: Resolved }
 const { guide, ctx } = Astro.props;
 const { category: c, shelf: s, sub: x } = ctx;
 const name = (x ?? s)!.name;
-const accent = nodeColor(c, s, x);
 const g = guide.data;
-const extras = [g.demos.length ? `${g.demos.length === 1 ? 'A sound' : 'Sounds'} to play` : null, 'diagrams', g.famous.length ? 'famous songs' : null].filter(Boolean) as string[];
+const extras = [g.demos.length ? `${g.demos.length === 1 ? 'a sound' : 'sounds'} to play` : null, 'diagrams', g.famous.length ? 'famous songs' : null].filter(Boolean) as string[];
 ---
-<a class="learn" href={learnHref(g.path)} style={`--acc:${accent}`}>
-  <span class="ico" aria-hidden="true"><GuideIcon size={32} color={accent} /></span>
+<a class="learn" href={learnHref(g.path)}>
+  <span class="pic"><ShelfPrint slug={(x ?? s)!.slug} cat={c} /></span>
   <span class="txt">
-    <span class="kick mono">NEW HERE? · LEARN · {g.read_min} MIN READ</span>
     <span class="ttl">{name}, explained from zero</span>
-    <span class="sub">{extras.join(', ').replace(/^./, (c) => c.toUpperCase())}, and where to start.</span>
+    <span class="sub">New here? A {g.read_min}-minute read with {extras.join(', ')} and where to start.</span>
   </span>
   <span class="go">Open the guide <span aria-hidden="true">→</span></span>
 </a>
 <style>
-  .learn {
-    position: relative; display: flex; align-items: center; gap: 22px; margin: -6px 0 24px; padding: 16px 20px;
-    text-decoration: none; color: var(--text); overflow: hidden;
-    background:
-      radial-gradient(120% 180% at 0% 50%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 60%),
-      linear-gradient(180deg, var(--p1), var(--p2));
-    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 45%, var(--border-2)), var(--shadow-card);
-    border-radius: var(--r-card);
-    transition: box-shadow var(--ease), transform var(--ease);
-  }
-  .learn::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--acc); }
-  .learn:hover { box-shadow: inset 0 0 0 1px var(--acc), var(--shadow-card-hover); transform: translateY(-1px); }
-  .learn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
-  /* The guide sign (an academy hat) on a tile in the shelf's colour (nodeColor); it turns when the banner is hovered. */
-  .ico { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; color: var(--acc);
-    background: color-mix(in srgb, var(--acc) 14%, var(--p1)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 40%, transparent); }
-  html[data-theme='light'] .ico { color: color-mix(in oklab, var(--acc) 55%, #000); }
-  .txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
-  .kick { font-size: 10.5px; letter-spacing: 1.4px; color: var(--acc); }
-  html[data-theme='light'] .kick { color: color-mix(in oklab, var(--acc) 45%, #000); }
-  .ttl { font-size: 21px; font-weight: 300; letter-spacing: -.2px; color: var(--text-hi); }
-  .sub { font-size: 13.5px; color: var(--text-2b); }
-  .go {
-    flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; font-size: 14px; font-weight: 500;
-    color: #0C0F14; background: var(--grad-button); border-radius: 999px; box-shadow: var(--shadow-btn); white-space: nowrap;
-  }
+  .learn { --cell: var(--p2); display: flex; align-items: center; gap: 26px; margin: 0 0 30px; padding: 18px 22px; text-decoration: none; color: var(--text); background: var(--cell); box-shadow: 0 0 0 1px var(--border-2); transition: background var(--ease); }
+  .learn:hover { --cell: var(--p0); }
+  .pic { flex: none; width: 168px; }
+  .txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+  .ttl { font-size: 19px; font-weight: 500; letter-spacing: -.2px; line-height: 1.25; color: var(--text-hi); }
+  .sub { font-size: 14.5px; font-weight: 400; line-height: 1.45; color: var(--text-2); }
+  .go { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; font-size: 14px; font-weight: 500; color: #0C0F14; background: var(--grad-button); border-radius: 9px; white-space: nowrap; }
   @media (max-width: 720px) {
-    .learn { flex-wrap: wrap; gap: 10px 14px; padding: 14px 16px; margin-top: -10px; }
-    .ico { width: 44px; height: 44px; border-radius: 12px; }
-    .ico :global(.li) { transform: scale(.78); }
-    .ttl { font-size: 18px; }
-    .go { width: 100%; justify-content: center; height: 38px; }
+    .learn { flex-wrap: wrap; gap: 12px 16px; padding: 16px; margin-bottom: 22px; }
+    .pic { width: 92px; }
+    .ttl { font-size: 17px; }
+    .sub { font-size: 13.5px; }
+    .go { width: 100%; justify-content: center; }
   }
 </style>
