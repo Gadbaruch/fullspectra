@@ -21,3 +21,4 @@ For data/listings/ace-studio.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 5); 6 demos checked with YouTube oEmbed; no images (SPA)
 - 2026-12-08 differentiator 3 reworded by agent (batch 7) after Emvoice One joined the shelf: Emvoice also renders voices on its servers.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.

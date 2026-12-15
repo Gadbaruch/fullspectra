@@ -30,7 +30,7 @@ differentiators:
   - text: "Works only as a plug-in: you write notes and type lyrics in its own piano roll inside the DAW."
   - text: "The free download includes demo versions of every voice, and full voices are bought one at a time."
   - text: "Sings in a solo voice, one syllable per note from an English dictionary; other words are entered as phonemes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: [ai]
 industry_use: none found
 risk_label: none

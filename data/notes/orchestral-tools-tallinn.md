@@ -17,3 +17,4 @@ For data/listings/orchestral-tools-tallinn.md. Never shown on the site.
 - 2026-12-09 images added (third-party YouTube frame from Julian Doe's patches demo) (Claude).
 - 2026-12-09 independent video demo(s) added: Guy Michelmore, Benjamin Botkin (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.

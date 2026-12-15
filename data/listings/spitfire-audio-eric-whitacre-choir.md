@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Crafted and conducted by Eric Whitacre at AIR Studios to blend with Spitfire's orchestras."
   - text: "Intimate, gritty and suspenseful techniques beyond sacred clichés."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: lush
     why: "Wide choral pads in the Hall at AIR Studios."

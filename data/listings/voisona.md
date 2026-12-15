@@ -24,7 +24,7 @@ differentiators:
   - text: Unlike the others in this category, it also runs on iPhone and iPad, as a standalone app and an AUv3 plug-in.
   - text: The editor and the Chis-A voice are free; other voices are rented monthly or yearly or bought outright, and each can be tried on 10 seconds of a song.
   - text: You move the start of each phoneme on the timeline and draw pitch, vibrato, volume and huskiness freehand over the AI's curves.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "AI voice synthesis aimed at reproducing human singing, with falsetto and vowel drops entered as lyric symbols."

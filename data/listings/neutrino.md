@@ -25,7 +25,7 @@ differentiators:
   - text: Takes a MusicXML score from notation software as its input, and its AI estimates timing, pitch, voice quality and breathiness from it.
   - text: Free software whose official voice libraries were all free to download as of May 2025; 17 characters were published by September 2026.
   - text: Also runs in the browser as Neutrino Orbit, which stayed available while desktop downloads were suspended in November 2026.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: automatic
     why: "The AI decides timing, pitch and tone from the score; you don't draw singing parameters by hand."

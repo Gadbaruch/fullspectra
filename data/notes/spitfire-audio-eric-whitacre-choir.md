@@ -24,3 +24,4 @@ For data/listings/spitfire-audio-eric-whitacre-choir.md. Never shown on the site
 - 2026-12-08 backfilled to v13 (judgement, Claude): 2 differentiators, checked against all 1 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-08 differentiators re-checked against new shelf peers (dreamtonics-synthesizer-v-studio-2-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.

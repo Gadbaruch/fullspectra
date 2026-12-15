@@ -26,3 +26,4 @@ For data/listings/izotope-nectar-5.md. Never shown on the site.
 - 2026-12-10 audit: image from izotope.com (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) dreamtonics-vocoflex: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-h910-harmonizer`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 checked against new shelf peers (gainway-audio-love-vox): differentiators still hold, no change.

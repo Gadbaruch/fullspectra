@@ -18,3 +18,4 @@ For data/listings/emvoice-one.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Real instruments › Voices because the official demo presents it as "a Real Singer in your DAW", and the manual describes notes and lyrics turned into a sung vocal. Facts come from support.emvoiceapp.com (user manual), Emvoice's YouTube channel, MusicRadar, gearnews, BPB and KVR (search results), and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.

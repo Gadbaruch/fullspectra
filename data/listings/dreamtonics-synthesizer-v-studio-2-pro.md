@@ -24,7 +24,7 @@ differentiators:
   - text: "Sings typed lyrics with AI voices, both solo singers and choirs, whose tone you shape with vocal modes."
   - text: "In ARA hosts it can turn a sung audio clip into notes and lyrics to edit (voice-to-MIDI)."
   - text: "Voices are bought one by one, in several languages; the software includes one."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Dreamtonics' aim is lifelike singing with control over pitch, tone and expression."

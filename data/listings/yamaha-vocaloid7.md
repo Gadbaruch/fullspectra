@@ -22,7 +22,7 @@ differentiators:
   - text: Imports projects from other singing editors, including Synthesizer V (SVP), UTAU (UST), CeVIO (CCS) and VoiSona (TSSLN), plus MIDI and MusicXML.
   - text: Runs inside Cubase's own Key Editor, and the box includes Cubase AI.
   - text: Has a free two-track Lite version and still loads voicebanks made for VOCALOID3 to 6.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: [ai]
 instrument: [voice]
 keywords:

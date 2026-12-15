@@ -3277,6 +3277,18 @@ ubisoft:
   checked: false
   source: https://store.steampowered.com/app/2834910
 
+gainway-audio:
+  name: Gainway Audio
+  site: https://gainwayaudio.com/
+  kind: indie
+  about: "New maker of instruments and effects, including PODS, Goldmouth and Love Vox."
+  checked: false
+  source: https://gainwayaudio.com/
+  community:
+    channels:
+      - label: Instagram
+        url: https://www.instagram.com/gainwayaudio/
+
 gaudio-lab:
   name: Gaudio Lab
   site: https://www.gaudiolab.com/

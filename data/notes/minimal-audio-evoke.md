@@ -21,3 +21,4 @@ For data/listings/minimal-audio-evoke.md. Never shown on the site.
 - 2026-12-13 critic: price_note quoted a sale price (€64.50) as if current; now list price only ($129 per KVR/Plugin Boutique). Facts, image, Feels, category otherwise ok; minimal.audio blocks automated checks (403), so checked via KVR (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) dreamtonics-vocoflex: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-h910-harmonizer`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 checked against new shelf peers (gainway-audio-love-vox): differentiators still hold, no change.

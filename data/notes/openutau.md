@@ -21,3 +21,4 @@ For data/listings/openutau.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 7), requested by Gad. Filed under Real instruments › Voices because the README calls it "a free, open-source editor made for the UTAU community" for creating "songs and covers" with singing voicebanks. Facts come from the README and LICENSE (raw.githubusercontent.com), the repository's build workflow and project file, search results, and YouTube oEmbed.
 - 2026-12-08 differentiator 1 reworded by agent (batch 8): "the only one here that runs on Linux" no longer holds now that NEUTRINO (also Linux) is on the shelf; NEUTRINO and CeVIO AI added to every `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.

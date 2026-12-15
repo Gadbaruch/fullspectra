@@ -31,7 +31,7 @@ differentiators:
   - text: "Free and open source under the MIT licence, and runs on Linux as well as Windows and macOS."
   - text: "Sings with community-made UTAU voicebanks and most UTAU resamplers, and can also host ENUNU AI singers."
   - text: "Phonemizers for VCV, CVVC and Arpasing voicebanks cover English, Japanese, Chinese, Korean, Russian and more."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: [ai]
 industry_use: none found
 risk_label: none

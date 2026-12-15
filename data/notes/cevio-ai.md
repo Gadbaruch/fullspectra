@@ -16,3 +16,4 @@ For data/listings/cevio-ai.md. Never shown on the site.
 ## History
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Voices: product pages describe CeVIO AI song voices that need the "CeVIO AIソングエディタ" (Song Editor) to sing. Facts from cevio.jp (products, downloads, about and the CeVIO AI user guide), search results for prices and mentions, and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
