@@ -3285,6 +3285,18 @@ gaudio-lab:
   checked: false
   source: https://www.gaudiolab.com/
 
+iof-sounds:
+  name: IOF Sounds
+  site: https://iofsounds.com/
+  kind: indie
+  about: "Producer IOF's shop: the Bedroom Drummer and IOF Drummer drum plug-ins, plus sample packs, presets and producer courses."
+  checked: false
+  source: https://iofsounds.com/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@iofsoundsplugins
+
 iced-audio:
   name: Iced Audio
   site: https://www.icedaudio.com/

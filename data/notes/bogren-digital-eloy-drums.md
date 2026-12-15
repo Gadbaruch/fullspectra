@@ -21,3 +21,4 @@ For data/listings/bogren-digital-eloy-drums.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under Instruments › Drums & percussion › Drum kits: Bogren files it under "Drums" in its shop menu and describes "Two signature kits… captured at Fascination Street Studios" with a full mixer, presets and MIDI grooves.
 - 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.
+- 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.

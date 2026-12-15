@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Free edition announced 14 Dec 2026 (Bedroom Producers Blog); standalone plug-in re-release walkthrough posted by Bogren on YouTube on 19 Nov 2026."
 added: 2026-12-14
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: aggressive
     why: "Two metal-focused kits from Slipknot's drummer, with double-kick tools for blast beats and fast passages."

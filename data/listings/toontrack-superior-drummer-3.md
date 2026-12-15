@@ -23,7 +23,7 @@ differentiators:
   - text: "230 GB core library recorded at Galaxy Studios with George Massenburg, with 11 extra room mics for playback up to 11.1 surround."
   - text: "Tracker turns multitrack or stereo drum recordings into MIDI, with bleed reduction, so a recorded kit can be replaced or layered."
   - text: "Loads both its own SDX libraries and EZdrummer's EZX expansions, and mixes drums from all of them in one kit."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Multi-mic acoustic kits with bleed between mics."

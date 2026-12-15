@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2024-08"
 last_update_note: "VSL changelog: content compressed for much smaller installs (Aug 2024); new MIDI-loop categories Cinematic II and Rock and a remap for Superior Drummer MIDI files (8 Oct 2019); timing fix (17 Dec 2018). Launched with an introductory offer until 5 Dec 2018 (ProSoundWeb, via search results)."
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Three kits recorded together in a scoring-stage hall (a 1975 Sonor Acryl, a 2017 Tama Star, a 1972 Tama Superstar), playable at once in their stage positions or centred."
   - text: "Over 3,500 MIDI loops, many holding three complementary parts in one file, one for each kit, for multi-drummer grooves."

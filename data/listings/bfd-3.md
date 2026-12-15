@@ -23,7 +23,7 @@ differentiators:
   - text: "Models tom resonance and bleed that follow each drum's tuning, plus a swell model for cymbal washes."
   - text: "48 built-in effects, 13 of them from AIR Music Tech, with DCAM-modelled compression and an external sidechain input."
   - text: "Groove Editor with rudiment-based pattern editing, plus 82 Groove Palettes of session-drummer performances."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Multi-mic acoustic kits with modelled resonance and bleed."

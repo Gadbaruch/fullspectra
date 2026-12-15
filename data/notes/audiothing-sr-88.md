@@ -12,3 +12,4 @@ For data/listings/audiothing-sr-88.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Drum kits: AudioThing calls it a sample-based plugin emulation of an 80s analog drum machine.
+- 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.

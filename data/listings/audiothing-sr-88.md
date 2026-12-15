@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-02"
 last_update_note: "v1.6.2 (29 Feb 2024) per AudioThing's changelog: brightness and contrast controls, memory fixes; iOS version released the same day"
 added: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 differentiators:
   - text: "Models a rare early-1980s analog rhythm box, the Sound Master Memory Rhythm SR-88, with just five voices: kick, snare, two hi-hats and cymbal."

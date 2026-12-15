@@ -24,7 +24,7 @@ differentiators:
   - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
   - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic kits recorded in studios."

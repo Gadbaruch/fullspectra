@@ -22,7 +22,7 @@ added: 2026-12-08
 differentiators:
   - text: Plays soul and funk drumming in the style of the 1960s and 70s, from 30 styles and 690 patterns triggered by holding keys.
   - text: Its styles share names with UJAM's Virtual Bassist DANDY, so picking the same style in both gives matching bass and drum parts.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: funky
     why: "Built on soul and funk drumming, with styles for groovy genres as well as pop and rock."

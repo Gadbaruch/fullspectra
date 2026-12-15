@@ -21,7 +21,7 @@ differentiators:
   - text: Synthesises drum shells and heads with physical modelling, so you set a drum's size, tension, shell profile and stick tip instead of picking samples.
   - text: Every hit is computed, so repeated notes never repeat exactly (infinite round-robin).
   - text: No update since version 1.5 in February 2022.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 instrument: [percussion]
 keywords:
   - k: realistic
