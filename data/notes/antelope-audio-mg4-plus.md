@@ -1,0 +1,16 @@
+# MG4+: curator notes
+
+For data/listings/antelope-audio-mg4-plus.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- USD price ($119) is from Vintage King and Plugin Boutique in search results; Antelope's own page showed €119 to us (15 Dec 2026).
+- The hardware is named as the Mäag EQ4 by MusicRadar and Gearnews; Antelope's page only says "a legendary Series 500 EQ module" and that it is not affiliated.
+- First release: the product page's image dates from June 2020, when it ran only on Antelope interfaces; the native version came later. No dated version history found.
+- Image is small (1000 px wide); no larger official one found.
+- Used by: searched Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Equipboard; nothing about the plug-in. Antelope's artist names refer to the original hardware.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: Antelope titles it "6-Band EQ".

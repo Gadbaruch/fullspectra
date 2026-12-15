@@ -1,0 +1,17 @@
+# Giada: curator notes
+
+For data/listings/giada.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The Windows and Mac builds' signing status isn't stated and wasn't checked (nothing was downloaded).
+- The Mac download is for Apple Silicon only (arm64, v1.6.0).
+- The site also names FreeBSD, which isn't one of our platforms.
+- Image: cropped from the official composite to the main window; version not shown.
+- Some official videos are several years old and show earlier interfaces.
+- Used by: none found.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Live & looping: "Your hardcore loop machine … designed for DJs, live performers and electronic musicians" (official site).

@@ -1,0 +1,14 @@
+# STEREOVAULT: curator notes
+
+For data/listings/mastering-the-mix-stereovault.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Prices are the store's regular prices ($76 / €71.95); a Christmas sale ran on 15 Dec 2026 ($53 / €49.95).
+- No version number or changelog found; last update is the release month.
+- Used by: the names are testimonials on Mastering The Mix's page. Sound On Sound, MusicTech and Attack gave nothing. Reddit can't be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging: the product page titles it "Get The Right Stereo Width".

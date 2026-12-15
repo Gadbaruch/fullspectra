@@ -1,0 +1,15 @@
+# CARBON Q: curator notes
+
+For data/listings/mastering-the-mix-carbon-q.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Prices are the store's regular prices ($76 / €71.95); a Christmas sale ran on 15 Dec 2026 ($53 / €49.95). Coverage from October gave $80 / €70.95.
+- No manual page or changelog found (only a manual video); macOS and Windows versions are taken from the developer's other plug-ins.
+- One customer on the product page reported reference-track analysis failing; not checked further.
+- Used by: searched the usual outlets; only launch coverage. The product page has customer reviews but no named artists.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: the product page titles it "Connected EQ For Your Whole Mix".

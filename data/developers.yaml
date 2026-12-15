@@ -4624,6 +4624,18 @@ antelope-audio:
   about: Maker of audio interfaces, clocks and modelled effects that run natively or on its Synergy Core hardware.
   checked: false
   source: https://en.antelopeaudio.com/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/AntelopeAudio
+      - label: Instagram
+        url: https://www.instagram.com/antelope_audio/
+      - label: Facebook
+        url: https://www.facebook.com/AntelopeAudio/
+      - label: X
+        url: https://twitter.com/antelopeaudio
+      - label: SoundCloud
+        url: https://soundcloud.com/antelope_audio
 
 nugen-audio:
   name: NUGEN Audio
@@ -6390,3 +6402,20 @@ united-plugins:
   about: "A federation of small plug-in teams, among them JMG Sound, SounDevice Digital and FireSonic."
   checked: false
   source: https://unitedplugins.com/about
+
+damien-ronssin:
+  name: Damien Ronssin
+  site: https://neuralnote.co/
+  kind: indie
+  size: solo
+  about: French DSP and software engineer; makes the open-source audio-to-MIDI plug-in NeuralNote.
+  checked: false
+  source: https://ccrma.stanford.edu/events/neuralnote-audio-midi-plugin-using-machine-learning
+
+monocasual-laboratories:
+  name: Monocasual Laboratories
+  site: https://www.giadamusic.com/
+  kind: open-source
+  about: Giovanni A. Zuliani's project; makes the open-source loop machine Giada.
+  checked: false
+  source: https://github.com/monocasual/giada

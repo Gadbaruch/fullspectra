@@ -6710,8 +6710,9 @@
     "https://www.gearnews.com/mg4-freeware-plugin-antelope-audio-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "antelope-audio-mg4-plus"
   },
   {
    "name": "CARBON Q",
@@ -6723,8 +6724,9 @@
     "https://www.gearnews.com/mastering-the-mix-carbon-q-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "mastering-the-mix-carbon-q"
   },
   {
    "name": "SYMPH EQ",
@@ -6844,8 +6846,9 @@
     "https://bedroomproducersblog.com/2026/05/06/mastering-the-mix-stereovault/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "mastering-the-mix-stereovault"
   },
   {
    "name": "WIDE",
@@ -10443,9 +10446,10 @@
     "https://github.com/DamRsn/NeuralNote"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "neuralnote"
   },
   {
    "name": "Giada",
@@ -10456,9 +10460,10 @@
     "https://github.com/monocasual/giada"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "giada"
   },
   {
    "name": "YuE2 Studio",
@@ -11874,8 +11879,9 @@
     "https://www.synthtopia.com/content/2021/04/22/uvi-super-7-brings-back-the-electronic-sounds-of-the-80s/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "skipped",
+   "added": "2026-12-15",
+   "reason": "15 Dec 2026: a sound library that runs only in UVI Player or Falcon (UVI specs), so a single-host add-on"
   },
   {
    "name": "TAL-Sampler",
@@ -11888,8 +11894,9 @@
     "https://bedroomproducersblog.com/2015/08/18/tal-sampler-review/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "tal-sampler"
   },
   {
    "name": "Loop2Kit",

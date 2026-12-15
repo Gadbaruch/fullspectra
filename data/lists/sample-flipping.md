@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Take a record, a loop or a sound from your phone and turn it into something new."
 how_picked: "Tools for each step of a flip: pulling parts out of a mix, chopping them onto pads, bending time and pitch, and giving the result old-sampler grit. Two are free."
-updated: 2026-12-14
+updated: 2026-12-15
 sections:
   - heading: Pull it apart
     picks:
@@ -34,10 +34,10 @@ sections:
         why: "Drop in any sound and play it, with up to eight layers and five time-stretching algorithms. Built for turning found sounds and loops into instruments."
       - tool: baby-audio-warp
         why: "Free varispeed: slow audio down or speed it up cleanly, and a Stretch knob moves pitch independently of time. Tape-style slow-downs and chipmunk lifts."
-      - tool: waves-soundshifter
-        why: "Change key, tempo or length in real time or offline, and draw how the pitch moves over time."
   - heading: Old-sampler grit
     picks:
+      - tool: tal-sampler
+        why: "Resamples your sound through converter models from the Emulator II, S1000 and others, then runs it through analog-style filters. Four layers for building a playable instrument."
       - tool: arturia-emulator-ii-v
         why: "E-mu's 1980s Emulator II with its 8-bit sound and analog filters. Load your own samples for dusty, lo-fi sampler character."
       - tool: waves-rogue-samptone

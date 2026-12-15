@@ -17,7 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "v1.9.5, the version in the download link (15 Dec 2026)"
 keywords: [{"k": "lightweight", "why": "A small app with one job: voice in, MIDI file out."}, {"k": "real-time", "why": "Notes appear in the piano roll while you sing."}, {"k": "minimal", "why": "One window with record, preview, tempo and export."}]
-differentiators: [{"text": "Record, correct and export in one window: the sung line lands in a piano roll you can edit before saving a MIDI file."}, {"text": "Free with no paid version, where most voice-to-MIDI and audio-to-MIDI tools in this category are paid."}, {"text": "Runs on its own with a built-in metronome and preview, so a melody can be caught without opening a DAW."}]
+differentiators: [{"text": "Record, correct and export in one window: the sung line lands in a piano roll you can edit before saving a MIDI file."}, {"text": "Free with no paid version and no account; an optional donation goes to the maker."}, {"text": "Runs on its own with a built-in metronome and preview, so a melody can be caught without opening a DAW."}]
 tags: []
 risk_label: "use at your own risk"
 reality_confidence: "medium"

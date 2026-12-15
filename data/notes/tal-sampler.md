@@ -1,0 +1,15 @@
+# TAL-Sampler: curator notes
+
+For data/listings/tal-sampler.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: the product page shows "20% Intro Discount, 80$, 64$ + VAT" (15 Dec 2026), the same reduction TAL-Drum shows; $80 is used as the list price.
+- Screenshots on the product page show 10 mod-matrix slots; version 4.9.1 (Sept 2026) raised this to 15, so they are slightly older than the current build.
+- Bedroom Producers Blog's 2015 review exists but the site refuses automated requests, so it isn't listed.
+- Used by: searched Sound On Sound, MusicRadar, MusicTech, Attack, Equipboard and the open web; nothing sourced found. Reddit can't be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers: TAL calls it "a full featured analog modeled synthesizer with a sampler engine as sound source" and Plugin Boutique sells it as a sampler.

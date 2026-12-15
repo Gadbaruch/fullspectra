@@ -1,0 +1,16 @@
+# NeuralNote: curator notes
+
+For data/listings/neuralnote.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Licence: the code is Apache-2.0, but the MuScriptor model weights it downloads are CC BY-NC 4.0; the site says the weights can't be used commercially. It doesn't say what that means for MIDI made with them.
+- The Windows installer isn't code signed (stated on the site); the Mac build is signed and notarized. No risk label: public code and releases since March 2023.
+- All third-party demos found show version 1, which used Spotify's Basic Pitch and looked different; no video of version 2 found.
+- Bedroom Producers Blog's article was seen in search results only; the site refuses automated requests.
+- Used by: none found. The maker also works on Minimal Audio plug-ins (CCRMA talk page).
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: "turns audio into MIDI" (the site's FAQ); a finished app, so not Code.
