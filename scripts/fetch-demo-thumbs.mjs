@@ -4,6 +4,7 @@
 // Videos use mqdefault (320×180); shorts use hqdefault (cropped to 9:16 in CSS).
 import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { join } from 'node:path';
+import { parse } from 'yaml';
 
 const root = new URL('..', import.meta.url).pathname;
 const out = join(root, 'public/thumbs/yt');
@@ -15,7 +16,8 @@ for (const dir of ['data/listings', 'data/fixtures']) {
   try { files = await readdir(join(root, dir)); } catch { continue; }
   for (const f of files.filter((x) => x.endsWith('.md'))) {
     const fm = (await readFile(join(root, dir, f), 'utf8')).split(/^---$/m)[1] ?? '';
-    for (const m of fm.matchAll(/youtube_id:\s*"?([\w-]{11})"?(?:\s*\n(?:\s{4}.*\n)*?\s{4}kind:\s*(\w+))?/g)) demos.set(m[1], m[2] ?? 'video');
+    // Parsed as YAML, so block style and one-line {"youtube_id": "…"} lists both work.
+    for (const d of parse(fm)?.demos ?? []) if (d.youtube_id) demos.set(d.youtube_id, d.kind ?? 'video');
   }
 }
 
