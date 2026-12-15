@@ -31,3 +31,4 @@ For data/listings/waves-v-comp.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `klevgrand-fosfat`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators checked against the new SKYE Dynamics (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-x-limit`, `heritage-audio-herchild-670`, `heritage-audio-tubesessor`: still hold; `peers_checked` updated (agent loop).

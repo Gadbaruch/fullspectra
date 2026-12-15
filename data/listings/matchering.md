@@ -23,7 +23,7 @@ differentiators:
   - text: Masters a track by matching a reference song you supply, copying its loudness, frequency balance, peak level and stereo width.
   - text: Free and open source (GPL-3.0); runs as a Python library, a command-line tool or a self-hosted Docker web app.
   - text: Has no plug-in version; it processes finished audio files outside the DAW.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: [open-source]
 keywords:
   - k: automatic

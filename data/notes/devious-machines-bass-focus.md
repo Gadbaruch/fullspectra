@@ -12,3 +12,4 @@ For data/listings/devious-machines-bass-focus.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: an enhancer that generates harmonics, next to its closest peers MaxxBass and Renaissance Bass. Industry-use search: developer testimonials only.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-fusion-transformer`: still hold; `peers_checked` updated (agent loop).

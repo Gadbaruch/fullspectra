@@ -5,7 +5,6 @@ slug: tal-software-tal-filter-2
 developer: TAL Software
 category: effects/eq-filter
 platforms: [macOS, Windows, Linux]
-platforms_note: "macOS 10.9+, Windows 7+ and 64-bit Linux (Ubuntu 18 or similar) · also VST2"
 formats: [VST3, AU, AAX, CLAP]
 price_usd: 0
 price_model: free

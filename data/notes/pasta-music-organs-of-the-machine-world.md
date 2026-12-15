@@ -14,3 +14,4 @@ For data/listings/pasta-music-organs-of-the-machine-world.md. Never shown on the
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Spectral & granular: the developer calls it a "polyphonic multimode resonation device"; the resonator Resonate is there too. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-15 differentiators re-checked against Prosthetic god, human perceived: still true.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `karanyi-sounds-cloudmax-3`: still hold; `peers_checked` updated (agent loop).

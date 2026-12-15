@@ -19,3 +19,4 @@ For data/listings/landr-mastering-plugin.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical). Note: `landr-mastering-plugin-pro` (added 9 Dec) covers the same product; see Missing.
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
 - 2026-12-10 audit: duplicate `landr-mastering-plugin-pro` (added 9 Dec) merged into this listing; its URL redirects here (Claude).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).

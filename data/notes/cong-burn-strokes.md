@@ -1,0 +1,16 @@
+# Strokes: curator notes
+
+For data/listings/cong-burn-strokes.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer's page gives iOS 11 as the minimum; the App Store says 12.
+- Plaits models: MusicRadar says sixteen (2023), Sound On Sound says 24 (2024), so the listing gives no number.
+- Version numbers: Sound On Sound's title says v13.3, its text and the App Store say 3.13; Muse Hub showed 3.14.0 in a search result (page blocked).
+- First release: September 2022 is the earliest coverage found (MusicRadar).
+- Tom Rowlands: no independent source found beyond the App Store quote. Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Grooveboxes: Sequencer, Sampler, Synthesizer & Groovebox in the developer's own heading.

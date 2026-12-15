@@ -30,7 +30,7 @@ differentiators:
   - text: "An Optimal Loudness Meter shows whether the mix is in the safe range, near optimal loudness or over-limited, and Auto Input Leveling sets the input."
   - text: "Legacy Mode switches back to the whole Master Plan 1 signal chain, and a low-latency mode runs every circuit for tracking or live use."
   - text: "Can be bought rent-to-own over 12 monthly payments, after which you own the licence."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

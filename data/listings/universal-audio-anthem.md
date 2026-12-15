@@ -7,7 +7,6 @@ category: instruments/synths/analog-style
 platforms:
 - macOS
 - Windows
-platforms_note: No UA hardware needed · free iLok account, three activations · works in any DAW and in LUNA
 formats:
 - VST3
 - AU

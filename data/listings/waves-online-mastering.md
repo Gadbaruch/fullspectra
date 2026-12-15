@@ -22,7 +22,7 @@ differentiators:
   - text: "Paid per finished master with credits (packs of 1, 5 or 15) or yearly plans of 36 or unlimited masters."
   - text: "Its controls are three styles (Precise, Organic, Elevating) and two tone options, Presence and Depth, with no loudness target setting."
   - text: "Masters stay in your library for up to 180 days and can be re-previewed with new settings before you spend a credit."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 tags: [ai]
 keywords:
   - k: automatic

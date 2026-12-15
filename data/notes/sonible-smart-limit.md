@@ -16,3 +16,4 @@ For data/listings/sonible-smart-limit.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 15B), requested by Gad; filed under Utilities › Mastering assistants: sonible describes "AI-powered parametrization for confident limiting" that "guides you towards hitting the safe zone requirements of streaming platforms or loudness standards". Facts from sonible.com (product page, specs, changelog, currency-switched price), search results and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).

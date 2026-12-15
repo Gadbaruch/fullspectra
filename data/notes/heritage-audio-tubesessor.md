@@ -1,0 +1,15 @@
+# TUBESESSOR: curator notes
+
+For data/listings/heritage-audio-tubesessor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Most YouTube demos show the hardware; only videos about the plug-in are listed.
+- The Gearspace report comes from a search result; whether it was fixed is unknown.
+- K-R.O.K, Tory G. and The Mars Citizen made presets for it; that isn't a sourced use, so used_by stays empty.
+- Famous use: searched, none found. Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: an optical tube compressor per Heritage Audio.

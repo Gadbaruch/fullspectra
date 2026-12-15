@@ -13,3 +13,4 @@ For data/listings/signum-audio-skye-dynamics.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: "multi-stage dynamics processor plugin". New developer: Signum Audio.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-x-limit`, `heritage-audio-herchild-670`, `heritage-audio-tubesessor`: still hold; `peers_checked` updated (agent loop).

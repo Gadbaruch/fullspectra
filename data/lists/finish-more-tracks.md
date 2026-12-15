@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Fewer knobs, fewer decisions, more finished songs."
 how_picked: "Each one replaces a long chain or a fiddly setup with one knob, a few faders or an assistant that gives you a starting point. Two are free."
-updated: 2026-12-08
+updated: 2026-12-15
 sections:
   - heading: Sounds and drums
     picks:
@@ -30,8 +30,8 @@ sections:
         why: "A free one-knob tube compressor with Punch and Dirt switches. Turn it until it sounds right and move on."
       - tool: waves-oneknob-pumper
         why: "Sidechain-style pumping in time with the track from one knob, with no sidechain routing to set up."
-      - tool: brainworx-bx-refinement
-        why: "Listens for spiky upper mids and treble and turns them down as they happen, from a single amount control."
+      - tool: tim-exile-finalist
+        why: "Drop in a song's stems, flip through genre presets and set how hard each group is worked. It mixes and masters in one go, and trying ideas is free; exporting is paid."
       - tool: scaler-music-liquify
         why: "Five mixing stages in one window, including one that boosts in-key frequencies and tames out-of-key ones."
   - heading: Master

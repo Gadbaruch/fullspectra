@@ -1,0 +1,15 @@
+# SSL Fusion Transformer: curator notes
+
+For data/listings/ssl-fusion-transformer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch price was $199 (MusicRadar); SSL's store now says $99 with no sale marked.
+- Includes presets by Romesh Dodangoda, Sean Divine and Wez Clarke. Making presets isn't a sourced use, so used_by stays empty.
+- Famous use: Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; only anonymous Equipboard users found.
+- No product page at Plugin Boutique was confirmed. Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: SSL describes harmonic distortion and phase shift; KVR also lists it as saturation.

@@ -23,7 +23,7 @@ differentiators:
   - text: "Master Assistant listens to a track and builds a starting chain toward a genre target or reference track."
   - text: "Ozone 12 adds Stem EQ, which equalises vocals, bass, drums and the rest separately inside a stereo master."
   - text: "Twenty modules in Advanced, including Unlimiter for restoring squashed dynamics and the IRC 5 maximizer."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Mastering EQ, dynamics and limiting."

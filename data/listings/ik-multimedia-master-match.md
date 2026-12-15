@@ -23,7 +23,7 @@ differentiators:
   - text: "A plug-in that sets EQ, compression and limiting from up to three of your own reference tracks or 24 built-in genre references."
   - text: "Snapshots placed on the waveform switch settings at chosen points in the song, and A/B/C/D slots hold alternative masters."
   - text: "A Lite version comes free in IK's T-RackS 6 INTRO; the full module is also part of the paid T-RackS 6 suites."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: automatic
     why: "Analyses the track against a reference and sets the processing itself."

@@ -39,16 +39,6 @@ images:
   - { src: /images/tools/audial-text2vox/piano-roll.webp, alt: "text2vox piano roll with a green melody, velocity bars, a reference voice slot and a Render button", source: "Image: Audial", permission: "official site, https://www.audialmusic.ai/downloads, 2026-12-15" }
 demos: []
 mentions: []
-community:
-  places:
-    - { type: Discord, status: none-found }
-    - { type: Forum, status: none-found }
-    - { type: Subreddit, status: none-found }
-  channels:
-    - { label: YouTube, url: "https://www.youtube.com/@audialmusicai" }
-    - { label: Instagram, url: "https://www.instagram.com/audialmusicai/" }
-    - { label: X, url: "https://x.com/audialmusicai" }
-    - { label: GitHub, url: "https://github.com/AudialAI" }
 used_by: []
 risk_label: use at your own risk
 reality_confidence: medium

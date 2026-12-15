@@ -14,3 +14,4 @@ For data/listings/sugar-bytes-dialekt.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Grooveboxes: Sugar Bytes calls it an 8 Track Groovebox.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `cong-burn-strokes`: still hold; `peers_checked` updated (agent loop).

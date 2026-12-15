@@ -60,23 +60,6 @@ mentions:
     url: https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/
     date: 2026-12
     note: "News: what the Resynth panel returns, how long a job takes and what it costs."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@audialmusicai
-    - label: Instagram
-      url: https://www.instagram.com/audialmusicai/
-    - label: X
-      url: https://x.com/audialmusicai
-    - label: GitHub
-      url: https://github.com/AudialAI
 used_by: []
 industry_use: none found
 reality_confidence: medium

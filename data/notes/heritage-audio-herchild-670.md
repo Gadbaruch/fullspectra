@@ -1,0 +1,14 @@
+# HERCHILD 670: curator notes
+
+For data/listings/heritage-audio-herchild-670.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No reviews of the plug-in found yet; the Sound On Sound and Tape Op reviews cover the hardware.
+- Famous use: searched, none found; the plug-in is a month old.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: Heritage Audio calls it a vari-mu compressor plug-in.

@@ -1811,6 +1811,7 @@ universal-audio:
         status: none-found
       - type: Subreddit
         status: none-found
+  platforms_note: No UA hardware needed · free iLok account, three activations · works in any DAW and in LUNA
 
 valhalla-dsp:
   name: Valhalla DSP
@@ -3084,6 +3085,7 @@ tal-software:
         url: https://www.youtube.com/channel/UCgqAwL5ovRqKz1WqP2PLquA/videos
       - label: Instagram
         url: https://www.instagram.com/talsoftwaregmbh/
+  platforms_note: macOS 10.9+, Windows 7+ and 64-bit Linux (Ubuntu 18 or similar) · also VST2
 
 polyfreq:
   name: PolyFreq
@@ -5971,6 +5973,23 @@ audial:
   about: "Two-person company making AI audio tools for stem separation, mastering and resynthesis, plus the Audial Synth and text2vox plugins."
   checked: false
   source: https://www.audialmusic.ai/company/press-kit
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@audialmusicai
+      - label: Instagram
+        url: https://www.instagram.com/audialmusicai/
+      - label: X
+        url: https://x.com/audialmusicai
+      - label: GitHub
+        url: https://github.com/AudialAI
 
 martin-adler:
   name: Martin Adler
@@ -6143,3 +6162,65 @@ overloud:
   about: "Plug-in brand of Almateq, known for the TH-U guitar software, reverbs and Gem effects."
   checked: false
   source: https://www.overloud.com/
+
+cong-burn:
+  name: Cong Burn
+  site: https://www.congburn.co.uk/
+  kind: indie
+  size: solo
+  about: "John Howes's label and software studio; makes Strokes and Stacks."
+  checked: false
+  source: https://www.soundonsound.com/reviews/cong-burn-strokes-v133
+
+solid-state-logic:
+  name: Solid State Logic
+  site: https://www.solidstatelogic.com/
+  kind: company
+  based: Begbroke, England
+  about: "Console maker whose plug-ins draw on its mixing desks and rack processors."
+  checked: false
+  source: https://www.solidstatelogic.com/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@solidstatelogic
+      - label: Instagram
+        url: https://www.instagram.com/solidstatelogic
+      - label: Facebook
+        url: https://www.facebook.com/SolidStateLogic.SSL
+
+heritage-audio:
+  name: Heritage Audio
+  site: https://heritageaudio.com/
+  kind: company
+  based: Madrid, Spain
+  about: "Builds studio hardware after classic preamps and compressors, and plug-in versions of its own units."
+  checked: false
+  source: https://users.heritageaudio.com/product/herchild/
+  platforms_note: macOS 10.15.7 or later · Windows 10 or later · iLok
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@heritage_audio
+      - label: Instagram
+        url: https://www.instagram.com/heritage_audio_/
+      - label: Facebook
+        url: https://www.facebook.com/HeritageAudio/
+
+karanyi-sounds:
+  name: Karanyi Sounds
+  site: https://karanyisounds.com/
+  kind: indie
+  based: Budapest, Hungary
+  size: small
+  about: "Daniel Karanyi's company; makes texture, lo-fi and vocal effects and sample-based instruments."
+  checked: false
+  source: https://www.soundonsound.com/reviews/karanyi-cloudmax-3
+
+tim-exile:
+  name: Tim Exile
+  site: https://timexile.com/
+  kind: indie
+  about: "Electronic musician who made The Finger, The Mouth and Flesh with Native Instruments before releasing tools independently."
+  checked: false
+  source: https://musictech.com/reviews/plug-ins/tim-exile-finalist-review/

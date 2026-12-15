@@ -29,3 +29,4 @@ For data/listings/waves-x-noise.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer zynaptiq-unveil (de-reverb); all still hold
 - 2026-12-15 differentiators re-checked against Organs of the machine world: still true.
 - 2026-12-15 differentiators re-checked against Prosthetic god, human perceived: still true.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `karanyi-sounds-cloudmax-3`: still hold; `peers_checked` updated (agent loop).

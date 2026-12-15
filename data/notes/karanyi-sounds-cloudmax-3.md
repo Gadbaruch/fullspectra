@@ -1,0 +1,16 @@
+# Cloudmax 3: curator notes
+
+For data/listings/karanyi-sounds-cloudmax-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No video of version 3 was found on YouTube; the product page has dry/wet audio examples.
+- AAX: Rekkerd's launch news said it was coming; the product page now lists it.
+- The spelling of the second reverb differs: STRATOS on the product page, Stratus in Sound On Sound.
+- The intro offer has run since April 2026; if €39 becomes the regular price, change it.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Spectral & granular: the developer calls it a texture resonator with a granular core; Sound On Sound calls it a hybrid of reverb and granular.

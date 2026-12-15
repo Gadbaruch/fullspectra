@@ -22,7 +22,7 @@ differentiators:
   - text: "Runs LANDR's AI mastering engine live on the DAW master bus, so you hear the master while you keep mixing, with no upload."
   - text: "Two editions: Pro with style, EQ, presence, de-esser, width and dynamics controls, and SE reduced to a loudness knob."
   - text: "A $299 perpetual licence, or included in LANDR Studio subscriptions (Pro in Studio Pro, SE in Studio Standard)."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: automatic
     why: "It analyses the track and builds the master for you; you only steer the result."
