@@ -1,0 +1,17 @@
+# Concatenator: curator notes
+
+For data/listings/datamind-audio-concatenator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: DataMind's own page gives $99 as the regular price; Native Instruments, Plugin Boutique and launch news say $149. The developer's figure is used.
+- Formats: VST3 and AU from Sound On Sound; the developer's support page also gives AAX file locations for its plug-ins in general, but not for this one by name, so AAX is left out.
+- Minimum systems are from Sound On Sound's launch news; the support page says Windows 10 and macOS 10.15 for its plug-ins in general.
+- Current version number not stated on the product page; a KVR user mentions 1.1.5.
+- Concatenator Mini is a separate, smaller plug-in with its own page; linked here, not listed.
+- Used by: no named user in a source that was read. MusicTech, Mix and Tape Op were not searched one by one.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Spectral & granular: it needs an audio input, and the maker says "think of it as granular synthesis" guided by that input; Samplers is the alternative.

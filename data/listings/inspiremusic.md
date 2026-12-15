@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2025-02"
 last_update_note: "README roadmap ends at Feb 2025 (technical report); arXiv paper 2503.00084 (Mar 2025). Later commits not checked."
 added: 2026-12-10
+peers_checked: 2026-12-15
 differentiators:
   - text: "Continues an audio clip you give it as well as generating from a text prompt, with a separate Long model for long-form pieces."
   - text: "A language model writes audio tokens and a flow-matching stage restores detail, giving 24 kHz mono or 48 kHz stereo output."

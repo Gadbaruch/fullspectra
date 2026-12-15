@@ -1,0 +1,16 @@
+# Eclectic: curator notes
+
+For data/listings/orchestral-tools-eclectic.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- **Price changes after 31 March 2027:** the public beta ends and the listing must change that day.
+- Euro prices come from SonicState and Sound On Sound; the product page shows no figure in its text. Some blogs report €899 as the early-adopter price; three outlets that carry the announcement say €499 early adopter, €899 regular.
+- Berlin Contextual Orchestra, its AI-rendered orchestra, also comes as a separate app and a Dorico integration; a possible listing of its own.
+- Which VST version it hosts is not stated.
+- Used by: released this month, only launch coverage was read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Full DAWs: "a full-fledged DAW for media composers" (product page).

@@ -1,0 +1,16 @@
+# Vari-Amp: curator notes
+
+For data/listings/rhodes-vari-amp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar price ($124.95) is from Sound On Sound and KVR; Plugin Boutique shows $114.95. The euro price is from Rhodes' own page.
+- Sound On Sound counts eight amps and eight microphones; Rhodes' page says seven of each, used here.
+- Saturation & distortion is the alternative category: Rhodes calls it a "character plugin".
+- Rhodes' V8, V-Rack, V-Pan, Anthology, Pianology and Wurlitzer plug-ins are not listed yet.
+- Current version not stated on the page. Used by: no named user in a source that was read; the full outlet-by-outlet search was not run.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Amp sims: "six ... Rhodes preamps with a hand-picked selection of seven classic and modern amplifiers and seven microphones" (product page).

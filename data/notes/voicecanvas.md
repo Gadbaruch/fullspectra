@@ -1,0 +1,16 @@
+# VoiceCanvas: curator notes
+
+For data/listings/voicecanvas.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Signing and notarization: the page says nothing about either, and the app was not downloaded to check.
+- The page is on a hosted chatgpt.site address and names no maker; Synthtopia names Xavier Valdez, and the donate link is a matching PayPal name.
+- The product picture is the page's own interface preview (tilted); no plain screenshot of the app was found on the official page or at Synthtopia.
+- The page says you can "hum a chord"; whether one take can hold several notes at once is not explained.
+- No demo video found. Used by: released this month, only launch coverage was read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: "turns your voice into editable MIDI" (product page).

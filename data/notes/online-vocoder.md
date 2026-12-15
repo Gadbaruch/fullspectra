@@ -1,0 +1,14 @@
+# Online Vocoder: curator notes
+
+For data/listings/online-vocoder.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The site names no person or company behind it; only a contact address. The domain was registered on 7 December 2026.
+- Added through the site's + link by a visitor.
+- No press or independent videos looked for beyond the site, given its age. Used by: none found.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal, next to the other vocoders: "Vocoder Online uses our own JavaScript filter-bank vocoder" (pricing page).

@@ -4,12 +4,14 @@ status: approved
 group: tech
 premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
 how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
-updated: 2026-12-08
+updated: 2026-12-15
 sections:
   - heading: Whole songs
     picks:
       - tool: ace-step
         why: "Style description plus lyrics in, a full song with vocals out, in seconds on modest GPUs or Apple Silicon. Code and weights are MIT."
+      - tool: ace-music-v1-flash
+        why: "Plays the song while it writes it, in a desktop app with an editable score. Code is Apache-2.0; the weights allow commercial use up to $500,000 in yearly revenue."
       - tool: yue
         why: "Writes an editable melody-and-chord plan, then renders the song. Weights are CC BY-NC with an extra permission: individuals may sell the results, companies need a licence."
       - tool: diffrhythm

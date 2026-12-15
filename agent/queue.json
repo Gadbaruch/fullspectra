@@ -10210,9 +10210,10 @@
     "https://vocoder.online/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "online-vocoder"
   },
   {
    "name": "Stretchable",
@@ -10295,9 +10296,10 @@
     "https://www.synthtopia.com/content/2026/12/14/free-mac-app-voicecanvas-turns-humming-into-editable-midi/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "voicecanvas"
   },
   {
    "name": "BA-Connect",
@@ -10322,8 +10324,9 @@
     "https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "arturia-mix-vocals"
   },
   {
    "name": "Eclectic",
@@ -10334,8 +10337,9 @@
     "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "orchestral-tools-eclectic"
   },
   {
    "name": "Oberheim OB-EZ",
@@ -10398,8 +10402,9 @@
     "https://github.com/ACE-Music/ACE-Music-V1-Flash"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "ace-music-v1-flash"
   },
   {
    "name": "walzer",
@@ -11977,9 +11982,10 @@
     "https://www.soundonsound.com/news/concatenator-datamind-audio"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "datamind-audio-concatenator"
   },
   {
    "name": "TimeStop",
@@ -12008,7 +12014,8 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "15 Dec 2026: fuseaudiolabs.de disallows crawlers in robots.txt, so the official facts can't be read"
   },
   {
    "name": "ShinRonin",
@@ -12119,9 +12126,10 @@
     "https://www.gearnews.com/rhodes-vari-amp-studio/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rhodes-vari-amp"
   },
   {
    "name": "HoRNet TapeLite",

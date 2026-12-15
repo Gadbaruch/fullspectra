@@ -1,0 +1,16 @@
+# ACE Music V1 Flash: curator notes
+
+For data/listings/ace-music-v1-flash.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- acemusic.ai blocks AI crawlers, so it was not read; facts come from the GitHub README and the licence file on Hugging Face.
+- The licence names TimeDomain, Inc., the company behind ACE Studio, so the developer is set to ACE Studio. The queue had "ACE Studio and StepFun"; this README does not mention StepFun.
+- Speed and hardware figures are the developer's own. Its benchmark rankings are left out.
+- Covers need SheetSage2, installed separately and licensed CC BY-NC 4.0.
+- The Mac app is not signed by Apple, per the README, hence the risk label.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under AI music models: open weights and code, "text to whole songs on your own computer" (GitHub).

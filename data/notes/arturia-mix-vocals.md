@@ -1,0 +1,16 @@
+# Mix VOCALS: curator notes
+
+For data/listings/arturia-mix-vocals.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Arturia's page says 70 presets in one place and 79 in others.
+- Arturia's page lists "Standalone" among the formats, but its own quick-start says the plug-in is not available standalone; left out.
+- macOS minimum: Arturia's page says 11, Sound On Sound says 10.13; the developer's figure is used.
+- Arturia Mix DRUMS, the sister plug-in, is filed under Multi-FX; this one is voice-only, so it sits with Nectar.
+- Yoad Nevo co-designed the plug-in, so he is not listed under Used by. The outlet-by-outlet famous-use search was not run (released this month).
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal: "all-in-one vocal processor" (product page).

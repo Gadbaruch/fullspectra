@@ -6282,3 +6282,35 @@ zombiii-labs:
   about: "John Cabrer's label; makes the eMOTION drum computer emulator."
   checked: false
   source: https://wildseyed.itch.io/emotion-emulated-movement
+
+xavier-valdez:
+  name: Xavier Valdez
+  site: https://voicecanvas-midi.nosomosprox.chatgpt.site/
+  kind: indie
+  about: "Maker of VoiceCanvas, a free Mac app that turns singing into MIDI."
+  checked: false
+  source: https://www.synthtopia.com/content/2026/12/14/free-mac-app-voicecanvas-turns-humming-into-editable-midi/
+
+vocoder-online:
+  name: Vocoder Online
+  site: https://vocoder.online/
+  kind: indie
+  about: "Runs a browser vocoder for voice and short video clips; the site names no maker."
+  checked: false
+  source: https://vocoder.online/terms
+
+datamind-audio:
+  name: DataMind Audio
+  site: https://datamindaudio.ai/
+  kind: startup
+  about: "Makes plug-ins that rebuild sound with machine learning, with artists paid for the models trained on their work."
+  checked: false
+  source: https://datamindaudio.ai/about/
+
+rhodes-music:
+  name: Rhodes Music
+  site: https://rhodesmusic.com/
+  kind: company
+  about: "Makes the Rhodes MK8 and Stage 61 electric pianos, and plug-ins based on Rhodes hardware."
+  checked: false
+  source: https://rhodesmusic.com/software/
