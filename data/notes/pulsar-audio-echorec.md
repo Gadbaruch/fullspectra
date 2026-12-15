@@ -18,3 +18,4 @@ For data/listings/pulsar-audio-echorec.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Delay: Pulsar calls it a "Tube-Driven Magnetic Disk Delay" and Plugin Boutique sells it in Effects › Delay.
+- 2026-12-15 differentiators checked against the new Integer (agent loop).

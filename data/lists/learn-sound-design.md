@@ -22,6 +22,8 @@ sections:
         why: "Free: two oscillators, noise, a ring modulator, a twin filter and loopable envelopes on one panel. The next step after a single oscillator."
       - tool: cherry-audio-synthesizer-expander-module
         why: "Free model of Oberheim's SEM: two oscillators, one filter and two envelopes on one small panel."
+      - tool: audiothing-sx1000
+        why: "Model of a 1978 beginner's synth with one oscillator, one filter and two envelopes on one panel. The arpeggiator and effects sit in their own tabs."
       - tool: tal-software-tal-noisemaker
         why: "Free: two oscillators and a sub, a seven-type filter and three envelopes on one panel with no hidden pages, plus a curve you draw to hear modulation at work."
       - tool: nektar-bolt

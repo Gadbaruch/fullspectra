@@ -13,3 +13,4 @@ For data/listings/dussek.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Keys: modelled pianos and harpsichords.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `godlike-loops-loft-piano`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-wurlybird-140b`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators checked against the new Elpiano (agent loop).

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled Fazioli F228 recorded at Metropolis Studios, which Waves says was used on Adele's 'Hello'."
   - text: "Blendable mic positions in a compact instrument."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Multi-miked samples of a real Fazioli F228 concert grand."

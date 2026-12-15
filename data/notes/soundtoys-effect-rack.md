@@ -39,3 +39,4 @@ For data/listings/soundtoys-effect-rack.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
+- 2026-12-15 differentiators checked against the new Cache (agent loop).

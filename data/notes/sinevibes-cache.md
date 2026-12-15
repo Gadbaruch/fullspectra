@@ -1,0 +1,15 @@
+# Cache: curator notes
+
+For data/listings/sinevibes-cache.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: Plugin Boutique files it under Multi-Effect; Sinevibes calls it a "real-time audio manipulator". Lo-fi & degrade was the alternative.
+- A separate Cache for the KORG NTS-3 and microKORG2 exists; those run only on KORG hardware and are not covered here.
+- The KVR product page and forum thread were seen in search results only, so neither is summarised. Reddit could not be searched.
+- Used by: no sourced use found (SOS, MusicRadar, MusicTech, Attack and Equipboard searched).
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: Sinevibes describes multiple buffer-based effects in one plugin, up to 12 at a time.

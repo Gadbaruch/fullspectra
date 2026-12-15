@@ -88,6 +88,7 @@ stores: []
 community: {}
 reality_confidence: high
 risk_label: none
+peers_checked: 2026-12-15
 status: approved
 backfill_review: none
 curator: Gad

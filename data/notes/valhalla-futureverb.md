@@ -30,3 +30,4 @@ For data/listings/valhalla-futureverb.md. Never shown on the site.
 - 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
+- 2026-12-15 differentiators checked against the new Walls (agent loop).

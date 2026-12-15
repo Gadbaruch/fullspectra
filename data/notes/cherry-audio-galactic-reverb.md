@@ -17,3 +17,4 @@ For data/listings/cherry-audio-galactic-reverb.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Reverb: Cherry Audio calls it "an algorithmic reverb plugin" and sells it under Effects.
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
+- 2026-12-15 differentiators checked against the new Walls (agent loop).

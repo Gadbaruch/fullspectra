@@ -15,3 +15,4 @@ For data/listings/dawjunkie-dss-130se.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Synths › Analog-style: DAWJunkie sells it under Synths and it reproduces a home keyboard, so it follows the rule that emulations of synths stay in Synths. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-15 differentiators re-checked against JP8k: still true (agent loop).
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
+- 2026-12-15 differentiators checked against the new SX1000 (agent loop).

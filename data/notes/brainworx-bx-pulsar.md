@@ -26,3 +26,4 @@ For data/listings/brainworx-bx-pulsar.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (cocoa-delay); still hold, `vs` updated (Claude).
 - 2026-12-14 checked against new shelf peers (audio-damage-replicant-3): differentiators still hold, no change.
 - 2026-12-14 differentiators re-checked against new shelf peers (pulsar-audio-echorec, uvi-dual-delay-x, psp-audioware-psp-stompdelay, klevgrand-modley); still hold (agent loop).
+- 2026-12-15 differentiators checked against the new Integer (agent loop).

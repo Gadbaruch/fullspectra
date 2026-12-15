@@ -1,0 +1,16 @@
+# Elpiano: curator notes
+
+For data/listings/klevgrand-elpiano.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Klevgrand does not name the instruments behind the models; "in the spirit of" follows Sound On Sound's review ("hinting at Rhodes, Wurli, Hohner and FM voices").
+- Modelled or sampled: Klevgrand says it "goes beyond static samples"; Synth Anatomy calls the models algorithmic. Not confirmed by the maker, so the listing does not say.
+- iPad price: $29.99 regular is from launch coverage found in search; $8.99 with a "70% off" note was live on the App Store on 15 Dec 2026, which matches.
+- Used by: the product page also quotes Jonah Nilsson (Dirty Loops) and Bryn Bliska praising it; they play it in Klevgrand videos but describe no use on their own work, so they are not claimed. Klevgrand labels Rikard From a friend of the company.
+- Reddit could not be searched; the KVR page was not read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "designed to capture the soul and character of vintage electromechanical pianos", "every model responds with depth and realism".

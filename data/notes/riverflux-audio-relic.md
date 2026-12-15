@@ -16,3 +16,4 @@ For data/listings/riverflux-audio-relic.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: the shop page describes "22 classic studio units, each its own plugin" in one free download, not a bundle of separately sold plugins.
+- 2026-12-15 differentiators checked against the new Cache (agent loop).

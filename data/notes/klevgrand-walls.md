@@ -1,0 +1,16 @@
+# Walls: curator notes
+
+For data/listings/klevgrand-walls.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Plugin format: the product page says "VST"; listed as VST3 like Klevgrand's other current plugins. Confirm in the installer.
+- iPad price: $9.99 regular per App Store data seen in search; $4.99 with a "50% off" note was live on 15 Dec 2026, which matches.
+- OneShot 2's Reverb2 is based on Walls' algorithms (MusicRadar, from search).
+- KVR sentiment is from search results of the forum thread, not a full read. Reddit could not be searched.
+- Used by: no sourced use found. Klevgrand quotes Juhani Hemmilä of the Royal College of Music in Stockholm praising it, with no stated use.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: Klevgrand calls it an "algorithmic space effect" and describes six reverb algorithms.

@@ -1,0 +1,15 @@
+# Filter Ark: curator notes
+
+For data/listings/korg-filter-ark.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: korg.shop redirects to an address its robots.txt disallows, so the shop price was not read; recheck.
+- System requirements are inherited from the KORG developer entry; the product page only says Mac/PC.
+- Version history not found; last update may be later than launch.
+- Used by: no sourced use found (SOS, MusicRadar, MusicTech, Attack and Equipboard searched). Reddit could not be searched; KVR pages were not read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: KORG calls it a "filter design tool".

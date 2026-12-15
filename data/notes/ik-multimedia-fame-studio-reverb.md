@@ -16,3 +16,4 @@ For data/listings/ik-multimedia-fame-studio-reverb.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Reverb: IK and Plugin Boutique both describe it as a reverb (Plugin Boutique section Reverb). Facts from IK's product page (read in the browser), Sound On Sound, MusicRadar, Gearnews, rekkerd.org and Production Expert. Differentiators written against the 58 reverb peers incl. Spitfire AIR Studios Reverb and Waves Abbey Road Chambers (other studio-room reverbs), so no "only" claims.
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
+- 2026-12-15 differentiators checked against the new Walls (agent loop).

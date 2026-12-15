@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Mid/side processing and a Mono Maker for the low end."
   - text: "Delay-time changes can be automated without clicks."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: []
 industry_use: "none found"
 risk_label: none

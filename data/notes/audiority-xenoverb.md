@@ -13,3 +13,4 @@ For data/listings/audiority-xenoverb.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: "Creative Multi Algorithm Reverb Plugin" on the product page. New developer: Audiority.
+- 2026-12-15 differentiators checked against the new Walls (agent loop).

@@ -6226,7 +6226,7 @@
   {
    "name": "Cache",
    "developer": "Sinevibes",
-   "url": "",
+   "url": "https://www.sinevibes.com/cache/",
    "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): CDM, Synthtopia",
    "sources": [
     "https://www.synthtopia.com/content/2025/11/26/sinevibes-cache-real-time-multi-effects-processor-lets-you-play-effects-via-midi/",
@@ -6234,13 +6234,14 @@
     "https://cdm.link/sinevibes-cache-1-1-on-nts-3/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sinevibes-cache"
   },
   {
    "name": "SX1000",
    "developer": "AudioThing",
-   "url": "",
+   "url": "https://www.audiothing.net/instruments/sx1000/",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Gearnews",
    "sources": [
     "https://www.gearnews.com/audiothing-sx1000-synthesizer/",
@@ -6248,13 +6249,14 @@
     "https://www.synthtopia.com/content/2025/02/01/audiothing-sx1000-recreates-vintage-analog-synth-as-plugin-for-ios-linux-mac-windows/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiothing-sx1000"
   },
   {
    "name": "Elpiano",
    "developer": "Klevgrand",
-   "url": "",
+   "url": "https://klevgrand.com/products/elpiano",
    "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): Synthtopia, Sound on Sound",
    "sources": [
     "https://www.soundonsound.com/reviews/klevgrand-elpiano",
@@ -6262,8 +6264,9 @@
     "https://www.soundonsound.com/news/klevgrand-launch-elpiano"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-elpiano"
   },
   {
    "name": "Lo Fi",
@@ -6290,8 +6293,9 @@
     "https://www.synthtopia.com/content/2024/12/17/steinberg-iconica-sketch-puts-an-orchestra-in-your-pocket/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "single-host add-on: a sound library that runs only in HALion / HALion Sonic (Plugin Boutique, Thomann)"
   },
   {
    "name": "Poly Flanger",
@@ -6305,12 +6309,13 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "reason": "checked 15 Dec 2026: minimal.audio answers automated requests with a bot challenge"
   },
   {
    "name": "Walls",
    "developer": "Klevgrand",
-   "url": "",
+   "url": "https://klevgrand.com/products/walls",
    "why": "Plugin Boutique catalogue (Effects / Reverb); named by 2 outlet(s): Synthtopia, Sound on Sound",
    "sources": [
     "https://www.soundonsound.com/reviews/klevgrand-walls",
@@ -6318,13 +6323,14 @@
     "https://www.soundonsound.com/news/klevgrand-introduce-walls-reverb-plug"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-walls"
   },
   {
    "name": "Filter Ark",
    "developer": "KORG",
-   "url": "",
+   "url": "https://www.korg.com/us/products/software/kc_filterark/",
    "why": "Plugin Boutique catalogue (Effects / Filter); named by 2 outlet(s): Synthtopia, Gearnews",
    "sources": [
     "https://www.gearnews.com/korg-filter-ark-review-synths-studio/",
@@ -6332,8 +6338,9 @@
     "https://www.gearnews.com/korg-filter-ark-synth/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "korg-filter-ark"
   },
   {
    "name": "Finalist",
@@ -6436,7 +6443,7 @@
   {
    "name": "Integer",
    "developer": "Sinevibes",
-   "url": "",
+   "url": "https://www.sinevibes.com/integer/",
    "why": "Plugin Boutique catalogue (Effects / Delay); named by 2 outlet(s): CDM, Synthtopia",
    "sources": [
     "https://cdm.link/sinevibes-integer-for-korg/",
@@ -6444,8 +6451,9 @@
     "https://cdm.link/sinevibes-integer-and-free-presets/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sinevibes-integer"
   },
   {
    "name": "Strokes",

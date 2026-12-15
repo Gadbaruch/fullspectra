@@ -28,3 +28,4 @@ For data/listings/arturia-farfisa-v.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (dussek, punk-labs-onetrick-keys); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `godlike-loops-loft-piano`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-wurlybird-140b`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators checked against the new Elpiano (agent loop).

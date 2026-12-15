@@ -16,3 +16,4 @@ For data/listings/psp-audioware-psp-stompdelay.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Delay: PSP calls it "a creative delay plug-in" and Plugin Boutique files it under Effects › Delay.
+- 2026-12-15 differentiators checked against the new Integer (agent loop).

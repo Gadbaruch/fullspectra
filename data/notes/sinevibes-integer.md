@@ -1,0 +1,15 @@
+# Integer: curator notes
+
+For data/listings/sinevibes-integer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The ±200% feedback range and the Vintage / Modern / Ideal quality names come from CDM's launch article; the product page says four quality algorithms.
+- KVR sentiment is from search results of the forum thread, not a full read. Reddit could not be searched.
+- No tag `emulation`: CDM and the maker both say it is not a model of a specific delay.
+- Used by: no sourced use found (SOS, MusicRadar, MusicTech, Attack and Equipboard searched).
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Delay: Sinevibes calls it a "digital-analog modeling delay".

@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "A BBD delay whose Colour control morphs between five tones."
   - text: "A panic button for runaway feedback; runs on Linux."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: none found
 risk_label: none

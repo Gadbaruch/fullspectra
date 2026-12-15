@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Twelve physically modelled pianos, including metal- and glass-framed designs."
   - text: "No sample libraries to load."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Modelled grand and upright pianos."

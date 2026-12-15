@@ -1,0 +1,14 @@
+# SX1000: curator notes
+
+For data/listings/audiothing-sx1000.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: AudioThing shows its price in euros only; launch coverage gave $69 as the regular US price.
+- Equipboard lists artists for the hardware JEN SX1000 (Madlib, for one), not for this plugin, so none is claimed here.
+- Used by: no sourced use found. Reddit could not be searched; the KVR page was not read.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: AudioThing calls it a "faithful emulation" of a vintage analogue synth.

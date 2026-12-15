@@ -33,3 +33,4 @@ For data/listings/arturia-eq-sitral-295.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.
 - 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).
 - 2026-12-15 differentiators checked against the new TAL-Filter-2 (agent loop).
+- 2026-12-15 differentiators checked against the new Filter Ark (agent loop).

@@ -14,3 +14,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: the developer calls it a "10 band pingable resonant equalizer". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).
 - 2026-12-15 differentiators checked against the new TAL-Filter-2 (agent loop).
+- 2026-12-15 differentiators checked against the new Filter Ark (agent loop).

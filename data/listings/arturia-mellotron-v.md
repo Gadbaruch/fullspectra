@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Mellotron here, with 65 tape banks recorded from the original tapes."
   - text: "Tape flutes, strings and choirs."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Models the 1960s tape-replay keyboard."

@@ -20,3 +20,4 @@ For data/listings/chiptune-anatomy-punk-console.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against DSS-130SE: still true.
 - 2026-12-15 differentiators re-checked against JP8k: still true (agent loop).
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
+- 2026-12-15 differentiators checked against the new SX1000 (agent loop).

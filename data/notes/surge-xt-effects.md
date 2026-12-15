@@ -36,3 +36,4 @@ For data/listings/surge-xt-effects.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): "one of two plugins … on Linux" is now "one of three" (Space Strip also does).
 - 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: "one of three plugins … that run on Linux" reworded to "one of the few" (Relic also does) (agent loop).
+- 2026-12-15 differentiators checked against the new Cache (agent loop).
