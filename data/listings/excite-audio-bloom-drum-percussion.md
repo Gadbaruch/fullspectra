@@ -22,7 +22,7 @@ differentiators:
   - text: "Sampled hand percussion from Latin and African traditions, played as ready-made grooves."
   - text: "250 presets, each a pattern with four macros, on a minimal coloured interface."
   - text: "Edit pages for samples, a step sequencer with probability, and noise, reverb and dynamics effects."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: loop-based
     why: "Grooves rather than single hits."

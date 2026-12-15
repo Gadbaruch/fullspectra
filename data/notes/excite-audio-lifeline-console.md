@@ -13,3 +13,4 @@ For data/listings/excite-audio-lifeline-console.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Multi-FX: an analogue-character channel.
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
 - 2026-12-13 audit (taxonomy): moved from effects/multi-fx to the new effects/channel-strips shelf; differentiators re-checked against the new shelf (Claude).
+- 2026-12-15 differentiators read against new tools in this category (harrison-bass-flow); still true.

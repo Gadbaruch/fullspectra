@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A plain channel strip: four-band EQ, compressor and gate."
   - text: "No vintage model or signature chain, just the basics in one place."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Clean basic processing."

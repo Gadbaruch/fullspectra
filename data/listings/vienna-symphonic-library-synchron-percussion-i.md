@@ -23,7 +23,7 @@ differentiators:
   - text: "The core orchestral section of VSL's three Synchron percussion collections: timpani, snare, bass drum, cymbals, tam-tams and keyboard percussion."
   - text: "Sixteen instruments, each sampled with several beaters and stroke types, plus bowed and scraped FX sounds."
   - text: "Sold as a Standard (€465) or Full Library (€840), or in six separate portions such as Timpani, Mallets or Bells."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Sixteen orchestral percussion instruments sampled in a scoring hall with up to 128 variations of each hit."

@@ -16,3 +16,4 @@ For data/listings/mastering-the-mix-levels.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue). Filed under Metering & analysis: developer calls it an "audio metering & loudness plugin". Peers' differentiators read (16): none broken.
 - 2026-12-15 differentiators re-checked against EarPark: still true (agent loop).
+- 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.

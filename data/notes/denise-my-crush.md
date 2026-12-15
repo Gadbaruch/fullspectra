@@ -1,0 +1,15 @@
+# My Crush: curator notes
+
+For data/listings/denise-my-crush.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Legacy product: the maker says it no longer actively maintains it. It is still on the product and legacy-downloads pages; recheck that it stays available.
+- The sign-up form on the product page talks about a "trial", but the legacy-downloads page says My Crush is free and needs no licence key.
+- Date of v1.1 not found.
+- Used by: no use was seen in the pages read; no dedicated search was run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: "brutal bitcrushing power", "lofi sizzle" (product page).

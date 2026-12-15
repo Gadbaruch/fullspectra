@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A modular channel strip with reorderable modules: preamp/saturation, EQ, compressor, de-esser, gate and more."
   - text: "Andrew Scheps' go-to combinations as starting points."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Preamp saturation and analogue-style EQ."

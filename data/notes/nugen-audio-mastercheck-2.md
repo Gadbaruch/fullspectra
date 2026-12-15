@@ -15,3 +15,4 @@ For data/listings/nugen-audio-mastercheck-2.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: Sound On Sound calls it an "analysis plug-in" and NUGEN lists it as an optimisation plug-in for mastering; it measures and previews but does not process the master.
+- 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.

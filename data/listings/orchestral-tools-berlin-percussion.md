@@ -24,7 +24,7 @@ differentiators:
   - text: "Over 100 pitched and unpitched instruments, from timpani to a two-octave set of cowbells, recorded where the players sat in the orchestra at Teldex."
   - text: "The SINE edition adds the Berlin Timpani collection and a Steinway B grand piano."
   - text: "195 GB of samples, with single instruments and mic positions downloadable on their own in the SINE player."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Recorded in situ at Teldex Scoring Stage with natural volume balancing across all instruments."

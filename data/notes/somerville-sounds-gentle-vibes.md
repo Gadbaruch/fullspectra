@@ -20,3 +20,4 @@ For data/listings/somerville-sounds-gentle-vibes.md. Never shown on the site.
 - 2026-12-07 created and published by agent, requested by Gad; filed under Real instruments › Percussion (instrument: mallets): a sampled acoustic vibraphone, "A vibraphone hit by fleece, yarn and rubber mallets" (somervillesounds.com/prototypes); see Missing for the "reimagines as lo-fi" wording. Facts from somervillesounds.com (/gentle-vibes/, /prototypes/, /help/, home page), Pianobook's pack page, YouTube oEmbed and video pages, and search results for BPB, gearnews and KVR.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
+- 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.

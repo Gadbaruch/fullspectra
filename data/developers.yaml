@@ -6242,6 +6242,10 @@ sampleson:
   about: "Makes modelled pianos, electric pianos and other instruments that avoid large sample libraries."
   checked: false
   source: https://sampleson.com/stretchable.html
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@Sampleson
 
 modbap:
   name: Modbap
@@ -6314,3 +6318,48 @@ rhodes-music:
   about: "Makes the Rhodes MK8 and Stage 61 electric pianos, and plug-ins based on Rhodes hardware."
   checked: false
   source: https://rhodesmusic.com/software/
+
+hornet-plugins:
+  name: HoRNet Plugins
+  site: https://www.hornetplugins.com/
+  kind: indie
+  about: "Makes low-priced mixing and mastering plug-ins, with a set of free ones."
+  checked: false
+  source: https://www.hornetplugins.com/about-us/
+
+the-him-dsp:
+  name: The Him DSP
+  site: https://dsp.thehim.com/
+  kind: indie
+  about: "Plug-ins by dance producer The Him: Kick Ninja, Sub Ninja and Ninja AB."
+  checked: false
+  source: https://dsp.thehim.com/ninja-ab
+
+beatskillz:
+  name: BeatSkillz
+  site: https://www.beatskillz.com/
+  kind: indie
+  founded: 2015
+  based: Irvine, California, USA
+  size: small
+  about: "Founded by producer Gaurav Dayal; makes plug-ins inspired by older samplers, drum machines and studio gear."
+  checked: false
+  source: https://www.beatskillz.com/about/
+
+lese:
+  name: Lese
+  site: https://lese.io/
+  kind: indie
+  founded: 2021
+  based: Canada
+  about: "Lese Audio Technologies; makes unusual effect plug-ins and the Impulse acoustic simulator."
+  checked: false
+  source: https://lese.io/about/
+
+denise-audio:
+  name: Denise Audio
+  site: https://www.deniseaudio.com/
+  kind: indie
+  about: "Effect plug-ins; owned by Baby Audio since 2023."
+  checked: false
+  source: https://www.deniseaudio.com/about

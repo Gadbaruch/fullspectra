@@ -13,3 +13,4 @@ For data/listings/ssl-fusion-transformer.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: SSL describes harmonic distortion and phase shift; KVR also lists it as saturation.
+- 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.

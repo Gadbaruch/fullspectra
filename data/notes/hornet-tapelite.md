@@ -1,0 +1,14 @@
+# HoRNet TapeLite: curator notes
+
+For data/listings/hornet-tapelite.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The only official image is a photo of the plug-in on a screen; swap it if HoRNet publishes a straight screenshot.
+- Bedroom Producers Blog covered it, but the site refused the page, so it is not cited.
+- Used by: no use was seen in the pages read; no dedicated search was run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the product page title calls it a "Vintage Tape Saturation Plugin".

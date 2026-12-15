@@ -1,0 +1,15 @@
+# SampleX V3: curator notes
+
+For data/listings/beatskillz-samplex.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page does not name the six captured machines; Sound On Sound’s review of the first version names the presets’ models.
+- No changelog found, so last_update is the V3 release.
+- Equipboard has an item page, but it refused the request.
+- Used by: one search of interviews and producer columns found no sourced use; the full outlet-by-outlet search was not run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: described as a "multi-sampler emulator" with bit-crusher and sample-rate decimator.

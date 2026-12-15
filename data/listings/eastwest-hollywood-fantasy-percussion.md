@@ -32,7 +32,7 @@ differentiators:
   - text: "Its folk and ritual percussion includes bodhráns, a 600 lb nagado-daiko, ceng ceng, krakeb and goatnail shakers, rather than a standard orchestral section."
   - text: "Soft, Classic and Epic mood buttons switch mic mix, reverb and dynamic emphasis for the whole instrument at once."
   - text: "Can be rented with the rest of EastWest's catalogue (Stormdrum 3 included) through the ComposerCloud+ subscription instead of bought outright."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

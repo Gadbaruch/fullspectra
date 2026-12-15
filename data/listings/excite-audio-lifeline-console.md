@@ -21,7 +21,7 @@ differentiators:
   - text: "Five modules in a chain: Pre, EQ, Comp, Mod and Wear, each with several analogue models."
   - text: "Wear adds tape, cassette and vinyl artefacts; Mod adds wobble and movement."
   - text: "A clean-to-vintage X/Y control blends the overall character."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Analogue and tape character."

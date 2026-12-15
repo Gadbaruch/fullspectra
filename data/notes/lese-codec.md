@@ -1,0 +1,15 @@
+# Codec: curator notes
+
+For data/listings/lese-codec.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Lese says its Windows installers are signed with a self-signed certificate, so SmartScreen may warn; no risk label, because the maker has a track record since 2021.
+- The installer page is reached by email, so the download itself was not opened.
+- Bedroom Producers Blog covered version 2, but the site refused the page, so it is not cited.
+- Used by: one search of interviews and producer columns found no sourced use; the full outlet-by-outlet search was not run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: "Modern Degradation", "for sound destruction" (product page; its tag there is Distortion).

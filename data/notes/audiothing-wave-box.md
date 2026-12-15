@@ -14,3 +14,4 @@ For data/listings/audiothing-wave-box.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: AudioThing describes it as a waveshaper for distortion. Industry-use search: none found.
 - 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-fusion-transformer`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.

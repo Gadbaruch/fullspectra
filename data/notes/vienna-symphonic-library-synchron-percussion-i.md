@@ -18,3 +18,4 @@ For data/listings/vienna-symphonic-library-synchron-percussion-i.md. Never shown
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit: image added (official product page, vsl.co.at) (Claude)
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
+- 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.

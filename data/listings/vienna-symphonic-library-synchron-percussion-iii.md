@@ -23,7 +23,7 @@ differentiators:
   - text: Adds Latin percussion such as congas, bongos and cencerros, with MIDI loops you preview in the player and drag into your DAW.
   - text: A Big Timpani patch plays an odaiko, two timpani tuned in octaves and a large bass drum recorded together as one instrument.
   - text: Its Adams marimba is also played with a superball, a bow and a rasping stick, next to hard and soft mallets.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: realistic
     why: "Every instrument recorded on Synchron Stage A with many velocity layers, round robins, and static and dynamic rolls."

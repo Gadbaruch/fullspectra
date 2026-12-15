@@ -19,3 +19,4 @@ For data/listings/orchestral-tools-khosso.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 15A); filed under Real instruments / Percussion: Orchestral Tools sells it as "natural distorted percussion" sampled from acoustic instruments. Facts from orchestraltools.com/khosso; demos checked with YouTube oEmbed; 1 official video-frame image.
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
+- 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.

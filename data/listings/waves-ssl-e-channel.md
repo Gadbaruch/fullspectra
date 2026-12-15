@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The SSL 4000 E-Series channel strip, licensed from Solid State Logic."
   - text: "Four-band EQ, compressor/limiter, expander/gate and filters."
-peers_checked: 2026-12-13
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

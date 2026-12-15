@@ -1,0 +1,13 @@
+# Ninja AB: curator notes
+
+For data/listings/the-him-ninja-ab.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar price: $79 is Plugin Boutique’s price as shown in search results; Sound On Sound gave 79.99 at launch. The maker’s page showed €79 to a visitor in Italy.
+- Used by: no use was seen in the pages read; no dedicated search was run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: the maker calls it "a reference and metering plugin".

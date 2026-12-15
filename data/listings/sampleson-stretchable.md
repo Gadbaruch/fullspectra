@@ -74,10 +74,6 @@ mentions:
     url: https://sonicstate.com/news/2026/12/11/infinite-sustain-cinematic-piano-/
     date: 2026-12
     note: Launch news with the developer's two videos.
-community:
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@Sampleson
 used_by: []
 risk_label: none
 reality_confidence: high

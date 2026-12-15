@@ -1,0 +1,17 @@
+# Bass Flow: curator notes
+
+For data/listings/harrison-bass-flow.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update date not found.
+- Mono-only and lookahead come from the 2021 AVA manual (PDF on Harrison’s Shopify CDN); check whether the current version still works that way.
+- System requirements are not on the product page; it installs through the SSL Download Manager (macOS and Windows).
+- Sold as AVA Bass Flow at launch, with a regular price of $179; the store now asks $99.
+- Equipboard has an item page; not read.
+- Used by: one search of interviews and producer columns found no sourced use; the full outlet-by-outlet search was not run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Channel strips: "a channel strip plugin designed for mixing bass instruments".

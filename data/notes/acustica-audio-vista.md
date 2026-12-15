@@ -26,3 +26,4 @@ For data/listings/acustica-audio-vista.md. Never shown on the site.
 - 2026-12-14 differentiators written after reading all 15 live peers in this category (adptr-metric-ab, brainworx-bx-meter, izotope-tonal-balance-control-3, sonnox-listenhub, waves-dorrough-stereo, waves-dorrough-surround, waves-emo-generator, waves-key-detector, waves-paz-analyzer, waves-sub-align, waves-tract-spl-meter, waves-tract-system-calibration, waves-vu-meter, waves-wlm-plus, zplane-tonic-2); every peer is paid, so "the only free tool" holds. No peer differentiator is made untrue.
 - 2026-12-14 differentiators re-checked against new shelf peer `mastering-the-mix-levels`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against EarPark: still true (agent loop).
+- 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.

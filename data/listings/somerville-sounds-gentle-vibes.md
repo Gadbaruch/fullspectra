@@ -23,7 +23,7 @@ differentiators:
   - text: "Pay what you want, including $0, as its own plug-in with no Kontakt needed."
   - text: "A marching vibraphone played very quietly with fleece, yarn and rubber mallets, each playable alone or blended."
   - text: "Tone filters, tape-style wow and flutter and a sustain control push it toward a soft, lo-fi sound."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: lo-fi
     why: "Somerville Sounds calls it a dreamy, lo-fi take on the vibraphone, with tape-style wow and flutter."
