@@ -5937,6 +5937,7 @@ array-sounds:
   name: Array Sounds
   site: https://arraysounds.com/
   kind: indie
+  founded: 2022 # shown as a new brand with its first synth in Oct 2022 (matrixsynth.com/2022/10/synthplex-2022-array-sounds-double.html); its sister label Soundtrack Loops dates from 2006
   about: "Music software from the people behind the Soundtrack Loops sample label; makes Array Studio and the Double Scoop synth."
   checked: false
   source: https://arraysounds.com/
@@ -5961,6 +5962,8 @@ audified:
   name: Audified
   site: https://audified.com/
   kind: company
+  founded: 1998 # as DSound; Audiffex from 2005, Audified from 2015
+  based: Czechia
   about: "Maker of the MixChecker monitoring plugins, the ToneKnob one-knob effects and Gallien-Krueger amp models."
   checked: false
-  source: https://audified.com/
+  source: https://audified.com/about/
