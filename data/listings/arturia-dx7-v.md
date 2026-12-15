@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Yamaha DX7, with real-time control added to a famously hard-to-program synth."
   - text: "Electric pianos, bells and basses of 1980s pop."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: glassy
     why: "Arturia describes it as glassy and crystal-clear."

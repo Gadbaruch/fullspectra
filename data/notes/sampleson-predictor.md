@@ -1,0 +1,14 @@
+# Predictor: curator notes
+
+For data/listings/sampleson-predictor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sampleson's page shows a countdown sale ($19); $49 is the regular price.
+- Tagged AI because the maker says it learns from the file and calls its engine a predictive model; the method isn't described.
+- The macOS minimum (10.7) is the maker's figure. Date of version 1.0.1 not found. Used by: none found.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under MIDI tools: "generative MIDI composition tool" (product page).

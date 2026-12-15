@@ -19,9 +19,9 @@ last_update: "2025-10"
 last_update_note: "v1.9.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only Mellotron here, with 65 tape banks recorded from the original tapes."
+  - text: "65 tape banks recorded from the original Mellotron tapes."
   - text: "Tape flutes, strings and choirs."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Models the 1960s tape-replay keyboard."

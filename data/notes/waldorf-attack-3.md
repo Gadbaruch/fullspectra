@@ -1,0 +1,15 @@
+# Attack 3: curator notes
+
+For data/listings/waldorf-attack-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Desktop dollar price ($99.99) is from KVR Marketplace and Sweetwater as shown in search results; Plugin Boutique asks $109.99. The euro price is from Waldorf's shop.
+- Users reported bus effects not working in some kits at launch (Synthtopia comments, Feb 2026); whether later versions fixed it was not found.
+- Current desktop version not found. Waldorf Edition 2 still holds the older Attack; the older iPad app Attack Drums is a different product.
+- Used by: none found in the outlets searched; the full outlet-by-outlet search was not run.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under Drum synths: "percussion synthesizer" with "pure synthesis first" (product page).

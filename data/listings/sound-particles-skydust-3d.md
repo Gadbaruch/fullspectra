@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Version 1.5.4, 2 Jan 2025 (4th-order Ambisonics on Nuendo, Ambisonics routing fix), per the developer's release notes"
 added: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: immersive
     why: "Every note is placed and moved in 3D, out to Atmos, Ambisonics or binaural."

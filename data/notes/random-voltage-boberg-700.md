@@ -1,0 +1,15 @@
+# Boberg 700: curator notes
+
+For data/listings/random-voltage-boberg-700.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer had no access to a real Buchla 700 and says they can't tell whether it sounds the same; the summary doesn't claim it does.
+- Synthtopia (14 Dec 2026) still calls it a TestFlight beta for macOS 12; the developer's site now sells version 1.4.1 for macOS 11 or later, used here.
+- Whether the installers are signed was not checked (nothing was downloaded).
+- No demo video, community or social account found. Used by: none found.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under FM & additive: "four-operator FM/subtractive hybrid synthesizer" (developer's home page).

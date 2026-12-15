@@ -1,0 +1,15 @@
+# V-Pan: curator notes
+
+For data/listings/rhodes-v-pan.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Stereo imaging is the alternative category (Plugin Boutique's choice); filed under Modulation because the maker describes it as a vibrato-style effect.
+- Formats and systems come from Plugin Boutique and Thomann; Rhodes' page doesn't state them.
+- Dollar price ($39.95) is from Sound On Sound and Synthtopia. Version 1.1.0 per KVR, date not found.
+- Retailers note it doesn't work in GarageBand on Intel Macs. Used by: none found.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under Modulation: models "the iconic 'vibrato' stereo panning effect on the suitcase piano" (product page). Queue note said only box art was found; the product page also shows the interface in a laptop picture.

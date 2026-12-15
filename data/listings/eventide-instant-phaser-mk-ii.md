@@ -21,7 +21,7 @@ differentiators:
   - text: "Modelled on Eventide's 1972 Instant Phaser, the first studio phaser, made to imitate tape flanging."
   - text: "An Age knob adds component drift and leakage; Shallow, Deep and Wide set how many phase stages are used."
   - text: "Oscillator, envelope follower and sidechain can drive the sweep together."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Models the 1972 studio phaser."

@@ -12,3 +12,4 @@ For data/listings/sugar-bytes-nest.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: Sugar Bytes calls it "A Rule-Based MIDI Sequencer". Industry-use search: none found.
+- 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).

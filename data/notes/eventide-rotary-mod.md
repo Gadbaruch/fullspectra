@@ -13,3 +13,4 @@ For data/listings/eventide-rotary-mod.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: Eventide calls it "Leslie Speaker Modulation". Rotary CLS-222's "only rotary speaker" claim rewritten.
 - 2026-12-15 differentiators re-checked against Telescope ranch infinity dreams: still true.
+- 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).

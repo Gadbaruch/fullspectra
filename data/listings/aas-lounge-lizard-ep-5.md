@@ -23,7 +23,7 @@ differentiators:
   - text: "Separate redesigned models for tine-based and reed-based pianos."
   - text: "Simple view for playing, advanced view for the hammer, tine or reed and pickup settings."
   - text: "MPE support, with presets for controllers such as the Seaboard and Osmose."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Classic tine and reed electric piano sounds."

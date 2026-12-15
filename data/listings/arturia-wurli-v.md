@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A physically modelled Wurlitzer, rather than sampled."
   - text: "Effects and tone controls added."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: warm
     why: "Mellow reed electric piano."

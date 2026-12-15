@@ -3,8 +3,8 @@ title: "House and disco: groove, filters and classic keys"
 status: approved
 group: genres
 premise: "Four on the floor, a bassline that moves, warm keys and a filter you can ride."
-how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
-updated: 2026-12-08
+how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, drum machines, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
+updated: 2026-12-16
 sections:
   - heading: Groove
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "Roland's own model of the bass synth behind acid house, with the original accent-and-slide sequencer and a randomiser for new lines."
       - tool: roland-tr-909
         why: "Roland's own model of the 1983 drum machine, with its analogue drums, sampled cymbals and an expanded step sequencer."
+      - tool: roland-tr-727
+        why: "Bongos, congas, timbales, agogos and whistles from the 1985 original's sample ROM: the Latin percussion layer over a house beat."
   - heading: Keys and strings
     picks:
       - tool: korg-m1
@@ -22,8 +24,6 @@ sections:
         why: "A tonewheel organ with drawbars, percussion and rotary speed. The sound behind gospel, soul and house organ parts."
       - tool: arturia-stage-73-v
         why: "A physically modelled Rhodes with an amp and pedal rig: the Motown and 1970s funk electric piano, for soulful chords."
-      - tool: aas-lounge-lizard-ep-5
-        why: "Modelled tine and reed electric pianos, from mellow chords to a growling bark. A small download that plays straight away."
       - tool: arturia-solina-v
         why: "A modelled Solina String Ensemble, the 1970s string machine heard in disco. Warm, swirling string pads."
       - tool: roland-juno-60

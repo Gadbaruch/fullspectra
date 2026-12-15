@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "An 80s 'Dimension'-style chorus and stereo expander."
   - text: "Part of Waves' Rogue series."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

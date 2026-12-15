@@ -20,7 +20,7 @@ added: 2026-12-08
 differentiators:
   - text: Generates a whole riff in one click from five generation engines, within the key, range, density and timing you set.
   - text: Generates one riff part at a time, which can be edited note by note, varied, and dragged out as a MIDI file.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [generative]
 keywords:
   - k: generative

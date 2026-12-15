@@ -13,3 +13,4 @@ For data/listings/fell-analog-head.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Drum synths: a modelled kick circuit.
 - 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).
 - 2026-12-15 differentiators re-checked against Rhythmica: still true (agent loop).
+- 2026-12-16 differentiators re-checked against Attack 3 and TR-727: still true (agent loop).

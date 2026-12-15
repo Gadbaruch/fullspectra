@@ -1,0 +1,14 @@
+# TR-727: curator notes
+
+For data/listings/roland-tr-727.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- $149 is the price MusicRadar and MusicTech gave at release (Sept 2021); Roland's own page shows no price. Later version dates not found.
+- Equipboard lists users of the TR-727 hardware, not of this plug-in, so used by stays empty.
+- The 2021 press coverage treats the TR-707 and TR-727 together.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under Drum synths, beside Roland's other TR models: ROM samples through circuit modelling, programmed on a drum machine panel.

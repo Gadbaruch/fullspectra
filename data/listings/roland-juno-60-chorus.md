@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of the stereo chorus built into its 1982 JUNO-60 synth, as a standalone effect for any track."
   - text: "Only the original's three modes (I, II, I+II), plus a slider for the hardware's chorus noise."
   - text: "Sold as a one-off Lifetime Key or inside Roland Cloud membership."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Model of the JUNO-60's 1982 chorus circuit."

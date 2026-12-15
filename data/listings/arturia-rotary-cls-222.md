@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A rotary speaker modelled on a specific unit, the Dynacord CLS-222, rather than a Leslie."
   - text: "Tube saturation, and it also runs standalone."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: warm
     why: "Tube saturation."

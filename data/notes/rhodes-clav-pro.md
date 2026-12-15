@@ -1,0 +1,14 @@
+# Clav Pro: curator notes
+
+For data/listings/rhodes-clav-pro.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar price ($129.95) is from Sound On Sound; the euro price is from Rhodes' page.
+- Rhodes' system requirements page also lists a standalone format, but the manual says it only runs inside a DAW; standalone is left out.
+- Current version not stated. Used by: no named user in a source that was read; the records Rhodes names used the original instrument.
+
+## History
+- 2026-12-16 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "authentic recreation of the legendary 1977 Clav D6 model" (product page).

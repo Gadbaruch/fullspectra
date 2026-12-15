@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [ai]
 differentiators:
   - text: "Converts audio stems to MIDI: drums onto the right drum notes, bass and vocals as melody, other parts as chords."

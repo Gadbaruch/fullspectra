@@ -21,3 +21,4 @@ For data/listings/sonic-academy-kick-3.md. Never shown on the site.
 - 2026-12-13 audit: image added (official video thumbnail, Sonic Academy YouTube) (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).
 - 2026-12-15 differentiators re-checked against Rhythmica: still true (agent loop).
+- 2026-12-16 differentiators re-checked against Attack 3 and TR-727: still true (agent loop).

@@ -24,7 +24,7 @@ differentiators:
   - text: "Free and open source under GPL-3.0, with builds for macOS, Windows and Linux."
   - text: "Doubles as an editor and librarian for a hardware DX7 or TX7: it sends and receives SysEx and manages .syx cartridges."
   - text: "Three engine modes: a clean modern engine, Mark I tuned to the original DX7's limits, and an experimental 8-bit OPL chip mode."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Modelled on the 1983 Yamaha DX7 and loads its original patches."

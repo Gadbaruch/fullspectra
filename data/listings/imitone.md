@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2022-01"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 differentiators:
   - text: "Turns singing, humming or whistling into MIDI notes in real time."
   - text: "Captures pitch and expression to play any instrument."

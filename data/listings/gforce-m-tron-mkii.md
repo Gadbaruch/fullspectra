@@ -24,7 +24,7 @@ differentiators:
   - text: "Models the 1963 dual-manual Mellotron MkI/MkII: rhythms and accompaniments on the left manual, leads on the right."
   - text: "132 tape banks and over 4,500 samples from the Streetly archive, several never released before, played unlooped."
   - text: "Host-synced rhythm tapes, a two-second rewind, a brake wheel and key-by-key edits of tape start, detune and pan."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Tapes from a 1960s Mellotron."

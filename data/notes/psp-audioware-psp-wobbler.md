@@ -12,3 +12,4 @@ For data/listings/psp-audioware-psp-wobbler.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: PSPaudioware calls it a modulation effect plug-in.
+- 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).

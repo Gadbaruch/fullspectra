@@ -14,3 +14,4 @@ For data/listings/acon-digital-multiply-2.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: Acon Digital calls it a free chorus effect plug-in.
+- 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).

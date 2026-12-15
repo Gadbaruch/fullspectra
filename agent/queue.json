@@ -3430,10 +3430,11 @@
    "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-08",
    "shelf": "toys/vr-xr-worlds",
-   "reason": "rechecked 9 Dec 2026: no product image found"
+   "slug": "exa-the-infinite-instrument",
+   "reason": "already listed (found 16 Dec 2026)"
   },
   {
    "name": "Paradiddle",
@@ -3442,10 +3443,11 @@
    "why": "fills toys/vr-xr-worlds (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-08",
    "shelf": "toys/vr-xr-worlds",
-   "reason": "rechecked 9 Dec 2026: site timed out"
+   "slug": "paradiddle",
+   "reason": "already listed (found 16 Dec 2026)"
   },
   {
    "name": "LyraVR",
@@ -3581,9 +3583,9 @@
     "https://www.synthtopia.com/content/2026/02/13/waldorf-attack-percussion-synthesizer-gets-major-update/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: Waldorf product page not found"
+   "slug": "waldorf-attack-3"
   },
   {
    "name": "REFERENCE 3",
@@ -4717,9 +4719,9 @@
     "https://www.soundonsound.com/news/rhodes-release-v-pan-plug"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: only box art found"
+   "slug": "rhodes-v-pan"
   },
   {
    "name": "PITCHMAP",
@@ -6602,8 +6604,9 @@
     "https://www.gearnews.com/rhodes-pianology-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "rhodes-pianology"
   },
   {
    "name": "Evolve Nest Acoustics",
@@ -6643,8 +6646,9 @@
     "https://www.synthtopia.com/content/2026/07/30/rhodes-expands-software-lineup-with-clav-pro/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "rhodes-clav-pro"
   },
   {
    "name": "Predictor",
@@ -6656,8 +6660,9 @@
     "https://www.soundonsound.com/news/sampleson-release-predictor"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sampleson-predictor"
   },
   {
    "name": "TAPEoPLEX",
@@ -10380,9 +10385,10 @@
     "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "random-voltage-boberg-700"
   },
   {
    "name": "H 707",
@@ -11820,8 +11826,9 @@
     "https://www.gearnews.com/roland-releases-tr-707-and-tr-727-onto-rolandcloud/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "roland-tr-727"
   },
   {
    "name": "Cassette",

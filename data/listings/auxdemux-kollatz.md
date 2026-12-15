@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 differentiators:
   - text: "A generative MIDI sequencer for Android: up to 16 tracks around one ring."
   - text: "Engines write, drift and breed note variations; per-step locks and LFOs."

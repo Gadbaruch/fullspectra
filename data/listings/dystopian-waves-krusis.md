@@ -23,7 +23,7 @@ differentiators:
   - text: "20 genre-based groove generators, from trap, drill and boom bap to house, techno, drum & bass, UK garage, funk, jazz and synthwave."
   - text: "Density, complexity, syncopation and mutation controls, eight fill types, and tools to blend, transition and cross patterns."
   - text: "A built-in 24-voice drum sampler and piano roll, with MIDI drag-and-drop export and real-time MIDI output."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: generative
     why: "Algorithmic drum pattern generation."

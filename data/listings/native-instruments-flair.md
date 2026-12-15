@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A flanger tuned to notes and chords, with up to four comb-filter voices."
   - text: "A Scan mode sweeps through the voices."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: experimental
     why: "Harmonically tuned flanging that can play chords."

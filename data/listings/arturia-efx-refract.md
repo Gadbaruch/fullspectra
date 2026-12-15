@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Super unison: duplicates the signal into up to 8 stereo voices."
   - text: "Secondary effects and modulation on the voices."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: lush
     why: "Wide, detuned unison up to 8 stereo voices."

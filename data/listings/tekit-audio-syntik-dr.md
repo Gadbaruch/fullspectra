@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2024-06"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 differentiators:
   - text: "A layering drum synth for analogue-style drums and modern kicks."
   - text: "Up to four layers per sound, with FM and a shaper."

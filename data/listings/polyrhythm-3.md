@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2024-04"
 last_update_note: "Last merged change on GitHub, 27 Apr 2024 (Angramme/polyrhythm3)"
 added: 2026-12-14
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: educational
     why: "Made for studying polyrhythms such as 3:4 or 13:7 by hearing and seeing them."

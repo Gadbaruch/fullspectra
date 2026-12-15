@@ -23,7 +23,7 @@ differentiators:
   - text: "Rebuilds the 128 General MIDI instruments, one bank of eight at a time, all recorded in one room."
   - text: "Free lite version alongside a paid version with more dynamic layers, round robins and release samples."
   - text: "Its price rises with every bank added; buyers get each new bank as an update."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic instruments, up to 7 layers and 15 round robins."

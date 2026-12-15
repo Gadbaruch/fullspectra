@@ -31,3 +31,4 @@ For data/listings/arturia-mellotron-v.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-wurlybird-140b`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators checked against the new Elpiano (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Resonant Grand, Stretchable (agent loop).
+- 2026-12-16 differentiators re-checked against Clav Pro and Pianology; "the only Mellotron here" dropped, because M-Tron Pro IV and M-Tron MkII are in the same category (agent loop).

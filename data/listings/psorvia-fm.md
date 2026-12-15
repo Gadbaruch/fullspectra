@@ -22,7 +22,7 @@ differentiators:
   - text: "Six-operator FM with 32 algorithms shown as a coloured graph, each operator with its own envelope."
   - text: "Designed for learning: a learning mode, step-by-step FM lessons on the site and a map of every preset to drive through."
   - text: "MPE, an arpeggiator with chord help and a step sequencer, plus 1,153 sounds and 29 interface languages."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: educational
     why: "Learning mode and FM lessons."

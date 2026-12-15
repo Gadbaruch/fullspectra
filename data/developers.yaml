@@ -6330,6 +6330,16 @@ rhodes-music:
   about: "Makes the Rhodes MK8 and Stage 61 electric pianos, and plug-ins based on Rhodes hardware."
   checked: false
   source: https://rhodesmusic.com/software/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCRc8dE2hdzNGVr5JXAv7oxQ
+      - label: Instagram
+        url: https://www.instagram.com/rhodes.piano/
+      - label: Facebook
+        url: https://www.facebook.com/rhodespiano
+      - label: TikTok
+        url: https://www.tiktok.com/@rhodesofficial
 
 hornet-plugins:
   name: HoRNet Plugins
@@ -6419,3 +6429,12 @@ monocasual-laboratories:
   about: Giovanni A. Zuliani's project; makes the open-source loop machine Giada.
   checked: false
   source: https://github.com/monocasual/giada
+
+random-voltage:
+  name: Random Voltage
+  site: https://randomvoltage.com/
+  kind: indie
+  size: solo
+  about: "Johan Boberg's software synthesizers, starting with one based on the Buchla 700."
+  checked: false
+  source: https://randomvoltage.com/boberg-700/
