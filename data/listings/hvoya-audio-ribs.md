@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2017-10"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A granular effect and synth with detailed per-buffer control."
   - text: "Glitch, scratch, filter and rebuild audio fed from the track."

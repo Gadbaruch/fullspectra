@@ -23,7 +23,7 @@ differentiators:
   - text: "Resynthesises any dropped-in sample as a spectrum, then stretches its playback to extreme lengths."
   - text: "Blur smears the spectrum over time; Stack layers pitched copies at set intervals for chord-like sounds from a monophonic engine."
   - text: "Free, and runs inside Steinberg's free HALion Sonic player in any VST3, AU or AAX host."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Stretched samples turn into slowly shifting drones and textures."

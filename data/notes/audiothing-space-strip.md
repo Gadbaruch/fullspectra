@@ -12,3 +12,4 @@ For data/listings/audiothing-space-strip.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: AudioThing calls it a "six-module multi-effect plugin" (the page title also says modular channel strip). Industry-use search: none found.
+- 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.

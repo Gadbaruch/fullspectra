@@ -18,3 +18,4 @@ For data/listings/moog-animoog-galaxy.md. Never shown on the site.
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad as a VR/XR app; filed under Synths › Wavetable (Toys test, see Missing): the App Store calls it "a multidimensional sonic, visual and spatial experience" and "a professional synthesizer with a sonically rich universe". Facts from the App Store page (description, version history, price, screenshots), moogmusic.com social links, YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Audial Synth: still true.

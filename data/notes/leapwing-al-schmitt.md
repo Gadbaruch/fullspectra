@@ -19,3 +19,4 @@ For data/listings/leapwing-al-schmitt.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/multi-fx: Leapwing calls it "an innovative audio processor for mixing and mastering" with per-instrument chains of harmonics, EQ, compression and echo, like the Waves signature chains already on this shelf.
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.

@@ -26,6 +26,8 @@ sections:
         why: "Strings that answer your playing, with notes coming back at random intervals. Generative, but it sounds like players in a room."
       - tool: chipforge
         why: "A Linux groove machine that writes chiptune, bass and beat patterns from 59 styles, while an Auto DJ mutates and blends them as it plays."
+      - tool: martin-adler-stochastic-lab
+        why: "Set density, range and a probability curve, and it writes clouds and clusters for sampled orchestra. Layers with their own loop lengths drift against each other."
   - heading: Build your own system
     picks:
       - tool: vcv-rack
@@ -38,6 +40,4 @@ sections:
         why: "Free in the browser. Programs on a letter grid evolve like a cellular automaton and can rewrite themselves, playing a built-in sampler and sine synth."
       - tool: nash-audio-manhattan
         why: "Free. A tracker-style sequencer where any cell can hold a formula, so patterns rewrite and generate themselves as they play. Tutorials teach the code from scratch."
-      - tool: arturia-buchla-easel-v
-        why: "A recreation of Buchla's 1970s West Coast instrument, built for sounds that evolve on their own. Hard to learn, worth it."
 ---

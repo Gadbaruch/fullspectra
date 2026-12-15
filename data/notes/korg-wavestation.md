@@ -24,3 +24,4 @@ For data/listings/korg-wavestation.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (waldorf-largo-2); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Audial Synth: still true.

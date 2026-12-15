@@ -17,3 +17,4 @@ For data/listings/steinberg-padshop-2.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (dowfi-audio-loam); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `zya-granular-sampler`: still hold; `peers_checked` updated (Claude).
+- 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.

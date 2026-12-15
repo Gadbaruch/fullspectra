@@ -22,7 +22,7 @@ differentiators:
   - text: "Up to eight sampler lanes in one window, each with its own sound, engine and key range."
   - text: "Six engines per lane, from plain streaming and tape-style stretch to several granular modes."
   - text: "A Positions page moves each lane near or far, and the movements can be recorded and replayed."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Granular engines and recorded position movements."

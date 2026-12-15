@@ -25,3 +25,4 @@ For data/listings/chunk-daw.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (craft-forge-synth); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Stochastic Lab: still true.

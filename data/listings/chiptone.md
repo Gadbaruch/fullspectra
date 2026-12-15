@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2021-01"
 last_update_note: "Version 0.5.1 (shown in the app and on the Windows download); macOS version added 3–4 Jan 2021 per the itch.io devlog, the latest post"
 added: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: chiptune
     why: "Retro game blips, zaps and explosions from simple waveforms."

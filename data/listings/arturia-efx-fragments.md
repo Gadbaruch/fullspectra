@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Rhythmic grain capture with 3D panning."
   - text: "Built-in effects for rhythmic fragments or cinematic textures."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: glitchy
     why: "Rhythmic grain capture."

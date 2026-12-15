@@ -29,3 +29,4 @@ For data/listings/output-creator.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `septabee` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).
 - 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Stochastic Lab: still true.

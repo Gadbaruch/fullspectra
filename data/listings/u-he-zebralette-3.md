@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A free synth around one Zebra 3 oscillator: draw waves with splines or freehand."
   - text: "Render them as wavetable or additive."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: glassy
     why: "A spectral oscillator with formant and phase-distortion effects."

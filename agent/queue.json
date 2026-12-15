@@ -9164,8 +9164,9 @@
     "https://www.synthtopia.com/content/2026/12/10/stochastic-lab-brings-xenakis-inspired-generative-composition-to-ios/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "martin-adler-stochastic-lab"
   },
   {
    "name": "Audial Synth",
@@ -9176,8 +9177,9 @@
     "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "audial-synth"
   },
   {
    "name": "Islands forget themselves",
@@ -9188,8 +9190,9 @@
     "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "pasta-music-islands-forget-themselves"
   },
   {
    "name": "Outside is a room when it snows",
@@ -9200,8 +9203,9 @@
     "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "pasta-music-outside-is-a-room-when-it-snows"
   },
   {
    "name": "The jeweler's son who skated the pond",
@@ -9212,8 +9216,9 @@
     "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "pasta-music-the-jewelers-son-who-skated-the-pond"
   },
   {
    "name": "Organs of the machine world",
@@ -9224,8 +9229,9 @@
     "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "pasta-music-organs-of-the-machine-world"
   },
   {
    "name": "Prosthetic god, human perceived",
@@ -10110,6 +10116,18 @@
    "why": "sampler/groovebox by the maker of the listed TAIL; seen on tailsampler.com",
    "sources": [
     "https://tailsampler.com/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "text2vox",
+   "developer": "Audial",
+   "url": "https://www.audialmusic.ai/downloads",
+   "why": "free plugin that turns text and a reference vocal into a sung track with MIDI, hosted rendering (2 free runs, then a plan); closed source; found while listing Audial Synth",
+   "sources": [
+    "https://www.audialmusic.ai/downloads"
    ],
    "score": 3,
    "status": "queued",

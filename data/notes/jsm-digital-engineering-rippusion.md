@@ -17,3 +17,4 @@ For data/listings/jsm-digital-engineering-rippusion.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).
 - 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Islands forget themselves: still true.

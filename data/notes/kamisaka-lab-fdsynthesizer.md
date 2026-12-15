@@ -11,3 +11,4 @@ For data/listings/kamisaka-lab-fdsynthesizer.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Wavetable: a Famicom Disk System chip synth.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Audial Synth: still true.

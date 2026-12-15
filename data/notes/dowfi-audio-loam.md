@@ -15,3 +15,4 @@ For data/listings/dowfi-audio-loam.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample-based › Granular: dowfi describes it as turning "your samples into evolving textures" from two sample pools.
 - 2026-12-09 differentiators re-checked against new shelf peers (granulera); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `zya-granular-sampler`: still hold; `peers_checked` updated (Claude).
+- 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.

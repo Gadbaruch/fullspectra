@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "Released Jun 2021"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A granular effect that slices incoming audio into grains, with a random-amount dial beside every control."
   - text: "Four audio inputs that can be mixed as grain sources."

@@ -13,3 +13,4 @@ For data/listings/vesperplatte.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): sfxengine joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Islands forget themselves: still true.

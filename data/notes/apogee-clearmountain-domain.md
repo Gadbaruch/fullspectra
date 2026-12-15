@@ -38,3 +38,4 @@ For data/listings/apogee-clearmountain-domain.md. Never shown on the site.
 - 2026-12-13 audit re-check: price, platforms, formats, last update unchanged ($149 list, on sale $99.99; v1.4.0, 30 Sep 2026) (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer `glitcher`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.

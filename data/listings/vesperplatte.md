@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A texture synth for drones, noise, metallic sounds and rhythmic impulses."
   - text: "Seven independent sound sources with resonators, filters, spectral shifting and space effects."

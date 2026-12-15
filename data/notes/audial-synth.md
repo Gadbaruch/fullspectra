@@ -1,0 +1,16 @@
+# Audial Synth: curator notes
+
+For data/listings/audial-synth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: the Windows build is unsigned and the project is new (first release Sep 2026).
+- No official demo video: the Audial YouTube channel shows only stem-splitter videos.
+- Synthtopia says Resynth needs an active subscription; the official site says 2 free runs first (used here).
+- text2vox, the same maker's other plug-in, is a separate tool: a candidate for the queue.
+- Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Wavetable: the developer calls it a fork of "the Vital wavetable synthesizer"; GPL source and licence checked on GitHub. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

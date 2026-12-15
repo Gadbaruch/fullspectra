@@ -15,3 +15,4 @@ For data/listings/tonecraft-tokyo-locus-wave.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (kamisaka-lab-fdsynthesizer); still hold, `vs` updated (Claude).
 - 2026-12-10 critic: platforms_note lacked the OS minimums (macOS 11+, Apple Silicon and Intel; Windows 10/11) from the product page; added, plus the free edition's preset/wavetable counts (Claude, audit)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Audial Synth: still true.

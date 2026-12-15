@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "Last code change: a merged bug fix for an offset error, 16 Aug 2021 (GitHub zya/granular)"
 added: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Turns any dropped-in recording into clouds of tiny grains."

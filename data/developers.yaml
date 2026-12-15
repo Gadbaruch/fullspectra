@@ -5852,3 +5852,30 @@ solid-grid-systems:
   about: "Maker of the TAIL and KITE samplers and the cut.audio online editor."
   checked: false
   source: https://tailsampler.com/
+
+pasta-music:
+  name: pasta.music
+  site: https://pasta-music.com/
+  kind: indie
+  based: Los Angeles, USA
+  about: "Joey's one-person plugin label, launched in December 2026 with nine instruments and effects for Apple Silicon Macs."
+  checked: false
+  source: https://pasta-music.com/about/
+
+audial:
+  name: Audial
+  site: https://www.audialmusic.ai/
+  kind: company
+  size: small
+  based: Wrightsville Beach, USA
+  about: "Two-person company making AI audio tools for stem separation, mastering and resynthesis, plus the Audial Synth and text2vox plugins."
+  checked: false
+  source: https://www.audialmusic.ai/company/press-kit
+
+martin-adler:
+  name: Martin Adler
+  site: https://apps.apple.com/us/developer/martin-adler/id1896354791
+  kind: indie
+  about: "Independent maker of small iPhone and iPad music apps, many built around one theory or tradition, such as Stochastic Lab."
+  checked: false
+  source: https://apps.apple.com/us/developer/martin-adler/id1896354791

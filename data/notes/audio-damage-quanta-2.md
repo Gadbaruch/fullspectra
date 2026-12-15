@@ -26,3 +26,4 @@ For data/listings/audio-damage-quanta-2.md. Never shown on the site.
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); price_usd kept at 129 (Gad accepted the default)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 differentiators re-checked against new shelf peer `zya-granular-sampler`: still hold; `peers_checked` updated (Claude).
+- 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.

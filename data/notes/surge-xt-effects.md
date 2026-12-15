@@ -34,3 +34,4 @@ For data/listings/surge-xt-effects.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `glitcher`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): "one of two plugins … on Linux" is now "one of three" (Space Strip also does).
+- 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.

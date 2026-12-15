@@ -14,3 +14,4 @@ For data/listings/sfxengine.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Filed under Experimental: the developer calls it "sound creation software ... for the creation of sound effects in a modular way", closest to rfxgen on that shelf. Facts from the Steam API, store page and Steam news.
 - 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Islands forget themselves: still true.

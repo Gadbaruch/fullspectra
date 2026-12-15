@@ -16,3 +16,4 @@ For data/listings/jsfxr.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/). Filed under Instruments › Experimental: the developer calls it an "8 bit sound maker and online sfx generator" for game sound effects, the same kind of tool as rFXGen (also sfxr-based) and SFXEngine on that shelf. Differentiators checked against every instruments/experimental listing (22); closest peers raylib-rfxgen (sfxr-based, web and desktop, exports WAV/QOA/code) and sfxengine (Windows game SFX designer). No peer's claim became untrue. Facts from sfxr.me (live app), github.com/chr15m/jsfxr (README, GitHub API dates), registry.npmjs.org/jsfxr and YouTube oEmbed.
+- 2026-12-15 differentiators re-checked against Islands forget themselves: still true.

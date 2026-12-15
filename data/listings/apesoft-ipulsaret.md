@@ -29,7 +29,7 @@ differentiators:
   - text: "Five grain sources: a waveform, a Trainlet generator, a sample, live input and a Harmonic generator."
   - text: "Has microsound controls for grain envelope deformation, glisson pitch sweeps within grains and grainlet linkage."
   - text: "A snapshot pad morphs between stored presets, and parameters can follow the device's gyroscope and accelerometer."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: []
 industry_use: none found
 risk_label: none

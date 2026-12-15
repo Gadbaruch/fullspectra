@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Percussion focused on what happens after the hit: resonances and scrapes."
   - text: "Made with Dame Evelyn Glennie."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Built on the resonance after the strike."

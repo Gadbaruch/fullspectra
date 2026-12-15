@@ -22,7 +22,7 @@ differentiators:
   - text: Splits one sample into six layers that separate its timbre from how it changes over time, then granulates them.
   - text: Drag in a second sample to cross-synthesise it with the first, and SYNTIFY turns noisy material into pitched tones.
   - text: Shapes tone on a graphical timbre "flower", and adds analog-style and comb filters.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Granular playback and modulation keep textures shifting over long notes."

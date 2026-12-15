@@ -13,3 +13,4 @@ For data/listings/korg-modwave-native.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under wavetable: developer calls it a wavetable synthesizer.
+- 2026-12-15 differentiators re-checked against Audial Synth: still true.

@@ -1,0 +1,16 @@
+# Stochastic Lab: curator notes
+
+For data/listings/martin-adler-stochastic-lab.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found.
+- Could also sit in Utilities › MIDI tools as a generator; filed in Workstations because it has its own sounds, sequencer, song mode and stem export.
+- Percussion sounds: the App Store text says 8 pieces.
+- The developer has more than 40 other small music apps; none is queued yet.
+- Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under New & experimental: the App Store text calls it a "generative composition tool" with a multi-layer sequencer and song mode. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

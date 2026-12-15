@@ -22,7 +22,7 @@ differentiators:
   - text: "A vector synth: four oscillators sit at the corners of a pad, and you draw a path that moves the mix between them."
   - text: "Waves range from analog-style and additive to spectrum and sampled sources."
   - text: "Two filters with 28 types, two effect slots, an arpeggiator and over 1,300 presets."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Drawn vector paths move the sound over time."

@@ -31,7 +31,7 @@ keywords:
 differentiators:
   - text: "Four layers, each a granulator, oscillator, wavetable or granular wavetable, that can be wired into each other in eight FM modes."
   - text: "Also sold as a separate mobile app that runs on Android as well as iPhone and iPad."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: []
 industry_use: none found
 risk_label: none

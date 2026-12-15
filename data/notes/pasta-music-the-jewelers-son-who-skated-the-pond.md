@@ -1,0 +1,14 @@
+# The jeweler's son who skated the pond: curator notes
+
+For data/listings/pasta-music-the-jewelers-son-who-skated-the-pond.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No YouTube demo found; two dry/processed audio comparisons are on the product page.
+- No version number or changelog published.
+- No community places or social channels linked on pasta-music.com. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: the developer calls it a "multi-band multi-effect". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

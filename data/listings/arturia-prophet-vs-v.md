@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the 1986 Sequential Prophet-VS: four digital waveforms mixed with a joystick."
   - text: "Over 450 waveforms and loopable envelopes."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Vector mixing for moving sounds."
