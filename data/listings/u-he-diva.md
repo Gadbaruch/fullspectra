@@ -108,6 +108,11 @@ mentions:
     title: "Ten Of The Best: Analogue-Style Synth Plugins"
     url: https://www.attackmagazine.com/reviews/the-best/ten-of-the-best-analogue-style-synth-plugins/8/
     note: "Round-up entry; notes the accuracy modes and multicore support."
+  - outlet: "Attack Magazine"
+    title: "Bassline-Ready House Organ Using Diva"
+    url: https://www.attackmagazine.com/technique/synth-secrets/bassline-ready-house-organ-using-diva/
+    date: "2026-12"
+    note: "Step-by-step patch tutorial with exact settings, in a column sponsored by u-he."
 used_by:
   - who: "Disclosure (Guy & Howard Lawrence), album 'Caracal'"
     what: "Used Diva a lot on the album for its Juno-like warmth (MusicRadar interview, Dec 2015)."

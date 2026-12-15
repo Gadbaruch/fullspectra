@@ -10200,6 +10200,1595 @@
    "status": "listed",
    "added": "2026-12-15",
    "slug": "audial-text2vox"
+  },
+  {
+   "name": "Online Vocoder",
+   "developer": "vocoder.online",
+   "url": "https://vocoder.online/",
+   "why": "added with + by a visitor; free browser vocoder, no sign-up",
+   "sources": [
+    "https://vocoder.online/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Stretchable",
+   "developer": "Sampleson",
+   "url": "https://sampleson.com/stretchable.html",
+   "why": "first release, free modeled piano with infinite sustain, Synthtopia 2026-12-14",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/sampleson-stretchable-turns-a-modeled-grand-piano-into-an-infinite-sustain-instrument/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Tape Theory",
+   "developer": "Modbap",
+   "url": "https://in.modbap.com/plugins/onethng/tape/",
+   "why": "first release, one-knob worn-tape effect, Synthtopia 2026-12-14; price hidden behind a 72-hour free drop, find the regular one",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Resonant Grand",
+   "developer": "Nefoxya",
+   "url": "https://cyrcule.github.io/ResonantGand/",
+   "why": "first release, free open-source (MIT) physically modelled piano, BPB 2026-12-15 and Synthtopia 2026-12-14",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/",
+    "https://www.synthtopia.com/content/2026/12/14/free-physically-modeled-concert-piano-resonant-grand-for-mac-windows/",
+    "https://github.com/cyrcule/ResonantGand"
+   ],
+   "score": 7,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "eMOTION",
+   "developer": "Zombiii Labs",
+   "url": "https://wildseyed.itch.io/emotion-emulated-movement",
+   "why": "first release, Movement MCS-II drum machine emulator for Windows and Linux, Synthtopia 2026-12-14; it ships original ROM images, check the rights first",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Atoma",
+   "developer": "Mirak Audio",
+   "url": "https://mirak.io/atoma/",
+   "why": "first release, modular spatial workstation (standalone and plugin), Synthtopia 2026-12-14",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "VoiceCanvas",
+   "developer": "Xavier Valdez",
+   "url": "https://voicecanvas-midi.nosomosprox.chatgpt.site/",
+   "why": "first release, free Mac app that turns humming into MIDI, Synthtopia 2026-12-14; new maker on a hosted page, check signing and risk label",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/free-mac-app-voicecanvas-turns-humming-into-editable-midi/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "BA-Connect",
+   "developer": "Baby Audio",
+   "url": "https://babyaud.io/ba-connect",
+   "why": "first release, modular music environment; public beta free until 23 Feb 2027, Gearnews and MusicRadar 2026-12-15",
+   "sources": [
+    "https://www.gearnews.com/baby-audio-ba-connect-synth/",
+    "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Mix VOCALS",
+   "developer": "Arturia",
+   "url": "https://www.arturia.com/products/software-effects/mix-vocals/overview",
+   "why": "first release, all-in-one vocal chain, MusicRadar 2026-12-15",
+   "sources": [
+    "https://www.musicradar.com/music-tech/arturias-mix-vocals-is-an-all-in-one-vocal-processor-that-promises-release-ready-vocals-in-one-click"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Eclectic",
+   "developer": "Orchestral Tools",
+   "url": "https://www.orchestraltools.com/eclectic",
+   "why": "new DAW for film and media composers, public beta, Sound On Sound 2026-12-14; list as beta",
+   "sources": [
+    "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Oberheim OB-EZ",
+   "developer": "GForce Software",
+   "url": "https://www.gforcesoftware.com/product/ob-ez/",
+   "why": "free until 12 Jan 2027 (BPB 2026-12-15): list at the regular price, the free offer is a promotion",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/15/gforces-oberheim-ob-ez-free/",
+    "https://www.musicradar.com/news/gforce-ob-ez-oberheim-synth",
+    "https://www.gearnews.com/gforce-software-ob-ez-nice-and-ez-does-it"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Oberheim OB-E",
+   "developer": "GForce Software",
+   "url": "",
+   "why": "full version of OB-EZ, whose page names it; official page to find",
+   "sources": [
+    "https://www.gforcesoftware.com/product/ob-ez/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Boberg 700",
+   "developer": "Random Voltage",
+   "url": "https://randomvoltage.com/",
+   "why": "TestFlight beta of a Buchla 700 recreation for macOS, Synthtopia 2026-12-14; list once released",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "H 707",
+   "developer": "Haerviu",
+   "url": "",
+   "why": "Mac production app for Roland MC-707, Synthtopia 2026-12-15; not found on the App Store on 15 Dec, list once it is out and it does work without the hardware",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/h-707-brings-mac-music-production-to-roland-mc-707-users/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ACE Music V1 Flash",
+   "developer": "ACE Studio and StepFun",
+   "url": "https://acemusic.ai",
+   "why": "GitHub topics search: open text-to-song model with desktop apps, released Dec 2026; GitHub says Apache-2.0 but Hugging Face says \"other\", check the licence; ACE-Step is listed separately",
+   "sources": [
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "walzer",
+   "developer": "Dominik Scholz",
+   "url": "https://dominikscholz.github.io/walzer/",
+   "why": "GitHub topics search: live editor for writing songs in JavaScript, MIT, first published Dec 2026",
+   "sources": [
+    "https://github.com/DominikScholz/walzer"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "yabridge",
+   "developer": "Robbert van der Helm",
+   "url": "https://github.com/robbert-vdh/yabridge",
+   "why": "GitHub topics search: runs Windows VST and CLAP plugins in Linux hosts",
+   "sources": [
+    "https://github.com/robbert-vdh/yabridge"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "NeuralNote",
+   "developer": "Damien Ronssin",
+   "url": "https://neuralnote.co/",
+   "why": "GitHub topics search: audio-to-MIDI plugin, v2.2.1 on 29 Nov 2026",
+   "sources": [
+    "https://github.com/DamRsn/NeuralNote"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Giada",
+   "developer": "Monocasual Laboratories",
+   "url": "https://www.giadamusic.com",
+   "why": "GitHub topics search: loop machine for live performance",
+   "sources": [
+    "https://github.com/monocasual/giada"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "YuE2 Studio",
+   "developer": "timoncool",
+   "url": "https://timoncool.github.io/YuE2-Studio/",
+   "why": "GitHub topics search: local AI song app with an editable score; show the YuE2 model licence (CC BY-NC 4.0)",
+   "sources": [
+    "https://github.com/timoncool/YuE2-Studio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "NoiseCraft",
+   "developer": "Maxime Chevalier-Boisvert",
+   "url": "https://noisecraft.app",
+   "why": "GitHub topics search: browser visual patching for synthesis",
+   "sources": [
+    "https://github.com/maximecb/noisecraft"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ZynAddSubFX",
+   "developer": "ZynAddSubFX team",
+   "url": "http://zynaddsubfx.sf.net",
+   "why": "GitHub topics search: long-running open-source synth",
+   "sources": [
+    "https://github.com/zynaddsubfx/zynaddsubfx"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "LYNX SHARE",
+   "developer": "Ka1-S",
+   "url": "https://lynx-share.com",
+   "why": "GitHub topics search: DAW with an FL Studio workflow, beta",
+   "sources": [
+    "https://github.com/Ka1-S/LYNX-SHARE"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Lemon Studio",
+   "developer": "ItsAlphaNeon",
+   "url": "https://getlemonstudio.app/",
+   "why": "GitHub topics search: DAW, nightly builds only so far; check it is usable",
+   "sources": [
+    "https://github.com/ItsAlphaNeon/Lemon-Studio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ZL Equalizer 2",
+   "developer": "ZL Audio",
+   "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
+   "why": "GitHub topics search: free dynamic EQ",
+   "sources": [
+    "https://github.com/ZL-Audio/ZLEqualizer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ZL Compressor",
+   "developer": "ZL Audio",
+   "url": "https://zl-audio.github.io/plugins/zlcompressor/",
+   "why": "GitHub topics search: free compressor",
+   "sources": [
+    "https://github.com/ZL-Audio/ZLCompressor"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ZL Splitter",
+   "developer": "ZL Audio",
+   "url": "https://zl-audio.github.io/plugins/zlsplitter/",
+   "why": "GitHub topics search: free signal splitter",
+   "sources": [
+    "https://github.com/ZL-Audio/ZLSplitter"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Nota",
+   "developer": "Nota",
+   "url": "https://nota-daw.github.io/nota-site/",
+   "why": "GitHub topics search: DAW for macOS, Windows and Linux",
+   "sources": [
+    "https://github.com/nota-daw/nota"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Calf Studio Gear",
+   "developer": "Calf Studio Gear",
+   "url": "http://calf-studio-gear.org",
+   "why": "GitHub topics search: Linux plugin suite",
+   "sources": [
+    "https://github.com/calf-studio-gear/calf"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "master_me",
+   "developer": "trummerschlunk",
+   "url": "https://github.com/trummerschlunk/master_me",
+   "why": "GitHub topics search: automatic mastering plugin for streams",
+   "sources": [
+    "https://github.com/trummerschlunk/master_me"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "io-808",
+   "developer": "Vincent Riemer",
+   "url": "https://io808.com",
+   "why": "GitHub topics search: browser TR-808",
+   "sources": [
+    "https://github.com/vincentriemer/io-808"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "osci-render",
+   "developer": "James H Ball",
+   "url": "https://osci-render.com/",
+   "why": "GitHub topics search: synth that draws on an oscilloscope",
+   "sources": [
+    "https://github.com/jameshball/osci-render"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "RipplerX",
+   "developer": "tiagolr",
+   "url": "https://github.com/tiagolr/ripplerx",
+   "why": "GitHub topics search: physically modelled synth",
+   "sources": [
+    "https://github.com/tiagolr/ripplerx"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "FILT-R",
+   "developer": "tiagolr",
+   "url": "https://github.com/tiagolr/filtr",
+   "why": "GitHub topics search: envelope-drawn filter modulator",
+   "sources": [
+    "https://github.com/tiagolr/filtr"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "QDelay",
+   "developer": "tiagolr",
+   "url": "https://github.com/tiagolr/qdelay",
+   "why": "GitHub topics search: dual delay",
+   "sources": [
+    "https://github.com/tiagolr/qdelay"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "linuxwave",
+   "developer": "Orhun Parmaksız",
+   "url": "http://orhun.dev/linuxwave/",
+   "why": "GitHub topics search: command-line toy that makes music from system randomness",
+   "sources": [
+    "https://github.com/orhun/linuxwave"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "JJazzLab",
+   "developer": "Jerome Lelasseux",
+   "url": "https://www.jjazzlab.org",
+   "why": "GitHub topics search: backing-track generator",
+   "sources": [
+    "https://github.com/jjazzboss/JJazzLab"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "BlokDust",
+   "developer": "BlokDust",
+   "url": "https://blokdust.funputs.com",
+   "why": "GitHub topics search: visual music playground, now also VST3, AU and AUv3 (v2.2, 9 Dec 2026)",
+   "sources": [
+    "https://github.com/BlokDust/BlokDust"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "web-synth",
+   "developer": "Casey Primozic",
+   "url": "https://synth.ameo.dev",
+   "why": "GitHub topics search: browser synthesis platform",
+   "sources": [
+    "https://github.com/Ameobea/web-synth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Noise Repellent",
+   "developer": "Luciano Dato",
+   "url": "https://github.com/lucianodato/noise-repellent",
+   "why": "GitHub topics search: broadband noise reduction, v0.5.0 on 13 Dec 2026",
+   "sources": [
+    "https://github.com/lucianodato/noise-repellent"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "sfizz",
+   "developer": "SFZTools",
+   "url": "https://sfztools.github.io/sfizz/",
+   "why": "GitHub topics search: SFZ sample player",
+   "sources": [
+    "https://github.com/sfztools/sfizz"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Mosaic",
+   "developer": "Emanuele Mazza (d3cod3)",
+   "url": "https://mosaic.d3cod3.org",
+   "why": "GitHub topics search: visual patching for sound and image; check that sound is a main use",
+   "sources": [
+    "https://github.com/d3cod3/Mosaic"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "amsynth",
+   "developer": "Nick Dowell",
+   "url": "https://github.com/amsynth/amsynth",
+   "why": "GitHub topics search: analog-style synth, 2.0 now on macOS and Windows (Nov 2026)",
+   "sources": [
+    "https://github.com/amsynth/amsynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Polyphone",
+   "developer": "Davy Triponney",
+   "url": "https://www.polyphone.io",
+   "why": "GitHub topics search: soundfont editor, 2.7.4 on 14 Dec 2026",
+   "sources": [
+    "https://github.com/davy7125/polyphone"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "isobar",
+   "developer": "Daniel Jones",
+   "url": "http://ideoforms.github.io/isobar/",
+   "why": "GitHub topics search: Python library for musical patterns",
+   "sources": [
+    "https://github.com/ideoforms/isobar"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "DawVert",
+   "developer": "DawVert",
+   "url": "https://github.com/DawVert/DawVert",
+   "why": "GitHub topics search: converts projects between DAWs",
+   "sources": [
+    "https://github.com/DawVert/DawVert"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "WebAssembly Music",
+   "developer": "Peter Salomonsen",
+   "url": "https://petersalomonsen.com",
+   "why": "GitHub topics search: live coding synthesis in the browser",
+   "sources": [
+    "https://github.com/petersalomonsen/javascriptmusic"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Supriya",
+   "developer": "Supriya project",
+   "url": "http://supriya-project.github.io/supriya",
+   "why": "GitHub topics search: Python API for SuperCollider",
+   "sources": [
+    "https://github.com/supriya-project/supriya"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "IanniX",
+   "developer": "IanniX",
+   "url": "http://www.iannix.org",
+   "why": "GitHub topics search: graphical sequencer after Xenakis; last release 2017, check it still runs",
+   "sources": [
+    "https://github.com/buzzinglight/IanniX"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Maim",
+   "developer": "Arden Butterfield",
+   "url": "https://github.com/ArdenButterfield/Maim",
+   "why": "GitHub topics search: MP3 distortion effect",
+   "sources": [
+    "https://github.com/ArdenButterfield/Maim"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Remiqora",
+   "developer": "inikolax",
+   "url": "https://remiqora.com/",
+   "why": "GitHub topics search: local AI music studio; show the model licences",
+   "sources": [
+    "https://github.com/inikolax/remiqora"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ProWave",
+   "developer": "fabox-os",
+   "url": "https://fabox-os.github.io/Pro-Wave/",
+   "why": "GitHub topics search: Rust DAW",
+   "sources": [
+    "https://github.com/fabox-os/Pro-Wave"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Infinite",
+   "developer": "Infinite Devices",
+   "url": "https://infinitedevices.org",
+   "why": "GitHub topics search: node-based audiovisual workstation",
+   "sources": [
+    "https://github.com/n1m21n/Infinite"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "INTERSECT",
+   "developer": "tucktuckg00se",
+   "url": "https://tucktuckg00se.github.io/INTERSECT/",
+   "why": "GitHub topics search: sample slicer",
+   "sources": [
+    "https://github.com/tucktuckg00se/INTERSECT"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Synkopa",
+   "developer": "miskibin",
+   "url": "https://miskibin.github.io/synkopa/",
+   "why": "GitHub topics search: DAW with an FL Studio workflow",
+   "sources": [
+    "https://github.com/miskibin/synkopa"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "zam-plugins",
+   "developer": "ZamAudio",
+   "url": "http://www.zamaudio.com/?p=976",
+   "why": "GitHub topics search: mixing plugin collection",
+   "sources": [
+    "https://github.com/zamaudio/zam-plugins"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Device",
+   "developer": "devicedaw",
+   "url": "https://devicedaw.github.io/",
+   "why": "GitHub topics search: cross-platform DAW",
+   "sources": [
+    "https://github.com/devicedaw/device"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Toaster",
+   "developer": "StopBanning",
+   "url": "https://toaster.locust.lol",
+   "why": "GitHub topics search: turns what it hears into Strudel code",
+   "sources": [
+    "https://github.com/StopBanning/toaster"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "JC303",
+   "developer": "midilab",
+   "url": "https://midilab.co/jc303",
+   "why": "GitHub topics search: TB-303 emulation",
+   "sources": [
+    "https://github.com/midilab/jc303"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Gridline",
+   "developer": "lolitemaultes",
+   "url": "https://lolitemaultes.com/gridline/",
+   "why": "GitHub topics search: grid-based workstation",
+   "sources": [
+    "https://github.com/lolitemaultes/Gridline"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "KnobKraft Orm",
+   "developer": "Christof Ruch",
+   "url": "https://github.com/christofmuc/KnobKraft-orm",
+   "why": "GitHub topics search: sysex librarian for hardware synths",
+   "sources": [
+    "https://github.com/christofmuc/KnobKraft-orm"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "64klang",
+   "developer": "gopher-atz",
+   "url": "https://github.com/gopher-atz/64klang",
+   "why": "GitHub topics search: modular synth from the demoscene, v3 release candidate",
+   "sources": [
+    "https://github.com/gopher-atz/64klang"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "OB-Xd",
+   "developer": "discoDSP",
+   "url": "https://github.com/reales/OB-Xd",
+   "why": "GitHub topics search: OB-X style synth",
+   "sources": [
+    "https://github.com/reales/OB-Xd"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "MAGDA",
+   "developer": "Conceptual Machines",
+   "url": "https://magda.land/",
+   "why": "GitHub topics search: open-source production environment, 1.0 beta",
+   "sources": [
+    "https://github.com/Conceptual-Machines/magda-core"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "OBSIDIAN Neural",
+   "developer": "innermost47",
+   "url": "https://github.com/innermost47/obsidian-neural",
+   "why": "GitHub topics search: AI loops for live performance; show the model licences",
+   "sources": [
+    "https://github.com/innermost47/obsidian-neural"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "VMPC2000XL",
+   "developer": "izzyreal",
+   "url": "https://github.com/izzyreal/vmpc-juce",
+   "why": "GitHub topics search: MPC2000XL emulation; check where its firmware comes from",
+   "sources": [
+    "https://github.com/izzyreal/vmpc-juce"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Efflux",
+   "developer": "Igor Zinken",
+   "url": "https://www.igorski.nl/application/efflux",
+   "why": "GitHub topics search: browser tracker",
+   "sources": [
+    "https://github.com/igorski/efflux-tracker"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "theDAW",
+   "developer": "gantasmo",
+   "url": "https://www.gantasmo.com",
+   "why": "GitHub topics search: AI-centred DAW, DJ and VJ app; show the model licences",
+   "sources": [
+    "https://github.com/gantasmo/theDAW"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Just a Sample",
+   "developer": "BOBONA",
+   "url": "https://bobona.github.io/just-a-sample/",
+   "why": "GitHub topics search: sampler plugin",
+   "sources": [
+    "https://github.com/BOBONA/Just-a-Sample"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "NeuralRack",
+   "developer": "brummer10",
+   "url": "https://github.com/brummer10/NeuralRack",
+   "why": "GitHub topics search: neural amp and IR loader",
+   "sources": [
+    "https://github.com/brummer10/NeuralRack"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Ratatouille",
+   "developer": "brummer10",
+   "url": "https://github.com/brummer10/Ratatouille.lv2",
+   "why": "GitHub topics search: neural amp model mixer",
+   "sources": [
+    "https://github.com/brummer10/Ratatouille.lv2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Patchies",
+   "developer": "heypoom",
+   "url": "https://patchies.app",
+   "why": "GitHub topics search: browser patching with code",
+   "sources": [
+    "https://github.com/heypoom/patchies"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Ultramaster KR-106",
+   "developer": "Kayrock",
+   "url": "https://kayrock.org/kr106",
+   "why": "GitHub topics search: Juno-106 style synth",
+   "sources": [
+    "https://github.com/kayrockscreenprinting/ultramaster_kr106"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Geonkick",
+   "developer": "Quamplex",
+   "url": "https://quamplex.com/geonkick",
+   "why": "GitHub topics search: percussion synth, 3.9.2 on 10 Dec 2026",
+   "sources": [
+    "https://github.com/quamplex/geonkick"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "NoteFlow Studio",
+   "developer": "seehiong",
+   "url": "https://seahill.studio/projects/noteflow",
+   "why": "GitHub topics search: browser text-notation music editor",
+   "sources": [
+    "https://github.com/seehiong/noteflow"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Seq66",
+   "developer": "Chris Ahlstrom",
+   "url": "https://ahlstromcj.github.io/",
+   "why": "GitHub topics search: live MIDI looper",
+   "sources": [
+    "https://github.com/ahlstromcj/seq66"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Maolan",
+   "developer": "Maolan",
+   "url": "https://maolan.rs",
+   "why": "GitHub topics search: DAW",
+   "sources": [
+    "https://github.com/maolan/maolan"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Eigendrum",
+   "developer": "Basel Ashraf",
+   "url": "https://eigendrum.com",
+   "why": "GitHub topics search: drum-membrane web toy",
+   "sources": [
+    "https://github.com/BaselAshraf81/eigendrum"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Aeolus",
+   "developer": "Archie3d",
+   "url": "https://archie3d.github.io/aeolus_plugin/",
+   "why": "GitHub topics search: pipe organ synth",
+   "sources": [
+    "https://github.com/Archie3d/aeolus_plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "SQ8L",
+   "developer": "SQ8L Revival",
+   "url": "https://github.com/sq8l-revival/SQ8L",
+   "why": "GitHub topics search: 64-bit port of the SQ-80 emulation; check the rights to the original code",
+   "sources": [
+    "https://github.com/sq8l-revival/SQ8L"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Bytebeat Composer",
+   "developer": "SthephanShinkufag",
+   "url": "https://dollchan.net/bytebeat/",
+   "why": "GitHub topics search: bytebeat player and editor",
+   "sources": [
+    "https://github.com/SthephanShinkufag/bytebeat-composer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ComposeYogi",
+   "developer": "AppsYogi",
+   "url": "https://composeyogi.com",
+   "why": "GitHub topics search: browser DAW",
+   "sources": [
+    "https://github.com/AppsYogi-com/ComposeYogi"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Futureboard Studio",
+   "developer": "Futureboard",
+   "url": "https://futureboard.studio",
+   "why": "GitHub topics search: DAW, beta",
+   "sources": [
+    "https://github.com/futureboard/futureboard-studio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Resonant",
+   "developer": "calesthio",
+   "url": "https://github.com/calesthio/Resonant",
+   "why": "GitHub topics search: local AI music studio for Windows; show the model licences",
+   "sources": [
+    "https://github.com/calesthio/Resonant"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "DawDreamer",
+   "developer": "David Braun",
+   "url": "http://dirt.design/DawDreamer/",
+   "why": "GitHub topics search: DAW as a Python library",
+   "sources": [
+    "https://github.com/DBraun/DawDreamer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "LiveCodeLab",
+   "developer": "Davide Della Casa",
+   "url": "http://livecodelab.net/",
+   "why": "GitHub topics search: browser live coding",
+   "sources": [
+    "https://github.com/davidedc/livecodelab"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Wario.Style",
+   "developer": "b1rdmania",
+   "url": "https://wario.style",
+   "why": "GitHub topics search: plays songs as Game Boy versions; no licence and a Nintendo name, check the rights",
+   "sources": [
+    "https://github.com/b1rdmania/motif"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "MiniMax Music 3",
+   "developer": "MiniMax",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3",
+   "why": "open-weight text-to-music model on Hugging Face (1,500+ likes); custom licence, read and show it",
+   "sources": [
+    "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Stable Audio 3",
+   "developer": "Stability AI",
+   "url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
+   "why": "open-weight music model on Hugging Face; newer than the listed Stable Audio Open; show its licence",
+   "sources": [
+    "https://huggingface.co/stabilityai/stable-audio-3-medium"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Decent Sampler",
+   "developer": "Decent Samples",
+   "url": "https://www.decentsamples.com/product/decent-sampler-plugin/",
+   "why": "App Store search: free sampler for desktop and iOS",
+   "sources": [
+    "https://apps.apple.com/us/app/id1530441977"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Airwindows Consolidated",
+   "developer": "Airwindows",
+   "url": "https://www.airwindows.com/consolidated/",
+   "why": "App Store search: the whole Airwindows library in one plugin, AUv3 since Oct 2026",
+   "sources": [
+    "https://apps.apple.com/us/app/id6775213422"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "AudioKit Synth One J6",
+   "developer": "AudioKit Pro",
+   "url": "https://apps.apple.com/us/app/id6741535277",
+   "why": "App Store search: replaces Synth One, per AudioKit",
+   "sources": [
+    "https://apps.apple.com/us/app/id6741535277"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Super C80",
+   "developer": "AudioKit Pro",
+   "url": "https://apps.apple.com/us/app/id6830418753",
+   "why": "App Store search: first release Dec 2026, MPE synth",
+   "sources": [
+    "https://apps.apple.com/us/app/id6830418753"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Minimoog Model D",
+   "developer": "Moog Music",
+   "url": "https://apps.apple.com/us/app/id1339418001",
+   "why": "App Store search: Moog's own app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1339418001"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Model 15 Modular Synthesizer",
+   "developer": "Moog Music",
+   "url": "https://apps.apple.com/us/app/id1041465860",
+   "why": "App Store search: Moog's modular app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1041465860"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Flip Sampler",
+   "developer": "Suture Sound",
+   "url": "https://apps.apple.com/us/app/id1486629619",
+   "why": "App Store search: mobile sampler",
+   "sources": [
+    "https://apps.apple.com/us/app/id1486629619"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Groove Rider GR-16",
+   "developer": "Dmitrij Pavlov",
+   "url": "https://apps.apple.com/us/app/id1318750537",
+   "why": "App Store search: groovebox; the listed Groove Rider 2 is by jimaudio, check if it replaces this",
+   "sources": [
+    "https://apps.apple.com/us/app/id1318750537"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Pure Acid",
+   "developer": "Dmitrij Pavlov",
+   "url": "https://apps.apple.com/us/app/id1481283602",
+   "why": "App Store search: acid groovebox",
+   "sources": [
+    "https://apps.apple.com/us/app/id1481283602"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Mela",
+   "developer": "Nikolozi Meladze",
+   "url": "https://apps.apple.com/us/app/id1668299428",
+   "why": "App Store search: modular AUv3 synth, effect and MIDI",
+   "sources": [
+    "https://apps.apple.com/us/app/id1668299428"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "iVCS3",
+   "developer": "apeSoft",
+   "url": "https://apps.apple.com/us/app/id665703927",
+   "why": "App Store search: VCS3 emulation",
+   "sources": [
+    "https://apps.apple.com/us/app/id665703927"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Launchpad",
+   "developer": "Novation",
+   "url": "https://apps.apple.com/us/app/id584362474",
+   "why": "App Store search: loop-launching app",
+   "sources": [
+    "https://apps.apple.com/us/app/id584362474"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Blocs Wave",
+   "developer": "Novation",
+   "url": "https://apps.apple.com/us/app/id1085697317",
+   "why": "App Store search: loop-based music maker",
+   "sources": [
+    "https://apps.apple.com/us/app/id1085697317"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Groovepad",
+   "developer": "Easybrain",
+   "url": "https://apps.apple.com/us/app/id1454398991",
+   "why": "App Store search: beat pad app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1454398991"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Voloco",
+   "developer": "Resonant Cavity",
+   "url": "https://apps.apple.com/us/app/id1052970183",
+   "why": "App Store search: vocal recording with tuning effects",
+   "sources": [
+    "https://apps.apple.com/us/app/id1052970183"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Medly",
+   "developer": "Medly Labs",
+   "url": "https://apps.apple.com/us/app/id940268124",
+   "why": "App Store search: song sketching app",
+   "sources": [
+    "https://apps.apple.com/us/app/id940268124"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Auxy Studio",
+   "developer": "Auxy",
+   "url": "https://apps.apple.com/us/app/id1034348186",
+   "why": "App Store search: electronic music maker",
+   "sources": [
+    "https://apps.apple.com/us/app/id1034348186"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Music Maker JAM",
+   "developer": "Loudly",
+   "url": "https://apps.apple.com/us/app/id880929886",
+   "why": "App Store search: loop mixing app",
+   "sources": [
+    "https://apps.apple.com/us/app/id880929886"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Flat",
+   "developer": "Tutteo",
+   "url": "https://apps.apple.com/us/app/id1177592149",
+   "why": "App Store search: online and mobile notation editor",
+   "sources": [
+    "https://apps.apple.com/us/app/id1177592149"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "[untitled]",
+   "developer": "sin titulo",
+   "url": "https://apps.apple.com/us/app/id6445854828",
+   "why": "App Store search: work-in-progress song notebook; check it counts as a music-making tool",
+   "sources": [
+    "https://apps.apple.com/us/app/id6445854828"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "DRC",
+   "developer": "Imaginando",
+   "url": "https://apps.apple.com/us/app/id973055710",
+   "why": "App Store search: polyphonic synth",
+   "sources": [
+    "https://apps.apple.com/us/app/id973055710"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "LK",
+   "developer": "Imaginando",
+   "url": "https://apps.apple.com/us/app/id944972221",
+   "why": "App Store search: Ableton Live and MIDI controller",
+   "sources": [
+    "https://apps.apple.com/us/app/id944972221"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Fugue Machine",
+   "developer": "Alexander Randon",
+   "url": "https://apps.apple.com/us/app/id1014191410",
+   "why": "App Store search: multi-playhead sequencer; Fugue Machine Rubato is listed, check if it replaces this",
+   "sources": [
+    "https://apps.apple.com/us/app/id1014191410"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "ZOA",
+   "developer": "Ryan Robinson",
+   "url": "https://apps.apple.com/us/app/id1581881354",
+   "why": "App Store search: cellular MIDI sequencer",
+   "sources": [
+    "https://apps.apple.com/us/app/id1581881354"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "SAND",
+   "developer": "Matteo Caldari",
+   "url": "https://apps.apple.com/us/app/id1642467684",
+   "why": "App Store search: audio and MIDI sequencer",
+   "sources": [
+    "https://apps.apple.com/us/app/id1642467684"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Lagrange",
+   "developer": "iceWorks",
+   "url": "https://apps.apple.com/us/app/id1479000758",
+   "why": "App Store search: AUv3 synth",
+   "sources": [
+    "https://apps.apple.com/us/app/id1479000758"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "OCTACHRON",
+   "developer": "Markus Teufel",
+   "url": "https://apps.apple.com/us/app/id1453137215",
+   "why": "App Store search: MIDI drum sequencer",
+   "sources": [
+    "https://apps.apple.com/us/app/id1453137215"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Battlestation Groovebox",
+   "developer": "Bram Bos",
+   "url": "https://apps.apple.com/us/app/id6754467726",
+   "why": "App Store search: groovebox",
+   "sources": [
+    "https://apps.apple.com/us/app/id6754467726"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "iMPC Pro 2",
+   "developer": "Akai Professional",
+   "url": "https://apps.apple.com/us/app/id1294928298",
+   "why": "App Store search: MPC app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1294928298"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Pure Piano",
+   "developer": "e-instruments",
+   "url": "https://apps.apple.com/us/app/id1336486618",
+   "why": "App Store search: piano app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1336486618"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Mellowsound",
+   "developer": "Fingerlab",
+   "url": "https://apps.apple.com/us/app/id1313209081",
+   "why": "App Store search: tape-sampler app",
+   "sources": [
+    "https://apps.apple.com/us/app/id1313209081"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Prism MIDI Sequencer",
+   "developer": "Tyler Quatraro",
+   "url": "https://apps.apple.com/us/app/id6502302630",
+   "why": "App Store search: MIDI sequencer",
+   "sources": [
+    "https://apps.apple.com/us/app/id6502302630"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Chameleon AUv3 Sampler",
+   "developer": "Limelight Software",
+   "url": "https://apps.apple.com/us/app/id1456474953",
+   "why": "App Store search: sampler",
+   "sources": [
+    "https://apps.apple.com/us/app/id1456474953"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
+  },
+  {
+   "name": "Poly 2",
+   "developer": "James Milton",
+   "url": "https://apps.apple.com/us/app/id1477029326",
+   "why": "App Store search: polyrhythm sequencer",
+   "sources": [
+    "https://apps.apple.com/us/app/id1477029326"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-15",
+   "new_maker": true
   }
  ]
 }
