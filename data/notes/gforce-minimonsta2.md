@@ -23,3 +23,4 @@ For data/listings/gforce-minimonsta2.md. Never shown on the site.
 - 2026-12-14 review: dropped "Rick Wakeman collection" from a differentiator (seen only in a preset-browser screenshot, not in GForce's text) (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dco-106`, `cherry-audio-eight-voice`, `cherry-audio-lowdown`, `gforce-vsm-iv`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 peers checked against new tools in this category (Jura, Continua): no claim broken.
+- 2026-12-15 differentiators re-checked against DSS-130SE: still true.

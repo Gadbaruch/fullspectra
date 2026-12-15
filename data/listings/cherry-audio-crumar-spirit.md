@@ -23,7 +23,7 @@ differentiators:
   - text: "Two mixers feed two filters on separate paths: an upper low-pass and a lower multimode filter with overdrive and a fixed formant option."
   - text: "Adds mono, unison and 4-, 8- or 16-voice modes, with per-voice pitch, pan, cutoff and level offsets and polyphonic aftertouch."
   - text: "A four-slot Matrix Z mod matrix (25 sources, 45 destinations) and an arpeggiator with swing, chance and feel."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Modelled on a 1983 analogue monosynth built with Moog engineers."

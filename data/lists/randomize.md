@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Start free
     picks:
@@ -18,8 +18,6 @@ sections:
     picks:
       - tool: patterning-3
         why: "A circular drum machine with probability per step and loops of different lengths, so patterns keep shifting against each other."
-      - tool: roland-tb-303
-        why: "Roland's own 303 with a pattern randomiser. Acid lines you didn't write, on the sound they were made for."
       - tool: baby-audio-tekno
         why: "A drum synth with no samples and a built-in generative sequencer: design the hits, then let it write the groove."
       - tool: audiomodern-playbeat-4
@@ -36,6 +34,8 @@ sections:
         why: "A deep synth with 26 oscillator modes and 40+ effects. The randomiser is the quickest way through all of that."
       - tool: warsaw-wave-revolt
         why: "Choose which parameters may change and how far, then roll new patches."
+      - tool: fkfx-audio-opus-55
+        why: "Pick a category such as bass, pad or pluck and roll a new preset. Its free mode keeps generating without limit, and a text code brings any result back."
   - heading: Effect chains
     picks:
       - tool: baby-audio-spaced-out

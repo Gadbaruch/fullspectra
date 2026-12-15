@@ -26,3 +26,4 @@ For data/listings/vital.md. Never shown on the site.
 - 2026-12-13 critic: added Standalone to formats (ships a standalone app); price note gains Basic's 25 wavetables and 5 text-to-wavetable requests/day (vital.audio); differentiators rewritten: spectral warping is shared with Minimal Audio Current on this shelf, so now free full synth, text/audio-to-wavetable, Linux + standalone (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against Audial Synth: still true.
+- 2026-12-15 differentiators re-checked against OPUS 55: still true.

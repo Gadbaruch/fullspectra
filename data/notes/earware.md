@@ -13,3 +13,4 @@ For data/listings/earware.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under EQ & filter: headphone correction EQ.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-filtershaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) mastering-the-mix-bassroom: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.

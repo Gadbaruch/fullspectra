@@ -18,3 +18,4 @@ For data/listings/dowfi-audio-vine.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `sinai-audio-orthrus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 checked against new shelf peers (solid-grid-systems-tail): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against FlipCraft 2: still true.

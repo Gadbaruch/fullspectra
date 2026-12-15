@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the SSL G Series EQ292, licensed from Solid State Logic."
   - text: "Pre-boost dip and pre-cut rise, with broad Q for extreme moves."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

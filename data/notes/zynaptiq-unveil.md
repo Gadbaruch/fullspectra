@@ -18,3 +18,4 @@ For data/listings/zynaptiq-unveil.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/spectral-granular: Zynaptiq calls it a "de-mixing based plug-in" for de-reverberation and signal focusing, which sits with the spectral restoration tools on this shelf.
 - 2026-12-15 differentiators re-checked against Organs of the machine world: still true.
+- 2026-12-15 differentiators re-checked against Prosthetic god, human perceived: still true.

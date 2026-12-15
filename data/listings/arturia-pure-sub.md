@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A dedicated bass synth that shapes the fundamental, harmonics and texture in separate stages."
   - text: "A Sub Processor keeps the low end clean after heavy processing."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: aggressive
     why: "Built for heavy, driving bass."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Processes one track while listening to another, carving space only where they clash."
   - text: "Made for masking between tracks, such as bass against kick."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Removes masking without heavy-handed EQ."

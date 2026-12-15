@@ -24,3 +24,4 @@ For data/listings/audiomodern-loopmix.md. Never shown on the site.
 - 2026-12-14 created and published by agent loop from queue (scout); filed under Instruments › Sample-based › Samplers: the developer calls it "The Creative Loop Remixer" that will "slice, dice, rearrange, pitch, reverse and remix loops" with a performance keyboard; KVR lists it as an Instruments plug-in and a Plugin Boutique search result titles it "Sampler Loopmix" (page not read); the shelf already holds loop slicers/manglers (NEMABREAK, Rev X-Loops, Serato Sample, Arcade). Differentiators checked against all 17 listings on the category.
 - 2026-12-14 8 demos oEmbed-checked; 2 images from the App Store page (iPad screenshots 3 and 4, cropped to the screen).
 - 2026-12-15 checked against new shelf peers (solid-grid-systems-tail): rewrote "the only one in this category with an iPad version" (TAIL also runs on iPad).
+- 2026-12-15 differentiators re-checked against FlipCraft 2: still true.

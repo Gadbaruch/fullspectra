@@ -21,7 +21,7 @@ differentiators:
   - text: "Free model of Oberheim's 1974 SEM, the keyboardless mono module."
   - text: "Keeps the SEM's multimode filter that sweeps from low-pass through notch to high-pass."
   - text: "Adds unison, an echo and a phasor effect, designed by Mark Barton."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Model of Oberheim's 1974 SEM."

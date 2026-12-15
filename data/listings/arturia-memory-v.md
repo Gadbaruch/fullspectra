@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the 1982 Memorymoog, a six-voice polysynth with ladder filters."
   - text: "Over 300 presets for heavy basses, leads and pads."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Ladder-filter analog tone."

@@ -32,3 +32,4 @@ For data/listings/arturia-rotary-cls-222.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `minimal-audio-wave-shifter`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peers (d16-syntorus-2); still hold (agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-rotary-mod`: "The only rotary speaker in this category, modelled on the Dynacord CLS-222." rewritten, no longer true; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Telescope ranch infinity dreams: still true.

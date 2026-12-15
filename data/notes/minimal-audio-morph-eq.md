@@ -17,3 +17,4 @@ For data/listings/minimal-audio-morph-eq.md. Never shown on the site.
 - 2026-12-13 critic: first release 2022-07 (KVR news 27 Jul 2022), not 2022-09; last update was 'no later version' but KVR lists v1.6.0, so 2026 (year confirmed); price note now cites $49 from KVR instead of 'USD assumed'; filter-type differentiator now names the per-band L/R/M/S routing (manual) (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-filtershaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) mastering-the-mix-bassroom: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.

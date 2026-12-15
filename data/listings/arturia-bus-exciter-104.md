@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A harmonic exciter rather than an EQ: it adds brightness and presence by generating harmonics."
   - text: "Two modules, a real-time visualiser and an output EQ."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: bright
     why: "Adds high-frequency harmonics and presence."

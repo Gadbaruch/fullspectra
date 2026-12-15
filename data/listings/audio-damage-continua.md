@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "1.2.3 on the App Store (5 May 2026); 1.2 added four oscillator modes, an arpeggiator and Genetics (product page)"
 added: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Waveforms aren't picked from a list: warp, shape and skew morph each of the three oscillators continuously between and beyond the classic shapes."
   - text: "A Genetics panel turns any patch into a branching tree of mutations you audition and follow deeper."

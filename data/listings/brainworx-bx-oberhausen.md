@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Brainworx's first instrument: a polysynth modelled on a classic analog expander module."
   - text: "Adds a unison mode and Brainworx mid/side stereo processing."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -5891,3 +5891,28 @@ martin-adler:
   about: "Independent maker of small iPhone and iPad music apps, many built around one theory or tradition, such as Stochastic Lab."
   checked: false
   source: https://apps.apple.com/us/developer/martin-adler/id1896354791
+
+dawjunkie:
+  name: DAWJunkie
+  site: https://dawjunkie.com/
+  kind: indie
+  about: "Steve Cherubino's plugin shop: easy-to-use synths, effects and expansions, including a set based on 1980s home keyboards."
+  checked: false
+  source: https://dawjunkie.com/about/
+
+mikey-audio:
+  name: Mikey Audio
+  site: https://mikey.audio/
+  kind: indie
+  about: "Maker of the FlipCraft sample chopper, the free Shu 2 reverb, the Sunny enhancer and a Maschine integration for FL Studio."
+  checked: false
+  source: https://mikey.audio/
+
+fkfx-audio:
+  name: FKFX Audio
+  site: https://fkfxaudio.com/
+  kind: indie
+  based: France
+  about: "Founded by Nicolas Lacoumette, formerly of Devine Machine, with DSP help from Laurent de Soras. Makes Influx Pro, KrishnaSynth and OPUS 55."
+  checked: false
+  source: https://fkfxaudio.com/about-fkfx/

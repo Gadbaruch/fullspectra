@@ -13,3 +13,4 @@ For data/listings/cherry-audio-dco-106.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style: an emulation of a classic analog polysynth (developer: 'iconic 80's polysynth').
 - 2026-12-14 peers checked against new tools in this category (Jura, Continua): no claim broken.
+- 2026-12-15 differentiators re-checked against DSS-130SE: still true.

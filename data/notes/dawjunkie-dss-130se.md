@@ -1,0 +1,15 @@
+# DSS-130SE: curator notes
+
+For data/listings/dawjunkie-dss-130se.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer says only "VST" for the plug-in format; listed as VST3. AAX appears on the download form page but not on the shop page or in Gearnews.
+- OS minimums are not published.
+- BPB covered it (20 Nov 2025 and 10 Dec 2026), but its pages showed a bot check, so they were not read or cited.
+- It plays samples, so Samplers was the alternative; you cannot load your own sounds. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Synths › Analog-style: DAWJunkie sells it under Synths and it reproduces a home keyboard, so it follows the rule that emulations of synths stay in Synths. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

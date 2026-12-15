@@ -1,0 +1,15 @@
+# Telescope ranch infinity dreams: curator notes
+
+For data/listings/pasta-music-telescope-ranch-infinity-dreams.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No YouTube demo found; two dry/processed audio comparisons are on the product page.
+- No version number or changelog published.
+- No community places or social channels linked on pasta-music.com. Reddit could not be searched from here.
+- Could also sit in Multi-FX (it has a vocoder, delay and reverb); filed by its core function, modulating one signal with another.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: the developer calls it a "10 mode algorithmic modulator"; ring modulators Wave Shifter and Freak are there too. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

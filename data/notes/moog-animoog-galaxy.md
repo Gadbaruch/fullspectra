@@ -19,3 +19,4 @@ For data/listings/moog-animoog-galaxy.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against Audial Synth: still true.
+- 2026-12-15 differentiators re-checked against OPUS 55: still true.

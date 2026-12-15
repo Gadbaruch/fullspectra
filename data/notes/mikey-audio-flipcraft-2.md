@@ -1,0 +1,14 @@
+# FlipCraft 2: curator notes
+
+For data/listings/mikey-audio-flipcraft-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Independent demo videos of version 2: none found. No hands-on review found.
+- First release is taken from the developer's version 1 launch video (25 Sep 2025).
+- KVR has a page for version 1, but it refused our request. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Sample-based › Samplers: the developer calls it a "sample chopping plugin" and "a sampler that actually samples". Price read in the browser on the product page. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.

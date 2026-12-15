@@ -14,3 +14,4 @@ For data/listings/gforce-vsm-iv.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under analog-style, beside Solina V, Streichfett and PS-3300: string machines are filed with analog synth emulations.
 - 2026-12-14 peers checked against new tools in this category (Jura, Continua): no claim broken.
+- 2026-12-15 differentiators re-checked against DSS-130SE: still true.

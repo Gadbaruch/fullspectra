@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Captures your own hardware EQ's curves and recalls them as presets."
   - text: "Comes with a library of captured EQ curves."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

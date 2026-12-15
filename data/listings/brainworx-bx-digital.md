@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "An 11-band EQ built around mid/side: each band can work on the centre or the sides."
   - text: "A Mono Maker, Bass and Presence Shifters, stereo widener and mastering meters built in."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: []
 industry_use: "staple"
 risk_label: none
