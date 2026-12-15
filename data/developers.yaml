@@ -6274,3 +6274,11 @@ dominik-scholz:
   about: "Developer of Walzer, an open-source way to write songs in JavaScript."
   checked: false
   source: https://github.com/DominikScholz/walzer
+
+zombiii-labs:
+  name: Zombiii Labs
+  site: https://wildseyed.itch.io/
+  kind: indie
+  about: "John Cabrer's label; makes the eMOTION drum computer emulator."
+  checked: false
+  source: https://wildseyed.itch.io/emotion-emulated-movement

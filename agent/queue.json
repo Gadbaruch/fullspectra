@@ -10267,10 +10267,10 @@
     "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
    "new_maker": true,
-   "reason": "15 Dec 2026: the Movement ROMs came from the original designer, but it also bundles Nascom BASIC and dozens of vintage games whose rights are not stated; needs a decision"
+   "slug": "zombiii-labs-emotion"
   },
   {
    "name": "Atoma",

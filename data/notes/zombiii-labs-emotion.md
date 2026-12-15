@@ -1,0 +1,16 @@
+# eMOTION: curator notes
+
+For data/listings/zombiii-labs-emotion.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Rights: the Movement ROMs and schematics came from the original designer, Dave Goodway, per the developer. The app also ships Nascom 2 ROMs, BASIC and a library of vintage games, and the page doesn't say who holds those rights. Gad was told this and chose to list it (15 Dec 2026). Act first on any rights flag.
+- Whether the Windows installer is signed is not stated; the developer is new to the library, hence the risk label.
+- No demo video found (YouTube searched 15 Dec 2026).
+- Famous uses found are of the hardware, not this emulator, so none are listed. The full outlet-by-outlet search was not run (released this month). Reddit could not be searched.
+- Could also sit in Drum synths: each voice has an analogue "SYN" mode beside its sample.
+
+## History
+- 2026-12-15 created and published from the discovery queue after Gad's go-ahead; filed under Drum samplers: sampled voices on 4 KB EPROMs, with your own WAV files loadable (itch.io page).

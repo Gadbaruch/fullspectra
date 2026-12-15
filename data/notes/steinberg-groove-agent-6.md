@@ -25,3 +25,4 @@ For data/listings/steinberg-groove-agent-6.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (nimble-kick); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `xln-audio-life`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 checked against new shelf peers (cableguys-snapback): differentiators still hold, no change.
+- 2026-12-15 differentiators checked against the new eMOTION: still true (agent loop).
