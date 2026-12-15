@@ -12,3 +12,4 @@ For data/listings/loopdaw.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Browser DAWs: a loop-arranging DAW.
 - 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).
+- 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).

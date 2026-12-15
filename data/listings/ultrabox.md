@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Combines the features of most BeepBox mods in one editor."
   - text: "Community-made, with releases every few weeks."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [open-source]
 industry_use: none found
 risk_label: none

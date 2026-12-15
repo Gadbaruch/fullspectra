@@ -3074,12 +3074,15 @@ tal-software:
   source: https://tal-software.com/products/tal-drum
   community:
     places:
-      - type: Discord
-        status: none-found
-      - type: Forum
-        status: none-found
-      - type: Subreddit
-        status: none-found
+      - type: Facebook group
+        status: official
+        url: https://www.facebook.com/groups/3174928569490290
+        note: linked from tal-software.com, 15 Dec 2026
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCgqAwL5ovRqKz1WqP2PLquA/videos
+      - label: Instagram
+        url: https://www.instagram.com/talsoftwaregmbh/
 
 polyfreq:
   name: PolyFreq
@@ -6041,3 +6044,56 @@ riverflux-audio:
   about: "Maker of the Relic collection of hardware-style effects and of BITLAYER, a multiband bitcrusher."
   checked: false
   source: https://shop.riverfluxaudio.com/l/Relic
+
+audiority:
+  name: Audiority
+  site: https://www.audiority.com/
+  kind: indie
+  founded: 2010 # copyright line on its site
+  size: solo
+  about: "Luca Capozzi's one-person company, making hardware-style effects, reverbs and virtual instruments."
+  checked: true
+  source: https://www.audiority.com/about/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/AudiorityTV
+      - label: Instagram
+        url: https://www.instagram.com/audioritysound/
+      - label: X
+        url: https://twitter.com/audiority
+      - label: Facebook
+        url: https://www.facebook.com/audioritysoundlibrary/
+
+signum-audio:
+  name: Signum Audio
+  site: https://www.signumaudio.com/
+  kind: indie
+  based: London, UK
+  about: "Maker of the BUTE loudness and limiting tools and the SKYE dynamics plugins."
+  checked: false
+  source: https://www.signumaudio.com/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@SignumAudio
+      - label: Instagram
+        url: https://www.instagram.com/signum_audio/
+      - label: Facebook
+        url: https://www.facebook.com/signumaudio
+
+ginger-audio:
+  name: Ginger Audio
+  site: https://www.gingeraudio.com/
+  kind: indie
+  about: "Audio engineers, producers and researchers making Mac tools for monitoring, routing and streaming: SPHERE, CASTER and Authentic Audio."
+  checked: false
+  source: https://www.gingeraudio.com/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@gingeraudio
+      - label: Instagram
+        url: https://www.instagram.com/gingeraudiouk/
+      - label: Facebook
+        url: https://www.facebook.com/GingerAudio1/

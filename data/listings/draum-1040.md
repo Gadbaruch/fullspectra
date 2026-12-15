@@ -21,7 +21,7 @@ differentiators:
   - text: "A 16-track MIDI sequencer styled after 1980s Atari ST-era desktop software."
   - text: "Web Audio synths plus Web MIDI in and out for hardware."
   - text: "Exports Standard MIDI Files."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Atari-era look."

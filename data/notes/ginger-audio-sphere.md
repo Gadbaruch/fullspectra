@@ -1,0 +1,17 @@
+# SPHERE: curator notes
+
+For data/listings/ginger-audio-sphere.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Queue item was "GroundControl", Ginger Audio’s older free driver and app family; the current product is SPHERE (formerly GroundControl SPHERE), so that is what is listed. CASTER, its streaming mixer, could be a second listing.
+- First release: earliest coverage found is Bedroom Producers Blog, May 2023 (search result, not read).
+- The four named users are testimonials on the developer’s page, undated; one source, so "used by notable artists", not staple.
+- Tape Op’s issue is Dec/Jan 2023/24.
+- The monthly price shown is for plans billed yearly.
+- Equipboard was not read. Reddit cannot be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Routing: a "virtual monitor controller" whose core is routing sources to outputs; Metering & analysis was the alternative. New developer: Ginger Audio.

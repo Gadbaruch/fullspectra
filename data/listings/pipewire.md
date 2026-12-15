@@ -22,7 +22,7 @@ differentiators:
   - text: "Replaces both PulseAudio and the JACK server on Linux, so desktop apps and low-latency JACK music apps share one graph."
   - text: "Routes video as well as audio, such as camera and screen capture for sandboxed Flatpak apps."
   - text: "Ships as the default sound system in major Linux distributions, so most users already run it without installing anything."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: real-time
     why: "A low-latency, graph-based engine that its developers say matches JACK's latency."

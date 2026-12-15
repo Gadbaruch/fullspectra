@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Turns mono plugins from any brand into multichannel immersive processors."
   - text: "Made for object-based and multichannel immersive mixes."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: detailed
     why: "Multichannel configuration."

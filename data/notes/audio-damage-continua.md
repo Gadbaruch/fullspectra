@@ -13,3 +13,4 @@ For data/listings/audio-damage-continua.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Analog-style: Audio Damage calls it a virtual analog synthesizer.
 - 2026-12-15 differentiators re-checked against DSS-130SE: still true.
 - 2026-12-15 differentiators re-checked against JP8k: still true (agent loop).
+- 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).

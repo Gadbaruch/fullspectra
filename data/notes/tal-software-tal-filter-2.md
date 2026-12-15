@@ -1,0 +1,15 @@
+# TAL-Filter-2: curator notes
+
+For data/listings/tal-software-tal-filter-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Saturation from the input control and one target per copy: from Bonedo’s 2017 review of the older version; TAL’s page says neither way for v3.
+- Bedroom Producers Blog, KVR and Equipboard links come from search results and were not read.
+- Industry-use search (Sound On Sound, MusicRadar, MusicTech, Attack, Mix, Tape Op, Equipboard): no sourced use.
+- Reddit cannot be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: TAL calls it a "host synced filter module".

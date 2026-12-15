@@ -25,3 +25,4 @@ For data/listings/waves-immersive-wrapper.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peer (offscript-plugin-viewer); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer (vb-audio-voicemeeter); still hold, `vs` updated (Claude).
+- 2026-12-15 differentiators checked against the new SPHERE (agent loop).

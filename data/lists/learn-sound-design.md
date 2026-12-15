@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Start with one oscillator and one filter, understand every knob, then add more."
 how_picked: "Ordered from first lesson to first big synth: a free course, simple one-page synths where nothing is hidden, a semi-modular to learn signal flow, then synths that show you what they're doing. Most are free."
-updated: 2026-12-13
+updated: 2026-12-15
 sections:
   - heading: First lesson
     picks:
@@ -22,6 +22,8 @@ sections:
         why: "Free: two oscillators, noise, a ring modulator, a twin filter and loopable envelopes on one panel. The next step after a single oscillator."
       - tool: cherry-audio-synthesizer-expander-module
         why: "Free model of Oberheim's SEM: two oscillators, one filter and two envelopes on one small panel."
+      - tool: tal-software-tal-noisemaker
+        why: "Free: two oscillators and a sub, a seven-type filter and three envelopes on one panel with no hidden pages, plus a curve you draw to hear modulation at work."
       - tool: nektar-bolt
         why: "No filter: two knobs shape the harmonics in the oscillator, so you hear exactly how overtones build a tone."
       - tool: tanguy

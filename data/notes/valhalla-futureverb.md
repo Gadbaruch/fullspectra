@@ -29,3 +29,4 @@ For data/listings/valhalla-futureverb.md. Never shown on the site.
 - 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, platforms and formats unchanged; last update note now cites the developer page (v1.0.2, 22 Nov 2025, was KVR 25 Nov) (Claude)
 - 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.
+- 2026-12-15 differentiators checked against the new XenoVerb (agent loop).

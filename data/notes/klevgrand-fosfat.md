@@ -12,3 +12,4 @@ For data/listings/klevgrand-fosfat.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: Klevgrand calls it a "Transient Fertilizer", and it works from the dynamics of the input. Industry-use search: none found.
+- 2026-12-15 differentiators checked against the new SKYE Dynamics (agent loop).

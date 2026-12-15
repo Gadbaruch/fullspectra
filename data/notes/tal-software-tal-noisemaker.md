@@ -1,0 +1,16 @@
+# TAL-NoiseMaker: curator notes
+
+For data/listings/tal-software-tal-noisemaker.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: earliest coverage is Synthtopia, 3 Aug 2010.
+- Bedroom Producers Blog and Equipboard refuse automated reading; their links come from search results and were not read.
+- TAL’s page HTML contains an $80 buy block; it is commented out, so visitors see only free downloads.
+- Equipboard lists artist entries (e.g. DidJaws); not read, so not used.
+- Reddit cannot be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: TAL calls it a "virtual analog synthesizer".

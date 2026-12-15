@@ -1,0 +1,15 @@
+# SKYE Dynamics: curator notes
+
+For data/listings/signum-audio-skye-dynamics.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Signum’s shop prices in pounds and converts to the visitor’s currency; its dollar and euro figures may drift with exchange rates. Plugin Boutique’s list prices were $95 and $135 in search results.
+- Current version: KVR lists 1.0.3 (from search results); Signum publishes no changelog, so the last update date is the last one found.
+- Industry-use search (Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack, Equipboard, Production Expert): no sourced use. Frenic’s tutorial is on the developer’s channel and is listed as a demo.
+- Reddit cannot be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: "multi-stage dynamics processor plugin". New developer: Signum Audio.

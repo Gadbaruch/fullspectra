@@ -1,0 +1,15 @@
+# XenoVerb: curator notes
+
+For data/listings/audiority-xenoverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Bedroom Producers Blog and KVR links come from search results; not read (they refuse automated reading).
+- Plugin Boutique’s $49 list price is from search results.
+- Industry-use search (Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack, Equipboard): nothing about XenoVerb itself. Audiority’s about page names artists for its sounds and tools in general, so it isn’t used here.
+- Reddit cannot be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: "Creative Multi Algorithm Reverb Plugin" on the product page. New developer: Audiority.

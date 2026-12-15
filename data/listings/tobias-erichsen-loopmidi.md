@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2020-01"
 last_update_note: "Version 1.0.16.27 (installer uploaded January 2020) is the current download"
 added: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: minimal
     why: "One small window to create and name ports; it then sits in the tray."

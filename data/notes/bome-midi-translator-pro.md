@@ -16,3 +16,4 @@ For data/listings/bome-midi-translator-pro.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Filed under Utilities › Routing rather than MIDI tools: Bome calls it a "MIDI mapping, processing, and scripting tool" to "create custom MIDI routings", and the MIDI tools shelf is for generators, arpeggiators and chord helpers. Facts from bome.com/products/miditranslator (features, price, trial, system requirements, v1.9.2 date), CDM, Rekkerd and DJ TechTools (search results) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-15 differentiators checked against the new SPHERE (agent loop).

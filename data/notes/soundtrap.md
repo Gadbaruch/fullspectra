@@ -20,3 +20,4 @@ For data/listings/soundtrap.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).
 - 2026-12-12 audit: keyword not on the Feels list replaced (`beat-making` → `educational`); the build warned on it (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).
+- 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).

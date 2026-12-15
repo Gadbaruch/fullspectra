@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "v1.5.0, 19 Nov 2026 (branding, macOS 27 support), iZotope release notes"
 added: 2026-12-15
+peers_checked: 2026-12-15
 tags: [ai]
 differentiators:
   - text: "A triangular Blend Pad mixes three engines at once (Reflections, Plate and Hall), each with its own size, and the blend can be automated."

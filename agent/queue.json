@@ -5441,8 +5441,9 @@
     "https://www.soundonsound.com/news/skye-dynamics-plug-signum-audio"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "signum-audio-skye-dynamics"
   },
   {
    "name": "FilterShaper XL",
@@ -5560,8 +5561,9 @@
     "https://www.gearnews.com/ginger-audio-groundcontrol-caster-audio-routing-mixing-streaming/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ginger-audio-sphere"
   },
   {
    "name": "Chordjam",
@@ -5739,8 +5741,9 @@
     "https://www.synthtopia.com/content/2011/02/28/free-software-synth-tal-noisemaker-updated-with-new-effects-features-presets/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "tal-software-tal-noisemaker"
   },
   {
    "name": "Continua",
@@ -5978,8 +5981,9 @@
     "https://www.synthtopia.com/content/2017/09/02/audiority-xenoverb-reverb-processor-for-mac-windows/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiority-xenoverb"
   },
   {
    "name": "FAME Studio Reverb",
@@ -6037,8 +6041,9 @@
     "https://bedroomproducersblog.com/2021/05/11/tal-filter-3/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "tal-software-tal-filter-2"
   },
   {
    "name": "Nest",
@@ -10099,8 +10104,9 @@
     "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "retrosynth-my-synthesizers-online"
   },
   {
    "name": "Stem Splitter (soundtools.app)",

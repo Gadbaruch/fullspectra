@@ -30,3 +30,4 @@ For data/listings/valhalla-shimmer.md. Never shown on the site.
 - 2026-12-13 critic: differentiators were not distinctive on this shelf (pitch-shifted feedback is shared by Eventide ShimmerVerb, Crystalline, Luminance…; 'first commercial plugin' is trivia); rewritten from the interface (flat nine-knob panel, three mode menus, semitone Shift). Version 1.3.0 Mac / 1.2.2 Win confirmed on KVR (Claude)
 - 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.
+- 2026-12-15 differentiators checked against the new XenoVerb (agent loop).

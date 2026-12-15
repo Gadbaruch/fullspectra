@@ -18,3 +18,4 @@ For data/listings/tobias-erichsen-loopmidi.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `bome-midi-translator-pro` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (sameset); still hold, `vs` updated (agent, batch 14).
 - 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).
+- 2026-12-15 differentiators checked against the new SPHERE (agent loop).

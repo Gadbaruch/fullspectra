@@ -29,3 +29,4 @@ For data/listings/valhalla-plate.md. Never shown on the site.
 - 2026-12-10 audit: re-verified against valhalladsp.com; $50, demo, v1.6.8 Mac / 1.6.3 Windows, platforms and formats unchanged; no changes (Claude)
 - 2026-12-14 checked against new shelf peers (minimal-audio-swarm-reverb): differentiators still hold, no change.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.
+- 2026-12-15 differentiators checked against the new XenoVerb (agent loop).

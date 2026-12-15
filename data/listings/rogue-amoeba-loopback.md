@@ -22,7 +22,7 @@ differentiators:
   - text: "Builds virtual devices that combine sound from several apps, microphones and interfaces into one input, wired together on screen."
   - text: "Maps channels freely, so several outputs can be merged into one multichannel device, for example to feed a speaker array."
   - text: "A one-time $99 Mac licence with a full trial that adds noise after 20 minutes on an active device; $134 bundled with Audio Hijack."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: modular
     why: "You build your own virtual audio devices by wiring any mix of apps, mics and interfaces to their channels."

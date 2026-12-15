@@ -16,3 +16,4 @@ For data/listings/d16-spacerek.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Reverb: D16 lists it under Effects as a "Virtual Space Reverb".
+- 2026-12-15 differentiators checked against the new XenoVerb (agent loop).

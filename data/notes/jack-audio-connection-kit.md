@@ -19,3 +19,4 @@ For data/listings/jack-audio-connection-kit.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Routing: jackaudio.org describes it as "a professional sound server API ... to provide real-time, low-latency connections for both audio and MIDI data between applications". Facts from jackaudio.org (home, downloads, community, FAQ) and the JACK2 changelog. Demos checked with YouTube oEmbed (4).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-15 differentiators checked against the new SPHERE (agent loop).

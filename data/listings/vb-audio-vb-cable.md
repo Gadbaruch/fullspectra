@@ -31,7 +31,7 @@ differentiators:
   - text: "Installs a single virtual audio cable as a system driver with no app to run: CABLE Input forwards everything to CABLE Output."
   - text: "Free to use on both Windows and macOS, with a pay-what-you-like licence."
   - text: "Up to four more cables (A+B and C+D) come with a donation, to link more apps at once."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Site shows 'Out now'; terms updated 7 Dec 2026. No changelog or version number published; updates are offered inside Live."
 added: 2026-12-09
+peers_checked: 2026-12-15
 differentiators:
   - text: "Runs as a Max for Live device, showing VST plugin interfaces right in Ableton Live's device view instead of floating windows."
   - text: "Works only in Ableton Live, on Windows for now."

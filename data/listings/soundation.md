@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Gennie generates samples from text prompts."
   - text: "A simple sampler turns audio into playable instruments."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [ai]
 industry_use: none found
 risk_label: none

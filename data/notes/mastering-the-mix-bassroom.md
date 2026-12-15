@@ -23,3 +23,4 @@ For data/listings/mastering-the-mix-bassroom.md. Never shown on the site.
 - 2026-12-14 differentiators checked against all 71 live listings on effects/eq-filter (closest: waves-curves-aq, fabfilter-pro-q EQ Match, unfiltered-audio-bass-mint, baby-audio-subculture). No peer "the only" / "one of two" claim is affected.
 - 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.
 - 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).
+- 2026-12-15 differentiators checked against the new TAL-Filter-2 (agent loop).

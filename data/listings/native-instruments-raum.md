@@ -18,7 +18,7 @@ last_update: "2026"
 last_update_note: "v1.3.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "One of three free reverbs in this category; it comes with NI's Komplete Start."
+  - text: "Free: it comes with NI's Komplete Start, so it needs a Native Instruments account."
   - text: "Three modes, Grounded, Airy and Cosmic, with pre-delay feedback and Freeze."
 peers_checked: 2026-12-15
 keywords:

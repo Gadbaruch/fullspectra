@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Patch virtual synths, drum machines and effects with cables in the browser."
   - text: "Free and ad-free, and you can build your own devices."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: collaborative
     why: "A multiplayer studio: remix, collaborate and publish with the community."

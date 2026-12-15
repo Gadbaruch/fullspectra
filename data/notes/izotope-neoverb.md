@@ -16,3 +16,4 @@ For data/listings/izotope-neoverb.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by agent from the scout queue (Plugin Boutique catalogue, Effects / Reverb). Filed under Effects › Reverb: iZotope's "at a glance" says Product type "AI reverb plugin", Category "Reverb". Facts from izotope.com/products/neoverb and the release notes page (v1.5.0, 19 Nov 2026; v1.0 launch Oct 2020 per MusicRadar and Gearnews, 2 Oct 2020). Tagged ai: Reverb Assistant and AI-powered EQ per the developer.
+- 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
