@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Handles several noise-removal tasks in one pass, with automatable AI controls."
   - text: "Aimed at dialogue editing at scale."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [ai]
 industry_use: "none found"
 risk_label: none

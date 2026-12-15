@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the tube Aphex Aural Exciter, made with Aphex from a surviving original unit."
   - text: "Adds brightness through harmonic generation rather than EQ."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

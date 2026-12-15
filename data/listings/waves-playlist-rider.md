@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Balances several sources at once (host, guests, music, clips) in real time."
   - text: "Made for podcasts, streams and broadcast rather than music mixing."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Balances levels non-destructively."

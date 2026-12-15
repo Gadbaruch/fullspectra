@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Free: Valhalla's flanger."
   - text: "Eleven algorithms, including through-zero and barberpole flanging."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: spacey
     why: "Detuning and doubling that widen and float sounds."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "69 style presets change the internal circuit, from 2 to 24 stages."
   - text: "Rhythm, step, random and envelope modes with drawable LFO shapes."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: lush
     why: "Rich, slow analog phase sweeps."

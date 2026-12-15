@@ -21,7 +21,7 @@ differentiators:
   - text: "The modulated tremolo from Eventide's H3000, with feedback and detuned echoes."
   - text: "Tremolo depth and speed can themselves be modulated, for uneven, pulsing movement."
   - text: "Fast/slow Hotswitch and tap tempo, with 50+ presets."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "From the H3000 rack processor."

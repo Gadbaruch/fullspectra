@@ -16,3 +16,4 @@ For data/listings/d16-syntorus-2.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Modulation: D16 lists it under Effects as a "Triple Path Analog Chorus" (Plugin Boutique: Effects › Chorus).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-rotary-mod`: still hold; `peers_checked` updated (agent loop).

@@ -21,7 +21,7 @@ differentiators:
   - text: "A two-voice fine pitch shifter in the line of the micropitch effect Eventide first built in the 1970s."
   - text: "Separate detune and delay for each voice, with modulation, feedback and tone."
   - text: "Runs on desktop and on iPhone and iPad, and has an Immersive version for multi-channel mixes."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: lush
     why: "Detuned doubling for width and thickness."

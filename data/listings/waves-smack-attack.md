@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Shapes the level, shape and duration of both attack and sustain."
   - text: "Goes from surgical tweaks to extreme effects."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: gritty
     why: "Savage transient boosts."

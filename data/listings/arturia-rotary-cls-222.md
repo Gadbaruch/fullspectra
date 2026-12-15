@@ -18,9 +18,9 @@ last_update: "2026-02"
 last_update_note: "v1.2.1 (2026-02-06, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only rotary speaker in this category, modelled on the Dynacord CLS-222."
+  - text: "A rotary speaker modelled on a specific unit, the Dynacord CLS-222, rather than a Leslie."
   - text: "Tube saturation, and it also runs standalone."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Tube saturation."

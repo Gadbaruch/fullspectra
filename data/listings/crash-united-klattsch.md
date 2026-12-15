@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "A retro speech synthesiser that sings: type words, then bend pitch and timing into melodies."
   - text: "Built on 1980s formant speech synthesis, so it sounds buzzy and robotic on purpose."

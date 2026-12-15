@@ -1,0 +1,16 @@
+# H910 Harmonizer: curator notes
+
+For data/listings/eventide-h910-harmonizer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of the latest version not shown; Eventide's Anthology XI release notes list 2.7.x changes without dates.
+- Also sold as a separate UAD version by Universal Audio (not listed here).
+- A Greatest Showman mix (Sound On Sound, March 2018) also has an H910 on a vocal spread aux; left out to keep five uses.
+- Tape Op review month not shown; issue 111.
+- Reddit not searchable; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal: a pitch shifter first, with delay and modulation. All Sound On Sound, MusicRadar and Eventide used-by pages read on 2026-12-15.

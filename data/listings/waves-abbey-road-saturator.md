@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Tube and transistor saturation plus the rare EMI TG12321 'compansion' processor."
   - text: "A saturation chain from Abbey Road Studios."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

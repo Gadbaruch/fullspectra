@@ -16,3 +16,4 @@ For data/listings/universal-audio-topline-vocal-tune.md. Never shown on the site
 
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under effects/pitch-vocal: UA calls it "a new native vocal pitch correction plug-in", like peers Waves Tune Real-Time and bx_crispytuner.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-h910-harmonizer`: still hold; `peers_checked` updated (agent loop).

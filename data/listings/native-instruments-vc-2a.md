@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Models the LA-2A with Softube, adding a sidechain input and a dry knob for parallel compression."
   - text: "Slow, smooth optical levelling for vocals, bass, pads and guitars."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: none found
 risk_label: none

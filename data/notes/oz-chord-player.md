@@ -16,3 +16,4 @@ For data/listings/oz-chord-player.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against peers added the same day (koding-nights-mugen, wholetone-games-i-cant-believe-its-not-music): still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `polyrhythm-3`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-chordjam: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `sugar-bytes-nest`, `pitch-innovations-fluid-pitch`: still hold; `peers_checked` updated (agent loop).

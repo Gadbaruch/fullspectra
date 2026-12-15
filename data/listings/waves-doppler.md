@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Simulates the Doppler effect of a moving source."
   - text: "Control pitch change, speed and distance, for film and sound design."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: spacey
     why: "Pass-by movement."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A vocoder based on the classic analogue vocoder sound."
   - text: "Combines voice and synth for robotic voices and melodic percussion."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Combine signals into new sounds."

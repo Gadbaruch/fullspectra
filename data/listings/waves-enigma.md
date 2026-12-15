@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Filters, delay loops, frequency shifting and reverb in one modulation effect."
   - text: "Made for twisting and mangling sound."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Twist, bend and mangle sound."

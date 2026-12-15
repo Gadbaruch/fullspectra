@@ -17,3 +17,4 @@ For data/listings/polyrhythm-3.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Utilities › MIDI tools: the developer describes it as a "polyrhythm generator / metronome" with MIDI export, a rhythm utility rather than an instrument. Differentiators checked against all 31 MIDI tools listings (Stochas has polyrhythm layers but is a plug-in sequencer). Facts from poly.ozieblowski.dev (page and live app), GitHub Angramme/polyrhythm3 (README, commits, MIT licence) and ozieblowski.dev.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-chordjam: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `sugar-bytes-nest`, `pitch-innovations-fluid-pitch`: still hold; `peers_checked` updated (agent loop).

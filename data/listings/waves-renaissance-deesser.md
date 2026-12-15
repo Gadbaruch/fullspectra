@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Extensive visual feedback, for de-essing with more insight than a simple de-esser."
   - text: "Aims to keep the source's sparkle while cutting sibilance."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Surgical sibilance reduction."

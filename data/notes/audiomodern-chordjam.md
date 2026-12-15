@@ -20,3 +20,4 @@ For data/listings/audiomodern-chordjam.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent loop from queue (scout). Filed under Utilities > MIDI tools: the developer calls it "a MIDI plugin that builds chords and progression patterns" (App Store description), Plugin Boutique files it under Music Theory Tools, and Attack Magazine notes it is a pure MIDI effect; the shelf has no chord sub-shelf. Same category as Audiomodern's Riffer. Differentiators written against all 32 peers on utilities/midi-tools; no "the only" claims. 8 demos checked with YouTube oEmbed; 2 official App Store screenshots, cropped to the screen.
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `sugar-bytes-nest`, `pitch-innovations-fluid-pitch`: still hold; `peers_checked` updated (agent loop).

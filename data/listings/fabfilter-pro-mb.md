@@ -22,7 +22,7 @@ differentiators:
   - text: "Add bands only where they're needed and drag them on the spectrum, instead of fixed crossover bands."
   - text: "A Dynamic Phase crossover leaves the signal untouched until a band acts."
   - text: "Each band can compress or expand, upward or downward, from its own or an external side-chain."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Dynamic Phase mode avoids phase shift and latency except where a band is working."

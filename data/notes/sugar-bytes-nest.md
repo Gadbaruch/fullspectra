@@ -1,0 +1,14 @@
+# Nest: curator notes
+
+For data/listings/sugar-bytes-nest.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The desktop page says it hosts up to four VST2 plug-ins; the iPad version hosts plug-ins in standalone mode only.
+- What the free iPad download does before the $29.99 unlock is not stated; treated as a trial, so not freemium.
+- Reddit not searchable; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: Sugar Bytes calls it "A Rule-Based MIDI Sequencer". Industry-use search: none found.

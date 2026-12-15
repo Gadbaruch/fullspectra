@@ -29,3 +29,4 @@ For data/listings/u-he-satin.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `audiothing-wave-box`: "The only paid plugin in this category that runs on Linux." rewritten, no longer true; `peers_checked` updated (agent loop).

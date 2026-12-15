@@ -21,7 +21,7 @@ differentiators:
   - text: "A tremolo whose rate can follow MIDI notes, the input itself or a sidechain, not only a fixed LFO."
   - text: "A 'Wild' mode adds waveshaping saturation to the tremolo."
   - text: "Separate attack and release, stereo offset and smoothing controls; also runs on iPhone and iPad."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: playful
     why: "Tremolo driven by MIDI, the input or a sidechain."

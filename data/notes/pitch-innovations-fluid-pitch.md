@@ -1,0 +1,16 @@
+# Fluid Pitch: curator notes
+
+For data/listings/pitch-innovations-fluid-pitch.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- An iOS version is described as in beta on the product page; not listed as a platform.
+- Ableton Live needs the standalone app for chord bends; AAX is monophonic only.
+- Any release after v1.3 (Aug 2021).
+- All used-by entries come from the developer's own product page.
+- Reddit not searchable; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: the developer calls it a MIDI FX plugin.

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Several playheads read one piano roll at their own speed and direction, like a canon."
   - text: "Playheads that bend time, swing or freeze."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: generative
     why: "Up to eight playheads read one pattern at different speeds, directions and pitches, so variations emerge on their own."

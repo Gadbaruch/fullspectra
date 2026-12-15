@@ -14,3 +14,4 @@ For data/listings/slate-digital-mo-tt.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `keyspike`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 community: Discord changed from none-found to Slate's official Complete Access server (https://discord.gg/DxsszgRUX5, linked in slatedigital.com's footer; found while listing MetaTune)
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `klevgrand-fosfat`: still hold; `peers_checked` updated (agent loop).

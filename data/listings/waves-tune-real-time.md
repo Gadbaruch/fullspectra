@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Low-latency automatic tuning for tracking or on stage."
   - text: "Set key, scale and how fast notes snap."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Natural-sounding correction at gentle settings."

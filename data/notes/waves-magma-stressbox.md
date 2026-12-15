@@ -28,3 +28,4 @@ For data/listings/waves-magma-stressbox.md. Never shown on the site.
 - 2026-12-13 critic: waves.com says the knob is expansion (left: tighter transients, shorter room tails) to compression (right); 'lush' (intimate) contradicted that and 'gritty' implied distortion, so Feels now aggressive, warm, lightweight; differentiators and summary rewritten from waves.com wording (dropped 'Part of the Magma line' and 'character processing') (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `keyspike`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `klevgrand-fosfat`: still hold; `peers_checked` updated (agent loop).

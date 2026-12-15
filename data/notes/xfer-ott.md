@@ -29,3 +29,4 @@ For data/listings/xfer-ott.md. Never shown on the site.
 - 2026-12-14 differentiator rewritten after new shelf peers (Sinevibes Drift / Keyspike) made a count or "only" claim untrue: "One of four free plugins in this category." → "Free from Xfer's freeware page, with no paid edition." (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `keyspike`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `techivation-loudener`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `klevgrand-fosfat`: still hold; `peers_checked` updated (agent loop).

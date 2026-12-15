@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "AI noise reduction made for live broadcast."
   - text: "Cleans voice in real time for reporters, streams and services."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [ai]
 industry_use: "none found"
 risk_label: none

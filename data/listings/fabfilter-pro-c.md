@@ -22,7 +22,7 @@ differentiators:
   - text: "14 compression styles in one plugin, from clean mastering and bus glue to Vari-Mu, opto and upward compression."
   - text: "A character panel adds analog saturation, colouring and drift on top of any style."
   - text: "Runs as CLAP and as AUv3 on iPad, and handles surround formats."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Clean, program-dependent styles for mastering and gentle levelling."

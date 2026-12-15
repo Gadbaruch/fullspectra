@@ -27,7 +27,7 @@ differentiators:
   - text: "Its modulation comes from a Lorenz chaos model, the equations used for weather and fluid flow: three linked X, Y and Z signals that keep changing and never loop like an LFO."
   - text: "Pitch, filter, flanger, level and pan each pick X, Y or Z and get their own bipolar depth, so one sound can wobble in pitch, tone and stereo position at once."
   - text: "Free, with builds for Mac (AU, VST3, AAX), Windows (VST3, AAX) and Linux (VST3)."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

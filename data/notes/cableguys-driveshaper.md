@@ -22,3 +22,4 @@ For data/listings/cableguys-driveshaper.md. Never shown on the site.
 - 2026-12-14 differentiators written after reading all 64 live listings in effects/saturation-distortion (closest: fabfilter-saturn, ohm-force-ohmicide-s, minimal-audio-rift, output-thermal, izotope-trash, waves-multimod-rack, brainworx-bx-saturator). No peer's "the only…" claim is affected.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `audiothing-wave-box`: still hold; `peers_checked` updated (agent loop).

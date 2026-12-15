@@ -21,7 +21,7 @@ differentiators:
   - text: "A “tectonic” compressor built for very heavy compression without the usual zipper noise and distortion."
   - text: "One Amount dial for how much, one Transients dial for how it treats hits versus sustain."
   - text: "A three-step boost, tone control, live graph and dry/wet mix."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: aggressive
     why: "Earthquake-level squashing."

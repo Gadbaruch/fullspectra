@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, and comes with NI's Komplete Start."
   - text: "One knob plus Punch and Dirt switches."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Tube-style compression that adds harmonics."

@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Turns a webcam into a MIDI controller: pinch, move or rotate your hand to send CC."
   - text: "Touch a finger to your thumb to play notes or chords."

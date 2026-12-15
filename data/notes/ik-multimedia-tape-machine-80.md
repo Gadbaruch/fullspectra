@@ -24,3 +24,4 @@ For data/listings/ik-multimedia-tape-machine-80.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-driveshaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against new shelf peer(s) `audiothing-wave-box`: still hold; `peers_checked` updated (agent loop).

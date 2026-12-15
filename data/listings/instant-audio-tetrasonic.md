@@ -33,7 +33,7 @@ differentiators:
   - text: "A Harmonise mode fits each voice's interval to a chosen key and one of 20 scales, for vocals, leads and basslines played one note at a time."
   - text: "Each voice gets one of 12 effects, from chorus, flange and phase to delay, reverse, tube and bitcrush, plus its own filters, offset and pan."
   - text: "Dice randomise one voice, all four, or just the pitch intervals, and locks keep the mix or pitch section while you browse."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

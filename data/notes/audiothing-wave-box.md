@@ -1,0 +1,14 @@
+# Wave Box: curator notes
+
+For data/listings/audiothing-wave-box.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current desktop list price: AudioThing showed "Price unavailable" on 15 Dec 2026; $49 is from 2017 launch coverage. Re-check after the sale.
+- The developer page says it is based in Dublin; developers.yaml calls it Italian.
+- Reddit not searchable; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: AudioThing describes it as a waveshaper for distortion. Industry-use search: none found.

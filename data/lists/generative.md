@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Set the rules, press play and let it keep composing."
 how_picked: "Each one keeps producing music from rules, patterns or a model, not from a finished timeline. They run from tap-and-listen apps to systems you build yourself."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Start free
     picks:
@@ -30,6 +30,8 @@ sections:
     picks:
       - tool: vcv-rack
         why: "A virtual modular rack with 2,000+ modules. Clocks, random sources and quantisers are what generative patches are built from."
+      - tool: sugar-bytes-nest
+        why: "Clocks, counters, shift registers and logic gates you wire into a MIDI sequencer that keeps making new patterns, for its own synths and drums or your plug-ins."
       - tool: orca
         why: "A grid where every letter is an operator: a sequencer you rewire while it runs. It drives your synths over MIDI or OSC."
       - tool: clavier-36

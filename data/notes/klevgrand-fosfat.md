@@ -1,0 +1,14 @@
+# Fosfat: curator notes
+
+For data/listings/klevgrand-fosfat.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Desktop v1.1.1 release date not shown.
+- Could also sit under Drums-related tools; it is a layering effect more than a classic transient shaper.
+- Reddit not searchable; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: Klevgrand calls it a "Transient Fertilizer", and it works from the dynamics of the input. Industry-use search: none found.

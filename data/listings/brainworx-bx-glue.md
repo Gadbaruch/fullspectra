@@ -28,7 +28,7 @@ differentiators:
   - text: "A VCA bus compressor modelled on 1980s British console compressors, with low and high bands you can compress separately or linked."
   - text: "An emphasis section tames harsh frequencies before they reach the compressor."
   - text: "A tone section with XL saturation, input transformer and distortion controls."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

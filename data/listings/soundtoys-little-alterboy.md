@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Pitch, formant, hard-tune and a robot mode that locks to one pitch."
   - text: "A Decapitator tube drive built in."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Robot mode and MIDI-controlled pitch for vocoder-like effects."

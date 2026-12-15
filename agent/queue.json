@@ -6051,8 +6051,9 @@
     "https://www.musicradar.com/news/sugar-bytes-nest-diy-midi-sequencer"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sugar-bytes-nest"
   },
   {
    "name": "Wave Box",
@@ -6065,8 +6066,9 @@
     "https://www.synthtopia.com/content/2017/09/23/audiothing-intros-wave-box-dynamic-dual-waveshaper-effect/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiothing-wave-box"
   },
   {
    "name": "Rotary Mod",
@@ -6079,8 +6081,9 @@
     "https://www.musicradar.com/news/give-it-a-whirl-eventide-releases-rotary-mod-a-leslie-speaker-for-ios"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "eventide-rotary-mod"
   },
   {
    "name": "Fluid Pitch",
@@ -6093,8 +6096,9 @@
     "https://www.musicradar.com/news/fluid-pitch-is-a-powerhouse-pitchbending-plugin-that-promises-3-superpowers-for-your-midi-keyboard"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "pitch-innovations-fluid-pitch"
   },
   {
    "name": "H910 Harmonizer",
@@ -6107,8 +6111,9 @@
     "https://www.gearnews.com/eventide-h910-harmonizer-plugin/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "eventide-h910-harmonizer"
   },
   {
    "name": "Fosfat",
@@ -6121,8 +6126,9 @@
     "https://www.musicradar.com/news/klevgrand-fosfat-transient-plugin"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-fosfat"
   },
   {
    "name": "Bass Focus",

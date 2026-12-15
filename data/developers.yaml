@@ -3798,7 +3798,8 @@ audiothing:
   community:
     places:
       - type: Discord
-        status: none-found
+        status: official
+        url: https://discord.gg/Kmfx2EEdbP
       - type: Forum
         status: none-found
       - type: Subreddit

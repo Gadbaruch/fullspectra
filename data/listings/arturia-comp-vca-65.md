@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only model of the dbx 165 in this category; the other dbx models here are of the 160."
   - text: "Snappy VCA compression aimed at drums, bass and rhythm busses."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Clean VCA control."

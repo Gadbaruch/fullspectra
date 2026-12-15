@@ -31,7 +31,7 @@ differentiators:
   - text: "Models a 1970s tape machine with machine learning, trained on test signals rather than music."
   - text: "Splits the tape character into separate controls, so you build your own flavour."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none

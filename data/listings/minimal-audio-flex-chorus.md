@@ -20,7 +20,7 @@ differentiators:
   - text: "Chorus with up to 24 voices, from subtle widening to thick ensemble washes."
   - text: "Two styles: Smooth for classic chorus and Glass for brighter, shimmering movement."
   - text: "A built-in filter and feedback so it can turn into flanger-like or resonant effects."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: lush
     why: "Up to 24 chorus voices."

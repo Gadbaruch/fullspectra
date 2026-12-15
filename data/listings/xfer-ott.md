@@ -21,7 +21,7 @@ differentiators:
   - text: "Free from Xfer's freeware page, with no paid edition."
   - text: "Upward and downward compression on three bands at once, blended in with one Depth knob."
   - text: "Based on a popular 'over the top' Ableton preset."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: aggressive
     why: "Recreates an 'over the top' upward and downward multiband setting: loud and in your face."

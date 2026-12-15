@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Generates harmonics of the low end so bass sounds fuller on small speakers."
   - text: "A long-standing workhorse on bass and kicks."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Richer, deeper low end."

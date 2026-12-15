@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Phaser, flanger, chorus and tremolo with dual cascade engines."
   - text: "Triggers that respond to your playing."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

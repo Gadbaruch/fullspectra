@@ -31,7 +31,7 @@ differentiators:
   - text: "A Hits view shows the take's waveform with a mark per detected hit, where you add missed hits or remove false ones; since 1.1 it follows your clip edits."
   - text: "Up to six bands, each with a drawn envelope, a Floor level between hits and Align to open just before the hit, fired by audio, the tempo grid or MIDI."
   - text: "Pay what you want from €0, with every feature unlocked by an emailed key that is checked offline."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

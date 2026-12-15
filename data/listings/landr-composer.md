@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2024-10"
 last_update_note: "Launched October 2024 (per search results for Sound On Sound and Rekkerd); no later version number or update date was found."
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [ai, generative]
 differentiators:
   - text: "Writes chord, bass, melody and arpeggio parts that follow its chord progression, in up to four scenes that a song mode strings together."
