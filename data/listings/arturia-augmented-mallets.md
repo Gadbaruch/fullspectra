@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Marimba, vibraphone, celeste and tubular bells, morphing into synth engines."
   - text: "Over 200 presets of percussive keys, pads and sequences."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: glassy
     why: "Bell-like mallet and celeste tones."

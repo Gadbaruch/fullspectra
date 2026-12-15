@@ -3,7 +3,6 @@ schema_version: 14
 name: "iZotope RX 12"
 slug: izotope-rx
 developer: iZotope
-developer_note: "Cambridge, Massachusetts maker of Ozone, Neutron and Nectar; part of Native Instruments since 2023"
 category: utilities/audio-editors
 platforms: [macOS, Windows]
 platforms_note: "macOS 14.7, 15.7 or 26.4 and later (Intel and Apple silicon, native and Rosetta) · Windows 10 22H2 / 11 24H2 · standalone Audio Editor plus plugins (AU, VST3, AAX, AAX AudioSuite, and ARA in AU and VST3)"

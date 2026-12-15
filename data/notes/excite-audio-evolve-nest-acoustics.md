@@ -1,0 +1,16 @@
+# Evolve Nest Acoustics: curator notes
+
+For data/listings/excite-audio-evolve-nest-acoustics.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Prices are Plugin Boutique’s euro list prices (the shop Excite Audio’s Buy button opens). KVR gives $59 for the full version, per search results; not confirmed on a page that could be read.
+- What the Lite version leaves out was not checked.
+- No update date found after launch.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Hybrid: Excite Audio describes field recordings combined with analogue synthesis.

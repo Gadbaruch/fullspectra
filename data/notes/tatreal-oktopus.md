@@ -15,3 +15,4 @@ For data/listings/tatreal-oktopus.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad. Steam sells only the free "Oktopus Synthesizer Standalone"; listed as the whole product with the plugin and iOS app from tatreal.pro. Filed under Hybrid: the developer describes "a multi-engine polyphonic synthesizer" combining oscillators "with custom samples" and a sample slicer, and KVR files it as Synth (Hybrid). Facts from tatreal.pro, the Steam API and news, the App Store lookup API, KVR and MatrixSynth.
 - 2026-12-14 differentiators re-checked against new shelf peer `roland-zenology-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.
+- 2026-12-15 differentiators re-checked against the new tools in its category; still hold.

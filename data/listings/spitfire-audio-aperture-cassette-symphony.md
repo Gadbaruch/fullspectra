@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "An orchestra resampled through 200 cassette players, in the spirit of the Mellotron."
   - text: "Dynamics and player count on one control."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: lo-fi
     why: "Orchestra resampled through 200 cassette players."

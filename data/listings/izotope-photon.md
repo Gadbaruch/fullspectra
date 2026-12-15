@@ -3,7 +3,6 @@ schema_version: 14
 name: "Photon"
 slug: izotope-photon
 developer: iZotope
-developer_note: "US audio software maker (RX, Ozone, Neutron), now part of Native Instruments"
 category: utilities/stem-separation
 platforms: [macOS, Windows]
 platforms_note: "Standalone app and ARA2 plugin · macOS 14+ on Apple Silicon only · Windows 10+ 64-bit with a GPU (4 GB+ VRAM) · runs locally, no cloud"

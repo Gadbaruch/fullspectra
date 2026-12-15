@@ -13,3 +13,4 @@ For data/listings/tracktion-attracktive.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Hybrid: Tracktion calls it a free, cross-platform player for its sound packs, built on BioTek.
+- 2026-12-15 differentiators re-checked against the new tools in its category; still hold.

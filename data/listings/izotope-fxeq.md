@@ -3,7 +3,6 @@ schema_version: 14
 name: "FXEQ"
 slug: izotope-fxeq
 developer: iZotope
-developer_note: "US audio software maker (RX, Ozone, Neutron), now part of Native Instruments"
 category: effects/multi-fx
 platforms: [macOS, Windows]
 platforms_note: "64-bit Mac and Windows plugin · no VST2"

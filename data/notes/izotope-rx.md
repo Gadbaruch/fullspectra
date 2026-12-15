@@ -18,3 +18,4 @@ For data/listings/izotope-rx.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 15A); filed under Audio editors: the core product is a standalone Audio Editor with a spectrogram. Facts from izotope.com (RX Elements, Standard and Advanced pages, what's new, release notes) and Sound On Sound (RX12 review; Inside Track and Jacob Collier articles for used_by); demos checked with YouTube oEmbed; 2 official images.
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
+- 2026-12-15 agent loop: developer note said iZotope is part of Native Instruments; Boris FX bought it in July 2026, so the listing now uses the updated developer entry.

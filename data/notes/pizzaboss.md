@@ -18,3 +18,4 @@ For data/listings/pizzaboss.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peers (roland50-studio, websynths-grooves): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `drumhaus`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) splice-beatmaker: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against the new tools in its category; still hold.

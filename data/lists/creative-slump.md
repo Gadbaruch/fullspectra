@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you open a project and nothing comes. Start from a suggestion instead of a blank page."
 how_picked: "Each one gives you something to react to: a chord progression, a riff, a sample that fits, a patch built from a sound you like. You still choose what stays. Two are free."
-updated: 2026-12-14
+updated: 2026-12-15
 sections:
   - heading: Chords and melodies
     picks:
@@ -38,4 +38,6 @@ sections:
         why: "A phone sketchpad: finger-drum, play a melody, sample with the mic, and Capture turns what you played into loops. Ideas move to Live later."
       - tool: output-creator
         why: "Record a vocal, guitar or piano idea, then layer drums, bass and instruments from a sound palette that adapts to what you made."
+      - tool: sugar-bytes-dialekt
+        why: "A groovebox for iPhone, iPad or desktop. Pick a genre and its Song Randomizer writes patterns, sounds and chords; keep the parts you like, reroll the rest."
 ---

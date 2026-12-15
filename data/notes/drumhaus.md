@@ -21,3 +21,4 @@ For data/listings/drumhaus.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/; source drumha.us via awesome-webaudio). Filed under Workstations › Grooveboxes: developer calls it "An online drum machine and beat sequencer" / "A drum machine for the browser", and drumbit sets the precedent for browser drum machines. Differentiators checked against every live grooveboxes listing (26). Facts from drumha.us (live app + official screenshot), github.com/mxfng/drumhaus (README, LICENSE, API), maxfu.ng posts (Mar 2025, Jan 2026) and gearnews.com.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) splice-beatmaker: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 differentiators re-checked against the new tools in its category; still hold.

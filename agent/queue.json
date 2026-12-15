@@ -6367,8 +6367,9 @@
     "https://www.gearnews.com/velvet-izotope-plugin-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "izotope-velvet"
   },
   {
    "name": "MasterCheck 2",
@@ -6538,8 +6539,9 @@
     "https://www.soundonsound.com/news/universal-audio-launch-anthem-analog-synthesizer"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "universal-audio-anthem"
   },
   {
    "name": "Prisma",
@@ -6551,8 +6553,9 @@
     "https://www.synthtopia.com/content/2025/09/01/uvi-prisma-producer-lab-now-available/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "runs only inside UVI Player or Falcon (UVI's specs): content tied to one maker's player"
   },
   {
    "name": "Dialekt",
@@ -6564,8 +6567,9 @@
     "https://www.gearnews.com/sugar-bytes-dialekt-synths/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "sugar-bytes-dialekt"
   },
   {
    "name": "VRAC+",
@@ -6603,8 +6607,9 @@
     "https://www.soundonsound.com/news/evolve-nest-acoustics-excite-audio"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "excite-audio-evolve-nest-acoustics"
   },
   {
    "name": "Evolve Air",
@@ -6668,8 +6673,9 @@
     "https://www.gearnews.com/tape-double-track-air-music-tech-freeware-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "air-music-technology-tape-double-track"
   },
   {
    "name": "Multiply",
@@ -6681,8 +6687,9 @@
     "https://bedroomproducersblog.com/2026/07/28/acon-digital-multiply-2/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "acon-digital-multiply-2"
   },
   {
    "name": "MG4+",

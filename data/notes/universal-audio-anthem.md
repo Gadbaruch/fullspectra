@@ -1,0 +1,17 @@
+# Anthem: curator notes
+
+For data/listings/universal-audio-anthem.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Full product name on the site: Anthem Analog Synthesizer.
+- $149 is the compare-at price in the uaudio.com shop data; MusicRadar reports $199 at launch in 2025.
+- UA lists no date for later builds. OS minimums are in a separate system requirements article, not read.
+- Formats: VST3, AU, AAX from search results of the launch coverage; the same three as other native UAD plug-ins.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: UA describes analog-modelled oscillators and filter inspired by classic mono synths.

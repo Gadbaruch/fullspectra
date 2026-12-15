@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A string orchestra that answers your playing, with notes returning at random intervals."
   - text: "Includes vintage synths played and processed by Ólafur Arnalds."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Players respond at random intervals, so phrases keep changing."

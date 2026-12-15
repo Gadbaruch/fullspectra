@@ -1,0 +1,16 @@
+# Multiply 2: curator notes
+
+For data/listings/acon-digital-multiply-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- The feature list lower on Acon’s page still mentions 32-bit and VST from version 1; the requirements list 64-bit VST3, AU and AAX.
+- First release year: KVR Developer Challenge 2014 winner, per KVR news.
+- Acon’s page offers the free download; KVR says owners of version 1 download it from their account, so an account may be needed.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: Acon Digital calls it a free chorus effect plug-in.

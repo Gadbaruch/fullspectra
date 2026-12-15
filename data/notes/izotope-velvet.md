@@ -1,0 +1,15 @@
+# Velvet: curator notes
+
+For data/listings/izotope-velvet.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Feature facts (parallel split, about 100 ms latency, machine-learning assistance) from the Sound On Sound review; price, formats and OS from the product page.
+- iZotope changed owner in 2026: Boris FX bought it from the Native Instruments group (announced 2 July 2026).
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: iZotope calls it an intelligent de-esser plugin, next to the other de-essers.

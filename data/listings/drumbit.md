@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A free browser drum machine with a 16-step grid and four patterns, playable without an account."
   - text: "Share patterns in the drumbit Club."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: []
 industry_use: none found
 risk_label: none

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Delicate chamber-string evolutions with avant-garde techniques, recorded dry."
   - text: "Laid out on a grid."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "48 long chamber-string evolutions."

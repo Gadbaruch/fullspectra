@@ -1,0 +1,16 @@
+# Dialekt: curator notes
+
+For data/listings/sugar-bytes-dialekt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- iPad and iPhone prices are the in-app unlocks on the US App Store, 15 Dec 2026; Amazona.de reported €29.99 for iPad in June 2025.
+- Engine count: 28 per Sugar Bytes, 27 in launch coverage (Dust was added in 1.0.1).
+- Developer’s wording for the price: 99,00 €; no dollar price shown.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Grooveboxes: Sugar Bytes calls it an 8 Track Groovebox.

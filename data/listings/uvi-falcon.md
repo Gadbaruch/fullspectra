@@ -21,7 +21,7 @@ differentiators:
   - text: "Combines sampling and synthesis in one patch: 28 oscillator types, from samplers and granular to FM and wavefolding."
   - text: "Over 120 effects plus event processors and scripting to build whole instruments inside it."
   - text: "Renamed and updated each year (2026, 2027), free for owners; UVI's expansions load as Falcon patches."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: modular
     why: "Oscillators, effects and modulators are stacked into layered patches."

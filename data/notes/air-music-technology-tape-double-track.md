@@ -1,0 +1,18 @@
+# Tape Double Track: curator notes
+
+For data/listings/air-music-technology-tape-double-track.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- AIR’s page shows no list price during its Dec 2026 sale; $99 is from MusicRadar (Dec 2025) and KVR news in search results.
+- AAX: from KVR product data in search results; AIR’s page names VST2, VST3 and AU.
+- AIR’s trial button names Fly Tape II by mistake; it sits under "Try Tape Double Track for free".
+- Alternative shelf: Delay (Plugin Boutique files it there).
+- No date found for updates after launch.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging with the other double-tracking tools: AIR describes it as a recreation of a classic double-tracking effect.

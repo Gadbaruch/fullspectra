@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2023-03"
 last_update_note: "Version 2.0 with a new interface and structure view (rekkerd and MusicRadar, 22 Mar 2023); later point updates not dated on Roland's pages"
 added: 2026-12-14
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: vintage
     why: "Roland oscillators and filters, with JUNO-106 and CE-1 choruses and the SDD-320 Dimension D among its effects."

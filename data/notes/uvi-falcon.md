@@ -25,3 +25,4 @@ For data/listings/uvi-falcon.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): tatreal-oktopus joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-14 differentiators re-checked against new shelf peer `roland-zenology-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.
+- 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
