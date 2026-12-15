@@ -20,7 +20,7 @@ differentiators:
   - text: "A sixteen-voice drum machine with its own synthesis engine, inspired by the Roland TR-808, and seven kinds of drive on every voice."
   - text: "A long kick that goes from a tight thump to a room-filling boom, plus congas, claves, maracas and cowbell."
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Long, round kick."

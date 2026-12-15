@@ -18,3 +18,4 @@ For data/listings/boris-fx-music-studio.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; Steam's "Samplitude Music Studio 2019 Steam Edition" listed under the product's current name, Music Studio by Boris FX. Filed under Full DAWs: Boris FX calls it "beginner-friendly music software" for "composing, recording, mixing, and mastering your songs". Facts from borisfx.com (product page, acquisition press release), the Steam store API, The Line of Best Fit and YouTube oEmbed.
 - 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).

@@ -18,3 +18,4 @@ For data/listings/trackcrafter.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: Steam describes it as bringing "instruments, recording, sampling, and mixing into one music-making workspace". Facts from the Steam store API and page; images are Steam screenshots 1, 4, 5 and 2.
 - 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).

@@ -23,3 +23,4 @@ For data/listings/apple-logic-pro.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
 - 2026-12-13 audit re-check: last update → 2026-12 (Mac 13.0.1, about 9 Dec 2026, "4d ago" on the App Store); price $199.99 and iPad 4.0 / Creator Studio $12.99/$129 unchanged (Claude)
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).

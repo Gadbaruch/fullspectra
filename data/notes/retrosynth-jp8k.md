@@ -1,0 +1,15 @@
+# JP8k: curator notes
+
+For data/listings/retrosynth-jp8k.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The wider site My Synthesizers Online (32 browser synths, a rack and a MIDI DAW by the same maker) could be its own listing; its front page asks users to pay voluntarily. The JP8k page itself showed no such request.
+- No licence text found; the maker's announcement says free to use and share.
+- No YouTube demo found. Reddit could not be searched from here.
+- The page was opened and started in a desktop browser, but the sound itself was not judged.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: the page calls it a virtual analog synthesizer. Screenshot taken from the live page. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

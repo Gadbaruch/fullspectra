@@ -21,7 +21,7 @@ differentiators:
   - text: "Compares a mix's tonal balance with target curves, now captured from Spotify, YouTube or any app via a standalone app."
   - text: "Captures new targets straight from audio on the DAW timeline."
   - text: "Adds vocal balance, dynamics and stereo width meters, and a built-in hybrid static and dynamic EQ."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: visual
     why: "Shows a mix against a target curve at a glance."

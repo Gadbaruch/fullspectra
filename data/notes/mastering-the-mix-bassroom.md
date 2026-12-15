@@ -22,3 +22,4 @@ For data/listings/mastering-the-mix-bassroom.md. Never shown on the site.
 - 2026-12-14 created and published by agent loop from queue (scout). Filed under effects/eq-filter: the developer's page title calls it a "Low-End Mastering EQ Plugin" and the manual calls it "a final mix and mastering EQ"; five EQ bands you adjust yourself, with suggested targets.
 - 2026-12-14 differentiators checked against all 71 live listings on effects/eq-filter (closest: waves-curves-aq, fabfilter-pro-q EQ Match, unfiltered-audio-bass-mint, baby-audio-subculture). No peer "the only" / "one of two" claim is affected.
 - 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.
+- 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).

@@ -1,0 +1,15 @@
+# BETTER: curator notes
+
+For data/listings/sound-pro-academy-better.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No version number or exact release date on the product page; Synthtopia covered the release on 10 Dec 2026.
+- The page says a support Discord is coming, with no link yet.
+- No YouTube demo found. Reddit could not be searched from here.
+- Filed under EQ & filter because it rebalances frequency bands; Dynamics would be the alternative.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: the page describes 40 bands that rebalance the track as it plays and compares it with fixing a mix with an EQ. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

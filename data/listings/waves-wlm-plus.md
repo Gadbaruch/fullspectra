@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Loudness standards presets for broadcast, trailers, games and music."
   - text: "True peak limiting and correction tools, not just measurement."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: detailed
     why: "Precise loudness measurement with true peak."

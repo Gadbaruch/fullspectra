@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Stereo positioning, frequency spread and peak/RMS levels in one analyser."
   - text: "For checking balance and stereo image."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: visual
     why: "Stereo positioning and frequency display."

@@ -22,7 +22,7 @@ differentiators:
   - text: "Built only for kick drums: four generators layer samples with synthesis models of classic drum-machine kicks."
   - text: "Adds a wavetable generator with position, phase and filter modulation for modern synthetic kicks."
   - text: "Four reorderable effects, mono bass and limiter stages, ten routing layouts, and drag-and-drop audio export."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: aggressive
     why: "Kicks with distortion, bitcrushing and limiting built in."

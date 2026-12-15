@@ -1,0 +1,15 @@
+# Array Studio: curator notes
+
+For data/listings/array-sounds-array-studio.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Array Sounds' own shop shows $99 and $69 with no reference price; the Soundtrack Loops page, the same company's, shows $149 and $99 as the regular prices and calls the lower ones intro prices.
+- Track count differs: the product page says both unlimited tracks and 64 tracks; not stated in the listing.
+- First release: the licences appeared in the maker's shop on 1 Oct 2026 and a free trial on 15 Jun 2026; the product is labelled early access.
+- Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Full DAWs: the maker calls it a full DAW, with multitrack recording, mixer and plug-in hosting. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

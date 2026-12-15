@@ -12,3 +12,4 @@ For data/listings/sonnox-listenhub.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (58-candidate run requested by Gad); filed under Metering & analysis: a referencing and monitoring hub.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `acustica-audio-vista`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer `mastering-the-mix-levels`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against EarPark: still true (agent loop).

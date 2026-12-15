@@ -29,3 +29,4 @@ For data/listings/unfiltered-audio-bass-mint.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cableguys-filtershaper`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) mastering-the-mix-bassroom: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against Unlife beyond the screens: still true.
+- 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).

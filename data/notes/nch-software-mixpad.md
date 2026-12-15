@@ -17,3 +17,4 @@ For data/listings/nch-software-mixpad.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: NCH calls it "multi-track recording and mixing software" with unlimited tracks, MIDI, VST hosting and a beat maker. Facts from nch.com.au (product, versions and screenshots pages), the Steam store API and YouTube oEmbed.
 - 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).

@@ -1,0 +1,14 @@
+# EarPark: curator notes
+
+For data/listings/audified-earpark.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The Ear Fatigue Score is the maker's own estimate; no independent test or published method was found, so the listing calls it an estimate.
+- Filed under Metering & analysis because it analyses what you hear; it is also a break timer, for which there is no closer category.
+- The product page has an unfinished video section; no YouTube demo found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: the plug-in measures loudness, dynamics, tonal balance and listening time on the master bus. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

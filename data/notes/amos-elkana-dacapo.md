@@ -1,0 +1,15 @@
+# DaCapo – Form Looper: curator notes
+
+For data/listings/amos-elkana-dacapo.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The App Store also shows Apple Vision compatibility (visionOS 1.0); the maker's page says iPad only, so only iOS is set.
+- The maker says a Mac version is in preparation.
+- The official screenshots show version 1.0; version 1.1 added Free Form.
+- Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Live looping: the App Store text calls it a live looper built around the form of your music. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

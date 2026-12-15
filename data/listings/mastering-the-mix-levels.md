@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2018-11"
 last_update_note: "Version 2.0 (official 'LEVELS 2.0 Overview' video, 15 Nov 2018); later point releases not dated on the product page"
 added: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: visual
     why: "Every meter is a coloured display that turns red when a target is breached."

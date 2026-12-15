@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2024-07"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "Began as a recreation of a classic bass drum circuit."
   - text: "Makes kicks, basslines, snares, hats and melodies."

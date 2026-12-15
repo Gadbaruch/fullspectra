@@ -18,7 +18,7 @@ last_update: "2016"
 last_update_note: "Unknown: v1.25 (VST3 added) is current; no dates on the freeware page"
 added: 2026-12-07
 differentiators:
-  - text: "One of two free plugins in this category."
+  - text: "Free on both macOS and Windows."
   - text: "One knob in the style of a club mixer filter: left for low-pass, right for high-pass, centre for untouched."
 peers_checked: 2026-12-15
 tags: [minimal]

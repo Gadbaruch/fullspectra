@@ -28,3 +28,4 @@ For data/listings/sonic-charge-microtonic.md. Never shown on the site.
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 26 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 differentiators re-checked against new shelf peers (softube-heartbeat); still hold (agent loop).
+- 2026-12-15 differentiators re-checked against Rhythmica: still true (agent loop).

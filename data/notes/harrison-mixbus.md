@@ -24,3 +24,4 @@ For data/listings/harrison-mixbus.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
 - 2026-12-12 audit: keyword not on the Feels list replaced (`mixing-focused` → `warm`); the build warned on it (Claude)
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
+- 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).

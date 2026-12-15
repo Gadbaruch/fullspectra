@@ -9360,8 +9360,9 @@
     "https://www.synthtopia.com/content/2026/12/10/sound-pro-academy-releases-better-a-free-one-knob-mix-processor/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "sound-pro-academy-better"
   },
   {
    "name": "Rhythmica",
@@ -9372,8 +9373,9 @@
     "https://www.synthtopia.com/content/2026/12/10/conceptual-machines-rhythmica-resynthesis-drum-machine/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "conceptual-machines-rhythmica"
   },
   {
    "name": "Array Studio",
@@ -9384,8 +9386,9 @@
     "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "array-sounds-array-studio"
   },
   {
    "name": "Loudener",
@@ -9409,8 +9412,9 @@
     "https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "retrosynth-jp8k"
   },
   {
    "name": "DaCapo – Form Looper",
@@ -9421,8 +9425,9 @@
     "https://www.synthtopia.com/content/2026/12/11/new-ipad-looper-dacapo-builds-live-arrangements-with-one-press-of-record/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-11"
+   "status": "listed",
+   "added": "2026-12-11",
+   "slug": "amos-elkana-dacapo"
   },
   {
    "name": "Vaults",
@@ -9914,8 +9919,9 @@
     "https://www.soundonsound.com/news/earpark-audified"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-13"
+   "status": "listed",
+   "added": "2026-12-13",
+   "slug": "audified-earpark"
   },
   {
    "name": "FUNDUS",

@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Mixes synthesized and sampled voices, with 1,000+ samples."
   - text: "A graphic sequencer and modulation per voice."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

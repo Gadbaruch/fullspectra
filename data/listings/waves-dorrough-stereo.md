@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Dorrough meters, showing peak and average level in one display."
   - text: "For stereo; a separate surround version exists."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

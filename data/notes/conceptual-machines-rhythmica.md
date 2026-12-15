@@ -1,0 +1,15 @@
+# Rhythmica: curator notes
+
+For data/listings/conceptual-machines-rhythmica.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The specs list on the product page still says VST3 and AU on macOS and VST3 on Windows; the manual and the rest of the page give the full format list, which was followed.
+- Manual: the Windows installer is not signed (the Mac one is signed and notarized), hence the risk label.
+- Launch price reported as $49.99 by Synthtopia and $34.99 on the product page on 15 Dec 2026; listed at the $69.99 regular price.
+- No OS minimums found. KVR's product page could not be opened. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Drum synths: the maker calls it a resynthesis drum machine whose hits are built from sound generators. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.

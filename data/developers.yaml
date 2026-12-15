@@ -5916,3 +5916,51 @@ fkfx-audio:
   about: "Founded by Nicolas Lacoumette, formerly of Devine Machine, with DSP help from Laurent de Soras. Makes Influx Pro, KrishnaSynth and OPUS 55."
   checked: false
   source: https://fkfxaudio.com/about-fkfx/
+
+sound-pro-academy:
+  name: Sound Pro Academy
+  site: https://soundproacademy.com/
+  kind: indie
+  about: "Plugins, web apps and one-to-one mentoring for music producers; makes the free One-Knob Series and the paid PRO plugins."
+  checked: false
+  source: https://soundproacademy.com/
+
+conceptual-machines:
+  name: Conceptual Machines
+  site: https://conceptualmachines.co.uk/
+  kind: indie
+  about: "Maker of the Rhythmica drum machine and Retrospect, an effect that warps time along a drawn curve."
+  checked: false
+  source: https://conceptualmachines.co.uk/
+
+array-sounds:
+  name: Array Sounds
+  site: https://arraysounds.com/
+  kind: indie
+  about: "Music software from the people behind the Soundtrack Loops sample label; makes Array Studio and the Double Scoop synth."
+  checked: false
+  source: https://arraysounds.com/
+
+retrosynth:
+  name: Retrosynth
+  site: https://retrosynth.se/
+  kind: indie
+  about: "Swedish maker of classic-synth recreations for the Raspberry Pi Pico and of the browser synths at My Synthesizers Online."
+  checked: false
+  source: https://mysynthesizers.online/
+
+amos-elkana:
+  name: Amos Elkana
+  site: https://amboyiby.com/
+  kind: indie
+  about: "Composer and guitarist who releases music apps, scores and records under the AMBOYIBY name."
+  checked: false
+  source: https://amboyiby.com/about/
+
+audified:
+  name: Audified
+  site: https://audified.com/
+  kind: company
+  about: "Maker of the MixChecker monitoring plugins, the ToneKnob one-knob effects and Gallien-Krueger amp models."
+  checked: false
+  source: https://audified.com/
