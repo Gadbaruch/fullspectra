@@ -30,3 +30,4 @@ For data/listings/arturia-rev-ocean.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators rewrote the standalone claim (Galactic Reverb also runs standalone).
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
 - 2026-12-15 differentiators checked against the new Walls (agent loop).
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new ReCoil (agent loop).

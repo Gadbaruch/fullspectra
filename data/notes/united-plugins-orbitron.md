@@ -1,0 +1,16 @@
+# Orbitron: curator notes
+
+For data/listings/united-plugins-orbitron.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The USD price comes from MusicRadar's review ($129); the maker's page shows €129 and offers USD in a menu that was not opened.
+- Platform minimums are from Plugin Boutique; the maker's page gives none, and its downloads page refuses automated requests.
+- Later version dates were not found, so the last update is the release month.
+- OrbitronCore, the free version with ads, could be its own listing; it is linked here and its licence comes with Orbitron.
+- Used by: the only sources are quotes on the maker's page; one search of interviews and producer columns found nothing else. Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: "multi-FX modulation plugin" (product page).

@@ -1,0 +1,15 @@
+# ReCoil: curator notes
+
+For data/listings/boz-digital-labs-recoil.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- macOS minimum differs: 10.13 in Sound On Sound's launch news, 10.11 on Plugin Boutique; the maker's page gives none.
+- The full price was $99 at launch; the maker's page now asks $49.
+- Later version dates were not found, so the last update is the release date.
+- Used by: no sourced use seen in the results read; no dedicated outlet-by-outlet search was run, and Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: the maker's page calls it real spring reverb and puts it in Reverb/Delay/Modulation.

@@ -28,3 +28,4 @@ For data/listings/baby-audio-warp.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-h910-harmonizer`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 checked against new shelf peers (gainway-audio-love-vox): differentiators still hold, no change.
 - 2026-12-15 differentiator rewritten: it was not the only free plug-in in its category (Melodrumatic is free and open source)
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Quadravox (agent loop).

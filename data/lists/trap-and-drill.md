@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Booming 808s, rolling hats and tuned vocals."
 how_picked: "One or two tools for each layer: the drum machine itself, making the 808 heavy and audible on phones, tuning and bending vocals, and finishing the beat. Several have sourced use on rap records."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Drums and hats
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "A hybrid compressor with a punch control and tempo-synced release. Brockhampton's mix team put it on the 808 on 'Weight' (SOS Inside Track)."
       - tool: waves-maxxbass
         why: "Adds harmonics so the low end is heard even on small speakers. David Pensado used it on the bass and 808 kick of Pussycat Dolls' 'Beep' (SOS)."
+      - tool: black-salt-audio-low-control
+        why: "Evens out only what sits below a frequency you set, then adds harmonics so the 808 is heard on small speakers. Solo Low lets you listen to just that band."
       - tool: future-audio-workshop-sublab
         why: "Built only for 808 subs: synth, sampler and a psychoacoustic sub oscillator layered, with distortion and compression built in."
       - tool: rob-papen-subboombass-2

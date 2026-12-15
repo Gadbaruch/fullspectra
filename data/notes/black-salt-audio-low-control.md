@@ -1,0 +1,16 @@
+# Low Control: curator notes
+
+For data/listings/black-salt-audio-low-control.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- System requirements differ: macOS 10.15 on the maker's page, 10.11 on Plugin Boutique; the maker's is used.
+- Later version numbers and dates were not found, so the last update is the release date.
+- Filed under Dynamics (Plugin Boutique files it under Compressor); Saturation & distortion is the alternative for its Enhance side.
+- Used by: the only sources are quotes on the maker's page. One search of interviews and producer columns found nothing else; Reddit was not searched.
+- A free giveaway ran until 12 Nov 2026 (maker's /free/ page); it is over.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: the product page describes a compressor that works below a chosen frequency, plus harmonic enhancement.

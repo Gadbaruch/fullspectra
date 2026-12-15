@@ -40,3 +40,4 @@ For data/listings/gforce-oberheim-matrix-12.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Oberheim OB-EZ (agent loop).

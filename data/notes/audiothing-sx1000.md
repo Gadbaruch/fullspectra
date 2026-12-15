@@ -13,3 +13,4 @@ For data/listings/audiothing-sx1000.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: AudioThing calls it a "faithful emulation" of a vintage analogue synth.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-15 comparative claims (only, few, unlike) checked against the new Oberheim OB-EZ (agent loop).

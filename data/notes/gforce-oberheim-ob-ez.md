@@ -1,0 +1,16 @@
+# Oberheim OB-EZ: curator notes
+
+For data/listings/gforce-oberheim-ob-ez.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- FREE OFFER: free until 12 January 2027; the product page says "2026", a typo (Bedroom Producers Blog, 15 Dec 2026, has 2027, per the queue). Listed at the regular price. Remove the offer from price_note after that date.
+- Regular price: $59.99 is from Sound On Sound's launch news (Feb 2024). Vintage King asks $79.99, and the maker's store shows €0 during the offer, so recheck after 12 January.
+- The maker's page now says macOS 10.15 and Windows 8; launch news said 10.13 and 7.
+- Later version dates were not found, so the last update is the release date.
+- Used by: no dedicated search was run; Marcus Ryle's quote on the page is from a co-developer and not counted. Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: a model of the Oberheim 8-Voice (product page), next to the other Oberheim models.

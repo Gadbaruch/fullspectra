@@ -10352,8 +10352,9 @@
     "https://www.gearnews.com/gforce-software-ob-ez-nice-and-ez-does-it"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "gforce-oberheim-ob-ez"
   },
   {
    "name": "Oberheim OB-E",
@@ -11828,8 +11829,9 @@
     "https://bedroomproducersblog.com/2020/03/10/wavesfactory-cassette-transport/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "wavesfactory-cassette"
   },
   {
    "name": "Quadravox",
@@ -11842,8 +11844,9 @@
     "https://www.gearnews.com/deal-get-eventide-quadravox-for-free-until-october-30/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "eventide-quadravox"
   },
   {
    "name": "PS-20",
@@ -11856,8 +11859,9 @@
     "https://www.synthtopia.com/content/2021/05/17/cherry-audio-ps-20-a-polyphonic-hot-rodded-korg-ms-20-synthesizer/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "cherry-audio-ps-20"
   },
   {
    "name": "Super-7",
@@ -12536,9 +12540,10 @@
     "https://www.gearnews.com/black-salt-promises-you-slick-workflow-with-low-control-and-escalator-plug-ins/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "black-salt-audio-low-control"
   },
   {
    "name": "SSL Native X-Echo",
@@ -12621,9 +12626,10 @@
     "https://www.soundonsound.com/news/boz-digital-labs-launch-recoil-plug"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boz-digital-labs-recoil"
   },
   {
    "name": "Wasted Space",
@@ -12692,9 +12698,10 @@
     "https://www.musicradar.com/reviews/united-plugins-orbitron"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "united-plugins-orbitron"
   },
   {
    "name": "Topline Vocal Suite",

@@ -1,0 +1,14 @@
+# Cassette: curator notes
+
+For data/listings/wavesfactory-cassette.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Saturation & distortion because the page title is "Cassette Tape Saturation Plugin"; Lo-fi & degrade is the alternative.
+- The USD price is from Rekkerd (March 2025, $59); the maker's page shows €59.
+- Used by: Phil English (McFly, Diamond Head) and Eren Cannata are quoted on the maker's reviews page; two searches of interviews and producer columns found nothing else. Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: "Cassette Tape Saturation Plugin" (product page title).

@@ -1,0 +1,14 @@
+# PS-20: curator notes
+
+For data/listings/cherry-audio-ps-20.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: the maker's page lists $29 with no crossed-out price (15 Dec 2026). MusicRadar gave $49 as the regular price at launch in 2021.
+- Filed under Modular synths next to the two other MS-20 models, for its patch panel; Analog-style is the alternative.
+- Equipboard, KVR user reviews and Reddit were not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: "modular-style patch panel" named as a signature feature (product page), and the category already holds the KORG and Arturia MS-20 models.

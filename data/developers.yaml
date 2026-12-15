@@ -6363,3 +6363,30 @@ denise-audio:
   about: "Effect plug-ins; owned by Baby Audio since 2023."
   checked: false
   source: https://www.deniseaudio.com/about
+
+black-salt-audio:
+  name: Black Salt Audio
+  site: https://blacksaltaudio.com/
+  kind: indie
+  based: Canada
+  about: "Founded by Jordan Valeriote of Hardcore Music Studio; makes mixing plug-ins with few controls."
+  checked: false
+  source: https://www.gearnews.com/black-salt-promises-you-slick-workflow-with-low-control-and-escalator-plug-ins/
+
+boz-digital-labs:
+  name: Boz Digital Labs
+  site: https://www.bozdigitallabs.com/
+  kind: indie
+  founded: 2013
+  about: "Founded by Boz Millar, a composer and engineer turned plug-in developer; makes mixing effects and a few instruments."
+  checked: false
+  source: https://www.bozdigitallabs.com/about/
+
+united-plugins:
+  name: United Plugins
+  site: https://unitedplugins.com/
+  kind: indie
+  founded: 2019
+  about: "A federation of small plug-in teams, among them JMG Sound, SounDevice Digital and FireSonic."
+  checked: false
+  source: https://unitedplugins.com/about

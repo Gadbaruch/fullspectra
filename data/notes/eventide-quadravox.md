@@ -1,0 +1,15 @@
+# Quadravox: curator notes
+
+For data/listings/eventide-quadravox.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Regular price: Eventide's page and store show $49 with no crossed-out price (15 Dec 2026); it was $99 at launch.
+- Later version dates were not found, so the last update is the release date.
+- A 2007 Mix article has Pete Keppler using "Eventide Quadravox", nine years before this plugin came out, so it is an earlier product and not counted.
+- Equipboard refused the request, so its page was not read. Reddit was not searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal: "4 Voice Diatonic Pitch Shifter" (product page).
