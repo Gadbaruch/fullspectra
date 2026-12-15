@@ -1,0 +1,17 @@
+# loadNgo: curator notes
+
+For data/listings/feddsp-loadngo.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: fedDSP's manual says it is "a cabinet processor, not an amp simulator"; Amp sims is the closest category and where a guitarist would look.
+- OS minimums are not on the product page (BOROZ from the same maker needs Windows 10+ and macOS 10.13+).
+- One YouTube video calls it free for a limited time; fedDSP's page and manual both say free forever.
+- The product page and manual differ on RANDO: the page says it can draw from your own files, the manual says only the included cabinets. The listing says only that it swaps cabinets.
+- No demo video from fedDSP found. The only video found was on a freebie channel and not used.
+- Used by: no sourced use found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Amp sims: fedDSP lists it under "Amps & Pedals › Guitar Tools" and says to place it after an amp or preamp.

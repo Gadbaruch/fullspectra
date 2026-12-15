@@ -1,0 +1,17 @@
+# Relic: curator notes
+
+For data/listings/riverflux-audio-relic.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Official site riverfluxaudio.com blocks ClaudeBot in robots.txt, so it was not opened; everything here comes from the Gumroad shop (which allows it). Community places and channels may be listed on the site.
+- Which exact hardware each unit follows is not named by the developer; the listing does not name any.
+- Category: Multi-FX because it is one product covering dynamics, EQ, tape, strips, echo and reverb. Channel strips was the other option.
+- Whether the installers are signed is not stated. One reviewer video asks if AI was used to write it; no statement from the developer was read. Shop rating 4.9 from 2,750 ratings (15 Dec 2026), so no risk label.
+- Not the same as Relic by Nolvra, a lo-fi effect.
+- Used by: no sourced use found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: the shop page describes "22 classic studio units, each its own plugin" in one free download, not a bundle of separately sold plugins.

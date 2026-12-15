@@ -1,0 +1,16 @@
+# PSP N2O: curator notes
+
+For data/listings/psp-audioware-psp-n2o.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Martin Gore quote: from the developer's own page, with no date, song or album. The page gives only the name.
+- Sound On Sound spells the name "N20"; the official name is N2O.
+- Sound On Sound gives macOS 10.15 as the minimum, the product page 10.14; the product page is used.
+- First release: Synthtopia covered it on 1 Jan 2011; the exact day is not confirmed.
+- Equipboard blocks automated reading; its page was not read, only linked.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: PSP calls it a "semi-modular multi-effect plug-in". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): only the Martin Gore quote on the official page.

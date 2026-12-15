@@ -1,0 +1,15 @@
+# Upsizer FX: curator notes
+
+For data/listings/eva-instruments-upsizer-fx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: filed beside its sibling Nearizer FX (perceived closeness); EVA's site files all of them under "Effects". Multi-FX was the other option.
+- Only two demos found that clearly show this plugin.
+- Windows is VST3 only.
+- Used by: no sourced use found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging & placement: EVA calls it a "perceived size plugin" and pairs it with Virtual Stage FX and Nearizer FX for placing sounds in a mix.

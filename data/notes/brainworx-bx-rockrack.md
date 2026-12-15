@@ -31,3 +31,4 @@ For data/listings/brainworx-bx-rockrack.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): ohm-force-ohmicide-s joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-13 audit (taxonomy): moved from effects/saturation-distortion to the new effects/amp-sims shelf; differentiators re-checked against the new shelf (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `tonegrid`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against loadNgo: still true (agent loop).

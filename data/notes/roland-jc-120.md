@@ -21,3 +21,4 @@ For data/listings/roland-jc-120.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (daniel-gergely-diffuse); still hold, `vs` updated (Claude).
 - 2026-12-13 audit (taxonomy): moved from effects/multi-fx to the new effects/amp-sims shelf; differentiators re-checked against the new shelf (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `tonegrid`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against loadNgo: still true (agent loop).

@@ -79,13 +79,6 @@ mentions:
     url: https://www.soundonsound.com/news/pspaudioware-announce-psp-285
     note: "Release news."
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 used_by_note: "PSP's page quotes producer/engineer Robert L. Smith praising it; it doesn't name a record he used it on, so it isn't listed."

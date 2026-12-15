@@ -5,7 +5,6 @@ slug: eva-instruments-nearizer-fx
 developer: "EVA Instruments"
 category: effects/stereo-imaging
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.14+, Intel and Apple Silicon (VST3, AU, AAX) · Windows 7+ 64-bit (VST3 only) · needs a 64-bit plugin host"
 formats: [VST3, AU, AAX]
 price_usd: 19
 price_model: paid
@@ -64,26 +63,8 @@ mentions:
     url: https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/
     date: "2026-12"
     note: "Sponsored sale post; notes it shifts perceived distance but isn't a de-reverb tool."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@EVAinstruments
-    - label: Instagram
-      url: https://www.instagram.com/evainstruments/
-    - label: Facebook
-      url: https://www.facebook.com/p/EVA-Instruments-61566600944551
-    - label: X
-      url: https://x.com/EvaInstruments
-    - label: SoundCloud
-      url: https://soundcloud.com/evansplash
 used_by: []
+peers_checked: 2026-12-15
 ---
 
 ## Summary

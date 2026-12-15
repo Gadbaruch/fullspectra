@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models three PRS guitar amps, including the rare Blue Sierra/V9."
   - text: "Made with Paul Reed Smith."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

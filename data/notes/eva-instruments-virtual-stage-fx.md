@@ -1,0 +1,16 @@
+# Virtual Stage FX: curator notes
+
+For data/listings/eva-instruments-virtual-stage-fx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The launch price on KVR (Aug 2025) was $14; the store now shows $17 with no struck-through price.
+- KVR has two product pages (Virtual Stage, Virtual Stage FX); the newer name is linked.
+- The EVA page says user feedback came from VI-Control, YouTube and Facebook; the VI-Control thread was not read.
+- Windows is VST3 only.
+- Used by: no sourced use found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging & placement: EVA calls it a "spatial placement plugin".

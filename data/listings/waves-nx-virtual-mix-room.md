@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A generic high-end mix room over headphones, rather than a named studio."
   - text: "Optional head tracking."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: transparent
     why: "Neutral room reference."

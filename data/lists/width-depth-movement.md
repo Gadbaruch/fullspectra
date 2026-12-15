@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
 how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
-updated: 2026-12-08
+updated: 2026-12-15
 sections:
   - heading: Width
     picks:
@@ -16,8 +16,6 @@ sections:
         why: "Detunes and delays each side slightly, in three styles modelled on the Eventide H3000 and AMS DMX. A Focus knob keeps the lows and mids in the centre."
       - tool: brainworx-bx-stereomaker
         why: "Builds a synthetic side signal from a mono track, so it gets wider without reverb or chorus and still folds back to mono cleanly."
-      - tool: waves-doubler
-        why: "Two or four detuned, delayed voices that thicken and widen a vocal or instrument when you didn't record doubles."
       - tool: roland-juno-60-chorus
         why: "Roland's model of the JUNO-60's stereo chorus: three buttons that spread anything wide."
   - heading: Depth
@@ -28,6 +26,8 @@ sections:
         why: "A convolution reverb of AIR's Lyndhurst Hall where you place and aim a sound anywhere in the room, then blend up to eight mic signals."
       - tool: valhalla-room
         why: "Rooms and halls that sit naturally in a mix, with separate early and late controls. Designed around how we hear space rather than a physical room."
+      - tool: eva-instruments-virtual-stage-fx
+        why: "Drag a dot around a drawing of a room: forward or back for distance, left or right for position. Early reflections, width and room sound follow."
   - heading: Movement
     picks:
       - tool: output-movement

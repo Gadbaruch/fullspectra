@@ -6,7 +6,6 @@ developer: pasta.music
 category: effects/spectral-granular
 platforms:
   - macOS
-platforms_note: Apple Silicon Macs only · macOS 12 or later
 formats:
   - VST3
   - AU
@@ -60,13 +59,6 @@ mentions:
     date: 2026-12
     note: The developer's own launch post, with a line on what each plugin does.
 community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels: []
 used_by: []
 industry_use: none found

@@ -6,7 +6,6 @@ developer: IOF Sounds
 category: instruments/drums-percussion/drum-kits
 instrument: [percussion]
 platforms: [macOS, Windows]
-platforms_note: "IOF lists 'VST - AU - AAX' for Windows and Mac without saying which VST version · loads without Kontakt or another sample player · works with electronic drum kits"
 formats: [AU, AAX]
 price_usd: 59.95
 price_model: paid

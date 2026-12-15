@@ -37,3 +37,4 @@ For data/listings/waves-lofi-space.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `glitcher`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 checked against new shelf peers (audiothing-space-strip): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.
+- 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).

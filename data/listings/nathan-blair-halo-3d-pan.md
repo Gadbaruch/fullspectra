@@ -33,7 +33,7 @@ differentiators:
   - text: "Places sound by azimuth and elevation using measured impulse responses from a Neumann KU100 dummy head, with a Focus control that fades back to normal stereo panning."
   - text: "Its interface is a raymarched 3D scene, a halo floating over a base, rendered live on the GPU; you set parameters by dragging parts of the scene."
   - text: "A name-your-price download (from $0); the $20 Pro unlock adds a Spin knob that rotates sound 360° around the head, a dark skin and a Mac standalone app."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 industry_use: none found
 risk_label: none
 reality_confidence: high

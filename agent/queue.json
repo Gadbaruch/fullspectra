@@ -9933,8 +9933,9 @@
     "https://shop.grosserd.com/l/fundus"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-13"
+   "status": "skipped",
+   "added": "2026-12-13",
+   "reason": "runs only on TrimUI Brick / Brick Pro handhelds with Knulli firmware (a separate edition for two Anbernic handhelds); no platform value for it on the site (15 Dec 2026)"
   },
   {
    "name": "Relic",
@@ -9946,8 +9947,9 @@
     "https://shop.riverfluxaudio.com/l/Relic"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-13"
+   "status": "listed",
+   "added": "2026-12-13",
+   "slug": "riverflux-audio-relic"
   },
   {
    "name": "Upsizer FX",
@@ -9959,8 +9961,9 @@
     "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "eva-instruments-upsizer-fx"
   },
   {
    "name": "Virtual Stage FX",
@@ -9972,8 +9975,9 @@
     "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "eva-instruments-virtual-stage-fx"
   },
   {
    "name": "Patchyard",
@@ -9984,8 +9988,9 @@
     "https://www.synthtopia.com/content/2026/12/14/audiothing-introduces-patchyard-modular-instrument-and-effects-rack/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "audiothing-patchyard"
   },
   {
    "name": "CRUX: Synth & Sampler",
@@ -10025,8 +10030,9 @@
     "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "feddsp-loadngo"
   },
   {
    "name": "VORLAN",
@@ -10066,8 +10072,9 @@
     "https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-14"
+   "status": "listed",
+   "added": "2026-12-14",
+   "slug": "psp-audioware-psp-n2o"
   },
   {
    "name": "Strange Eight",

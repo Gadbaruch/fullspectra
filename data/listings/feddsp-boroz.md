@@ -69,24 +69,6 @@ mentions:
     url: https://rekkerd.org/free-boroz-compact-character-effect-plugin-by-feddsp/
     date: "2026-11"
     note: "Launch news describing it as a character processor for parallel buses."
-community:
-  places:
-    - type: Discord
-      status: official
-      url: https://discord.gg/2tDkaqrtR
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/@feddsp
-    - label: Instagram
-      url: https://www.instagram.com/feddspaudio
-    - label: TikTok
-      url: https://www.tiktok.com/@fedDSPaudio
-    - label: Facebook
-      url: https://www.facebook.com/fedDSPaudio
 used_by: []
 used_by_note: "None found."
 ---

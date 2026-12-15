@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "A DAW, synths, sounds and effects that cost nothing: free versions you keep, not time-limited trials."
 how_picked: "Only tools that are free or have a real free version. A few need a free account: the NI picks all come in NI's free Komplete Start bundle, and LABS needs a free Splice account."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: The DAW
     picks:
@@ -34,8 +34,8 @@ sections:
     picks:
       - tool: xfer-ott
         why: "A three-band compressor that lifts quiet detail and pushes peaks down at the same time. One Depth knob takes it from a light lift to crushed and hyped."
-      - tool: native-instruments-supercharger
-        why: "A one-knob tube compressor with Punch and Dirt switches, sidechain and dry/wet."
+      - tool: riverflux-audio-relic
+        why: "Name your price from $0: 22 hardware-style plugins in one download, with compressors, EQs, channel strips, tape machines, an echo and reverbs. A mixing rack for any DAW."
       - tool: valhalla-supermassive
         why: "Reverbs and endless feedback echoes in 23 modes, from dense and fast to slow and vast. An easy first big reverb."
       - tool: native-instruments-replika

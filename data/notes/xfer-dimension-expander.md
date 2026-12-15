@@ -26,3 +26,4 @@ For data/listings/xfer-dimension-expander.md. Never shown on the site.
 - 2026-12-10 differentiator reworded: Polyverse Wider and HALO 3D Pan are also free on this shelf (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `nathan-blair-halo-3d-pan` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `eva-instruments-nearizer-fx`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 differentiators re-checked against Upsizer FX and Virtual Stage FX: still true (agent loop).

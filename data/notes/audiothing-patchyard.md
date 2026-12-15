@@ -1,0 +1,18 @@
+# Patchyard: curator notes
+
+For data/listings/audiothing-patchyard.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: Modular & patching beside VCV Rack, Cardinal and miRack (an open rack of modules). AudioThing files it under "Instrument and FX"; Instruments › Synths › Modular synths was the other option.
+- Price: the desktop price is listed at the regular €129 although it has only sold at the €59 Early Access price so far. Recheck at 1.0.
+- The App Store page says 90+ modules, the product page 100+ (105 in its list).
+- KVR sentiment is from search results of the forum thread, not a full read.
+- AudioThing says modules follow lab gear from its own collection; some module names match real units (Noise Generator 1405, Wave Analyzer 3581A).
+- No official YouTube demo found yet.
+- Used by: no sourced use found. Reddit could not be searched from here.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: AudioThing calls it a "modular instrument and effects rack" and "modular playground".

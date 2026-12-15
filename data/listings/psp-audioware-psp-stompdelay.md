@@ -95,13 +95,6 @@ mentions:
     note: "Release news."
 community:
   sentiment: "On KVR's release thread users liked the tape-style sound, dubby high-feedback tails and very low CPU use; the main gripe was the layout, with the LFO placed first and its rate knob awkward to adjust."
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
   channels:
     - label: YouTube
       url: http://www.youtube.com/user/PSPaudioware

@@ -3308,6 +3308,7 @@ iof-sounds:
     channels:
       - label: YouTube
         url: https://www.youtube.com/@iofsoundsplugins
+  platforms_note: IOF lists 'VST - AU - AAX' for Windows and Mac without saying which VST version · loads without Kontakt or another sample player · works with electronic drum kits
 
 iced-audio:
   name: Iced Audio
@@ -3379,6 +3380,14 @@ pspaudioware:
   about: Plugin maker known for its delays, EQs and compressors.
   checked: false
   source: https://www.pspaudioware.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 roland:
   name: Roland
@@ -3803,10 +3812,11 @@ audiothing:
   name: AudioThing
   site: https://www.audiothing.net/
   kind: company
-  about: Italian plugin maker of characterful effects and instruments, several made with Hainbach.
+  based: Dublin, Ireland
+  about: Plugin maker of characterful effects and instruments, several made with Hainbach.
   checked: false
   source: https://www.audiothing.net/instruments/noises/
-  note: Italian plugin maker of characterful effects and instruments, several made with Hainbach
+  note: Dublin-based plugin maker of characterful effects and instruments, several made with Hainbach
   community:
     places:
       - type: Discord
@@ -3816,6 +3826,7 @@ audiothing:
         status: none-found
       - type: Subreddit
         status: none-found
+  platforms_note: macOS 10.13+ (Universal 2) · Windows 7+ · Ubuntu 20.04+ (VST2, VST3, CLAP) · 64-bit · also VST2 · iOS/iPadOS 12+ (AUv3 and standalone) · no iLok, up to 3 computers
 
 bleass:
   name: BLEASS
@@ -4719,6 +4730,14 @@ pitch-innovations:
   about: Maker of chord and pitch-bending MIDI plugins, including Fluid Chords and Fluid Pitch.
   checked: false
   source: https://www.pitchinnovations.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 
 
@@ -5786,6 +5805,24 @@ feddsp:
   about: fedDSP Ltd; makes saturation, dynamics and other mixing plugins.
   checked: false
   source: https://feddsp.com/
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.gg/2tDkaqrtR
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@feddsp
+      - label: Instagram
+        url: https://www.instagram.com/feddspaudio
+      - label: TikTok
+        url: https://www.tiktok.com/@fedDSPaudio
+      - label: Facebook
+        url: https://www.facebook.com/fedDSPaudio
 
 godlike-loops:
   name: Godlike Loops
@@ -5803,6 +5840,26 @@ eva-instruments:
   about: Makes one-knob mixing effects (Nearizer FX, Upsizer FX, Virtual Stage FX); also publishes as Splash Sound.
   checked: false
   source: https://evainstruments.com/
+  platforms_note: macOS 10.14+, Intel and Apple Silicon (VST3, AU, AAX) · Windows 7+ 64-bit (VST3 only) · needs a 64-bit plugin host
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@EVAinstruments
+      - label: Instagram
+        url: https://www.instagram.com/evainstruments/
+      - label: Facebook
+        url: https://www.facebook.com/p/EVA-Instruments-61566600944551
+      - label: X
+        url: https://x.com/EvaInstruments
+      - label: SoundCloud
+        url: https://soundcloud.com/evansplash
 
 adhd-audio-tools:
   name: AdHd Audio Tools
@@ -5873,6 +5930,15 @@ pasta-music:
   about: "Joey's one-person plugin label, launched in December 2026 with nine instruments and effects for Apple Silicon Macs."
   checked: false
   source: https://pasta-music.com/about/
+  platforms_note: Apple Silicon Macs only · macOS 12 or later
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
 
 audial:
   name: Audial
@@ -5967,3 +6033,11 @@ audified:
   about: "Maker of the MixChecker monitoring plugins, the ToneKnob one-knob effects and Gallien-Krueger amp models."
   checked: false
   source: https://audified.com/about/
+
+riverflux-audio:
+  name: RiverFlux Audio
+  site: https://riverfluxaudio.com
+  kind: indie
+  about: "Maker of the Relic collection of hardware-style effects and of BITLAYER, a multiband bitcrusher."
+  checked: false
+  source: https://shop.riverfluxaudio.com/l/Relic

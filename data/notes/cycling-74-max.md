@@ -22,3 +22,4 @@ For data/listings/cycling-74-max.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (sigilgraph, neon-patcher); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): silicon-droid-hexen joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-15 differentiators re-checked against Patchyard: still true (agent loop).

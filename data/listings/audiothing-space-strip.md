@@ -9,7 +9,6 @@ platforms:
   - Windows
   - Linux
   - iOS
-platforms_note: macOS 10.13+ (Universal 2) · Windows 7+ · Ubuntu 20.04+ (VST2, VST3, CLAP) · 64-bit · also VST2 · iOS/iPadOS 12+ (AUv3 and standalone) · no iLok, up to 3 computers
 formats:
   - VST3
   - AU
@@ -115,6 +114,7 @@ mentions:
     note: Goes through what each module does; finds "modular" a stretch for reorderable effects.
 community: {}
 used_by: []
+peers_checked: 2026-12-15
 ---
 
 ## Summary
