@@ -32,7 +32,7 @@ keywords:
 - k: vintage
   why: Built in the style of classic studio compressors, EQs, tape machines and early digital reverbs.
 - k: hardware-like
-  why: Panels, VU needles and turning reels on every unit.
+  why: Every unit is a hardware-style panel with meters, needles or reels.
 - k: warm
   why: Tube units, tape and adjustable harmonics on the compressors.
 tags:

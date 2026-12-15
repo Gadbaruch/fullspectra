@@ -12,6 +12,7 @@ For data/listings/riverflux-audio-relic.md. Never shown on the site.
 - Whether the installers are signed is not stated. One reviewer video asks if AI was used to write it; no statement from the developer was read. Shop rating 4.9 from 2,750 ratings (15 Dec 2026), so no risk label.
 - Not the same as Relic by Nolvra, a lo-fi effect.
 - Used by: no sourced use found. Reddit could not be searched from here.
+- Founding year of RiverFlux Audio not found; the site shows "started in 2026", worked out from this listing. Its BITLAYER was covered in September 2026.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: the shop page describes "22 classic studio units, each its own plugin" in one free download, not a bundle of separately sold plugins.
