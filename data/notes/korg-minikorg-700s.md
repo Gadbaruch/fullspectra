@@ -1,0 +1,16 @@
+# miniKORG 700S: curator notes
+
+For data/listings/korg-minikorg-700s.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: $149 from Sound On Sound (2022); the KORG Shop page could not be read (redirect loop). It matches the shop price recorded for Prophecy.
+- No date found for the latest update (KORG does not list one on the page), so last_update is the launch month.
+- The product page counts five effects, Sound On Sound and the screenshot show six pedals; the number is left out.
+- KVR sentiment is from search results, not a full read. Reddit could not be searched.
+- Sources in the patch page: 33 per KORG, 32 per Sound On Sound.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: KORG describes it as a faithful reproduction of the analog hardware.

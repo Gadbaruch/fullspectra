@@ -1,0 +1,16 @@
+# Crumar DS-2: curator notes
+
+For data/listings/cherry-audio-crumar-ds-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Analog-style like the other Cherry Audio recreations, although the oscillators are digital-analog hybrids.
+- 30-day demo length is from search results; it matches the other Cherry Audio listings.
+- MusicTech also covered the launch; not linked because its robots.txt blocks ClaudeBot.
+- Product-page quotes are testimonials, not counted as used by.
+- . Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: Cherry Audio sells it as a replica of the 1978 digital/analog hardware synth.

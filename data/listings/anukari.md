@@ -24,7 +24,7 @@ differentiators:
   - text: "Also an effect: audio input can excite the structures, and 17 kinds of FX (reverb to vocoder) can be wired inside a preset."
   - text: "Runs on Linux as standalone, VST3 and LV2, as well as on macOS and Windows."
   - text: "Resonators (strings, bars, plates, membranes, tubes, bells) can be struck, bowed or blown through a mouthpiece and wired into mass-spring structures."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Open-ended building blocks rather than a fixed synth layout; results come from the physics you set up."

@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For getting a master up to level while keeping the punch, the low end and the peaks under control."
 how_picked: "Meters first, so you know where you stand; then clipping and saturation that add level before the limiter; then limiters, including multiband and mid/side ones that treat parts of the mix separately."
-updated: 2026-12-09
+updated: 2026-12-15
 sections:
   - heading: Measure first
     picks:
@@ -12,6 +12,8 @@ sections:
         why: "A loudness meter with presets for music, broadcast, games and trailers, plus true-peak limiting and correction tools."
       - tool: adptr-metric-ab
         why: "Loudness-matches reference tracks to your master, so you compare the sound rather than the volume, with LUFS, spectrum and stereo image side by side."
+      - tool: nugen-audio-mastercheck-2
+        why: "Shows how far a streaming service would turn your master down, matches that level, and lets you hear what its codec does before you upload."
   - heading: Before the limiter
     picks:
       - tool: brainworx-bx-clipper
@@ -22,8 +24,6 @@ sections:
         why: "Four tube stages add saturation and density, so tracks sound fuller and louder at the same peak level. On the master bus of the KPop Demon Hunters soundtrack, per Sound On Sound."
       - tool: minimal-audio-fuse-compressor
         why: "Up to six bands of upward and downward compression, so quiet detail comes up and peaks come down before the limiter."
-      - tool: zynaptiq-intensity
-        why: "Brings out detail and perceived loudness with one knob, without pumping."
   - heading: The limiter
     picks:
       - tool: fabfilter-pro-l

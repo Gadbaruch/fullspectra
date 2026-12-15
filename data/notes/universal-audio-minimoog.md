@@ -1,0 +1,17 @@
+# Minimoog: curator notes
+
+For data/listings/universal-audio-minimoog.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats: from the UAD Spark Studio page (VST3, AU, AAX). OS minimums were not found on an official page that could be read; Bedroom Producers Blog search results say macOS 11+ and Windows 10/11.
+- Lead, not used: MusicTech's interview with Emma-Jean Thackray says the UAD Minimoog is on the album Weirdo, per search results; the page was not used because MusicTech's robots.txt blocks ClaudeBot.
+- Tycho is also quoted on the product page, but only as tempted to use it live, so not listed as a user.
+- UA's claim to be the only authentic emulation is not repeated.
+- Reddit could not be searched.
+- No official demo video found to list.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: UA describes it as an emulation of the Minimoog Model D.

@@ -6373,7 +6373,7 @@
   {
    "name": "MasterCheck 2",
    "developer": "NUGEN Audio",
-   "url": "",
+   "url": "https://nugenaudio.com/mastercheck/",
    "why": "Plugin Boutique catalogue (Effects / Mastering); named by 2 outlet(s): Gearnews, Sound on Sound",
    "sources": [
     "https://www.soundonsound.com/reviews/nugen-audio-mastercheck-2",
@@ -6381,8 +6381,9 @@
     "https://www.soundonsound.com/reviews/nugen-audio-mastercheck"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "nugen-audio-mastercheck-2"
   },
   {
    "name": "SSL X-Limit",
@@ -6401,7 +6402,7 @@
   {
    "name": "miniKORG 700S",
    "developer": "KORG",
-   "url": "",
+   "url": "https://www.korg.com/us/products/software/kc_minikorg_700s/",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, MusicRadar",
    "sources": [
     "https://www.musicradar.com/music-tech/audio-interfaces/namm-2025-korg-teases-a-pair-of-concept-audio-interfaces-and-one-of-them-has-a-minikorg-700s-analogue-filter-in-it",
@@ -6409,13 +6410,14 @@
     "https://www.synthtopia.com/content/2021/07/29/korg-collection-3-updated-with-minikorg-700s-prophecy-triton-extreme-virtual-instruments/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "korg-minikorg-700s"
   },
   {
    "name": "Minimoog",
    "developer": "Universal Audio",
-   "url": "",
+   "url": "https://www.uaudio.com/products/moog-minimoog",
    "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 2 outlet(s): CDM, Bedroom Producers Blog",
    "sources": [
     "https://bedroomproducersblog.com/2026/07/13/universal-audio-moog-minimoog/",
@@ -6423,8 +6425,9 @@
     "https://cdm.link/universal-binary-watch-arturia-minimoog-arturia-cs-80v-sampletank-plogue-bidule-more/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "universal-audio-minimoog"
   },
   {
    "name": "TUBESESSOR",
@@ -6486,41 +6489,44 @@
   {
    "name": "DS-2 Synthesizer",
    "developer": "Cherry Audio",
-   "url": "",
+   "url": "https://cherryaudio.com/products/ds-2-synthesizer",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Gearnews",
    "sources": [
     "https://www.synthtopia.com/content/2026/04/02/cherry-audio-intros-crumar-ds-2-synthesizer-plugin/",
     "https://www.gearnews.com/stylophone-cpm-ds-2-synthesizer/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-crumar-ds-2"
   },
   {
    "name": "Multiphonics CV-3",
    "developer": "Applied Acoustics Systems",
-   "url": "",
+   "url": "https://www.applied-acoustics.com/multiphonics-cv-3/",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): CDM, Synthtopia",
    "sources": [
     "https://cdm.link/aas-multiphonics-cv-3-review/",
     "https://www.synthtopia.com/content/2025/02/04/applied-acoustics-systems-multiphonics-cv-3-modular-synthesizer-adds-polyphony-more/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "aas-multiphonics-cv-3"
   },
   {
    "name": "WirePluck",
    "developer": "Rob Papen",
-   "url": "",
+   "url": "https://www.robpapen.com/WirePluck.html",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 2 outlet(s): Synthtopia, Sound on Sound",
    "sources": [
     "https://www.soundonsound.com/news/rob-papen-introduce-wirepluck",
     "https://www.synthtopia.com/content/2025/07/22/rob-papen-intros-new-synthesizer-wirepluck/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "rob-papen-wirepluck"
   },
   {
    "name": "Anthem Analog Synthesizer",

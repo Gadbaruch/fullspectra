@@ -23,7 +23,7 @@ differentiators:
   - text: Pairs a self-oscillating waveguide resonator with a multimode ladder filter, in series or parallel, fed by two wavetable oscillators, an impulse and noise.
   - text: All 300 factory presets are MPE-playable and mapped to eight macros.
   - text: Its delay effects self-oscillate, and a Sympathetic effect adds harmonic resonances that respond to the incoming sound.
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: evolving
     why: "Envelopes, LFOs and Pulse triggers keep resonances and textures moving."

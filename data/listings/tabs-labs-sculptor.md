@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No version numbers or dates published on sculptor.yoink.media (checked 9 Dec 2026)."
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: playful
     why: "You raise a clay character (Timmy, his mother Janine, grandpa Doug, or an elephant, songbird, seal or alligator) and their life story shapes the voice."

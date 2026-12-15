@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2017-03"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 differentiators:
   - text: "One oscillator drives a physics-simulated spring-and-mass system."
   - text: "Spring stiffness, damping, time scale and velocity shape the wobble."

@@ -1,0 +1,17 @@
+# MasterCheck 2: curator notes
+
+For data/listings/nugen-audio-mastercheck-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The interface also shows a delta button between Meter and Monitor; what it plays was not confirmed, so it is left out.
+- macOS minimum: the product page says OS X 11, Sound On Sound's launch news says 10.13; the product page is used.
+- The demo videos show MasterCheck 1 and Pro; no video of version 2 was found.
+- Sound On Sound's review is partly behind a paywall; only its opening was read. Production Expert's written review was not opened (its robots.txt blocks ClaudeBot).
+- Two of the four users are quoted by NUGEN Audio itself, so industry use is not marked as staple.
+- Reddit could not be searched.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: Sound On Sound calls it an "analysis plug-in" and NUGEN lists it as an optimisation plug-in for mastering; it measures and previews but does not process the master.

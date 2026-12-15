@@ -3,8 +3,8 @@ title: "Modular on a laptop: virtual racks and patchers"
 status: approved
 group: sound-design
 premise: "The patch-cable way of making sound, on the computer you already have."
-how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Seven of them start free."
-updated: 2026-12-14
+how_picked: "From free racks with thousands of modules to classic systems recreated and labs where you build modules yourself. Each lets you wire sources, filters and modulators however you like. Six of them start free."
+updated: 2026-12-15
 sections:
   - heading: Racks of modules
     picks:
@@ -18,14 +18,14 @@ sections:
         why: "Component-modelled Doepfer modules as a plugin, used as an instrument or an effect. James Holden mentions playing his Softube modular setup on his laptop on flights (MusicRadar)."
       - tool: silicon-droid-hexen
         why: "A 3D Eurorack-style rack of 50+ modules with a tape recorder for WAV export, on Windows and, free, on Android phones, tablets and Chromebooks."
+      - tool: aas-multiphonics-cv-3
+        why: "One maker's set of modules, with physical models of tubes and struck objects to patch into FM and analog ones. One switch makes a patch polyphonic, and it runs as an effect too."
   - heading: Semi-modular first steps
     picks:
       - tool: u-he-bazillecm
         why: "Free, on one page: two digital oscillators with FM and phase distortion, a filter and a 16-step sequencer, all patched with cables."
       - tool: synth-kitchen
         why: "Free in a browser tab, on an open canvas: add oscillators, filters, envelopes, sequencers and scopes, wire them with cables, play them over MIDI and record to WAV."
-      - tool: webmodular
-        why: "Free in a browser tab: two each of oscillators, filters, amps, envelopes and LFOs on one panel, patched by dragging cables. A patch can be shared as a link."
       - tool: u-he-ace
         why: "Pre-wired so it makes sound straight away, with cables to reroute anything. A carefully chosen set of modules keeps it clear."
       - tool: xils-lab-xils-3-le

@@ -24,7 +24,7 @@ keywords:
   - k: lightweight
     why: "A small helper that sits on a track or the mix."
 differentiators:
-  - text: "The only tool here that reports a musical key, using AI detection."
+  - text: "Reports a musical key instead of a level, using AI detection."
   - text: "Sends the key to Waves' tuning and harmony plugins."
 peers_checked: 2026-12-15
 tags: [ai]

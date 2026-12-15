@@ -4625,10 +4625,28 @@ nugen-audio:
   name: NUGEN Audio
   site: https://nugenaudio.com/
   kind: company
+  founded: 2004
   based: Leeds, UK
   about: Maker of loudness metering, mixing and immersive-audio plugins.
   checked: false
   source: https://nugenaudio.com/
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Forum
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/NuGenAudio
+      - label: Instagram
+        url: https://www.instagram.com/nugenaudio/
+      - label: Facebook
+        url: https://www.facebook.com/nugenaudio/
+      - label: X
+        url: https://twitter.com/NUGENAudio
 
 sync-audio:
   name: Sync Audio

@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v1.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only West Coast instrument in this category: Buchla's Music Easel with low-pass gates."
+  - text: "Buchla's Music Easel, a West Coast instrument, with its low-pass gates."
   - text: "Complex oscillators, AM and FM for evolving music."
 peers_checked: 2026-12-15
 keywords:

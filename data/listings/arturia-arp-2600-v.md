@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v3.13.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only ARP 2600 here, a pre-wired semi-modular that plays without cables."
+  - text: "The ARP 2600, a pre-wired semi-modular that plays without cables."
   - text: "Arturia adds extra modules."
 peers_checked: 2026-12-15
 keywords:

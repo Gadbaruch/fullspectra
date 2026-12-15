@@ -63,15 +63,6 @@ mentions:
     url: https://www.gearnews.com/review-nugen-audio-paragon-st-a-remarkable-surround-reverb-goes-stereo/
     date: "2021-11"
     note: "Review of the stereo version."
-community:
-  places:
-    - type: Discord
-      status: none-found
-    - type: Forum
-      status: none-found
-    - type: Subreddit
-      status: none-found
-  channels: []
 used_by: []
 ---
 
