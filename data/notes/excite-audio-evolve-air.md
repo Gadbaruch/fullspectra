@@ -1,0 +1,16 @@
+# Evolve Air: curator notes
+
+For data/listings/excite-audio-evolve-air.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Prices are Plugin Boutique's euro list prices (the shop Excite Audio's Buy button opens); $59 / $29 in dollars appears in search results and Magnetic Magazine gives $29 for Lite, but no dollar list price for the full version was read on a page.
+- What the Lite edition leaves out was seen only in search results (75 presets, no sample import), so it isn't stated in the listing.
+- The developer's page has the browser title 'Evolve Elastic' by mistake; its content is Evolve Air.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Hybrid, beside Evolve Nest Acoustics: Excite Audio calls it a sample-based synthesizer whose layers hold samples or synth oscillators.

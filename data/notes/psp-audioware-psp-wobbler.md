@@ -1,0 +1,14 @@
+# PSP Wobbler: curator notes
+
+For data/listings/psp-audioware-psp-wobbler.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- List price: $99 per Sound On Sound's review and Plugin Boutique (€100.65 incl. VAT); PSP's own page showed $69 on 15 Dec 2026 without saying whether it is a sale. If $69 stays into January, change the price.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: PSPaudioware calls it a modulation effect plug-in.

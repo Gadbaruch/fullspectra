@@ -1,0 +1,15 @@
+# WIDE: curator notes
+
+For data/listings/zynaptiq-wide.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Zynaptiq's page still shows its Black Friday offer ($99), dated to 30 Nov 2026; the $149 list price is used.
+- Production Expert's video is partner content, per a search result; its site blocks AI crawlers, so the article isn't linked.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging: Zynaptiq calls it stereo imaging and mono-to-stereo upmixing.

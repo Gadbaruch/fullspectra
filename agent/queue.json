@@ -6621,8 +6621,9 @@
     "https://www.soundonsound.com/news/evolve-air-excite-audio"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "excite-audio-evolve-air"
   },
   {
    "name": "Rhodes Clav Pro",
@@ -6740,8 +6741,9 @@
     "https://www.gearnews.com/softube-equalizers-studio/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "softube-equalizers"
   },
   {
    "name": "Ocean Way Studios Deluxe",
@@ -6753,8 +6755,9 @@
     "https://www.soundonsound.com/news/universal-audio-launch-ocean-way-studios-deluxe"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "universal-audio-ocean-way-studios-deluxe"
   },
   {
    "name": "PSP Chamber",
@@ -6766,8 +6769,9 @@
     "https://www.soundonsound.com/news/psp-chamber-easyverb-plug-ins-pspaudioware"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "psp-audioware-psp-chamber"
   },
   {
    "name": "Filtomika",
@@ -6779,8 +6783,9 @@
     "https://www.synthtopia.com/content/2024/12/19/cherry-audio-releases-filtomika-plugin-module-collection/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "cherry-audio-filtomika"
   },
   {
    "name": "FLTRS",
@@ -6844,8 +6849,9 @@
     "https://www.soundonsound.com/news/zynaptiq-introduce-loud-wide"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "zynaptiq-wide"
   },
   {
    "name": "PSP Wobbler",
@@ -6857,8 +6863,9 @@
     "https://cdm.link/psp-wobbler-alan-parsons/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "psp-audioware-psp-wobbler"
   },
   {
    "name": "ModPlay",

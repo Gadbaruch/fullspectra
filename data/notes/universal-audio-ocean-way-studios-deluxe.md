@@ -1,0 +1,15 @@
+# Ocean Way Studios Deluxe: curator notes
+
+For data/listings/universal-audio-ocean-way-studios-deluxe.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- Sound On Sound's Inside Track on Kali Uchis's 'Fantasy' covers the original Ocean Way Studios plug-in on drums, per a search result; not used here because it isn't the Deluxe version.
+- Filed under Reverb; it is also a room and mic simulator with console and compressor models.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: Universal Audio lists it in Reverb & Room Plug-Ins.

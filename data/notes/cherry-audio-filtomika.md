@@ -1,0 +1,14 @@
+# Filtomika: curator notes
+
+For data/listings/cherry-audio-filtomika.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- A commenter on Synth Anatomy's review finds it cleaner than the hardware (per a search result); the review itself couldn't compare with an original.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: Cherry Audio describes an effect plug-in that emulates the Polivoks filter section.

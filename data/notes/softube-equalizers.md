@@ -1,0 +1,15 @@
+# Equalizers: curator notes
+
+For data/listings/softube-equalizers.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- The US list price ($99) is from Sound On Sound's launch news; Softube's page showed €99 to a European visitor.
+- Sound On Sound gave macOS 13 as the minimum at launch; Softube's page now lists macOS 15 to 27, which is used here.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: Softube describes it as a modern EQ that can load its vintage EQs.

@@ -1,0 +1,15 @@
+# PSP Chamber: curator notes
+
+For data/listings/psp-audioware-psp-chamber.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit could not be searched.
+- PSP gives Windows 7 as the minimum; Sound On Sound says Windows 10. PSP's figure is used.
+- The product page's own picture has a 'Free Plug-in!' banner over the controls, so the picture comes from PSP's manual.
+- Famous use: Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard searched; no sourced use found beyond what is listed.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: PSPaudioware calls it a freeware reverb plug-in.

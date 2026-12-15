@@ -17,7 +17,7 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The only upmixer in this category: stereo to 5.0 or 5.1."
+  - text: "The only surround upmixer in this category: stereo to 5.0 or 5.1."
   - text: "For music and soundtracks in surround."
 peers_checked: 2026-12-15
 keywords:
