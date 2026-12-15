@@ -1,0 +1,14 @@
+# Space Strip: curator notes
+
+For data/listings/audiothing-space-strip.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar price for the desktop version: the store gave this location euros only.
+- Production Expert has a 2016 video review (linked as a demo); its page has no text to cite.
+- Reddit could not be searched; no sentiment recorded.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: AudioThing calls it a "six-module multi-effect plugin" (the page title also says modular channel strip). Industry-use search: none found.

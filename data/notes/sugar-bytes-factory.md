@@ -16,3 +16,4 @@ For data/listings/sugar-bytes-factory.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue). Filed under Modular synths: developer's own description "Liquid Modular Synthesizer". Peers' differentiators read: no claim broken (bazillecm "only free plugin" still holds; Factory's desktop is paid).
+- 2026-12-15 checked against new shelf peers (nextepochs-audio-sovrana): differentiators still hold, no change.

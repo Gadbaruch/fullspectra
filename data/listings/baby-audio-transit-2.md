@@ -23,7 +23,7 @@ differentiators:
   - text: "A motion-effects designer made with Andrew Huang: 28 effect modules set moving by one macro knob."
   - text: "Movement can follow rhythmic patterns, the track's dynamics, a sidechain, a live trigger or DAW-synced launches."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: glitchy
     why: "Rhythmic gating, stutters and tape-stop-style moves."

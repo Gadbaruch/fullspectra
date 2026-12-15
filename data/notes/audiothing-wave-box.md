@@ -12,3 +12,4 @@ For data/listings/audiothing-wave-box.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: AudioThing describes it as a waveshaper for distortion. Industry-use search: none found.
+- 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.

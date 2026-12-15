@@ -26,3 +26,4 @@ For data/listings/reason-studios-reason.md. Never shown on the site.
 - 2026-12-10 critic: images were studio lifestyle photos with people (rule: product interface only); replaced with two official interface images from reasonstudios.com, old ones removed from images (Claude, audit)
 - 2026-12-10 critic: formats listed only Standalone, but Reason 14 includes the Reason Rack plugin (VST3/AU/AAX) per the buy page; added (Claude, audit)
 - 2026-12-10 critic: price_note gained the Reason+ 7-day trial and 30-day return policy (Claude, audit)
+- 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.

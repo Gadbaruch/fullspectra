@@ -25,7 +25,7 @@ added: 2026-12-07
 differentiators:
   - text: "Pattern-based: program in the Channel Rack and piano roll, then arrange patterns in a Playlist."
   - text: "Free updates for life, and one license covers Windows and Mac."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: loop-based
     why: "Patterns from the Channel Rack are arranged as blocks in the Playlist."

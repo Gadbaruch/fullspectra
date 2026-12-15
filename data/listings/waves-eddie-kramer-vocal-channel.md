@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eddie Kramer's vocal chain, with two classic rock vocal 'attitudes' to choose from."
   - text: "Aimed at classic rock vocals rather than modern polish."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Classic rock vocal warmth."

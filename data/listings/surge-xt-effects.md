@@ -20,10 +20,10 @@ last_update: "2024-08"
 last_update_note: "Ships with Surge XT 1.3.4 (11 Aug 2024); nightlies continue"
 added: 2026-12-07
 differentiators:
-  - text: "Free and open source, and one of two plugins in this category that run on Linux."
+  - text: "Free and open source, and one of three plugins in this category that run on Linux."
   - text: "One effect per instance, picked from the Surge XT synth's full list, including a tape model by Jatin Chowdhury."
   - text: "Also available as CLAP, LV2 and standalone."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Goes beyond the basics, e.g. Jatin Chowdhury's tape model with hysteresis and loss controls."

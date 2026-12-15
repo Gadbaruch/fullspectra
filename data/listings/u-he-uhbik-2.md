@@ -22,7 +22,7 @@ differentiators:
   - text: "Ten separate effect plug-ins sharing one modulation system, rather than one rack."
   - text: "The only package in this category with surround support up to 7.1."
   - text: "Runs on Linux and as CLAP."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: spacey
     why: "Ambience reverb, delays and surround movement up to 7.1."

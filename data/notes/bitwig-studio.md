@@ -23,3 +23,4 @@ For data/listings/bitwig-studio.md. Never shown on the site.
 - 2026-12-08 agent loop (scout): 6.2 public beta noted in last_update_note (bitwig.com banner, MusicRadar and Gearnews, 8 Dec 2026); MusicRadar 6.2 mention added. Release version unchanged (6.2 is beta).
 - 2026-12-08 differentiators re-checked against new shelf peers (serato-studio, steinberg-wavelab-pro); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (nch-software-mixpad, boris-fx-music-studio, hyperion-daw, trackcrafter); still hold, `vs` updated (Claude).
+- 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.

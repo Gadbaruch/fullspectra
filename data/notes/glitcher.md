@@ -19,3 +19,4 @@ For data/listings/glitcher.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser tools for /browser/; queue sources glitcher.vercel.app and websynths.org). Filed under Effects › Multi-FX: the developer describes it as a "drum loop glitcher" / "WAV glitcher, generate broken beats from sample loops" that takes a WAV loop and returns a glitched WAV. Differentiators checked against every live multi-fx listing (64; none runs in a browser; closest peer iZotope Stutter Edit 2, a real-time MIDI-triggered stutter plug-in). Facts from glitcher.vercel.app (home and About, live app run with the example), github.com/rap2hpoutre/glitcher-web (README, utils/glitcher.ts, utils/patterns.ts, commit history, MIT licence), the rap2hpoutre GitHub profile, websynths.org and YouTube oEmbed.
+- 2026-12-15 checked against new shelf peers (audiothing-space-strip): differentiators still hold, no change.

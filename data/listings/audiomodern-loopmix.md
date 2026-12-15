@@ -24,8 +24,9 @@ differentiators:
   - text: "Plays up to six loops at once, each with its own step sequencer plus Rearrange, Reverse, Density, Volume and Pitch lanes that can be randomised, locked or bounded."
   - text: "Disintegration mode strips a loop down over a set number of bars, and Infinity mode re-randomises at set intervals."
   - text: "Exports each track's pattern as MIDI as well as audio stems, and can send MIDI to other plug-ins or hardware."
-  - text: "The only one in this category with an iPad version (standalone and AUv3), sold separately from the desktop plug-in."
+  - text: "Has an iPad version that runs standalone or as an AUv3, sold separately from the desktop plug-in."
 tags: [generative]
+peers_checked: 2026-12-15
 keywords:
   - k: loop-based
     why: "Built around loading up to six loops and remixing them."

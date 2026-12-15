@@ -26,3 +26,4 @@ For data/listings/feddsp-boroz.md. Never shown on the site.
 - 2026-12-14 differentiators written after reading all 65 live listings in effects/saturation-distortion (closest: waves-manny-marroquin-distortion, black-box-hg-2, soundtoys-decapitator, native-instruments-dirt, sinevibes-corrosion, plasmatic-cogg, newfangled-audio-obliterate). No peer's "the only…" claim is affected (chow-tape-model's open-source claim holds: BOROZ is free but closed source).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `audiothing-wave-box`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.

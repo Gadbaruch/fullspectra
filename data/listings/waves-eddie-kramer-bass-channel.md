@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eddie Kramer's bass chain from records by Jimi Hendrix and the Rolling Stones."
   - text: "Aimed at classic rock bass."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: warm
     why: "Classic bass warmth."

@@ -1,0 +1,15 @@
+# TAIL: curator notes
+
+For data/listings/solid-grid-systems-tail.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is the iOS app date (9 Aug 2026); the browser version may be older.
+- Browser limits against the app were not fully tested.
+- The social channels linked on the site belong to KITE, the developer's other sampler; no TAIL video confirmed.
+- KITE (kitesampler.com) is a separate tool, added to the queue.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers: the developer calls it an online sampler. Industry-use search: none found.

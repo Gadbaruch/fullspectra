@@ -17,3 +17,4 @@ For data/listings/direktdsp-fuzzboy.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `feddsp-boroz`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `softube-harmonics`, `wavesfactory-spectre`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `audiothing-wave-box`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.

@@ -24,3 +24,4 @@ For data/listings/sinai-audio-orthrus.md. Never shown on the site.
 - 2026-12-14 differentiators written after reading all 15 live listings in instruments/sample-based/samplers (arturia-cmi-v, arturia-emulator-ii-v, dowfi-audio-vine, excite-audio-bloom-ensemble-mallets, infinite-digits-nemabreak, komorra-mksamplestorm, native-instruments-kontakt, output-arcade, output-exhale, output-rev-x-loops, serato-sample, simplesf2, spitfire-audio-labs, spitfire-audio-originals, waves-cr8-creative-sampler). No peer "the only…" claim is affected (NEMABREAK's Linux claim still holds; Orthrus has no Linux build).
 - 2026-12-14 images: both from sinaiaudio.com (official), converted to webp.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-15 checked against new shelf peers (solid-grid-systems-tail): differentiators still hold, no change.

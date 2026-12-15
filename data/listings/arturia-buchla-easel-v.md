@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only West Coast instrument in this category: Buchla's Music Easel with low-pass gates."
   - text: "Complex oscillators, AM and FM for evolving music."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "West Coast synthesis aimed at avant-garde music."

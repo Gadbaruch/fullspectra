@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "Split a finished song into vocals, drums, bass and the rest, then sample, remix or DJ with the parts."
 how_picked: "Tools that separate a mixed track into stems: free open-source models, dedicated separator apps and plugins, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus one that turns the parts into MIDI."
-updated: 2026-12-08
+updated: 2026-12-15
 sections:
   - heading: Free, open-source separators
     picks:
@@ -32,6 +32,8 @@ sections:
         why: "Version 3.0 adds stem separation, audio-to-MIDI and lyric and chord tools powered by Moises."
       - tool: serato-studio
         why: "A beat-making DAW that splits any track into vocals, melody, bass and drums in real time."
+      - tool: mfkne-daw
+        why: "A loop-based Mac DAW whose SEPARATOR splits a song into drums, bass and the rest, offline, then drops each part onto a track in time."
   - heading: Sample it, play it
     picks:
       - tool: native-instruments-maschine

@@ -1,0 +1,14 @@
+# FreeAMP: curator notes
+
+For data/listings/klevgrand-freeamp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of version 1.0.7 not shown on the site; last update is the launch month.
+- Bedroom Producers Blog and Synthtopia also covered the launch; BPB blocks fetching, so it is not cited.
+- Klevgrand describes it as "tape and tube saturation"; no specific hardware named.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: Klevgrand describes tape and tube saturation. Industry-use search: none found.

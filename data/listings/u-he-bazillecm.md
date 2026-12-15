@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only free plugin in this category: a compact Bazille on one page."
   - text: "A 16-step sequencer with morphable snapshots."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Patchable PD, FM and fractal-resonance oscillators."

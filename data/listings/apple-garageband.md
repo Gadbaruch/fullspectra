@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free on Mac, iPhone and iPad, with Smart Instruments and Drummer."
   - text: "Projects open directly in Logic Pro."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: playful
     why: "Smart Instruments and touch instruments on iOS make it feel like playing, not engineering."

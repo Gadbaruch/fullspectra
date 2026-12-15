@@ -6141,8 +6141,9 @@
     "https://www.soundonsound.com/news/devious-machines-unveil-bass-focus"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "devious-machines-bass-focus"
   },
   {
    "name": "FreeAMP",
@@ -6155,8 +6156,9 @@
     "https://bedroomproducersblog.com/2019/03/22/klevgrand-freeamp-vst/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "klevgrand-freeamp"
   },
   {
    "name": "Space Strip",
@@ -6169,8 +6171,9 @@
     "https://www.gearnews.com/audiothing-release-space-strip-modular-multi-effects/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "audiothing-space-strip"
   },
   {
    "name": "Audiolens",
@@ -6183,8 +6186,9 @@
     "https://www.musicradar.com/news/izotope-free-audiolens-software"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "skipped",
+   "added": "2026-12-09",
+   "reason": "discontinued: iZotope's product page says Audiolens is no longer available (15 Dec 2026)"
   },
   {
    "name": "Cloudmax",
@@ -9121,8 +9125,9 @@
     "https://www.synthtopia.com/content/2026/12/10/sovrana-synthesizer-offers-unofficial-software-take-on-the-moog-matriarch/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "nextepochs-audio-sovrana"
   },
   {
    "name": "MFKNE DAW",
@@ -9133,8 +9138,9 @@
     "https://www.synthtopia.com/content/2026/12/10/mfkne-daw-loop-based-workflow-macos/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "mfkne-daw"
   },
   {
    "name": "TAIL",
@@ -9145,8 +9151,9 @@
     "https://www.synthtopia.com/content/2026/12/10/tail-is-a-free-browser-based-sampler-with-16-pads-step-sequencer/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "solid-grid-systems-tail"
   },
   {
    "name": "Stochastic Lab",
@@ -10095,6 +10102,18 @@
    "status": "skipped",
    "reason": "added with + by a visitor; same anonymous operator as soundtools.app, no named developer, unnamed model, SEO tool network",
    "added": "2026-12-14"
+  },
+  {
+   "name": "KITE Sampler",
+   "developer": "Solid Grid Systems",
+   "url": "https://kitesampler.com/",
+   "why": "sampler/groovebox by the maker of the listed TAIL; seen on tailsampler.com",
+   "sources": [
+    "https://tailsampler.com/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-15"
   }
  ]
 }

@@ -1,0 +1,14 @@
+# MFKNE DAW: curator notes
+
+For data/listings/mfkne-daw.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- mfkne.com says BuenasIdeas, Rekkerd and KVR covered it too; those articles were not found by search.
+- Could also sit under New & experimental DAWs; filed as a full DAW because it records, arranges, hosts plugins, mixes and renders.
+- MFKNE's free VST3 plugins (GOLDSMELT, GLITCHRUIN and others) are separate products, not listed yet.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Full DAWs: MFKNE calls it "the loop-based DAW for macOS", with recording, MIDI, plugin hosting, mixing and rendering. Industry-use search: none found (released this month).

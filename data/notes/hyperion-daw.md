@@ -17,3 +17,4 @@ For data/listings/hyperion-daw.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Full DAWs: the developer calls it "a complete music production environment" and "an independent digital audio workstation". Free edition: `url` is the download page, where the free edition is offered. Facts from hyperiondaw.com (home, editions, FAQ, releases, download, press, about), the Steam store API and YouTube oEmbed.
 - 2026-12-09 differentiators checked against all live listings on the shelf plus the other tools filed in this round (Claude).
+- 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.

@@ -1,0 +1,14 @@
+# Bass Focus: curator notes
+
+For data/listings/devious-machines-bass-focus.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No changelog found, so last update is the launch date; the current version number is unknown.
+- Reddit could not be searched; no sentiment recorded.
+- The other testimonials on the product page (TRCD, James Wiltshire, Jay Chakravorty, Helen Noir, Tyrone Harris) were left out.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: an enhancer that generates harmonics, next to its closest peers MaxxBass and Renaissance Bass. Industry-use search: developer testimonials only.

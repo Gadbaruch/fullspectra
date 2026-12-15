@@ -1,0 +1,15 @@
+# SOVRANA: curator notes
+
+For data/listings/nextepochs-audio-sovrana.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- iOS price: $17.99 on the App Store today against $29.99 in Synthtopia on 10 Dec; recheck whether one is an introductory price.
+- The panel was redesigned in 1.0.2, after Synthtopia noted how closely it copied the Matriarch; watch for a rights complaint.
+- No YouTube demo found.
+- NextEpochs does not name the Matriarch; the link to it is Synthtopia's.
+
+## History
+- 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: NextEpochs calls it a semi-modular synthesizer with 90 patch points. Industry-use search: none found (released this month).

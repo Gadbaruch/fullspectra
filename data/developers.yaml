@@ -5826,3 +5826,29 @@ bogren-digital:
   about: Plugin and drum-instrument maker behind Eloy Drums, recorded with producer Jens Bogren.
   checked: false
   source: https://bogrendigital.com/products/eloy-drums
+
+nextepochs-audio:
+  name: NextEpochs Audio
+  site: https://nextepochsaudio.com/
+  kind: indie
+  about: "Independent maker of guitar amps, synths and effects for Mac, Windows and iOS, including SOVRANA, VESPER and TrueAmps."
+  checked: false
+  source: https://nextepochsaudio.com/
+
+mfkne:
+  name: MFKNE
+  site: https://mfkne.com/
+  kind: indie
+  based: Mönchengladbach, Germany
+  about: "Frank de la Motte's project: MFKNE DAW for macOS and a set of free VST3 plugins."
+  checked: false
+  source: https://mfkne.com/daw.html
+
+solid-grid-systems:
+  name: Solid Grid Systems
+  site: https://tailsampler.com/
+  kind: indie
+  based: Berlin, Germany
+  about: "Maker of the TAIL and KITE samplers and the cut.audio online editor."
+  checked: false
+  source: https://tailsampler.com/

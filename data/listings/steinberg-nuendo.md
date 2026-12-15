@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built for post-production: ADR, dialogue editing and game-audio middleware links."
   - text: "An Analyzer Track measures dialogue intelligibility."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-15
 keywords:
   - k: linear
     why: "A timeline DAW built for editing to picture."

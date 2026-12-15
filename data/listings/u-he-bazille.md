@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A polyphonic modular with digital oscillators: phase distortion, FM and fractal resonance."
   - text: "A morphing sequencer and a spring reverb."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-15
 keywords:
   - k: experimental
     why: "Phase distortion, FM and fractal resonance in a patch-anything modular."
