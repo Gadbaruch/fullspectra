@@ -3069,6 +3069,7 @@ tal-software:
   name: TAL Software
   site: https://tal-software.com/
   kind: company
+  founded: 2000 # "around 2000", Patrick Kunz to MusicRadar, Jan 2013
   about: "TAL Software GmbH: maker of TAL-Drum, TAL-Sampler, TAL-U-NO-LX and other plug-ins for macOS, Windows and Linux."
   checked: false
   source: https://tal-software.com/products/tal-drum
@@ -6069,6 +6070,7 @@ signum-audio:
   name: Signum Audio
   site: https://www.signumaudio.com/
   kind: indie
+  founded: 2017 # per Equipboard (search result); its first product, the BUTE analyser, was reviewed by 2018
   based: London, UK
   about: "Maker of the BUTE loudness and limiting tools and the SKYE dynamics plugins."
   checked: false
@@ -6086,6 +6088,7 @@ ginger-audio:
   name: Ginger Audio
   site: https://www.gingeraudio.com/
   kind: indie
+  founded: 2021 # first release found: GroundControl, MusicRadar, 19 Apr 2021
   about: "Audio engineers, producers and researchers making Mac tools for monitoring, routing and streaming: SPHERE, CASTER and Authentic Audio."
   checked: false
   source: https://www.gingeraudio.com/
