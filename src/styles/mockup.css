@@ -11,39 +11,6 @@ a{color:var(--text);text-decoration:none}a:hover{color:var(--text-hi)}
 .backdrop{position:fixed;inset:0;border:0;padding:0;margin:0;background:var(--scrim);cursor:default;z-index:1}
 .panel{position:absolute;top:44px;right:0;z-index:2;border-radius:14px;background:linear-gradient(180deg,var(--p1),var(--p2));box-shadow:inset 0 1px 0 var(--hl),0 0 0 1px var(--border-3),var(--shadow-pop)}
 .panel-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border-top:1px solid var(--border-1);background:rgba(0,0,0,0.15);border-radius:0 0 14px 14px}
-.card{padding:0;border:0;text-align:left;cursor:pointer;color:var(--text);font-family:Manrope,sans-serif;border-radius:var(--r-card);overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--p1),var(--p2));box-shadow:inset 0 1px 0 var(--hl),0 0 0 1px var(--border-2),var(--shadow-card);transition:transform .2s ease, box-shadow .2s ease}
-.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:inset 0 1px 0 var(--hl),0 0 0 1px var(--border-4),var(--shadow-card-hover)}
-.media{display:block;position:relative;height:150px;overflow:hidden;background:var(--bar-1);border-bottom:1px solid var(--border-1)}
-.tri{position:absolute;inset:0}
-/* Triptych: the middle image large, its neighbours smaller at the sides. On hover the three
-   rotate right-to-left, 1.6s per image (4.8s loop); the dots below follow the same loop. */
-.tri-slide{position:absolute;top:0;bottom:0;left:20%;width:60%;padding:10px 0;box-sizing:border-box;transform-origin:50% 50%}
-.tri-slide:nth-child(1){transform:translateX(0) scale(1);opacity:1;z-index:3}
-.tri-slide:nth-child(2){transform:translateX(66%) scale(.74);opacity:.5;z-index:1}
-.tri-slide:nth-child(3){transform:translateX(-66%) scale(.74);opacity:.5;z-index:1}
-.card:hover .tri-slide,.card:focus-visible .tri-slide{animation:tri 4.8s ease-in-out infinite}
-.card:hover .tri-slide:nth-child(2),.card:focus-visible .tri-slide:nth-child(2){animation-delay:-3.2s}
-.card:hover .tri-slide:nth-child(3),.card:focus-visible .tri-slide:nth-child(3){animation-delay:-1.6s}
-@keyframes tri{
-0%,22%{transform:translateX(0) scale(1);opacity:1;z-index:3}
-33.33%,55%{transform:translateX(-66%) scale(.74);opacity:.5;z-index:1}
-62%{transform:translateX(-120%) scale(.6);opacity:0;z-index:0}
-63%{transform:translateX(120%) scale(.6);opacity:0;z-index:0}
-66.67%,88%{transform:translateX(66%) scale(.74);opacity:.5;z-index:1}
-100%{transform:translateX(0) scale(1);opacity:1;z-index:3}}
-.shot{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;box-sizing:border-box;padding:10px 12px;border-radius:var(--r-tile);background:linear-gradient(160deg,var(--p0),var(--p2));box-shadow:inset 0 0 0 1px var(--border-3)}
-.shot-tag{position:absolute;top:9px;left:11px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;color:var(--muted)}
-.shot-name{font-size:14px;font-weight:400;color:var(--text-nav)}
-.shot-dev{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-3b);margin-top:2px}
-.dots{position:absolute;right:20px;bottom:20px;z-index:4;display:flex;gap:4px}
-.dots i{width:4px;height:4px;border-radius:50%;background:var(--muted-2)}
-.dots i:first-child{background:var(--text-nav)}
-.card:hover .dots i:nth-child(1),.card:focus-visible .dots i:nth-child(1){animation:d1 4.8s infinite}
-@keyframes d1{0%,27%{background:var(--text-nav)}28%,94%{background:var(--muted-2)}95%,100%{background:var(--text-nav)}}
-.card:hover .dots i:nth-child(2),.card:focus-visible .dots i:nth-child(2){animation:d2 4.8s infinite}
-@keyframes d2{0%,27%{background:var(--muted-2)}28%,60%{background:var(--text-nav)}61%,100%{background:var(--muted-2)}}
-.card:hover .dots i:nth-child(3),.card:focus-visible .dots i:nth-child(3){animation:d3 4.8s infinite}
-@keyframes d3{0%,60%{background:var(--muted-2)}61%,94%{background:var(--text-nav)}95%,100%{background:var(--muted-2)}}
 .tag{height:26px;padding:0 10px;border-radius:7px;border:0;display:inline-flex;align-items:center;font-family:Manrope,sans-serif;font-size:12px;font-weight:400;cursor:pointer;transition:filter .15s}
 .tag .x{display:inline-flex;width:0;margin-left:0;opacity:0;overflow:hidden;transition:width .15s, margin .15s, opacity .15s}
 .tag:hover,.tag:focus-visible{filter:brightness(1.25)}
@@ -107,6 +74,3 @@ input::placeholder{color:var(--text-3)}
 .kidtile{padding:14px 16px;border:0;border-radius:var(--r-tile);text-align:left;cursor:pointer;color:var(--text);font-family:Manrope,sans-serif;font-weight:300;background:linear-gradient(180deg,var(--p1),var(--p2));box-shadow:inset 0 1px 0 var(--hl),0 0 0 1px var(--border-2)}
 .kidtile:hover{box-shadow:inset 0 1px 0 var(--hl),0 0 0 1px var(--muted-2)}
 .badge{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--text-2b);box-shadow:inset 0 0 0 1px var(--border-3)}
-
-/* Touch screens have no hover, so the strip never swipes: hide the dots that suggest it does. */
-@media (hover: none) { .dots { display: none; } }

@@ -23,7 +23,7 @@ Filter colours: Runs on `#6FD3FF` · Format `#B79CFF` · Price gradient `#4FD8C8
 Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB98F → #F2E28A`; button `linear-gradient(90deg,#8FDCFF,#C6B2FF 35%,#FFA8CC 65%,#FFC9A3)` with dark text `#0C0F14`, weight 500, inset top highlight.
 
 ### Type
-- Manrope 200/300/400/500. Body 300. Headings 200 (page title 30px; listing name 44px).
+- Manrope 200/300/400/500. Body 300, card text 400. Page titles and card names 500 (page title 32px; home headline up to 44px); listing name 200, 44px.
 - JetBrains Mono 300/400 for small-caps labels: 10–11px, letter-spacing 1.5–2.5px, uppercase.
 - Logo: Manrope 300, 22px, letter-spacing 5px, gradient text.
 - **Accessibility:** thin type on dark needs checking at real sizes (WCAG AA). Don't go below weight 300 for text under 18px.
@@ -37,8 +37,10 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 - **Category bar item:** icon (20px stroke, category colour) + name; current = category colour + 2px bottom inset line.
 - **Shelf / sub-shelf row item:** text 13px / 12px; current = category colour + 1px bottom line. A small corner connector at the row start shows the hierarchy.
 - **Path:** mono 11px uppercase crumbs separated by `/`, each clickable.
-- **Category / shelf card:** image strip of the top 3 products (placeholder "PRODUCT IMAGE" frames until images exist) + dots indicator · icon + name · one-line description · mono count.
-- **Sub-shelf tile:** text only.
+- **Shelf card (15 Dec 2026):** name 20px/500 + count · wide drawing of what the tools do (`src/lib/prints.ts`) · one sentence, 14px/400 · three best-known tools as captioned pictures. Hover plays the drawing. On phones: a compact row, text left, drawing right.
+- **Sub-shelf tile:** the same card, smaller, without the tools.
+- **Category panel (home):** icon + name 24px/500 + count · one sentence · every shelf as a direct link with its icon.
+- **Sheet:** cards sit edge to edge, divided by 1px hairlines; no radius, gradient or shadow.
 - **Label (active filter):** 26px high, coloured text, background colour at ~5% alpha, 1px inset outline at ~18% alpha; × appears on hover/focus.
 - **Keyword tag (on rows and listing):** same tint recipe, 22–26px high, not clickable on rows in MVP (clickable to keyword page later).
 - **Checkbox option:** 13px box; checked fills with the group colour.

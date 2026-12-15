@@ -36,9 +36,13 @@ export function initShelf(root: HTMLElement) {
     optsRaw: el.dataset.opts ? (JSON.parse(el.dataset.opts) as { l: string; r: string[]; u: number; e: number }[]) : [],
   }));
   // Card mode (home, category): each card carries its tools' filter data as JSON.
-  type CardRow = RowData & { usd: number; eur: number; opts?: { r: string[]; u: number; e: number; price: number }[] };
-  const cards = $$<HTMLAnchorElement>('[data-card]').map((el) => ({
+  type CardRow = RowData & { dup?: 1; usd: number; eur: number; opts?: { r: string[]; u: number; e: number; price: number }[] };
+  // A card is either one link, or (home) a panel with its own link plus one link per shelf inside it;
+  // data-in on a shelf link lists which of the card's tools are on that shelf.
+  const cards = $$<HTMLElement>('[data-card]').map((el) => ({
     el,
+    link: el.matches('a') ? el : el.querySelector<HTMLElement>('[data-card-link]')!,
+    subs: [...el.querySelectorAll<HTMLAnchorElement>('a[data-in]')].map((a) => ({ a, base: a.getAttribute('href')!, idx: a.dataset.in!.split(',').map(Number) })),
     base: el.dataset.href ?? el.getAttribute('href')!,
     countEl: el.querySelector<HTMLElement>('[data-card-count]'),
     label: el.querySelector<HTMLElement>('[data-card-count]')?.textContent ?? '',
@@ -256,11 +260,16 @@ export function initShelf(root: HTMLElement) {
     if (cards.length) {
       const q = serializeState({ ...s, feels: [], sort: 'known' });
       for (const c of cards) {
-        const m = c.items.filter((it) => matches(it, s)).length;
-        shown += m;
+        const hit = c.items.map((it) => matches(it, s));
+        const m = hit.filter(Boolean).length;
+        shown += hit.filter((ok, i) => ok && !c.items[i].dup).length;
         c.el.hidden = active && m === 0;
-        c.el.setAttribute('href', c.base + (q ? `?${q}` : ''));
-        if (c.countEl) c.countEl.textContent = active ? `${m} of ${c.items.length} ${c.items.length === 1 ? 'product' : 'products'}` : c.label;
+        c.link.setAttribute('href', c.base + (q ? `?${q}` : ''));
+        for (const sub of c.subs) {
+          sub.a.toggleAttribute('data-none', active && !sub.idx.some((i) => hit[i]));
+          sub.a.setAttribute('href', sub.base + (q ? `?${q}` : ''));
+        }
+        if (c.countEl) c.countEl.textContent = active ? `${m} of ${c.items.length}` : c.label;
       }
     }
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;

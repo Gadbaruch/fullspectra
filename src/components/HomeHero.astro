@@ -1,31 +1,24 @@
 ---
-// The home page opening, split: on the left the wordmark, one line on what the site is and the two
-// ways in (the six categories, and a few Feels); on the right a slowly turning 3D line figure. Then a nudge to scroll.
+// The home page opening, kept short so the library starts on the first screen: what the site is, with
+// a small slowly turning line figure beside it; then the six categories in one row; then the other
+// ways in (a few Feels, and the find-your-tool flow in the slot).
 import CategoryIcon from './CategoryIcon.astro';
 import KeywordTag from './KeywordTag.astro';
 import { categories, href, FEELS } from '../lib/taxonomy';
 import type { Listing } from '../lib/listings';
 import { under } from '../lib/listings';
-import { LOGO, letterStyle } from '../lib/logo';
 import { figure, HOME_FIGURE as F } from '../lib/figure';
-interface Props { all: Listing[]; target: string }
-const { all, target } = Astro.props;
+interface Props { all: Listing[] }
+const { all } = Astro.props;
 const cats = categories.map((c) => ({ c, n: under(all, c).length })).filter((x) => x.n > 0);
-const SHOW_FEELS = ['warm', 'glitchy', 'lush', 'spacey', 'lo-fi', 'cinematic', 'playful'].filter((k) => FEELS.includes(k));
+const SHOW_FEELS = ['warm', 'glitchy', 'lush', 'spacey', 'lo-fi', 'cinematic'].filter((k) => FEELS.includes(k));
 const [back, mid, front] = figure(F.a, F.b, F.c, F.seed, F.ph);
 ---
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero-main">
     <div class="hero-words">
-      <h1 id="hero-h" class="hero-logo logo-wave"><span class="sr-only">Fullspectra</span><span class="logo" aria-hidden="true">{[...LOGO].map((ch, i) => <span style={letterStyle(i)}>{ch}</span>)}</span></h1>
-      <p class="hero-intro">A guide to {all.length} music tools. Browse by what a tool is, or by how it sounds and feels. Every listing links to demos, reviews and the developer’s own page; we never host downloads.</p>
-      <nav class="hero-cats" aria-label="Categories">
-        {cats.map(({ c, n }) => (
-          <a href={href.category(c)} class="hero-cat"><CategoryIcon k={c.key} size={34} /><span class="hc-text"><span class="hc-name">{c.name}</span><span class="hc-n mono">{n} tools</span></span></a>
-        ))}
-      </nav>
-      <div class="hero-feels"><span class="mono hf-lab">OR BY SOUND</span>{SHOW_FEELS.map((k) => <KeywordTag k={k} link large />)}<a class="hf-all" href="/feels/">all {FEELS.length} →</a></div>
-      <slot />
+      <h1 id="hero-h">All the music software, organised for humans.</h1>
+      <p>A guide to {all.length.toLocaleString('en')} tools, sorted by what they are and how they sound. Every one links to demos, reviews and its developer. Nothing is sold or hosted here.</p>
     </div>
     <div class="hero-fig" aria-hidden="true">
       <svg viewBox="-100 -100 200 200" data-fig>
@@ -34,7 +27,15 @@ const [back, mid, front] = figure(F.a, F.b, F.c, F.seed, F.ph);
       </svg>
     </div>
   </div>
-  <a class="hero-cue" href={target}>Browse the library <span aria-hidden="true">↓</span></a>
+  <nav class="hero-cats" aria-label="Categories">
+    {cats.map(({ c, n }) => (
+      <a href={href.category(c)} class="hero-cat" style={`--k:${c.accent}`}><CategoryIcon k={c.key} size={30} /><span class="hc-text"><span class="hc-name">{c.name}</span><span class="hc-n">{n} tools</span></span></a>
+    ))}
+  </nav>
+  <div class="hero-more">
+    <div class="hero-feels"><span class="hf-lab">Or by sound</span>{SHOW_FEELS.map((k) => <KeywordTag k={k} link large />)}<a class="hf-all" href="/feels/">all {FEELS.length} →</a></div>
+    <slot />
+  </div>
 </section>
 <script>
   import { figure, HOME_FIGURE as F } from '../lib/figure';
@@ -51,10 +52,12 @@ const [back, mid, front] = figure(F.a, F.b, F.c, F.seed, F.ph);
   }
 </script>
 <style>
-  .hero { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 34px 0 6px; margin-bottom: 18px; }
-  .hero-main { width: 100%; display: flex; align-items: center; gap: 36px; }
-  .hero-words { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
-  .hero-fig { flex: none; width: 330px; height: 330px; pointer-events: none; }
+  .hero { display: flex; flex-direction: column; gap: 20px; padding: 14px 0 0; margin-bottom: 40px; }
+  .hero-main { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+  .hero-words { min-width: 0; }
+  h1 { margin: 0; max-width: 760px; font-size: clamp(28px, 3.5vw, 44px); font-weight: 500; letter-spacing: -.025em; line-height: 1.1; color: var(--text-hi); text-wrap: balance; }
+  .hero-words p { margin: 14px 0 0; max-width: 640px; font-size: 16px; font-weight: 400; line-height: 1.55; color: var(--text-2); text-wrap: pretty; }
+  .hero-fig { flex: none; width: 150px; height: 150px; margin-right: 22px; pointer-events: none; }
   .hero-fig svg { width: 100%; height: 100%; overflow: visible; }
   .hero-fig path { fill: none; stroke: url(#hero-grad); stroke-linecap: round; }
   .f-back { stroke-width: .7; opacity: .22; } .f-mid { stroke-width: .9; opacity: .5; } .f-front { stroke-width: 1.2; opacity: .95; }
@@ -63,40 +66,26 @@ const [back, mid, front] = figure(F.a, F.b, F.c, F.seed, F.ph);
   :global(html[data-theme='light']) .hero-fig stop:nth-child(1) { stop-color: #1A8CC4; } :global(html[data-theme='light']) .hero-fig stop:nth-child(2) { stop-color: #6E4FE0; }
   :global(html[data-theme='light']) .hero-fig stop:nth-child(3) { stop-color: #D03C80; } :global(html[data-theme='light']) .hero-fig stop:nth-child(4) { stop-color: #DD6C2E; }
   :global(html[data-theme='light']) .hero-fig stop:nth-child(5) { stop-color: #B08C08; }
-  .hero-logo { margin: 0; font-weight: inherit; line-height: 1; }
-  .hero-logo .logo { font-size: 52px; letter-spacing: 10px; }
-  .hero-intro { margin: 0; max-width: 600px; font-size: 16px; font-weight: 300; line-height: 1.6; color: var(--text-2); }
-  .hero-cats { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--border-1); border-radius: 12px; overflow: hidden; background: var(--p1); }
-  .hero-cat { display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: var(--text); text-decoration: none; border-right: 1px solid var(--border-1); border-bottom: 1px solid var(--border-1); transition: background var(--ease); }
-  .hero-cat:nth-child(3n) { border-right: 0; }
-  .hero-cat:nth-last-child(-n+3) { border-bottom: 0; }
-  .hero-cat:hover { background: var(--hover); }
-  .hc-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .hc-name { font-size: 15px; }
-  .hc-n { font-size: 10.5px; letter-spacing: 1px; color: var(--text-3b); }
+  .hero-cats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; }
+  .hero-cat { position: relative; display: flex; align-items: center; gap: 12px; min-width: 0; padding: 15px 16px; color: var(--text); text-decoration: none; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); transition: background var(--ease); }
+  .hero-cat::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--k); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+  .hero-cat:hover { background: var(--p0); }
+  .hero-cat:hover::after { transform: none; }
+  .hc-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .hc-name { font-size: 16px; font-weight: 500; color: var(--text-hi); }
+  .hc-n { font-size: 13px; font-weight: 400; color: var(--text-3b); }
+  .hero-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; }
   .hero-feels { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  .hf-lab { font-size: 10px; letter-spacing: 1.5px; color: var(--text-3b); margin-right: 4px; }
-  .hf-all { font-size: 13px; color: var(--text-2b); text-decoration: none; padding: 0 6px; }
+  .hf-lab { font-size: 14px; font-weight: 400; color: var(--text-2b); margin-right: 4px; }
+  .hf-all { font-size: 14px; font-weight: 400; color: var(--text-2b); text-decoration: none; padding: 0 6px; }
   .hf-all:hover { color: var(--text-hi); }
-  .hero-cue { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; color: var(--text-3b); text-decoration: none; }
-  .hero-cue:hover { color: var(--text-hi); }
-  .hero-cue span { animation: cue 2.4s ease-in-out infinite; }
-  @keyframes cue { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
-  @media (prefers-reduced-motion: reduce) { .hero-cue span { animation: none; } }
-  @media (max-width: 1000px) { .hero-fig { width: 240px; height: 240px; } .hero-main { gap: 24px; } }
+  @media (max-width: 1080px) { .hero-fig { width: 130px; height: 130px; } .hero-cat { padding: 12px 10px; gap: 9px; } .hc-name { font-size: 14px; } .hc-n { font-size: 12px; } }
+  /* Phones: the category bar right above already scrolls sideways, so here all six show at once, three to a row. */
   @media (max-width: 760px) {
-    .hero { padding-top: 16px; overflow-x: clip; }
-    .hero-main { position: relative; }
-    .hero-fig { position: absolute; top: -24px; right: -20px; width: 200px; height: 200px; opacity: .3; }
-    .hero-words { position: relative; gap: 14px; }
-    .hero-logo .logo { font-size: 30px; letter-spacing: 5px; }
-    .hero-intro { font-size: 15px; }
-    .hero-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .hero-cat { padding: 12px; gap: 10px; }
-    .hero-cat:nth-child(3n) { border-right: 1px solid var(--border-1); }
-    .hero-cat:nth-child(2n) { border-right: 0; }
-    .hero-cat:nth-last-child(-n+3) { border-bottom: 1px solid var(--border-1); }
-    .hero-cat:nth-last-child(-n+2) { border-bottom: 0; }
-    .hc-name { font-size: 14px; }
+    .hero { gap: 18px; padding-top: 4px; margin-bottom: 32px; }
+    .hero-fig { display: none; } /* no room beside the words, and behind them it hurts reading */
+    .hero-words p { font-size: 15px; margin-top: 10px; }
+    .hero-cats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hero-cat { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
   }
 </style>

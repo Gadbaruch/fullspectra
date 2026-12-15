@@ -1,12 +1,12 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import PageHead from '../../../components/PageHead.astro';
-import SubShelfTile from '../../../components/SubShelfTile.astro';
+import ShelfCard from '../../../components/ShelfCard.astro';
 import LearnBanner from '../../../components/LearnBanner.astro';
 import { guideFor } from '../../../lib/guides';
 import ShelfList from '../../../components/ShelfList.astro';
 import { categories, href, introFor, type Category, type Shelf } from '../../../lib/taxonomy';
-import { getListings, under, countLabel } from '../../../lib/listings';
+import { getListings, under } from '../../../lib/listings';
 
 export function getStaticPaths() {
   return categories.flatMap((c) => c.shelves.map((s) => ({ params: { category: c.slug, shelf: s.slug }, props: { c, s } })));
@@ -27,8 +27,8 @@ const tiles = s.sub_shelves.map((x) => ({ x, n: under(all, c, s, x).length })).f
   <PageHead ctx={ctx} title={s.name} intro={intro} />
   {guide && <LearnBanner guide={guide} ctx={ctx} />}
   {tiles.length > 0 && (
-    <div class="grid-tiles">
-      {tiles.map(({ x, n }) => <SubShelfTile url={href.sub(c, s, x)} name={x.name} desc={x.description} count={countLabel(n)} />)}
+    <div class="sheet sheet--tiles">
+      {tiles.map(({ x, n }) => <ShelfCard url={href.sub(c, s, x)} slug={x.slug} cat={c} name={x.name} desc={x.description} count={n} />)}
     </div>
   )}
   <ShelfList items={items} category={c} />

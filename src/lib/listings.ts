@@ -15,7 +15,7 @@ let devCache = new Map<string, Developer>();
 let devFirst = new Map<string, number>();
 let warned = false;
 
-/** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then name). Logs build warnings once. */
+/** Approved listings (plus drafts in `astro dev`, for curator review; never in builds), sorted by "most known" (rank, then use on record, then name). Logs build warnings once. */
 export async function getListings(): Promise<Listing[]> {
   // Cache only for builds; in dev, edited listings must show up on reload.
   if (cache && import.meta.env.PROD) return cache;
@@ -72,7 +72,13 @@ export function byKnown(a: Listing, b: Listing) {
   if (a.data.fixture !== b.data.fixture) return a.data.fixture ? 1 : -1;
   const ra = a.data.rank ?? Infinity;
   const rb = b.data.rank ?? Infinity;
-  return ra - rb || a.data.name.localeCompare(b.data.name);
+  if (ra !== rb) return ra - rb;
+  return useScore(b) - useScore(a) || a.data.name.localeCompare(b.data.name);
+}
+/** How widely used a tool is on record: industry staples, then notable use, then how many sourced users. Never opinion or price. */
+function useScore({ data: d }: Listing) {
+  const use = d.industry_use.toLowerCase();
+  return (use === 'staple' ? 200 : use === 'used by notable artists' ? 100 : 0) + Math.min(99, d.used_by.length);
 }
 
 /** Listings filed at or below a taxonomy node, including ones that are `also_in` it. */
@@ -173,13 +179,14 @@ export const cheapestOption = (d: Listing['data']) => {
 };
 
 /** Compact per-tool filter data for card grids (see scripts/shelf.ts). */
+/** `dup`: this card isn't the tool's home and the page shows it there too, so totals skip it here. */
+export const cardData = (items: Listing[], dup: (e: Listing) => boolean) => JSON.stringify(items.map((e) => (dup(e) ? { ...filterData(e), dup: 1 } : filterData(e))));
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
   return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, opts: filterOpts(d), level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
 }
 
-export const countLabel = (n: number) => `${n} ${n === 1 ? 'product' : 'products'}`;
 
 export function totalCount(list: Listing[]) {
   return new Set(categories.flatMap((c) => under(list, c))).size; // a tool also_in another category counts once

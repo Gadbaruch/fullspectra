@@ -1,0 +1,38 @@
+---
+// A category on the home page: what it is, how much is in it, and every shelf inside as a direct
+// link, so people can go straight to "Reverb" from the front page.
+import { cardData, under, type Listing } from '../lib/listings';
+import { href, type Category } from '../lib/taxonomy';
+import CategoryIcon from './CategoryIcon.astro';
+import ShelfIcon from './ShelfIcon.astro';
+interface Props { c: Category; items: Listing[] }
+const { c, items } = Astro.props;
+const url = href.category(c);
+const shelves = c.shelves
+  .map((s) => { const on = new Set(under(items, c, s)); return { s, idx: items.flatMap((it, i) => (on.has(it) ? [i] : [])) }; })
+  .filter((x) => x.idx.length > 0);
+---
+<section class="cp" data-href={url} data-card={cardData(items, (e) => e.data.category.split('/')[0] !== c.slug)}>
+  <h3><a href={url} data-card-link><CategoryIcon k={c.key} size={26} /><span class="cp-name">{c.name}</span></a><span class="cp-n"><span data-card-count>{items.length}</span><span class="sr-only"> tools</span></span></h3>
+  <p>{c.card_description}</p>
+  <ul>{shelves.map(({ s, idx }) => <li><a href={href.shelf(c, s)} data-in={idx.join(',')}><ShelfIcon k={c.key} slug={s.slug} size={18} /><span>{s.name}</span></a></li>)}</ul>
+</section>
+<style>
+  .cp { min-width: 0; padding: 22px 24px 20px; background: var(--p2); }
+  h3 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; font-weight: 500; }
+  h3 a { display: inline-flex; align-items: center; gap: 12px; color: var(--text-hi); text-decoration: none; }
+  h3 a:hover .cp-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+  .cp-name { font-size: 24px; letter-spacing: -.3px; line-height: 1.2; }
+  .cp-n { font-size: 15px; font-weight: 400; font-variant-numeric: tabular-nums; color: var(--text-3b); }
+  p { margin: 8px 0 14px; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-2); }
+  ul { list-style: none; margin: 0 -8px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4px; }
+  li a { display: flex; align-items: center; gap: 10px; min-height: 34px; padding: 4px 8px; font-size: 14.5px; font-weight: 400; line-height: 1.25; color: var(--text-strong); text-decoration: none; transition: background var(--ease); }
+  li a :global(svg) { flex: none; }
+  li a:hover { color: var(--text-hi); background: var(--hover); }
+  li a[data-none] { opacity: .35; }
+  @media (max-width: 620px) {
+    .cp { padding: 18px 16px 14px; }
+    .cp-name { font-size: 21px; }
+    li a { min-height: 40px; font-size: 14px; gap: 8px; }
+  }
+</style>

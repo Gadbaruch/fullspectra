@@ -46,6 +46,7 @@
   --shadow-pop: 0 30px 70px rgba(0,0,0,0.6);
   --scrim: rgba(6, 8, 12, .6);
   --feed-bg: rgba(6, 8, 11, .94);
+  --print-dim: #566178;   /* the untouched signal in shelf drawings */
   --flag: #F2E28A;
   --disclosure: #D9CFA0;
 
@@ -121,6 +122,7 @@ html[data-theme='light'] {
   --shadow-pop: 0 20px 50px rgba(40,32,20,0.22);
   --scrim: rgba(30, 26, 20, .38);
   --feed-bg: rgba(6, 8, 11, .94);
+  --print-dim: #A19D92;
   --flag: #6A5C08;
   --disclosure: #5E5210;
   --ut: #1F7354;

@@ -82,6 +82,7 @@ const here = sub?.name ?? (levelShelf ? shelf?.name : undefined) ?? `All ${c.nam
   .tree-inner { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: thin; }
   .elbow { flex: none; width: 14px; height: 14px; margin: 0 8px 0 18px; border-left: 1px solid var(--border-5); border-bottom: 1px solid var(--border-5); border-bottom-left-radius: 4px; transform: translateY(-4px); }
   .elbow-3 { height: 12px; margin-left: 40px; }
+  @media (max-width: 1500px) { .shelf { padding-left: 8px; padding-right: 8px; } }
   .shelf.small { font-size: 12px; padding: 8px 10px; }
   .mob { display: none; }
   .mob-inner { display: flex; align-items: center; gap: 12px; padding-top: 8px; padding-bottom: 8px; }

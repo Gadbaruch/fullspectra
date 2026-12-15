@@ -1,0 +1,29 @@
+---
+// The wide drawing on a shelf card: what the tools on that shelf do to sound (src/lib/prints.ts).
+// Falls back to the shelf's small icon when a new shelf has no print yet.
+import { printFor, PW, PH } from '../lib/prints';
+import type { Category } from '../lib/taxonomy';
+import ShelfIcon from './ShelfIcon.astro';
+interface Props { slug: string; cat: Category }
+const { slug, cat } = Astro.props;
+const body = printFor(slug);
+---
+<span class="print" style={`--k:${cat.accent}`} aria-hidden="true">
+  {body ? <svg viewBox={`0 0 ${PW} ${PH}`} set:html={body} /> : <ShelfIcon k={cat.key} slug={slug} size={56} />}
+</span>
+<style>
+  .print { --ink: var(--k); display: block; position: relative; }
+  :global(html[data-theme='light']) .print { --ink: color-mix(in oklab, var(--k) 58%, #000); }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg :global(*) { vector-effect: non-scaling-stroke; }
+  svg :global(.p), svg :global(.d), svg :global(.h) { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  svg :global(.p) { stroke: var(--ink); stroke-width: 1.6; }
+  svg :global(.b) { stroke-width: 2.4; }
+  svg :global(.d) { stroke: var(--print-dim); stroke-width: 1.2; }
+  svg :global(.h) { stroke: var(--text); stroke-width: 1.2; }
+  svg :global(.f) { fill: var(--ink); }
+  svg :global(.g) { fill: var(--ink); fill-opacity: .26; }
+  svg :global(.m) { fill: var(--print-dim); }
+  svg :global(.k) { fill: var(--cell, var(--p2)); }
+  svg :global(.t) { font-family: var(--mono); font-weight: 400; white-space: pre; }
+</style>

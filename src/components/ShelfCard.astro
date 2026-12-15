@@ -1,0 +1,68 @@
+---
+// One shelf (or sub-shelf) on its parent's page, built to be scanned: the name first and large, a
+// drawing of what these tools do, one plain sentence, then the best-known tools with their names on.
+// Hover "plays" the drawing from left to right. Without `tops` it's the compact sub-shelf tile.
+import { cardData, type Listing } from '../lib/listings';
+import type { Category } from '../lib/taxonomy';
+import ShelfPrint from './ShelfPrint.astro';
+interface Props { url: string; slug: string; cat: Category; name: string; desc: string; count: number; tops?: Listing[]; items?: Listing[] }
+const { url, slug, cat, name, desc, count, tops = [], items } = Astro.props;
+---
+<a class:list={['sc', { 'sc--tile': !tops.length }]} href={url} data-href={url} data-card={items && cardData(items, (e) => { const [k, sh] = e.data.category.split('/'); return k === cat.slug && sh !== slug; })}>
+  <span class="sc-top"><span class="sc-name">{name}</span><span class="sc-n"><span data-card-count>{count}</span><span class="sr-only"> tools</span></span></span>
+  <span class="sc-print"><ShelfPrint slug={slug} cat={cat} /></span>
+  <span class="sc-desc">{desc}</span>
+  {tops.length > 0 && (
+    <span class="sc-tops">
+      <span class="sr-only">Including </span>
+      {tops.map((t, i) => (
+        <span class="sc-tool">
+          {t.data.images[0] ? <img src={t.data.images[0].src} alt="" loading="lazy" /> : <span class="sc-noimg"></span>}
+          <span class="sc-tname">{t.data.name}<span class="sep">{i < tops.length - 1 ? ', ' : ''}</span></span>
+        </span>
+      ))}
+    </span>
+  )}
+</a>
+<style>
+  .sc { --cell: var(--p2); display: flex; flex-direction: column; min-width: 0; padding: 18px 20px 14px; color: var(--text); background: var(--cell); text-decoration: none; transition: background var(--ease); }
+  .sc:hover, .sc:focus-visible { --cell: var(--p0); color: var(--text); }
+  .sc:focus-visible { z-index: 1; border-radius: 0; }
+  .sc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .sc-name { font-size: 20px; font-weight: 500; letter-spacing: -.2px; line-height: 1.25; color: var(--text-hi); }
+  .sc-n { flex: none; font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums; color: var(--text-3b); }
+  .sc-print { position: relative; display: block; margin: 16px 0 14px; }
+  .sc-desc { font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-2); }
+  .sc-tops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: auto; padding-top: 16px; }
+  .sc-tool { min-width: 0; }
+  .sc-tool img, .sc-noimg { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--p0); }
+  .sc-tname { margin-top: 6px; min-height: 2.6em; font-size: 12px; font-weight: 400; line-height: 1.3; color: var(--text-2b); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+  .sep { display: none; }
+
+  .sc--tile { padding: 14px 16px 16px; }
+  .sc--tile .sc-name { font-size: 16px; }
+  .sc--tile .sc-n { font-size: 13px; }
+  .sc--tile .sc-print { margin: 12px 0 10px; }
+  .sc--tile .sc-desc { font-size: 13px; }
+
+  /* Play the drawing: a playhead crosses and the print is drawn behind it. */
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .sc:hover .sc-print > :global(.print) { animation: sc-play 1.1s linear; }
+    .sc-print::after { content: ''; position: absolute; top: -4px; bottom: -4px; left: 0; width: 1.5px; background: var(--text); opacity: 0; }
+    .sc:hover .sc-print::after { animation: sc-head 1.1s linear; }
+  }
+  @keyframes sc-play { from { clip-path: inset(-6px 100% -6px 0); } to { clip-path: inset(-6px -2px -6px 0); } }
+  @keyframes sc-head { from { left: 0; opacity: .9; } 96% { opacity: .9; } to { left: 100%; opacity: 0; } }
+
+  /* Phones: a compact row, so six or seven shelves fit on a screen instead of one and a half. */
+  @media (max-width: 620px) {
+    .sc, .sc--tile { display: grid; grid-template-columns: minmax(0, 1fr) 116px; column-gap: 16px; align-items: start; padding: 14px 14px 15px; }
+    .sc-top { grid-column: 1; justify-content: flex-start; gap: 8px; }
+    .sc-name, .sc--tile .sc-name { font-size: 17px; }
+    .sc-print, .sc--tile .sc-print { grid-column: 2; grid-row: 1 / span 2; margin: 3px 0 0; }
+    .sc-desc, .sc--tile .sc-desc { grid-column: 1; margin-top: 4px; font-size: 13.5px; line-height: 1.4; }
+    .sc-tops { grid-column: 1 / -1; display: block; padding-top: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; color: var(--text-3b); }
+    .sc-tool, .sc-tname, .sep { display: inline; overflow: visible; min-height: 0; margin: 0; font-size: inherit; color: inherit; }
+    .sc-tool img, .sc-noimg { display: none; }
+  }
+</style>
