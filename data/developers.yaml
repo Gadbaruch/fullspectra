@@ -3569,10 +3569,11 @@ waldorf:
   name: Waldorf
   site: https://waldorfmusic.com/
   kind: company
-  about: German synthesizer maker (founded 1989) of hardware and software wavetable instruments.
+  founded: 1988
+  about: German synthesizer maker (founded 1988) of hardware and software wavetable instruments.
   checked: false
   source: https://waldorfmusic.com/blofeld-plugin/
-  note: German synthesizer maker, founded 1989; hardware and software instruments
+  note: German synthesizer maker, founded 1988; hardware and software instruments
   community:
     places:
       - type: Discord
