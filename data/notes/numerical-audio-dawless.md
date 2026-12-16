@@ -15,3 +15,4 @@ For data/listings/numerical-audio-dawless.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under workstations/live-looping from the product page: "A clip launcher for your plug-ins and gear"
 - 2026-12-16 differentiators compared with every live listing in Workstations › Live & looping
+- 2026-12-16 developer start year set to 2016: Kai Aras's earliest app still on the App Store, RP-1 Delay, dates from March 2016 (Apple lookup). The page had said "started in 2026".

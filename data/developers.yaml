@@ -6454,6 +6454,7 @@ numerical-audio:
   name: Numerical Audio
   site: https://numericalaudio.com/
   kind: indie
+  founded: 2016
   size: solo
   about: "Kai Aras's one-person studio for iOS music apps, including DAWless, Konstrukt and the KB-1 Keyboard Suite."
   checked: false
