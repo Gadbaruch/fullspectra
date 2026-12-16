@@ -46,7 +46,7 @@ ${MCP_URL ? `- [MCP server](${MCP_URL}): Streamable HTTP, read-only, no sign-in.
 ${tree}
 
 ## Optional
-- [Suggest a tool](${SITE}/suggest/)
+- [Send us something (suggest a listing)](${SITE}/suggest/)
 - [Report a problem](${SITE}/report/)
 - [Use Fullspectra with AI](${SITE}/ai/): how to connect the MCP server
 - [Privacy](${SITE}/privacy/)

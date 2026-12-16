@@ -8,7 +8,7 @@ const { items } = Astro.props;
     <span class="mono lbl">COMING SOON</span>
     {items.map((x, i) => <Fragment>{i > 0 && <span aria-hidden="true"> · </span>}<a href={x.url}>{x.name}</a></Fragment>)}
     <span class="sep" aria-hidden="true">—</span>
-    <a href="/suggest/" class="sug">know a tool that belongs there?</a>
+    <a href="/suggest/" class="sug">know something that belongs there?</a>
   </p>
 )}
 <style>

@@ -2,18 +2,18 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import { WEB3FORMS_KEY } from '../config';
-const intro = 'Made something for music, or found something more people should play with? Send it: plugins and instruments, DAWs and environments that work differently, music games, web experiences, toys, code and models. We’re looking for tools with an idea behind them: new ways to play, write, shape or hear sound.';
+const intro = 'Made something for music, or found something more people should play with? Plugins, instruments, DAWs, environments, music games, web experiences, toys, code, models: send it our way. We’re after things with an idea behind them: new ways to play, write, shape or hear sound.';
 ---
-<Base kitPopup={false} title="Suggest a tool" description={intro}>
-  <PageHead title="Suggest a tool" intro={intro} />
+<Base kitPopup={false} title="Send us something" description={intro}>
+  <PageHead title="Send us something" intro={intro} />
   <form class="suggest" action={WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : undefined} method="post" data-suggest>
     {WEB3FORMS_KEY && <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />}
-    <input type="hidden" name="subject" value="Fullspectra: new tool suggestion" />
+    <input type="hidden" name="subject" value="Fullspectra: new suggestion" />
     <input type="hidden" name="from_name" value="Fullspectra suggest form" />
-    <p class="fine">Not what we’re after: generic online utilities (converters, cutters, tuners, “AI” wrappers that do one stock job), sample packs, presets or cracked software. We only list tools we can link to at the developer or an official store.</p>
+    <p class="fine">Not what we’re after: generic online utilities (converters, cutters, tuners, “AI” wrappers that do one stock job), sample packs, presets or cracked software. We only list what we can link to at the developer or an official store.</p>
     <label>
       <span class="sec">Link</span>
-      <input type="url" name="url" required placeholder="https://developer.com/the-tool" />
+      <input type="url" name="url" required placeholder="https://developer.com/the-thing" />
     </label>
     <label>
       <span class="sec">What makes it different <span class="opt-l">optional</span></span>
