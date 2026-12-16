@@ -15,8 +15,8 @@ difficulty: advanced
 difficulty_reason: "Pads and sequences are quick to start, but it's a full 128-track production environment with its own workflow to learn."
 first_release: "2024-07"
 first_release_confidence: medium
-last_update: "2026-10"
-last_update_note: "MPC 3.10.1 (Gearnews, Oct 2026), the release that brought MPC 3 Desktop out of beta"
+last_update: "2026-12"
+last_update_note: "MPC 3.11 (Akai release notes): pitch to MIDI, drum kits made from a loop, Euclidean generator; also for the desktop app"
 added: 2026-12-08
 differentiators:
   - text: "The same MPC 3 software that runs on Akai's standalone MPC hardware, on Mac and Windows."
@@ -85,10 +85,10 @@ mentions:
     date: "2026-06"
     note: "Update news for version 3.9."
   - outlet: "Gearnews"
-    title: "AKAI MPC 3.10.1 Update: Make Your Own MPC Plugins!"
+    title: "AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More"
     url: https://www.gearnews.com/akai-mpc-3-synth/
-    date: "2026-10"
-    note: "Covers 3.10.1, which takes MPC 3 Desktop out of beta and adds AAX."
+    date: "2026-12"
+    note: "Running page on the MPC 3 updates, now led by 3.11; also covers the plugin developer kit that came with 3.10.1."
   - outlet: "Bedroom Producers Blog"
     title: "MPC 3 Beats upgrades Akai's FREE beat-making DAW to 16 tracks"
     url: https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/

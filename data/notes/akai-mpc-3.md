@@ -29,3 +29,4 @@ For data/listings/akai-mpc-3.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) splice-beatmaker: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `cong-burn-strokes`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 scout: MPC 3.11 released; `last_update` set from Akai's own release notes PDF (https://cdn.inmusicbrands.com/Software/SM11PD26AMB/MPC%203.11%20Release%20Notes.pdf), which says the desktop app is updated too. The Gearnews mention is one rolling article: title, date and note updated (it dates 3.10.1 to 13 November 2026, not October).

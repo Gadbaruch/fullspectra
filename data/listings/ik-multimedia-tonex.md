@@ -18,13 +18,13 @@ difficulty: intermediate
 difficulty_reason: "Playing presets and Tone Models is quick; capturing your own gear needs reamping, mics and interface routing."
 first_release: "2022-09"
 first_release_confidence: high
-last_update: "2026"
-last_update_note: "TONEX 2.2 released 23 Oct 2026 (Sonicstate); KVR lists 2.3.0 (date not shown)"
+last_update: "2026-11"
+last_update_note: "TONEX 2.3: first Parametric Tone Models, which capture how the knobs respond"
 added: 2026-12-08
 tags: [emulation, ai]
 differentiators:
   - text: "Captures your own amp, pedal or cabinet: the Modeler plays test signals through the gear and trains a neural-network Tone Model from the recording."
-  - text: "A Tone Model is a snapshot of one setting of the gear, adjusted with gain and EQ, rather than a model of the whole circuit."
+  - text: "A standard Tone Model is a snapshot of one setting of the gear, adjusted with gain and EQ; newer Parametric Tone Models also capture how the gear responds when its knobs are turned."
   - text: "Built-in access to ToneNET, where users share Tone Models and presets; the free edition downloads them without limit."
   - text: "The same Tone Models and rigs load on IK's TONEX pedals and TONEX Board, to play without a computer."
 peers_checked: 2026-12-15
@@ -97,11 +97,11 @@ mentions:
     title: "IK Multimedia TONEX review"
     url: https://www.guitarworld.com/reviews/ik-multimedia-tonex-review
     note: "Review."
-  - outlet: "Sound On Sound"
-    title: "IK Multimedia launch Tonex 2.0 beta"
-    url: https://www.soundonsound.com/news/ik-multimedia-launch-tonex-20-beta
-    date: "2026-08"
-    note: "News: the redesigned TONEX 2 Player."
+  - outlet: "MusicRadar"
+    title: "IK Multimedia teams up with Ibanez to bring you five vintage Tube Screamers in one Tonex plugin – and it’s got something for Dumble fans too"
+    url: https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection
+    date: "2026-12"
+    note: "News on two paid add-on collections, and on parametric models that follow the gear's knobs."
 community:
   places:
     - type: ToneNET

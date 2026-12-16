@@ -1697,15 +1697,15 @@
   {
    "name": "Tyrell Pro",
    "developer": "u-he",
-   "url": "",
-   "why": "announced 2026-12-03; list once released (developer listed: Tyrell N6)",
+   "url": "https://u-he.com/products/plug-ins/tyrellpro/",
+   "why": "public beta since Dec 2026 (v0.9.0 for macOS, Windows, Linux): on sale at €49 intro, €79 regular; free beta licence that expires in 2027 (official page read 16 Dec); developer listed: TyrellN6",
    "sources": [
-    "https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/"
+    "https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/",
+    "https://www.gearnews.com/u-he-tyrell-pro-synth/"
    ],
    "score": 5,
    "status": "queued",
-   "added": "2026-12-08",
-   "reason": "rechecked 14 Dec 2026: announced, not released yet"
+   "added": "2026-12-08"
   },
   {
    "name": "JD-800",
@@ -12730,6 +12730,123 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15"
+  },
+  {
+   "name": "RedSynth Pad",
+   "developer": "Seth Egger",
+   "url": "https://apps.apple.com/us/app/redsynth-pad/id6834988862",
+   "why": "first release 15 Dec 2026: turns photos into playable synths, iPhone, iPad and Mac, AUv3, $9.99; developer site redthoroughbred.github.io/redsynth",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "DAWless",
+   "developer": "Numerical Audio (Kai Aras)",
+   "url": "https://numericalaudio.com/dawless",
+   "why": "first release 10 Dec 2026: iPad clip launcher with a sequencer per clip, AUv3 host, nine instruments; $12.99 launch price, $24.99 regular per Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/dawless-brings-a-clip-based-performance-environment-to-the-ipad/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "MANUS: Laser Harp & Theremin",
+   "developer": "Karan Oroumchi",
+   "url": "https://apps.apple.com/us/app/manus-laser-harp-theremin/id6835828388",
+   "why": "first release 11 Dec 2026: camera hand-tracking laser harp, free, iPhone, iPad and Mac. The developer site (manus.karano.me) blocks our crawler: use the App Store page and press only",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/manus-turns-your-hands-into-a-laser-harp-on-iphone-ipad-and-mac/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "Cartridge",
+   "developer": "Keepsake",
+   "url": "https://keepsakeplugins.com/",
+   "why": "first release covered by Synthtopia 15 Dec 2026: four-voice glitch drum synth for macOS, VST3 and AU, $19",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "SONARIQ JW-2",
+   "developer": "SOUNDSAAR / Sonariq",
+   "url": "https://play.google.com/store/apps/details?id=com.sonariq.jw2",
+   "why": "Android synth (virtual analog, wavetable, granular, formant choir), free with a one-time PRO unlock; v1.1.1 covered by Synthtopia 15 Dec 2026; first release date and the maker name to check",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/sonariq-jw-2-combines-four-synth-engines-with-a-real-time-formant-choir/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "DevOcean Player",
+   "developer": "Ocean Swift",
+   "url": "",
+   "why": "free player (standalone, VST3, AU) that runs the new Tyrian Temple and the free Jingle Jazmine; the instruments need it, so only the player can be listed. Official page to find: oceanswift.net timed out on 16 Dec",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/15/ocean-swift-releases-tyrian-temple-and-free-jingle-jazmine-instruments/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "Konstrukt",
+   "developer": "Numerical Audio (Kai Aras)",
+   "url": "https://apps.apple.com/us/app/konstrukt/id6779712751",
+   "why": "patchable instrument and AUv3 for iPad and iPhone, first release Aug 2026, $14.99; same maker as DAWless, from the App Store",
+   "sources": [
+    "https://apps.apple.com/us/app/konstrukt/id6779712751"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "VOLT Synth",
+   "developer": "Numerical Audio (Kai Aras)",
+   "url": "https://apps.apple.com/us/app/volt-synth/id1185984394",
+   "why": "virtual analog synth with MPE, updated Dec 2026, $19.99; same maker as DAWless, from the App Store",
+   "sources": [
+    "https://apps.apple.com/us/app/volt-synth/id1185984394"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
+  },
+  {
+   "name": "RE-1 Tape Machine",
+   "developer": "Numerical Audio (Kai Aras)",
+   "url": "https://apps.apple.com/us/app/re-1-tape-machine/id1407764053",
+   "why": "tape echo with player and looper, updated June 2026, $9.99; same maker as DAWless, from the App Store",
+   "sources": [
+    "https://apps.apple.com/us/app/re-1-tape-machine/id1407764053"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-16",
+   "new_maker": true
   }
  ]
 }

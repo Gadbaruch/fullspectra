@@ -66,6 +66,11 @@ mentions:
     url: https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/
     date: "2026-12"
     note: "Release news: Easy and Expert modes, reverb analysis, automated sweeps and data export; compared with OD Examer and Plugindoctor."
+  - outlet: "Synthtopia"
+    title: "Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory"
+    url: https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/
+    date: "2026-12"
+    note: "Release news that also covers the command-line interface for scripted measurements and comparing chains of up to six processors."
 community:
   places:
     - type: Forum
