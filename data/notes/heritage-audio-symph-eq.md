@@ -1,0 +1,18 @@
+# SYMPH EQ: curator notes
+
+For data/listings/heritage-audio-symph-eq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Two more Heritage Audio videos on the product page and YouTube may show the hardware, so they are left out.
+- Gearnews covered the hardware in 2021, not the plug-in; not cited.
+- The interface is a thin strip, so its image is very wide.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op found nothing.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under effects/eq-filter from the product page: EQ plug-in
+- 2026-12-16 differentiators compared with the live listings in effects/eq-filter

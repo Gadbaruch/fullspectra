@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The SSL G Series channel strip, licensed from Solid State Logic."
   - text: "Adaptive-Q four-band EQ, compressor/limiter and expander/gate."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

@@ -16,3 +16,4 @@ For data/listings/air-music-technology-tape-double-track.md. Never shown on the 
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging with the other double-tracking tools: AIR describes it as a recreation of a classic double-tracking effect.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).

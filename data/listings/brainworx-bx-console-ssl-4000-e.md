@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "An SSL 4000 E channel strip approved by SSL, with filters, EQ, compressor, gate/expander and console drive."
   - text: "Tolerance Modeling gives each instance slightly different component values, like the channels of a real desk."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

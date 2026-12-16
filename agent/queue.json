@@ -5288,7 +5288,7 @@
   {
    "name": "Harvest",
    "developer": "Harvest Plugins",
-   "url": "",
+   "url": "https://harvestplugins.com/harvest/",
    "why": "Plugin Boutique catalogue (Studio Tools / Music Theory Tools); named by 3 outlet(s): Synthtopia, Gearnews, MusicRadar",
    "sources": [
     "https://www.musicradar.com/artists/shows-festivals/stills-and-young-reunite-at-harvest-moon-charity-festival",
@@ -5297,7 +5297,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "reason": "checked 16 Dec 2026: official page is https://harvestplugins.com/harvest/; VST2/AU only, macOS up to 12, last update 2021, price not shown on the page. Find the price before listing"
   },
   {
    "name": "ZENOLOGY PRO",
@@ -6592,8 +6593,9 @@
     "https://www.gearnews.com/vrac-beatsurfing-freeware-synths/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "beatsurfing-vrac-plus"
   },
   {
    "name": "Pianology",
@@ -6745,8 +6747,9 @@
     "https://www.soundonsound.com/news/heritage-audio-release-symph-eq-plug"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "heritage-audio-symph-eq"
   },
   {
    "name": "Equalizers",
@@ -6815,7 +6818,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "reason": "checked 16 Dec 2026: mntra.io refuses our requests (403)"
   },
   {
    "name": "SSL 4K G",
@@ -6827,8 +6831,9 @@
     "https://www.gearnews.com/ssl-4k-g-channel-strip-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "ssl-4k-g"
   },
   {
    "name": "dime[ms]",
@@ -6840,8 +6845,9 @@
     "https://www.musicradar.com/music-tech/no-complicated-signal-routing-no-phase-issues-no-stress-time-off-audios-dime-ms-makes-mid-side-easy"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "time-off-audio-dime-ms"
   },
   {
    "name": "STEREOVAULT",
@@ -6896,7 +6902,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-09"
+   "added": "2026-12-09",
+   "reason": "checked 16 Dec 2026: fskaudio.com timed out"
   },
   {
    "name": "Lovely Composer",
@@ -10651,9 +10658,10 @@
     "https://github.com/tiagolr/ripplerx"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tiagolr-ripplerx"
   },
   {
    "name": "FILT-R",
@@ -12798,9 +12806,10 @@
     "https://www.synthtopia.com/content/2026/12/15/sonariq-jw-2-combines-four-synth-engines-with-a-real-time-formant-choir/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sonariq-jw-2"
   },
   {
    "name": "DevOcean Player",

@@ -31,3 +31,4 @@ For data/listings/arturia-pre-trida.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (filterkasten, earware); still hold, `vs` updated (Claude).
 - 2026-12-13 audit (taxonomy): moved from effects/eq-filter to the new effects/channel-strips shelf; differentiators re-checked against the new shelf (Claude).
 - 2026-12-15 differentiators read against new tools in this category (harrison-bass-flow); still true.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `ssl-4k-g`: still hold; `peers_checked` updated (agent loop).

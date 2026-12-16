@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A free, fixed-layout cut of Zebra2."
   - text: "Two wavetable oscillators with a spectral filter."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: cold
     why: "Two wavetable oscillators with a spectral filter."

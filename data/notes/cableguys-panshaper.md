@@ -17,3 +17,4 @@ For data/listings/cableguys-panshaper.md. Never shown on the site.
 - 2026-12-14 price confirmed from Cableguys' store data ($29 / €29), no longer assumed from € (agent loop)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `eva-instruments-nearizer-fx`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against Upsizer FX and Virtual Stage FX: still true (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).

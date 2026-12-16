@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The 2007 synth that became dubstep's default bass machine."
   - text: "Stepped Performers for rhythmic modulation."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: aggressive
     why: "The wobble-bass and growl synth of 2000s dubstep and EDM."

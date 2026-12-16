@@ -22,7 +22,7 @@ differentiators:
   - text: Unlike the other plug-ins in this category, it runs on Linux as well as macOS and Windows, and comes as a CLAP plug-in.
   - text: A lo-fi resampler lowers its internal sample rate and bit depth, next to a 'Vintage AK4I Cycle' time-stretch mode for drum loops.
   - text: Loads Battery 4 kits and REX (rx2) loop files, and slices loops onto pads with BPM detection.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: lo-fi
     why: "Built-in lo-fi effects change the internal sample rate and bit depth, and TAL pitches it as a 'lo-fi resampler'."

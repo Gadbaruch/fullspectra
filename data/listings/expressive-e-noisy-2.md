@@ -23,7 +23,7 @@ differentiators:
   - text: "Excites acoustic and analogue resonator models with noise, oscillators, FM or wavetables, two layers at once."
   - text: "Made for MPE: pressure, slide and per-note bends shape each voice, with mappings for Expressive E's Touché."
   - text: "Ships with separate preset banks for MPE controllers and ordinary MIDI keyboards."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: evolving
     why: "Resonators ring and change as you press and move."

@@ -25,7 +25,7 @@ keywords:
     why: "Modelled objects respond to where they're struck and how they're connected, like real ones."
   - k: evolving
     why: "Nonlinear collisions give pitch glides and swells that change as notes ring."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 differentiators:
   - text: "Three model types in one: up to four connected strings, two strings on a plate, or two driven plates linked by nonlinear springs or rattles."
   - text: "The Driven Plates model is excited by a polyphonic saw or sine or a multi-strike hit rather than a pluck."

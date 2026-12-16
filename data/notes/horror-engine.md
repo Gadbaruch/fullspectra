@@ -11,3 +11,4 @@ For data/listings/horror-engine.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Physical modelling: modelled horror instruments.
 - 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).

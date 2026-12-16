@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A re-modelled SSL 4000 E channel with both the 02 'Brown' and the 'Black' EQ."
   - text: "Adds a new mic preamp saturation for more colour."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

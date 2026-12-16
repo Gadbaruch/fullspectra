@@ -15,3 +15,4 @@ For data/listings/audial-synth.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Wavetable: the developer calls it a fork of "the Vital wavetable synthesizer"; GPL source and licence checked on GitHub. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-15 differentiators re-checked against OPUS 55: still true.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `sonariq-jw-2`: still hold; `peers_checked` updated (agent loop).

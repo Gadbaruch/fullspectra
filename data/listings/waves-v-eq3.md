@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Combines characteristics of the Neve 1066 and 1073 modules in one EQ."
   - text: "Quick, broad console EQ moves."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

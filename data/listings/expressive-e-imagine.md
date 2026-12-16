@@ -23,7 +23,7 @@ differentiators:
   - text: "Hundreds of modelled layers, each shaped with a few visual macros instead of raw model parameters."
   - text: "Drawable MSEG envelopes modulate any parameter, with dozens of presets and tempo sync."
   - text: "An expressive effects module with 11 modulation effects, plus delay, reverb, tilt EQ and a compressor-limiter."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: experimental
     why: "Acoustic-sounding timbres that no real instrument makes."

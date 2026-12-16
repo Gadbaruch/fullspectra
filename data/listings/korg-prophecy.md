@@ -24,7 +24,7 @@ differentiators:
   - text: "Brass, reed and plucked-string models sit beside analog-style, VPM, cross/ring/sync and comb-filtered noise oscillators."
   - text: "Each oscillator can pass through a CLIP or RESO wave shaper blended with the dry signal, plus amp feedback."
   - text: "Built on a solo synth: Mono mode is kept, with polyphony, unison with detune and spread, and an arpeggiator added."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Sold as a revival of the 1990s physical-modelling sound."

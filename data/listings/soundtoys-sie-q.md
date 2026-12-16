@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the Siemens W295b, a 1960s German broadcast EQ, with a Drive control for its saturation."
   - text: "Three bands for quick tone moves, not surgical work."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

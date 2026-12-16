@@ -23,7 +23,7 @@ differentiators:
   - text: "Semi-modular: granulator, resonator, body and LFO modules are connected with patch cords on screen."
   - text: "Two-dimensional body models give wide, spatial sounds, pitched by Madrona for deep environments and filmic spaces."
   - text: "One $129 licence covers macOS and Windows; the free download runs as a demo with saving disabled."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: experimental
     why: "Madrona says it was designed to apply physical-modelling realism to abstract sounds as well as real instruments."

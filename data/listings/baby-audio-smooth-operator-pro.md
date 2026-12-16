@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Set a target curve with EQ nodes, and it cuts mud, masking and harsh resonances only when and where they build up."
   - text: "Works across the whole spectrum at once, or per band for surgical fixes."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: transparent
     why: "Removes resonances only when and where they occur."

@@ -23,7 +23,7 @@ differentiators:
   - text: "The free Basic edition is the whole synth (three wavetable oscillators, a sampler, all effects); paid tiers add presets, wavetables and skins."
   - text: "Type a phrase and it becomes a wavetable, or drop in audio to make one."
   - text: "Runs on Linux and as a standalone app as well as a plugin."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: evolving
     why: "Spectral and phase warping, LFOs and stereo modulation keep sounds moving."

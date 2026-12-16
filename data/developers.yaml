@@ -6475,3 +6475,39 @@ keepsake:
   about: "Gabriel Gutierrez's plug-ins, inspired by the early internet and weird electronic music."
   checked: false
   source: https://keepsakeplugins.com/
+
+time-off-audio:
+  name: time off audio
+  site: https://timeoff.audio/
+  kind: indie
+  based: Montreal and Toronto, Canada
+  size: small
+  about: "Two former McGill students' plug-ins that split a sound and let you load your own effects on each part."
+  checked: false
+  source: https://timeoff.audio/about
+
+beatsurfing:
+  name: BEATSURFING
+  site: https://beatsurfing.com/
+  kind: indie
+  based: Belgium
+  about: "Makes drum, bass and sound-generating plug-ins and the BEATSURFING iPad app."
+  checked: false
+  source: https://beatsurfing.com/
+
+tiagolr:
+  name: TiagoLr
+  site: https://github.com/tiagolr
+  kind: open-source
+  about: "Developer of free, open-source synths and effects, first as scripts for REAPER and then as plug-ins."
+  checked: false
+  source: https://github.com/tiagolr/ripplerx
+
+sonariq:
+  name: Sonariq
+  site: https://play.google.com/store/apps/details?id=com.sonariq.jw2
+  kind: indie
+  based: Poland
+  about: "Makes the JW-2 synth for Android."
+  checked: false
+  source: https://play.google.com/store/apps/details?id=com.sonariq.jw2

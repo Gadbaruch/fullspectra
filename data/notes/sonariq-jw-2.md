@@ -1,0 +1,20 @@
+# JW-2: curator notes
+
+For data/listings/sonariq-jw-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release date: a closed beta was advertised in autumn 2026 and Synthtopia covered version 1.1.1 in December; the exact date was not found.
+- Maker name: Sonariq on Google Play, SOUNDSAAR in Synthtopia and on YouTube.
+- The store does not say which in-app purchase costs $7.49, so it may not be the PRO unlock.
+- Screenshots may predate version 1.3.0.
+- The minimum Android version was not shown. The app has only just over 100 downloads, so reality confidence is medium.
+- Used by: not searched (released this month).
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/synths/wavetable from the Google Play: wavetable and granular synthesizer; analog-style is the alternative
+- 2026-12-16 differentiators compared with the live listings in instruments/synths/wavetable

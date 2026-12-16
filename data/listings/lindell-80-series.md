@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Models British console modules from a hand-wired vintage desk: preamp/EQs, a diode-bridge compressor/limiter and a line amp."
   - text: "Several modules sold together rather than a single channel strip."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

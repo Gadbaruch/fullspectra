@@ -1,0 +1,18 @@
+# dime[ms]: curator notes
+
+For data/listings/time-off-audio-dime-ms.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker's page shows no price without a script, so $29 comes from press and Plugin Boutique search results.
+- Also fits Workstations › Plugin hosts; filed by its job (Plugin Boutique: Stereo Width).
+- AAX plug-ins cannot be loaded inside it (maker: an Avid limitation).
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op found nothing.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under effects/stereo-imaging from the product page: mid-side processor
+- 2026-12-16 differentiators compared with the live listings in effects/stereo-imaging

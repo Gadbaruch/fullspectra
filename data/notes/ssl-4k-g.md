@@ -1,0 +1,19 @@
+# SSL 4K G: curator notes
+
+For data/listings/ssl-4k-g.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Both used-by sources are SSL's own artist stories, not independent press.
+- Minimum macOS and Windows versions: the user guide only says currently supported systems.
+- The user guide shows version 1.0.11; its release date was not found.
+- MusicTech's launch news refused our request (403), so it is not cited. Production Expert blocks our crawler.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and SSL; the two claims were read on SSL's site.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under effects/channel-strips from the product page: channel strip plug-in
+- 2026-12-16 differentiators compared with the live listings in effects/channel-strips

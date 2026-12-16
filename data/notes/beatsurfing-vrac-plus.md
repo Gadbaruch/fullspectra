@@ -1,0 +1,19 @@
+# VRAC+: curator notes
+
+For data/listings/beatsurfing-vrac-plus.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: July 2026 from the date of a Synth Anatomy article seen in search results (the site refused our request).
+- The $149 price was seen in Plugin Boutique search results; the maker's page showed euros only.
+- The free VRAC is not listed separately.
+- Rekkerd blocks our crawler; not cited.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op found nothing.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/drums-percussion/drum-samplers from the user guide: sample-based drum machine
+- 2026-12-16 differentiators compared with the live listings in instruments/drums-percussion/drum-samplers

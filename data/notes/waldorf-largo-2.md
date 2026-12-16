@@ -15,3 +15,4 @@ For data/listings/waldorf-largo-2.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-dreamsynth`, `korg-modwave-native`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against Audial Synth: still true.
 - 2026-12-15 differentiators re-checked against OPUS 55: still true.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `sonariq-jw-2`: still hold; `peers_checked` updated (agent loop).

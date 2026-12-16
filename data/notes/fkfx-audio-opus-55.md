@@ -14,3 +14,4 @@ For data/listings/fkfx-audio-opus-55.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Synths › Wavetable: the feature list has "Advanced Wavetable Interpolation", wavetable import and 2048-point wavetables. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): no session credits found.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `sonariq-jw-2`: still hold; `peers_checked` updated (agent loop).

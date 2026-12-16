@@ -22,7 +22,7 @@ differentiators:
   - text: "The only synth in this category made for Apple Vision Pro: sounds appear as comets orbiting in your room or in an immersive galaxy."
   - text: "Played with eye-and-pinch gestures, a floating keyboard, a step sequencer or a MIDI/MPE controller, and MIDI out drives other instruments."
   - text: "Built on Moog's Anisotropic Synth Engine from the Animoog apps, which moves through timbres on X, Y and Z axes."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: immersive
     why: "Built for Vision Pro: comets of sound orbit around you in your room or a full immersive space."

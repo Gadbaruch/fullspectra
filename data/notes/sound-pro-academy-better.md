@@ -15,3 +15,4 @@ For data/listings/sound-pro-academy-better.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: the page describes 40 bands that rebalance the track as it plays and compares it with fixing a mix with an EQ. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.
 - 2026-12-15 differentiators checked against the new TAL-Filter-2 (agent loop).
 - 2026-12-15 differentiators checked against the new Filter Ark (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-symph-eq`: still hold; `peers_checked` updated (agent loop).

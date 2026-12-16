@@ -13,3 +13,4 @@ For data/listings/mastering-the-mix-carbon-q.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under EQ & filter: the product page titles it "Connected EQ For Your Whole Mix".
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-symph-eq`: still hold; `peers_checked` updated (agent loop).

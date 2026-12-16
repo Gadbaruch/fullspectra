@@ -15,3 +15,4 @@ For data/listings/korg-modwave-native.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue; filed under wavetable: developer calls it a wavetable synthesizer.
 - 2026-12-15 differentiators re-checked against Audial Synth: still true.
 - 2026-12-15 differentiators re-checked against OPUS 55: still true.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `sonariq-jw-2`: still hold; `peers_checked` updated (agent loop).

@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models both the API 550A (three-band) and 550B (four-band) EQs."
   - text: "Proportional-Q curves."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

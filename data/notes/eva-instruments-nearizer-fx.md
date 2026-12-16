@@ -23,3 +23,4 @@ For data/listings/eva-instruments-nearizer-fx.md. Never shown on the site.
 - 2026-12-14 filed under Stereo imaging & placement: EVA calls it "an audio proximity plugin" that makes sounds feel closer and more direct, keeping the room rather than removing it (so not restoration/de-reverb); it places a sound in depth, like Panagement 2's distance control on the same shelf.
 - 2026-12-14 differentiators written after reading all 25 live listings in effects/stereo-imaging (closest: auburn-sounds-panagement-2, lewitt-space-replicator, nathan-blair-halo-3d-pan). No peer's "the only…" claim is affected (only-upmixer, only-Ambisonics, only-Windows-only, few-free all still hold).
 - 2026-12-15 differentiators re-checked against Upsizer FX and Virtual Stage FX: still true (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).

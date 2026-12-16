@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Click Learn and it analyses the audio and offers five EQ profiles to choose from and adjust."
   - text: "Waves calls it the first cognitive EQ."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [ai]
 industry_use: "none found"
 risk_label: none

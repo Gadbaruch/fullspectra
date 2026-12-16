@@ -29,7 +29,7 @@ keywords:
     why: "One main knob."
   - k: real-time
     why: "Reacts to the sidechain as it plays."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 industry_use: none found
 risk_label: none
 reality_confidence: high
