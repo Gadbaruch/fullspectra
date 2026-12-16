@@ -46,7 +46,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/berlin-woodwinds
-images: []
+images:
+  - src: /images/tools/orchestral-tools-berlin-woodwinds/interface.webp
+    alt: "SINE player mixer with Berlin Woodwinds microphone faders"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=O-4FeeEWigY, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Berlin Woodwinds Walkthrough: Part 1 - Introduction & Overview"
     youtube_id: "O-4FeeEWigY"

@@ -47,7 +47,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/store/collections/beaufort
-images: []
+images:
+  - src: /images/tools/orchestral-tools-beaufort/interface.webp
+    alt: "SINE player with the Beaufort brass library in its Library view"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=Xy-eSqzckRw, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Beaufort: Official walkthrough"
     youtube_id: "Xy-eSqzckRw"

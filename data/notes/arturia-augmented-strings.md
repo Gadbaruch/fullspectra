@@ -39,3 +39,4 @@ For data/listings/arturia-augmented-strings.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `roland-zenology-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
+- 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)

@@ -7,7 +7,7 @@ developer_note: "US maker of affordable emulations of classic synths and the Vol
 category: instruments/synths/analog-style
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows · standalone and plugin · VST2 also offered"
-formats: [VST3, AU, AAX, CLAP, Standalone]
+formats: [VST3, AU, AAX, Standalone]
 price_usd: 49
 price_model: paid
 price_note: "$49 list on Cherry Audio's site ($33 on sale in Dec 2026) · demo available"

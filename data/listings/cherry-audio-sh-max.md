@@ -6,8 +6,8 @@ developer: Cherry Audio
 developer_note: "US maker of affordable emulations of classic synths and the Voltage Modular system"
 category: instruments/synths/analog-style
 platforms: [macOS, Windows]
-platforms_note: "macOS and Windows · standalone and plugin · VST2 also offered"
-formats: [VST3, AU, AAX, CLAP, Standalone]
+platforms_note: "macOS 10.13+ (Intel and Apple Silicon) · Windows 7+ · 64-bit only · VST2 also offered"
+formats: [VST3, AU, AAX, Standalone]
 price_usd: 59
 price_model: paid
 price_note: "$59 list on Cherry Audio's site ($33 on sale in Dec 2026) · demo available"
@@ -21,7 +21,7 @@ added: 2026-12-09
 differentiators:
   - text: "Combines three 1970s Roland monosynths (SH-5, SH-7 and SH-3A) into one instrument."
   - text: "Five sound sources, two filters and mono, duo, unison or 16-voice poly modes."
-  - text: "A four-channel step sequencer and built-in effects."
+  - text: "Each of the three signal paths has its own effects chain, plus a global one, with 20 effects to fill them."
 keywords:
   - k: vintage
     why: "1970s Roland monosynth sound."
@@ -44,7 +44,7 @@ links:
     url: https://cherryaudio.com/products/sh-max-synthesizer
 images:
   - src: /images/tools/cherry-audio-sh-max/interface.webp
-    alt: "SH-MAX interface: a grey Roland-style slider panel above a keyboard, with a joystick and bender on the left"
+    alt: "SH-MAX interface: a grey panel of sliders and knobs above a keyboard, with vibrato and bender controls on the left"
     source: "Image: Cherry Audio"
     permission: "official site, https://cherryaudio.com/products/sh-max-synthesizer, downloaded 2026-12-09"
 demos:

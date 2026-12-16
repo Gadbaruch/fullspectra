@@ -45,7 +45,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/berlin-percussion
-images: []
+images:
+  - src: /images/tools/orchestral-tools-berlin-percussion/interface.webp
+    alt: "SINE player with Berlin Percussion timpani loaded: articulation list, keyswitches and keyboard"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=ZHPeMNk7uis, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Berlin Percussion Walkthrough: Part 1 - Drums"
     youtube_id: "OVnXrXY6V_s"

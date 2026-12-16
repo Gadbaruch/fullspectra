@@ -5,6 +5,7 @@ slug: granulera
 developer: caiojmini
 category: instruments/sample-based/granular
 platforms: [Windows, macOS]
+platforms_note: "macOS: VST, VST3, AU · Windows: VST, VST3 · needs Csound installed"
 formats: [VST3, AU]
 price_usd: 0
 price_model: donation
@@ -13,14 +14,14 @@ difficulty: intermediate
 difficulty_reason: "Three granular oscillators with randomisation."
 first_release: "2020-10"
 first_release_confidence: low
-last_update: "2020-10"
-last_update_note: "Available on itch.io in Dec 2026"
+last_update: "2021-09"
+last_update_note: "V2, 18 Sep 2021 (itch.io development log)"
 added: 2026-12-09
 peers_checked: 2026-12-15
 differentiators:
   - text: "A three-oscillator granular synth for random, unpredictable textures."
   - text: "Grain windowing, randomisation and modulation per oscillator."
-  - text: "Built in Csound."
+  - text: "Runs on Csound, which you install first; the installers come with the download."
 keywords:
   - k: chaotic
     why: "Random textures."

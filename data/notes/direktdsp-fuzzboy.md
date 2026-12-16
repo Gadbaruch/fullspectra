@@ -6,7 +6,6 @@ For data/listings/direktdsp-fuzzboy.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- Formats not detailed on the page; VST3/AU assumed.
 - Release month estimated from itch.io upload order (no date shown on the page).
 - No demo video found.
 
@@ -20,3 +19,4 @@ For data/listings/direktdsp-fuzzboy.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-fusion-transformer`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.
+- 2026-12-16 audit: VST3 (Windows, macOS) and AU (macOS) confirmed on the itch.io page (agent loop).

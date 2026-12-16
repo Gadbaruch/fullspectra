@@ -10,7 +10,6 @@ none
 - iOS: the old App Store page (id1435691909) returns 404 in every region checked, and the App Store search API is refused by the proxy, so the new iPad version (reported by Rekkerd and the demo videos) has no store link. Left out of `platforms` as instructed; add iOS and AUv3 when the App Store link is found.
 - CLAP and Linux listed by one retailer only; not added.
 - First release: 2018 (Audio Plugin Deals "Plugin of the Week", October 2018, via search). Medium confidence.
-- Images: none (official site not readable).
 - Used by: none sourced.
 
 ## History
@@ -27,3 +26,4 @@ none
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-chordjam: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `sugar-bytes-nest`, `pitch-innovations-fluid-pitch`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
+- 2026-12-16 audit: image added from the official playthrough video (agent loop).

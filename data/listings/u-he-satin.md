@@ -20,6 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A tape construction kit: set the good (saturation, compression) and the bad (hiss, flutter) qualities yourself."
   - text: "Delay and flanger modes use the virtual tape heads."
+  - text: "Compander models of five noise-reduction systems can decode old encoded cassettes, or be misused as an effect."
   - text: "Runs on Linux as well as macOS and Windows, which few plugins in this category do."
 peers_checked: 2026-12-15
 keywords:

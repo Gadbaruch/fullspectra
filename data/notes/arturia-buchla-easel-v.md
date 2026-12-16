@@ -30,3 +30,4 @@ For data/listings/arturia-buchla-easel-v.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `sugar-bytes-factory`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 checked against new shelf peers (nextepochs-audio-sovrana): differentiators still hold, no change.
 - 2026-12-15 differentiator reworded during a peer check: MAP is also a West Coast-style synth.
+- 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)

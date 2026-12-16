@@ -5,7 +5,7 @@ slug: izotope-tonal-balance-control-3
 developer: iZotope
 category: utilities/metering-analysis
 platforms: [macOS, Windows]
-platforms_note: "macOS 14.7+ · Windows 10+ · plugin plus a standalone desktop app"
+platforms_note: "macOS 14.8+ · Windows 10+ · plugin plus a standalone desktop app"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 129
 price_model: paid
@@ -41,7 +41,16 @@ url: https://www.izotope.com/en/products/tonal-balance-control-3
 links:
   - label: Developer
     url: https://www.izotope.com/en/products/tonal-balance-control-3
-demos: []
+images:
+  - src: /images/tools/izotope-tonal-balance-control-3/interface.webp
+    alt: "Tonal Balance Control 3: target list, tonal balance curve and the dynamic EQ band panel"
+    source: "Image: iZotope"
+    permission: "official product page, https://izotope.com/products/tonal-balance-control, cropped to the plug-in window, downloaded 2026-12-16"
+demos:
+  - title: "Introducing Tonal Balance Control 3, all-in-one referencing for every mix and master | iZotope"
+    youtube_id: "6wMqkGeX46A"
+    source: "iZotope, Inc. (YouTube)"
+    official: true
 mentions:
   - outlet: "Sound On Sound"
     title: "Tonal Balance Control 3 from iZotope"

@@ -6,7 +6,6 @@ For data/listings/orchestral-tools-berlin-brass.md. Never shown on the site.
 - none
 
 ## Missing / to check
-- Images: none. The product page shows only photos of players and artwork, no player interface (same gap as Berlin Woodwinds).
 - Price: euro price read on orchestraltools.com; US price not seen.
 - Teldex in-situ recording is shared with Berlin Woodwinds, so not used as a differentiator; the woodwinds listing's Teldex differentiator was left as is (it says the libraries match, not that only one was recorded there).
 - SINE edition release date and the Additional Instruments contents not read.
@@ -18,3 +17,4 @@ For data/listings/orchestral-tools-berlin-brass.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).

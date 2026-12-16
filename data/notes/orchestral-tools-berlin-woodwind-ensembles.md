@@ -18,3 +18,4 @@ For data/listings/orchestral-tools-berlin-woodwind-ensembles.md. Never shown on 
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).

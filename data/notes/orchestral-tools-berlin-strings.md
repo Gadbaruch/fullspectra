@@ -6,7 +6,6 @@ For data/listings/orchestral-tools-berlin-strings.md. Never shown on the site.
 - none
 
 ## Missing / to check
-- Images: none. The product page shows only studio and player photos and artwork, no SINE interface (same gap as the other Orchestral Tools listings).
 - Release and update dates: SOS review (Aug 2014) and a YouTube upload age; SINE edition date not read.
 - Price: euro price read on the page; US price not seen.
 - SOS review details from search results; not read in full.
@@ -18,3 +17,4 @@ For data/listings/orchestral-tools-berlin-strings.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).

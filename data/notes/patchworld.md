@@ -9,10 +9,10 @@ For data/listings/patchworld.md. Never shown on the site.
 ## Missing / to check (open after approval)
 - Desktop mode: which OS?
 - Exact Steam Early Access date and current version.
-- Demo videos (official + independent).
 - PatchWorld Wiki: store pages mention it; find its URL.
-- Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
 - Images: three Steam store screenshots; the PatchXR press kit could replace them.
+- Used by: Martin Delaney made the album "Lost It Found It" entirely in PatchWorld (MusicRadar), but it is out on PatchXR's own label and the article is by Delaney, so it is not counted as independent industry use.
+- Reddit not searched (blocked to our search tool).
 
 ## History
 - 2026-12-06 draft created by agent from a request by Gad
@@ -32,3 +32,4 @@ For data/listings/patchworld.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against Patchyard: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Atoma, BA-Connect (agent loop).
+- 2026-12-16 audit: backfilled to v14 (agent loop). v2/v10 searches run: music press and artist use (Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack, Synthtopia, CDM). Four demos added, each checked with YouTube oEmbed. Reddit could not be searched from this session. Category confirmed (v11); v12 does not apply.

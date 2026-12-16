@@ -6,7 +6,6 @@ For data/listings/orchestral-tools-berlin-percussion.md. Never shown on the site
 - none
 
 ## Missing / to check
-- Images: no interface image on the product page (only cover artwork, a header video poster and a stage photo); no press-kit image checked. Recheck the press resources page for a SINE screenshot.
 - Kontakt edition: it is Kontakt-only, but the listing is for the SINE edition, which runs in Orchestral Tools' free player as a normal plug-in and standalone. Same pattern as Spitfire libraries in the Spitfire plug-in; flag if Gad treats free-player libraries as single-host add-ons.
 - first_release: KVR news of the pre-order dated 8 Oct 2015 (search result, not read). SINE launch date not found.
 - Walkthrough Part 2 not found in search.
@@ -17,3 +16,4 @@ For data/listings/orchestral-tools-berlin-percussion.md. Never shown on the site
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
+- 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).

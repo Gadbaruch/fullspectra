@@ -41,3 +41,4 @@ For data/listings/arturia-bus-force.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
+- 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)

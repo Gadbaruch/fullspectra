@@ -1,27 +1,6 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-16",
  "checked": 150,
- "total": 1678,
- "items": [
-  {
-   "url": "https://www.audinate.com/dante-virtual-soundcard",
-   "checked": "2026-12-12",
-   "status": 200,
-   "final": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/",
-   "slugs": [
-    "audinate-dante-virtual-soundcard"
-   ],
-   "fails": 0
-  },
-  {
-   "url": "https://deflemask.itch.io/windows",
-   "checked": "2026-12-13",
-   "status": 200,
-   "final": "https://pareidolabs.itch.io/windows-deflemask",
-   "slugs": [
-    "deflemask"
-   ],
-   "fails": 0
-  }
- ]
+ "total": 1956,
+ "items": []
 }

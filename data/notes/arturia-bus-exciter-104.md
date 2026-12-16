@@ -35,3 +35,4 @@ For data/listings/arturia-bus-exciter-104.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against BETTER: still true (agent loop).
 - 2026-12-15 differentiators checked against the new TAL-Filter-2 (agent loop).
 - 2026-12-15 differentiators checked against the new Filter Ark (agent loop).
+- 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)

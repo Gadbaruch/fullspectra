@@ -1,5 +1,5 @@
 ---
-schema_version: 1
+schema_version: 14
 name: PatchWorld
 slug: patchworld
 developer: PatchXR
@@ -69,7 +69,23 @@ images:
     alt: "PatchWorld stage with sequencer modules"
     source: "Image: PatchXR"
     permission: "official Steam store page, https://store.steampowered.com/app/2235310/PatchWorld/ (screenshot 4), downloaded 2026-12-07"
-demos: []
+demos:
+  - title: "FINALLY! A DAW for VR! Patchworld Process for Demo-making and BEYOND!"
+    youtube_id: "GsKu5OAd0Vg"
+    source: "PatchWorld (YouTube)"
+    official: true
+  - title: "How To build a 4 Channel stereo Mixer in VR with Patchworld on the Meta Quest."
+    youtube_id: "6wN9SU2L49Q"
+    source: "PatchWorld (YouTube)"
+    official: true
+  - title: "Live XR music show! Quest Pro"
+    youtube_id: "8Qjd0Ogv3xQ"
+    source: "PatchWorld (YouTube)"
+    official: true
+  - title: "Making Music In The Strangest Way Possible With PatchWorld - Make Music Worlds In The Meta Quest Pro"
+    youtube_id: "_iW0QmhubRM"
+    source: "vrgamerdude (YouTube)"
+    official: false
 mentions:
   - outlet: CDM
     title: PatchWorld shows power of multiplayer VR music, integrates with Ableton Live

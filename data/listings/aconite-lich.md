@@ -6,21 +6,20 @@ developer: AconiteMusic
 developer_note: "Independent plugin developer"
 category: instruments/synths/analog-style
 platforms: [Windows, macOS]
-platforms_note: "Windows, macOS"
 formats: [VST3, AU]
 price_usd: 0
 price_model: donation
 price_note: "Free download on itch.io (name your own price)"
 difficulty: beginner
-difficulty_reason: "One oscillator, ADSR and six effect knobs."
+difficulty_reason: "One oscillator, an envelope, six effects and 20 presets."
 first_release: "2026-11"
 first_release_confidence: low
 last_update: "2026-11"
-last_update_note: "Available on itch.io in Dec 2026"
+last_update_note: "Version 1.0.0 is the file on itch.io (read 16 Dec 2026; no date shown)"
 added: 2026-12-09
 differentiators:
   - text: "A single-oscillator pad synth for dungeon synth, fantasy and ambient music."
-  - text: "Six effects: weight, space, drift, texture, corrode and warble."
+  - text: "Its Texture knob thickens the single oscillator in steps: a detuned pair, then an octave above, then one below."
   - text: "All controls can be assigned to MIDI CC."
 keywords:
   - k: dark

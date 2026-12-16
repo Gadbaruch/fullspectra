@@ -6,7 +6,6 @@ For data/listings/gforce-oberheim-ob-x.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- Standalone format assumed from GForce's other Oberheim plugins; confirm on the specs.
 - Flying Lotus quote is a developer testimonial; the film is not named. Confirm with a second source.
 - Latest version and date not found.
 
@@ -40,3 +39,4 @@ For data/listings/gforce-oberheim-ob-x.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-16 audit: Standalone confirmed in the product page's system requirements (agent loop).

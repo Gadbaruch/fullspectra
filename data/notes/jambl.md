@@ -9,12 +9,12 @@ For data/listings/jambl.md. Never shown on the site.
 ## Missing / to check (open after approval)
 - **Pricing:** show the weekly subscription clearly on the listing (it drew complaints in user reviews). Done via price_note.
 - **Publisher:** credit Jambl GmbH or Gismart Limited?
-- Android: confirm the current Google Play link, then add it to stores.
 - Audio export options (stems/WAV?) beyond video sharing.
-- Demo videos.
 - Community: is there a private or invite-only Discord or user group? Gad would know.
-- Social sweep (YouTube, Instagram, TikTok, Reddit) and the targeted publication search haven't been run yet (schema v2 steps 3–5).
 - Images: one App Store screenshot cropped to the app screen; the press kit could add more.
+- Discord: the Instagram profile mentions beat battles on a Discord server, but no current invite was found on the developer site, so none is listed.
+- Reddit not searched (blocked to our search tool).
+- The Kyle Jezwinski video appears to be sponsored.
 
 ## History
 - 2026-12-06 draft created by agent from a request by Gad
@@ -36,3 +36,4 @@ For data/listings/jambl.md. Never shown on the site.
 - 2026-12-10 audit: re-verified against jambl.app, the US App Store and Google Play; last update 2026-07 → 2026-11 (iOS v2.56.7, 26 Nov 2026); added the Google Play link the developer site uses; App Store still Free with in-app purchases, subscription prices unchanged (Claude)
 - 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against DaCapo: still true (agent loop).
+- 2026-12-16 audit: backfilled to v14 (agent loop). v2/v10 searches run: music press (Sound On Sound, MusicRadar, MusicTech, CDM, Synthtopia, Gearnews, Bonedo, Amazona) and artist use: nothing about Jambl found. Four demos added, each checked with YouTube oEmbed. Reddit could not be searched from this session. Category confirmed (v11); v12 does not apply. Prices checked on the US App Store: unchanged.

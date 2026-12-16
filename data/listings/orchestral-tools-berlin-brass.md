@@ -46,7 +46,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/berlin-brass
-images: []
+images:
+  - src: /images/tools/orchestral-tools-berlin-brass/interface.webp
+    alt: "SINE player with Berlin Brass horns loaded: articulation list, keyswitches and keyboard"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=QNU_EzRs0EE, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Berlin Brass Walkthrough: Part 1 - Introduction & Overview"
     youtube_id: "ZnhXukulu6c"

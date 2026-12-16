@@ -44,7 +44,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/berlin-woodwind-ensembles
-images: []
+images:
+  - src: /images/tools/orchestral-tools-berlin-woodwind-ensembles/interface.webp
+    alt: "SINE player library view with Berlin Woodwind Ensembles loaded"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=7RteOELGPhs, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Berlin Woodwind Ensembles | Official Walkthrough"
     youtube_id: "7RteOELGPhs"

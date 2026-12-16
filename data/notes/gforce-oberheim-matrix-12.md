@@ -7,7 +7,6 @@ For data/listings/gforce-oberheim-matrix-12.md. Never shown on the site.
 
 ## Missing / to check
 - USD list price not found; $119.99 assumed from GForce's other Oberheim plugins at the same euro price. Check.
-- Standalone format assumed; confirm on the specs.
 - Reviews not yet published (launched Nov 2026).
 
 ## History
@@ -41,3 +40,4 @@ For data/listings/gforce-oberheim-matrix-12.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Oberheim OB-EZ (agent loop).
+- 2026-12-16 audit: Standalone confirmed in the product page's system requirements (agent loop).

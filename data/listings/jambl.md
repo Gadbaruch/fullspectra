@@ -1,5 +1,5 @@
 ---
-schema_version: 1
+schema_version: 14
 name: Jambl
 slug: jambl
 developer: Jambl GmbH
@@ -55,7 +55,23 @@ images:
     alt: "Jambl's play screen with drum, bass, chords and melody pads"
     source: "Image: Jambl"
     permission: "official App Store page, https://apps.apple.com/app/id1125826534 (5th iPhone screenshot), downloaded 2026-12-07; cropped to the phone screen"
-demos: []
+demos:
+  - title: "30 second to make a jambl - JAMBL pro tip #1"
+    youtube_id: "HfYqHyLdOlk"
+    source: "Jambl (YouTube)"
+    official: true
+  - title: "How to make a trap beat in Jambl | Tutorial | Lesson 1"
+    youtube_id: "3OTX3cGsJRY"
+    source: "Jambl (YouTube)"
+    official: true
+  - title: "iPhone Jambl App - Make music and beats easy - How does it sound?"
+    youtube_id: "7GOaM0AB5wY"
+    source: "SoundForMore MusicTech Tutorials (YouTube)"
+    official: false
+  - title: "HAVE FUN & MAKE MUSIC on your phone with JAMBL"
+    youtube_id: "5NMPyu6zKEs"
+    source: "Kyle Jezwinski (YouTube)"
+    official: false
 mentions:
   - outlet: homeandsmart.de
     title: Jambl app feature

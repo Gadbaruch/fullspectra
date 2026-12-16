@@ -55,3 +55,4 @@ For data/listings/arturia-acid-v.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)

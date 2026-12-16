@@ -42,7 +42,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://audiomodern.com/
-images: []
+images:
+  - src: /images/tools/audiomodern-riffer/interface.webp
+    alt: "Riffer 4 running on a tablet: note grid, transport and keyboard"
+    source: "Image: Audiomodern"
+    permission: "frame from the official Audiomodern video, https://www.youtube.com/watch?v=7w4YF0YmadU, downloaded 2026-12-16"
 demos:
   - title: "RIFFER 4 by Audiomodern | Playthrough"
     youtube_id: "7w4YF0YmadU"

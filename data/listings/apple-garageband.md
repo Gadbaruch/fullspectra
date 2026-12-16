@@ -6,7 +6,7 @@ developer: Apple
 developer_note: "Cupertino; free with every Mac, iPhone and iPad"
 category: workstations/full-daws
 platforms: [macOS, iOS]
-platforms_note: "Mac (v10.4.15, Nov 2026) and a separate iPhone/iPad app (v2.3.20, Oct 2026) · hosts Audio Unit plug-ins on Mac and AUv3 on iOS · projects open in Logic Pro"
+platforms_note: "Mac (v10.4.15, Nov 2026, needs macOS 15.6+) and a separate iPhone/iPad app (v2.3.20, Oct 2026, needs iOS 27+) · hosts Audio Unit plug-ins on Mac and AUv3 on iOS · projects open in Logic Pro"
 formats: [Standalone]
 price_usd: 0
 price_eur: 0

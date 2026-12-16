@@ -7,7 +7,6 @@ For data/listings/gforce-oberheim-ob-1.md. Never shown on the site.
 
 ## Missing / to check
 - CDM also reviewed it (cdm.link/oberheim-ob-1-review); headline not read, so not added.
-- Standalone format assumed from GForce's other Oberheim plugins; confirm on the specs.
 - Platform requirements and latest version not found on the product page.
 
 ## History
@@ -40,3 +39,4 @@ For data/listings/gforce-oberheim-ob-1.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new TAL-NoiseMaker (agent loop).
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-16 audit: Standalone confirmed in the product page's system requirements (agent loop).

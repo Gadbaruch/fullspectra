@@ -47,7 +47,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/store/collections/berlin-strings
-images: []
+images:
+  - src: /images/tools/orchestral-tools-berlin-strings/interface.webp
+    alt: "SINE player with Berlin Strings violins loaded: articulation list and keyboard"
+    source: "Image: Orchestral Tools"
+    permission: "frame from the official Orchestral Tools video, https://www.youtube.com/watch?v=LVgwNBGVEXE, cropped to the player window, downloaded 2026-12-16"
 demos:
   - title: "Berlin Strings: Walkthrough"
     youtube_id: "LVgwNBGVEXE"

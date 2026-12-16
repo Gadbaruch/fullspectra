@@ -6,7 +6,6 @@ For data/listings/orchestral-tools-beaufort.md. Never shown on the site.
 - none
 
 ## Missing / to check
-- Images: none. The product page shows only photos of the players and artwork, no SINE interface (same gap as Berlin Brass and Berlin Woodwinds).
 - Price: €499 read on orchestraltools.com; VAT wording conflicts between the page and launch coverage; no US price seen.
 - Player credits on the product page (James Fountain, Richard Watkins and others) are performers on the recordings, not "used by".
 - SOS and Rekkerd titles come from search results; the pages were not read in full.
@@ -19,3 +18,4 @@ For data/listings/orchestral-tools-beaufort.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).
