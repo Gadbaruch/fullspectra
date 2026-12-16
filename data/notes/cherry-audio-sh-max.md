@@ -24,3 +24,4 @@ For data/listings/cherry-audio-sh-max.md. Never shown on the site.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
 - 2026-12-16 critic: CLAP removed (Cherry Audio's page lists AU, VST, VST3, AAX and standalone); OS minimums added; generic differentiator replaced with the per-path effects chains; image alt corrected (agent loop).
 - 2026-12-16 audit: all 24 Cherry Audio listings checked for the same CLAP assumption; only Yellowjacket had it (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).

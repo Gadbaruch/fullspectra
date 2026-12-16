@@ -16,3 +16,4 @@ For data/listings/universal-audio-anthem.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: UA describes analog-modelled oscillators and filter inspired by classic mono synths.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).

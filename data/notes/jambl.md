@@ -37,3 +37,4 @@ For data/listings/jambl.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `mancing-dolecules-everyday-looper` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against DaCapo: still true (agent loop).
 - 2026-12-16 audit: backfilled to v14 (agent loop). v2/v10 searches run: music press (Sound On Sound, MusicRadar, MusicTech, CDM, Synthtopia, Gearnews, Bonedo, Amazona) and artist use: nothing about Jambl found. Four demos added, each checked with YouTube oEmbed. Reddit could not be searched from this session. Category confirmed (v11); v12 does not apply. Prices checked on the US App Store: unchanged.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `numerical-audio-dawless`: still hold; `peers_checked` updated (agent loop).

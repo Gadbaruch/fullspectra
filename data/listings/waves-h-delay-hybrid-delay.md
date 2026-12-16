@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "PCM42-style effects alongside slapback, ping-pong and synced delays."
   - text: "Analogue modelling and modulation."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: warm
     why: "Analogue-modelled character."

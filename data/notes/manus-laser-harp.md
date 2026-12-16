@@ -1,0 +1,18 @@
+# MANUS: Laser Harp & Theremin: curator notes
+
+For data/listings/manus-laser-harp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Shelf: filed under Musical toys next to Femur's Theremin. Its MIDI out, sequencer and looper make Instruments › Experimental the alternative.
+- The developer's site (manus.karano.me) blocks our crawler, so facts come only from the App Store page and Synthtopia. That is also why Visit developer opens the App Store.
+- The App Store lists Apple Vision as a compatible device; not shown as a platform because no visionOS version is described.
+- Name: the store page now says "MANUS: Laser Harp & Theremin"; Synthtopia used the earlier "MANUS: Pinch the Light".
+- Used by: none found (released five days before listing). Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under toys/musical-toys from the App Store description: "An air synth for your hands", with scored play-along songs
+- 2026-12-16 differentiators compared with every live listing in Toys › Musical toys

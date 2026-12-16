@@ -24,3 +24,4 @@ For data/listings/cherry-audio-yellowjacket.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
 - 2026-12-16 audit: CLAP removed; Cherry Audio's page lists AU, VST, VST3, AAX and standalone (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).

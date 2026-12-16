@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The software version of Arturia's own MiniBrute hardware synth."
   - text: "Polyphony and effects added for raw basses and leads."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: aggressive
     why: "Arturia calls it a ferocious softsynth."

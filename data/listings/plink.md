@@ -34,7 +34,7 @@ differentiators:
   - text: "Each player gets a random two-word name and a stream of coloured dots; rooms are shared with strangers online, or made private for friends."
   - text: "There is no chat, recording, export or MIDI: players talk only through the music, and a jam lasts only while it is played."
   - text: "Online since 2011 and released as a Chrome Experiment, built on the browser's Web Audio API."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 industry_use: none found
 risk_label: none
 reality_confidence: high

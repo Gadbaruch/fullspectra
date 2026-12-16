@@ -1,0 +1,17 @@
+# DAWless: curator notes
+
+For data/listings/numerical-audio-dawless.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Shelf: the maker calls it a clip launcher and plug-in host; Live & looping chosen over Plugin hosts and Grooveboxes because launching clips is what it leads with.
+- Price: $24.99 is the regular price on the developer's site; the App Store showed the $12.99 launch price on 16 Dec 2026. Euro price not checked.
+- Community: the developer's site links only an X account; no Discord or forum found there.
+- Used by: none found (released six days before listing). Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under workstations/live-looping from the product page: "A clip launcher for your plug-ins and gear"
+- 2026-12-16 differentiators compared with every live listing in Workstations › Live & looping

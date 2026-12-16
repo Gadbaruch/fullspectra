@@ -15,3 +15,4 @@ For data/listings/femur-omni.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Toys › Musical toys: the developer describes it as an app "for anyone to play and listen to how different musical scales sound", made for exploring and learning rather than producing tracks (same shelf as Femur's Theremin). Differentiators checked against all 41 musical-toys listings (scale-based peers: PixelSynth, aQWERTYon, Bandimal, ToneMatrix). Facts from femurdesign.com/omni (page and live app), femurdesign.com, GitHub lukephills/omni (README, commits, MIT licence) and YouTube oEmbed. Images: official portfolio image from femurdesign.com, plus our own screenshot of the web app.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `manus-laser-harp`: still hold; `peers_checked` updated (agent loop).

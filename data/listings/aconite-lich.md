@@ -28,7 +28,7 @@ keywords:
     why: "Dreamy textures."
   - k: minimal
     why: "Few controls."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 industry_use: none found
 risk_label: none
 reality_confidence: high

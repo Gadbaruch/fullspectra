@@ -2,6 +2,7 @@
 schema_version: 14
 slug: "giada"
 added: 2026-12-15
+peers_checked: 2026-12-16
 tags: ["open-source"]
 industry_use: "none found"
 risk_label: "none"

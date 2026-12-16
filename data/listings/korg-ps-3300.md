@@ -23,7 +23,7 @@ differentiators:
   - text: "KORG's own model of the 1977 PS-3300: three layered synth units with a voice for every key."
   - text: "Semi-modular patch panel with three-band resonators that make vocal and string tones."
   - text: "Choice of the PS-3300 filter or an MS-20 filter, plus a modelled PS-3100/3200 ensemble and 31 effect types."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Models a rare 1977 polysynth."

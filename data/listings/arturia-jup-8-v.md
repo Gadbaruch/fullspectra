@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Roland Jupiter-8, the early-1980s flagship polysynth."
   - text: "Pads, arps and brass, with added modulation and effects."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: lush
     why: "Large pads and polysynth chords."

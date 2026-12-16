@@ -36,7 +36,7 @@ differentiators:
   - text: "You steer the sound by placing seeds that physics forces and strange attractors move through a latent space, instead of turning synth parameters."
   - text: "Loads your own trained neural models as well as the 7 or 12 included ones."
   - text: "Every sound can be recalled exactly from a single seed number."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 industry_use: none found
 risk_label: none
 reality_confidence: medium

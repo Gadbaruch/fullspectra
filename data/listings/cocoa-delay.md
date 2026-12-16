@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2017-12"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [open-source]
 differentiators:
   - text: "A warm delay with time drift for wow and flutter."

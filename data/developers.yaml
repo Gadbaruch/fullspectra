@@ -6439,3 +6439,38 @@ random-voltage:
   about: "Johan Boberg's software synthesizers, starting with one based on the Buchla 700."
   checked: false
   source: https://randomvoltage.com/boberg-700/
+
+seth-egger:
+  name: Seth Egger
+  site: https://redthoroughbred.github.io/redsynth/
+  kind: indie
+  based: Walton, Kentucky, USA
+  size: solo
+  about: "Musician and painter who makes RedSynth Pad and other apps for Apple devices."
+  checked: false
+  source: https://redthoroughbred.github.io/redsynth/press.html
+
+numerical-audio:
+  name: Numerical Audio
+  site: https://numericalaudio.com/
+  kind: indie
+  size: solo
+  about: "Kai Aras's one-person studio for iOS music apps, including DAWless, Konstrukt and the KB-1 Keyboard Suite."
+  checked: false
+  source: https://numericalaudio.com/dawless/press/
+
+karan-oroumchi:
+  name: Karan Oroumchi
+  site: https://apps.apple.com/us/developer/karan-oroumchi/id1732272394
+  kind: indie
+  about: "Makes MANUS and Offbeat for Apple devices."
+  checked: false
+  source: https://apps.apple.com/us/developer/karan-oroumchi/id1732272394
+
+keepsake:
+  name: Keepsake
+  site: https://keepsakeplugins.com/
+  kind: indie
+  about: "Gabriel Gutierrez's plug-ins, inspired by the early internet and weird electronic music."
+  checked: false
+  source: https://keepsakeplugins.com/

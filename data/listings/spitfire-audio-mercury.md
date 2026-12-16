@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Fourteen one-of-a-kind acoustic sculptures by instrument designer Chas Smith."
   - text: "600+ textures and pads."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: experimental
     why: "Hand-built acoustic sculptures."

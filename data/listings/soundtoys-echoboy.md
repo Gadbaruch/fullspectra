@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "30 echo styles modelled on tape, oil cans and BBD pedals, plus a Style Editor for your own."
   - text: "Groove, Feel and Accent push echoes ahead of or behind the beat."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: staple
 risk_label: none

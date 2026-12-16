@@ -1,0 +1,18 @@
+# TAPEoPLEX: curator notes
+
+For data/listings/heritage-audio-tapeoplex.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Which Echoplex: the maker gives only a serial number; Barry Rudolph's review says EP-4. Left out of the listing text as unconfirmed.
+- Artists named on the product page (Van Halen, Brian May, Jimmy Page, Neil Young) used the hardware, not this plug-in, so they are not listed under used by.
+- The manual's activation section names another plug-in (HA 240); taken as a copy error.
+- Barry Rudolph's review shows no date.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack and Production Expert found nothing. Equipboard blocks our crawler. Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under effects/delay from the product page: "tape delay plugin"
+- 2026-12-16 differentiators compared with every live listing in Effects › Delay

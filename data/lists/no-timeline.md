@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "No left-to-right arrangement. Type it, patch it or loop it, and change it while it plays."
 how_picked: "Each one replaces the timeline with something else: a pattern you write as code, a canvas you patch, or a grid that loops. Most are free and open source, and some run in a browser tab."
-updated: 2026-12-15
+updated: 2026-12-16
 sections:
   - heading: Type it
     picks:
@@ -30,8 +30,8 @@ sections:
         why: "Wire synths, sequencers, effects and your own plugins on one canvas, then switch patches or glide between four scenes without cutting the sound."
   - heading: Loop it
     picks:
-      - tool: patterning-3
-        why: "Drum tracks are rings on a circle, each with its own length, so patterns drift into polymeters instead of sitting on 16 steps."
+      - tool: numerical-audio-dawless
+        why: "An iPad clip launcher built with no timeline on purpose: launch clips and scenes over a mixer, and every clip is its own sequencer."
       - tool: drambo
         why: "A modular groovebox: each track is a rack of modules driven by a step sequencer with parameter locks and a clip launcher."
       - tool: loopy-pro

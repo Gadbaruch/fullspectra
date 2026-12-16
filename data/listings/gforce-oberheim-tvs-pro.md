@@ -21,7 +21,7 @@ differentiators:
   - text: "Officially licensed recreation of the 1975 Oberheim Two Voice: two modelled SEMs with the multimode filter, played duophonically."
   - text: "Adds a third VCO per SEM (also usable as an LFO), velocity and aftertouch the hardware never had."
   - text: "Dual 16-step sequencer, phaser, delay and reverb; SEM patches move between TVS Pro, SEM and OB-E."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Model of a 1975 Oberheim synth."

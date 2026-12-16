@@ -1,0 +1,18 @@
+# RedSynth Pad: curator notes
+
+For data/listings/redsynth-pad.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Shelf: the maker calls it a synthesizer; filed under Experimental because the sound comes from a picture (as with MetaSynth and Virtual ANS 3). Synths is the alternative.
+- Demos: the maker's films are on the product page; no YouTube video found on 16 Dec 2026.
+- Audio Unit: the maker has checked it only in GarageBand and Logic Pro on the Mac; other hosts, and hosts on iPhone and iPad, are untested by them.
+- Community: no Discord, forum or social account on the developer's site; support is by email.
+- Used by: none found (released the day before listing). Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/experimental from the press kit: "a synthesizer that takes its sound from a photo"
+- 2026-12-16 differentiators compared with every live listing in Instruments › Experimental

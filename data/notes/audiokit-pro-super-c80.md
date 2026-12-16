@@ -13,3 +13,4 @@ For data/listings/audiokit-pro-super-c80.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Synths › Analog-style: "Epic analog synth", "inspired by the Yamaha CS-80" (product page).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).

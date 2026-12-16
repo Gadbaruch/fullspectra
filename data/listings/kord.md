@@ -23,7 +23,7 @@ differentiators:
   - text: "A multi-touch chord instrument for songwriting, performance and ear training."
   - text: "Chords laid out as coloured tiles by scale degree."
   - text: "Uses the open-source subpoly web synth."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: playful
     why: "Tap chords."

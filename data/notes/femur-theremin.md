@@ -21,3 +21,4 @@ For data/listings/femur-theremin.md. Never shown on the site.
 
 ## History
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad asked for 30–50). Filed under Toys › Musical toys: developer describes it as "a multi-touch Web Audio synthesiser" and the App Store copy invites you to "experiment"; the free web version can't record or take MIDI. Differentiators checked against all 38 musical-toys listings; no other theremin-style toy there, but no "only" claim made. Facts from femurdesign.com/theremin (page, meta, JS bundle), femurdesign.com, the US App Store page, Gizmodo, Dangerous Minds, Audiofanzine, Laughing Squid, Boing Boing and YouTube oEmbed.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `manus-laser-harp`: still hold; `peers_checked` updated (agent loop).

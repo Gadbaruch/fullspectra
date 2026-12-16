@@ -30,7 +30,7 @@ keywords:
 differentiators:
   - text: "A shared canvas in the browser for jamming live with friends."
   - text: "Every instrument is open: tweak anyone's public canvas or rewrite its DSP."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: []
 industry_use: none found
 risk_label: none

@@ -28,3 +28,4 @@ For data/listings/spitfire-audio-artist-collaborations.md. Never shown on the si
 - 2026-12-09 differentiators re-checked against new shelf peer(s) jsm-digital-engineering-rippusion (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Islands forget themselves: still true.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `redsynth-pad`: still hold; `peers_checked` updated (agent loop).

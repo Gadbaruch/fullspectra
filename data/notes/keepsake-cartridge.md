@@ -1,0 +1,19 @@
+# Cartridge: curator notes
+
+For data/listings/keepsake-cartridge.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: earliest coverage found is The Beat Community, 1 Dec 2026; the maker's site gives no date. The manual's version example is 0.9.0, so check the current version number.
+- The site footer credits Gabriel Gutierrez; no about page read beyond that.
+- No trial version is mentioned on the site.
+- Not the same as DSGDNB's Cartridge or Yurt Rock's Cartridge.
+- Community: only the support email and a YouTube channel found.
+- Used by: none found (new release). Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/drums-percussion/drum-synths from the maker's description: "Glitch drum synth with four voices"
+- 2026-12-16 differentiators compared with every live listing in Drum synths

@@ -21,3 +21,4 @@ For data/listings/dvdrum.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peers (multiplayer-piano, pixelsynth): still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `dotpiano`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `aqwertyon`, `femur-theremin`, `touch-pianist`: still hold; `peers_checked` updated (Claude).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `manus-laser-harp`: still hold; `peers_checked` updated (agent loop).

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, CPU-light and maintained since 2005."
   - text: "One oscillator with an arpeggiator and 16-step sequencer."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "A straightforward virtual analogue design."

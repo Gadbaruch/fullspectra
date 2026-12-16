@@ -18,3 +18,4 @@ For data/listings/uvi-dual-delay-x.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Delay: UVI lists it under Effects and calls it "Intuitive Delay With A Spin", a dual-channel delay.
 - 2026-12-14 lead: Megatone testimonial moved from used_by to used_by_note (developer testimonials alone don't count, same call as DCO-106 and Jura).
 - 2026-12-15 differentiators checked against the new Integer (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-tapeoplex`: still hold; `peers_checked` updated (agent loop).

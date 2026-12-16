@@ -1,0 +1,17 @@
+# Tyrell Pro (beta): curator notes
+
+For data/listings/u-he-tyrell-pro.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price: u-he's site shows euros from Italy; the dollar figure assumes u-he's usual same-number pricing (confirmed only for Diva, Hive 2 and Zebra 3 via Sweetwater). Confirm from a US connection.
+- Beta: when the final version ships (SYNTH ANATOMY reports the first quarter of 2027), drop "(beta)" from the name, update the price note and rewrite the beta differentiator.
+- Bedroom Producers Blog also covered it but refused our request (403), so it isn't cited.
+- Used by: none found; not searched outlet by outlet (public beta, December 2026). Reddit could not be searched (blocked to our search tool).
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/synths/analog-style from the product page: "Modern Analogue Synthesizer"
+- 2026-12-16 differentiators compared with every live listing in Analog-style synths

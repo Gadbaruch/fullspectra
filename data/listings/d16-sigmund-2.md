@@ -21,7 +21,7 @@ differentiators:
   - text: "Four independent delay lines, each with its own filter, overdrive and feedback, arranged in nine routings."
   - text: "Four modulators that can move several delay parameters at once, from subtle chorus to wild throws."
   - text: "Wide delay range, so it also does chorus and flanging."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: detailed
     why: "Four lines, each fully editable."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Up to six taps inspired by tape echo."
   - text: "Per-tap panning and filtering for rhythmic delays."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: warm
     why: "Inspired by analogue tape echo."

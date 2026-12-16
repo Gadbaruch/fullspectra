@@ -21,3 +21,4 @@ For data/listings/softube-heartbeat.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Drums & percussion › Drum synths: Softube calls it a source for "drum machine sounds", with eight channels "mostly based on modeled analog synthesis" (product page); peers checked against all 28 drum-synth listings, no peer "the only…" claim affected.
 - 2026-12-15 differentiators re-checked against Rhythmica: still true (agent loop).
 - 2026-12-16 differentiators re-checked against Attack 3 and TR-727: still true (agent loop).
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `keepsake-cartridge`: still hold; `peers_checked` updated (agent loop).

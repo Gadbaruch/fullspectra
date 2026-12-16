@@ -12,3 +12,4 @@ For data/listings/roland-tr-727.md. Never shown on the site.
 
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under Drum synths, beside Roland's other TR models: ROM samples through circuit modelling, programmed on a drum machine panel.
+- 2026-12-16 differentiators re-checked against new shelf peer(s) `keepsake-cartridge`: still hold; `peers_checked` updated (agent loop).

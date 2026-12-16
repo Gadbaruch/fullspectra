@@ -1704,8 +1704,9 @@
     "https://www.gearnews.com/u-he-tyrell-pro-synth/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-08"
+   "status": "listed",
+   "added": "2026-12-08",
+   "slug": "u-he-tyrell-pro"
   },
   {
    "name": "JD-800",
@@ -6674,8 +6675,9 @@
     "https://www.soundonsound.com/news/heritage-audio-launch-tapeoplex-plug"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "heritage-audio-tapeoplex"
   },
   {
    "name": "Tape Double Track",
@@ -12740,9 +12742,10 @@
     "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "redsynth-pad"
   },
   {
    "name": "DAWless",
@@ -12753,9 +12756,10 @@
     "https://www.synthtopia.com/content/2026/12/15/dawless-brings-a-clip-based-performance-environment-to-the-ipad/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "numerical-audio-dawless"
   },
   {
    "name": "MANUS: Laser Harp & Theremin",
@@ -12766,9 +12770,10 @@
     "https://www.synthtopia.com/content/2026/12/15/manus-turns-your-hands-into-a-laser-harp-on-iphone-ipad-and-mac/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "manus-laser-harp"
   },
   {
    "name": "Cartridge",
@@ -12779,9 +12784,10 @@
     "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "keepsake-cartridge"
   },
   {
    "name": "SONARIQ JW-2",

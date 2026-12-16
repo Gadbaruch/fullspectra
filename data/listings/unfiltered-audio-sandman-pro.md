@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Freezes its buffer and turns it into loops and grains."
   - text: "Delay times up to 16 minutes."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
