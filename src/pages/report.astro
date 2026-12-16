@@ -33,7 +33,7 @@ const kinds = [
     </fieldset>
     <label>
       <span class="sec">Details</span>
-      <textarea name="details" rows="5" maxlength="2000" required placeholder="What’s wrong, and what it should say (a source link helps)."></textarea>
+      <textarea name="details" rows="5" maxlength="1700" required placeholder="What’s wrong, and what it should say (a source link helps)."></textarea>
     </label>
     <label>
       <span class="sec">Your email <span class="opt-l">optional, only to reply</span></span>
@@ -44,6 +44,7 @@ const kinds = [
       <button type="submit" class="rainbow" style="height:42px;padding:0 20px">Send report</button>
       <p role="status" aria-live="polite" class="msg"></p>
     </div>
+    <p class="legal">By sending, you accept our <a href="/terms/">user agreement</a>. How we treat your details: <a href="/privacy/">privacy policy</a>.</p>
   </form>
 </Base>
 <script>
@@ -55,10 +56,19 @@ const kinds = [
   const slug = q.get('tool');
   if (slug && /^[a-z0-9-]+$/.test(slug)) form.querySelector<HTMLInputElement>('[data-slug]')!.defaultValue = slug;
   if (slug && /^[a-z0-9-]+$/.test(slug)) page.defaultValue = `${q.get('name') ?? slug} — ${location.origin}/tools/${slug}/`;
+  // Privacy requests (linked from /privacy/): ?about=privacy prefills the subject.
+  if (q.get('about') === 'privacy') {
+    form.querySelector<HTMLInputElement>('input[value="other"]')!.defaultChecked = true;
+    page.defaultValue = 'Privacy: my personal data';
+  }
   postForm(form, {
     ok: 'Thanks! We got it and will look at it soon.',
     off: 'Reports open very soon. Thanks!',
     error: 'Something went wrong. Please try again in a minute.',
+  }, (d) => {
+    // The flag relay files page + reason + details, and has no email field: put the address in the details.
+    const email = (d.email ?? '').trim();
+    return email ? { ...d, details: `Reply to: ${email}\n\n${d.details ?? ''}` } : d;
   });
 </script>
 <style>
@@ -75,5 +85,7 @@ const kinds = [
   input::placeholder, textarea::placeholder { color: var(--text-3b); }
   .row-b { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
   .msg { margin: 0; font-size: 13px; color: var(--ut); }
+  .legal { margin: 0; font-size: 12.5px; color: var(--text-3b); }
+  .legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 </style>

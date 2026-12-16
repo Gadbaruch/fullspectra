@@ -49,7 +49,8 @@ ${tree}
 - [Send us something (suggest a listing)](${SITE}/suggest/)
 - [Report a problem](${SITE}/report/)
 - [Use Fullspectra with AI](${SITE}/ai/): how to connect the MCP server
-- [Privacy](${SITE}/privacy/)
+- [Privacy policy](${SITE}/privacy/)
+- [User agreement](${SITE}/terms/): quote us freely with a link to the page; ask before republishing the catalogue
 `;
   return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

@@ -29,6 +29,7 @@ const endpoint = FLAG_ENDPOINT && TURNSTILE_SITEKEY ? `${FLAG_ENDPOINT.replace(/
         <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
         <div class="add-ts" aria-live="polite"></div>
         <button type="submit" class="btn2 add-go">Send</button>
+        <p class="add-legal">By sending, you accept our <a href="/terms/">user agreement</a> and <a href="/privacy/">privacy policy</a>.</p>
         <p class="add-msg" role="status" aria-live="polite"></p>
       </form>
     </dialog>
@@ -155,6 +156,8 @@ const endpoint = FLAG_ENDPOINT && TURNSTILE_SITEKEY ? `${FLAG_ENDPOINT.replace(/
   .add-ts:empty { display: none; }
   .add-go { height: 42px; justify-content: center; font-size: 14px; }
   .add-go:disabled { opacity: .6; cursor: default; }
+  .add-legal { margin: 0; font-size: 12px; color: var(--text-3b); }
+  .add-legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .add-msg { margin: 0; min-height: 1.2em; font-size: 13px; color: var(--text-2b); }
   .add-msg:empty { display: none; }
   .add-msg.ok { color: var(--text); }

@@ -1,0 +1,58 @@
+---
+import '../styles/doc.css';
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+const updated = '16 December 2026';
+---
+<Base kitPopup={false} title="User agreement" description="The terms for using Fullspectra: what the guide is, what you can do with it, and what we can and can't promise.">
+  <PageHead title="User agreement" intro={`The terms for using Fullspectra, in plain words. By using the site, the data feed or the AI connector, you agree to them. Last updated ${updated}.`} />
+  <div class="doc">
+    <h2>The short version</h2>
+    <ul>
+      <li>Fullspectra is a guide, not a store. You buy and download from the developer or their official store.</li>
+      <li>We work hard to be right, but check the price and system requirements there before you pay.</li>
+      <li>Read, share, quote and link as much as you like. Don't copy the whole catalogue.</li>
+      <li>Money never changes what we say about a tool or how we order it.</li>
+    </ul>
+
+    <h2>What Fullspectra is</h2>
+    <p>Fullspectra is a free, curated guide to music software, run from Milan, Italy ("we"). We describe tools and link to their developers and official stores. We never host downloads and we don't sell the tools we list. When you buy, download or sign up for something, your agreement is with that developer or store, including licences, refunds and support.</p>
+
+    <h2>How accurate it is</h2>
+    <p>Listings and guides are researched and written with the help of AI, from public sources. Mistakes happen, and software changes. Prices, sales, formats and compatibility can be out of date, and euro prices are sometimes converted from dollars. The developer or store always has the final word. If you spot something wrong, <a href="/report/">tell us</a> and we'll fix it.</p>
+    <p>Keywords (Feels) describe what a tool sounds and feels like, never how good it is. Signed lists are opinions.</p>
+
+    <h2>How we make money</h2>
+    <p>Fullspectra may earn money from affiliate links (a commission if you buy after following a link, at no extra cost to you), sponsors and services for developers. Anything paid is labelled where you see it. Payment never changes what a listing says, the order of results, or which tools we recommend.</p>
+
+    <h2>Using our content</h2>
+    <p>Our texts, selection, categories, keywords, drawings, guides and the catalogue as a whole belong to us. You're welcome to:</p>
+    <ul>
+      <li>use the site, the <a href="/api/listings.json">data feed</a> and the <a href="/ai/">AI connector</a> for yourself, including inside your own music work;</li>
+      <li>quote or share parts of it, with a link to the Fullspectra page;</li>
+      <li>let AI assistants and search engines use it to answer people's questions, with a link back.</li>
+    </ul>
+    <p>Ask us first if you want to republish a large part of the catalogue, build a competing directory from it, or sell the data.</p>
+
+    <h2>Other people's work</h2>
+    <p>Product names, logos, images and videos belong to their owners. We show them to identify and describe the products, and credit images to whoever published them. Being listed doesn't mean a developer works with us or endorses us.</p>
+    <p>If something here is yours and you want it changed or taken down, use the <a href="/report/">report page</a>. We handle requests from developers and rights holders first.</p>
+
+    <h2>What you send us</h2>
+    <p>When you send a link, a correction, an idea or an interview answer, you let us use it for free to run and improve Fullspectra. It stays yours. Please send only what you have the right to share, nothing confidential, and no cracked software. We don't have to publish or list what we receive. Our <a href="/privacy/">privacy policy</a> explains how we treat your details.</p>
+
+    <h2>Fair use of the site</h2>
+    <p>Please don't break or overload the site, get around its spam protection, send spam or false reports, pretend to be someone else, or use it for anything illegal. We may block anyone who does.</p>
+
+    <h2>Our responsibility</h2>
+    <p>Fullspectra is free and provided as it is. We can't promise that it's always available, complete or free of mistakes, and we may change or stop any part of it. As far as the law allows, we aren't responsible for the software, sites and stores we link to, or for losses that come from relying on information here without checking it with the developer.</p>
+    <p>Nothing here limits our responsibility for intent or gross negligence, for death or injury, or for anything else the law doesn't let us exclude. Your rights as a consumer stay as they are.</p>
+
+    <h2>Law and changes</h2>
+    <p>Italian law applies. If you're a consumer, you also keep the protection of the law of the country where you live, and you can bring a case in the courts there. If one part of this agreement turns out not to be valid, the rest still stands.</p>
+    <p>We may update this agreement as Fullspectra grows. The date at the top shows the last change, and changes apply from then on.</p>
+
+    <h2>Contact</h2>
+    <p>Write to us through the <a href="/report/">report page</a>. Leave your email if you'd like an answer.</p>
+  </div>
+</Base>

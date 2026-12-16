@@ -9,7 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
   const lists = await getLists();
   const guides = [...(await getGuides()).keys()].map(learnHref);
   const paths = [
-    '/', '/free/', '/browser/', '/feels/', '/lists/', ...lists.map((l) => listHref(l.slug)), '/developers/', '/suggest/', '/report/', '/ai/', '/privacy/', '/kit/',
+    '/', '/free/', '/browser/', '/feels/', '/lists/', ...lists.map((l) => listHref(l.slug)), '/developers/', '/suggest/', '/report/', '/ai/', '/privacy/', '/terms/', '/kit/',
     ...categories.flatMap((c) => [href.category(c), ...c.shelves.flatMap((s) => [href.shelf(c, s), ...s.sub_shelves.map((x) => href.sub(c, s, x))])]),
     ...guides,
     ...all.map((e) => href.tool(e.data.slug)),

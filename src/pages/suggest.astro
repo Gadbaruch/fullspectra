@@ -28,6 +28,7 @@ const intro = 'Made something for music, or found something more people should p
       <button type="submit" class="rainbow" style="height:42px;padding:0 20px">Send suggestion</button>
       <p role="status" aria-live="polite" class="msg"></p>
     </div>
+    <p class="legal">By sending, you accept our <a href="/terms/">user agreement</a>. How we treat your details: <a href="/privacy/">privacy policy</a>.</p>
   </form>
 </Base>
 <script>
@@ -48,5 +49,7 @@ const intro = 'Made something for music, or found something more people should p
   .row-b { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
   .msg { margin: 0; font-size: 13px; color: var(--ut); }
   .fine { margin: 0; font-size: 13px; color: var(--text-3b); }
+  .legal { margin: 0; font-size: 12.5px; color: var(--text-3b); }
+  .legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 </style>

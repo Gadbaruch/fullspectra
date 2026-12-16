@@ -1,0 +1,8 @@
+/* Plain text pages: privacy, terms. */
+.doc { max-width: 720px; font-size: 15px; line-height: 1.65; color: var(--text-2b); }
+.doc h2 { margin: 30px 0 8px; font-size: 18px; font-weight: 400; color: var(--text); }
+.doc p, .doc ul { margin: 0 0 10px; }
+.doc ul { padding-left: 20px; }
+.doc li { margin: 4px 0; overflow-wrap: anywhere; }
+.doc strong { font-weight: 500; color: var(--text); }
+.doc code { font-family: var(--mono); font-size: 12.5px; }
