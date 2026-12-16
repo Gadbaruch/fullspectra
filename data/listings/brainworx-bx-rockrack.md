@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Eight guitar amps in one plugin, from Brainworx's amp-modelling work."
   - text: "Runs in any DAW, while many of Brainworx's single-amp models are UAD-only."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

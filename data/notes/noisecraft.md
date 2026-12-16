@@ -1,0 +1,18 @@
+# NoiseCraft: curator notes
+
+For data/listings/noisecraft.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the GitHub repo dates from May 2021; the maker's announcement is from 5 Dec 2021. The exact launch day was not found.
+- The README calls it a work in progress; bugs are to be expected.
+- Bonedo's date is taken from its 2021 image path, not a printed date.
+- Used by: no dedicated search was run for this free browser tool.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under workstations/modular-patching: the README calls it a "visual programming language and platform", inspired by Pure Data and Max
+- 2026-12-16 differentiators compared with the live listings in workstations/modular-patching

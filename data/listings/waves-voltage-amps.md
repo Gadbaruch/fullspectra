@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Seven newly designed guitar and bass amps rather than models of existing ones."
   - text: "Over 400 artist presets."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: gritty
     why: "Classic and modern amp drive."

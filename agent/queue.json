@@ -3167,10 +3167,10 @@
    "why": "fills instruments/real-instruments/percussion (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-08",
    "shelf": "instruments/real-instruments/percussion",
-   "reason": "rechecked 9 Dec 2026: EastWest page not found"
+   "slug": "eastwest-hollywood-fantasy-percussion"
   },
   {
    "name": "Bloom Drum Percussion",
@@ -3347,10 +3347,10 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "utilities/plugin-managers",
-   "reason": "rechecked 9 Dec 2026: not reached this round"
+   "slug": "studiorack"
   },
   {
    "name": "Audio Plugin Deactivator",
@@ -5252,8 +5252,9 @@
     "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "manifest-audio-sonification-tools"
   },
   {
    "name": "Lurssen Mastering Console",
@@ -6286,8 +6287,9 @@
     "https://www.soundonsound.com/news/eastwest-announce-lo-fi"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-09"
+   "status": "listed",
+   "added": "2026-12-09",
+   "slug": "eastwest-lo-fi"
   },
   {
    "name": "Iconica Sketch",
@@ -9125,7 +9127,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "reason": "checked 16 Dec 2026: christophek.de refuses our requests (403)"
   },
   {
    "name": "MPE Insight",
@@ -9384,8 +9387,9 @@
     "https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "listed",
+   "added": "2026-12-10",
+   "slug": "odeholm-audio-slam-amp"
   },
   {
    "name": "FlipCraft 2",
@@ -9501,7 +9505,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "reason": "checked 16 Dec 2026: thecrowhillcompany.com refuses our requests (403)"
   },
   {
    "name": "REmatrix",
@@ -10448,9 +10453,10 @@
     "https://github.com/robbert-vdh/yabridge"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "yabridge"
   },
   {
    "name": "NeuralNote",
@@ -10502,9 +10508,10 @@
     "https://github.com/maximecb/noisecraft"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noisecraft"
   },
   {
    "name": "ZynAddSubFX",

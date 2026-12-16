@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "Mac download of 1.4.0 dated 26 Oct 2026, Windows 17 Sep 2026 (server file dates)"
 added: 2026-12-10
+peers_checked: 2026-12-16
 keywords:
   - k: automatic
     why: "Select All downloads and installs every plugin on your account in one go, in the right folders."

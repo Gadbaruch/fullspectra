@@ -14,3 +14,4 @@ For data/listings/pasta-music-islands-forget-themselves.md. Never shown on the s
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Experimental: the developer sells it as a "midi instrument" and describes a generative open-world synthesizer. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `redsynth-pad`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against new tool in this category (`manifest-audio-sonification-tools`): no claim broken (agent loop).

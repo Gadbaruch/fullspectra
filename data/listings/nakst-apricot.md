@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2022-10"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 differentiators:
   - text: "Two main oscillators with supersaw-style unison, a sub oscillator and a sample layer."
   - text: "44 factory samples plus your own."

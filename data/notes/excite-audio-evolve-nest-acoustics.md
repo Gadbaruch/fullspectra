@@ -14,3 +14,4 @@ For data/listings/excite-audio-evolve-nest-acoustics.md. Never shown on the site
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Hybrid: Excite Audio describes field recordings combined with analogue synthesis.
+- 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).

@@ -1301,7 +1301,7 @@ robbert-van-der-helm-and-contributors:
   site: https://github.com/robbert-vdh/nih-plug
   kind: open-source
   size: solo
-  about: NIH-plug; Robbert also wrote yabridge. A community fork continues on Codeberg.
+  about: Makes NIH-plug, a Rust framework for plug-ins, and yabridge, which runs Windows plug-ins on Linux. A community fork of NIH-plug continues on Codeberg.
   checked: false
 
 rory-walsh-and-contributors:
@@ -6511,3 +6511,36 @@ sonariq:
   about: "Makes the JW-2 synth for Android."
   checked: false
   source: https://play.google.com/store/apps/details?id=com.sonariq.jw2
+
+studiorack:
+  name: StudioRack
+  site: https://studiorack.github.io/studiorack-site/
+  kind: open-source
+  about: Open-source project behind the StudioRack plugin manager and its templates for plugin developers; not related to StudioRack by Waves.
+  checked: false
+  source: https://github.com/studiorack/studiorack-app
+
+manifest-audio:
+  name: Manifest Audio
+  site: https://manifest.audio/
+  kind: indie
+  about: Noah Pred's company, which makes Max for Live devices and data-driven plug-ins.
+  checked: false
+  source: https://manifest.audio/sonification-bundle
+
+odeholm-audio:
+  name: Odeholm Audio
+  site: https://odeholm-audio.com/
+  kind: indie
+  about: Guitar, bass and drum tools for modern metal from producer Buster Odeholm (Humanity's Last Breath, Vildhjarta).
+  checked: false
+  source: https://odeholm-audio.com/products/slam-amp
+
+maxime-chevalier-boisvert:
+  name: Maxime Chevalier-Boisvert
+  site: https://pointersgonewild.com/
+  kind: open-source
+  size: solo
+  about: Programmer who makes NoiseCraft and, before it, the browser synth Zupiter.
+  checked: false
+  source: https://pointersgonewild.com/2021/12/05/noisecraft-a-browser-based-visual-programming-language-for-sound-music/

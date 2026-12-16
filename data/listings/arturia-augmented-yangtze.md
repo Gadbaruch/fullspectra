@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chinese instruments (dizi, xiao, yangqin, erhu, pipa, guqin) blended with synthesis and experimental processing."
   - text: "200 presets for cinematic and modern music."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: realistic
     why: "Recorded traditional Chinese instruments."

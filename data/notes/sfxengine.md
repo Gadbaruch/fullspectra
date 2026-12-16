@@ -16,3 +16,4 @@ For data/listings/sfxengine.md. Never shown on the site.
 - 2026-12-14 checked against new shelf peers (chiptone, jsfxr): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Islands forget themselves: still true.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `redsynth-pad`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against new tool in this category (`manifest-audio-sonification-tools`): no claim broken (agent loop).

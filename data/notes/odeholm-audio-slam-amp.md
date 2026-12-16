@@ -1,0 +1,18 @@
+# Slam Amp: curator notes
+
+For data/listings/odeholm-audio-slam-amp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The store shows a lower sale price next to the $129 list price; MusicRadar also gives $129.
+- The artists named on the product page made presets or gave feedback to the maker, so they are not listed as users.
+- No Discord or forum was found on the developer's site.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack; nothing found for a plug-in three months old.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under effects/amp-sims from the product page: an amp with pedals, pitch effects and cabinets
+- 2026-12-16 differentiators compared with the live listings in effects/amp-sims

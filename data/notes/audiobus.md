@@ -18,3 +18,4 @@ For data/listings/audiobus.md. Never shown on the site.
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Plugin hosts: the App Store calls it "the ultimate hub that connects your music apps", and it hosts AUv3 units like AUM, already on the shelf. Facts from audiob.us and the App Store page (read 2026-12-10), plus AudioKit's older-apps page for ownership.
 - 2026-12-10 differentiators re-checked against new shelf peers `audiogridder`, `rackliv-free` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
+- 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).

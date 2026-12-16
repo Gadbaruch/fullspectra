@@ -18,3 +18,4 @@ For data/listings/silicon-droid-hexen.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `ina-grm-atelier` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against Patchyard: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Atoma, BA-Connect (agent loop).
+- 2026-12-16 differentiators re-checked against new tool in this category (`noisecraft`): no claim broken (agent loop).

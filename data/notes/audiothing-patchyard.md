@@ -17,3 +17,4 @@ For data/listings/audiothing-patchyard.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: AudioThing calls it a "modular instrument and effects rack" and "modular playground".
 - 2026-12-15 differentiators checked against the new Atoma, BA-Connect (agent loop).
+- 2026-12-16 differentiators re-checked against new tool in this category (`noisecraft`): no claim broken (agent loop).

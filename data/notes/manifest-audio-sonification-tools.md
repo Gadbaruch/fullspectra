@@ -1,0 +1,19 @@
+# Sonification Tools 3: curator notes
+
+For data/listings/manifest-audio-sonification-tools.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Filed under Experimental because the bundle spans an instrument, a MIDI effect and an audio effect; MIDI tools or Spectral & granular would fit single parts of it.
+- first_release is the plug-in version (October 2026). The Max for Live devices it grew out of date from 2023.
+- The Data Map Live Extension and the Max for Live devices in the bundle only work in Ableton Live; the listing is for the plug-ins.
+- CDM's articles on earlier versions could not be opened, and Bedroom Producers Blog refused our request (403), so neither is cited.
+- Used by: the site carries quotes from Matthew Dear and Miriam Quick, about the maker's earlier devices, so they are not listed. No dedicated search was run.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/experimental: the site describes plug-ins that transform "any data into music"
+- 2026-12-16 differentiators compared with the live listings in instruments/experimental

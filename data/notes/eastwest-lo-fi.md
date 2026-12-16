@@ -1,0 +1,17 @@
+# LO-FI: curator notes
+
+For data/listings/eastwest-lo-fi.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: launched at a full price of $299 (Sound On Sound, 2025). Vintage King now shows $149 as the regular price, and MusicRadar printed $99 in August 2025. Check EastWest's own price when it can be read.
+- Some search results quote 138 GB of storage; both reviews say about 22 GB.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack; nothing found.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/hybrid: samples shaped by synth controls; Sound On Sound's review calls it "a hybrid instrument"
+- 2026-12-16 differentiators compared with the live listings in instruments/hybrid

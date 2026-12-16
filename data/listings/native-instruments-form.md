@@ -23,7 +23,7 @@ differentiators:
   - text: "Motion curves redraw how playback moves through the sample, from presets or a curve editor."
   - text: "Pitch and formant are set apart from playback speed, with an added additive oscillator, wave deformation and FM."
   - text: "Performance slots store parameter snapshots for any sample; Multi mode plays several across voices."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: evolving
     why: "Scanning playback keeps samples moving."

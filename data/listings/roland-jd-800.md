@@ -24,7 +24,7 @@ differentiators:
   - text: "Four layered tones per patch, each like a full synth with its own filter and amp envelopes."
   - text: "The two-stage effects section, with seven effects you can reorder by drag and drop."
   - text: "64 original factory presets plus 64 new ones, with more polyphony than the hardware."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: bright
     why: "Its sound is described as big, bright and spacious."

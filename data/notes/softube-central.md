@@ -17,3 +17,4 @@ For data/listings/softube-central.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Plugin managers: Softube calls it "the best way to install and activate your plug-ins". Facts from softube.com support pages and search results.
 - 2026-12-09 differentiators re-checked against new shelf peers (plugindex); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).

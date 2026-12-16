@@ -20,11 +20,11 @@ last_update: "2026-11"
 last_update_note: "2.1.1 (9 Nov 2026): smaller minimum window, AU install fix, .tar.xz packages"
 added: 2026-12-07
 differentiators:
-  - text: "The only plugin manager in this category that runs on Linux, and it finds LV2 plugins as well as VST2, VST3 and AU."
+  - text: "Finds the plugins already on your computer, in LV2 as well as VST2, VST3 and AU, on Linux, Windows and macOS."
   - text: "Browses and installs free plugins from open community registries that any developer or distributor can publish to."
   - text: "Scans Ableton Live, Reaper and Studio One projects to list the plugins they need and which are missing."
   - text: "Free and open source (GPL-3.0), with no account, subscription or premium tier."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-16
 keywords:
   - k: automatic
     why: "Scans every standard plugin folder on first launch, with no manual registration."

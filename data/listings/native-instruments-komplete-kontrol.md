@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, and gathers NI and 750+ third-party NKS plugins into one tagged library."
   - text: "Pre-maps sounds to controller knobs, with Smart Play scales and chords."
-peers_checked: 2026-12-14
+peers_checked: 2026-12-16
 keywords:
   - k: hardware-like
     why: "Maps every NKS instrument and effect to knobs and screens on a controller."

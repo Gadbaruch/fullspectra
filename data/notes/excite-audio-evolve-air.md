@@ -14,3 +14,4 @@ For data/listings/excite-audio-evolve-air.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Hybrid, beside Evolve Nest Acoustics: Excite Audio calls it a sample-based synthesizer whose layers hold samples or synth oscillators.
+- 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).

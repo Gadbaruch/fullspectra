@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Vintage synths, tape loops and archive recordings from the BBC Radiophonic Workshop, the sound behind Doctor Who."
   - text: "New performances by former Workshop members, sampled at Maida Vale."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: vintage
     why: "Sampled vintage synths, tape loops and archive recordings."

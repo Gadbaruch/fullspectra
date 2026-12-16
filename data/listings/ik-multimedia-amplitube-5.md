@@ -24,7 +24,7 @@ differentiators:
   - text: "VIR cabinets: hundreds of impulse responses per speaker let you move each microphone in three dimensions."
   - text: "Includes amp and pedal models made with brands such as Fender, Orange and Mesa/Boogie."
   - text: "Loads TONEX tone models, IK's captures of real amps and pedals, inside its signal chain."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: realistic
     why: "Models of real amps, pedals, cabinets, mics and rooms, many made with the original brands."

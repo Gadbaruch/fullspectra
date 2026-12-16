@@ -22,3 +22,4 @@ For data/listings/sonic-republic-pluginize.md. Never shown on the site.
 - 2026-12-07 developer site and press kit read; facts rechecked, press-kit images added, published by agent.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved from the Summary into differentiators.
 - 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16 merge): still hold, `peers_checked` updated (Claude).
+- 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).

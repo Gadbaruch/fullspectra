@@ -17,3 +17,4 @@ For data/listings/roland-zenology-pro.md. Never shown on the site.
 - 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue, named by 3 outlets). Filed under Hybrid: Roland describes layered PCM waves and virtual analog in one ZEN-Core engine. Peers' differentiators read: none claims anything ZENOLOGY Pro breaks.
 - 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
+- 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).

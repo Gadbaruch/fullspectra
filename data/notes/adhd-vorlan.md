@@ -23,3 +23,4 @@ For data/listings/adhd-vorlan.md. Never shown on the site.
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/hybrid: developer calls it "A multi-engine synthesizer" combining oscillators/wavetables, six-operator FM and granular sampling of your own audio; KVR files it as "Synth (Hybrid)" and BPB calls it a hybrid synth.
 - 2026-12-14 peers checked against new tools in this category (Attracktive): no claim broken.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
+- 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).
