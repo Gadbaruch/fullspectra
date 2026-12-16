@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "A DAW, synths, sounds and effects that cost nothing: free versions you keep, not time-limited trials."
 how_picked: "Only tools that are free or have a real free version. A few need a free account: the NI picks all come in NI's free Komplete Start bundle, and LABS needs a free Splice account."
-updated: 2026-12-15
+updated: 2026-12-16
 sections:
   - heading: The DAW
     picks:
@@ -22,14 +22,14 @@ sections:
         why: "Free and open source: a close model of the Yamaha DX7 that loads original DX7 patches, for FM electric pianos, bells and basses."
       - tool: cherry-audio-synthesizer-expander-module
         why: "Free model of Oberheim's 1974 SEM, with its low-pass-to-high-pass multimode filter."
-      - tool: tom-trnk-deimos
-        why: "A clean two-oscillator synth with CLAP on all three systems, free."
   - heading: Sounds
     picks:
       - tool: spitfire-audio-labs
         why: "Dozens of free soft pianos, strings, choirs and textures from Spitfire, now inside Splice INSTRUMENT."
       - tool: native-instruments-kontakt
         why: "The free Kontakt Player runs NI's own instruments and licensed third-party libraries, and comes in the Komplete Start bundle."
+      - tool: decent-sampler
+        why: "A free player for the sampled instruments people build and share, many from the Pianobook community. It can also record your own plug-ins or synths into new ones."
   - heading: Mix and effects
     picks:
       - tool: xfer-ott

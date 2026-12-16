@@ -31,3 +31,4 @@ For data/listings/sonic-charge-microtonic.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Rhythmica: still true (agent loop).
 - 2026-12-16 differentiators re-checked against Attack 3 and TR-727: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `keepsake-cartridge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against the new Geonkick: no change

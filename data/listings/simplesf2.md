@@ -19,10 +19,10 @@ last_update: "2026-11"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
 differentiators:
-  - text: "Plays SF2 and SFZ SoundFonts in any DAW."
+  - text: "Only plays SF2 and SFZ files, with a searchable preset list and no instrument editor to learn."
   - text: "Filter, two envelopes and glide; follows MIDI program changes for General MIDI files."
   - text: "Optional paid unlock for 16 channels and effects."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: lightweight
     why: "A small player."

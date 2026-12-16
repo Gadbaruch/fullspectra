@@ -17,3 +17,4 @@ For data/listings/redsynth-pad.md. Never shown on the site.
 - 2026-12-16 filed under instruments/experimental from the press kit: "a synthesizer that takes its sound from a photo"
 - 2026-12-16 differentiators compared with every live listing in Instruments › Experimental
 - 2026-12-16 differentiators re-checked against new tool in this category (`manifest-audio-sonification-tools`): no claim broken (agent loop).
+- 2026-12-16 differentiators re-checked against the new osci-render: no change

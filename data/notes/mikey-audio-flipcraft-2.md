@@ -12,3 +12,4 @@ For data/listings/mikey-audio-flipcraft-2.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Sample-based › Samplers: the developer calls it a "sample chopping plugin" and "a sampler that actually samples". Price read in the browser on the product page. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
+- 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change

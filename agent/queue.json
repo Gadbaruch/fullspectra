@@ -10652,9 +10652,10 @@
     "https://github.com/jameshball/osci-render"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "osci-render"
   },
   {
    "name": "RipplerX",
@@ -10770,9 +10771,10 @@
     "https://github.com/sfztools/sfizz"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sfizz"
   },
   {
    "name": "Mosaic",
@@ -10809,9 +10811,10 @@
     "https://github.com/davy7125/polyphone"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "polyphone"
   },
   {
    "name": "isobar",
@@ -11198,9 +11201,10 @@
     "https://github.com/quamplex/geonkick"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "geonkick"
   },
   {
    "name": "NoteFlow Studio",
@@ -11341,9 +11345,10 @@
     "https://github.com/DBraun/DawDreamer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dawdreamer"
   },
   {
    "name": "LiveCodeLab",
@@ -11405,9 +11410,10 @@
     "https://apps.apple.com/us/app/id1530441977"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "decent-sampler"
   },
   {
    "name": "Airwindows Consolidated",

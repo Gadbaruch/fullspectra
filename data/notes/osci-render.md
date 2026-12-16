@@ -1,0 +1,17 @@
+# osci-render: curator notes
+
+For data/listings/osci-render.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the oldest version tag on GitHub (v1.0) is from May 2021; the repository dates from Jan 2020.
+- Which formats the Linux plug-in comes in was not confirmed; KVR lists VST, VST3 and Audio Unit overall.
+- VST2 is named by KVR only and is left out.
+- Used by: one general search; Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/experimental: the developer calls it a synthesizer for making music by drawing on an oscilloscope; sound from drawn outlines is outside conventional synthesis
+- 2026-12-16 differentiators compared with the live listings in instruments/experimental

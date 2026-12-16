@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The platform most commercial sample libraries are built for."
   - text: "The free Player runs libraries; the full version adds scripting to build your own."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: realistic
     why: "Host for most deep-sampled orchestral, piano and guitar libraries, NI's and third parties'."

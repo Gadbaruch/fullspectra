@@ -13,3 +13,4 @@ For data/listings/solid-grid-systems-kite.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers next to TAIL, by the same maker.
+- 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change

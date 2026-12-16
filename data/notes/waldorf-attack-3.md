@@ -14,3 +14,4 @@ For data/listings/waldorf-attack-3.md. Never shown on the site.
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under Drum synths: "percussion synthesizer" with "pure synthesis first" (product page).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `keepsake-cartridge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against the new Geonkick: no change

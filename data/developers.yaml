@@ -6547,3 +6547,59 @@ maxime-chevalier-boisvert:
   about: Programmer who makes NoiseCraft and, before it, the browser synth Zupiter.
   checked: false
   source: https://pointersgonewild.com/2021/12/05/noisecraft-a-browser-based-visual-programming-language-for-sound-music/
+
+decent-samples:
+  name: Decent Samples
+  site: https://www.decentsamples.com/
+  kind: indie
+  founded: 2018
+  about: David Hilowitz's sample-library shop, and the home of the free Decent Sampler.
+  checked: false
+  source: https://www.decentsamples.com/
+
+sfztools:
+  name: SFZTools
+  site: https://sfztools.github.io/
+  kind: open-source
+  founded: 2019
+  about: Volunteers who make the sfizz player and tools for writing SFZ instruments.
+  checked: false
+  source: https://sfztools.github.io/sfizz/
+
+davy-triponney:
+  name: Davy Triponney
+  site: https://www.polyphone.io/
+  kind: open-source
+  founded: 2013
+  size: solo
+  about: Developer of the Polyphone soundfont editor, which began as a tool for building a home pipe organ.
+  checked: false
+  source: https://www.polyphone.io/en/about
+
+quamplex:
+  name: Quamplex
+  site: https://quamplex.com/
+  kind: indie
+  founded: 2017
+  size: solo
+  about: Iurie Nistor's name for the free-software music tools, Geonkick and Entropictron.
+  checked: false
+  source: https://quamplex.com/about
+
+james-h-ball:
+  name: James H Ball
+  site: https://osci-render.com/
+  kind: indie
+  founded: 2020
+  about: Makes osci-render, a synth that draws on an oscilloscope, and sosci, a software oscilloscope.
+  checked: false
+  source: https://github.com/jameshball/osci-render
+
+david-braun:
+  name: David Braun
+  site: https://dirt.design/
+  kind: open-source
+  founded: 2020
+  about: Wrote DawDreamer while at Stanford's music and acoustics research centre, CCRMA.
+  checked: false
+  source: https://arxiv.org/abs/2111.09931

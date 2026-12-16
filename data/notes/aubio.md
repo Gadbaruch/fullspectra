@@ -19,3 +19,4 @@ For data/listings/aubio.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peer `opensmile` (batch 10a): still true, peer added to `vs`.
 - 2026-12-08 differentiators re-checked against new shelf peer `torchaudio` (batch 11b): still true, peer added to `vs`.
 - 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-16 differentiators re-checked against the new DawDreamer: no change

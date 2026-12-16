@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models E-mu's Emulator II, with 8-bit sound and analog filters."
   - text: "Load its classic library or your own samples."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-16
 keywords:
   - k: lo-fi
     why: "Arturia calls it a dusty lo-fi sampling toolkit."

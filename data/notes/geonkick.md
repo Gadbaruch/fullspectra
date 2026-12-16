@@ -1,0 +1,18 @@
+# Geonkick: curator notes
+
+For data/listings/geonkick.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No macOS version is offered.
+- First release: v1.0 is tagged 4 Jan 2019 on GitLab; the developer says work began in 2017.
+- The Bedroom Producers Blog article was seen in search results only (the site answered our request with a bot check). It calls Geonkick free; today the ready-made free download is a basic version.
+- Used by: no search was made.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/drums-percussion/drum-synths: the developer calls it a percussive synthesizer
+- 2026-12-16 differentiators compared with the live listings in instruments/drums-percussion/drum-synths

@@ -15,3 +15,4 @@ For data/listings/conceptual-machines-rhythmica.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Drum synths: the maker calls it a resynthesis drum machine whose hits are built from sound generators. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.
 - 2026-12-16 differentiators re-checked against Attack 3 and TR-727: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `keepsake-cartridge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-16 differentiators re-checked against the new Geonkick: no change

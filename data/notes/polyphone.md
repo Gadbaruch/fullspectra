@@ -1,0 +1,18 @@
+# Polyphone: curator notes
+
+For data/listings/polyphone.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Utilities › Sample management was the other candidate; that category is for browsing and organising sample libraries, so Samplers fits better.
+- The plug-in only plays soundfonts; editing is done in the app.
+- Polyphone's site asks robots to wait 10 seconds between pages and keeps them off its downloads, so no download was tested.
+- Used by: no search was made.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/sample-based/samplers: the developer calls it a soundfont editor; it builds and plays sampled instruments
+- 2026-12-16 differentiators compared with the live listings in instruments/sample-based/samplers

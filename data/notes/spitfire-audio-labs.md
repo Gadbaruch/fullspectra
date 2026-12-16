@@ -34,3 +34,4 @@ For data/listings/spitfire-audio-labs.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) audiomodern-loopmix: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 checked against new shelf peers (solid-grid-systems-tail): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against FlipCraft 2: still true.
+- 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change

@@ -14,3 +14,4 @@ For data/listings/solid-grid-systems-tail.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers: the developer calls it an online sampler. Industry-use search: none found.
 - 2026-12-15 differentiators re-checked against FlipCraft 2: still true.
+- 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change

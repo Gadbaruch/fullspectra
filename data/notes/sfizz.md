@@ -1,0 +1,18 @@
+# sfizz: curator notes
+
+For data/listings/sfizz.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: version 0.2.0 (30 Jan 2020) is the oldest on GitHub; the repository dates from July 2019.
+- A KVR forum post seen in search says the upstream project was archived; GitHub shows both repositories as not archived on 16 Dec 2026.
+- No press coverage was opened; the search found forum threads only.
+- Used by: no search was made.
+- Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-16 filed under instruments/sample-based/samplers: the project calls it a sample-based musical synthesizer with the SFZ format at its core
+- 2026-12-16 differentiators compared with the live listings in instruments/sample-based/samplers

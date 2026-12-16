@@ -15,3 +15,4 @@ For data/listings/mido.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Audio & analysis libraries: the docs call it "a Python library for working with MIDI 1.0 ports, messages and files". Facts from mido.readthedocs.io (home, Version Changes, Backends, Included Programs, Ports), the GitHub README, LICENSE and pyproject.toml, search results and YouTube oEmbed.
+- 2026-12-16 differentiators re-checked against the new DawDreamer: no change
