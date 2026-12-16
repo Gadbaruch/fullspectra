@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Compression, expansion, gating, sidechain and EQ in three separate modules."
   - text: "Can de-ess and do frequency-conscious compression."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Clean, precise compression."

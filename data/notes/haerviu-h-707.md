@@ -1,0 +1,19 @@
+# H 707: curator notes
+
+For data/listings/haerviu-h-707.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The Mac price is published in euros only; the dollar figure on the site is an estimate.
+- Synthtopia said the mobile app was not yet sold in the EU; the developer page lists it at €14.99 as available now. Check the EU App Store.
+- The Mac screenshots show a partly French interface; whether the whole app is translated is not stated.
+- Demos: no video found on YouTube; the developer hosts a promo film on its own page.
+- When the maker started is not stated; no founding year recorded.
+- Used by: no search beyond the launch news (released this month). Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under workstations/full-daws: the developer calls it "a complete DAW for Mac"
+- 2026-12-17 differentiators compared with the live listings in workstations/full-daws

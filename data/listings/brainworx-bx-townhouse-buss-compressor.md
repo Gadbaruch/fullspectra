@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Models the one-off bus compressor built in 1978 at London's Townhouse studios from SSL console parts."
   - text: "Brainworx says other plug-ins model the later SSL G-series compressor, while this one captures the earlier sound."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

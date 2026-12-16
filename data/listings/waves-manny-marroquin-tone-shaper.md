@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A four-band parallel compressor with EQ, made to change a track's tonality so it sits in the mix."
   - text: "Designed with mixer Manny Marroquin."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Fattens and colours tracks."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 'polyconvolution' synth: sounds are convolved with each other for morphing timbres."
   - text: "Made by BT for cinematic electronic music."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: evolving
     why: "Liquid, morphing convolution sounds."

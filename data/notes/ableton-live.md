@@ -25,3 +25,4 @@ For data/listings/ableton-live.md. Never shown on the site.
 - 2026-12-13 audit re-check: last update 2026-10 → 2026-12 (Live 12.4.17 bugfix, 10 Dec 2026, release notes); price_note now mentions the 20% Live 12 sale until Live 13; EUR list prices, platforms, formats unchanged (USD not shown to our region, kept) (Claude)
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).
+- 2026-12-17 differentiators re-checked against the new H 707: no change

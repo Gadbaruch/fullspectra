@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Just an 18 dB/octave high-pass and low-pass, optimised for live sound."
   - text: "Works alone or inside Waves' eMotion LV1 live mixer."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Clean utility filtering."

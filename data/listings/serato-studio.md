@@ -23,7 +23,7 @@ differentiators:
   - text: "Splits any track into vocals, melody, bass and drums in real time, for remixes, edits and sampling."
   - text: "Pulls tracks straight from a Serato DJ library, with scene view and DJ-style key and tempo matching."
   - text: "Has its own hardware controller, AlphaTheta's SLAB, built for it."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: loop-based
     why: "Scene-based beat making from samples and loops."

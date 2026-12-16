@@ -12,3 +12,4 @@ For data/listings/heritage-audio-herchild-670.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: Heritage Audio calls it a vari-mu compressor plug-in.
+- 2026-12-17 differentiators re-checked against the new ZL Compressor: no change

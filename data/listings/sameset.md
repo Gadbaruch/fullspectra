@@ -23,7 +23,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Windows installer is version 0.6.41 (9 Dec 2026); the app updates itself."
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: collaborative
     why: "Several people edit one Ableton Live set at the same time from different cities, with viewers who can watch and listen."

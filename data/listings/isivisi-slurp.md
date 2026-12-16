@@ -29,7 +29,7 @@ keywords:
     why: "Strange, shifting tones."
   - k: visual
     why: "A rotating shape on screen."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Oberheim SEM's state-variable filter as an effect."
   - text: "Smooth, harmonic filtering with modulation and extras."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Analog filter colour."

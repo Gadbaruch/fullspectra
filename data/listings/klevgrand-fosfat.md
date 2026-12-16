@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "iPad 1.1.0 (Feb 2023, App Store); desktop is at 1.1.1, undated"
 added: 2026-12-15
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 differentiators:
   - text: "Adds new sound to each hit, a sine tone or filtered noise, instead of turning the attack of the existing one up or down."
   - text: "The trigger listens to a frequency range you set, so it can pick out the kick or snare inside a finished drum loop."

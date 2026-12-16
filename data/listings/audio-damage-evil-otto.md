@@ -21,9 +21,9 @@ last_update_note: "iOS version 1.0 released 24 Mar 2026 (App Store); no later de
 added: 2026-12-09
 differentiators:
   - text: "An OTT-style three-band compressor with upward and downward strength controls, per-band thresholds and an external sidechain input with a Listen mode."
-  - text: "The only free plugin in this category with a native Linux build (CLAP, VST3, LV2), and the only tool here with both Linux and iOS versions."
+  - text: "Free with a native Linux build (CLAP, VST3, LV2), and the only tool in this category with both Linux and iOS versions."
   - text: "A large scrolling waveform shows input against output, above in, threshold and out meters for each band."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: aggressive
     why: "Heavy upward and downward multiband squashing that makes sounds louder and denser."

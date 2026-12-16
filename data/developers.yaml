@@ -6603,3 +6603,41 @@ david-braun:
   about: Wrote DawDreamer while at Stanford's music and acoustics research centre, CCRMA.
   checked: false
   source: https://arxiv.org/abs/2111.09931
+
+haerviu:
+  name: Haerviu
+  site: https://haerviuengine.com/
+  kind: indie
+  based: France
+  size: solo
+  about: A music producer who makes the H 707 studio app alongside their own tracks, in a room built around Roland grooveboxes.
+  checked: false
+  source: https://haerviuengine.com/
+
+ocean-swift-synthesis:
+  name: Ocean Swift Synthesis
+  site: https://oceanswift.net/
+  kind: indie
+  founded: 2017
+  size: small
+  about: Yaron Eshkar (Faxi Nadu) and Fernando Abreu; makers of DevOcean Modular, Kontakt instruments and synth presets.
+  checked: false
+  source: https://oceanswift.net/about/
+
+zynaddsubfx-team:
+  name: ZynAddSubFX team
+  site: https://zynaddsubfx.sourceforge.io/
+  kind: open-source
+  founded: 2002
+  about: Volunteers who keep up the synth Paul Nasca first released in 2002; Mark McCurry maintains it.
+  checked: false
+  source: https://zynaddsubfx.sourceforge.io/roadmap.html
+
+zl-audio:
+  name: ZL Audio
+  site: https://zl-audio.github.io/
+  kind: open-source
+  founded: 2023
+  about: The developer zsliu98's free mixing plug-ins, with equalizers, a compressor, a limiter and a splitter.
+  checked: false
+  source: https://github.com/ZL-Audio

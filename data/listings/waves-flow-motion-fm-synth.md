@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four oscillators routed visually, made to take the menu-diving out of FM."
   - text: "A 16-step snapshot sequencer morphs between whole patches."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: glassy
     why: "FM's bright, metallic and bell-like overtones."

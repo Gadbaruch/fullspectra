@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "245 choir techniques sung by 19 singers, transformed in a synth engine."
   - text: "Presets by Ryan Lott, Kaitlyn Aurelia Smith and Clark."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: evolving
     why: "Choral textures that shift on the Evo Grid."

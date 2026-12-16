@@ -21,7 +21,7 @@ differentiators:
   - text: "A free de-esser that tames sibilance and harshness without dulling the source."
   - text: "Intensity and sharpness controls shape how hard and how narrowly it reduces."
   - text: "Runs on iPad as well as desktop."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Natural-sounding sibilance control."

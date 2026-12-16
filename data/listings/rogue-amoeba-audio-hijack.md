@@ -30,7 +30,7 @@ differentiators:
   - text: "Can stream a session live to RTMP services such as YouTube Live and Twitch, or broadcast to Shoutcast and Icecast servers."
   - text: "Transcribes recorded speech to text on the computer, alongside the recording."
   - text: "Sessions are drawn as connected blocks for sources, effects such as Magic Boost and Simple Compressor, and outputs."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

@@ -14,3 +14,4 @@ For data/listings/izotope-velvet.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: iZotope calls it an intelligent de-esser plugin, next to the other de-essers.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-x-limit`, `heritage-audio-herchild-670`, `heritage-audio-tubesessor`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against the new ZL Compressor: no change

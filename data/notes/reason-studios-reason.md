@@ -28,3 +28,4 @@ For data/listings/reason-studios-reason.md. Never shown on the site.
 - 2026-12-10 critic: price_note gained the Reason+ 7-day trial and 30-day return policy (Claude, audit)
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).
+- 2026-12-17 differentiators re-checked against the new H 707: no change

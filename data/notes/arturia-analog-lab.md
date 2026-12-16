@@ -38,3 +38,4 @@ For data/listings/arturia-analog-lab.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
 - 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. The Analog Lab page still offers Play as a free download; Pro is on sale at $99.99 until 5 Jan 2027, list $199, not entered as a price. (agent loop)
 - 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).
+- 2026-12-17 differentiators re-checked against the new DevOcean Player: no change

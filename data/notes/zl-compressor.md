@@ -1,0 +1,17 @@
+# ZL Compressor: curator notes
+
+For data/listings/zl-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label: the developer says none of the installers are notarized and leaves the choice to trust them to you; hence "use at your own risk".
+- The Bedroom Producers Blog article was seen in search results only; the site answers us with a bot check.
+- Used by: no search was made. Reddit and Equipboard were not checked.
+- Still numbered below 1.0; the developer expects more interface changes.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under effects/dynamics: the developer calls it a dynamic range processor
+- 2026-12-17 differentiators compared with the live listings in effects/dynamics

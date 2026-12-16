@@ -15,3 +15,4 @@ For data/listings/ginger-audio-sphere.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Routing: a "virtual monitor controller" whose core is routing sources to outputs; Metering & analysis was the alternative. New developer: Ginger Audio.
+- 2026-12-17 differentiators re-checked against the new ZL Splitter: no change

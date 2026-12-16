@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Switch between a vintage Opto and a modern Electro release, plus a Warm switch."
   - text: "Compressor and expander in one, in use since the late 1990s."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Optional warm mode adds analogue-style colour."

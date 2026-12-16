@@ -23,7 +23,7 @@ differentiators:
   - text: "A component-level model of the Neumann w495, a three-band EQ long used for cutting vinyl masters."
   - text: "Broad curves that stay musical when pushed hard, with band saturation and the output transformers modelled."
   - text: "Adds an on-screen curve editor, spectrum analyser and per-band Mid/Side routing the hardware never had."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Model of a 1970s Neumann mastering EQ."

@@ -21,7 +21,7 @@ differentiators:
   - text: "Volume shaping for sidechain-style pumping without routing a sidechain: draw the curve, set the rate."
   - text: "Version 2 adds multiband ducking, multiple envelopes and new trigger modes."
   - text: "Can still trigger from MIDI or a sidechain input."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: minimal
     why: "Draw a curve, set the rate."

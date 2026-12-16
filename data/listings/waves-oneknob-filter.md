@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob sweeps the filter, with switchable resonance modes."
   - text: "Aimed at builds and drops."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: bright
     why: "High-pass sweeps."

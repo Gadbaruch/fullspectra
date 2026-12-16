@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Free and open source, with a pattern workflow often compared to FL Studio."
   - text: "The stable version can't record audio."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [open-source]
 industry_use: none found
 risk_label: none

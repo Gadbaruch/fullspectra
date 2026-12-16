@@ -25,7 +25,7 @@ differentiators:
   - text: "A Session grid for launching clips live next to the Arrangement timeline."
   - text: "Max for Live in Suite lets you build your own devices."
   - text: "Pairs closely with Ableton's Push and Move hardware."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: loop-based
     why: "Session View lets you launch and combine clips in a grid, separate from the timeline."

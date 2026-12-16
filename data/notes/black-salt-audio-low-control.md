@@ -14,3 +14,4 @@ For data/listings/black-salt-audio-low-control.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: the product page describes a compressor that works below a chosen frequency, plus harmonic enhancement.
+- 2026-12-17 differentiators re-checked against the new ZL Compressor: no change

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob: frequency-dependent compression that sets itself."
   - text: "For quick punch and focus without setting up a compressor."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Frequency-dependent compression that keeps tone."

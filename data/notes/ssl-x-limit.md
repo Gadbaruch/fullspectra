@@ -12,3 +12,4 @@ For data/listings/ssl-x-limit.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Dynamics: SSL calls it an audio limiting tool.
+- 2026-12-17 differentiators re-checked against the new ZL Compressor: no change

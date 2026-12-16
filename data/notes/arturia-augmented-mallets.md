@@ -40,3 +40,4 @@ For data/listings/arturia-augmented-mallets.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
 - 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)
 - 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).
+- 2026-12-17 differentiators re-checked against the new DevOcean Player: no change

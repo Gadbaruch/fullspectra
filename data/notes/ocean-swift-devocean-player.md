@@ -1,0 +1,20 @@
+# DevOcean Player: curator notes
+
+For data/listings/ocean-swift-devocean-player.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The number of factory modules differs by page: the product page says 50, the maker's Short 56 and its release news more than sixty. No count is given in the listing.
+- First release: the release news is from 16 Nov 2026, but the maker's images of the Player date from June 2026.
+- It is free but runs modules made for it, like Kontakt Player or Analog Lab; it passes the single-host test because it is the host and runs standalone or in any VST3/AU DAW.
+- DevOcean Modular, its paid parent, is not listed yet.
+- Whether the Windows installer is signed is not stated; the download page tells people how to get past the SmartScreen prompt.
+- Founding year of Ocean Swift not found.
+- Used by: no search was made. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under instruments/hybrid: the maker lists analog modelling, wavetable, FM, additive, physical modelling, granular and sampling in one library; Samplers was the alternative
+- 2026-12-17 differentiators compared with the live listings in instruments/hybrid

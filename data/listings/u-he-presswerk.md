@@ -18,10 +18,10 @@ last_update: "2025-03"
 last_update_note: "v1.1.6 (rev. 16960, 4 Mar 2025)"
 added: 2026-12-07
 differentiators:
-  - text: "One of two plugins in this category that run on Linux, and the only paid one."
+  - text: "Runs on Linux as well as macOS and Windows, which few compressors in this category do."
   - text: "Feedback, feedforward or blended detection in one compressor."
   - text: "Simpler 'views' hide the controls you don't need."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Starts from the character of classic analogue compressors."

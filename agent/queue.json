@@ -10413,9 +10413,10 @@
     "https://www.synthtopia.com/content/2026/12/15/h-707-brings-mac-music-production-to-roland-mc-707-users/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "haerviu-h-707"
   },
   {
    "name": "ACE Music V1 Flash",
@@ -10522,9 +10523,10 @@
     "https://github.com/zynaddsubfx/zynaddsubfx"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zynaddsubfx"
   },
   {
    "name": "LYNX SHARE",
@@ -10561,9 +10563,10 @@
     "https://github.com/ZL-Audio/ZLEqualizer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zl-equalizer-2"
   },
   {
    "name": "ZL Compressor",
@@ -10574,9 +10577,10 @@
     "https://github.com/ZL-Audio/ZLCompressor"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zl-compressor"
   },
   {
    "name": "ZL Splitter",
@@ -10587,9 +10591,10 @@
     "https://github.com/ZL-Audio/ZLSplitter"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zl-splitter"
   },
   {
    "name": "Nota",
@@ -12833,9 +12838,10 @@
     "https://www.synthtopia.com/content/2026/12/15/ocean-swift-releases-tyrian-temple-and-free-jingle-jazmine-instruments/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ocean-swift-devocean-player"
   },
   {
    "name": "Konstrukt",

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only phase-distortion synth here, from Casio's CZ-1 and CZ-101."
   - text: "Arturia reverse-engineered the original code."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Models mid-1980s Casio synths."

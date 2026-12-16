@@ -1,0 +1,19 @@
+# ZL Equalizer 2: curator notes
+
+For data/listings/zl-equalizer-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label: the developer says none of the installers are notarized and leaves the choice to trust them to you; hence "use at your own risk".
+- The Bedroom Producers Blog article was seen in search results only; the site answers us with a bot check.
+- Used by: no search was made. Reddit and Equipboard were not checked.
+- AAX builds stopped with version 1.4.0 (release notes).
+- The README says AI models have assisted with development since October 2026, reviewed by the maintainer.
+- The older ZL Equalizer (March 2024) is kept on the site as legacy and is not listed separately.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under effects/eq-filter: the developer calls it a dynamic equalizer
+- 2026-12-17 differentiators compared with the live listings in effects/eq-filter

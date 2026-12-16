@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Sold on EastWest’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 differentiators:
   - text: "A cinematic synth built from sampled sources, aimed at sci-fi, horror and fantasy scoring."
   - text: "Two sources with filters, ring modulation, an arpeggiator and an XY pad."

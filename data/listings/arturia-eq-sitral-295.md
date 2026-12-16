@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Siemens Sitral transistor EQ, with variable low- and high-pass filters."
   - text: "Adds a mid/side mode and a spectrum analyser to the original's controls."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Transistor colour."

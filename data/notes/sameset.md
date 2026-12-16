@@ -16,3 +16,4 @@ For data/listings/sameset.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Routing: SameSet describes connecting "copies of one Ableton Live project on different computers". Listed despite being Live-only, per Gad's decision the same day.
 - 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
+- 2026-12-17 differentiators re-checked against the new ZL Splitter: no change

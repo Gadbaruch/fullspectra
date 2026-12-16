@@ -21,3 +21,4 @@ For data/listings/existential-audio-blackhole.md. Never shown on the site.
 - 2026-12-07 created and published by agent, requested by Gad; filed under Routing: Existential Audio calls it "a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency" and titles the page "Route Audio Between Apps". Facts from existential.audio (/blackhole/, /support/, /windows/, home page), the GitHub README and LICENSE, and git tags. Demos checked with YouTube oEmbed (6).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved out of the Summary.
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
+- 2026-12-17 differentiators re-checked against the new ZL Splitter: no change

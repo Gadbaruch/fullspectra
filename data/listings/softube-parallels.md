@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2020-10"
 last_update_note: "Added as a module to Softube Modular, Oct 2020"
 added: 2026-12-09
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 differentiators:
   - text: "Two layers, each playing one of 97 multi-waveforms: boutique synths, modular patches, even a recording of a Japanese power plant."
   - text: "Four modulators per patch and five Softube effects: distortion, chorus, flanger, delay and reverb."

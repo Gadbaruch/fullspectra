@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models both the Fairchild 660 (mono) and 670 (stereo) from Jack Joseph Puig's collection."
   - text: "Keeps the Fairchild's time-constant settings."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

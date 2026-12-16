@@ -21,7 +21,7 @@ differentiators:
   - text: "A morphing EQ that glides between eight snapshots, with each band modulated from its own sources."
   - text: "Three plug-ins in one package, including a virtual analogue synth."
   - text: "Runs on Linux as well as macOS and Windows."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: experimental
     why: "An EQ that morphs between eight modulated snapshots."

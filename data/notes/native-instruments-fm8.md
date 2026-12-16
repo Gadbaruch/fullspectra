@@ -28,3 +28,4 @@ For data/listings/native-instruments-fm8.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `cherry-audio-harmonia`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `xils-lab-kaox`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against Boberg 700: still true (agent loop).
+- 2026-12-17 differentiators re-checked against the new ZynAddSubFX: no change

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Three vocal fixes in one: DeBoxy for low-mid boxiness, DeHarsher for harshness and DeEsser for sibilance."
   - text: "Designed with mixer Manny Marroquin."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Removes boxiness, harshness and sibilance."

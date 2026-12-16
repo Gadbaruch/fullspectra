@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Arturia's model of the 1176 FET compressor, aimed at tonal shaping as much as level control."
   - text: "Very fast FET compression for vocals, drums and bass."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: gritty
     why: "Fast, aggressive FET compression when pushed."

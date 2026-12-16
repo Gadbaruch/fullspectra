@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Uses 2,000 analysis bands to find and tame problem resonances in vocals."
   - text: "You tell it where to focus."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Targets resonances while keeping the vocal natural."

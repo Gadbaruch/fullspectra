@@ -22,7 +22,7 @@ differentiators:
   - text: "Made for 808-style sub-bass: a synth, a sampler and X-Sub layered in one instrument."
   - text: "X-Sub, a psychoacoustic sub oscillator meant to keep subs consistent on any speaker."
   - text: "Built-in distortion and compressor and a master view showing the sub, main bass and harmonic bands."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: aggressive
     why: "Distorted, hard-hitting 808 basses."

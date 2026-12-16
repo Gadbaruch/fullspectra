@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Rebowed movements and tempo-locked rhythms for ostinatos, on a grid."
   - text: "Recorded to match the Spitfire Symphonic libraries."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: realistic
     why: "Real rebowing and rhythmic string performances."

@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
 how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
-updated: 2026-12-16
+updated: 2026-12-17
 sections:
   - heading: Record and arrange
     picks:
@@ -30,10 +30,10 @@ sections:
         why: "A close model of the Yamaha DX7 that loads original DX7 cartridges and can edit a hardware DX7 or TX7. For 80s FM pianos, bells and basses."
       - tool: tiagolr-ripplerx
         why: "Mallets, drums and plucks from modelled strings, plates and tubes, with no samples. Ready-made builds for Linux, Windows and macOS."
-      - tool: dussek
-        why: "41 modelled pianos, harpsichords and harps with no samples."
   - heading: Effects
     picks:
+      - tool: zl-equalizer-2
+        why: "The mixing EQ: up to 24 bands on a live spectrum, any of which can react to level like a compressor. Ready-made builds for Linux, Windows and macOS."
       - tool: paulxstretch
         why: "Extreme time-stretching: a few seconds of sound become hours of slow drift, then a chain of spectral stages reshapes it. For drones, pads and long textures."
       - tool: chow-tape-model

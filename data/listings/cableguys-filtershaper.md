@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 1.0.6 (KVR Audio news, 22 Apr 2026); FilterShaper XL itself launched in Sep 2023 as the successor to FilterShaper 3"
 added: 2026-12-14
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 differentiators:
   - text: "Each of its ten modulatable parameters gets its own drawn LFO and envelope follower, plus extra LFOs that move the first LFO's depth and speed."
   - text: "Two filters in series or parallel from 20 types, each in a Clean or a Sallen-Key-inspired Warm version, with drive before or after each filter."

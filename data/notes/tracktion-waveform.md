@@ -25,3 +25,4 @@ For data/listings/tracktion-waveform.md. Never shown on the site.
 - 2026-12-12 audit: keyword not on the Feels list replaced (`ai-assisted` → `detailed`); the build warned on it (Claude)
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).
+- 2026-12-17 differentiators re-checked against the new H 707: no change

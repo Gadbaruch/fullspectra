@@ -24,3 +24,4 @@ For data/listings/apple-garageband.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (mfkne-daw): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).
 - 2026-12-16 critic: minimum macOS and iOS versions added from the App Store (agent loop).
+- 2026-12-17 differentiators re-checked against the new H 707: no change
