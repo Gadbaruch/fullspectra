@@ -11,6 +11,7 @@ For data/listings/odeholm-audio-slam-amp.md. Never shown on the site.
 - No Discord or forum was found on the developer's site.
 - Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack; nothing found for a plug-in three months old.
 - Reddit and Equipboard were not checked.
+- Maker's start year set to 2020 from its oldest dated product, "Kemper Pack 2 (2020)" on its own store; it may be older.
 
 ## History
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue

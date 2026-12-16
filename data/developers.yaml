@@ -6524,6 +6524,7 @@ manifest-audio:
   name: Manifest Audio
   site: https://manifest.audio/
   kind: indie
+  founded: 2022
   about: Noah Pred's company, which makes Max for Live devices and data-driven plug-ins.
   checked: false
   source: https://manifest.audio/sonification-bundle
@@ -6532,6 +6533,7 @@ odeholm-audio:
   name: Odeholm Audio
   site: https://odeholm-audio.com/
   kind: indie
+  founded: 2020
   about: Guitar, bass and drum tools for modern metal from producer Buster Odeholm (Humanity's Last Breath, Vildhjarta).
   checked: false
   source: https://odeholm-audio.com/products/slam-amp
@@ -6540,6 +6542,7 @@ maxime-chevalier-boisvert:
   name: Maxime Chevalier-Boisvert
   site: https://pointersgonewild.com/
   kind: open-source
+  founded: 2019
   size: solo
   about: Programmer who makes NoiseCraft and, before it, the browser synth Zupiter.
   checked: false

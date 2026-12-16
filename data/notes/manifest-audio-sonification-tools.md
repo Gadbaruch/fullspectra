@@ -12,6 +12,7 @@ For data/listings/manifest-audio-sonification-tools.md. Never shown on the site.
 - CDM's articles on earlier versions could not be opened, and Bedroom Producers Blog refused our request (403), so neither is cited.
 - Used by: the site carries quotes from Matthew Dear and Miriam Quick, about the maker's earlier devices, so they are not listed. No dedicated search was run.
 - Reddit and Equipboard were not checked.
+- Maker's start year set to 2022 from its earliest dated devices in the Max for Live library (search result, not opened); a founding year was not found.
 
 ## History
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue

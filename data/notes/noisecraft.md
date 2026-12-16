@@ -11,6 +11,7 @@ For data/listings/noisecraft.md. Never shown on the site.
 - Bonedo's date is taken from its 2021 image path, not a printed date.
 - Used by: no dedicated search was run for this free browser tool.
 - Reddit and Equipboard were not checked.
+- Maker's start year set to 2019, when Synthtopia covered their earlier browser synth, Zupiter.
 
 ## History
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
