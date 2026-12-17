@@ -5,7 +5,7 @@ slug: obsidian-neural
 developer: "InnerMost47"
 category: workstations/live-looping
 platforms: [macOS, Windows, Linux]
-platforms_note: "Macs need Apple silicon · the nine extra engines need your own server with an NVIDIA GPU or an Apple silicon Mac (experimental)"
+platforms_note: "Macs need Apple silicon, and the installer is unsigned for now, so macOS blocks it until you allow it in Privacy & Security · the nine extra engines need your own server with an NVIDIA GPU or an Apple silicon Mac (experimental)"
 formats: [VST3, AU, Standalone]
 price_usd: 0
 price_model: open-source
