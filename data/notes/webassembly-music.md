@@ -1,0 +1,17 @@
+# WebAssembly Music: curator notes
+
+For data/listings/webassembly-music.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- In our two automated browsers the page and toolbar loaded but the code editors stayed blank; in one, the console showed the page’s service worker failing to load. Both block or limit service workers, so this may not affect visitors. Recheck in a normal browser.
+- No public release date. 2019 comes from the app’s own footer (“2019-2026”); the repository dates from November 2018.
+- The Mac plug-in (v0.0.1, Sep 2025) was not tested.
+- Used by: one search round of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under code/live-coding; README: “a live-coding environment for music running entirely in the browser”
+- 2026-12-17 GitHub lists petersalomonsen.com as the home page; the README says the copy there is older, so the link goes to the newer hosted app

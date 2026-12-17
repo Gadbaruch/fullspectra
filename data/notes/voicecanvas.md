@@ -16,3 +16,4 @@ For data/listings/voicecanvas.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: "turns your voice into editable MIDI" (product page).
 - 2026-12-15 differentiators re-checked against new shelf peer `neuralnote`: "most … are paid" no longer holds (NeuralNote is free too), so that line was rewritten (agent loop).
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
+- 2026-12-17 differentiators checked against the new DawVert (agent loop).

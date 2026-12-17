@@ -17,3 +17,4 @@ For data/listings/clavier-36.md. Never shown on the site.
 - 2026-12-10 audit: removed a stray `</content>` line left in the file when it was written; it showed as text on the page (mechanical, Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `topos` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators checked against the new Walzer (agent loop).
+- 2026-12-17 differentiators checked against the new WebAssembly Music (agent loop).

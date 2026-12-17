@@ -6811,3 +6811,51 @@ daniel-jones-ideoforms:
   about: "Developer of the Python music library isobar, first written for a sound installation."
   checked: false
   source: https://ideoforms.github.io/isobar/about/
+
+dawvert:
+  name: DawVert
+  site: https://github.com/DawVert
+  kind: open-source
+  about: "The open-source project behind the DawVert project converter, started by SatyrDiamond."
+  checked: false
+  source: https://github.com/DawVert/DawVert
+
+peter-salomonsen:
+  name: Peter Salomonsen
+  site: https://petersalomonsen.com/
+  kind: open-source
+  about: "Musician and developer who writes and performs with WebAssembly Music; made Amiga game music in the 1990s."
+  checked: false
+  source: https://petersalomonsen.com/
+
+supriya-project:
+  name: Supriya project
+  site: https://github.com/supriya-project
+  kind: open-source
+  about: "Joséphine Wolf Oberholtzer’s project to drive SuperCollider from Python, begun in 2014."
+  checked: false
+  source: https://supriya-project.github.io/supriya/introduction/history.html
+
+iannix-association:
+  name: IanniX Association
+  site: https://www.iannix.org/en/
+  kind: open-source
+  about: "French association behind IanniX, led by Thierry Coduys; major versions were funded by the French Ministry of Culture."
+  checked: false
+  source: https://www.iannix.org/en/about/
+
+wildergarden-audio:
+  name: Wildergarden Audio
+  site: https://wildergardenaudio.com/
+  kind: indie
+  about: "Arden Butterfield’s free and open-source audio programs."
+  checked: false
+  source: https://wildergardenaudio.com/
+
+prowave-contributors:
+  name: ProWave contributors
+  site: https://fabox-os.github.io/Pro-Wave/
+  kind: open-source
+  about: "The open-source project behind the ProWave DAW."
+  checked: false
+  source: https://github.com/fabox-os/Pro-Wave

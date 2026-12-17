@@ -13,3 +13,4 @@ For data/listings/denise-my-crush.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: "brutal bitcrushing power", "lofi sizzle" (product page).
+- 2026-12-17 differentiators checked against the new MAIM (agent loop).

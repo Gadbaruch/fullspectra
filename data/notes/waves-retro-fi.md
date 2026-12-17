@@ -23,3 +23,4 @@ For data/listings/waves-retro-fi.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): isocube-bitcrusher-fx, isocube-cassette-tape-bouncer joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-15 differentiators checked against the new oneTHNG: Tape Theory (agent loop).
 - 2026-12-15 differentiators read against new tools in this category (beatskillz-samplex, lese-codec, denise-my-crush); still true.
+- 2026-12-17 differentiators checked against the new MAIM (agent loop).

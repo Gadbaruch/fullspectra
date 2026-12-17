@@ -1,0 +1,19 @@
+# DawVert: curator notes
+
+For data/listings/dawvert.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No category fits project converters exactly; MIDI tools is the nearest (it moves notes and arrangements between programs). Reconsider if more converters arrive.
+- No packaged release on GitHub. A desktop window (dawvert_ui.py, PyQt6) is in the code but the README doesn’t explain it.
+- No screenshot found in the repository; no image.
+- macOS support isn’t stated.
+- How complete a conversion is isn’t documented; not tested. The plug-in swaps come from docs/vsts.md.
+- First release is the date the repository was created.
+- No demo video or press found in one search each. Used by: one search round of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under utilities/midi-tools; README: “DawVert is a Project File Converter”

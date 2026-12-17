@@ -16,3 +16,4 @@ For data/listings/isobar.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under code/audio-analysis-libraries from the docs: “a Python library for creating and manipulating musical patterns”; the category covers music libraries that make no sound
 - 2026-12-17 differentiators compared with the live listings in code/audio-analysis-libraries
+- 2026-12-17 differentiators checked against the new Supriya (agent loop).

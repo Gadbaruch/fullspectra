@@ -22,6 +22,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Nightly 2026.12.11.1, 11 Dec 2026
 added: 2026-12-17
+peers_checked: 2026-12-17
 keywords:
   - k: loop-based
     why: Beats are stepped in a rack and painted into the song as patterns.

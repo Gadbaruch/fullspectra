@@ -19,3 +19,4 @@ For data/listings/sonic-pi.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) clavier-36, musico-3 (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `topos` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators checked against the new Walzer (agent loop).
+- 2026-12-17 differentiators checked against the new WebAssembly Music (agent loop); “the only tool here that also runs as a plugin” reworded, since WebAssembly Music has a companion plugin.

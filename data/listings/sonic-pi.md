@@ -20,9 +20,9 @@ last_update: "2026-08"
 last_update_note: "App v5.0.0 (GitHub release, 7 Aug 2026); the web version shows v5.1 on sonic-pi.net (7 Dec 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "The only tool here that also runs as a plugin inside a DAW."
+  - text: "The whole program also runs as a plugin inside a DAW."
   - text: "Ships a full tutorial from its origins as a school project."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: live
     why: "Made to be played on stage: live loops change while the music runs."

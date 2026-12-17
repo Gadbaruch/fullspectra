@@ -20,3 +20,4 @@ For data/listings/solid-sound-psx.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Stochastic Lab: still true.
 - 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.
 - 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).
+- 2026-12-17 differentiators checked against the new IanniX and ProWave (agent loop).

@@ -1,0 +1,18 @@
+# MAIM: curator notes
+
+For data/listings/wildergarden-maim.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The official screenshot shows version 1.0.0, before the Opus encoder was added.
+- KVR and Bedroom Producers Blog also cover it; Bedroom Producers Blog answers with a bot check, so it isn’t cited.
+- The maker’s page is also served at wildergarden.pages.dev/maim.
+- Not stated whether the installers are signed; not downloaded.
+- No community places found on the official page.
+- Used by: one search round of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/lo-fi-degrade from the developer’s page: “the plugin for you if you want the sound of MP3 compression”

@@ -12,3 +12,4 @@ For data/listings/sampleson-predictor.md. Never shown on the site.
 
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under MIDI tools: "generative MIDI composition tool" (product page).
+- 2026-12-17 differentiators checked against the new DawVert (agent loop).

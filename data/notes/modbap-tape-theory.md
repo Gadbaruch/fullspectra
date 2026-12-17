@@ -14,3 +14,4 @@ For data/listings/modbap-tape-theory.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: the developer describes tape wear (wow, flutter, dropouts), and says it is not a delay.
 - 2026-12-15 differentiators read against new tools in this category (beatskillz-samplex, lese-codec, denise-my-crush); still true.
+- 2026-12-17 differentiators checked against the new MAIM (agent loop).

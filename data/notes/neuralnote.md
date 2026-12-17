@@ -15,3 +15,4 @@ For data/listings/neuralnote.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: "turns audio into MIDI" (the site's FAQ); a finished app, so not Code.
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
+- 2026-12-17 differentiators checked against the new DawVert (agent loop).

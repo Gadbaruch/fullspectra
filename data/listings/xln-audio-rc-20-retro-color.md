@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 2 (Nov 2026) adds Echo, Codec and Grains effects"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 differentiators:
   - text: "Six modules (noise, wobble, distort, digital, space, magnitude) recreate the imperfections of old recording gear."
   - text: "A master Magnitude knob scales everything at once."

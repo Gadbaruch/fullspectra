@@ -23,7 +23,7 @@ differentiators:
   - text: Sequencer steps hold numbers that pick a note or inversion of whatever chord is playing, so one pattern follows any progression.
   - text: Imports a MIDI file and converts its rhythm and playing style into a pattern you can apply to other chords.
   - text: Its presets also feed the separate ChordConverter plug-in, which renders hundreds of MIDI files from an imported progression in one go.
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: automatic
     why: "Turns plain chords into riffs, basslines and piano parts as soon as you press play."

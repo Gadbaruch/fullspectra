@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Pulled out of Guitar Rig 7 Pro: wow, flutter, saturation and noise."
   - text: "A small, single-purpose tape effect."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: lo-fi
     why: "Wow, flutter, hiss and rolled-off highs of worn tape."

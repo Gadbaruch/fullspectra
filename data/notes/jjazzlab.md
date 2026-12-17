@@ -16,3 +16,4 @@ For data/listings/jjazzlab.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/new-experimental from the README: a complete application for generating backing tracks
 - 2026-12-17 differentiators compared with the live listings in workstations/new-experimental
+- 2026-12-17 differentiators checked against the new IanniX and ProWave (agent loop).

@@ -21,6 +21,7 @@ first_release_confidence: medium
 last_update: "2025-08"
 last_update_note: "Version 0.2.1, 8 Aug 2025 (GitHub and PyPI); code changes continued to Nov 2026"
 added: 2026-12-17
+peers_checked: 2026-12-17
 keywords:
 - k: generative
   why: "Patterns can be random walks, Markov chains, L-systems or Euclidean rhythms."

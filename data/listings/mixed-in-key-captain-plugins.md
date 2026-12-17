@@ -21,7 +21,7 @@ differentiators:
   - text: Five linked plug-ins (Chords, Melody, Deep for bass, Play and Beat) share one chord progression and stay in sync.
   - text: Includes 250 sounds, sampled and Phase Plant patches, so parts play without loading a separate instrument.
   - text: Magic Buttons generate variations of a chord, melody or bass part, which export as MIDI or audio.
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: scale-locked
     why: "Everything is written in the key and scale you set."

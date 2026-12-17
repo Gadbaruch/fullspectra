@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Four reorderable degradation modules, from broken-mic convolution to MP3 artefacts and CD skips."
   - text: "Also runs as AUv3 on iOS."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
