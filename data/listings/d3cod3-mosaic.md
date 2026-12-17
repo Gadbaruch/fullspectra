@@ -85,9 +85,6 @@ community:
   - type: Discord
     status: official
     url: https://discord.com/invite/sPJr6EEpyG
-  - type: Forum
-    status: official
-    url: https://mosaicforum.cryptoriot.art/
   channels:
   - label: YouTube
     url: https://www.youtube.com/@d3cod3Channel
