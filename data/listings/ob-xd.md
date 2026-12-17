@@ -119,4 +119,4 @@ used_by: []
 ---
 
 ## Summary
-OB-Xd is a polysynth inspired by the Oberheim OB-X, made for brass, strings and wide pads. Each voice has two oscillators, a filter and two envelopes, and differs slightly from the next. Version 2 is free and still a common first analogue-style synth; version 4, from November 2026, is a paid rebuild with split and layered sounds and an arpeggiator.
+OB-Xd is a polysynth inspired by the Oberheim OB-X, made for brass, strings and wide pads. Each voice has two oscillators, a filter and two envelopes, and differs slightly from the next. Version 2 is free for any use; version 4, from November 2026, is a paid rebuild with split and layered sounds and an arpeggiator.
