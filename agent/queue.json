@@ -12881,6 +12881,87 @@
    "status": "queued",
    "added": "2026-12-16",
    "new_maker": true
+  },
+  {
+   "name": "AudioRoute",
+   "developer": "Arvital Audio",
+   "url": "https://audio-route.com/",
+   "why": "records system audio, or only the apps you pick, into a DAW track, another app or a WAV; macOS and Windows; €39 one-time, 14-day trial; covered by Sound On Sound, MusicRadar and BPB",
+   "sources": [
+    "https://audio-route.com/",
+    "https://www.soundonsound.com/news/audioroute-arvital-audio",
+    "https://bedroomproducersblog.com/2026/12/16/audioroute-deal/"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
+  },
+  {
+   "name": "Kaleodoscopic Sounds",
+   "developer": "SampleScience",
+   "url": "https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html",
+   "why": "free ambient instrument released Dec 2026, VST/VST3/AU plus sampler formats; covered by BPB and Sonicstate. Runs as its own plug-in, so not a Kontakt-only library",
+   "sources": [
+    "https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html",
+    "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/"
+   ],
+   "score": 7,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
+  },
+  {
+   "name": "Rubigo Electric Piano",
+   "developer": "Rubigo Audio",
+   "url": "https://rubigo.audio/",
+   "why": "free physically modelled electric piano, VST3/CLAP/AU/standalone on Windows, macOS and Linux, first covered by Synthtopia 2026-12-16. rubigo.audio's robots.txt blocks our crawler: don't fetch it, use other sources",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
+  },
+  {
+   "name": "Dragger Synth",
+   "developer": "VTRsoftware (Victor Cuenca)",
+   "url": "https://apps.apple.com/us/app/dragger-synth/id6832980432",
+   "why": "touch-pad synth with five-part looper for iPhone, iPad (AUv3) and Android, $3.99 on the App Store; version 1.3 covered by Synthtopia 2026-12-16",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/16/dragger-synth-1-3-adds-sound-editor-free-packs-midi-learn/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
+  },
+  {
+   "name": "Waltz Loom",
+   "developer": "Night Bell & Field Notes",
+   "url": "https://night-bell-and-field-notes.jdelta757.chatgpt.site/waltz-loom/",
+   "why": "added with + by a visitor; free four-part music box editor in the browser, exports WAV and MIDI",
+   "sources": [
+    "https://night-bell-and-field-notes.jdelta757.chatgpt.site/waltz-loom/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
+  },
+  {
+   "name": "Youyu WAV Compare",
+   "developer": "Youyu",
+   "url": "https://youyu-wav.tancuyin.chatgpt.site/",
+   "why": "added with + by a visitor; free browser utility that finds the first audio difference between two WAV takes, files stay on the device",
+   "sources": [
+    "https://youyu-wav.tancuyin.chatgpt.site/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-17",
+   "new_maker": true
   }
  ]
 }

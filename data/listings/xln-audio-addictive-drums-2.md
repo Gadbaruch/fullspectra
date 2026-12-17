@@ -8,21 +8,21 @@ platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ 64-bit, Windows 10/11 64-bit · internet connection needed to install (XLN Online Installer) · standalone included · plays from MIDI controllers and e-drum kits"
 formats: [VST3, AU, AAX, Standalone]
 prices:
-  - { label: "Custom Collection", eur: 179, note: "plug-in + 9 expansions of your choice (3 kits, 3 MIDI beat packs, 3 kit pieces)" }
-  - { label: "Custom XL Collection", eur: 359, note: "plug-in + 18 expansions (6 + 6 + 6)" }
-  - { label: "Custom XXL Collection", eur: 549, note: "plug-in + 30 expansions (10 + 10 + 10)" }
+  - { label: "Addictive Drums 2", usd: 169, note: "plug-in with Core Content: the Core kit, 250+ presets and 5,000+ MIDI beats" }
+  - { label: "Addictive Drums 2 + 2 expansions", usd: 199, note: "the same plus 2 ADpaks of your choice" }
+  - { label: "Addictive Drums 2 + 10 expansions", usd: 549, note: "the same plus 10 ADpaks of your choice" }
 price_model: paid
-price_note: "List prices on xlnaudio.com, 8 Dec 2026 (all three shown on sale at half price that day) · pre-picked Curated Collections and single ADpaks, MIDIpaks and Kitpiece Paks also sold · Rent-to-Own offered · free 10-day full trial with five ADpaks, no card needed · no USD prices shown on the page we read"
+price_note: "List prices on xlnaudio.com, 17 Dec 2026 (all three shown on sale that day) · single ADpaks, MIDIpaks and Kitpiece Paks also sold · earlier owners can buy the Core Upgrade · free 10-day trial includes Core Content, no card needed"
 difficulty: beginner
 difficulty_reason: "Preset playlists and a beat library get a mixed kit going at once; the Edit and FX pages are there when you want them."
 first_release: "2014-07"
 first_release_confidence: medium
-last_update: "2026-11"
-last_update_note: "version 2.9.3, 23 Nov 2026 (XLN release notes); 2.5 redesign Oct 2024 (Gearnews)"
+last_update: "2026-12"
+last_update_note: "version 2.10.0, 15 Dec 2026 (XLN release notes; needs the new Core Content)"
 added: 2026-12-08
 differentiators:
-  - text: "No fixed core library: each collection is the plug-in plus the kits, MIDI beat packs and single kit pieces you pick from the ADpak, MIDIpak and Kitpiece Pak catalogue."
-  - text: "Sold in three sizes by expansion count (9, 18 or 30 expansions), with Rent-to-Own as another way to pay."
+  - text: "Comes with one Core kit (3 kicks, 8 snares, toms, cymbals and percussion); you grow it with ADpak kits, MIDIpak grooves and single kit pieces, and mix pieces from everything you own."
+  - text: "Version 2.10 adds a bus compressor and saturation, Heat and Air controls on the master channel, and two reverb engines, Modern and Convolution."
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
 peers_checked: 2026-12-15
 keywords:
@@ -52,17 +52,17 @@ links:
   - label: Support
     url: https://support.xlnaudio.com/hc/
 images:
-  - src: /images/tools/xln-audio-addictive-drums-2/explore.webp
-    alt: "Addictive Drums 2 Explore page: a drum kit with a preset playlist and Room, Overhead, Hihat, Snare and Kick knobs, flanked by kit-piece and FX panels"
+  - src: /images/tools/xln-audio-addictive-drums-2/explore-2-10.webp
+    alt: "Addictive Drums 2 Explore page: the Core kit with a preset list on the left and Room, Overhead, Hihat, Snare and Kick knobs on the right"
     source: "Image: XLN Audio"
-    permission: "official product page, https://www.xlnaudio.com/products/addictive_drums_2 (addictive-drums-2-gui-lockup-1352px-2x.png), downloaded 2026-12-08"
+    permission: "official product page, https://www.xlnaudio.com/products/addictive_drums_2 (2.10/screenshots/UI_Explore-2880w.webp), downloaded 2026-12-17"
   - src: /images/tools/xln-audio-addictive-drums-2/edit.webp
     alt: "Addictive Drums 2 Edit page: kick controls, Tone Designer, volume envelope, insert FX chain and the 10-channel mixer"
     source: "Image: XLN Audio"
     permission: "official product page, https://www.xlnaudio.com/products/addictive_drums_2 (features/fx-edit-01-904px-2x.jpg), downloaded 2026-12-08"
 demos:
-  - title: "What's new in Addictive Drums 2 (version 2.5.0)"
-    youtube_id: "ikaSahd3KFQ"
+  - title: "What's new in Addictive Drums 2 Core Upgrade"
+    youtube_id: "3AaptthWQWE"
     source: "XLN Audio (YouTube)"
     official: true
   - title: "Getting Started With Addictive Drums 2 (Crash-Course)"
@@ -93,10 +93,10 @@ mentions:
     date: "2014-07"
     note: "Review (Computer Music)."
   - outlet: "Gearnews"
-    title: "XLN Audio Addictive Drums 2.5 Update Announced"
+    title: "XLN Audio Addictive Drums Update v2.10: New Reverbs, Bus FX, and a Ton of New Presets"
     url: https://www.gearnews.com/xln-audio-addictive-drums-studio/
-    date: "2024-10"
-    note: "News on the 2.5 redesign, Trig Gate and Boost mode."
+    date: "2026-12"
+    note: "News on 2.10: the new Core kit, bus compression and saturation, and two new reverb types."
 community:
   places:
     - type: Support
@@ -130,4 +130,4 @@ used_by:
 ---
 
 ## Summary
-A drum instrument built around multi-sampled acoustic kits recorded in studios, with a mixer, per-piece editing and effects inside the plug-in. You build your library by picking expansions: ADpak kits, MIDIpak grooves and single kit pieces, then browse preset playlists, drag in beats from the Beats page, or play it from an e-drum kit or MIDI controller. Runs as a plug-in or standalone on Mac and Windows.
+A drum instrument built around multi-sampled acoustic kits recorded in studios, with a mixer, per-piece editing and effects inside the plug-in. It comes with one Core kit, 250+ presets and 5,000+ MIDI beats, and grows with expansions: ADpak kits, MIDIpak grooves and single kit pieces. Browse presets, drag in beats from the Beats page, or play it from an e-drum kit or MIDI controller. Runs as a plug-in or standalone on Mac and Windows.
