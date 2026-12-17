@@ -17,3 +17,4 @@ For data/listings/blokdust.md. Never shown on the site.
 - 2026-12-17 filed under workstations/modular-patching from the site: “Build instruments, create sounds and make self-playing musical worlds by connecting blocks”
 - 2026-12-17 differentiators compared with the live listings in workstations/modular-patching
 - 2026-12-17 the web app was opened and two example patches loaded; sound could not be heard
+- 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).

@@ -1,0 +1,18 @@
+# Remiqora: curator notes
+
+For data/listings/remiqora.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Unsigned, experimental installers, hence the risk label; nothing was installed.
+- Model licences are summarised from the project’s README (17 Dec 2026), not from each model’s own licence page.
+- All demos are the maker’s own; no independent review or press was found in one search.
+- Version 0.9 added instruments and drums in the editor; the 0.7 video predates them.
+- Used by: no dedicated search of the producer press; the tool is at most four months old.
+- Reddit (not open to our search) and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental, next to Ultimate Music Studio: “music generation and production studio” with “a built-in multitrack DAW” (README)

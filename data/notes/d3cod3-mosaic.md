@@ -16,3 +16,4 @@ For data/listings/d3cod3-mosaic.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/modular-patching from the README: “Visual Patching Creative-Coding Platform” for “real-time audio-visual compositions”
 - 2026-12-17 differentiators compared with the live listings in workstations/modular-patching
+- 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).

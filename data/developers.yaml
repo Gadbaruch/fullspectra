@@ -6909,3 +6909,53 @@ arthur-benilov-archie3d:
   about: "Developer of the Aeolus pipe organ plug-in."
   checked: false
   source: https://archie3d.github.io/aeolus_plugin/
+
+inikolax:
+  name: inikolax
+  site: https://remiqora.com/
+  kind: open-source
+  about: "Nikolay Cherkashin, developer of the local AI music studio Remiqora."
+  checked: false
+  source: https://github.com/inikolax/remiqora
+
+infinite-devices:
+  name: Infinite Devices
+  site: https://infinitedevices.org/
+  kind: indie
+  size: solo
+  about: "Naman Soni, musician and developer of the audiovisual workstation Infinite."
+  checked: false
+  source: https://github.com/n1m21n/Infinite
+
+miskibin:
+  name: miskibin
+  site: https://miskibin.github.io/synkopa/
+  kind: open-source
+  about: "Developer of the DAW Synkopa; a signal-processing engineer who has made music since 2010."
+  checked: false
+  source: https://github.com/miskibin/synkopa
+
+lolitemaultes:
+  name: LOLITEMAULTES
+  site: https://lolitemaultes.com/
+  kind: open-source
+  about: "Developer of the DAW Gridline."
+  checked: false
+  source: https://lolitemaultes.com/gridline/
+
+zamaudio:
+  name: ZamAudio
+  site: https://zamaudio.com/
+  kind: open-source
+  size: solo
+  about: "Damien Zammit, developer of zam-plugins and of Linux drivers for audio interfaces."
+  checked: false
+  source: https://linuxaudio.github.io/libremusicproduction/html/node/298.html
+
+stopbanning:
+  name: StopBanning
+  site: https://github.com/StopBanning
+  kind: open-source
+  about: "Developer of the music visualiser Toaster."
+  checked: false
+  source: https://github.com/StopBanning/toaster

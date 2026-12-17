@@ -16,3 +16,4 @@ For data/listings/airwindows-consolidated.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under effects/multi-fx: one plug-in holding many kinds of processor (developer page)
 - 2026-12-17 first release from the page date and launch video, 6 May 2024
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new zam-plugins: still true (agent loop).

@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 0.3.3, 23 Nov 2026 (GitHub releases); the README says core development is paused"
 added: 2026-12-17
+peers_checked: 2026-12-17
 keywords:
 - k: linear
   why: "You record and arrange tracks along a timeline."

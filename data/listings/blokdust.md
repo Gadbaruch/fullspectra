@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.3.0, 16 Dec 2026 (GitHub releases)"
 added: 2026-12-17
+peers_checked: 2026-12-17
 keywords:
 - k: playful
   why: "Coloured shapes fire particles and lasers at each other to make sound."

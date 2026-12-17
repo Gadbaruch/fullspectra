@@ -1,0 +1,19 @@
+# Infinite: curator notes
+
+For data/listings/infinite.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Unsigned builds, hence the risk label; nothing was installed.
+- The free app’s README calls every future version a free update; the plug-in page says the same for the plug-in.
+- Bedroom Producers Blog also covered it (Sep 2026); not read.
+- Both demos are by the maker and may predate version 2.
+- Node count (372) is the macOS figure from the README.
+- Used by: no dedicated search of the producer press; the tool is at most four months old.
+- Reddit (not open to our search) and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/modular-patching: “free, open-source node-based audiovisual workstation” (README); it also has a DAW-style timeline, so New & experimental was the alternative

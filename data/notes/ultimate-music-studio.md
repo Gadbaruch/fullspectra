@@ -18,3 +18,4 @@ For data/listings/ultimate-music-studio.md. Never shown on the site.
 - 2026-12-17 differentiators compared with the live listings in workstations/new-experimental
 - 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).
 - 2026-12-17 differentiators checked against the new IanniX and ProWave (agent loop).
+- 2026-12-17 differentiators checked against the new Remiqora: still true (agent loop).

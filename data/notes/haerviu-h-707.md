@@ -17,3 +17,4 @@ For data/listings/haerviu-h-707.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-17 filed under workstations/full-daws: the developer calls it "a complete DAW for Mac"
 - 2026-12-17 differentiators compared with the live listings in workstations/full-daws
+- 2026-12-17 differentiators checked against the new Synkopa and Gridline: still true (agent loop).

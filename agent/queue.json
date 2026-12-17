@@ -10930,9 +10930,10 @@
     "https://github.com/inikolax/remiqora"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "remiqora"
   },
   {
    "name": "ProWave",
@@ -10957,9 +10958,10 @@
     "https://github.com/n1m21n/Infinite"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "infinite"
   },
   {
    "name": "INTERSECT",
@@ -10984,9 +10986,10 @@
     "https://github.com/miskibin/synkopa"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "synkopa"
   },
   {
    "name": "zam-plugins",
@@ -10997,9 +11000,10 @@
     "https://github.com/zamaudio/zam-plugins"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zam-plugins"
   },
   {
    "name": "Device",
@@ -11012,7 +11016,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "17 Dec 2026: held for Gad. Official name is Device DAW; its first commit describes a measured audit of an unnamed \"reference app\" (layout, design tokens, shortcuts), and it calls itself a successor to Splice Create. Facts otherwise check out"
   },
   {
    "name": "Toaster",
@@ -11023,9 +11028,10 @@
     "https://github.com/StopBanning/toaster"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "toaster"
   },
   {
    "name": "JC303",
@@ -11050,9 +11056,10 @@
     "https://github.com/lolitemaultes/Gridline"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "gridline"
   },
   {
    "name": "KnobKraft Orm",

@@ -17,3 +17,4 @@ For data/listings/web-synth.md. Never shown on the site.
 - 2026-12-17 filed under workstations/modular-patching from the app’s welcome page
 - 2026-12-17 differentiators compared with the live listings in workstations/modular-patching
 - 2026-12-17 the app was opened and loads; sound could not be heard
+- 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).

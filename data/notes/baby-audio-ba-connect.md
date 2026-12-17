@@ -15,3 +15,4 @@ For data/listings/baby-audio-ba-connect.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: "Open-World Music Lab", "standalone micro-DAW" and instrument plugin (product page). Price set to free while the beta is free and fully working, as with Dublive.
 - 2026-12-16 differentiators re-checked against new tool in this category (`noisecraft`): no claim broken (agent loop).
 - 2026-12-17 differentiators checked against new peer(s) blokdust, web-synth, d3cod3-mosaic (agent loop). Nothing contradicted.
+- 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).

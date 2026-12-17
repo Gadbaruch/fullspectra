@@ -1,0 +1,18 @@
+# zam-plugins: curator notes
+
+For data/listings/zam-plugins.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The official screenshots are from 2016. The repository still uses the same panel artwork for these three; ZamTube’s panel was not used because its circuit changed in 4.4.
+- First release: announced 22 Oct 2013 (zamaudio.com/870); the first “stable” version tag is from December 2013.
+- The count of 19 is from the project’s Makefile. ZamSynth, ZamPiano, ZamSFZ and ZamChild670 are in the source but not in the builds.
+- The Windows and Mac binaries cost $25 in 2016; since version 4.0 all are free.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing.
+- Reddit (not open to our search) and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/multi-fx, like Calf and Airwindows Consolidated: “collection of LV2/LADSPA/VST/JACK audio plugins for sound processing” (developer page)

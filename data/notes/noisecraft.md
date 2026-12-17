@@ -18,3 +18,4 @@ For data/listings/noisecraft.md. Never shown on the site.
 - 2026-12-16 filed under workstations/modular-patching: the README calls it a "visual programming language and platform", inspired by Pure Data and Max
 - 2026-12-16 differentiators compared with the live listings in workstations/modular-patching
 - 2026-12-17 differentiators checked against new peer(s) blokdust, web-synth, d3cod3-mosaic (agent loop). Nothing contradicted.
+- 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).
