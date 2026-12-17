@@ -11,7 +11,7 @@ formats:
   - Standalone
 price_usd: 0
 price_model: free
-price_note: Pair comparison is free (17 Dec 2026); a separate offline batch tool, Youyu WAV Review, is CNY 9.90
+price_note: Pair comparison is free (17 Dec 2026); the page also advertises a paid batch tool, whose sales page could not be found
 difficulty: beginner
 difficulty_reason: Drop in two files and read the result.
 first_release: "2026"
@@ -47,8 +47,6 @@ stores: []
 links:
   - label: Developer
     url: https://youyu-wav.tancuyin.chatgpt.site/
-  - label: Youyu WAV Review (paid batch tool)
-    url: https://xiaostarfire.com/creators/a-ccaa/products/wav-retake-review/?lang=en
 demos: []
 mentions: []
 community: {}

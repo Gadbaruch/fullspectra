@@ -8,7 +8,7 @@ platforms:
   - Windows
   - macOS
   - Linux
-platforms_note: Windows 10/11 x64 · macOS 11 or later, Apple Silicon only · Linux x64 AppImage · hosts CLAP, VST3 and VST2
+platforms_note: "Builds are unsigned, so your system may warn on first launch · Windows 10/11 x64 · macOS 11 or later, Apple Silicon only · Linux x64 AppImage · hosts CLAP, VST3 and VST2"
 formats:
   - Standalone
 price_usd: 0

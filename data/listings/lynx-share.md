@@ -8,7 +8,7 @@ platforms:
   - Windows
   - macOS
   - Linux
-platforms_note: Windows 10/11 64-bit · macOS 11 or later, Apple Silicon and Intel · Linux x86_64 or arm64 · hosts VST3, CLAP and JSFX everywhere, AU on macOS, LV2 on Linux, VST2 on Windows and Linux
+platforms_note: "Builds are unsigned, so Windows and macOS warn on first launch · Windows 10/11 64-bit · macOS 11 or later, Apple Silicon and Intel · Linux x86_64 or arm64 · hosts VST3, CLAP and JSFX everywhere, AU on macOS, LV2 on Linux, VST2 on Windows and Linux"
 formats:
   - Standalone
 price_usd: 0

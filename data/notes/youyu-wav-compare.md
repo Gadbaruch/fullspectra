@@ -8,7 +8,7 @@ For data/listings/youyu-wav-compare.md. Never shown on the site.
 ## Missing / to check
 - First release is not stated; "2026" is a guess.
 - Tried with the built-in example only, not with our own files. The page says development is AI-assisted.
-- The paid batch tool’s page was not opened; its price is from this page.
+- The paid batch tool (Youyu WAV Review, advertised at CNY 9.90) links to a page that returned 404 on 17 Dec 2026; not linked from the listing.
 - Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
 
 ## History
@@ -16,3 +16,4 @@ For data/listings/youyu-wav-compare.md. Never shown on the site.
 - 2026-12-17 added with + by a visitor; the "one note changed" example was run in a browser and reported 0:02.000
 - 2026-12-17 filed under utilities/metering-analysis: file analysis and A/B listening; it does not edit, so not audio-editors
 - 2026-12-17 differentiators compared with the live listings in utilities/metering-analysis
+- 2026-12-17 removed the link to the paid batch tool: its page returns 404

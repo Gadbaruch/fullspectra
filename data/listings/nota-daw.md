@@ -8,7 +8,7 @@ platforms:
   - Windows
   - macOS
   - Linux
-platforms_note: macOS 12 or later, Apple Silicon and Intel · Windows 10/11, plus an ARM build for Windows 11 · Linux AppImage for x86_64 and ARM · hosts VST3, and AU on macOS
+platforms_note: "Builds are unsigned, so macOS and Windows warn on first launch · macOS 12 or later, Apple Silicon and Intel · Windows 10/11, plus an ARM build for Windows 11 · Linux AppImage for x86_64 and ARM · hosts VST3, and AU on macOS"
 formats:
   - Standalone
 price_usd: 0
