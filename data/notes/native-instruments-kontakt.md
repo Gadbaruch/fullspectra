@@ -29,3 +29,4 @@ For data/listings/native-instruments-kontakt.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against FlipCraft 2: still true.
 - 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change
 - 2026-12-17 critic: Visit developer now opens the free Player page (free-edition rule), editions moved to a price table, the 15-minute limit on non-Player libraries added, and an unsourced "most commercial libraries" claim removed (agent loop).
+- 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).

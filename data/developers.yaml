@@ -6859,3 +6859,53 @@ prowave-contributors:
   about: "The open-source project behind the ProWave DAW."
   checked: false
   source: https://github.com/fabox-os/Pro-Wave
+
+airwindows:
+  name: Airwindows
+  site: https://www.airwindows.com/
+  kind: indie
+  about: "Chris Johnson’s free effects, a new one most weeks, funded through Patreon."
+  checked: false
+  source: https://www.airwindows.com/consolidated/
+
+midilab:
+  name: midilab
+  site: https://midilab.co/
+  kind: open-source
+  about: "Open-source electronic instruments, in software and as DIY hardware."
+  checked: false
+  source: https://midilab.co/jc303/
+
+ultramaster-group:
+  name: Ultramaster Group
+  site: https://kayrock.org/kr106/
+  kind: open-source
+  founded: 2000
+  about: "Two friends who started making Linux music software in Brooklyn in 2000 and returned to it in 2026."
+  checked: false
+  source: https://kayrock.org/kr106/
+
+discodsp:
+  name: discoDSP
+  site: https://www.discodsp.com/
+  kind: indie
+  founded: 2002
+  about: "Maker of synths, samplers and effects for desktop and iOS."
+  checked: false
+  source: https://www.discodsp.com/obxd/
+
+tucktuckg00se:
+  name: tucktuckg00se
+  site: https://github.com/tucktuckg00se
+  kind: open-source
+  about: "Developer of the sample slicer INTERSECT."
+  checked: false
+  source: https://tucktuckg00se.github.io/INTERSECT/
+
+arthur-benilov-archie3d:
+  name: "Arthur Benilov (Archie3d)"
+  site: https://github.com/Archie3d
+  kind: open-source
+  about: "Developer of the Aeolus pipe organ plug-in."
+  checked: false
+  source: https://archie3d.github.io/aeolus_plugin/

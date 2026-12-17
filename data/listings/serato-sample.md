@@ -23,7 +23,7 @@ differentiators:
   - text: "Uses Serato's DJ time-stretching and key detection to sync any sample to the project's tempo and key."
   - text: "Separates stems (vocals, melody, bass, drums) inside the plugin before you chop."
   - text: "Find Samples picks promising cue points automatically and maps them to up to 32 colour-coded pads."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: hands-on
     why: "Pads and cue points from DJ software."

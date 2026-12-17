@@ -12,3 +12,4 @@ For data/listings/rhodes-pianology.md. Never shown on the site.
 
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: three "meticulously sampled pianos" with "acoustic realism" controls (product page).
+- 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).

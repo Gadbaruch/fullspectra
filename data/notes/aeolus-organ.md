@@ -1,0 +1,16 @@
+# Aeolus: curator notes
+
+For data/listings/aeolus-organ.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The official screenshot shows version 0.1.10; 0.3.0 added a resizable window. No newer official image was found (site and repo checked).
+- Whether the builds are signed is not stated; they were not downloaded.
+- The original Aeolus (Fons Adriaensen, 2004) is a separate Linux program, mostly unmaintained per this README; not listed.
+- No press coverage found beyond a KVR product page. Used by: one shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/real-instruments/keys: “Pipe organ emulator using additive synthesis” (README)

@@ -34,8 +34,8 @@ sections:
     picks:
       - tool: zl-equalizer-2
         why: "The mixing EQ: up to 24 bands on a live spectrum, any of which can react to level like a compressor. Ready-made builds for Linux, Windows and macOS."
-      - tool: paulxstretch
-        why: "Extreme time-stretching: a few seconds of sound become hours of slow drift, then a chain of spectral stages reshapes it. For drones, pads and long textures."
+      - tool: airwindows-consolidated
+        why: "Hundreds of small effects in one plug-in, from console emulation to reverb, each with its maker’s notes beside the knobs. A new build follows each new effect."
       - tool: chow-tape-model
         why: "A physical model of reel-to-reel tape: drive, bias, speed, wow and flutter, and worn-tape degradation."
   - heading: Patch and host

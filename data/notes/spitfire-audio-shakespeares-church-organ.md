@@ -29,3 +29,4 @@ For data/listings/spitfire-audio-shakespeares-church-organ.md. Never shown on th
 - 2026-12-15 differentiators checked against the new Elpiano (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Resonant Grand, Stretchable (agent loop).
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
+- 2026-12-17 “The only pipe organ in this category” reworded: Aeolus is one too (agent loop).

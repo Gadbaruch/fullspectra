@@ -37,7 +37,7 @@ differentiators:
   - text: 16 pads in each of eight banks, with a 16-step sequencer and swing, laid out like a pad sampler rather than across a keyboard.
   - text: "Comes without a sound library on purpose: you load files or, in the app, record your own."
   - text: The $3.99 iOS and Android app works offline and takes external MIDI controllers.
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: hands-on
     why: Built around playing 16 pads with your fingers.

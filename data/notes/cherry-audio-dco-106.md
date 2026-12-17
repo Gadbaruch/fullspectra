@@ -21,3 +21,4 @@ For data/listings/cherry-audio-dco-106.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 critic: OS minimums, 16-voice polyphony, MPE and the demo limit added; Howard Jones added to used_by from the maker's page (agent loop).
 - 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).

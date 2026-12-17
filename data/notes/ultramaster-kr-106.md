@@ -1,0 +1,17 @@
+# Ultramaster KR-106: curator notes
+
+For data/listings/ultramaster-kr-106.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the GitHub repo calls it a port of a 2001 synth, while SYNTH ANATOMY says the original was never finished. 2026-03 is the first public release of this version (v2.0.0, 7 Mar 2026).
+- Preset counts differ: 240 in the README, 128 on the site, 256 in the user’s guide (two banks of 128). The listing follows the guide.
+- Whether the installers are signed is not stated; they were not downloaded. The browser version was not opened.
+- Used by: one shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/synths/analog-style: “virtual analog synthesizer inspired by the classic Roland Juno polysynths” (developer page)
+- 2026-12-17 developer named Ultramaster Group after the site’s own history; the site belongs to Karl LaRocca’s Kayrock

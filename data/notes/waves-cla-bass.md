@@ -39,3 +39,4 @@ For data/listings/waves-cla-bass.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new Airwindows Consolidated: still true (agent loop).

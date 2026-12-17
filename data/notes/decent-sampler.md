@@ -17,3 +17,4 @@ For data/listings/decent-sampler.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under instruments/sample-based/samplers: the product page calls it a sample player plugin
 - 2026-12-16 differentiators compared with the live listings in instruments/sample-based/samplers
+- 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).

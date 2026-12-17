@@ -17,3 +17,4 @@ For data/listings/gforce-m-tron-pro-iv.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new Elpiano (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Resonant Grand, Stretchable (agent loop).
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
+- 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).

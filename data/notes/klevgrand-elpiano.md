@@ -16,3 +16,4 @@ For data/listings/klevgrand-elpiano.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "designed to capture the soul and character of vintage electromechanical pianos", "every model responds with depth and realism".
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Resonant Grand, Stretchable (agent loop).
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
+- 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).

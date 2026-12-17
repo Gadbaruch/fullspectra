@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "Split a finished song into vocals, drums, bass and the rest, then sample, remix or DJ with the parts."
 how_picked: "Tools that separate a mixed track into stems: free open-source models, dedicated separator apps and plugins, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus one that turns the parts into MIDI."
-updated: 2026-12-15
+updated: 2026-12-17
 sections:
   - heading: Free, open-source separators
     picks:
@@ -26,8 +26,6 @@ sections:
         why: "The pattern-based beat-making DAW lists stem separation among its tools, next to the Channel Rack and piano roll (features vary by edition)."
       - tool: steinberg-cubase
         why: "Version 16 adds six-stem separation, next to Spectral AudioWarp and Cubase's detailed MIDI editing."
-      - tool: avid-pro-tools
-        why: "The 2026.11 update adds AI stem separation to the DAW long used in commercial studios and post."
       - tool: universal-audio-luna
         why: "Version 3.0 adds stem separation, audio-to-MIDI and lyric and chord tools powered by Moises."
       - tool: serato-studio
@@ -36,6 +34,8 @@ sections:
         why: "A loop-based Mac DAW whose SEPARATOR splits a song into drums, bass and the rest, offline, then drops each part onto a track in time."
   - heading: Sample it, play it
     picks:
+      - tool: intersect
+        why: "A free, open-source sample slicer that splits a song into stems on your own computer, then chops them together, with each stem’s level and mute set per slice."
       - tool: native-instruments-maschine
         why: "Maschine 3 adds stem separation (iZotope RX tech) for sampling, so you can split a source before chopping it onto the pads."
       - tool: native-instruments-traktor-pro

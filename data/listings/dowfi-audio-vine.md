@@ -31,7 +31,7 @@ differentiators:
   - text: "Each note picks a sample from a shared pool of up to 256 one-shots and loops, unless you pin sounds to specific keys."
   - text: "SPROUT lets Color, Bloom, Spread and Tail switch in and out with every note, so repeated phrases change texture."
   - text: "A one-person plugin at $39.99, with samples shown as small pixel creatures rather than a list of zones."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 tags: [funky-design]
 industry_use: none found
 risk_label: none

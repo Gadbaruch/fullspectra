@@ -10970,9 +10970,10 @@
     "https://github.com/tucktuckg00se/INTERSECT"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "intersect"
   },
   {
    "name": "Synkopa",
@@ -11035,9 +11036,10 @@
     "https://github.com/midilab/jc303"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "jc-303"
   },
   {
    "name": "Gridline",
@@ -11087,9 +11089,10 @@
     "https://github.com/reales/OB-Xd"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ob-xd"
   },
   {
    "name": "MAGDA",
@@ -11216,9 +11219,10 @@
     "https://github.com/kayrockscreenprinting/ultramaster_kr106"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ultramaster-kr-106"
   },
   {
    "name": "Geonkick",
@@ -11295,9 +11299,10 @@
     "https://github.com/Archie3d/aeolus_plugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "aeolus-organ"
   },
   {
    "name": "SQ8L",
@@ -11452,9 +11457,10 @@
     "https://apps.apple.com/us/app/id6775213422"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "airwindows-consolidated"
   },
   {
    "name": "AudioKit Synth One J6",
@@ -12999,6 +13005,18 @@
    "why": "VST3 successor to Calf Studio Gear, Linux only, 2.19.0 on 19 Nov 2026; named by the listed Calf's README",
    "sources": [
     "https://github.com/boomshop/calfnxt"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Retromulator",
+   "developer": "discoDSP",
+   "url": "https://www.discodsp.com/retromulator/",
+   "why": "rack of classic synth cores, now the home of OB-Xd 2; check whether other cores need hardware firmware",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/11/16/discodsp-updates-ob-xd-and-retromulator-with-new-hardware-inspired-features/"
    ],
    "score": 2,
    "status": "queued",

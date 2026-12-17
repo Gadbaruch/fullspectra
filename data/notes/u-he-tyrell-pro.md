@@ -16,3 +16,4 @@ For data/listings/u-he-tyrell-pro.md. Never shown on the site.
 - 2026-12-16 filed under instruments/synths/analog-style from the product page: "Modern Analogue Synthesizer"
 - 2026-12-16 differentiators compared with every live listing in Analog-style synths
 - 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).

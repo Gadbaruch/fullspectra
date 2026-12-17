@@ -14,3 +14,4 @@ For data/listings/sinevibes-cache.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: Sinevibes describes multiple buffer-based effects in one plugin, up to 12 at a time.
 - 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new Airwindows Consolidated: still true (agent loop).

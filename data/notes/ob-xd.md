@@ -1,0 +1,19 @@
+# OB-Xd: curator notes
+
+For data/listings/ob-xd.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Desktop OB-Xd 3: its price is no longer shown on the product page, so it has no price row.
+- OB-Xd 4 list price: the page gives $199 with a launch price of $99 until 31 Dec 2026, so $199 is listed. Euro prices were not shown.
+- First release: the README says only “2012 to 2014: original development by 2Dat”; discoDSP has maintained it since 2014.
+- Formats: LV2 is Linux only in version 2; AUv3 is the iOS apps.
+- Retromulator (discoDSP), which now contains OB-Xd 2, is not listed; its other cores may need hardware firmware, so check before listing.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found tutorials only. Equipboard has a page but refuses automated reading. Reddit was not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/synths/analog-style: “polyphonic analog modeled synthesizer” (developer page)
+- 2026-12-17 OB-Xf (Surge Synth Team) is a separate continuation of the original open-source code and stays its own listing

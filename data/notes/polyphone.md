@@ -16,3 +16,4 @@ For data/listings/polyphone.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under instruments/sample-based/samplers: the developer calls it a soundfont editor; it builds and plays sampled instruments
 - 2026-12-16 differentiators compared with the live listings in instruments/sample-based/samplers
+- 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).

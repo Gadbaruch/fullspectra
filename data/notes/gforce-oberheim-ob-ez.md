@@ -16,3 +16,4 @@ For data/listings/gforce-oberheim-ob-ez.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Analog-style: a model of the Oberheim 8-Voice (product page), next to the other Oberheim models.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.
+- 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).

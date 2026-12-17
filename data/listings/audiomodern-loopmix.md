@@ -26,7 +26,7 @@ differentiators:
   - text: "Exports each track's pattern as MIDI as well as audio stems, and can send MIDI to other plug-ins or hardware."
   - text: "Has an iPad version that runs standalone or as an AUv3, sold separately from the desktop plug-in."
 tags: [generative]
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: loop-based
     why: "Built around loading up to six loops and remixing them."

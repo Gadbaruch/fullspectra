@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A subscription cloud library of loops and instruments, updated daily."
   - text: "Kits lock to your key and tempo; black keys add modifiers."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: playful
     why: "Keys trigger loops and modifiers, so you perform with samples."

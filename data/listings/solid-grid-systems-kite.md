@@ -28,7 +28,7 @@ differentiators:
   - text: "Pro patches several sampler engines and effects together with cables in a scene graph."
   - text: "The free version saves and exports with no time limit, but holds five samples per project and has no effects."
   - text: "Has a step sequencer and pattern sections built in, so a beat can be finished without a DAW."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 tags: []
 industry_use: none found
 url: https://kitesampler.com/download/

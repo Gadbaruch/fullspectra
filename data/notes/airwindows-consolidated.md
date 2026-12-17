@@ -1,0 +1,18 @@
+# Airwindows Consolidated: curator notes
+
+For data/listings/airwindows-consolidated.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The number of effects differs by source: “nearly 400” on the Airwindows page (2024), “more than 350” in the manual, “500+” in the App Store. The listing says “hundreds”.
+- The screenshot is from the May 2024 build; no newer official one was found (site and repo checked).
+- Bedroom Producers Blog (8 May 2024) and KVR also covered it; BPB answers with a bot check, so it was not read or cited.
+- Used by: James Holden’s interview is about the separate plug-ins. Thys (Noisia) also names Airwindows in a 2020 MusicRadar interview; left out because it says only that he finds them amazing. Reddit and Equipboard were not checked.
+- The VCV Rack module is linked from the maker’s page; it needs VCV Rack, so it is not counted as a format.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/multi-fx: one plug-in holding many kinds of processor (developer page)
+- 2026-12-17 first release from the page date and launch video, 6 May 2024

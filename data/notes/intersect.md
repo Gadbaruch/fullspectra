@@ -1,0 +1,17 @@
+# INTERSECT: curator notes
+
+For data/listings/intersect.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker says builds are unsigned, hence the risk label; nothing was installed.
+- The stem models are separate downloads (13 MB to about 1.4 GB) and need an ONNX Runtime bundle; the docs say all four are MIT. The model pages themselves were not checked.
+- It can also import audio from a pasted link (YouTube, SoundCloud…) through yt-dlp. Left out of the listing: rights to that audio are the user’s to clear.
+- Bedroom Producers Blog covered it (24 Mar 2026) and the README cites its Top 50 Free Plugins of 2026; not read (bot check).
+- Used by: one shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/sample-based/samplers: “sample slicer instrument plugin” (developer site)
