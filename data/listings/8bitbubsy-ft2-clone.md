@@ -6,7 +6,7 @@ developer: 8bitbubsy
 developer_note: "Olav Sørensen, who also makes the ProTracker 2 clone; releases on 16-bits.org"
 category: workstations/trackers
 platforms: [Windows, macOS, Linux]
-platforms_note: "Windows 7 SP1 and later (64-bit, plus a 32-bit build), macOS 10.11 and later (Intel and Apple silicon) · Linux: community packages (listed on Repology) or compile from source; the author doesn't support Linux builds · written in C with SDL 2 · standalone app"
+platforms_note: "Windows 7 SP1 and later (64-bit, plus a 32-bit build), macOS 10.11 and later (Intel and Apple silicon) · Linux: 64-bit packages linked from the download page, community packages (Repology) or compile from source; the author doesn't support Linux builds · written in C with SDL 2 · standalone app"
 formats: [Standalone]
 price_usd: 0
 price_model: open-source
@@ -16,8 +16,8 @@ difficulty: advanced
 difficulty_reason: "A faithful copy of a 1990s DOS tracker: hexadecimal pattern editing, effect commands and keyboard shortcuts you need to learn, with no modern onboarding."
 first_release: "2016"
 first_release_confidence: low
-last_update: "2026-11"
-last_update_note: "v2.30, 30 Nov 2026 (16-bits.org changelog); several releases a month in Oct–Nov 2026. First stable v1.00 was 25 Sep 2019; the release year 2016 is from the licence's copyright line."
+last_update: "2026-12"
+last_update_note: "v2.31, 12 Dec 2026 (16-bits.org changelog); several releases a month in Oct–Nov 2026. First stable v1.00 was 25 Sep 2019; the release year 2016 is from the licence's copyright line."
 added: 2026-12-09
 differentiators:
   - text: "Recreates the MS-DOS FastTracker II screen for screen, with its XM replayer ported directly from the original FT2 source code."

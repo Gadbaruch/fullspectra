@@ -17,7 +17,7 @@ difficulty_reason: "Installers for each system, but a large model download and, 
 first_release: "2026-12"
 first_release_confidence: "high"
 last_update: "2026-12"
-last_update_note: "v0.2.2 (GitHub release, 15 Dec 2026)"
+last_update_note: "v0.3.0 (GitHub release, 16 Dec 2026)"
 keywords: [{"k": "generative", "why": "Writes a whole song from a description."}, {"k": "high-level", "why": "You describe style, language and lyrics; it handles notes and sound."}, {"k": "experimental", "why": "Lets you edit the written score, or change how many passes the model makes."}]
 differentiators: [{"text": "Plays the song while it is still writing it, with first sound after 4 to 11 seconds on the machines its makers list."}, {"text": "Ships as a desktop app with a song library, alongside the command line and a local API."}, {"text": "Can write melody and chords as an editable score first, then sing your changed version or transpose it."}, {"text": "Open weights with limits: free to use commercially up to $500,000 in yearly revenue, but not to run a music-generation service."}]
 tags: []

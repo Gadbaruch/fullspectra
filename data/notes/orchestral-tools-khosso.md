@@ -20,3 +20,4 @@ For data/listings/orchestral-tools-khosso.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (ample-sound-china-traditional-percussion, excite-audio-bloom-drum-percussion); still hold, `vs` updated (Claude).
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
+- 2026-12-17 critic: image alt text named an instrument list the image does not show; VST2 added (agent loop).

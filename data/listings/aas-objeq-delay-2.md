@@ -5,17 +5,17 @@ slug: aas-objeq-delay-2
 developer: Applied Acoustics Systems
 category: effects/delay
 platforms: [macOS, Windows]
-platforms_note: "macOS (64-bit, Apple Silicon and Intel) · Windows 10+ 64-bit · NKS support"
+platforms_note: "macOS 10.13+ (Apple Silicon and Intel) · Windows 10+ 64-bit · NKS support"
 formats: [VST3, AU, AAX]
 price_usd: 99
 price_model: paid
 price_note: "$99 list on AAS's store ($49 on sale) · free demo"
 difficulty: intermediate
 difficulty_reason: "Modules are clear; combining resonators, topologies and modulation takes time."
-first_release: "2026"
-first_release_confidence: medium
-last_update: "2026"
-last_update_note: "Version 2 of the 2017 Objeq Delay; reviewed May 2026"
+first_release: "2026-04"
+first_release_confidence: high
+last_update: "2026-04"
+last_update_note: "v2.0.0, 6 Apr 2026 (AAS version history); version 2 of the 2017 Objeq Delay"
 added: 2026-12-09
 peers_checked: 2026-12-16
 differentiators:

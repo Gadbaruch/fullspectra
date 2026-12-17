@@ -9,13 +9,13 @@ platforms_note: "macOS (64-bit, Apple Silicon and Intel) · Windows 10+ 64-bit �
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 199
 price_model: paid
-price_note: "$199 list on AAS's store ($99 on sale) · bundle with sound packs available · free demo"
+price_note: "$199 list on AAS's site, read 17 Dec 2026 ($99 on sale) · bundle with all 22 sound packs $399 · free demo"
 difficulty: intermediate
 difficulty_reason: "Presets play right away; editing two resonators per layer takes learning."
 first_release: "2020-10"
 first_release_confidence: high
-last_update: "2025-10"
-last_update_note: "Sound packs still added (Pulse Noir, Oct 2025)"
+last_update: "2025-12"
+last_update_note: "v3.2.0, 17 Dec 2025 (AAS version history): redesigned Settings panel and fixes"
 added: 2026-12-09
 peers_checked: 2026-12-16
 instrument: [percussion, mallets]

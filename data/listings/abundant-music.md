@@ -10,13 +10,13 @@ platforms_note: "HTML5"
 formats: [Standalone]
 price_usd: 0
 price_model: open-source
-price_note: "Free in the browser · open source"
+price_note: "Free in the browser · open source (MIT)"
 difficulty: beginner
 difficulty_reason: "Press generate; tweak settings if you like."
 first_release: "2013-01"
 first_release_confidence: medium
-last_update: "2017-03"
-last_update_note: "Available on itch.io in Dec 2026"
+last_update: "2017-10"
+last_update_note: "Last commit to the source, 17 Oct 2017 (GitHub); the itch.io page marks it on hold"
 added: 2026-12-09
 tags: [open-source]
 differentiators:

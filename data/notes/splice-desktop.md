@@ -6,7 +6,6 @@ For data/listings/splice-desktop.md. Never shown on the site.
 - none
 
 ## Missing / to check
-- Images: Splice's screenshots are served from cdn.sanity.io, which this session couldn't reach (no workaround tried). Add an interface image from splice.com/tools/desktop.
 - Pricing: the plans page lists $12.99/month (~100 downloads) and a trial at $4.99 for the first month then $19.99/month (~200 downloads); a monthly/yearly toggle and a 50%-off first-year promotion were shown, so check which billing the $12.99 refers to.
 - No [ai] tag: Create mode is AI-powered, but the app is mainly a catalogue browser and download manager; Gad to decide.
 - First release: the blog post "The all-new Splice desktop app" (16 May 2018) is the earliest found; an earlier Splice desktop client for project sync existed (Splice launched in 2013), so set to 2018-05 with low confidence. Last dated release post: Splice Desktop v5 (1 Nov 2023 post about the October 2023 update).
@@ -21,3 +20,4 @@ For data/listings/splice-desktop.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
+- 2026-12-17 audit: official interface image added (agent loop).

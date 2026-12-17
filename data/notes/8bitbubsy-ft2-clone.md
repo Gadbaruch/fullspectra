@@ -19,3 +19,4 @@ For data/listings/8bitbubsy-ft2-clone.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (1oogames-lovely-composer, wavetracker, pata-tracker, famistudio, plynth, oxide-tracker); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-17 audit: last update is now v2.31, 12 Dec 2026 (download page); price, platforms and requirements still match (agent loop).

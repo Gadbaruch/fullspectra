@@ -16,8 +16,8 @@ difficulty: advanced
 difficulty_reason: "A faithful copy of a 1990s Amiga tracker: hexadecimal effect commands, keyboard shortcuts and no modern onboarding."
 first_release: "2010"
 first_release_confidence: low
-last_update: "2026-11"
-last_update_note: "v1.94, 13 Nov 2026 (16-bits.org changelog); first stable v1.00 was 2 Dec 2019 after 37 betas; 2010 is the licence's copyright start year"
+last_update: "2026-12"
+last_update_note: "v1.95, 12 Dec 2026 (16-bits.org changelog); first stable v1.00 was 2 Dec 2019 after 37 betas; 2010 is the licence's copyright start year"
 added: 2026-12-10
 keywords:
   - k: vintage

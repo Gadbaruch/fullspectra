@@ -32,9 +32,9 @@ keywords:
   - k: hands-on
     why: Sounds are made by turning a few knobs per resonator, not by browsing.
 differentiators:
-  - text: Free and open source, with ready-made VST3 and LV2 builds for Linux as well as Windows and macOS.
   - text: Two resonators, each one of nine models (string, beam, plate, marimba, tubes and more), run side by side or one into the other.
   - text: The developer says its controls and models follow AAS Chromaphone almost one to one, and adds inharmonicity and ratio.
+  - text: Takes audio in, so another track can excite the resonators while you hold keys, and follows MTS-ESP microtuning.
   - text: reFX sells a larger synth, Rippler, built on the same core models; this one stays free.
 tags: []
 industry_use: none found

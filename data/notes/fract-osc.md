@@ -6,7 +6,7 @@ For data/listings/fract-osc.md. Never shown on the site.
 - puzzle / exploration → suggest: new (function, not a Feel)
 
 ## Missing / to check
-- Developer site: fractgame.com now redirects to Richard Flanagan's personal site (richardeflanagan.com/fractosc), which isn't reachable from this session; phosfiend.com redirects to richardeflanagan.com too. Not opened. `url` keeps fractgame.com, the website Steam lists; check whether the creator's page should be used instead.
+- Developer site: fractgame.com redirects to co-creator Richard Flanagan's page for the game (opened 17 Dec 2026), which is now the `url`.
 - Studio details (Montreal, team names, IGF 2011, real-time oscillators) come from search-result text of Wikipedia, not opened. The studio's sequencers come from the Steam screenshots; the save, export and share features from the Steam description.
 - last_update: no game patch notes found on Steam's news feed; 2022-09 is the Steam Deck post. Mac compatibility on current macOS isn't stated (minimum OS X 10.7; probably Intel-only, not checked).
 - Shelf: it's a game where music is the mechanic, so it passes the Toys test, but it has a studio with export. The developers lead with "musical exploration game", so Music games.
@@ -23,3 +23,4 @@ For data/listings/fract-osc.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `so-far-so-good-incredibox` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).
+- 2026-12-17 audit: link check; fractgame.com now lands on richardeflanagan.com/fractosc, so the developer link points there directly (agent loop).

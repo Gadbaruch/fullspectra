@@ -5,7 +5,7 @@ slug: tonegrid
 developer: ToneGrid
 category: effects/amp-sims
 platforms: [macOS, Windows, Linux, iOS]
-platforms_note: "Desktop standalone app plus plug-in on Windows, macOS (Apple Silicon and Intel) and 64-bit Linux; external VST3 amps load only in the standalone app. iPad app on the App Store (iPadOS 16 or later). Needs an audio interface."
+platforms_note: "Desktop standalone app plus plug-in on Windows, macOS (Apple Silicon: 13 or later; Intel: 11 or later, with an experimental 10.13 build) and 64-bit Linux; external VST3 amps load only in the standalone app. iPad app on the App Store (iPadOS 16 or later). Needs an audio interface."
 formats: [Standalone, VST3, AU]
 price_usd: 0
 price_model: free

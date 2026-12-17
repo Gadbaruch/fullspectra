@@ -48,7 +48,11 @@ links:
     url: https://splice.com/plans
   - label: "Splice Desktop v5 announcement"
     url: https://splice.com/blog/desktop-update-v5-october-2023/
-images: []
+images:
+  - src: /images/tools/splice-desktop/ui.webp
+    alt: "Splice Desktop: a sample collection with search filters, and the Create panel on the right with a five-part stack and its export menu"
+    source: "Image: Splice"
+    permission: "official site, https://splice.com/tools/desktop, 2026-12-17, cropped to the window"
 demos:
   - title: "Splice Sounds Introduction"
     youtube_id: "7lbx_STRgH8"

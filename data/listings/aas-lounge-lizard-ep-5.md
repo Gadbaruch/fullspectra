@@ -6,7 +6,7 @@ developer: Applied Acoustics Systems
 category: instruments/real-instruments/keys
 instrument: [electric-piano]
 platforms: [macOS, Windows]
-platforms_note: "Mac and Windows, standalone and plugin · NKS support · MPE"
+platforms_note: "macOS 10.13+ and Windows 10+, 64-bit · also VST2 · NKS support · MPE"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 199
 price_model: paid
@@ -15,8 +15,8 @@ difficulty: beginner
 difficulty_reason: "A simple view plays like a keyboard; the advanced view opens the physical-model controls."
 first_release: "2025-06"
 first_release_confidence: high
-last_update: "2025-11"
-last_update_note: "MPE sound bank for Osmose with Expressive E, Nov 2025 (Attack, Sound On Sound); version dates not found"
+last_update: "2026-10"
+last_update_note: "v5.1.4, 26 Oct 2026 (AAS version history)"
 added: 2026-12-08
 differentiators:
   - text: "Electric pianos built by physical modelling, not samples: under 80 MB to download."

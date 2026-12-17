@@ -7,7 +7,7 @@ For data/listings/steinberg-spectralayers.md. Never shown on the site.
 - repair / restoration → function, not a Feel
 
 ## Missing / to check
-- Images: none. The product images are served from ocl-steinberg-live.steinberg.net, which this session can't reach (proxy refused). Add 1–2 interface images from that host (e.g. "SpectraLayers Pro 13 - Key Image", asset 993263) once it's allowed.
+- Images: none. Steinberg's product page (read 17 Dec 2026) has studio photos of people, and its one clean screenshot shows SpectraLayers Pro 11, not the current 13. Try frames from the official version 13 videos.
 - Prices: Steinberg's shop data loads by JavaScript; $89.99 / $359.99 come from search results quoting Steinberg pages and Plugin Boutique. Check on steinberg.net.
 - Last update: release notes list 13.0.10 to 13.0.40 without dates; set to year only.
 - First release: July 2012 (Sony SpectraLayers Pro) from Wikipedia via search results; ownership went Sony → Magix (Pro 4, Dec 2016) → Steinberg (Pro 6, July 2019) per secondary sources.

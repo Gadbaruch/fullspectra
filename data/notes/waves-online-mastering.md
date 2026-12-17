@@ -6,7 +6,6 @@ For data/listings/waves-online-mastering.md. Never shown on the site.
 - mastering → suggest: new (function; the shelf says it)
 
 ## Missing / to check
-- No image: the interface image on waves.com (/images/products/online-mastering/07-2026/powerful-mastering.png) is served from media.wavescdn.com, which this session can't reach. Add one when the host is allowed. No other official interface image found.
 - Credit prices are the current sale prices on the pricing page; the listed full price is $9.99 per credit.
 - last_update: the next-generation engine announcement (Mixonline "Waves announces the next generation of Waves Online Mastering", Rekkerd) was seen only in search results, about mid-2025 by their age; the page itself was redesigned with July 2026 assets.
 - Launch month from Mixonline / DJ Mag coverage in search results (Sept 2023).
@@ -22,3 +21,4 @@ For data/listings/waves-online-mastering.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `landr-mastering-plugin-pro` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 audit: official interface image added (agent loop).

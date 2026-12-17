@@ -14,3 +14,4 @@ For data/listings/ace-music-v1-flash.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under AI music models: open weights and code, "text to whole songs on your own computer" (GitHub).
+- 2026-12-17 audit: version 0.2.2 → 0.3.0, 16 Dec 2026 (GitHub releases); licence, platforms and hardware needs still match (agent loop).

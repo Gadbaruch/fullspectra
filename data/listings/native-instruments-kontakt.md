@@ -7,10 +7,11 @@ category: instruments/sample-based/samplers
 platforms: [macOS, Windows]
 platforms_note: "macOS 15, 26 or 27 · Windows 10 or 11 · 64-bit only · Apple Silicon native · installed and activated through Native Access (internet needed for activation)"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 0
-price_eur: 0
+prices:
+  - { label: "Kontakt 8 Player", usd: 0, eur: 0, note: "runs NI and licensed third-party libraries" }
+  - { label: "Kontakt 8", usd: 299, eur: 299, note: "adds editing, scripting and the Factory Library" }
 price_model: freemium
-price_note: "Free: Kontakt 8 Player (runs NI and licensed third-party libraries, included in Komplete Start) · Full Kontakt 8 $299 / €299 list on native-instruments.com (7 Dec 2026; on sale for half that day) · also in Komplete 26 Standard and above"
+price_note: "The free Player is also part of Komplete Start · full version also in Komplete 26 Standard and above · list prices; the full version was half price on 17 Dec 2026"
 difficulty: intermediate
 difficulty_reason: "Loading and playing libraries is quick; editing, mapping and scripting your own instruments takes real study."
 first_release: "2002"
@@ -19,8 +20,9 @@ last_update: "2026"
 last_update_note: "v8.14.1 listed in NI's macOS 27 compatibility table (read 7 Dec 2026); Kontakt 8 itself launched 23 Sep 2024"
 added: 2026-12-07
 differentiators:
-  - text: "The platform most commercial sample libraries are built for."
-  - text: "The free Player runs libraries; the full version adds scripting to build your own."
+  - text: "Hosts other makers' libraries: the free Player runs NI's own and over a thousand licensed third-party ones."
+  - text: "Libraries not made for the Player open in it for 15 minutes at a time; using them fully takes the full version."
+  - text: "The full version adds editing, mapping and scripting, so you can build your own instruments."
 peers_checked: 2026-12-16
 keywords:
   - k: realistic
@@ -39,13 +41,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://www.native-instruments.com/products/kontakt
+url: https://www.native-instruments.com/products/kontakt-player
 stores: []
 links:
-  - label: Developer
-    url: https://www.native-instruments.com/products/kontakt
   - label: Kontakt Player (free)
     url: https://www.native-instruments.com/products/kontakt-player
+  - label: Kontakt 8 (full)
+    url: https://www.native-instruments.com/products/kontakt
   - label: macOS compatibility table
     url: https://support.native-instruments.com/support/solutions/articles/69000879296-native-instruments-macos-compatibility
   - label: Support
@@ -58,7 +60,7 @@ images:
   - src: /images/tools/native-instruments-kontakt/ui-1.webp
     alt: "Kontakt 8 browser with the Conflux instrument loaded"
     source: "Image: Native Instruments"
-    permission: "official store page, https://www.native-instruments.com/products/kontakt, downloaded 2026-12-07 (Kontakt 8 interface)"
+    permission: "official store page, https://www.native-instruments.com/products/kontakt, downloaded 2026-12-07 (Kontakt 8 interface), cropped to the window 2026-12-17"
 demos:
   - title: "Introducing Kontakt 8 | Native Instruments"
     youtube_id: "JkCGO1LXk4c"
@@ -125,4 +127,4 @@ used_by_note: "All three describe earlier Kontakt versions (5–7); Kontakt 8 is
 ---
 
 ## Summary
-NI's sampler and the platform most commercial sample libraries are built for. The free Kontakt Player runs NI and licensed third-party instruments; the full version adds editing, mapping and scripting so you can build your own. NI's own libraries (Play Series, Session Strings, Action Strings and others) run in it, as do most third-party ones. Version 8 adds playing aids (chords, phrases, scales, humanize), the Leap loop engine and real-time wavetable, FM and ring-mod oscillators.
+NI's sampler, and a player for sample libraries from NI and many other makers. The free Kontakt Player runs NI and licensed third-party instruments; the full version adds editing, mapping and scripting so you can build your own. NI's own libraries (Play Series, Session Strings, Action Strings and others) run in it, as do most third-party ones. Version 8 adds playing aids (chords, phrases, scales, humanize), the Leap loop engine and real-time wavetable, FM and ring-mod oscillators.

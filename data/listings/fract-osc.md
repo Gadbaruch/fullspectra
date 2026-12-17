@@ -38,13 +38,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: http://fractgame.com/
+url: https://www.richardeflanagan.com/fractosc
 stores:
   - label: "Steam"
     url: https://store.steampowered.com/app/243220/FRACT_OSC/
 links:
   - label: "Developer"
-    url: http://fractgame.com/
+    url: https://www.richardeflanagan.com/fractosc
 images:
   - src: /images/tools/fract-osc/ui-1.webp
     alt: "FRACT OSC studio: a step sequencer grid and synth panel with filter, envelope and LFO controls in neon colours"

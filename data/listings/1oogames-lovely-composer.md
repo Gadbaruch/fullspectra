@@ -10,13 +10,13 @@ platforms_note: "Windows 10/11 and x64 Linux · Macs and Arm not officially supp
 formats: [Standalone]
 price_usd: 9
 price_model: paid
-price_note: "$9 or more on itch.io · free trial version · also on Steam"
+price_note: "$9 or more on itch.io; $9.99 on Steam (17 Dec 2026) · free trial version on itch.io (1.3.1)"
 difficulty: beginner
 difficulty_reason: "Cute, game-like editor with chord and rhythm helpers and 50 sample songs."
 first_release: "2021-05"
-first_release_confidence: medium
-last_update: "2021-05"
-last_update_note: "Available on itch.io in Dec 2026"
+first_release_confidence: high
+last_update: "2026-09"
+last_update_note: "2.0.2 beta for Windows, 28 Sep 2026 (itch.io devlog); 2.0 in May 2024 added a tone generator. The itch.io page dates the first release 30 May 2021"
 added: 2026-12-09
 differentiators:
   - text: "A chiptune music editor styled like a game-console music tool, on a five-line staff instead of a tracker grid."
@@ -39,6 +39,11 @@ curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-09
 url: https://1oogames.itch.io/lovely-composer
+stores:
+  - label: Steam
+    url: https://store.steampowered.com/app/1667250/Lovely_Composer/
+  - label: itch.io
+    url: https://1oogames.itch.io/lovely-composer
 links:
   - label: itch.io
     url: https://1oogames.itch.io/lovely-composer

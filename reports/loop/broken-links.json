@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "checked": 150,
- "total": 1956,
- "items": []
+ "total": 1982,
+ "items": [
+  {
+   "url": "http://fractgame.com/",
+   "checked": "2026-12-17",
+   "status": 200,
+   "final": "https://www.richardeflanagan.com/fractosc",
+   "slugs": [
+    "fract-osc"
+   ],
+   "fails": 0
+  }
+ ]
 }

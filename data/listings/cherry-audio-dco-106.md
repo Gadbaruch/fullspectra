@@ -5,10 +5,11 @@ slug: cherry-audio-dco-106
 developer: Cherry Audio
 category: instruments/synths/analog-style
 platforms: [macOS, Windows]
+platforms_note: "macOS 10.13+ (native on Apple Silicon) · Windows 7+, 64-bit · internet needed to activate"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 29
 price_model: paid
-price_note: "$29 list on cherryaudio.com ($16 on sale when checked) · free 30-day demo · one-time purchase · also VST2"
+price_note: "$29 list on cherryaudio.com ($16 on sale when checked) · free 30-day demo (plays noise now and then) · one-time purchase · also VST2"
 difficulty: beginner
 difficulty_reason: "One oscillator per voice and a single-screen slider panel like the 1984 original."
 first_release: "2020-10"
@@ -20,7 +21,7 @@ tags: [emulation]
 differentiators:
   - text: "Emulates Roland's 1984 Juno-106: one DCO per voice, sub-oscillator, high-pass and low-pass filters and the two-mode chorus."
   - text: "Answers the original's SysEx messages, so hardware-style editors and patch dumps for the 106 work with it."
-  - text: "Adds an arpeggiator, delay, reverb and voice assign modes, with 330+ presets including the original 106 factory bank."
+  - text: "Plays up to 16 voices and supports MPE, with an added arpeggiator, delay and reverb and the original 106 factory bank among 330+ presets."
 peers_checked: 2026-12-16
 keywords:
   - k: vintage
@@ -31,7 +32,7 @@ keywords:
     why: "The stereo chorus widens every patch."
   - k: hands-on
     why: "All controls as sliders on one panel."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -64,7 +65,10 @@ mentions:
     url: https://rekkerd.org/cherry-audio-launches-dco-106-virtual-polyphonic-synthesizer/
     date: "2020-10"
     note: "Launch news with the feature list."
-used_by: []
+used_by:
+  - who: "Howard Jones (keyboardist and songwriter)"
+    what: "Says he started using it straight away (quote on the maker's page)."
+    source_url: https://cherryaudio.com/products/dco-106
 ---
 
 ## Summary

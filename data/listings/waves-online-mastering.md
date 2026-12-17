@@ -49,7 +49,11 @@ links:
     url: https://www.waves.com/online-mastering/faq
   - label: "Getting started"
     url: https://www.waves.com/support/waves-online-mastering-getting-started
-images: []
+images:
+  - src: /images/tools/waves-online-mastering/ui.webp
+    alt: "Waves Online Mastering: a waveform preview with Master, Original and Reference buttons above the style and tone settings"
+    source: "Image: Waves"
+    permission: "official site, https://www.waves.com/online-mastering, 2026-12-17, cropped to the interface"
 demos:
   - title: "Introducing Waves Online Mastering"
     youtube_id: "aluVOlwhg3o"

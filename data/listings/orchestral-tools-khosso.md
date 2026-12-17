@@ -7,7 +7,7 @@ developer_note: "Maker of the Berlin Series orchestral libraries and the free SI
 category: instruments/real-instruments/percussion
 instrument: [mallets, percussion]
 platforms: [macOS, Windows]
-platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 10 GB of samples (3 GB SINEarc compressed), 24-bit/48 kHz · single instruments and mic positions can be downloaded separately"
+platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · also VST2 · 10 GB of samples (3 GB SINEarc compressed), 24-bit/48 kHz · single instruments and mic positions can be downloaded separately"
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 49
 price_eur: 49
@@ -48,7 +48,7 @@ links:
     url: https://www.orchestraltools.com/khosso
 images:
   - src: /images/tools/orchestral-tools-khosso/ui-1.webp
-    alt: "Orchestral Tools' SINE player showing the Khosso library and its instrument list"
+    alt: "Orchestral Tools' SINE player with the Khosso library tile and its Settings and Browse buttons"
     source: "Image: Orchestral Tools"
     permission: "official video frame, https://www.youtube.com/watch?v=O3sDiwrTauk (Orchestral Tools, 'Creative Soundpack: Khosso official walkthrough'), cropped to the player, downloaded 2026-12-09"
 demos:

@@ -44,7 +44,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.waves.com/plugins/cosmos-sample-finder
-images: []
+images:
+  - src: /images/tools/waves-cosmos-sample-finder/ui.webp
+    alt: "COSMOS Sample Finder: tag buttons above a list of samples with waveforms, lengths, keys and tempos"
+    source: "Image: Waves"
+    permission: "official site, https://www.waves.com/plugins/cosmos-sample-finder, 2026-12-17, cropped to the main window"
 demos:
   - title: "Waves COSMOS AI-Powered Sample Finder"
     youtube_id: "6xNqnz3VGu4"
