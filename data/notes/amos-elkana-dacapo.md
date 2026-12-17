@@ -15,3 +15,4 @@ For data/listings/amos-elkana-dacapo.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Live looping: the App Store text calls it a live looper built around the form of your music. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `numerical-audio-dawless`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `vtrsoftware-dragger-synth`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators checked against the new OBSIDIAN Neural: still true (agent loop).

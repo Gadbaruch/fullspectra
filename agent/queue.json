@@ -11070,9 +11070,10 @@
     "https://github.com/christofmuc/KnobKraft-orm"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "knobkraft-orm"
   },
   {
    "name": "64klang",
@@ -11083,9 +11084,10 @@
     "https://github.com/gopher-atz/64klang"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "64klang"
   },
   {
    "name": "OB-Xd",
@@ -11122,9 +11124,10 @@
     "https://github.com/innermost47/obsidian-neural"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "obsidian-neural"
   },
   {
    "name": "VMPC2000XL",
@@ -11135,9 +11138,10 @@
     "https://github.com/izzyreal/vmpc-juce"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "vmpc2000xl"
   },
   {
    "name": "Efflux",
@@ -11148,9 +11152,10 @@
     "https://github.com/igorski/efflux-tracker"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "efflux"
   },
   {
    "name": "theDAW",
@@ -11174,9 +11179,10 @@
     "https://github.com/BOBONA/Just-a-Sample"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "just-a-sample"
   },
   {
    "name": "NeuralRack",

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The EMS Synthi, patched with a pin matrix instead of cables."
   - text: "Modern modulation added."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: experimental
     why: "Pin-matrix patching for strange sounds."

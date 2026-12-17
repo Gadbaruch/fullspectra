@@ -30,3 +30,4 @@ For data/listings/patterning-3.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) splice-beatmaker: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `cong-burn-strokes`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators checked against the new VMPC2000XL: still true (agent loop).

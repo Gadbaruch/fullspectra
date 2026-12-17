@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The ARP 2600, a pre-wired semi-modular that plays without cables."
   - text: "Arturia adds extra modules."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Models a 1971 semi-modular synth."

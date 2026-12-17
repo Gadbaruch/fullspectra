@@ -19,3 +19,4 @@ For data/listings/oz-chord-player.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `sugar-bytes-nest`, `pitch-innovations-fluid-pitch`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
 - 2026-12-17 differentiators checked against the new DawVert (agent loop).
+- 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).

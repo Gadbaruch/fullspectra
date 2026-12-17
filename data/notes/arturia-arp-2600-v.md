@@ -34,3 +34,4 @@ For data/listings/arturia-arp-2600-v.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (nextepochs-audio-sovrana): differentiators still hold, no change.
 - 2026-12-15 differentiator reworded during a peer check: KORG's own ARP 2600 is in the same category.
 - 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)
+- 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).

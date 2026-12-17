@@ -5,7 +5,6 @@ slug: zl-equalizer-2
 developer: "ZL Audio"
 category: effects/eq-filter
 platforms: [macOS, Windows, Linux]
-platforms_note: "macOS 12 or later with Metal, Windows 10 or later, Linux builds made on Ubuntu 24.04; Intel and ARM builds for all three · Audio Unit on Mac, LV2 on Windows and Linux · the installers are not notarized"
 formats: [VST3, AU, LV2]
 price_usd: 0
 price_model: open-source

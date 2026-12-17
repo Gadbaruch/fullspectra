@@ -22,3 +22,4 @@ For data/listings/splice-beatmaker.md. Never shown on the site.
 - 2026-12-14 differentiators written after reading all 27 live listings on workstations/grooveboxes; no "the only" claims, and no peer's claim is affected.
 - 2026-12-15 differentiators re-checked against the new tools in its category; still hold.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `cong-burn-strokes`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators checked against the new VMPC2000XL: still true (agent loop).

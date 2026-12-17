@@ -1,0 +1,18 @@
+# Just a Sample: curator notes
+
+For data/listings/just-a-sample.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Labelled “use at your own risk”: the maker self-signs the installers and says Windows may flag them as a virus by mistake.
+- The screenshots are from version 1.2; the 1.3 manual still uses them.
+- itch.io still lists some version 1.02 files; the GitHub release is current.
+- Bedroom Producers Blog and KVR covered it; not read (bot check). Rekkerd blocks our crawler.
+- Nothing was installed.
+- Used by: a shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/sample-based/samplers: “modern audio sampler” (developer site)

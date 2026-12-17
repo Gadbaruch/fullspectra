@@ -16,3 +16,4 @@ For data/listings/simplesf2.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against FlipCraft 2: still true.
 - 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: the SF2 and SFZ line rewritten, now that other tools here read them too
 - 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).
+- 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).

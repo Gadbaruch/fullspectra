@@ -24,3 +24,4 @@ For data/listings/radium.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer(s) poketrack (Steam round): still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).
+- 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).

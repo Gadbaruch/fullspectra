@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A compact, pre-wired semi-modular with a carefully chosen set of modules."
   - text: "A first step into modular synthesis; runs on Linux."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Classic semi-modular design (reviewers compare its default routing to an ARP 2600)."

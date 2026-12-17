@@ -16,3 +16,4 @@ For data/listings/pitch-innovations-fluid-pitch.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under MIDI tools: the developer calls it a MIDI FX plugin.
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
 - 2026-12-17 differentiators checked against the new DawVert (agent loop).
+- 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).

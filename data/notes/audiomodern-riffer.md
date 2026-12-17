@@ -28,3 +28,4 @@ none
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
 - 2026-12-16 audit: image added from the official playthrough video (agent loop).
 - 2026-12-17 differentiators checked against the new DawVert (agent loop).
+- 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).

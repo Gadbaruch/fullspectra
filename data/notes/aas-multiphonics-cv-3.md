@@ -13,3 +13,4 @@ For data/listings/aas-multiphonics-cv-3.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: AAS titles the page "modular synthesizer and effect".
+- 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).

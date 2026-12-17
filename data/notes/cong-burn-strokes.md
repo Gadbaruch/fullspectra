@@ -14,3 +14,4 @@ For data/listings/cong-burn-strokes.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Grooveboxes: Sequencer, Sampler, Synthesizer & Groovebox in the developer's own heading.
+- 2026-12-17 differentiators checked against the new VMPC2000XL: still true (agent loop).

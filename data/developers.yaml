@@ -6641,6 +6641,7 @@ zl-audio:
   about: The developer zsliu98's free mixing plug-ins, with equalizers, a compressor, a limiter and a splitter.
   checked: false
   source: https://github.com/ZL-Audio
+  platforms_note: macOS 12 or later with Metal, Windows 10 or later, Linux builds made on Ubuntu 24.04; Intel and ARM builds for all three · Audio Unit on Mac, LV2 on Windows and Linux · the installers are not notarized
 
 arvital-audio:
   name: Arvital Audio
@@ -6959,3 +6960,57 @@ stopbanning:
   about: "Developer of the music visualiser Toaster."
   checked: false
   source: https://github.com/StopBanning/toaster
+
+christof-ruch:
+  name: Christof Ruch
+  site: https://knobkraft.com/
+  kind: open-source
+  about: "Developer of KnobKraft Orm, a patch librarian for hardware synths."
+  checked: false
+  source: https://knobkraft.com/
+
+dominik-ries-gopher-alcatraz:
+  name: "Dominik Ries (gopher / Alcatraz)"
+  site: https://github.com/gopher-atz
+  kind: open-source
+  about: "Demoscene programmer; wrote the tiny-file synths 4klang and 64klang."
+  checked: false
+  source: https://github.com/gopher-atz/64klang
+
+innermost47:
+  name: InnerMost47
+  site: https://github.com/innermost47
+  kind: open-source
+  about: "Anthony Charretier, a developer and musician in France; makes OBSIDIAN Neural."
+  checked: false
+  source: https://github.com/innermost47/obsidian-neural
+
+izmar:
+  name: Izmar
+  site: https://izmar.nl/
+  kind: open-source
+  about: "Developer of VMPC2000XL, a free emulation of the Akai MPC2000XL."
+  checked: false
+  source: https://vmpcdocs.izmar.nl/introduction.html
+
+igorski:
+  name: igorski
+  site: https://www.igorski.nl/
+  kind: open-source
+  about: "Igor Zinken’s studio; makes the browser tools Efflux and WebSID and the VSTSID plug-in."
+  checked: false
+  source: https://www.igorski.nl/
+  community:
+    channels:
+      - label: "YouTube (@igorski)"
+        url: https://www.youtube.com/@igorski
+      - label: "GitHub (igorski)"
+        url: https://github.com/igorski
+
+binyamin-friedman:
+  name: Binyamin Friedman
+  site: https://github.com/BOBONA
+  kind: open-source
+  about: "Developer of the sampler plug-in Just a Sample."
+  checked: false
+  source: https://bobona.github.io/just-a-sample/

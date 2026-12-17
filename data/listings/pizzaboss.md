@@ -22,7 +22,7 @@ differentiators:
   - text: "A groovebox that looks like a pizza, built to get to a good-sounding song fast."
   - text: "Drag a rolling pin across a map of styles to change drums and parts."
   - text: "Teaches as you use it."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: playful
     why: "A pizza groovebox."

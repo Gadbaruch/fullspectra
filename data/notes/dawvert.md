@@ -17,3 +17,4 @@ For data/listings/dawvert.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under utilities/midi-tools; README: “DawVert is a Project File Converter”
+- 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).
