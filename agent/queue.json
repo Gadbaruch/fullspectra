@@ -3601,7 +3601,7 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "rechecked 17 Dec 2026: site still rate-limited (429)"
   },
   {
    "name": "SH-MAX",
@@ -10698,9 +10698,10 @@
     "https://github.com/tiagolr/qdelay"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tiagolr-qdelay"
   },
   {
    "name": "linuxwave",
@@ -12893,9 +12894,10 @@
     "https://bedroomproducersblog.com/2026/12/16/audioroute-deal/"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "arvital-audio-audioroute"
   },
   {
    "name": "Kaleodoscopic Sounds",
@@ -12907,9 +12909,10 @@
     "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/"
    ],
    "score": 7,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "samplescience-kaleodoscopic-sounds"
   },
   {
    "name": "Rubigo Electric Piano",
@@ -12922,7 +12925,8 @@
    "score": 6,
    "status": "queued",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "17 Dec 2026: the maker's robots.txt blocks our crawler, so official facts can't be read"
   },
   {
    "name": "Dragger Synth",
@@ -12933,9 +12937,10 @@
     "https://www.synthtopia.com/content/2026/12/16/dragger-synth-1-3-adds-sound-editor-free-packs-midi-learn/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "vtrsoftware-dragger-synth"
   },
   {
    "name": "Waltz Loom",

@@ -22,3 +22,4 @@ For data/listings/klevgrand-modley.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Delay: Klevgrand's product page calls it "a modulation delay" and "a delay playground", with effect modules inserted into the delay signal (its label "Multi-FX Delay" makes Multi-FX the alternative).
 - 2026-12-15 differentiators checked against the new Integer (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-tapeoplex`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-qdelay`: still hold; `peers_checked` updated (agent loop).

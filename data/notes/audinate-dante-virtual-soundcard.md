@@ -22,3 +22,4 @@ For data/listings/audinate-dante-virtual-soundcard.md. Never shown on the site.
 - 2026-12-13 audit links: audinate.com page now redirects to getdante.com; developer and links URL updated to the getdante.com product page (Claude).
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Splitter: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).

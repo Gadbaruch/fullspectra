@@ -6641,3 +6641,30 @@ zl-audio:
   about: The developer zsliu98's free mixing plug-ins, with equalizers, a compressor, a limiter and a splitter.
   checked: false
   source: https://github.com/ZL-Audio
+
+arvital-audio:
+  name: Arvital Audio
+  site: https://audio-route.com/
+  kind: indie
+  about: "Makes AudioRoute, a recorder for computer audio. A trading name of Arvital Soft d.o.o."
+  checked: false
+  source: https://audio-route.com/
+
+samplescience:
+  name: SampleScience
+  site: https://www.samplescience.info/
+  kind: indie
+  founded: 2015
+  about: "One person's virtual instruments and sample libraries for electronic music, made since 2015."
+  checked: false
+  source: https://www.samplescience.info/
+
+vtrsoftware:
+  name: VTRsoftware
+  site: https://vtrsoftware.com/
+  kind: indie
+  based: Spain
+  size: solo
+  about: "One-person maker of small music apps for phones: pureSynth and Dragger Synth."
+  checked: false
+  source: https://vtrsoftware.com/press.html

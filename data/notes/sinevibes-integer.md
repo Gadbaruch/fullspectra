@@ -14,3 +14,4 @@ For data/listings/sinevibes-integer.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Delay: Sinevibes calls it a "digital-analog modeling delay".
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-tapeoplex`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-qdelay`: still hold; `peers_checked` updated (agent loop).

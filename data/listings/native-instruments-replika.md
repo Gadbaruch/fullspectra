@@ -18,9 +18,9 @@ last_update: "2026"
 last_update_note: "v1.6.7 listed in NI's macOS 27 compatibility table (read 7 Dec 2026)"
 added: 2026-12-07
 differentiators:
-  - text: "One of two free delays in this category; it comes with Komplete Start."
+  - text: "Free, as part of Native Instruments' Komplete Start."
   - text: "Three algorithms with a filter and phaser on the repeats."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Modern mode gives clean, precise repeats."

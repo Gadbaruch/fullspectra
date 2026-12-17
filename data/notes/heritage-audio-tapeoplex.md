@@ -16,3 +16,4 @@ For data/listings/heritage-audio-tapeoplex.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under effects/delay from the product page: "tape delay plugin"
 - 2026-12-16 differentiators compared with every live listing in Effects › Delay
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-qdelay`: still hold; `peers_checked` updated (agent loop).

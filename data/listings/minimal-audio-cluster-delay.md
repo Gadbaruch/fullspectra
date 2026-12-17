@@ -21,7 +21,7 @@ differentiators:
   - text: "Up to eight taps whose levels, timing and stereo positions are shaped with Ramp, Spacing and Scatter and drawn live on a tap display."
   - text: "Six effects (diffusion, chorus, wobble, frequency shifter, phaser, flanger), each placed on the input, the output or inside the feedback loop."
   - text: "Stereo or mid/side delay modes, with Spread and Crossfeed controls for offset and ping-pong echoes."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: spacey
     why: "Diffusion and modulation turn taps into reverb-like soundscapes."

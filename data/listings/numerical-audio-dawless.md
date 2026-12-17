@@ -19,6 +19,7 @@ last_update_note: "v1.0.1, 10 Dec 2026 (App Store)"
 added: "2026-12-16"
 differentiators: [{"text": "Every clip holds its own sequencer: step, stage, drum or chord types, a piano roll, or a generator that writes the beat, bass line or chords."}, {"text": "Nine built-in instruments with 190 sounds and thirteen effects, so a set can run without other plug-ins."}, {"text": "Each track is a channel strip with inserts, sends, sidechain, mute groups and automation, and the master and stems record as 24-bit WAV."}, {"text": "Hardware synths get a clip track and strip of their own, and Ableton's Push 2 shows the clip grid on its pads."}]
 tags: []
+peers_checked: 2026-12-17
 keywords: [{"k": "live", "why": "Clips and scenes are launched and mixed as a performance; there is no timeline."}, {"k": "loop-based", "why": "Music is built from looping clips, eight to a track."}, {"k": "hands-on", "why": "Made for touch, with a pad and three macros per instrument and pad-controller support."}]
 industry_use: "none found"
 risk_label: "none"

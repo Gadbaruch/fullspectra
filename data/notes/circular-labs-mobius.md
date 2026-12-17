@@ -30,3 +30,4 @@ For data/listings/circular-labs-mobius.md. Never shown on the site.
 - 2026-12-13 audit: image added (official manual, mobius-looper.github.io) (Claude)
 - 2026-12-15 differentiators re-checked against DaCapo: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `numerical-audio-dawless`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `vtrsoftware-dragger-synth`: still hold; `peers_checked` updated (agent loop).

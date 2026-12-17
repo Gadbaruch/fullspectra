@@ -19,3 +19,4 @@ For data/listings/uvi-dual-delay-x.md. Never shown on the site.
 - 2026-12-14 lead: Megatone testimonial moved from used_by to used_by_note (developer testimonials alone don't count, same call as DCO-106 and Jura).
 - 2026-12-15 differentiators checked against the new Integer (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-tapeoplex`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-qdelay`: still hold; `peers_checked` updated (agent loop).

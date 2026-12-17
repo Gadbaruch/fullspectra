@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built for reversed, 1960s-style backwards-tape repeats."
   - text: "Pulled out of Guitar Rig 7 Pro."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: spacey
     why: "Ambient echoes for guitars, chords and vocals."

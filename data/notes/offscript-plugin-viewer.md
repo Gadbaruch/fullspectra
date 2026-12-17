@@ -26,3 +26,4 @@ For data/listings/offscript-plugin-viewer.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers `audinate-dante-virtual-soundcard`, `bome-midi-translator-pro`, `existential-audio-blackhole`, `jack-audio-connection-kit`, `pipewire`, `rogue-amoeba-audio-hijack`, `rogue-amoeba-loopback`, `rogue-amoeba-soundsource`, `sameset`, `tobias-erichsen-loopmidi`, `vb-audio-vb-cable` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Splitter: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).

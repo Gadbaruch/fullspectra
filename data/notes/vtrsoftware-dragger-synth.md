@@ -1,0 +1,16 @@
+# Dragger Synth: curator notes
+
+For data/listings/vtrsoftware-dragger-synth.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is the App Store date (11 Nov 2026); the Android date was not checked.
+- Could also sit with the synths; filed beside iKaossilator, which has the same pad and five-part looper.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under workstations/live-looping from the developer press page: XY-pad synth and five-part looper
+- 2026-12-17 differentiators compared with the live listings in workstations/live-looping

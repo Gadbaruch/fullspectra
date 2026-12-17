@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "An original Arturia digital delay drawing on classic digital units."
   - text: "Many delay types with integrated effects."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: experimental
     why: "Creative delay modes and effects."

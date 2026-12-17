@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Up to 32 modulated delay taps."
   - text: "Covers chorus, ensemble, echoes and nonlinear reverbs."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: lush
     why: "Dimensional chorus and classic string-ensemble sounds."

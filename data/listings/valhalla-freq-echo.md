@@ -17,9 +17,9 @@ last_update: "2025"
 last_update_note: "v1.2.8 Mac (Tahoe-ready native builds); exact date unknown"
 added: 2026-12-06
 differentiators:
-  - text: "One of two free delays in this category: a frequency shifter with an analog echo."
+  - text: "Puts a frequency shifter together with an analog echo, free."
   - text: "Barberpole phasing and endless rising or falling echoes."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: experimental
     why: "Bode-style frequency shifter in an echo loop for runaway glissandos."

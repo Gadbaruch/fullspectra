@@ -1,0 +1,18 @@
+# Kaleodoscopic Sounds: curator notes
+
+For data/listings/samplescience-kaleodoscopic-sounds.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The Gumroad page was not opened; the Free price was read on the developer’s page.
+- No video demo found; the developer’s page has an audio demo.
+- Could also sit with the samplers; it plays its own recordings and can’t load yours, so it went to Hybrid.
+- Bedroom Producers Blog and Sonicstate also covered it; both sites keep our tools out, so neither was read.
+- Used by, Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under instruments/hybrid from the sampled synths shaped with an envelope, filter, LFO and effects
+- 2026-12-17 differentiators compared with the live listings in instruments/hybrid

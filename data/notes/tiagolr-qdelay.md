@@ -1,0 +1,16 @@
+# QDelay: curator notes
+
+For data/listings/tiagolr-qdelay.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label set because the macOS builds are unsigned; the project itself has regular releases, public code and press coverage.
+- The screenshot in the repository may predate the phaser and frequency shifter added in 1.1.0.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix and Tape Op found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-17 filed under effects/delay from the README: a dual delay
+- 2026-12-17 differentiators compared with the live listings in effects/delay

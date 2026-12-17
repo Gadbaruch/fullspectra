@@ -16,3 +16,4 @@ For data/listings/eastwest-lo-fi.md. Never shown on the site.
 - 2026-12-16 filed under instruments/hybrid: samples shaped by synth controls; Sound On Sound's review calls it "a hybrid instrument"
 - 2026-12-16 differentiators compared with the live listings in instruments/hybrid
 - 2026-12-17 differentiators re-checked against the new DevOcean Player: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `samplescience-kaleodoscopic-sounds`: still hold; `peers_checked` updated (agent loop).

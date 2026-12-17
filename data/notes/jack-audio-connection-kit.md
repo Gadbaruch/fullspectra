@@ -21,3 +21,4 @@ For data/listings/jack-audio-connection-kit.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Splitter: the "only routing tool on Linux, macOS and Windows" claim removed, ZL Splitter runs on all three
+- 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).

@@ -23,3 +23,4 @@ For data/listings/rogue-amoeba-soundsource.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `offscript-plugin-viewer` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Splitter: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).
