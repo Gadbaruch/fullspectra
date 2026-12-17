@@ -11,7 +11,7 @@ prices:
   - { label: "App", usd: 0, note: "full app, no account" }
   - { label: "Plug-in", usd: 149, note: "VST3 and AU, two computers" }
 price_model: "freemium"
-price_note: "The app is a free download on this page. The plug-in is a one-off purchase, sold for $99 at launch (seen 17 Dec 2026), with no trial of its own"
+price_note: "The app is a free download on the developer’s site. The plug-in is a one-off purchase, sold for $99 at launch (seen 17 Dec 2026), with no trial of its own"
 licence: "MIT (source code); the default Linux build is GPL-3.0"
 difficulty: "advanced"
 difficulty_reason: "Starter patches help, but there are 372 node types across sound, video, 3D and code."
