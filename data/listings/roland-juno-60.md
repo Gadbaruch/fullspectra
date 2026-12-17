@@ -24,7 +24,7 @@ differentiators:
   - text: "Switchable JUNO-60 or JUNO-106 high-pass filter voicing, and polyphony raised to eight voices."
   - text: "Condition knob ages the virtual circuits; Circuit Mod tweaks the character in real time."
   - text: "JUNO chorus plus CE-1, reverb, flanger, delay and overdrive, and a browser that searches all patch banks."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Classic analogue JUNO pads and basses."

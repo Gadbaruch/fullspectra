@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine follows."
   - text: "Made for tape stops, half-time drops and glitch edits."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: glitchy
     why: "Stutters, half-time edits, tape stops and scratches from one graph."

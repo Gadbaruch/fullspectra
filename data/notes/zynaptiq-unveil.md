@@ -20,3 +20,4 @@ For data/listings/zynaptiq-unveil.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Organs of the machine world: still true.
 - 2026-12-15 differentiators re-checked against Prosthetic god, human perceived: still true.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `karanyi-sounds-cloudmax-3`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.

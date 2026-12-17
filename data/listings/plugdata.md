@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Pure Data with a modern interface, as a plugin and an iOS app."
   - text: "Exports patches as C/C++ for hardware like the Daisy."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: low-level
     why: "Pd objects down to single oscillators and math, plus ELSE and cyclone libraries."

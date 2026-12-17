@@ -24,7 +24,7 @@ differentiators:
   - text: The only patching environment in this category you play in VR, building with your hands in 3D space instead of on a screen.
   - text: Built for multiplayer, so several people can patch and jam in the same world at the same time.
   - text: A patch can be a whole world, with physics, games and reactive visuals alongside the sound.
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 tags: [funky-design]
 keywords:
   - k: modular

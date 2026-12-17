@@ -15,3 +15,4 @@ For data/listings/datamind-audio-concatenator.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Spectral & granular: it needs an audio input, and the maker says "think of it as granular synthesis" guided by that input; Samplers is the alternative.
+- 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.

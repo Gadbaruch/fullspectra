@@ -15,3 +15,4 @@ For data/listings/mirak-audio-atoma.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular & patching: "modular spatial workstation", "one open modular canvas" (product page).
 - 2026-12-16 differentiators re-checked against new tool in this category (`noisecraft`): no claim broken (agent loop).
+- 2026-12-17 differentiators checked against new peer(s) blokdust, web-synth, d3cod3-mosaic (agent loop). Nothing contradicted.

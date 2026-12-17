@@ -21,10 +21,10 @@ last_update: "2022-11"
 last_update_note: "Desktop v1.6.0 (2022-06-16, developer changelog and GitHub release); iOS v1.6.1 (2022-11-28, App Store). No later release found (8 Dec 2026)."
 added: 2026-12-08
 differentiators:
-  - text: "The only open-source tool in this category, and the only one that runs on both Linux and iPhone or iPad."
+  - text: "Open source, and the only tool in this category that runs on both Linux and iPhone or iPad."
   - text: "Built for extreme time-stretching: a few seconds of loaded or captured audio can become hours of slowly shifting sound."
   - text: "After the stretch, a chain of spectral stages (harmonics, tonal vs noise, frequency and pitch shift, a pitch-ratio mixer, filters) reshapes the result."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: evolving
     why: "Smears any source into long, slowly changing textures."

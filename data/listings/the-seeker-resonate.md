@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-05"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 differentiators:
   - text: "Six resonators tuned to pure mathematical ratios, with many microtonal tunings."
   - text: "Per-resonator tuning, pan, delay and feedback."

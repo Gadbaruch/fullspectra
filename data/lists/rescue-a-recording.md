@@ -3,15 +3,15 @@ title: "Rescue a bad recording: noise, hum, clicks and room"
 status: approved
 group: fix
 premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
-how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity is the free way in."
-updated: 2026-12-14
+how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity, Noise Repellent and KeySpike are free."
+updated: 2026-12-17
 sections:
   - heading: Hiss, hum and rumble
     picks:
       - tool: waves-x-noise
         why: "Learn a noiseprint, then remove broadband noise like tape hiss, air conditioning and computer noise from tracks, mixes or damaged recordings."
-      - tool: waves-z-noise
-        why: "Noise reduction for music with real-time noise profiling, transient preservation and higher low-frequency resolution."
+      - tool: noise-repellent
+        why: "Free and open source: learns a noise profile or tracks the noise by itself, and turns down hiss and steady tones such as hum separately. Also runs on Linux."
       - tool: waves-x-hum
         why: "Eight harmonically linked notch filters remove 50/60 Hz ground-loop hum, plus DC offset and low rumble from turntables and tape."
   - heading: Clicks and crackle

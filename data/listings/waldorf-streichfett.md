@@ -24,7 +24,7 @@ differentiators:
   - text: "A 128-voice string section that morphs from violin through brass and organ to choir, plus an eight-voice solo section for bass, e-piano, clavi and synth."
   - text: "An Animate effect sweeps the string registration for moving morphs, alongside ensemble, phaser and reverb."
   - text: "Also an iPhone and iPad app and AUv3 plugin with the same engine, at $14.99."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: lush
     why: "Ensemble-chorused string pads with reverb."

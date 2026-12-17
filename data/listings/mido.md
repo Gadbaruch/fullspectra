@@ -23,7 +23,7 @@ differentiators:
   - text: "Sends and receives live MIDI through hardware and virtual ports, as well as reading and writing MIDI files."
   - text: "Works at the level of single MIDI messages and meta messages, as Python objects you create, copy, edit and turn into raw bytes."
   - text: "Can pass MIDI between computers over a network, with the bundled mido-serve and mido-connect programs."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: low-level
     why: "Deals in raw MIDI messages (note_on, control_change, sysex) rather than notes, chords or audio."

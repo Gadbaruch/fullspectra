@@ -30,7 +30,7 @@ differentiators:
   - text: "Each patch stores its own tuning, and you can load one patch's tuning into another; 136 factory presets."
   - text: "Three oscillators, each with up to 15 detuned 'super size' voices, its own LFOs, envelopes and EQ, and a convolver loaded with drum-hit impulses."
   - text: "Built mobile-first for touch, and also plays from the mouse, a QWERTY, AZERTY or QWERTZ computer keyboard, or MIDI with velocity."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

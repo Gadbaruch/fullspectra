@@ -6759,3 +6759,55 @@ calf-studio-gear:
   about: "Open-source project making audio plug-ins for Linux."
   checked: false
   source: https://github.com/calf-studio-gear/calf
+
+blokdust:
+  name: BlokDust
+  site: https://blokdust.funputs.com/
+  kind: open-source
+  based: Brighton, United Kingdom
+  size: small
+  about: "Made by Luke Twyman, Luke Phillips and Ed Silverton in 2016; Phillips rebuilt it as version 2 in 2026."
+  checked: false
+  source: https://github.com/BlokDust/BlokDust
+
+casey-primozic:
+  name: Casey Primozic
+  site: https://cprimozic.net/
+  kind: open-source
+  size: solo
+  about: "Software developer who builds browser audio tools, including Web Synth."
+  checked: false
+  source: https://cprimozic.net/projects/notes/
+
+luciano-dato:
+  name: Luciano Dato
+  site: https://github.com/lucianodato
+  kind: open-source
+  about: "Developer of Noise Repellent and the noise-reduction library behind it."
+  checked: false
+  source: https://github.com/lucianodato/noise-repellent
+
+emanuele-mazza-d3cod3:
+  name: Emanuele Mazza (d3cod3)
+  site: https://github.com/d3cod3
+  kind: open-source
+  based: Spain
+  about: "Artist and developer who started Mosaic in 2018 with a research group at the Universitat Politècnica de València."
+  checked: false
+  source: https://github.com/d3cod3/Mosaic
+
+nick-dowell:
+  name: Nick Dowell
+  site: https://amsynth.github.io/
+  kind: open-source
+  about: "Creator of amsynth; its sound banks are by briandc."
+  checked: false
+  source: https://amsynth.github.io/
+
+daniel-jones-ideoforms:
+  name: Daniel Jones (ideoforms)
+  site: https://github.com/ideoforms
+  kind: open-source
+  about: "Developer of the Python music library isobar, first written for a sound installation."
+  checked: false
+  source: https://ideoforms.github.io/isobar/about/

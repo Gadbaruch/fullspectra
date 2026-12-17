@@ -30,3 +30,4 @@ For data/listings/d16-lush-2.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new SX1000 (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Super C80 (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `u-he-tyrell-pro`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.

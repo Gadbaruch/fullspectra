@@ -23,7 +23,7 @@ differentiators:
   - text: "Made with Tom Oberheim and Marcus Ryle, and carries Oberheim's endorsement."
   - text: "A rear panel adds a third VCO usable as an audio-rate LFO for FM, synced LFOs, and velocity and aftertouch routing."
   - text: "Arpeggiator with a step sequencer, plus delay and reverb that can stay locked while you browse patches."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "A model of the 1974 Synthesizer Expander Module."

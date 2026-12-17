@@ -15,3 +15,4 @@ For data/listings/dawdreamer.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under code/audio-analysis-libraries: the README calls it an audio-processing Python framework with core DAW features; Pedalboard, the closest tool, is here too
 - 2026-12-16 differentiators compared with the live listings in code/audio-analysis-libraries
+- 2026-12-17 differentiators checked against new peer(s) isobar (agent loop). Nothing contradicted.

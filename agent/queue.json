@@ -10748,9 +10748,10 @@
     "https://github.com/BlokDust/BlokDust"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "blokdust"
   },
   {
    "name": "web-synth",
@@ -10761,9 +10762,10 @@
     "https://github.com/Ameobea/web-synth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "web-synth"
   },
   {
    "name": "Noise Repellent",
@@ -10774,9 +10776,10 @@
     "https://github.com/lucianodato/noise-repellent"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noise-repellent"
   },
   {
    "name": "sfizz",
@@ -10801,9 +10804,10 @@
     "https://github.com/d3cod3/Mosaic"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "d3cod3-mosaic"
   },
   {
    "name": "amsynth",
@@ -10814,9 +10818,10 @@
     "https://github.com/amsynth/amsynth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "amsynth"
   },
   {
    "name": "Polyphone",
@@ -10841,9 +10846,10 @@
     "https://github.com/ideoforms/isobar"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "isobar"
   },
   {
    "name": "DawVert",

@@ -32,7 +32,7 @@ keywords:
     why: "Laid out like the AN1x panel, and links to the real keyboard over MIDI."
   - k: evolving
     why: "Scene morphing and the four-track Free EG move sounds over time."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

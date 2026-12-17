@@ -1,0 +1,18 @@
+# amsynth: curator notes
+
+For data/listings/amsynth.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The screenshot on the official site predates version 2.0, which rebuilt the interface in JUCE; no newer official one was found (site and GitHub checked).
+- Formats: the site lists VST2 only for Windows. VST2 has no filter value here, so a Windows visitor sees it only in the Runs on note.
+- Not stated whether the installers are signed; they were not downloaded.
+- The demos show 1.x versions.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under instruments/synths/analog-style from the README: “analog modelling (a.k.a virtual analog) software synthesizer”
+- 2026-12-17 first release from the changelog: 1.0 beta 1, 19 Mar 2002, “First public release”

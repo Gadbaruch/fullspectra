@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "One alias-free oscillator, one filter, one envelope and an LFO, all on one page."
   - text: "FabFilter's first plugin, suited to learning subtractive synthesis."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Tuned for the character of a classic analog monosynth."

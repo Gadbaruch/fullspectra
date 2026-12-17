@@ -21,7 +21,7 @@ differentiators:
   - text: "Models ARP's 1972 Pro Soloist, a preset-based mono synth, with its 30 original presets and touch-sensitive keys."
   - text: "An 'under the hood' panel opens full editing that the original never allowed."
   - text: "Adds polyphony, a six-slot modulation matrix and effects to the original design."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: vintage
     why: "Model of ARP's 1972 Pro Soloist."

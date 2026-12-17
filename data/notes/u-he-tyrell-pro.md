@@ -15,3 +15,4 @@ For data/listings/u-he-tyrell-pro.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under instruments/synths/analog-style from the product page: "Modern Analogue Synthesizer"
 - 2026-12-16 differentiators compared with every live listing in Analog-style synths
+- 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.

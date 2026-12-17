@@ -29,7 +29,7 @@ keywords:
     why: "A Soviet 1980s synth recreated."
   - k: aggressive
     why: "Raw, buzzy leads and basses."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

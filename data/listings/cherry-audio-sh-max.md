@@ -29,7 +29,7 @@ keywords:
     why: "Analogue-style oscillators and filters."
   - k: hands-on
     why: "Slider panel like the originals."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

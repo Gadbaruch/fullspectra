@@ -29,7 +29,7 @@ keywords:
     why: "Classic analog chorus pads."
   - k: hardware-like
     why: "A faithful panel with the PG-200 programmer."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

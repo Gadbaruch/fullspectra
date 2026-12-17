@@ -1,0 +1,17 @@
+# Noise Repellent: curator notes
+
+For data/listings/noise-repellent.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label set because the macOS installer triggers Apple’s warning and removes the quarantine flag itself, per the README. The code is public and has been developed since 2016.
+- The demos show the older LV2 version without the current interface, which arrived in v0.3.0 (Aug 2026).
+- The manual is a GitHub wiki; it was not checked against 0.5.0.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/spectral-granular from the README: “real-time spectral noise reduction”, next to Waves X-Noise and Z-Noise
+- 2026-12-17 differentiators compared with the live listings in effects/spectral-granular

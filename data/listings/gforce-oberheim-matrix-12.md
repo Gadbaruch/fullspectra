@@ -24,7 +24,7 @@ differentiators:
   - text: "Matrix modulation inside every voice: five envelopes, five LFOs, ramps and trackers, any source to any destination."
   - text: "Flow view draws each voice's signal and modulation path live; a sortable grid shows every connection."
   - text: "Multi mode splits the 12 voices into six overlapping zones, each with its own MIDI channel and arpeggiator."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: detailed
     why: "A modulation matrix with dozens of sources per voice."

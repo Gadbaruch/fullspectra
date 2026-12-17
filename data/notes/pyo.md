@@ -17,3 +17,4 @@ For data/listings/pyo.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13A), requested by Gad; filed under Audio & analysis libraries: README calls it "a Python module written in C to facilitate the creation of digital signal processing scripts". Facts from the GitHub repo (via raw) and PyPI.
 - 2026-12-10 differentiators re-checked against new shelf peer `mido` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-16 differentiators re-checked against the new DawDreamer: no change
+- 2026-12-17 differentiators checked against new peer(s) isobar (agent loop). Nothing contradicted.
