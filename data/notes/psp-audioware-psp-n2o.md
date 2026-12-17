@@ -15,3 +15,4 @@ For data/listings/psp-audioware-psp-n2o.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: PSP calls it a "semi-modular multi-effect plug-in". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): only the Martin Gore quote on the official page.
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).

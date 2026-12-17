@@ -30,7 +30,7 @@ differentiators:
   - text: "A DAW plug-in (VST3, AU, AAX) that analyses your loudest section and offers 10 matched presets to flip through, from a library of 166 genre presets."
   - text: "Co-created with David Guetta and Nicky Romero; their names sit on the interface."
   - text: "Stereo width set in four fixed bands, and any module can be locked while you audition other presets."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

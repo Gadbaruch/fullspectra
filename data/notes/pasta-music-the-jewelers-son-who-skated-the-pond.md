@@ -14,3 +14,4 @@ For data/listings/pasta-music-the-jewelers-son-who-skated-the-pond.md. Never sho
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Multi-FX: the developer calls it a "multi-band multi-effect". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).

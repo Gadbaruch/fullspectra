@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A complete mastering chain on one screen: EQ, compressor, limiter, de-esser, saturation and stereo tools."
   - text: "PRO adds a 3-band parametric EQ, clipper and glue options, a modern/classic limiter switch and mid/side modes."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

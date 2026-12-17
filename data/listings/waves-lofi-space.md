@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Lo-fi space: a bright, saturated delay plus spring and plate reverbs."
   - text: "Made for vintage-coloured ear candy and throws."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: lo-fi
     why: "Saturated, vintage-coloured ambience."

@@ -1,0 +1,18 @@
+# JJazzLab: curator notes
+
+For data/listings/jjazzlab.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label set because the maker says the Windows and macOS installers are unsigned; the project has public code and releases since 2019.
+- First release: the earliest on GitHub is v1.0.3.1 (11 Nov 2019); an earlier one may exist.
+- Could also be filed under utilities/midi-tools; filed with the chord-based song tools Hookpad and Synfire instead.
+- Mentions: the general web search found no review; the search limited to the music press failed and was not repeated.
+- Used by: one shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental from the README: a complete application for generating backing tracks
+- 2026-12-17 differentiators compared with the live listings in workstations/new-experimental

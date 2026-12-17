@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One-knob-style processing made for pianos and keys."
   - text: "Based on producer Greg Wells' mixing techniques."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: warm
     why: "Full piano tone."

@@ -36,6 +36,7 @@ keywords:
     why: You choose presets and strengths rather than setting EQs and compressors.
   - k: playful
     why: Presets with names such as Roar and Wash are there to flip through.
+peers_checked: 2026-12-17
 differentiators:
   - text: "Mixes as well as masters: it takes 2 to 64 separate stems and sorts them into groups from their file names."
   - text: Uses hand-written rules and presets instead of AI, and processes everything on your own computer.

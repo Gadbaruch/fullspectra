@@ -20,7 +20,7 @@ differentiators:
   - text: "A eight-voice drum machine with its own synthesis engine, inspired by the Roland TR-606, and seven kinds of drive on every voice."
   - text: "Tight voices and an accent that makes hits harder and brighter, in the spirit of the old silver drum boxes."
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: minimal
     why: "Eight tight voices."

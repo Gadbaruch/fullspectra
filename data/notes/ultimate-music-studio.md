@@ -16,3 +16,4 @@ For data/listings/ultimate-music-studio.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/new-experimental beside Suno Studio and NeuralBeat Studio: a finished app around several models, so not code/ai-music-models
 - 2026-12-17 differentiators compared with the live listings in workstations/new-experimental
+- 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).

@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A standalone desktop mastering app with no DAW needed."
   - text: "Uses the machine-guided process from Brainworx's mastering.studio service."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: []
 industry_use: "none found"
 risk_label: none

@@ -23,7 +23,7 @@ differentiators:
   - text: "Pitch shifting over ±4 octaves and frequency shifting over ±4 kHz in one stage, plus detune modes that push left and right in opposite directions."
   - text: "A spectral Warp stage that lands between ring modulation, frequency shifting and a resonator, steered by Depth, Poles and a Tilt trackball."
   - text: "An FX Blend stage that can morph the dry and processed signals into one sound instead of crossfading them, with hall reverbs before and after it."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: experimental
     why: "Spectral warping and extreme shifting turn voices and instruments into alien, robotic or metallic sounds."

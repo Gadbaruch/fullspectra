@@ -22,3 +22,4 @@ For data/listings/waves-online-mastering.md. Never shown on the site.
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 audit: official interface image added (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `trummerschlunk-master-me`: still hold (agent loop).

@@ -22,7 +22,7 @@ differentiators:
   - text: "A hosted service that masters and downloads for free without limits on the four basic presets, with no credits or paid downloads."
   - text: "Built into a social music platform, so a track made in BandLab's studio can be mastered and released without exporting it."
   - text: "Runs in the browser and in the Android and iPhone apps from the same account."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [ai]
 keywords:
   - k: automatic

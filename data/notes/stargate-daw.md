@@ -26,3 +26,4 @@ For data/listings/stargate-daw.md. Never shown on the site.
 - 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Stochastic Lab: still true.
 - 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.
+- 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).

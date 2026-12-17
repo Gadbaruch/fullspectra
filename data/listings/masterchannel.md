@@ -30,7 +30,7 @@ differentiators:
   - text: "Offers a mastering model licensed from and credited to a named engineer, Wez Clarke, who receives the extra revenue it earns."
   - text: "Its engine is also sold white-label inside distributors' sites such as Ditto, Symphonic and recordJet."
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

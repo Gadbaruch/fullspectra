@@ -23,7 +23,7 @@ differentiators:
   - text: "Plays effects from an XY touch pad, like KORG's KAOSS PAD hardware, by mouse, MIDI CC or an XY-pad controller."
   - text: "An edit page chains up to five effects, modulated by four LFOs, four envelopes and two envelope followers."
   - text: "25 effect algorithms, from reverb and filters to grain shifter, vinyl break, looper and analogue oscillators."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: hands-on
     why: "Effects are played by touching and dragging the pad."

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2021-05"
 last_update_note: "Launched Feb 2021 with four profiles; the remaining two followed and all six were in place by the May 2021 Sound On Sound review. Leapwing told MusicRadar (Jul 2025) the plugin is now final. No later version found."
 added: 2026-12-14
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: transparent
     why: "Subtle EQ, compression and harmonics meant to enhance well-recorded sources."

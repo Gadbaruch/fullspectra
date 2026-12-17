@@ -38,3 +38,4 @@ For data/listings/u-he-uhbik-2.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against The jeweler's son who skated the pond: still true.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
+- 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).

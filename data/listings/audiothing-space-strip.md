@@ -114,7 +114,7 @@ mentions:
     note: Goes through what each module does; finds "modular" a stretch for reorderable effects.
 community: {}
 used_by: []
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 ---
 
 ## Summary

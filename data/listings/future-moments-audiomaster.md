@@ -22,7 +22,7 @@ differentiators:
   - text: "An iPhone and iPad app that also loads as an AUv3 plugin inside iOS music apps, with Audiobus and Inter-App Audio support."
   - text: "Controls are 39 presets, three for each of 13 genres, plus a six-band EQ; there is no reference-track matching or loudness target."
   - text: "Has presets for podcasts and voiceover alongside music, and adds reverb and delay to the master."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: automatic
     why: "Its algorithm sets level and tone on import; you only pick a preset."

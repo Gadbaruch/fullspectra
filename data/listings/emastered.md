@@ -30,7 +30,7 @@ differentiators:
   - text: "Runs in the browser as a hosted service, with free previews and paid downloads."
   - text: "Masters against an uploaded reference track as well as by its own targets."
   - text: "Its plans give unlimited masters for a flat monthly or yearly fee rather than a one-off licence."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 industry_use: none found
 risk_label: none
 reality_confidence: high

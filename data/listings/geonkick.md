@@ -27,6 +27,7 @@ keywords:
     why: "Every hit is built from oscillators, filters and envelopes."
   - k: detailed
     why: "Amplitude, pitch, filter and distortion drive each have an envelope."
+peers_checked: 2026-12-17
 differentiators:
   - text: "Exports a finished kit to SFZ, or single hits to WAV, FLAC and Ogg, so the sounds also work in a sampler."
   - text: "An oscillator can play a sample in place of a waveform, with its own pitch and volume envelopes, inside the same layer as the synthesis."

@@ -6717,3 +6717,45 @@ youyu:
   about: "Maker of small WAV-checking tools."
   checked: false
   source: https://youyu-wav.tancuyin.chatgpt.site/
+
+klaus-scheuermann:
+  name: Klaus Scheuermann
+  site: https://github.com/trummerschlunk
+  kind: open-source
+  based: Germany
+  about: "Berlin mastering engineer who makes open-source audio plug-ins."
+  checked: false
+  source: https://github.com/trummerschlunk/master_me
+
+vincent-riemer:
+  name: Vincent Riemer
+  site: https://github.com/vincentriemer
+  kind: open-source
+  about: "Software engineer who built the browser drum machine iO-808."
+  checked: false
+  source: https://github.com/vincentriemer/io-808
+
+orhun-parmaks-z:
+  name: Orhun Parmaksız
+  site: https://orhun.dev/
+  kind: open-source
+  about: "Open-source developer of terminal programs."
+  checked: false
+  source: https://github.com/orhun/linuxwave
+
+jerome-lelasseux:
+  name: Jerome Lelasseux
+  site: https://www.jjazzlab.org/en/
+  kind: open-source
+  based: France
+  about: "Jazz and funk pianist who develops JJazzLab."
+  checked: false
+  source: https://www.jjazzlab.org/en/
+
+calf-studio-gear:
+  name: Calf Studio Gear
+  site: http://calf-studio-gear.org/
+  kind: open-source
+  about: "Open-source project making audio plug-ins for Linux."
+  checked: false
+  source: https://github.com/calf-studio-gear/calf

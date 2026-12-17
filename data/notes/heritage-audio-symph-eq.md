@@ -17,3 +17,4 @@ For data/listings/heritage-audio-symph-eq.md. Never shown on the site.
 - 2026-12-16 filed under effects/eq-filter from the product page: EQ plug-in
 - 2026-12-16 differentiators compared with the live listings in effects/eq-filter
 - 2026-12-17 differentiators re-checked against the new ZL Equalizer 2: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-filt-r`: still hold (agent loop).

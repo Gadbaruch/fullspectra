@@ -1,0 +1,19 @@
+# Calf Studio Gear: curator notes
+
+For data/listings/calf-studio-gear.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- End-of-life per the README (31 Jul 2026), but still maintained: 0.90.9 was tagged on 30 Dec 2025 and fixes landed in Nov 2026. calfNXT (first code Jul 2026) could get its own listing.
+- First release: "late 2007" is the start of development per Wikipedia; no release date was found.
+- The website still names the GPL 2 licence; the README (Sep 2026) corrects it to LGPL-2.1-only.
+- Screenshots are from the manual and were last changed in the repository in 2018–2021.
+- The website says Matías Cerviño’s album "Recuerdos" and the project miroslave were made with Calf; not added as used by, as neither was checked beyond that page.
+- Used by: one shared search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/multi-fx: the README calls it a plug-in pack, mostly effects
+- 2026-12-17 differentiators compared with the live listings in effects/multi-fx

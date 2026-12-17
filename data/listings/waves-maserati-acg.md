@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tony Maserati's acoustic guitar chain from records by Beyoncé, Jason Mraz and Sting."
   - text: "Made for acoustic guitar only."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: bright
     why: "Sparkling acoustic guitar."

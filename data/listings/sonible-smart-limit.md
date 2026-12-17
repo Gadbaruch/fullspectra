@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2023"
 last_update_note: "Latest version 1.2.0 (official changelog, undated); the earlier 1.1.5 fixed a macOS Sonoma issue, so 1.2.0 dates from late 2023 or later; release reported by KVR on 13 Dec 2021 (search result)"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 differentiators:
   - text: "A single AI-assisted limiter rather than a full mastering chain: it learns limiter settings from a genre profile or a reference track."
   - text: "Instant Impact Prediction updates the loudness readings when you change a setting, without replaying the whole track."

@@ -1,0 +1,17 @@
+# FILT-R: curator notes
+
+For data/listings/tiagolr-filt-r.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Risk label set because the macOS builds are unsigned and untested by the developer; the project has regular releases, public code and press coverage.
+- The screenshot predates the frequency splitting and stereo offset added in 1.2.0.
+- Bedroom Producers Blog also covered it (Jun 2025); its site answers with a bot check, so it was not read or listed.
+- Used by: one search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Attack found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under effects/eq-filter from the README: "a cross-platform filter modulator"
+- 2026-12-17 differentiators compared with the live listings in effects/eq-filter

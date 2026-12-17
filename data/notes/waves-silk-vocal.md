@@ -33,3 +33,4 @@ For data/listings/waves-silk-vocal.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new Filter Ark (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-symph-eq`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Equalizer 2: no change
+- 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-filt-r`: still hold (agent loop).

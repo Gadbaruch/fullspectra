@@ -22,7 +22,7 @@ differentiators:
   - text: "Effects shown as orbs on a visual chain with parallel paths, built for play rather than settings."
   - text: "Since 2.0, each BEAM effect also loads as its own plugin."
   - text: "Effect expansions made with artists, such as a resonator with Virtual Riot and a multi-tap delay with Benn Jordan."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: visual
     why: "Effects drawn as an animated chain of orbs."

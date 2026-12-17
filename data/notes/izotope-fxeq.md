@@ -26,3 +26,4 @@ For data/listings/izotope-fxeq.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Relic and PSP N2O: still true (agent loop).
 - 2026-12-15 differentiators checked against the new Cache (agent loop).
 - 2026-12-15 agent loop: developer note said iZotope is part of Native Instruments; Boris FX bought it in July 2026, so the listing now uses the updated developer entry.
+- 2026-12-17 differentiators re-checked against new shelf peer `calf-studio-gear`: still hold (agent loop).

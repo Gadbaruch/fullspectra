@@ -16,3 +16,4 @@ For data/listings/lynx-share.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/new-experimental: a two-month-old beta DAW, beside Zrythm and Stargate; could move to full-daws once stable
 - 2026-12-17 differentiators compared with the live listings in workstations/new-experimental
+- 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).

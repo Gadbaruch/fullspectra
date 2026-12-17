@@ -10622,9 +10622,10 @@
     "https://github.com/calf-studio-gear/calf"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "calf-studio-gear"
   },
   {
    "name": "master_me",
@@ -10635,9 +10636,10 @@
     "https://github.com/trummerschlunk/master_me"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "trummerschlunk-master-me"
   },
   {
    "name": "io-808",
@@ -10648,9 +10650,10 @@
     "https://github.com/vincentriemer/io-808"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "io-808"
   },
   {
    "name": "osci-render",
@@ -10689,9 +10692,10 @@
     "https://github.com/tiagolr/filtr"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tiagolr-filt-r"
   },
   {
    "name": "QDelay",
@@ -10716,9 +10720,10 @@
     "https://github.com/orhun/linuxwave"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "linuxwave"
   },
   {
    "name": "JJazzLab",
@@ -10729,9 +10734,10 @@
     "https://github.com/jjazzboss/JJazzLab"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "jjazzlab"
   },
   {
    "name": "BlokDust",
@@ -12973,6 +12979,18 @@
    "added": "2026-12-17",
    "new_maker": true,
    "slug": "youyu-wav-compare"
+  },
+  {
+   "name": "calfNXT",
+   "developer": "Calf Studio Gear",
+   "url": "https://calfnxt.org/",
+   "why": "VST3 successor to Calf Studio Gear, Linux only, 2.19.0 on 19 Nov 2026; named by the listed Calf's README",
+   "sources": [
+    "https://github.com/boomshop/calfnxt"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-17"
   }
  ]
 }
