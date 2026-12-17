@@ -29,3 +29,4 @@ For data/listings/chrome-music-lab.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `dotpiano`: still hold; `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `aqwertyon`, `femur-theremin`, `touch-pianist`: still hold; `peers_checked` updated (Claude).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `manus-laser-harp`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-17 differentiators re-checked against new peers (Waltz Loom): still true, no change.

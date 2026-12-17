@@ -1,0 +1,18 @@
+# Youyu WAV Compare: curator notes
+
+For data/listings/youyu-wav-compare.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is not stated; "2026" is a guess.
+- Tried with the built-in example only, not with our own files. The page says development is AI-assisted.
+- The paid batch tool’s page was not opened; its price is from this page.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 added with + by a visitor; the "one note changed" example was run in a browser and reported 0:02.000
+- 2026-12-17 filed under utilities/metering-analysis: file analysis and A/B listening; it does not edit, so not audio-editors
+- 2026-12-17 differentiators compared with the live listings in utilities/metering-analysis

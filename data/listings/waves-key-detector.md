@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Reports a musical key instead of a level, using AI detection."
   - text: "Sends the key to Waves' tuning and harmony plugins."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 tags: [ai]
 industry_use: "none found"
 risk_label: none

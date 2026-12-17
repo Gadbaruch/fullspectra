@@ -24,3 +24,4 @@ For data/listings/waves-dorrough-stereo.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `mastering-the-mix-levels`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against EarPark: still true (agent loop).
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
+- 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2015-08"
 last_update_note: "The web app's page and script were last modified 20 Aug 2015 on the developer's server; the iOS app's latest version is 1.3 (July 2015). No public changelog"
 added: 2026-12-14
-peers_checked: 2026-12-16
+peers_checked: 2026-12-17
 keywords:
   - k: playful
     why: "Made for the fun of performing a known piece, with no score keeping."

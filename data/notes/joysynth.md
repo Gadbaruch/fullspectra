@@ -22,3 +22,4 @@ For data/listings/joysynth.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under workstations/new-experimental: developer calls it a "Gamepad synthesizer and music workstation" combining synths, drum sequencer, looping and a track studio, played with a controller (an unusual take on a DAW rather than a beat machine built around a sequencer).
 - 2026-12-15 differentiators re-checked against Stochastic Lab: still true.
+- 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.

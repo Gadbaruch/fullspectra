@@ -6668,3 +6668,52 @@ vtrsoftware:
   about: "One-person maker of small music apps for phones: pureSynth and Dragger Synth."
   checked: false
   source: https://vtrsoftware.com/press.html
+
+itsalphaneon:
+  name: ItsAlphaNeon
+  site: https://getlemonstudio.app/
+  kind: open-source
+  based: Utah, USA
+  about: "Maker of Lemon Studio, an open-source DAW written in Rust with other contributors."
+  checked: false
+  source: https://github.com/ItsAlphaNeon
+
+ka1-s:
+  name: Ka1-S
+  site: https://lynx-share.com/
+  kind: open-source
+  about: "Maker of LYNX SHARE, an open-source DAW."
+  checked: false
+  source: https://github.com/Ka1-S/LYNX-SHARE
+
+night-bell-field-notes:
+  name: Night Bell & Field Notes
+  site: https://night-bell-and-field-notes.jdelta757.chatgpt.site/
+  kind: indie
+  about: "Makes small browser and print puzzle games, game audio and music toys."
+  checked: false
+  source: https://night-bell-and-field-notes.jdelta757.chatgpt.site/
+
+nota:
+  name: Nota
+  site: https://nota-daw.github.io/nota-site/
+  kind: open-source
+  about: "The open-source project behind the Nota DAW, with 13 listed contributors."
+  checked: false
+  source: https://nota-daw.github.io/nota-site/
+
+timoncool:
+  name: timoncool
+  site: https://github.com/timoncool
+  kind: open-source
+  about: "Ilya Timonin, who makes free desktop apps around open AI music models."
+  checked: false
+  source: https://github.com/timoncool
+
+youyu:
+  name: Youyu
+  site: https://youyu-wav.tancuyin.chatgpt.site/
+  kind: indie
+  about: "Maker of small WAV-checking tools."
+  checked: false
+  source: https://youyu-wav.tancuyin.chatgpt.site/

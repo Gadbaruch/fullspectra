@@ -16,3 +16,4 @@ For data/listings/manus-laser-harp.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under toys/musical-toys from the App Store description: "An air synth for your hands", with scored play-along songs
 - 2026-12-16 differentiators compared with every live listing in Toys › Musical toys
+- 2026-12-17 differentiators re-checked against new peers (Waltz Loom): still true, no change.

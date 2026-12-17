@@ -1,0 +1,18 @@
+# Ultimate Music Studio: curator notes
+
+For data/listings/ultimate-music-studio.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The demo videos and the README’s screenshots still show the old name, YuE2 Studio.
+- Licences quoted: YuE2 and SheetSage2 from the README, ACE-Step from our listing, MiniMax Music 3 from its Hugging Face LICENSE. The other optional models (HeartMuLa, Magenta RealTime 2 and more) were not checked.
+- Whether the installers are signed was not confirmed; labelled "use at your own risk" because the project is three months old.
+- The voice and LoRA catalogues were not looked through.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental beside Suno Studio and NeuralBeat Studio: a finished app around several models, so not code/ai-music-models
+- 2026-12-17 differentiators compared with the live listings in workstations/new-experimental

@@ -10496,9 +10496,10 @@
     "https://github.com/timoncool/YuE2-Studio"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ultimate-music-studio"
   },
   {
    "name": "NoiseCraft",
@@ -10537,9 +10538,10 @@
     "https://github.com/Ka1-S/LYNX-SHARE"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lynx-share"
   },
   {
    "name": "Lemon Studio",
@@ -10550,9 +10552,10 @@
     "https://github.com/ItsAlphaNeon/Lemon-Studio"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemon-studio"
   },
   {
    "name": "ZL Equalizer 2",
@@ -10605,9 +10608,10 @@
     "https://github.com/nota-daw/nota"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "nota-daw"
   },
   {
    "name": "Calf Studio Gear",
@@ -12951,9 +12955,10 @@
     "https://night-bell-and-field-notes.jdelta757.chatgpt.site/waltz-loom/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "night-bell-waltz-loom"
   },
   {
    "name": "Youyu WAV Compare",
@@ -12964,9 +12969,10 @@
     "https://youyu-wav.tancuyin.chatgpt.site/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-17",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "youyu-wav-compare"
   }
  ]
 }

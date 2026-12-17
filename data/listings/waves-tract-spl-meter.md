@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Monitors and logs sound pressure level with A- and C-weighting and a threshold warning."
   - text: "Runs inside the eMotion LV1 mixer or SuperRack."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: visual
     why: "SPL monitoring."

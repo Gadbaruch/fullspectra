@@ -28,3 +28,4 @@ For data/listings/acustica-audio-vista.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against EarPark: still true (agent loop).
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
 - 2026-12-16 scout: Synthtopia mention added.
+- 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): "the only free tool" no longer true, reworded.

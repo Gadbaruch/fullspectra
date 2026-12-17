@@ -14,3 +14,4 @@ For data/listings/martin-adler-stochastic-lab.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under New & experimental: the App Store text calls it a "generative composition tool" with a multi-layer sequencer and song mode. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
+- 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.

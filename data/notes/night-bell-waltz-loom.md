@@ -1,0 +1,18 @@
+# Waltz Loom: curator notes
+
+For data/listings/night-bell-waltz-loom.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is not stated anywhere on the site; "2026" is a guess from the site’s other 2026 pages.
+- The exports were not downloaded or opened; formats are from the page.
+- No outside mentions or demo videos searched for beyond the maker’s own pages.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 added with + by a visitor; the editor was opened and Play tried in a browser
+- 2026-12-17 filed under toys/musical-toys: one fixed tune to arrange, made for play; its export could also suit video makers
+- 2026-12-17 differentiators compared with the live listings in toys/musical-toys

@@ -1,0 +1,18 @@
+# LYNX SHARE: curator notes
+
+For data/listings/lynx-share.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The Microsoft Store link is from the README; the store page was not opened.
+- Project import was not tested; claims are the developer’s. The maker says the Windows build is not code-signed and the Mac build is not notarized, hence the risk label.
+- The developer’s real name and location are not stated on the pages read.
+- No coverage found at the usual outlets.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental: a two-month-old beta DAW, beside Zrythm and Stargate; could move to full-daws once stable
+- 2026-12-17 differentiators compared with the live listings in workstations/new-experimental

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.2.9; Windows and macOS builds updated 10 Dec 2026 with native Core Audio on macOS (Acustica's KVR announcement thread)"
 added: 2026-12-14
-peers_checked: 2026-12-15
+peers_checked: 2026-12-17
 keywords:
   - k: detailed
     why: "68 analysis results across 11 measurement families."
@@ -26,7 +26,7 @@ keywords:
   - k: educational
     why: "Built to show how plugins and hardware shape sound."
 differentiators:
-  - text: "The only free tool in this category."
+  - text: "Free, while most tools in this category are paid."
   - text: "Measures processors rather than your mix: loads up to six VST3 plugins per chain, or sends test signals out to hardware through an audio interface."
   - text: "Runs automated sweeps across frequency, input level or plugin parameter settings, and exports results as PNG, JSON or CSV."
   - text: "Includes a command-line interface for scripted measurement runs."

@@ -20,3 +20,4 @@ For data/listings/septabee.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peers `1bitdragon`, `abc-music-maker`, `cacophony`, `chipforge`, `chunk-daw`, `craft-forge-synth`, `five12-numerology`, `foreverloops-beats`, `hooktheory-hookpad`, `isolated-frame-neuralbeat-studio`, `mazetools-mutant`, `mazetools-soniface`, `mixed-in-key-odesi`, `nash-audio-manhattan`, `nch-crescendo`, `solid-sound-psx`, `stargate-daw`, `tinychip-workstation` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 checked against new shelf peers (joysynth): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against Stochastic Lab: still true.
+- 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.

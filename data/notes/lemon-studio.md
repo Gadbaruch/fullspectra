@@ -1,0 +1,18 @@
+# Lemon Studio: curator notes
+
+For data/listings/lemon-studio.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is the month the GitHub repository was created (10 Oct 2026); the first public build’s date was not found.
+- Pre-alpha and unsigned, hence the risk label. Nothing was installed or tested.
+- The site says it is an independent project, not affiliated with Image-Line.
+- No coverage found at the usual outlets.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental: a pre-alpha DAW, beside Zrythm and Stargate
+- 2026-12-17 differentiators compared with the live listings in workstations/new-experimental

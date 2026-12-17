@@ -1,0 +1,18 @@
+# Nota: curator notes
+
+For data/listings/nota-daw.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is the oldest build on GitHub (v0.38.0, 12 Sep 2026); earlier ones may have been removed.
+- The maker says builds aren’t signed with paid Apple or Microsoft certificates, hence the risk label. Nothing was installed or tested.
+- The site gives 17 instruments in one place and 18 in another, so the listing says "about 50" devices.
+- Unrelated to the prototype called Nota on itch.io.
+- Used by: one search of the producer press found nothing. Reddit and Equipboard were not checked.
+
+## History
+- 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
+- 2026-12-17 filed under workstations/new-experimental: first build Sep 2026 and still at 0.62, beside Zrythm and Stargate; could move to full-daws later
+- 2026-12-17 differentiators compared with the live listings in workstations/new-experimental

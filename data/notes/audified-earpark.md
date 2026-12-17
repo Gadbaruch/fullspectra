@@ -13,3 +13,4 @@ For data/listings/audified-earpark.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: the plug-in measures loudness, dynamics, tonal balance and listening time on the master bus. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): nothing found.
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
+- 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.

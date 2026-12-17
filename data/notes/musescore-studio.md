@@ -15,3 +15,4 @@ For data/listings/musescore-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under New & experimental because Crescendo, the notation editor already listed, sits there.
+- 2026-12-17 differentiators re-checked against new peers (Ultimate Music Studio, LYNX SHARE, Lemon Studio, Nota): still true, no change.
