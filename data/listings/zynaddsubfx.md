@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2022-01"
 last_update_note: "Version 3.0.6, 22 Jan 2022 (GitHub tag); the code was still being changed in Dec 2026"
 added: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: lush
     why: "The PAD engine spreads each harmonic into a band, for wide, slow pads."

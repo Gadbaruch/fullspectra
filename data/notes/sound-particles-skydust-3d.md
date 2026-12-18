@@ -22,3 +22,4 @@ For data/listings/sound-particles-skydust-3d.md. Never shown on the site.
 - 2026-12-14 created and published by agent (listings run, from the scout queue); filed under instruments/synths/fm-additive: developer calls it a "Spatial Synthesizer" whose features include an FM matrix with 8 operators plus subtractive filters per oscillator; not a duplicate of sound-particles (the company's 3D audio app, filed under Workstations › New & experimental).
 - 2026-12-16 differentiators re-checked against Boberg 700: still true (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZynAddSubFX: no change
+- 2026-12-18 differentiators re-checked against new shelf peer ALIAS (SpaceKidLabs); all still hold.

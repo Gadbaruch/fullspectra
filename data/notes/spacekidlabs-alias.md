@@ -1,0 +1,15 @@
+# ALIAS: curator notes
+
+For data/listings/spacekidlabs-alias.md. Never shown on the site.
+
+## Pending keywords
+- aliasing, 1-bit, fax, digital → suggest: lo-fi / cold / glitchy (used)
+
+## Missing / to check
+- Windows and Linux builds are betas on the developer page; listed as platforms with that note.
+- GitHub reports the licence as NOASSERTION; the developer page says GPL-3.0-or-later.
+- Targeted outlet sweep beyond launch news, famous-use searches, Reddit and the Equipboard check not run this run (new release, Dec 2026).
+- SpaceKidLabs has other free tools (DATABEND, Granular Drums, Squigs, BIRD, GENDY, PV Synth, ODD DIODE) not yet listed.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue (Synthtopia, 17 Dec 2026). Facts from the developer page, GitHub releases (first release v0.1.0, 11 Dec 2026) and the Synthtopia launch news. Filed under Synths › FM & additive: the developer describes notes as stacks of harmonics. Image: official developer-site screenshot. Peers on its shelf read for exclusive claims; none affected.

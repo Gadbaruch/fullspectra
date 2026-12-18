@@ -14,3 +14,4 @@ For data/listings/beatskillz-samplex.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: described as a "multi-sampler emulator" with bit-crusher and sample-rate decimator.
 - 2026-12-17 differentiators checked against the new MAIM (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.

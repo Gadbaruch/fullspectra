@@ -31,3 +31,4 @@ For data/listings/arturia-dx7-v.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) `xils-lab-kaox`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against Boberg 700: still true (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZynAddSubFX: no change
+- 2026-12-18 differentiators re-checked against new shelf peer ALIAS (SpaceKidLabs); all still hold.

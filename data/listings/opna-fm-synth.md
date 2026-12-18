@@ -29,7 +29,7 @@ keywords:
     why: "Real chip sound."
   - k: low-level
     why: "Operator tables."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high

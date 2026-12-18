@@ -22,7 +22,7 @@ differentiators:
   - text: "Shapes tone in the oscillator: Harmonics and Rolloff knobs go from sine to bright pulse chains, with no filter needed."
   - text: "LFOs reach 10 kHz, so they can do audio-rate FM and AM."
   - text: "500+ factory and artist patches and four built-in effects."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: hands-on
     why: "A small set of knobs shapes the sound."

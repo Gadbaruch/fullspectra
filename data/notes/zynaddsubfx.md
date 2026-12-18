@@ -16,3 +16,4 @@ For data/listings/zynaddsubfx.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-17 filed under instruments/synths/fm-additive: additive synthesis is the main engine and the PAD engine also starts from harmonics
 - 2026-12-17 differentiators compared with the live listings in instruments/synths/fm-additive
+- 2026-12-18 differentiators re-checked against new shelf peer ALIAS (SpaceKidLabs); all still hold.

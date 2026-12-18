@@ -1,0 +1,16 @@
+# FAX: curator notes
+
+For data/listings/spacekidlabs-fax.md. Never shown on the site.
+
+## Pending keywords
+- aliasing, 1-bit, fax, digital → suggest: lo-fi / cold / glitchy (used)
+
+## Missing / to check
+- Windows builds are betas on the developer page; listed as platforms with that note.
+- GitHub reports the licence as NOASSERTION; the developer page says GPL-3.0-or-later.
+- Targeted outlet sweep beyond launch news, famous-use searches, Reddit and the Equipboard check not run this run (new release, Dec 2026).
+- No demo video found on the developer page or its YouTube links this run.
+- SpaceKidLabs has other free tools (DATABEND, Granular Drums, Squigs, BIRD, GENDY, PV Synth, ODD DIODE) not yet listed.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue (Synthtopia, 17 Dec 2026). Facts from the developer page, GitHub releases (first release v0.1.0, 9 Dec 2026) and the Synthtopia launch news. Filed under Lo-fi & degrade: the developer calls it a fax line effect that degrades sound to 1-bit. Image: official developer-site screenshot. Peers on its shelf read for exclusive claims; none affected.

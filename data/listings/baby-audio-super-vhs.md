@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six one-knob 80s effects, from VHS static to a 'bad hall' reverb."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 tags: [funky-design]
 keywords:
   - k: lo-fi

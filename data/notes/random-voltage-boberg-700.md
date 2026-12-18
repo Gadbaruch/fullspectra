@@ -14,3 +14,4 @@ For data/listings/random-voltage-boberg-700.md. Never shown on the site.
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under FM & additive: "four-operator FM/subtractive hybrid synthesizer" (developer's home page).
 - 2026-12-17 differentiators re-checked against the new ZynAddSubFX: no change
+- 2026-12-18 differentiators re-checked against new shelf peer ALIAS (SpaceKidLabs); all still hold.

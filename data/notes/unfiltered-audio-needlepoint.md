@@ -23,3 +23,4 @@ For data/listings/unfiltered-audio-needlepoint.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new oneTHNG: Tape Theory (agent loop).
 - 2026-12-15 differentiators read against new tools in this category (beatskillz-samplex, lese-codec, denise-my-crush); still true.
 - 2026-12-17 differentiators checked against the new MAIM (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.

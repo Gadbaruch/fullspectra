@@ -16,3 +16,4 @@ For data/listings/wildergarden-maim.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under effects/lo-fi-degrade from the developer’s page: “the plugin for you if you want the sound of MP3 compression”
+- 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.
