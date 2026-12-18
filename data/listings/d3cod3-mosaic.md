@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Version 0.7.3, Oct 2025 (GitHub releases, marked pre-release by the developer)"
 added: 2026-12-17
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
 - k: audiovisual
   why: "Sound, video and graphics objects share one patch."

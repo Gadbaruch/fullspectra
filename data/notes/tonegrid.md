@@ -24,3 +24,4 @@ For data/listings/tonegrid.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
 - 2026-12-17 critic: macOS minimums added from the download page (agent loop).
 - 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): rewrote two "only" claims (NAM, Linux) that NeuralRack and Ratatouille broke (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer Feedback Emulator (guitar feedback synthesiser, no amp model): all still hold.

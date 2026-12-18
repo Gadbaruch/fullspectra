@@ -2056,9 +2056,9 @@
     "https://www.synthtopia.com/content/2026/12/07/free-browser-based-groovebox-features-four-synth-engines/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-08",
-   "reason": "rechecked 15 Dec 2026: still no official page found"
+   "reason": "no official page found (Synthtopia 7 Dec 2026 article links none; search found none)"
   },
   {
    "name": "KRUSIS",
@@ -2108,9 +2108,10 @@
     "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 15 Dec 2026: still no official page found"
+   "reason": "Filament is a case inside SynthMaker; listed the host SynthMaker instead",
+   "slug": "synthmaker"
   },
   {
    "name": "PSOrvia FM",
@@ -2189,9 +2190,10 @@
     "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 15 Dec 2026: still no official page found"
+   "reason": "rechecked 15 Dec 2026: still no official page found",
+   "slug": "veles-audio-feedback-emulator"
   },
   {
    "name": "BOROZ",
@@ -12103,10 +12105,10 @@
     "https://bedroomproducersblog.com/2026/04/03/fuse-audio-tube-lab/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-15",
    "new_maker": true,
-   "reason": "15 Dec 2026: fuseaudiolabs.de disallows crawlers in robots.txt, so the official facts can't be read"
+   "reason": "fuseaudiolabs.com robots.txt disallows all user agents (only Googlebot allowed)"
   },
   {
    "name": "ShinRonin",
@@ -12449,10 +12451,10 @@
     "https://www.gearnews.com/mok-miniraze-wave-slicing-synth-for-uniquely-baffling-future-retro-tones/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-15",
    "new_maker": true,
-   "reason": "15 Dec 2026: mediaoverkill.com disallows crawlers in robots.txt, so the official facts can't be read"
+   "reason": "mok.com robots.txt disallows all user agents except Google bots"
   },
   {
    "name": "Collective 2",
@@ -12967,10 +12969,10 @@
     "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-17",
    "new_maker": true,
-   "reason": "17 Dec 2026: the maker's robots.txt blocks our crawler, so official facts can't be read"
+   "reason": "rubigo.audio robots.txt disallows ClaudeBot and anthropic-ai"
   },
   {
    "name": "Dragger Synth",

@@ -26,3 +26,4 @@ For data/listings/bespoke-synth.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`noisecraft`): no claim broken (agent loop).
 - 2026-12-17 differentiators checked against new peer(s) blokdust, web-synth, d3cod3-mosaic (agent loop). Nothing contradicted.
 - 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer SynthMaker (circuit-simulation patching environment): all still hold.

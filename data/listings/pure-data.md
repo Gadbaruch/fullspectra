@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The open-source visual language started by Miller Puckette in 1996."
   - text: "Vanilla Pd is small and runs almost anywhere."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: low-level
     why: "Patch sound and control from basic objects: oscillators, delays, math, messages."

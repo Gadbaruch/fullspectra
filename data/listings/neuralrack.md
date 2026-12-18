@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "v0.4.1, 3 Aug 2026 (GitHub releases); code updated Nov 2026"
 added: 2026-12-18
+peers_checked: 2026-12-18
 keywords:
   - k: realistic
     why: "Plays neural captures of real amps and pedals through cabinet impulse responses."

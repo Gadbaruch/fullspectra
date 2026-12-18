@@ -7031,3 +7031,20 @@ chris-ahlstrom:
   about: "Developer of the Seq66 MIDI sequencer and its predecessor Sequencer64."
   checked: false
   source: https://github.com/ahlstromcj/seq66
+
+videsk:
+  name: ViDesk
+  site: https://synthmaker.com/
+  kind: indie
+  size: solo
+  about: "ViDesk Ltd, a UK company; SynthMaker is made by Jorge Costa, who also created the original SynthMaker."
+  checked: false
+  source: https://synthmaker.com/pro/
+
+veles-audio:
+  name: veles.audio
+  site: https://veles.audio
+  kind: indie
+  about: "An independent guitar plug-in studio; makes Feedback Emulator and Twin Track."
+  checked: false
+  source: https://veles.audio/plugins/feedback-emulator

@@ -20,6 +20,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Version 2.3.2, 17 Dec 2026 (GitHub)"
 added: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
 - k: modular
   why: "Everything is a node, and any control can be driven by any other."

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.0.0 (installer file names, 15 Dec 2026)
 differentiators:
-- text: 'The only tool in this category with no amp in it: it does the cabinet stage alone, to put after an amp sim or preamp you already use.'
+- text: 'The only cabinet-only tool in this category: no amp, just the cabinet stage, to put after an amp sim or preamp you already use.'
 - text: Blends two cabinet recordings in parallel, from 25 included or your own WAV and AIFF files.
 - text: RANDO swaps in different cabinets, then ALIGN delays one by up to 2 ms and flips its polarity if needed so the pair lines up.
 - text: UNMUD pulls down low-end build-up only when it crosses a threshold, such as on palm mutes.
