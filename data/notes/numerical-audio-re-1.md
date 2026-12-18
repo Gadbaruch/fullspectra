@@ -1,0 +1,14 @@
+# RE-1 Tape Machine: curator notes
+
+For data/listings/numerical-audio-re-1.md. Never shown on the site.
+
+## Pending keywords
+- tape echo → suggest: vintage (used)
+
+## Missing / to check
+- The developer page (numericalaudio.com/re1) still shows "v1.0.0" and © 2018 in its footer; version facts come from the App Store (1.2.0, 28 Jun 2026).
+- Delay vs Modulation: it also does tape chorus, but the developer leads with tape echo, so filed under Delay.
+- Targeted outlet sweep beyond launch news, famous-use searches and Reddit not run this run.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from the US App Store page and lookup API (1.0 on 22–23 Aug 2018), numericalaudio.com/re1, Synthtopia and rekkerd.org launch news. Filed under Delay: the developer calls it a tape machine "inspired by the most iconic tape echos". Image: official App Store iPad screenshot, cropped to the interface. Peers: 44 delay listings read for exclusive claims; none affected (RE-1 is the only iOS-only one, which no peer claims otherwise).

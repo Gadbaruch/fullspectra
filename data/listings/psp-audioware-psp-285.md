@@ -22,7 +22,7 @@ differentiators:
   - text: "Delay lines that change their sample rate, the method of PSP's older 84 and 85 delays, for tape-like pitch and filter effects."
   - text: "Semi-modular routing of 17 filter types, a drive stage and a spring, plate or room reverb around two delay lines."
   - text: "Delay gating limits how many echoes sound, and wet-signal ducking clears them while the source plays."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: modular
     why: "PSP calls it a semi-modular delay with flexible routing."

@@ -35,7 +35,7 @@ keywords:
 industry_use: none found
 risk_label: none
 reality_confidence: high
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 status: approved
 backfill_review: none
 curator: Gad

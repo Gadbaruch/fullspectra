@@ -12923,9 +12923,10 @@
     "https://apps.apple.com/us/app/volt-synth/id1185984394"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "numerical-audio-volt"
   },
   {
    "name": "RE-1 Tape Machine",
@@ -12936,9 +12937,10 @@
     "https://apps.apple.com/us/app/re-1-tape-machine/id1407764053"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "numerical-audio-re-1"
   },
   {
    "name": "AudioRoute",

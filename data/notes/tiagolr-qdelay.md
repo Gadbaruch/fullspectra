@@ -14,3 +14,4 @@ For data/listings/tiagolr-qdelay.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-17 filed under effects/delay from the README: a dual delay
 - 2026-12-17 differentiators compared with the live listings in effects/delay
+- 2026-12-18 differentiators re-checked against new shelf peer numerical-audio-re-1 (RE-1 Tape Machine); all still hold.

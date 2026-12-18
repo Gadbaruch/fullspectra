@@ -21,7 +21,7 @@ differentiators:
   - text: "Roland's own model of its 1974 tape echo, built from several vintage units including one from its factory archive."
   - text: "Multi-head tape delay with the built-in spring reverb, usable together or apart."
   - text: "Controls for tape condition, wow and flutter and motor torque, plus a stereo mode and tempo-synced tape-speed LFOs."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: vintage
     why: "Models Roland's 1974 tape echo."

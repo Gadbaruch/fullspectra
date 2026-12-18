@@ -1,0 +1,16 @@
+# VOLT Synth: curator notes
+
+For data/listings/numerical-audio-volt.md. Never shown on the site.
+
+## Pending keywords
+- expressive / MPE → suggest: hands-on (used)
+
+## Missing / to check
+- Developer product page numericalaudio.com/volt only redirects to the home page, so `url` is the App Store page. Recheck for a dedicated page.
+- Mac version: the home page sells VOLT inside the Super Synth Bundle (Mac, standalone + AUv3, $45 with Agonizer and ShockWave); no separate Mac price or minimum macOS found. macOS left out of `platforms` until a standalone Mac page exists.
+- App Store also lists Apple Vision (visionOS 1.0+); not a Fullspectra platform value.
+- Targeted outlet search (Sound On Sound, MusicRadar etc.) and famous-use searches not run this run; no mentions recorded.
+- Reddit not searched.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from the US App Store page and lookup API (version history 1.0 on 29 Mar 2018 to 1.4.7 on 10 Dec 2026) and numericalaudio.com home page. Filed under Synths › Analog-style: the developer calls it "a virtual analog synthesizer designed to create classic synth sounds". Image: official App Store iPad screenshot, cropped to the interface. Peers: 115 analog-style listings read for exclusive claims; none affected.
