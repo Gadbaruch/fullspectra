@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "v1.0, 15 Dec 2026 (App Store)"
 added: "2026-12-16"
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 differentiators: [{"text": "Two or three photos can be joined into a 3D block that you strike, turn and repaint with materials to change its tones."}, {"text": "One photo can play as a ringing object, a plucked string, a ladder-filter bass or a lead, or be scanned as a waveform by a moving line."}, {"text": "Played with fingers: scale lanes, one-touch chords, drum pads and an effects pad on iPhone and iPad, or a Mac trackpad with Force Touch."}, {"text": "Has its own drum kit, 16-pad sampler and loop deck, so a photo sound can become a beat inside the app."}]
 tags: []
 keywords: [{"k": "visual", "why": "The sound is built from a photo, which stays on screen while you play."}, {"k": "experimental", "why": "A picture's patterns, columns and colours set the parts of the synth."}, {"k": "hands-on", "why": "Made to be played with fingers on a screen or trackpad."}, {"k": "playful", "why": "Any photo becomes a new instrument to try."}]

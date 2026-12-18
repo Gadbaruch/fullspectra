@@ -12,3 +12,4 @@ For data/listings/alchemy-electronica-prism.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from https://www.alchemyelectronica.com/prism, the US App Store page and lookup API (1.0 on 4 Jun 2024, 2.07 on 14 Dec 2026, $24.99; release notes on the new pricing with no in-app purchases and the standalone app). Discord invite from the developer page. Videos checked with YouTube oEmbed. Image: official App Store iPad screenshot, cropped to the interface. Peers: the 38 MIDI-tools listings read for "only" claims; none affected (no peer differentiator claims exclusivity).
+- 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.

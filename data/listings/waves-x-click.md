@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Removes strong clicks, spikes and crosstalk from vinyl and shellac."
   - text: "A restoration tool rather than a creative effect."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: transparent
     why: "Removes clicks while preserving the source."

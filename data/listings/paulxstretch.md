@@ -24,7 +24,7 @@ differentiators:
   - text: "Open source, and the only tool in this category that runs on both Linux and iPhone or iPad."
   - text: "Built for extreme time-stretching: a few seconds of loaded or captured audio can become hours of slowly shifting sound."
   - text: "After the stretch, a chain of spectral stages (harmonics, tonal vs noise, frequency and pitch shift, a pitch-ratio mixer, filters) reshapes the result."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: evolving
     why: "Smears any source into long, slowly changing textures."

@@ -33,7 +33,7 @@ differentiators:
   - text: "A free tier with five models, and paid one-time licences that unlock 32+ models and custom training."
   - text: "Trains custom models from your own recordings through Neutone's service, with no code or GPU needed."
   - text: "Its models include taiko drums made with player Isaku Kageyama, and Roland's Project LYDIA pedal prototype runs Morpho models."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high

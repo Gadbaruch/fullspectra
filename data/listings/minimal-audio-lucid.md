@@ -22,7 +22,7 @@ differentiators:
   - text: "Detects each grain's pitch and retunes it to your scale in real time, so granular textures stay in key."
   - text: "Syncs time-stretching to the DAW grid or snaps to transients, so grains stay in time."
   - text: "Each grain gets its own filter, stereo placement and pitched delay, plus chord and arpeggio modes."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: scale-locked
     why: "Grains are retuned to the chosen scale."

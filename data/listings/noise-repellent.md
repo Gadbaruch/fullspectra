@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.5.0, 13 Dec 2026 (GitHub releases)"
 added: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
 - k: transparent
   why: "It’s meant to take out noise and leave the recording alone."

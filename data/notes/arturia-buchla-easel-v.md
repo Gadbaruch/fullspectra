@@ -32,3 +32,4 @@ For data/listings/arturia-buchla-easel-v.md. Never shown on the site.
 - 2026-12-15 differentiator reworded during a peer check: MAP is also a West Coast-style synth.
 - 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.

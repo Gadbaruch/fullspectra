@@ -15,3 +15,4 @@ For data/listings/noise-repellent.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under effects/spectral-granular from the README: “real-time spectral noise reduction”, next to Waves X-Noise and Z-Noise
 - 2026-12-17 differentiators compared with the live listings in effects/spectral-granular
+- 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold

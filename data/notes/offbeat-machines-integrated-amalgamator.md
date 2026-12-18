@@ -1,0 +1,20 @@
+# Integrated Amalgamator: curator notes
+
+For data/listings/offbeat-machines-integrated-amalgamator.md. Never shown on the site.
+
+## Pending keywords
+- serial / melodic transformation (inversion, retrograde) → suggest: new "serial", or keep under experimental
+- step sequencer → suggest: hardware-like (already used)
+
+## Missing / to check
+- Offbeat Machines has no entry in data/developers.yaml yet (first listing); add one (site https://offbeatmachines.com/, kind indie, about: makes the Integrated Amalgamator MIDI sequencer plug-in).
+- No YouTube demos found. The developer page hosts its own videos instead (demo reel, walkthrough, Disco Inferno, East Bay and Fidget Drums preset demos as MP4s). KVR has a "Integrated Amalgamator VST/AU Trailer" video page, but it refused the request, so its YouTube id could not be checked.
+- No socials, Discord or forum on the developer site; community: none found. Reddit not searched.
+- No plug-in version number published; the manual is labelled v1. Rekkerd's round-up is dated 11 Dec 2026 and KVR's news 14 Dec 2026, so release is early-to-mid December 2026.
+- Windows and Linux not mentioned anywhere; treated as Mac only.
+- reality_confidence medium: new developer with one product and only launch news so far, though the purchase page and manual are live.
+- Used by: none found; the full famous-use search (Sound On Sound, producer columns, Equipboard) was not run for a product released this week.
+- Lists (Step 6b) not checked in this run.
+
+## History
+- 2026-12-18 created and published by the agent loop from the discovery queue; filed under MIDI tools: the developer calls it a "MIDI sequencer Plug-in" that makes no sound and sends notes and CC to an instrument; KVR files it as a sequencer plug-in.

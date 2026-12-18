@@ -32,3 +32,4 @@ For data/listings/arturia-modular-v.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `sugar-bytes-factory`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 checked against new shelf peers (nextepochs-audio-sovrana): differentiators still hold, no change.
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.

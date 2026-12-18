@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Real-time noise profiling with transient preservation."
   - text: "Higher low-frequency resolution for music."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: transparent
     why: "Transient-preserving noise reduction."

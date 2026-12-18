@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Version 1.9.0, 15 Dec 2022 (native Apple Silicon, 64-bit only), per the change log on Zynaptiq's download page"
 added: 2026-12-14
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: transparent
     why: "Lowers reverb and 'mud' without touching the signal's dynamics."

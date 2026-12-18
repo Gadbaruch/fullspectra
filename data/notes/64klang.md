@@ -16,3 +16,4 @@ For data/listings/64klang.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/synths/modular-synths: “modular, node-graph-based software synthesizer package” (developer README); it is a plug-in, so not Workstations › Modular & patching
+- 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.

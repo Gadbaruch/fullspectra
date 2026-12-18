@@ -13,3 +13,4 @@ For data/listings/alexandernaut-fugue-machine-classic.md. Never shown on the sit
 
 ## History
 - 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Still sold next to Fugue Machine Rubato (already listed) with its own developer page, so it gets its own listing. Filed under Utilities › MIDI tools with Rubato: the developer calls it a "Multi-playhead MIDI Sequencer". Facts from alexandernaut.com/fugue-machine-classic, the App Store page and iTunes lookup data, YouTube oEmbed.
+- 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.

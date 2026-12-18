@@ -13066,10 +13066,11 @@
     "https://www.synthtopia.com/content/2026/12/18/audio-oddities-releases-radio-ranger-a-free-theremin-style-plugin-that-barely-makes-sense/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
    "new_maker": true,
-   "reason": "checked 18 Dec 2026: superbon.studio robots.txt blocks ClaudeBot and anthropic-ai"
+   "reason": "checked 18 Dec 2026: superbon.studio robots.txt blocks ClaudeBot and anthropic-ai",
+   "slug": "audio-oddities-radio-ranger"
   },
   {
    "name": "ALIAS",
@@ -13108,9 +13109,10 @@
     "https://www.synthtopia.com/content/2026/12/17/helin-is-a-modular-synthesizer-for-ipad-iphone-and-mac/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "teemusk-helin"
   },
   {
    "name": "Integrated Amalgamator",
@@ -13121,9 +13123,10 @@
     "https://www.synthtopia.com/content/2026/12/17/new-sequencer-integrated-amalgamator-creates-evolving-midi-patterns-with-melodic-transformations/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "offbeat-machines-integrated-amalgamator"
   },
   {
    "name": "Harmony Hands",
@@ -13159,9 +13162,10 @@
     "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noiz-audio-micrograph"
   },
   {
    "name": "Digital Digger",

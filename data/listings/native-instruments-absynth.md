@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Long multi-point envelopes shape three hybrid oscillator channels."
   - text: "The Aetherizer granular effect and a Mutator for presets."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: evolving
     why: "Multi-point envelopes and LFOs built for pads that keep changing."

@@ -13,3 +13,4 @@ For data/listings/cherry-audio-ps-20.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: "modular-style patch panel" named as a signature feature (product page), and the category already holds the KORG and Arturia MS-20 models.
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.

@@ -14,3 +14,4 @@ For data/listings/nextepochs-audio-sovrana.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: NextEpochs calls it a semi-modular synthesizer with 90 patch points. Industry-use search: none found (released this month).
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.

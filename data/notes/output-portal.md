@@ -28,3 +28,4 @@ For data/listings/output-portal.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Prosthetic god, human perceived: still true.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `karanyi-sounds-cloudmax-3`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.
+- 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold

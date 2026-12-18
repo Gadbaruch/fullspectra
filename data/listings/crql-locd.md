@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2025-09"
 last_update_note: "Version 1.0.5 on CRQL's downloads page (checked 9 Dec 2026); its release date isn't shown."
 added: 2026-12-09
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: gritty
     why: "Phase-locking crushes the signal into a crunchy, buzzing tone; CRQL tags it '#crunchy' and aims it at neuro basses."

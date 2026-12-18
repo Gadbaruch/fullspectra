@@ -16,3 +16,4 @@ For data/listings/pasta-music-islands-forget-themselves.md. Never shown on the s
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `redsynth-pad`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`manifest-audio-sonification-tools`): no claim broken (agent loop).
 - 2026-12-16 differentiators re-checked against the new osci-render: no change
+- 2026-12-18 differentiators re-checked against new shelf peer Radio Ranger (Audio Oddities); all hold
