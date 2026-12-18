@@ -11556,9 +11556,10 @@
     "https://apps.apple.com/us/app/id1318750537"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "jimaudio-groove-rider-gr-16"
   },
   {
    "name": "Pure Acid",
@@ -11569,9 +11570,10 @@
     "https://apps.apple.com/us/app/id1481283602"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "jimaudio-pure-acid"
   },
   {
    "name": "Mela",
@@ -11748,9 +11750,10 @@
     "https://apps.apple.com/us/app/id1014191410"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "alexandernaut-fugue-machine-classic"
   },
   {
    "name": "ZOA",

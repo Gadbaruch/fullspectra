@@ -28,3 +28,4 @@ For data/listings/stochas.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against Predictor: still true (agent loop).
 - 2026-12-17 differentiators checked against the new DawVert (agent loop).
 - 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).

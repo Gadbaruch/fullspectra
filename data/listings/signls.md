@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2024-09"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 tags: [open-source]
 differentiators:
   - text: "A non-linear, generative MIDI sequencer that runs in the terminal."

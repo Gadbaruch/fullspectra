@@ -16,3 +16,4 @@ For data/listings/knobkraft-orm.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under utilities/midi-tools: “MIDI SysEx librarian for hardware synthesizers” (developer README)
+- 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).

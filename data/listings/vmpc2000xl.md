@@ -25,6 +25,7 @@ keywords:
     why: "Recreates the way beats were made on a late-1990s sampler."
   - k: hands-on
     why: "Sixteen pads, a data wheel and function keys, played by mouse, keyboard, touch or MIDI pads."
+peers_checked: 2026-12-18
 differentiators:
   - text: "Recreates one machine, the Akai MPC2000XL, down to its LCD screens and menus, rather than updating the idea."
   - text: "Reads and writes the original’s files (APS, ALL, PGM, SND), so projects can move to and from a real MPC2000XL."

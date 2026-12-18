@@ -1,0 +1,15 @@
+# Fugue Machine Classic: curator notes
+
+For data/listings/alexandernaut-fugue-machine-classic.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Mention titles and dates from search results; articles not read in full. Ask.Audio and gearnews dates unknown.
+- Per-playhead MIDI routing per the gearnews update headline and search summary (version 1.2); not read on the developer page.
+- Famous-use searches (Sound On Sound, MusicTech, Equipboard) not run this run; used by left empty.
+- Official demo video not found in search; only independent videos listed.
+
+## History
+- 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Still sold next to Fugue Machine Rubato (already listed) with its own developer page, so it gets its own listing. Filed under Utilities › MIDI tools with Rubato: the developer calls it a "Multi-playhead MIDI Sequencer". Facts from alexandernaut.com/fugue-machine-classic, the App Store page and iTunes lookup data, YouTube oEmbed.

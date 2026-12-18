@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2024-04"
 last_update_note: "Version 2.5 (page title); app files last modified 25 Apr 2024 on the developer's server. No public changelog. The first Acid Machine (beta) launched in March 2015"
 added: 2026-12-13
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: vintage
     why: "Two TB-303-style bass lines and drum kits labelled 707, 808 and 909."

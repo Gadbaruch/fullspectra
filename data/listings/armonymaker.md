@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2023-07"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 differentiators:
   - text: "A generative MIDI music maker that works without AI."
   - text: "Choose instruments per part and generate endless variations."
