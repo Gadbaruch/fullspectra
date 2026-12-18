@@ -16,3 +16,4 @@ For data/listings/orchestral-tools-eclectic.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Full DAWs: "a full-fledged DAW for media composers" (product page).
 - 2026-12-17 differentiators re-checked against the new H 707: no change
 - 2026-12-17 differentiators checked against the new Synkopa and Gridline: still true (agent loop).
+- 2026-12-18 peers re-checked against new listing Maolan (maolan): differentiators still hold (Maolan runs its AI tools locally; Eclectic renders in the cloud), none changed.

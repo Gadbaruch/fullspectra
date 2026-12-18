@@ -19,7 +19,7 @@ last_update: "2026-11"
 last_update_note: "1.2.0 on 6 Nov 2026 and the 1.2.0.1 hotfix after it (release notes); Steam release 13 Oct 2026, Ultimate DLC on Steam 12 Aug 2026"
 added: 2026-12-09
 tags: [ai]
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: linear
     why: "Audio, MIDI and pattern tracks on one arrangement timeline with automation, clip fades and time stretch."

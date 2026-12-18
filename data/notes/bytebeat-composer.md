@@ -1,0 +1,17 @@
+# Bytebeat Composer: curator notes
+
+For data/listings/bytebeat-composer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Demos: many YouTube clips play songs made in it (e.g. "New bytebeat on dollchan"), but none found that clearly walks through the tool itself; none listed.
+- Mentions: none found in CDM or Synthtopia searches.
+- Developer: known only by the handle SthephanShi (GitHub SthephanShinkufag). The README says it began as a heavily modified version of Paul Hayes's 8-bit Generative Composer.
+- Shelf: the README calls it an "algorithmic music generator and player for real-time live-coding", so Code › Live coding.
+- Used by: none found.
+
+## History
+- 2026-12-18 created and published by the agent loop (listings task), from the scout's queue (GitHub topics search)
+- 2026-12-18 filed under code/live-coding. Facts from the GitHub README (features, changelog with the 13 Jan 2019 launch) and repository data (MIT, last push 20 Nov 2026); dollchan.net has no robots.txt. Differentiators checked against all 18 live-coding listings: none of them is built on per-sample formulas; Punctual and Glicol work at signal level but with graph or expression languages. No peer claim changed. Image: official README screenshot.

@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Write a few lines, hear them, change them while they play. All free and open source."
 how_picked: "Languages and environments where code is the instrument, from browser tabs you can try now to the sound engines underneath them. Every pick is free and open source."
-updated: 2026-12-17
+updated: 2026-12-18
 sections:
   - heading: Start in a browser tab
     picks:
@@ -40,4 +40,6 @@ sections:
         why: "Live-code the synths and effects themselves, not just the notes: xtlang compiles to native code for real-time DSP."
       - tool: glicol
         why: "Chain nodes like synth modules, oscillator into filter into delay, and rewire them while the sound runs. Runs in the browser."
+      - tool: bytebeat-composer
+        why: "A whole piece is one formula that computes every sample from a time counter. Edit it in the browser and hear it change, or study a library of community songs."
 ---

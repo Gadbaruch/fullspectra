@@ -16,3 +16,4 @@ For data/listings/gridline.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/full-daws: “A free, open source music workstation” with recording, arranging and mixing (README)
+- 2026-12-18 peers re-checked against new listing Maolan (maolan): differentiators still hold, none changed.

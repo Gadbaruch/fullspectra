@@ -7048,3 +7048,29 @@ veles-audio:
   about: "An independent guitar plug-in studio; makes Feedback Emulator and Twin Track."
   checked: false
   source: https://veles.audio/plugins/feedback-emulator
+
+phoomparin-mano:
+  name: Phoomparin Mano
+  site: https://patchies.app
+  kind: indie
+  size: solo
+  about: "Developer of Patchies, a browser patcher for small creative-coding programs."
+  checked: false
+  source: https://github.com/heypoom/patchies
+
+sthephanshi:
+  name: SthephanShi
+  site: https://dollchan.net/bytebeat/
+  kind: open-source
+  size: solo
+  about: "Developer, known by this handle, of the Bytebeat Composer browser player and editor."
+  checked: false
+  source: https://github.com/SthephanShinkufag/bytebeat-composer
+
+maolan:
+  name: Maolan
+  site: https://maolan.rs/
+  kind: open-source
+  about: "Open-source project behind the Rust-based Maolan DAW and its plugins, AI generation and voice tools; the site credits SysIT."
+  checked: false
+  source: https://maolan.rs/

@@ -15,3 +15,4 @@ For data/listings/webassembly-music.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under code/live-coding; README: “a live-coding environment for music running entirely in the browser”
 - 2026-12-17 GitHub lists petersalomonsen.com as the home page; the README says the copy there is older, so the link goes to the newer hosted app
+- 2026-12-18 peers re-checked against new listing Bytebeat Composer (bytebeat-composer): differentiators still hold, none changed.

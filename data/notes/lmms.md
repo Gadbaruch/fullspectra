@@ -25,3 +25,4 @@ For data/listings/lmms.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Array Studio: still true (agent loop).
 - 2026-12-17 differentiators re-checked against the new H 707: no change
 - 2026-12-17 differentiators checked against the new Synkopa and Gridline: still true (agent loop).
+- 2026-12-18 peers re-checked against new listing Maolan (maolan): differentiators still hold, none changed.

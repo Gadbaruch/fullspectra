@@ -16,3 +16,4 @@ For data/listings/synthmaker.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent (listings loop) from the scout queue item "SynthMaker Filament" (Synthtopia, 7 Dec 2026). Filed under Workstations › Modular & patching: the developer describes it as a place to build instruments by patching modules, circuits and code ("A synthesizer you build"), a patching environment rather than a single instrument. Facts from synthmaker.com (home, /pro/, /platforms/, /download/, /player/, /filament/, /whats-new/) and the App Store page, read 18 Dec 2026.
+- 2026-12-18 peers re-checked against new listing Patchies (patchies): differentiators still hold, none changed.

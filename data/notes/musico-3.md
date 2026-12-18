@@ -18,3 +18,4 @@ For data/listings/musico-3.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `topos` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators checked against the new Walzer (agent loop).
 - 2026-12-17 differentiators checked against the new WebAssembly Music (agent loop).
+- 2026-12-18 peers re-checked against new listing Bytebeat Composer (bytebeat-composer): differentiators still hold, none changed.

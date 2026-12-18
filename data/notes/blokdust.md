@@ -19,3 +19,4 @@ For data/listings/blokdust.md. Never shown on the site.
 - 2026-12-17 the web app was opened and two example patches loaded; sound could not be heard
 - 2026-12-17 differentiators checked against the new Infinite: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer SynthMaker (circuit-simulation patching environment): all still hold.
+- 2026-12-18 peers re-checked against new listing Patchies (patchies): differentiators still hold, none changed.

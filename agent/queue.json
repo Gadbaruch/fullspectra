@@ -11223,9 +11223,10 @@
     "https://github.com/heypoom/patchies"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "patchies"
   },
   {
    "name": "Ultramaster KR-106",
@@ -11291,9 +11292,10 @@
     "https://github.com/maolan/maolan"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "maolan"
   },
   {
    "name": "Eigendrum",
@@ -11344,9 +11346,10 @@
     "https://github.com/SthephanShinkufag/bytebeat-composer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "bytebeat-composer"
   },
   {
    "name": "ComposeYogi",

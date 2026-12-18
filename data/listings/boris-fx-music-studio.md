@@ -20,7 +20,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Music Studio 2026 is current, with a 2026.5 update (borisfx.com); the 2025 version came out 21 Aug 2025. The name Samplitude Music Studio goes back at least to version 15 (Sept 2008)"
 added: 2026-12-09
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: linear
     why: "Object-based editing on a traditional multitrack timeline, recording up to 16 mono tracks at once."
