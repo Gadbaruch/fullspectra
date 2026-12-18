@@ -16,8 +16,8 @@ difficulty: intermediate
 difficulty_reason: "A complete mobile DAW; touch editing is quick to learn but mixing and MIDI go deep."
 first_release: "2012"
 first_release_confidence: low
-last_update: "2026-09"
-last_update_note: "Cubasis 3.8.6 (4 Sep 2026, App Store version history and Steinberg forum)"
+last_update: "2026-12"
+last_update_note: "Cubasis 3.9 (Dec 2026, Steinberg version history and Gearnews): stem separation into six stems, Magneto tape saturation, arpeggiator, AU MIDI Learn"
 added: 2026-12-07
 differentiators:
   - text: "A mobile DAW for iPhone, iPad, Android and Chromebook, with AUv3 hosting on iOS."
@@ -72,6 +72,10 @@ demos:
     source: "Lanewood Studios (YouTube)"
     official: false
 mentions:
+  - outlet: "Gearnews"
+    title: "Steinberg Cubasis 3.9: A Free Update Brings Stem Separation, Tape Saturation, and More"
+    url: https://www.gearnews.com/steinberg-cubasis-studio/
+    note: "News on 3.9: six-stem separation, Magneto saturation and an arpeggiator."
   - outlet: "Sound On Sound"
     title: "Steinberg Cubasis 3.8"
     url: https://www.soundonsound.com/reviews/steinberg-cubasis-38
