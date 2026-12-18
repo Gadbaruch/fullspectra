@@ -17,3 +17,4 @@ For data/listings/odeholm-audio-slam-amp.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under effects/amp-sims from the product page: an amp with pedals, pitch effects and cabinets
 - 2026-12-16 differentiators compared with the live listings in effects/amp-sims
+- 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).

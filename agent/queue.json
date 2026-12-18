@@ -11193,9 +11193,10 @@
     "https://github.com/brummer10/NeuralRack"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "neuralrack"
   },
   {
    "name": "Ratatouille",
@@ -11206,9 +11207,10 @@
     "https://github.com/brummer10/Ratatouille.lv2"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ratatouille"
   },
   {
    "name": "Patchies",
@@ -11273,9 +11275,10 @@
     "https://github.com/ahlstromcj/seq66"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "seq66"
   },
   {
    "name": "Maolan",

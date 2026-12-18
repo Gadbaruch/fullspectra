@@ -33,3 +33,4 @@ For data/listings/ik-multimedia-tonex.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against loadNgo: still true (agent loop).
 - 2026-12-16 scout: Parametric Tone Models added to the facts and to the second differentiator, after MusicRadar (15 Dec 2026, read). Version 2.3 and its November 2026 date come from web search results for IK's announcement; ikmultimedia.com blocks our crawler, so its page was not read. To check: whether the free White 2A and Black 76 compressors reach the software or only TONEX Board (MusicRadar shows a TONEX Board video). Mentions are capped at five: the Sound On Sound 2.0 beta news (superseded) made room.
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
+- 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).

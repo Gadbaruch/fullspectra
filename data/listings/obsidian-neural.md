@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 3.2.0, build v350, 23 Sep 2026 (GitHub releases)"
 added: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: live
     why: "Built for the stage: page changes wait for the bar, and every control can be mapped to MIDI."

@@ -15,3 +15,4 @@ For data/listings/rhodes-vari-amp.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Amp sims: "six ... Rhodes preamps with a hand-picked selection of seven classic and modern amplifiers and seven microphones" (product page).
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
+- 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).

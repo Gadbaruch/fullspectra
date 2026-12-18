@@ -7014,3 +7014,20 @@ binyamin-friedman:
   about: "Developer of the sampler plug-in Just a Sample."
   checked: false
   source: https://bobona.github.io/just-a-sample/
+
+brummer10:
+  name: brummer10
+  site: https://github.com/brummer10
+  kind: open-source
+  about: "Hermann's GitHub account (linked to guitarix.org); makes the Linux and Windows guitar plug-ins NeuralRack and Ratatouille."
+  checked: false
+  source: https://github.com/brummer10
+
+chris-ahlstrom:
+  name: Chris Ahlstrom
+  site: https://ahlstromcj.github.io/
+  kind: open-source
+  size: solo
+  about: "Developer of the Seq66 MIDI sequencer and its predecessor Sequencer64."
+  checked: false
+  source: https://github.com/ahlstromcj/seq66

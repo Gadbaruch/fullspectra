@@ -22,7 +22,7 @@ differentiators:
   - text: "Two notes' DynIR cabinets: eight mics per cabinet, dual miking and thousands of mic positions."
   - text: "24 amps in the full version, built from AI captures with modelled tone stacks (TSM-Ai), plus 49 pedals and 17 studio effects."
   - text: "Free GENOME Intro tier with four amps, 14 pedals and five cabinets, not time-limited."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 keywords:
   - k: realistic
     why: "Amp captures and detailed cabinet miking aim at real amp tones."

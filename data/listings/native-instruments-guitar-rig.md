@@ -29,7 +29,7 @@ differentiators:
   - text: "A drag-and-drop rack of amps, cabinets, pedals and studio effects that works on any sound."
   - text: "Amps modelled by machine learning (Intelligent Circuit Modeling), alongside its classic amp, cabinet and effect models."
   - text: "Runs standalone as well as a plugin, with a free Player version."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 tags: [emulation, ai]
 industry_use: used by notable artists
 risk_label: none

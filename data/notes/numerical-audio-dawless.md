@@ -17,3 +17,4 @@ For data/listings/numerical-audio-dawless.md. Never shown on the site.
 - 2026-12-16 differentiators compared with every live listing in Workstations › Live & looping
 - 2026-12-16 developer start year set to 2016: Kai Aras's earliest app still on the App Store, RP-1 Delay, dates from March 2016 (Apple lookup). The page had said "started in 2026".
 - 2026-12-17 differentiators re-checked against new shelf peer `vtrsoftware-dragger-synth`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-18 differentiators re-checked against new tools in this category (`seq66`): no claim broken (agent loop).

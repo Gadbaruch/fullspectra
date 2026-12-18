@@ -21,7 +21,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 1.3.0, 11 Dec 2026 (App Store)
 added: 2026-12-17
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: scale-locked
     why: Every note lands in one of 39 scales, in any key.

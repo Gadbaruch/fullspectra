@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of its JC-120 Jazz Chorus amp (1975), known for its clean tone and stereo chorus."
   - text: "Both channels, vibrato and chorus, with selectable stereo modes and tempo sync for modern sessions."
   - text: "Speaker simulation with several mics, positions and distances plus room ambience; also used on keys and drums."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 keywords:
   - k: transparent
     why: "Known for an ultra-clean amp tone."

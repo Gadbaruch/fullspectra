@@ -27,10 +27,10 @@ keywords:
   - k: hands-on
     why: "A pedalboard of 13 stompboxes with knobs, plus an amp, cabinet and rack effects on one screen."
 differentiators:
-  - text: "The only tool in this category built on Neural Amp Modeler (NAM A2): 300 bundled amp captures, your own .nam files, and TONE3000's shared captures browsed in the app."
+  - text: "Built on Neural Amp Modeler (NAM A2) with 300 bundled amp captures, and TONE3000's shared captures browsable inside the app."
   - text: "The standalone app can load a third-party VST3 amp plugin in place of the NAM amp, keeping ToneGrid's pedalboard and rack effects around it."
   - text: "Adds practice tools: 900+ backing tracks with a scale fretboard, 100+ GuitarClub.io video song lessons, a looper and a recording page."
-  - text: "Free with no paid tiers, and the only one in this category with a Linux build, alongside Windows, macOS and an iPad app."
+  - text: "Free with no paid tiers, and the only one in this category on Linux, Windows, macOS and iPad alike."
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium
@@ -83,7 +83,7 @@ community:
   sentiment: "No reviews or forum threads found; Reddit not reachable from this session. One YouTube commenter notes the app copies imported NAM and IR files into its own folder."
 used_by: []
 used_by_note: "None found."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-18
 ---
 
 ## Summary

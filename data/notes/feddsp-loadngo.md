@@ -16,3 +16,4 @@ For data/listings/feddsp-loadngo.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Amp sims: fedDSP lists it under "Amps & Pedals › Guitar Tools" and says to place it after an amp or preamp.
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
+- 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).

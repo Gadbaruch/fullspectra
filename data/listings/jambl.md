@@ -22,7 +22,7 @@ differentiators:
   - text: Its engine keeps every tap in key and on the groove, so there are no wrong notes to play.
   - text: Turns each session into a music video, auto-edited to your beat.
   - text: Runs on Android phones as well as iPhone.
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 tags: [funky-design]
 keywords:
   - k: playful
