@@ -1,0 +1,14 @@
+# Prism MIDI Sequencer: curator notes
+
+For data/listings/alchemy-electronica-prism.md. Never shown on the site.
+
+## Pending keywords
+- polyrhythm / polymeter → suggest: none (covered in differentiators)
+
+## Missing / to check
+- No outlet reviews or news found in one search (Synthtopia, CDM, rekkerd, Synth Anatomy, Gearnews, MusicRadar); targeted outlet sweep, famous-use searches and Reddit (blocked to our search) not run.
+- Price of an optional 12-month update extension not shown on the App Store page or the developer page read this run.
+- Instruments vs Workstations: it's a MIDI-only sequencer with no sound, so filed under MIDI tools; Grooveboxes is an alternative only if it gains sound.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from https://www.alchemyelectronica.com/prism, the US App Store page and lookup API (1.0 on 4 Jun 2024, 2.07 on 14 Dec 2026, $24.99; release notes on the new pricing with no in-app purchases and the standalone app). Discord invite from the developer page. Videos checked with YouTube oEmbed. Image: official App Store iPad screenshot, cropped to the interface. Peers: the 38 MIDI-tools listings read for "only" claims; none affected (no peer differentiator claims exclusivity).

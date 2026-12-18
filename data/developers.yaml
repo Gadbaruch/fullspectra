@@ -7092,3 +7092,20 @@ basel-ashraf:
   about: "Developer of Eigendrum, a browser toy that turns drawn shapes into drums."
   checked: false
   source: https://eigendrum.com/
+
+icegear:
+  name: iceGear
+  site: https://icegear.net/
+  kind: indie
+  size: solo
+  about: "A one-person maker of AUv3 synths and effects for iPhone, iPad and Apple silicon Macs, including Lagrange, Laplace and Nambu."
+  checked: false
+  source: https://icegear.net/lagrange/
+
+alchemy-electronica:
+  name: Alchemy Electronica
+  site: https://www.alchemyelectronica.com/
+  kind: indie
+  about: "Tyler Quatraro's studio; makes the Prism MIDI sequencer for iPhone and iPad."
+  checked: false
+  source: https://www.alchemyelectronica.com/prism

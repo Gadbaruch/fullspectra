@@ -1,0 +1,13 @@
+# Lagrange: curator notes
+
+For data/listings/icegear-lagrange.md. Never shown on the site.
+
+## Pending keywords
+- macro oscillator → suggest: new (none of the Feels fits; filed as a shelf choice instead)
+
+## Missing / to check
+- Shelf: filed under Analog-style because most of its 19 oscillator algorithms are virtual-analog shapes and it has a subtractive filter/amp chain; 7 algorithms are physical models and 2 are FM, so Physical modelling or FM & additive are alternatives. The App Store subtitle calls it a "Hybrid Synthesizer".
+- Targeted outlet sweep beyond launch news, famous-use searches and Reddit not run this run.
+
+## History
+- 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from https://icegear.net/lagrange/ and its manual (algorithm list, compatibility: AUv3 only, Apple silicon Macs, macOS 12–26, iOS 12–26), the US App Store page and lookup API (1.0 on 17 Oct 2019, 1.3.3 on 7 Sep 2025, $8.00), Synthtopia and Sonicstate launch news. Videos checked with YouTube oEmbed (iceGear Instruments channel). Image: official photo from the developer's product page. Peers: analog-style listings read for "only" claims; none affected.

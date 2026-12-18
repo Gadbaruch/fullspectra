@@ -11795,9 +11795,10 @@
     "https://apps.apple.com/us/app/id1479000758"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "icegear-lagrange"
   },
   {
    "name": "OCTACHRON",
@@ -11871,9 +11872,10 @@
     "https://apps.apple.com/us/app/id6502302630"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "alchemy-electronica-prism"
   },
   {
    "name": "Chameleon AUv3 Sampler",
@@ -11886,7 +11888,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 18 Dec 2026: 4pockets.com shows only a \"We'll be back soon\" maintenance page; App Store page readable ($12.99, v1.27). Retry when the developer site is back"
   },
   {
    "name": "Poly 2",
@@ -12910,9 +12913,10 @@
     "https://apps.apple.com/us/app/konstrukt/id6779712751"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-16",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "numerical-audio-konstrukt"
   },
   {
    "name": "VOLT Synth",
