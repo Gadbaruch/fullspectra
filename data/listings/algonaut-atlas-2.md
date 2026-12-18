@@ -18,11 +18,11 @@ first_release_confidence: medium
 last_update: "2025-11"
 last_update_note: "2.6.x; KVR's version timeline dates 2.6.0 (adding AAX) to 10 Nov 2025; latest seen is 2.6.2 (Algonaut changelist, no date)"
 added: 2026-12-07
+peers_checked: 2026-12-19
 differentiators:
   - text: "Made for drum samples: AI places them on a map of similar sounds, and clicking around it fills a kit on pads."
   - text: "Has a built-in pattern sequencer, so the kit and its pattern go into the DAW as samples and MIDI."
   - text: "Runs on Linux as well as macOS and Windows, as a standalone app and plug-in, with one licence for three machines."
-peers_checked: 2026-12-09
 keywords:
   - k: visual
     why: "Your drum samples appear as dots on a map, with similar sounds grouped together, so you browse by looking and clicking."

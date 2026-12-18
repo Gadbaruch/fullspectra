@@ -29,3 +29,4 @@ For data/listings/yatatoy-loopimal.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new peers (Waltz Loom): still true, no change.
 - 2026-12-17 differentiators checked against the new Toaster: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new peer Eigendrum; all still hold (agent loop)
+- 2026-12-19 differentiators re-checked against new shelf peer Harmony Hands (Mohamed Mosa); all hold (agent loop).

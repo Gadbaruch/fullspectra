@@ -7109,3 +7109,21 @@ alchemy-electronica:
   about: "Tyler Quatraro's studio; makes the Prism MIDI sequencer for iPhone and iPad."
   checked: false
   source: https://www.alchemyelectronica.com/prism
+
+daniel-pompougnac:
+  name: Daniel Pompougnac
+  site: https://pompougnacdaniel.com/
+  kind: indie
+  based: France
+  size: solo
+  about: "A French maker of free Windows music software under the Le Barrail name, releasing VST plug-ins since 2005; makes Cocon, the Loup DAW and the Bigbadabom drum sampler."
+  checked: false
+  source: https://pompougnacdaniel.com/04pages/programmes/10_vers_telech.html
+
+mercurial-tones:
+  name: Mercurial Tones
+  site: https://www.mercurialtones.com/
+  kind: indie
+  about: "A techno production brand (YouTube: Alice Efe - Mercurial Tones Academy) selling preset and sample packs, courses, a music label and plug-ins such as Blink, Siren, Dagon and Scepter."
+  checked: false
+  source: https://www.mercurialtones.com/about-us

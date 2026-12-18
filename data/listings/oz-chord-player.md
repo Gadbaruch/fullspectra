@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Steam release 2 May 2022; version 03.03.01 (Dec 2022) was rolled back to 03.02.01 after a bug, and no later updates were announced"
 added: 2026-12-09
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: educational
     why: "Aimed at people who want to learn the notes in a chord; a piano keyboard shows each chord's notes."

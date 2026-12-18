@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Launch release, announced 1 Dec 2026 (KVR); no version number or changelog published
 added: 2026-12-15
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: Played by flying a bird through a 3D island world, and the density of the chords changes with where you are.
   - text: Sounds come from General MIDI banks, either sampled or synthesized, with tape and spatial effects.

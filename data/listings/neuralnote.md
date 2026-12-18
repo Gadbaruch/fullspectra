@@ -2,7 +2,7 @@
 schema_version: 14
 slug: "neuralnote"
 added: 2026-12-15
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 tags: ["ai", "open-source"]
 industry_use: "none found"
 risk_label: "none"

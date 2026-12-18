@@ -20,3 +20,4 @@ For data/listings/loopmasters-loopcloud.md. Never shown on the site.
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Sample management: loopcloud.com says it "organizes your entire existing sound library by key and tempo" alongside the cloud library. Facts from loopcloud.com (home, features, plans, plugin suite) and search results. Demos checked with YouTube oEmbed (6). 1 official interface image.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).
+- 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).

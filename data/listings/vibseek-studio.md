@@ -22,6 +22,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "1.0.1 (19 Nov 2026): lower CPU use while Sketchboard plays; 1.0.0 (17 Nov 2026) was the first release with paid plans"
 added: 2026-12-09
+peers_checked: 2026-12-19
 keywords:
   - k: visual
     why: "Shows the whole sample library as a map, with sounds placed near similar sounds, and you preview by hovering."

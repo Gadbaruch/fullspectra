@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "V16 update (DAW sync, BPM/key auditioning, grouping of identical samples, faster scans), announced June 2025"
 added: 2026-12-08
+peers_checked: 2026-12-19
 tags: [ai]
 keywords:
   - k: automatic
@@ -30,7 +31,6 @@ differentiators:
   - text: "As a DAW insert plugin it auditions samples auto-adjusted to the session's BPM and key."
   - text: "Opens from inside Waves' CR8 sampler, where a double-click loads the sample into a slot."
   - text: "Comes with 2,500+ royalty-free samples, and is included free with the CR8 Creative Sampler."
-peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high

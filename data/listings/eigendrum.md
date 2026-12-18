@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Last push to the GitHub repo on 3 Dec 2026"
 added: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: "Draw any outline, or type a polar or parametric equation, and it computes that drumhead's vibration modes with finite elements in the browser instead of playing samples."
   - text: "Shows each mode as a colour map of the surface with its nodal lines, and plays any of the first 16 modes on its own from a row or a key."

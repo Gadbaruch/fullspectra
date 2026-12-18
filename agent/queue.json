@@ -13137,9 +13137,10 @@
     "https://www.synthtopia.com/content/2026/12/17/harmony-hands-lets-kids-make-music-with-hand-gestures/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "harmony-hands"
   },
   {
    "name": "LO-FI Punch",
@@ -13176,9 +13177,10 @@
     "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "digital-digger"
   },
   {
    "name": "Blink",
@@ -13189,9 +13191,10 @@
     "https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mercurial-tones-blink"
   },
   {
    "name": "Cocon",
@@ -13202,9 +13205,10 @@
     "https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "pompougnac-cocon"
   },
   {
    "name": "STIMMVERK",
@@ -13215,9 +13219,10 @@
     "https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "stimmverk"
   },
   {
    "name": "Lector 2",
@@ -13678,9 +13683,10 @@
     "https://www.gearnews.com/get-90-off-the-ssl-drumstrip-and-harrison-drum-flow-bundle/"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "harrison-drum-flow"
   },
   {
    "name": "TASCAM 388",

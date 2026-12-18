@@ -19,3 +19,4 @@ For data/listings/audio-oddities-radio-ranger.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by the agent loop from the discovery queue; filed under Experimental: developer calls it "a theremin in a tin-can space radio", a stylised (not realistic) instrument played from the pitch and mod wheels; not Real instruments because it doesn't aim at a realistic reproduction.
+- 2026-12-19 differentiators re-checked against new shelf peer STIMMVERK (Alex Knip / Volgastimme); all hold (agent loop).

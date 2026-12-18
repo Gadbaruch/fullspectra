@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A channel strip with Waves' Magma tube sound: compression, gating, EQ and saturation."
   - text: "Coloured rather than clean."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Rich tube character."

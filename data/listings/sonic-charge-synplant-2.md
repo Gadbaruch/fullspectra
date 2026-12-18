@@ -33,7 +33,7 @@ differentiators:
   - text: "Genopatch builds a synth patch from an imported audio clip, using AI to search for settings that match it."
   - text: "Patches are made by growing and mutating seeds on a plant-like interface rather than with knobs or presets alone."
   - text: "A synthesizer engine rather than a sample library, so every patch can be reopened and edited in the DNA Editor."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

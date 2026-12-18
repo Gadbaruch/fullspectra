@@ -18,12 +18,12 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "2.5, a free hi-res update of 2.2.4 with Apple Silicon support (Reason Studios help, CDM)"
 added: 2026-12-08
+peers_checked: 2026-12-19
 tags: [staple]
 differentiators:
   - text: "Slices loops at their transients and saves them as REX files that play back at any tempo without time-stretching."
   - text: "Works on one loop at a time, with its own transient shaper, EQ, envelope and tail stretch."
   - text: "The loop-slicing tool from 1994, updated in 2025 for current Macs and PCs and given away free."
-peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built for cutting drum and groove loops into playable slices."

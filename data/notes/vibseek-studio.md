@@ -14,3 +14,4 @@ For data/listings/vibseek-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample management: Vibseek sells it as "Sample & Project Discovery for Producers". Tagged ai on the About page's machine-learning statement.
+- 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).

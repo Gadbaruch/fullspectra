@@ -23,3 +23,4 @@ For data/listings/koding-nights-mugen.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new KnobKraft Orm: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.
+- 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).

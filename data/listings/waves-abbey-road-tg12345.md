@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the EMI TG12345 console channel from Abbey Road, used on Beatles and Pink Floyd recordings."
   - text: "Mic preamp, EQ, compressor/limiter and spread in one channel."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

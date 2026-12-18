@@ -18,3 +18,4 @@ For data/listings/offbeat-machines-integrated-amalgamator.md. Never shown on the
 
 ## History
 - 2026-12-18 created and published by the agent loop from the discovery queue; filed under MIDI tools: the developer calls it a "MIDI sequencer Plug-in" that makes no sound and sends notes and CC to an instrument; KVR files it as a sequencer plug-in.
+- 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).

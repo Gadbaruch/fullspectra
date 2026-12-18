@@ -16,3 +16,4 @@ For data/listings/harrison-bass-flow.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Channel strips: "a channel strip plugin designed for mixing bass instruments".
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `ssl-4k-g`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer Drum Flow (Harrison Audio); all hold (agent loop).

@@ -18,11 +18,11 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Loopcloud 8, released October 2026 (Sonic State, 23 Oct 2026): Inspire, Listen plug-in, mobile apps"
 added: 2026-12-07
+peers_checked: 2026-12-19
 differentiators:
   - text: "A subscription to millions of loops, one-shots and MIDI files; monthly points download sounds you keep, and your own folders are tagged in the same browser."
   - text: "Edits sounds and adds effects before they go into the DAW, played in time and key with the track through the SYNC + SOUNDS plug-in."
   - text: "Version 8's Inspire builds a multi-layer loop idea from a genre, also in iOS and Android apps away from the computer."
-peers_checked: 2026-12-09
 keywords:
   - k: loop-based
     why: "Built around millions of loops and one-shots you audition in time and in key with your track."

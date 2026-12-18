@@ -18,3 +18,4 @@ For data/listings/knobkraft-orm.md. Never shown on the site.
 - 2026-12-17 filed under utilities/midi-tools: “MIDI SysEx librarian for hardware synthesizers” (developer README)
 - 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.
+- 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).

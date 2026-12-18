@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.0 (KVR product page); first release, covered by Rekkerd on 8 Dec 2026"
 added: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: spacey
     why: "A theremin inside a sci-fi space radio, with shortwave and choir voices and echo."

@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "The site's demo video shows version 0.2.17 (Dec 2026); release dates not published."
 added: 2026-12-09
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Clips come from old broadcasts, voicemails, home videos and vlogs, with the sound quality of the original recording."

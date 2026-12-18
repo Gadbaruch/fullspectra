@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.07, 14 Dec 2026 (App Store)"
 added: 2026-12-18
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: "Each of 16 drum pads on a drum track is its own sequencer with its own length, resolution and step effects, for polyrhythms within one kit."
   - text: "Fuse modes let one track borrow another's rhythm, pitch or velocity, so a drum pattern can play a melodic track's notes."

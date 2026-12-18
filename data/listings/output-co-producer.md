@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Co-Producer 1.6.1 with Re-imagine 2.0 (16 Sep 2026, Output Help Center release notes)"
 added: 2026-12-07
+peers_checked: 2026-12-19
 keywords:
   - k: automatic
     why: "Listens to the session and suggests samples that fit its key, tempo and rhythm."
@@ -27,7 +28,6 @@ keywords:
 differentiators:
   - text: "Listens to your session and suggests samples that fit its key and rhythm."
   - text: "Re-imagine generates variations of a sample."
-peers_checked: 2026-12-09
 tags: [ai]
 industry_use: none found
 risk_label: none

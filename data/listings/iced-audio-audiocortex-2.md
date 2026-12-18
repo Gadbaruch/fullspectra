@@ -18,12 +18,12 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "2.5 RC18 (release candidate) on icedaudio.com, Dec 2026; new builds most weeks per the developer"
 added: 2026-12-08
+peers_checked: 2026-12-19
 differentiators:
   - text: "Finds sounds in your own library from a typed description, such as 'something dark and metallic', by matching how they sound rather than their file names."
   - text: "Builds a studio around the library: a drum machine and synths, an arranger, two DJ decks, multitrack lanes and a patchable Nodes canvas."
   - text: "An optional assistant, Oscilla, operates the app for you on a local model or your own Claude, Gemini or OpenAI key; nothing in it generates audio."
   - text: "Includes texture engines that stretch sounds up to 200 times or rebuild one sound from grains of another."
-peers_checked: 2026-12-09
 tags: [ai]
 keywords:
   - k: visual

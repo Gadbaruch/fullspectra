@@ -1,0 +1,21 @@
+# Blink: curator notes
+
+For data/listings/mercurial-tones-blink.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: the shop shows only euros (€49 from 26 Dec 2026; free through 25 Dec as a giveaway). No official USD price found; price_usd 49 is assumed from €, as for Altered Labs. Swap in an official USD figure if one appears.
+- The product page publishes the developer's own accuracy benchmark against Prism, Melodyne, NeuralNote and others ("Measured by MTX Labs, December 2026"; the page says the test sounds were used to choose between Blink builds). Not used in the listing; not independently checked.
+- Whether Blink uses a machine-learning model isn't stated, so no `ai` tag.
+- Version: the product page names "Blink Engine 1.00.11.11" in its benchmark; no changelog found.
+- The shop (Shopify) answers automated requests with a connection check; read through the gstack browser. Cakewalk and ReasonTalk giveaway threads seen in search only (403).
+- Community: no Discord or forum found; the developer's YouTube channel (Alice Efe - Mercurial Tones Academy) and Facebook page are linked from mercurialtones.com. The Instagram/X links there (biskuwi) look like the founder's artist accounts, left out.
+- Reddit couldn't be searched (blocked to our search tool).
+- Used by: none found (released the week of listing).
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under utilities/midi-tools from the product page: "Turn audio into editable MIDI" (same category as NeuralNote and Skynr MIDI)
+- 2026-12-19 differentiators compared with every live listing in Utilities › MIDI tools

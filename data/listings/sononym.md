@@ -19,10 +19,10 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "1.6.16 (5 Nov 2026, sononym.net)"
 added: 2026-12-07
+peers_checked: 2026-12-19
 differentiators:
   - text: "Searches your own library by sound: pick a sample, hum or tap, and it finds matches."
   - text: "Runs on Linux and spots duplicates."
-peers_checked: 2026-12-09
 keywords:
   - k: automatic
     why: "Analyses and labels your samples by itself (category, pitch, brightness, timbre and more)."

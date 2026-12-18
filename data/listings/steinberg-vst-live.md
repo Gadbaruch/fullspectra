@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "VST Live 3.0.70, maintenance update (Steinberg forum announcement, 14 Nov 2026); VST Live 3 released 10 Dec 2025"
 added: 2026-12-14
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: live
     why: "Built to run a stage show from a set list, song by song."

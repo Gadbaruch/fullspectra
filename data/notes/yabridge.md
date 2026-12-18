@@ -17,3 +17,4 @@ For data/listings/yabridge.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under workstations/plugin-hosts, next to AudioGridder, which also loads plug-ins on a DAW's behalf; the README calls it a way to use Windows audio plugins on Linux
 - 2026-12-16 differentiators compared with the live listings in workstations/plugin-hosts
+- 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).

@@ -18,3 +18,4 @@ For data/listings/samplism.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 12A, replacement for Soundminer V7), requested by Gad; filed under Sample management: the App Store calls it "a revolutionary audio file organizer that helps you quickly organize, preview and search for your audio samples". Facts from the Mac App Store pages of Samplism and Samplism Lite and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
+- 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).

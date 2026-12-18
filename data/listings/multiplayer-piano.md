@@ -31,7 +31,7 @@ differentiators:
   - text: "One shared 88-key piano per room: everyone in it plays the same keyboard in real time, with each player's name and mouse cursor on screen."
   - text: "Unlike WEJAM, rooms have text chat, and the room owner's crown controls who may play, whether chat is on and whether the room is listed."
   - text: "Eight 88-key sound sets (pianos, harp, music box and more) plus a simple synth mode, with MIDI in and out and a Record MP3 button."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

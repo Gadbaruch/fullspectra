@@ -29,3 +29,4 @@ For data/listings/apple-mainstage.md. Never shown on the site.
 - 2026-12-13 audit re-check: last update → 2026-12 (5.0.1, about 9 Dec 2026, "4d ago" on the Mac App Store); added macOS 26.1+ to platforms_note; price $29.99 unchanged (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).

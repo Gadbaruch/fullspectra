@@ -18,3 +18,4 @@ For data/listings/night-bell-waltz-loom.md. Never shown on the site.
 - 2026-12-17 differentiators compared with the live listings in toys/musical-toys
 - 2026-12-17 differentiators checked against the new Toaster: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new peer Eigendrum; all still hold (agent loop)
+- 2026-12-19 differentiators re-checked against new shelf peer Harmony Hands (Mohamed Mosa); all hold (agent loop).

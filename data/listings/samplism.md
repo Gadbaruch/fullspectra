@@ -20,6 +20,7 @@ first_release_confidence: medium
 last_update: "2023-05"
 last_update_note: "Samplism 1.9.10 (27 May 2023), Lite 1.3.10 the same day; no update since"
 added: 2026-12-09
+peers_checked: 2026-12-19
 keywords:
   - k: automatic
     why: "Drops of whole folders are sorted into instrument and genre tags without manual work."

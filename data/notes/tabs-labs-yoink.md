@@ -17,3 +17,4 @@ For data/listings/tabs-labs-yoink.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 14), requested by Gad (sent the maker link); filed under Sample management: yoink is sold as a way to "search for samples of people saying anything" and drag them into the DAW.
 - 2026-12-13 critic: no fixable errors; yoink.media still shows no price and says it's not available in our region, so price stays unconfirmed (Claude)
+- 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).

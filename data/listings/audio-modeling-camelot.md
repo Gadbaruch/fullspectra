@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "Combines a host with a set-list manager, score reader, backing-track player and MIDI router."
   - text: "Runs on iPad as well as Mac and Windows."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: live
     why: "Set lists, scenes and score display for running a whole show."

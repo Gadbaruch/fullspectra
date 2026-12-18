@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Web app with no changelog. The page was last modified 18 Oct 2026 (server header) and the official interface image is dated October 2026; the app's main script is dated May 2019. The Theory version launched in September 2019"
 added: 2026-12-14
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: scale-locked
     why: "Every key is mapped to the chosen scale and root, so there are no wrong notes."

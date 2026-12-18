@@ -22,3 +22,4 @@ For data/listings/steinberg-vst-live.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent loop from queue (scout). Filed under workstations/plugin-hosts: Steinberg's page title "VST Live: Advanced Live Performance System" (hosts VST instruments and effects per song), KVR "Live Performance Plugin Host", and the shelf's other live hosts (apple-mainstage, deskew-gig-performer, audio-modeling-camelot, cantabile, rackliv-free). Differentiators checked against all 15 listings on the shelf. Images: three from steinberg.net/vst-live (one UI screenshot, two photos of the UI on a laptop screen). Demos oEmbed-checked 2026-12-14.
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).

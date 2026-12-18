@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A chord memoriser plus an eight-lane pattern arpeggiator."
   - text: "Feed it one note for a progression, or a chord for a riff."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: playful
     why: "Turns single notes into chords and riffs; good for stumbling on ideas."

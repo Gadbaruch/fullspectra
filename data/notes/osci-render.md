@@ -16,3 +16,4 @@ For data/listings/osci-render.md. Never shown on the site.
 - 2026-12-16 filed under instruments/experimental: the developer calls it a synthesizer for making music by drawing on an oscilloscope; sound from drawn outlines is outside conventional synthesis
 - 2026-12-16 differentiators compared with the live listings in instruments/experimental
 - 2026-12-18 differentiators re-checked against new shelf peer Radio Ranger (Audio Oddities); all hold
+- 2026-12-19 differentiators re-checked against new shelf peer STIMMVERK (Alex Knip / Volgastimme); all hold (agent loop).

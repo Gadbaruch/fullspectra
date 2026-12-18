@@ -21,3 +21,4 @@ For data/listings/soundly.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (samplism); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): two claims no longer set it apart and were reworded minimally, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
+- 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).

@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2024-11"
 last_update_note: "Version 5.1.1, 4 Nov 2024 (GitHub releases); fixes for newer Wine versions are in the source but not yet released (Nov 2026)"
 added: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Windows plug-ins show up in a Linux DAW as if they were native."

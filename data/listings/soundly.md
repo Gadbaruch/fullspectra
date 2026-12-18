@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "November 2026 release with the Pro Tools extension (made with Avid), speech transcription, DaVinci Resolve, QLab and Unreal Engine integrations and Ambisonics decoding (Soundly news; exact date not shown)"
 added: 2026-12-08
+peers_checked: 2026-12-19
 keywords:
   - k: cinematic
     why: "Its Pro library is sound effects for film, TV and games, all at 24-bit/96 kHz or higher."
@@ -30,7 +31,6 @@ differentiators:
   - text: "Search in plain language, or translated from other languages, across cloud and local libraries at once."
   - text: "Teams share libraries through Soundly's own cloud as well as Dropbox, Google Drive and Amazon S3 storage."
   - text: "Includes a Voice Designer for synthetic announcements, background dialogue and navigation voices, with 25 renders on the free plan."
-peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high

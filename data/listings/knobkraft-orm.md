@@ -25,7 +25,7 @@ keywords:
     why: "Its manual explains edit buffers, banks and hardware memory, and a guide teaches you to add a synth."
   - k: detailed
     why: "Compares patches side by side and spots duplicates by their data, not their names."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: "Makes no music itself: it fetches, stores and sends back the sounds inside hardware synths, over MIDI SysEx."
   - text: "One searchable library for about 90 synths and synth families from 27 makers, each marked working, beta or alpha."

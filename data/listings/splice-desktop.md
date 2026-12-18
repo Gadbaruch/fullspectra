@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2023-10"
 last_update_note: "the latest dated release post found is Splice Desktop v5 (October 2023); the app updates itself, and no public changelog was found"
 added: 2026-12-08
+peers_checked: 2026-12-19
 keywords:
   - k: loop-based
     why: "Built around browsing and auditioning loops and one-shots from the Splice catalogue."
@@ -30,7 +31,6 @@ differentiators:
   - text: "Its AI Create mode builds layered Stacks from the samples you're browsing or have licensed, synced with the Splice web and mobile apps."
   - text: "The free Bridge plugin previews samples in your track's key and tempo before you spend a credit."
   - text: "Also installs and manages Splice's own plugins, such as Astra, Beatmaker and Rent-to-Own titles."
-peers_checked: 2026-12-09
 industry_use: none found
 risk_label: none
 reality_confidence: high

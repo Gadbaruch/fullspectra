@@ -19,3 +19,4 @@ For data/listings/audiobus.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peers `audiogridder`, `rackliv-free` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).

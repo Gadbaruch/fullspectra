@@ -21,6 +21,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Fall 2026 Feature Drop, 2 Nov 2026 (CloudShare, Bounce & Recall, Variator, LLS WebAdmin). The current cross-platform v2024 rewrite was announced 22 Feb 2024. First release year from a Designing Sound article of Oct 2009 that already covers it."
 added: 2026-12-09
+peers_checked: 2026-12-19
 differentiators:
   - text: "Sold as one-time perpetual licences in Lite, Standard and Ultra editions, with no subscription; licences can be cloud, USB or iLok, machine-bound or floating."
   - text: "Sends sounds straight into Wwise, FMOD Studio and Unreal Engine and recalls them later with their settings (Standard and Ultra)."
