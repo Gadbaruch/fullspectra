@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2025-11
 last_update_note: Launch, 20 Nov 2025 (DAWJunkie video); no version number or changelog found
 added: 2026-12-15
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 differentiators:
   - text: Sampled directly from a Yamaha PSS-130, a small 1987 home keyboard, rather than modelling a studio synth.
   - text: Four of the keyboard's sounds (piano, xylophone, violin and clarinet) instead of oscillators to set up.

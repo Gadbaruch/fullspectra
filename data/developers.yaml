@@ -7074,3 +7074,21 @@ maolan:
   about: "Open-source project behind the Rust-based Maolan DAW and its plugins, AI generation and voice tools; the site credits SysIT."
   checked: false
   source: https://maolan.rs/
+
+nikolozi:
+  name: Nikolozi
+  site: https://nikolozi.com/
+  kind: indie
+  size: solo
+  about: "Nikolozi Meladze's apps for iPhone, iPad and Mac, including the modular Mela."
+  checked: false
+  source: https://nikolozi.com/mela/
+
+basel-ashraf:
+  name: Basel Ashraf
+  site: https://baselashraf.com/
+  kind: indie
+  size: solo
+  about: "Developer of Eigendrum, a browser toy that turns drawn shapes into drums."
+  checked: false
+  source: https://eigendrum.com/

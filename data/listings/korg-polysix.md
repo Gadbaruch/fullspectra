@@ -23,7 +23,7 @@ differentiators:
   - text: "KORG's own model of its 1981 Polysix, built with its component modelling (CMT)."
   - text: "Built-in chorus, phaser and ensemble that gave the original its wide strings and pads."
   - text: "Adds 32-voice polyphony, unison up to 16 voices, an arpeggiator, MIDI clock sync and two extra multi-effects."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: vintage
     why: "Model of a 1981 KORG polysynth."

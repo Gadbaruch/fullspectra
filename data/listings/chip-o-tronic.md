@@ -28,7 +28,7 @@ keywords:
     why: "DAC grit."
   - k: hardware-like
     why: "A desktop-module layout."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high

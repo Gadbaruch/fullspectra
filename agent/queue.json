@@ -11306,9 +11306,10 @@
     "https://github.com/BaselAshraf81/eigendrum"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "eigendrum"
   },
   {
    "name": "Aeolus",
@@ -11492,9 +11493,10 @@
     "https://apps.apple.com/us/app/id6741535277"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audiokit-pro-synth-one-j6"
   },
   {
    "name": "Super C80",
@@ -11545,7 +11547,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 18 Dec 2026: developer site robots.txt blocks ClaudeBot (flipsampler.com / novationmusic.com); App Store data readable"
   },
   {
    "name": "Groove Rider GR-16",
@@ -11584,9 +11587,10 @@
     "https://apps.apple.com/us/app/id1668299428"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "nikolozi-mela"
   },
   {
    "name": "iVCS3",
@@ -11611,7 +11615,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 18 Dec 2026: developer site robots.txt blocks ClaudeBot (flipsampler.com / novationmusic.com); App Store data readable"
   },
   {
    "name": "Blocs Wave",

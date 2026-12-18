@@ -21,7 +21,7 @@ differentiators:
   - text: "Emulates the Oberheim Eight Voice: eight independent dual-oscillator SEM-style modules, each with its own panel."
   - text: "Voice Link groups the eight modules' controls so one move sets all of them, and focus buttons enlarge any section."
   - text: "Keyboard assign modes split and layer the modules, and an eight-step mini sequencer with a quantizer is built in."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: vintage
     why: "Models the 1970s Oberheim Eight Voice."

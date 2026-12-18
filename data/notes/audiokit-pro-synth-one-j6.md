@@ -1,0 +1,15 @@
+# Synth One J6: curator notes
+
+For data/listings/audiokit-pro-synth-one-j6.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- The original AudioKit Synth One (2018, free and open source) is a separate, older app; not listed. Check whether it is still on the App Store.
+- Mentions taken from search results (titles, URLs, dates from the URLs); the pages weren't opened this run.
+- Famous-use searches (Sound On Sound, MusicTech, Equipboard) not run; used by left empty.
+- The developer's blind-test claims (vs a $200 plugin) were left out as comparative marketing.
+
+## History
+- 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Filed under Instruments › Synths › Analog-style: the developer calls it "inspired by classic Analog Synths" (Juno-106, Jupiter-8), same shelf as Super C80. Facts from audiokitpro.com/synthonej6/ and App Store lookup data (price, version 0.999.9, release 17 Jun 2025, iOS 15 minimum, screenshots), YouTube oEmbed.

@@ -17,3 +17,4 @@ For data/listings/amsynth.md. Never shown on the site.
 - 2026-12-17 filed under instruments/synths/analog-style from the README: “analog modelling (a.k.a virtual analog) software synthesizer”
 - 2026-12-17 first release from the changelog: 1.0 beta 1, 19 Mar 2002, “First public release”
 - 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)

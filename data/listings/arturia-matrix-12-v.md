@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Oberheim Matrix-12, with 15 filter modes, five envelopes and a large modulation matrix."
   - text: "The deepest analog programming among Arturia's models here."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: lush
     why: "Rich analog polysynth pads."

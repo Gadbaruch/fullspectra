@@ -22,7 +22,7 @@ differentiators:
   - text: "Samples 46 string machines note by note, from early string ensembles, the Solina and Logan to the Polymoog, CS-80 and Mellotron MkII."
   - text: "Two layers combine any two machines, split or stacked, so one patch can blend an Italian ensemble with a Japanese polysynth pad."
   - text: "Ageing and Instability controls, a second state-variable filter, EQ and ensemble, phaser, chorus and reverb shape the sampled machines."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: vintage
     why: "Sampled 1970s and 80s string machines."

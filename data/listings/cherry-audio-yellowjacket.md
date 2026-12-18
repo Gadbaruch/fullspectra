@@ -29,7 +29,7 @@ keywords:
     why: "Buzzy, rough tone."
   - k: chaotic
     why: "Unruly modulation."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high

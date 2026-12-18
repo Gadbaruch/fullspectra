@@ -17,3 +17,4 @@ For data/listings/ob-xd.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/synths/analog-style: “polyphonic analog modeled synthesizer” (developer page)
 - 2026-12-17 OB-Xf (Surge Synth Team) is a separate continuation of the original open-source code and stays its own listing
+- 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)

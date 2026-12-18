@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2019-05"
 last_update_note: "Last code change on GitHub: bug fixes 9 May 2019 and the MIT licence added 21 May 2019 (lukephills/omni)"
 added: 2026-12-14
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: scale-locked
     why: "Every string plays a note of the chosen scale, so nothing sounds out of it."

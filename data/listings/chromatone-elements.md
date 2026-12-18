@@ -33,7 +33,7 @@ differentiators:
   - text: "The on-screen keyboard follows a chosen root and scale and colours each note by Chromatone's pitch-to-colour scheme, above an oscilloscope and colour FFT bars."
   - text: "Envelope and vibrato times follow its BPM control rather than being set in seconds, so changing the tempo changes how every sound moves."
   - text: "Free and open source under MIT, built on the Elementary audio library; it has no presets, sequencer or recording, only live playing."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -15,3 +15,4 @@ For data/listings/ultramaster-kr-106.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/synths/analog-style: “virtual analog synthesizer inspired by the classic Roland Juno polysynths” (developer page)
 - 2026-12-17 developer named Ultramaster Group after the site’s own history; the site belongs to Karl LaRocca’s Kayrock
+- 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)

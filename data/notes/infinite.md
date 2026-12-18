@@ -19,3 +19,4 @@ For data/listings/infinite.md. Never shown on the site.
 - 2026-12-17 filed under workstations/modular-patching: “free, open-source node-based audiovisual workstation” (README); it also has a DAW-style timeline, so New & experimental was the alternative
 - 2026-12-18 differentiators re-checked against new shelf peer SynthMaker (circuit-simulation patching environment): all still hold.
 - 2026-12-18 peers re-checked against new listing Patchies (patchies): differentiators still hold, none changed.
+- 2026-12-18 differentiators re-checked against new peer Mela; all still hold (agent loop)

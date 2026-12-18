@@ -22,7 +22,7 @@ differentiators:
   - text: "Draw melodies on a canvas instead of a piano roll: left to right is time, height is pitch."
   - text: "Lines snap to a scale; ten synthesised instruments."
   - text: "A vocalizer sings your lyrics with a synthesised voice."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: playful
     why: "Draw your music."

@@ -17,3 +17,4 @@ For data/listings/night-bell-waltz-loom.md. Never shown on the site.
 - 2026-12-17 filed under toys/musical-toys: one fixed tune to arrange, made for play; its export could also suit video makers
 - 2026-12-17 differentiators compared with the live listings in toys/musical-toys
 - 2026-12-17 differentiators checked against the new Toaster: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new peer Eigendrum; all still hold (agent loop)

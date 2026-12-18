@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A stacked-sawtooth synth co-created with A. G. Cook."
   - text: "An X-Y Morpher moves between sounds as you play, from supersaw chords to dissonant stacks."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: lush
     why: "Huge stacked-saw chords and pads."

@@ -30,3 +30,4 @@ For data/listings/ableton-learning-synths.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `manus-laser-harp`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new peers (Waltz Loom): still true, no change.
 - 2026-12-17 differentiators checked against the new Toaster: still true (agent loop).
+- 2026-12-18 differentiators re-checked against new peer Eigendrum; all still hold (agent loop)

@@ -21,7 +21,7 @@ differentiators:
   - text: "Three oscillators with up to eight detunable voices each, a sub oscillator and noise."
   - text: "24 filter types and a 16-slot drag-and-drop modulation matrix."
   - text: "Ships free with Cubase, so many producers already own it."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: warm
     why: "Virtual analog oscillators and filters."

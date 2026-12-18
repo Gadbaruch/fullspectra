@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "No tagged releases; the GitHub repository was last updated 27 Nov 2026"
 added: 2026-12-18
+peers_checked: 2026-12-18
 keywords:
   - k: modular
     why: "Small objects connected by cables into a larger program, in the style of Pure Data and Max."

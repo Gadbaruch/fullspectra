@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-05"
 last_update_note: "release date; AIR's page shows no version or later update date"
 added: 2026-12-14
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 tags: [emulation]
 differentiators:
   - text: "Models the 1982 Roland Juno-60: one DCO with sub-oscillator, its filter and both chorus modes, with a mix knob for the chorus."

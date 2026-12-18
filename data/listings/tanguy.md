@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2016-01"
 last_update_note: "The live site was last modified 10 Jan 2016 (manual update on GitHub the same day). The repo was restarted as 2.0.0-alpha in March 2025, but that work isn't on the live site"
 added: 2026-12-13
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 keywords:
   - k: hardware-like
     why: "A wood-sided panel of sliders and switches with a keyboard, pitch and mod wheels, laid out like a 1970s monosynth."

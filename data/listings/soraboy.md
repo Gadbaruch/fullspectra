@@ -29,7 +29,7 @@ keywords:
     why: "A Game Boy on screen."
   - k: lightweight
     why: "A tiny plugin."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-18
 industry_use: none found
 risk_label: none
 reality_confidence: high
