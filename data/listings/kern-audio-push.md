@@ -57,12 +57,12 @@ links:
   - label: KERN bundle
     url: https://kernaudio.io/bundle
 images:
-  - src: /images/tools/kern-audio-push/ui-1.webp
-    alt: PUSH in SETTLE mode, with the 40-band gain-reduction display, sensitivity dots, and Amount, Speed, Focus and Mix knobs
-    source: "Image: KERN Audio"
-    permission: official product page, https://kernaudio.io/push, downloaded 2026-12-19
   - src: /images/tools/kern-audio-push/ui-2.webp
     alt: PUSH on a master bus preset, showing the Live button next to the three character buttons
+    source: "Image: KERN Audio"
+    permission: official product page, https://kernaudio.io/push, downloaded 2026-12-19
+  - src: /images/tools/kern-audio-push/ui-1.webp
+    alt: PUSH in SETTLE mode, with the 40-band gain-reduction display, sensitivity dots, and Amount, Speed, Focus and Mix knobs (an earlier build marked beta)
     source: "Image: KERN Audio"
     permission: official product page, https://kernaudio.io/push, downloaded 2026-12-19
 demos: []
