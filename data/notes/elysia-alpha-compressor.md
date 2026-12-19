@@ -35,3 +35,4 @@ For data/listings/elysia-alpha-compressor.md. Never shown on the site.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Low Control (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)

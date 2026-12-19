@@ -36,3 +36,4 @@ For data/listings/u-he-satin.md. Never shown on the site.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Cassette (agent loop).
 - 2026-12-16 critic: facts checked and correct; added the noise-reduction decoding differentiator from u-he's product page (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new peer `safari-audio-gorilla-drive` (Gorilla Drive V2): still hold; `peers_checked` updated (agent loop).

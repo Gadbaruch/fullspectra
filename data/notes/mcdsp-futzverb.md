@@ -1,0 +1,23 @@
+# FutzVerb: curator notes
+
+For data/listings/mcdsp-futzverb.md. Never shown on the site.
+
+## Pending keywords
+- audio mangling (McDSP's own wording) → suggest: experimental (used)
+- device simulator / futz → suggest: lo-fi (used)
+
+## Missing / to check
+- Price: McDSP's plug-in index shows Native $179 struck through and $79 as the current price (19 Dec 2026); launch news (Sound On Sound, KVR, Nov 2025) gave $129, and Sound On Sound's Feb 2026 review gives $179. Listed at $179; recheck if McDSP's regular price is really $129.
+- Filing is split: McDSP files it under "Reverb & Delay" in its plug-in index and its press release calls it "a new reverb plug-in", but the product page opens with a list of effects (filter, distortion, lo-fi, sub octave generator, device simulator, reverberator), and Plugin Boutique sells it under Multi-Effect. Filed under Reverb; Multi-FX or Lo-fi & degrade are possible alternatives (`also_in` is Gad's call).
+- Number of SIMs unclear: Sweetwater (search summary) says 150+, Sound On Sound's review says about 100; left out of the listing.
+- OS minimums (macOS 10.13+, Windows 10+) come from Sound On Sound's release news, not McDSP's page.
+- Last update date: KVR lists v7.3.0.18 (Win) / 7.3.17 (Mac) without dates.
+- Reddit not checked (reddit.com not reachable for our search tool). Gearspace release thread (https://gearspace.com/board/new-product-alert/1457278-mcdsp-releases-futzverb.html) blocks fetch; a search summary said FutzBox owners debated the price and upgrade path, unread so not used.
+- Used by: none found (Sound On Sound, MusicTech, MusicRadar, Mix, Attack, Equipboard searched). The Ross Hogarth quote on McDSP's FutzVerb page is about FutzBox, not FutzVerb, so not used. Equipboard page returns 403 to fetch tools; linked from search results.
+- Instagram/TikTok: official accounts only (from McDSP's site footer); no posts checked. No McDSP forum or Discord found on its site.
+- Lists not checked by this agent (possible fits: lo-fi, weird-effects).
+
+## History
+- 2026-12-19 created and published by agent loop (listings run) from scout queue.
+- 2026-12-19 filed under Effects > Reverb: McDSP's plug-in index puts it in its "Reverb & Delay" section, and the launch press release (3 Nov 2025) calls it "a new reverb plug-in" building on FutzBox; the product page describes it as "a filter, distortion, lo-fi effect, sub octave generator, device simulator, reverberator, and more", which also points at Multi-FX (see Missing).
+- 2026-12-19 differentiators checked against all 68 reverb listings: no other has device simulations, bit reduction/downsampling, or a sub-octave generator (distortion exists in MangledVerb, bx_aura, RP-Verb 2 and Manny Marroquin Reverb, so not claimed as unique).

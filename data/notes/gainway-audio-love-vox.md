@@ -16,3 +16,5 @@ For data/listings/gainway-audio-love-vox.md. Never shown on the site.
 - 2026-12-15 created and published by Claude from a link Gad sent (seen on Instagram). Filed under Pitch & vocal: Gainway calls it a "vocal processor", with tuning built in.
 - 2026-12-19 audit: no image added; gainwayaudio.com blocks Claude in robots.txt (Love Vox now has its own page with interface screenshots Gad could add).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-depop, blok-tune: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new shelf peer `waldorf-lector-2`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 checked against new shelf peer session-loops-vocalnet (AI voice cloning plugin): differentiators still hold, no change (agent loop).

@@ -15,3 +15,4 @@ For data/listings/ssl-x-limit.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
 - 2026-12-19 critic: facts re-checked on SSL's store page (price $49, styles, Mix, Gain Lock, meters, latency) and the Satl MusicTech quote (master bus: StandardCLIP then X-Limit), all hold. last_update_note said no later version; KVR's product page lists version 1.3.2 (undated), so the note now says it has been updated since launch.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)

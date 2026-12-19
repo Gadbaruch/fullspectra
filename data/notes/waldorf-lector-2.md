@@ -1,0 +1,19 @@
+# Lector 2: curator notes
+
+For data/listings/waldorf-lector-2.md. Never shown on the site.
+
+## Pending keywords
+- robotic → suggest: cold (used)
+- choir / strings → suggest: lush (used), ensemble (not used: it's a vocoder, not an ensemble instrument)
+
+## Missing / to check
+- OS minimums, Apple Silicon support and copy protection: not on the product page, shop or FAQ; the linked Specifications document wasn't read.
+- USD price is KVR Marketplace's list price ($159.99); Waldorf's own shop shows euros only.
+- Whether the original Lector stays on sale alongside Lector 2 (not listed on Fullspectra either way).
+- Independent reviews of version 2: none yet (released 2 days before listing). Reddit not searchable from here; Instagram/TikTok not checked.
+- Filing: Waldorf calls it "the Lector vocoder" and ships both an effect and a "Lector 2 Instrument" plug-in. Filed under Pitch & vocal as a vocoder effect (its core function, with TAL-Vocoder and Orange Vocoder); Arturia Vocoder V sits under Synths › Analog-style, so `also_in` there is Gad's call.
+- Used by: none found (Sound On Sound, MusicRadar, MusicTech, Mix, Attack, Equipboard searched; Equipboard's Lector page lists only artists for other vocoder plug-ins).
+
+## History
+- 2026-12-19 created and published by agent loop (listings run) from scout queue; filed under Effects › Pitch & vocal: developer page calls it "the Lector vocoder", used "as an effect on a vocal track" or as a separate instrument version with the voice side-chained; shop category is just "Software". No older Lector listing existed. Peers checked: all 47 listings in effects/pitch-vocal; no differentiator needed rewriting.
+- 2026-12-19 checked against new shelf peer session-loops-vocalnet (AI voice cloning plugin): differentiators still hold, no change (agent loop).

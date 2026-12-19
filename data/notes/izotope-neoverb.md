@@ -20,3 +20,4 @@ For data/listings/izotope-neoverb.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new Walls (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new ReCoil (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators checked against the new FutzVerb (agent loop): still hold, no change.

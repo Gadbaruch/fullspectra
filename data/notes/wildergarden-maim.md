@@ -18,3 +18,4 @@ For data/listings/wildergarden-maim.md. Never shown on the site.
 - 2026-12-17 filed under effects/lo-fi-degrade from the developer’s page: “the plugin for you if you want the sound of MP3 compression”
 - 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bitboy, blok-speakr: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new shelf peer `ik-multimedia-lo-fi-punch`: still hold; `peers_checked` updated (agent loop).

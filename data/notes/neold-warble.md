@@ -26,3 +26,4 @@ For data/listings/neold-warble.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new MAIM (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bitboy, blok-speakr: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new shelf peer `ik-multimedia-lo-fi-punch`: still hold; `peers_checked` updated (agent loop).

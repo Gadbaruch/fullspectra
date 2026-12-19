@@ -14,3 +14,4 @@ For data/listings/universal-audio-ocean-way-studios-deluxe.md. Never shown on th
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Reverb: Universal Audio lists it in Reverb & Room Plug-Ins.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators checked against the new FutzVerb (agent loop): still hold, no change.

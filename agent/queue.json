@@ -13151,8 +13151,9 @@
     "https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "ik-multimedia-lo-fi-punch"
   },
   {
    "name": "Micrograph",
@@ -13233,8 +13234,9 @@
     "https://www.gearnews.com/waldorf-lector-2-synth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "waldorf-lector-2"
   },
   {
    "name": "Easy Piano (Meta Quest)",
@@ -13539,9 +13541,10 @@
     "https://bedroomproducersblog.com/2025/08/21/safari-pedals-gorilla-drive-free/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "safari-audio-gorilla-drive"
   },
   {
    "name": "RETROCRAFT",
@@ -13568,9 +13571,10 @@
     "https://www.soundonsound.com/reviews/mcdsp-futzverb"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mcdsp-futzverb"
   },
   {
    "name": "VOXCRAFT",
@@ -13611,9 +13615,10 @@
     "https://bedroomproducersblog.com/2024/12/20/session-loops-vocalnet/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "session-loops-vocalnet"
   },
   {
    "name": "Bark24 | Dyn",
@@ -13626,9 +13631,10 @@
     "https://www.soundonsound.com/news/fsk-audio-release-bark24-dyn"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "fsk-audio-bark24-dyn"
   },
   {
    "name": "Mercury-4",

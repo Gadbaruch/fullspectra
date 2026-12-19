@@ -1,0 +1,22 @@
+# Gorilla Drive V2: curator notes
+
+For data/listings/safari-audio-gorilla-drive.md. Never shown on the site.
+
+## Pending keywords
+- germanium → suggest: warm (already used)
+- "go completely bananas" / wild → suggest: aggressive (already used)
+
+## Missing / to check
+- First release of V1 unknown: earliest dated source is a Rekkerd sale post from May 2023, so `first_release: 2023` (low). KVR's product page sits behind a Cloudflare bot check and was not read.
+- V2 release date unknown: Thomann lists it from October 2026; no changelog or launch news found.
+- Formats: the developer's requirements list Standalone on both OSes; Plugin Boutique lists only VST3/AU/AAX (Mac) and VST3/AAX (Win). Followed the developer. The developer page says macOS 10.13+, 4 GB RAM; Plugin Boutique says macOS 10.15+, 8 GB RAM.
+- Free edition: none. The listed free offers were time-limited giveaways of V1 (BPB, Aug 2025 and Jun 2026). Native Instruments still sells V1 ("Gorilla Drive") at $9.99; not linked as a store because it is the old version.
+- Tone Tilt and Blend are in the developer's V2 feature list but not visible on the main V2 screenshot (perhaps a second panel); not used in differentiators.
+- Reddit could not be searched (search tool blocked); Equipboard cites r/audioengineering "are the safari pedals plugins really that good"; not read. No sentiment recorded.
+- Only one official interface image found on the product page; more could come from the manual or video frames.
+- Industry use: SOS, MusicTech/MusicRadar/Mix/Tape Op/Attack and Equipboard searched; Equipboard's Gorilla Drive page has no artists (its Safari Pedals brand page lists Fred again.. for the brand as a whole, not this product, not read at source). None found.
+- safariaudio.com rate-limits curl/WebFetch (HTTP 429); the product page was read with the headless browser. Its robots.txt contains shopping-agent instructions, ignored.
+- Lists (skill Step 6b) not checked in this run.
+
+## History
+- 2026-12-19 created and published by agent loop (listings run) from scout queue. Filed under Effects > Saturation & distortion: the developer calls it "warm analog saturation in a plugin" and a germanium overdrive; Plugin Boutique files it under Saturation. Amp sims was considered (stompbox look) but it is aimed at any source, not guitar amps or pedalboards. Listed as V2 (the current product at the developer URL); V1 is no longer sold by the developer. Differentiators checked against all 74 listings in this category (no other mentions germanium, battery emulation or a built-in transient shaper knob; Softube Harmonics has transient restoration and Eventide CrushStation has power Sag, so neither is claimed as unique).

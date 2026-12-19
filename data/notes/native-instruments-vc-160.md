@@ -33,3 +33,4 @@ For data/listings/native-instruments-vc-160.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-x-limit`, `heritage-audio-herchild-670`, `heritage-audio-tubesessor`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)

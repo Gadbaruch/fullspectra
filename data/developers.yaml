@@ -7240,3 +7240,40 @@ pssst-instruments:
   about: Records prepared and unusual acoustic instruments; newer releases are native plug-ins, older ones Kontakt libraries.
   checked: false
   source: https://pssst-instruments.com/
+session-loops:
+  name: Session Loops
+  site: https://sessionloops.com/
+  kind: company
+  about: "Session Loops, Inc. makes AI plug-ins for producers (VocalNet, DrumNet, PitchNet) and sells sample packs, with a subscription that covers its tools."
+  checked: false
+  source: https://sessionloops.com/vocalnet
+
+fsk-audio:
+  name: FSK Audio
+  site: https://fskaudio.io/
+  kind: startup
+  founded: 2023
+  based: "San Francisco Bay Area, USA"
+  size: small
+  about: "A plugin company founded in 2023 by Kosta Cross and Dice Naito; makes the Bark24 | Dyn dynamics processor, the ModPlay MIDI LFO and the QRonicle session-notes utility."
+  checked: false
+  source: https://fskaudio.io/pages/about-us
+
+mcdsp:
+  name: McDSP
+  site: https://mcdsp.com/
+  kind: company
+  founded: 1998
+  based: Silicon Valley, California
+  about: "McDowell Signal Processing, founded in 1998 by Colin McDowell; makes plug-ins for Pro Tools and other DAWs, including FutzBox and FutzVerb, and the APB analog processing box."
+  checked: false
+  source: https://mcdsp.com/about/
+
+safari-audio:
+  name: Safari Audio
+  site: https://safariaudio.com/
+  kind: indie
+  based: Tel Aviv, Israel
+  about: "Formerly Safari Pedals: plug-ins styled after guitar stompboxes and studio hardware with wild-animal designs (Gorilla Drive, Time Machine, Flamingo Verb, Bull Sub Machine), founded by mixing and mastering engineer Noah Levinberg."
+  checked: false
+  source: https://www.soundonsound.com/reviews/safari-pedals-zebra-clipper-bull-sub-machine

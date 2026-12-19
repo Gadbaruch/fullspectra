@@ -102,8 +102,8 @@ approved_by:
 - claude
 approved_on: '2026-12-15'
 added: '2026-12-15'
-industry_use: none found
 peers_checked: 2026-12-19
+industry_use: none found
 ---
 
 ## Summary

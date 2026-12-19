@@ -13,3 +13,4 @@ For data/listings/wavesfactory-cassette.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: "Cassette Tape Saturation Plugin" (product page title).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new peer `safari-audio-gorilla-drive` (Gorilla Drive V2): still hold; `peers_checked` updated (agent loop).

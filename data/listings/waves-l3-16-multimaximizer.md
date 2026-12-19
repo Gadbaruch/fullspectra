@@ -17,7 +17,7 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The most limiting bands in this category: 16, behind a simplified interface."
+  - text: "A 16-band peak limiter for whole mixes, behind a simplified interface."
   - text: "Made for detailed all-in-one mastering and maximising."
 peers_checked: 2026-12-19
 keywords:

@@ -33,6 +33,7 @@ differentiators:
 - text: Each voice has its own delay and feedback, synced to the session, so harmonies can turn into arpeggio-like echoes.
 - text: Voices follow a chosen key and scale, and pitch tracking can be turned off for chords and drums.
 - text: Thirty-two snapshots can be recalled by automation, and KeyLock holds the key while you change presets.
+peers_checked: 2026-12-19
 tags: []
 url: https://www.eventideaudio.com/plug-ins/quadravox/
 stores:
@@ -120,7 +121,6 @@ approved_by:
 approved_on: '2026-12-15'
 added: '2026-12-15'
 industry_use: used by notable artists
-peers_checked: 2026-12-19
 ---
 
 ## Summary
