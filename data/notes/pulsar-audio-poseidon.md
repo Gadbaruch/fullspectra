@@ -1,0 +1,18 @@
+# Poseidon: curator notes
+
+For data/listings/pulsar-audio-poseidon.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update: Pulsar's page gives v1.1.16 with no date; the month comes from the installer's Last-Modified date (16 Dec 2026) on Pulsar's download server, not a changelog. No public changelog found.
+- OS minimums differ: Pulsar's page says macOS 10.11+ / Windows 10–11; launch news (SOS, Attack) said macOS 10.8+ / Windows 7+; Plugin Boutique says macOS 10.9+ / Windows 7 SP1–10. Used the developer's current page.
+- Price: Pulsar's page shows € only (€99 list, €49 holiday sale). $99 is Plugin Boutique's list price and the price Rekkerd's review gives.
+- Used by: none found. Equipboard item page (https://equipboard.com/items/pulsar-audio-poseidon) has no artist entries; SOS, MusicTech, MusicRadar, Mix with the Masters searches found nothing for the plugin. Artists named for the original console (Bowie, Queen etc.) not counted.
+- Reddit not searched directly (search tool); Gearspace launch thread exists (https://gearspace.com/threads/pulsar-audio-releases-pulsar-poseidon-a-wild-eq-made-easy.1434634/), not read in full; no sentiment recorded.
+- Community: inherited from the developer (none found for places; YouTube channel).
+- Peer note: Softube Equalizers (same category) can load Softube's own Trident A-Range EQ, which is sold separately and not listed; Arturia Pre TridA (channel strips) models the A-Range preamp, not the EQ.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop). Filed under Effects > EQ & filter: Pulsar calls it a "Musical Console EQ" and the manual describes the Trident A-Range EQ section it models. Differentiators written after reading all eq-filter peers (closest: pulsar-audio-w495, soundtoys-sie-q, native-instruments-solid-eq, softube-equalizers). Images: Pulsar product page (rack render with curve display; in-DAW screenshot on a laptop). Demos checked with YouTube oEmbed.

@@ -12064,8 +12064,9 @@
     "https://www.soundonsound.com/news/zynaptiq-announce-balance-adaptive-eq"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "zynaptiq-balance"
   },
   {
    "name": "Lurssen Mastering EQ",
@@ -12153,8 +12154,9 @@
     "https://bedroomproducersblog.com/2026/07/01/audio-damage-shinronin/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "audio-damage-shinronin"
   },
   {
    "name": "MegaMorph",
@@ -12533,8 +12535,9 @@
     "https://www.attackmagazine.com/news/pulsar-audio-release-poseidon-eq-plug-in-inspired-by-trident-a-range-console/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "pulsar-audio-poseidon"
   },
   {
    "name": "Linda IronVerb",
@@ -12592,8 +12595,9 @@
     "https://www.synthtopia.com/content/2011/10/15/rp-distort-free-rob-papen/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "rob-papen-rp-distort-2"
   },
   {
    "name": "Codec",
@@ -12638,8 +12642,9 @@
     "https://cdm.link/sinevibes-stator-plug-in-is-tape-wobble-phasing-chorusing-and-something-different/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "sinevibes-stator"
   },
   {
    "name": "NoiseShaper 2",
@@ -12652,8 +12657,9 @@
     "https://www.musicradar.com/reviews/cableguys-noiseshaper"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "cableguys-noiseshaper"
   },
   {
    "name": "Low Control",

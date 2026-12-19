@@ -1,0 +1,20 @@
+# BALANCE: curator notes
+
+For data/listings/zynaptiq-balance.md. Never shown on the site.
+
+## Pending keywords
+- adaptive / match EQ / tilt EQ → automatic (a function; covered by the summary)
+- global EQ / tonal balance → no Feel; covered by the shelf and summary
+
+## Missing / to check
+- Sources read 19 Dec 2026: zynaptiq.com BALANCE overview, introduction, specifications and downloads (change log) pages; Sound On Sound launch news (28 Feb 2025); Production Expert early-access news (25 Feb 2025) and "We Check Out" article (17 Mar 2025, labelled partner content, so not counted as an independent review). YouTube oEmbed for every demo. MusicTech product page and Gearspace returned 403 (not used); KVR not opened. Reddit not checked: sentiment not recorded.
+- Price: the site shows "USD 149 / EUR 149" crossed with a Black Friday price of USD 69 / EUR 69 that ended 30 Nov 2026; 149/149 taken as list. Sound On Sound gave EUR 169 at launch, so the euro list price seems to have dropped. Rekkerd reported a USD 99 sale until 27 Sep 2026 (not list).
+- Bundles: KVR lists a Zynaptiq "Master II Bundle"; not checked whether it contains BALANCE.
+- Formats: AU, VST3, AAX Native (incl. AudioSuite) on macOS; VST3, AAX on Windows; 64-bit only; no CLAP, no VST2. Mono to 16 channels, 44.1–192 kHz (Sound On Sound).
+- Release: 1.0.0 early access 24 Feb 2025, official release 3 Mar 2025 (change log). Latest change-log entry 1.0.2 (5 Apr 2025); no later version seen.
+- Demos: no official Zynaptiq video found for BALANCE; the Production Expert videos accompany its partner content.
+- used_by: famous-use searches (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard, Gearspace) found only anonymous forum users: none found.
+- Images: the two official product screenshots (Full and Easy views); version not stated, matches the 1.0 interface in 2025 videos.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop). Filed under effects/eq-filter: Zynaptiq calls it an "adaptive balancing equalizer" and a global EQ, likened to match and tilt EQs.

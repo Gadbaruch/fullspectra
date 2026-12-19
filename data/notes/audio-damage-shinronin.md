@@ -1,0 +1,19 @@
+# ShinRonin: curator notes
+
+For data/listings/audio-damage-shinronin.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: filed under Multi-FX. Audio Damage calls it a "modular filter and delay" and the interface itself reads "modular multi effect"; Plugin Boutique files it under Multi-Effect. Alternatives: Delay or EQ & filter. Gad to confirm.
+- iPad: Audio Damage's page (read 19 Dec 2026) still says the iPad AUv3 is "Coming Soon" (iOS 16+), but the App Store lists ShinRonin by Audio Damage, Inc., free, v1.0, released 7 Jul 2026 (minimum iOS 12 there). Synth Anatomy (7 Jul 2026) also says the iOS version is out. KVR still shows iOS "Not Yet Released".
+- First release: no date on the developer page. Rekkerd's news is dated 30 Jun 2026, BPB 1 Jul, Synthtopia 2 Jul; used 2026-06, medium confidence.
+- Linux minimum: developer page says Ubuntu 20+, Plugin Boutique says Ubuntu 22+. Used the developer's. Plugin Boutique also lists VST2 ("VST"), not on the developer page; left out.
+- Used by: none found for ShinRonin. Leads for the original 2003 Ronin (not this product): MusicRadar studio tour of John Dahlbäck (https://www.musicradar.com/news/tech/in-pictures-john-dahlback-and-his-software-studio-517954) and Equipboard's Ronin page (https://equipboard.com/items/audio-damage-ronin-software-multi-effect-plugin, Paul Epworth). Not read, not used.
+- YouTube short H8t1Qg3MBUs ("Audio Damage releases FREE ShinRonin...") returned 401 from oEmbed (embedding likely off); left out. No official Audio Damage video found.
+- Reddit not searched in this run; no sentiment recorded.
+- Images: only the official desktop screenshot used; the App Store iPad screenshot shows the same interface inside a promo banner, so it was skipped.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Multi-FX: developer calls it a "modular filter and delay", the UI is labelled "modular multi effect", Plugin Boutique files it as Multi-Effect. Differentiators written after reading all effects/multi-fx peers (closest: unfiltered-audio-byome, a module chain with modulation; soundtoys-effect-rack's Recycle feedback). Image: Audio Damage product page. Demos checked with YouTube oEmbed.

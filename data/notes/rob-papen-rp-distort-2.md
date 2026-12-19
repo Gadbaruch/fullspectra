@@ -1,0 +1,19 @@
+# RP-Distort 2: curator notes
+
+For data/listings/rob-papen-rp-distort-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: filed under Saturation & distortion; the filter, compressor and widener/chorus modules make Multi-FX a possible alternative, but Rob Papen calls it "Distortion FX with additional" modules and KVR files it as a distortion plugin.
+- Images: official screenshots exist on https://www.robpapen.com/rp-distort-2-screenshots.html but sit under robpapen.com/images/, which the site's robots.txt closes to automated tools. Rob Papen's FastSpring store shows no product image. KVR's and Gearnews' copies of the launch screenshots are used (both show the v2 interface). Official places checked: product page, screenshots page, FastSpring store.
+- OS minimum: Rob Papen's compatibility page now says macOS 10.15+; KVR (2022 launch) said OS X 10.13 to macOS 12 and 32-bit Windows builds too. Used the developer's current page.
+- Version: KVR lists v1.0.1 with no date; no changelog on robpapen.com, so last_update is the launch month.
+- Upgrade price €19 / $19 from RP-Distort is from Gearnews at launch (Audiofanzine, from search results only, says for RP-Distort 1 bought after Feb 2022); not checked on Rob Papen's buy page.
+- Rekkerd has a launch article (https://rekkerd.org/rob-papen-releases-rp-distort-2-creative-distortion-effect-plugin/) but its robots.txt blocks ClaudeBot, so it wasn't read or used. Audiofanzine has a French news item (not read).
+- Used by: none found (searched SOS, MusicTech, MusicRadar, Mix, Tape Op, Attack; Equipboard only has the original RP-Distort).
+- Reddit sentiment not searched.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Saturation & distortion: Rob Papen's features page calls it "Distortion FX" with extra filter, compressor and widener modules, and the main page says the distortion module is its heart; KVR files it as a distortion plugin. Differentiators written after reading every saturation-distortion peer (closest: audiothing-wave-box, drawn waveshapers; migamo-scorch, many types plus amps and cabinets; output-thermal, one control moving many settings). Facts from robpapen.com (main, features, compatibility, demo, screenshots pages), FastSpring store, KVR, SOS and Gearnews news; demos checked with YouTube oEmbed.
